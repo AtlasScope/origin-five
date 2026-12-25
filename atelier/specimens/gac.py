@@ -5,6 +5,7 @@ from atelier import *
 from scipy.interpolate import PchipInterpolator
 from scipy.spatial import cKDTree
 FRAME = (0.0, 0.1, 21.4, 1.09)
+SATIN, WET = 0.12, 0.60                           # gloss of skin and flesh, balanced so that leaf and vine print equally dark in both views
 A, B = 6.9, 5.1                                   # half length and half width of the fruit, cm
 C, RF = (-2.9, -1.75, 3.3), rot(0, 0, -98)        # +x is the blossom end, -x the stalk
 
@@ -41,7 +42,7 @@ def skin_color(rel, Q):
 def fruit(cut=False):
     st = {}
     def fn(U, V): a = math.pi + V * math.pi if cut else V * TAU; P, st['r'], st['q'] = hull(U * math.pi, a); return P[..., 0], P[..., 1], P[..., 2]
-    return surface(fn, 640, 430 if cut else 860, lambda U, V, P: skin_color(st['r'], st['q']), close_v=not cut, tag='fruit', gloss=0.40)
+    return surface(fn, 640, 430 if cut else 860, lambda U, V, P: skin_color(st['r'], st['q']), close_v=not cut, tag='fruit', gloss=SATIN)
 
 
 # ---------------------------------------------------------------- the cut face
@@ -56,10 +57,10 @@ def cut_face():
     def fn(U, V):
         s = V * 2; sd = np.where(s < 1, 0.0, math.pi); th = np.where(s < 1, s, 2 - s) * math.pi; rim = hull(th[0], sd[0])[0]; x, y = rim[None, :, 0] * U, rim[None, :, 1] * U; br = base(np.arccos(np.clip(-x / A, -1, 1)))[1]; d = tree.query(np.stack([x, y], -1))[0] * np.where(np.abs(y) > br, -1, 1); Q = np.stack([x, y, 0 * x], -1); an = np.arctan2(y * 1.35, x); S = np.stack([np.cos(an), np.sin(an), 0 * an], -1)
         e = np.sqrt((x / CAVX) ** 2 + (y / CAVY) ** 2) * (1 + 0.035 * noise(S, 1.6, 5) + 0.012 * noise(S, 6, 7)); gap = np.maximum(e - 1, 0) * 3.9; k = np.where(e < 1, 1 + (1 - e), d / np.maximum(d + gap, 1e-3)); por = fbm(Q * (1, 1, 0) + 5, 2.6, 4, 3, 0.6); pore = smooth(0.16, 0.42, por) * smooth(0.10, 0.25, k) * smooth(0.97, 0.86, k); fib = np.maximum(0, noise(np.stack([an * 13, k * 0.9, 0 * k], -1), 1.0, 14) - 0.22) * smooth(0.08, 0.3, k) * smooth(1.0, 0.8, k)
-        st.update(k=k, Q=Q, pore=pore, fib=fib, an=an); return x, y, -0.05 * smooth(0.0, 0.06, k) + 0.13 * fbm(Q, 0.9, 4, 8) - 0.045 * pore + 0.10 * fib - 1.15 * smooth(0.99, 1.30, k) ** 0.6
+        web = np.maximum(0, noise(np.stack([x * 2.6 + 0.35 * np.sin(y * 2), y * 0.55, 0 * x + 9], -1), 1.0, 15)) + 0.6 * np.maximum(0, noise(np.stack([x * 6.0, y * 0.9, 0 * x], -1), 1.0, 16)); st.update(k=k, Q=Q, pore=pore, fib=fib, an=an, web=web); return x, y, -0.05 * smooth(0.0, 0.06, k) + 0.13 * fbm(Q, 0.9, 4, 8) - 0.030 * pore + 0.10 * fib - (0.32 - 0.10 * st['web']) * smooth(0.99, 1.12, k) ** 0.7
     def col(U, V, P):
-        k, Q = st['k'], st['Q']; s = noise(np.stack([st['an'] * 16, k * 1.2, 0 * k], -1), 1.0, 4); c = ramp(np.clip(k + 0.05 * s, 0, 1), FLESH) * (1 + 0.10 * s + 0.12 * fbm(Q, 1.1, 3, 9))[..., None]; c = mix(c, '#cf701c', 0.55 * st['pore']); c = mix(c, '#fbdc92', clamp(1.3 * st['fib'])); return mix(c, mix('#c94a1c', '#e98a30', clamp(0.45 + 1.4 * fbm(Q * (1, 2.2, 1), 1.6, 3, 21))), smooth(0.99, 1.05, k))
-    return surface(fn, 380, 1240, col, close_v=True, tag='flesh', gloss=0.35)
+        k, Q = st['k'], st['Q']; s = noise(np.stack([st['an'] * 16, k * 1.2, 0 * k], -1), 1.0, 4); c = ramp(np.clip(k + 0.05 * s, 0, 1), FLESH) * (1 + 0.10 * s + 0.12 * fbm(Q, 1.1, 3, 9))[..., None]; c = mix(c, '#cf701c', 0.38 * st['pore']); c = mix(c, '#fbdc92', clamp(1.3 * st['fib'])); c = mix(c, '#dfd793', 0.75 * np.exp(-(Q[..., 1] / (0.20 + 0.10 * smooth(-6.0, -4.9, Q[..., 0]))) ** 2) * (Q[..., 0] < 0)); return mix(c, mix(mix('#e2731f', '#f0a23c', clamp(0.35 + 1.3 * fbm(Q * (2.2, 0.8, 1), 1.2, 3, 21))), '#f9d27c', clamp(1.1 * st['web'])), smooth(0.99, 1.05, k))
+    return surface(fn, 360, 1200, col, close_v=True, tag='flesh', gloss=WET)
 
 
 # x, y, z, turn, half length, half width, half thickness; the last column marks the two that the knife passes through
@@ -68,7 +69,7 @@ ARILS = [(-3.10, 1.38, -0.12, 126, 1.42, 0.94, 0.74, 0), (-1.72, 1.80, -0.34, 10
 
 
 def aril_color(P, seed):
-    n = fbm(P + seed, 0.9, 4); c = mix('#a80e19', '#d0261a', clamp(0.38 + 1.3 * n)); c = mix(c, '#7c0c1a', 0.50 * smooth(0.05, 0.5, fbm(P + seed, 0.7, 3, 7))); return mix(c, '#ea6a3a', 0.28 * smooth(0.25, 0.6, fbm(P * (1, 2.4, 1) + seed, 1.8, 3, 3)))
+    n = fbm(P + seed, 0.9, 4); c = mix('#a50d13', '#cf2512', clamp(0.36 + 1.3 * n)); c = mix(c, '#7c0a14', 0.50 * smooth(0.05, 0.5, fbm(P + seed, 0.7, 3, 7))); return mix(c, '#ea6428', 0.30 * smooth(0.25, 0.6, fbm(P * (1, 2.4, 1) + seed, 1.8, 3, 3)))
 
 
 def aril(i, x, y, z, turn, a, b, c, *_):
@@ -80,21 +81,18 @@ def aril(i, x, y, z, turn, a, b, c, *_):
 def cut_aril(i, x, y, z, turn, a, b, *_):
     """An aril and its seed sliced by the knife: red flesh, a dark woody coat, a pale kernel in two halves."""
     def fn(U, V):
-        t = V * TAU; S = np.stack([np.cos(t), np.sin(t), 0 * t + 5 * i], -1); r = (np.abs(np.cos(t) / a) ** 2.3 + np.abs(np.sin(t) / b) ** 2.3) ** (-1 / 2.3) * (1 + 0.10 * noise(S, 1.1, 4)) * U; u, v = r * np.cos(t), r * np.sin(t); w = v - 0.05 * np.sin(2.1 * u + i); p = np.arctan2(w / 0.34, u / 0.98); wob = 1 + 0.045 * np.cos(5 * p + i) + 0.030 * np.cos(9 * p + 2.1 * i); k = (np.abs(u / 0.98) ** 2.3 + np.abs(w / 0.36) ** 2.3) ** (1 / 2.3) / wob; e = (np.abs(u / 0.85) ** 2.2 + np.abs(w / 0.225) ** 2.2) ** (1 / 2.2) / wob; fn.k, fn.e, fn.w, fn.u = k, e, w, u; q = np.stack([u, v, 0 * u + i], -1)
+        t = V * TAU; S = np.stack([np.cos(t), np.sin(t), 0 * t + 5 * i], -1); r = (np.abs(np.cos(t) / a) ** 2.3 + np.abs(np.sin(t) / b) ** 2.3) ** (-1 / 2.3) * (1 + 0.10 * noise(S, 1.1, 4)) * U; u, v = r * np.cos(t), r * np.sin(t); w = v - 0.05 * np.sin(2.1 * u + i); p = np.arctan2(w / 0.34, u / 0.98); wob = 1 + 0.045 * np.cos(5 * p + i) + 0.030 * np.cos(9 * p + 2.1 * i); k = (np.abs(u / 0.98) ** 2.3 + np.abs(w / 0.36) ** 2.3) ** (1 / 2.3) / wob; e = (np.abs(u / 0.83) ** 2.2 + np.abs(w / 0.205) ** 2.2) ** (1 / 2.2) / wob; fn.k, fn.e, fn.w, fn.u = k, e, w, u; q = np.stack([u, v, 0 * u + i], -1)
         h = 0.10 + 0.05 * fbm(q, 1.2, 3) - 0.62 * smooth(0.84, 1.0, U) ** 1.5 + 0.05 * smooth(1.04, 0.98, k) - 0.05 * smooth(1.05, 0.97, e) - 0.025 * np.exp(-(w / 0.022) ** 2) * (e < 0.85); T = math.radians(turn); return x + u * math.cos(T) - v * math.sin(T), y + u * math.sin(T) + v * math.cos(T), z + h
     def col(U, V, P):
-        k, e = fn.k, fn.e; m = mix('#cf2a1c', '#a81420', clamp(0.42 + 1.3 * fbm(P + i, 1.5, 3))); m = mix(m, '#f0713e', 0.45 * smooth(1.35, 1.03, k)); m = mix(m, '#8a0f1a', 0.7 * smooth(0.84, 0.97, U)); coat = mix('#50301f', '#7d5033', clamp(0.45 + 1.4 * fbm(P, 3.5, 2, 4))); ker = mix('#f2ecc9', '#d5d8a0', clamp(0.75 * np.exp(-(fn.w / 0.03) ** 2) + 0.8 * smooth(0.80, 1.0, e) + 0.25 * fbm(P, 2, 2)))
+        k, e = fn.k, fn.e; m = mix('#cf2a16', '#a81018', clamp(0.42 + 1.3 * fbm(P + i, 1.5, 3))); m = mix(m, '#f0713e', 0.45 * smooth(1.35, 1.03, k)); m = mix(m, '#8a0f1a', 0.7 * smooth(0.84, 0.97, U)); coat = mix('#3d200f', '#64371a', clamp(0.45 + 1.4 * fbm(P, 3.5, 2, 4))); ker = mix('#f2ecc9', '#d5d8a0', clamp(0.75 * np.exp(-(fn.w / 0.03) ** 2) + 0.8 * smooth(0.80, 1.0, e) + 0.25 * fbm(P, 2, 2)))
         return np.where((e < 1.0)[..., None], ker, np.where((k < 1.0)[..., None], coat, m))
-    return surface(fn, 190, 340, col, close_v=True, tag=f'aril{i}', gloss=0.45)
+    return surface(fn, 190, 340, col, close_v=True, tag=f'aril{i}', gloss=0.06)
 
 
-def strands():
-    """Stringy pulp: a loose cord along the middle and threads that tie each aril to the wall."""
-    rng = np.random.default_rng(8); fib = lambda U, V, P: mix(mix('#ee9a34', '#f8cd6c', clamp(0.5 + 1.2 * noise(np.stack([U * 5, V * 9, 0 * U], -1), 1.0, 3))), '#d8622a', 0.35 * smooth(0.1, 0.5, fbm(P, 1.3, 2, 6)))
-    out = [tube([(-3.5, 0.10, -0.42), (-2.2, -0.12, -0.22), (-0.8, 0.10, -0.26), (0.7, -0.05, -0.20), (2.2, 0.12, -0.28), (3.5, -0.08, -0.46)], lambda t: 0.20 + 0.07 * np.sin(t * 21) + 0.05 * np.sin(t * 47 + 1), 260, 26, fib, 'cord', gloss=0.5)]
-    for j, (x0, x1, sg) in enumerate([(-2.52, -2.42, 1), (-0.98, -0.90, 1), (0.72, 0.66, 1), (2.42, 2.28, 1), (-2.28, -2.20, -1), (-0.62, -0.58, -1), (1.02, 0.98, -1), (2.72, 2.60, -1)]):
-        w = CAVY * math.sqrt(max(0, 1 - (x0 / CAVX) ** 2)); out.append(tube([(x0, sg * (w + 0.12), -0.02), (x0 + 0.06, sg * w * 0.80, 0.02), (x1 + 0.10 * rng.normal(), sg * w * 0.45, -0.02 + 0.08 * rng.random()), (x1, sg * 0.12, -0.12)], lambda t, j=j: 0.075 - 0.030 * np.sin(t * math.pi) + 0.014 * np.sin(t * 23 + j), 110, 12, fib, f'strand{j}', gloss=0.5))
-    return out
+def cord():
+    """The loose stringy tissue along the middle, to which the seeds are attached."""
+    fib = lambda U, V, P: mix(mix('#ec9430', '#fad27a', clamp(0.5 + 1.3 * noise(np.stack([U * 4, V * 10, 0 * U], -1), 1.0, 3))), '#d8622a', 0.35 * smooth(0.1, 0.5, fbm(P, 1.3, 2, 6)))
+    return [tube([(-3.7, 0.12, -0.62), (-2.2, -0.12, -0.36), (-0.8, 0.12, -0.38), (0.7, -0.08, -0.34), (2.2, 0.14, -0.40), (3.7, -0.10, -0.64)], lambda t: 0.27 + 0.07 * np.sin(t * 21) + 0.05 * np.sin(t * 47 + 1), 260, 40, fib, 'cord', gloss=0.4)]
 
 
 def glint(m, amount=0.85, at=0.982, seed=0):
@@ -105,17 +103,17 @@ def glint(m, amount=0.85, at=0.982, seed=0):
 # ---------------------------------------------------------------- loose aril and seed
 
 
-TEETH = np.random.default_rng(5)
-TEETH = (np.arange(11) * TAU / 11 + TEETH.uniform(-0.13, 0.13, 11), TEETH.uniform(0.55, 1.15, 11), TEETH.uniform(0.13, 0.20, 11))
+RIM = [(0, 1.55), (9, 1.45), (19, 1.24), (29, 1.35), (41, 1.31), (51, 1.17), (61, 1.25), (72, 1.17), (79, 1.05), (90, 1.12), (103, 1.02), (117, 1.17), (131, 1.10), (142, 1.27), (152, 1.19), (164, 1.29), (172, 1.40), (181, 1.47), (190, 1.31), (199, 1.17), (213, 1.31), (227, 1.14), (240, 1.20), (252, 1.04), (264, 1.12), (278, 1.02), (291, 1.15), (304, 1.12), (316, 1.29), (329, 1.22), (340, 1.36), (347, 1.29), (354, 1.47)]
 
 
 def notched_seed(tag='seed'):
-    """Flat woody seed with an uneven, bluntly toothed rim and a sculptured face: the 'wooden turtle' of Chinese pharmacy."""
+    """Flat woody seed, a little head and tail and an uneven, bluntly toothed rim: the 'wooden turtle' of Chinese pharmacy. 2.8 x 2 cm."""
+    ang, rad = np.array(RIM).T; rim = PchipInterpolator(np.concatenate([ang - 360, ang, ang + 360]), 0.92 * np.tile(rad, 3)); smooth_rim = PchipInterpolator([-60, 0, 60, 120, 180, 240, 300, 360, 420], 0.92 * np.array([1.19, 1.44, 1.19, 1.14, 1.38, 1.16, 1.13, 1.44, 1.19]))
     def fn(U, V):
-        a = V * TAU; top = np.where(U < 0.5, 1.0, -1.0); q = clamp(1 - np.abs(2 * U - 1), 0, 1); tooth = sum(h * np.exp(-(((a - a0 + math.pi) % TAU - math.pi) / w) ** 2) for a0, h, w in zip(*TEETH)); R = 0.88 + 0.135 * tooth * smooth(0.2, 1.0, q) - 0.09 * np.exp(-((a - math.pi) / 0.55) ** 2); x, y = 1.40 * R * q * np.cos(a), 1.12 * R * q * np.sin(a); P = np.stack([x, y, 0 * x], -1); f, g, _ = worley(P, 1.35, 9); net = smooth(0.0, 0.22, g - f)
-        rib = tooth * smooth(0.42, 0.72, q) * smooth(1.02, 0.86, q); z = 0.31 * np.sqrt(clamp(1 - q ** 2.8)) * (1 - 0.30 * np.exp(-((q - 0.66) / 0.10) ** 2)) + 0.075 * rib + 0.060 * net * smooth(0.64, 0.46, q) + 0.02 * fbm(P, 3.2, 3, 4) * smooth(1.0, 0.8, q); fn.s = clamp(0.12 + 0.62 * net * smooth(0.66, 0.46, q) + 0.75 * rib); return x, y, top * z
-    def col(U, V, P): n = fbm(P, 2.4, 4, 8); c = mix('#48301f', '#8d6846', clamp(fn.s + 0.7 * n)); return mix(c, '#b9966c', 0.45 * smooth(0.75, 1.0, fn.s + 0.3 * n))
-    return surface(fn, 190, 420, col, close_v=True, tag=tag, gloss=0.40)
+        a = V * TAU; top = np.where(U < 0.5, 1.0, -1.0); q = clamp(1 - np.abs(2 * U - 1), 0, 1); d = V * 360; w = smooth(0.35, 0.95, q); R = rim(d) * w + smooth_rim(d) * (1 - w); x, y = R * q * np.cos(a), R * q * np.sin(a); P = np.stack([x, y, 0 * x], -1); warp = P + 0.22 * np.stack([noise(P, 1.6, 3), noise(P, 1.6, 4), 0 * x], -1); f, g, _ = worley(warp, 2.1, 9); net = 1 - (1 - smooth(0.02, 0.24, g - f)) * clamp(0.55 + 1.7 * noise(P, 1.9, 12))
+        tooth = clamp((rim(d) - smooth_rim(d)) * 5 + 0.5) * smooth(0.55, 0.85, q); z = 0.27 * np.sqrt(clamp(1 - q ** 3.2)) * (1 - 0.24 * np.exp(-((q - 0.74) / 0.09) ** 2)) + 0.05 * tooth * smooth(1.0, 0.9, q) + 0.095 * (1 - net) * smooth(0.74, 0.55, q) + 0.030 * fbm(P, 3.0, 3, 4) * smooth(1.0, 0.8, q); fn.s = clamp(0.10 + 0.70 * (1 - net) * smooth(0.74, 0.55, q) + 0.45 * tooth); return x, y, top * z
+    def col(U, V, P): n = fbm(P, 2.4, 4, 8); c = mix('#4a2c19', '#8f6038', clamp(fn.s + 0.8 * n)); return mix(c, '#c79a62', 0.60 * smooth(0.55, 1.0, fn.s + 0.7 * fbm(P, 5.0, 2, 3)))
+    return surface(fn, 190, 480, col, close_v=True, tag=tag, gloss=0.04)
 
 
 def loose_aril(at, turn, size=1.12):
@@ -124,7 +122,7 @@ def loose_aril(at, turn, size=1.12):
     def fn(U, V):
         a = V * TAU; S = np.stack([np.cos(a), np.sin(a), 0 * a + 3], -1); lip = np.radians(112 + 9 * noise(S, 1.4, 2) + 4 * noise(S, 4.5, 3)); inn = smooth(0.87, 0.95, U); th = np.where(U < 0.89, U / 0.89 * lip, lip - (U - 0.89) / 0.11 * 0.42); D = -np.cos(th)[..., None] * A + (np.sin(th) * np.cos(a))[..., None] * B1 + (np.sin(th) * np.sin(a))[..., None] * B2
         w = (1 + 0.15 * noise(D, 1.2, 4) + 0.05 * fbm(D * (1, 2, 2), 2.0, 3, 6) + 0.05 * np.exp(-((U - 0.86) / 0.045) ** 2)) * (1 - 0.17 * inn); fn.inn = inn; return 1.66 * D[..., 0] * w - 0.18, 1.52 * D[..., 1] * w, 0.95 * D[..., 2] * w
-    sac = surface(fn, 230, 260, lambda U, V, P: mix(aril_color(P * 1.2, 5.0), '#ec7f55', 0.75 * fn.inn), close_v=True, tag='sac', gloss=0.55); s = move(notched_seed(), rot(-6, -9, -12), (0.46, 0.0, 0.10)); return [glint(move(sac, rot(0, 0, turn), at, size)), move(s, rot(0, 0, turn), at, size), move(notched_seed('seed2'), rot(0, 0, 128) @ rot(6, 5, 0), (7.10, -8.55, 0.42), 1.06)]
+    sac = surface(fn, 230, 260, lambda U, V, P: mix(aril_color(P * 1.2, 5.0), '#ec7f55', 0.75 * fn.inn), close_v=True, tag='sac', gloss=0.55); s = move(notched_seed(), rot(-6, -9, -12), (0.46, 0.0, 0.10)); return [glint(move(sac, rot(0, 0, turn), at, size)), move(s, rot(0, 0, turn), at, size), move(notched_seed('seed2'), rot(0, 0, 128) @ rot(6, 5, 0), (7.75, -8.35, 0.40), 1.06)]
 
 
 # ---------------------------------------------------------------- vine, tendril, leaf
@@ -132,10 +130,12 @@ def loose_aril(at, turn, size=1.12):
 NODE = np.array([-0.85, 9.35, 0.75])
 
 
-def vine():
+def vine(cut=False):
     rib = lambda c1, c2, k: lambda U, V, P: mix(c1, c2, 0.5 + 0.5 * np.cos(V * TAU * k)) * (1 + 0.14 * fbm(P, 0.8, 3))[..., None]
     top = np.array(C) + RF @ np.array([-A + 0.40, 0, 0]); out = [tube([(8.9, 10.75, 0.35), (5.4, 10.35, 0.45), (2.2, 10.05, 0.6), tuple(NODE), (-2.35, 9.35, 0.7), (-3.15, 9.9, 0.62)], lambda t: 0.27 + 0.10 * np.exp(-((t - 0.80) / 0.02) ** 2) + 0.02 * np.sin(t * 9), 300, 30, rib('#6f9143', '#9bb35e', 5), 'vine', gloss=0.3)]
-    out.append(tube([NODE + (0.0, -0.05, 0.1), NODE + (-0.35, -1.2, 0.9), top + (0.10, 1.5, 0.15), top + (0.02, 0.45, 0.0), top + (0, -0.15, 0)], lambda t: 0.20 + 0.05 * t + 0.10 * smooth(0.90, 1.0, t), 180, 26, rib('#7d9a49', '#a9b765', 5), 'peduncle', gloss=0.3))
+    out.append(tube([NODE + (0.0, -0.05, 0.1), NODE + (-0.35, -1.2, 0.9), top + (0.10, 1.5, 0.15), top + (0.02, 0.45, 0.0), top + (0, -0.15, 0)], lambda t: 0.20 + 0.05 * t + 0.10 * smooth(0.90, 1.0, t), 260, 40, rib('#7d9a49', '#a9b765', 5), 'peduncle', gloss=0.3))
+    if cut:                                       # the knife takes the end of the stalk with it
+        m = out[-1]; v = m['v'].copy(); lim = C[2] + 0.02 + 1.2 * smooth(0.35, 1.15, v[:, 1] - top[1]) ** 1.5; f = smooth(0.0, 0.03, v[:, 2] - lim); v[:, 2] = np.minimum(v[:, 2], lim); out[-1] = {**m, 'v': v, 'c': mix(m['c'], '#dfe0a4', f)}
     t = np.linspace(0, 1, 64); an = math.radians(78) + t ** 0.92 * 3.35 * TAU; rr = 1.06 * (1 - t) ** 0.72 + 0.20 + 0.05 * np.sin(t * 17); cx, cy = -5.75 - 2.35 * t + 0.25 * np.sin(t * 5), 8.95 - 1.75 * t; sp = np.stack([cx + rr * np.cos(an), cy + 0.86 * rr * np.sin(an), 0.42 + 0.20 * np.sin(an + 0.9) - 0.12 * t], 1)
     lead = [tuple(NODE + (-0.05, 0.05, 0.05)), (-1.9, 10.55, 0.80), (-3.3, 10.72, 0.74), (-4.6, 10.25, 0.66)]; out.append(tube(lead + [tuple(q) for q in sp], lambda t: 0.115 - 0.060 * t, 760, 16, lambda U, V, P: mix('#8ba552', '#c0b765', U), 'tendril', gloss=0.3)); return out
 
@@ -161,14 +161,14 @@ def leaf(at, turn, size=0.88):
     def col(U, V, P):
         n = fbm(P, 0.45, 4, 6); c = mix('#47803a', '#71a04c', clamp(0.40 + 1.2 * n)); c = mix(c, '#a5b054', 0.35 * smooth(0.90, 1.0, fn.u) + 0.25 * smooth(0.25, 0.6, fbm(P, 0.35, 3, 13))); c = mix(c, '#9dbd6c', clamp(0.75 * fn.s)); return mix(c, '#cbd68f', clamp(0.95 * fn.m))
     m = move(surface(fn, 300, 760, col, tag='leaf', gloss=0.4), rot(0, 0, turn), at, size); a = np.array(at) + (0, 0, 0.95 * size)
-    return [m, tube([NODE + (0.05, -0.05, 0.05), NODE + (1.5, -0.35, 0.55), a + (-1.5, 0.75, 0.25), a + (-0.02, 0.10, 0.03), a + rot(0, 0, turn) @ np.array([0.35, 0, 0.0])], lambda t: 0.155 - 0.05 * t, 160, 20, '#93ab5a', 'petiole', gloss=0.3)]
+    return [m, tube([NODE + (0.05, -0.05, 0.05), NODE + (1.5, -0.42, -0.05), a + (-1.6, 0.72, -0.40), a + (-0.50, 0.24, -0.34), a + (-0.03, 0.05, -0.16), a + rot(0, 0, turn) @ np.array([0.14, 0, -0.20])], lambda t: 0.155 - 0.05 * t, 200, 20, '#93ab5a', 'petiole', gloss=0.3)]
 
 
-def fixed(): return vine() + leaf((4.35, 7.55, 0.0), -71, 0.78) + loose_aril((5.75, -5.55, 1.05), -24)
+def fixed(cut=False): return vine(cut) + leaf((4.35, 7.55, 0.0), -71, 0.78) + loose_aril((7.35, -4.35, 1.05), -24)
 def place(ms): return [move(m, RF, C) for m in ms]
 def whole(): return fixed() + place([fruit()]), FRAME
 
 
 def section():
     whole_ones, cut_ones = [aril(i, *a) for i, a in enumerate(ARILS) if not a[7]], [cut_aril(i, *a) for i, a in enumerate(ARILS) if a[7]]
-    return fixed() + place([fruit(True), cut_face()] + strands() + cut_ones) + [glint(m, seed=3 * i) for i, m in enumerate(place(whole_ones))], FRAME
+    return fixed(True) + place([fruit(True), cut_face()] + cord() + cut_ones) + [glint(m, seed=3 * i) for i, m in enumerate(place(whole_ones))], FRAME

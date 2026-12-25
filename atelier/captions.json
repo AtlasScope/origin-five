@@ -302,37 +302,37 @@
   "whole": "A ripe gac on the vine, with a leaf, a tendril, one torn aril and a bare seed",
   "section": "Thick spongy flesh around oily red arils, two of them sliced to show the seed",
   "width": 21.4,
-  "note": "One scale throughout; the fruit is 14 cm long with its spines, which are spaced a little wider than life.",
+  "note": "One scale throughout; the fruit is 14 cm long with its spines, which are fewer and wider apart than in life. The leaf is a small one, about 9 cm across.",
   "parts": [
    {
-    "text": "Soft spines",
-    "x": 0.117,
+    "text": "Sliced seed",
+    "x": 0.29,
+    "y": 0.508
+   },
+   {
+    "text": "Oily red aril",
+    "x": 0.468,
+    "y": 0.517
+   },
+   {
+    "text": "Short spines",
+    "x": 0.115,
     "y": 0.56
    },
    {
     "text": "Spongy flesh",
-    "x": 0.56,
-    "y": 0.6
-   },
-   {
-    "text": "Oily red aril",
-    "x": 0.447,
-    "y": 0.52
-   },
-   {
-    "text": "Sliced seed",
-    "x": 0.276,
-    "y": 0.611
+    "x": 0.563,
+    "y": 0.605
    },
    {
     "text": "Torn aril",
-    "x": 0.727,
-    "y": 0.735
+    "x": 0.775,
+    "y": 0.665
    },
    {
     "text": "Bare seed",
-    "x": 0.852,
-    "y": 0.905
+    "x": 0.861,
+    "y": 0.862
    }
   ]
  },
@@ -485,34 +485,34 @@
   "note": "One scale throughout; the fruits are 3.9 and 3.5 cm wide.",
   "parts": [
    {
-    "text": "Crimson rind",
-    "x": 0.14,
-    "y": 0.535
-   },
-   {
-    "text": "White pulp",
-    "x": 0.412,
-    "y": 0.48
+    "text": "Sepal",
+    "x": 0.291,
+    "y": 0.343
    },
    {
     "text": "Whole seed",
-    "x": 0.219,
-    "y": 0.52
+    "x": 0.221,
+    "y": 0.512
    },
    {
     "text": "Seed kernel",
-    "x": 0.362,
-    "y": 0.489
+    "x": 0.361,
+    "y": 0.49
    },
    {
-    "text": "Sepal",
-    "x": 0.297,
-    "y": 0.345
+    "text": "Crimson rind",
+    "x": 0.791,
+    "y": 0.536
+   },
+   {
+    "text": "White pulp",
+    "x": 0.682,
+    "y": 0.622
    },
    {
     "text": "Dried rind",
-    "x": 0.315,
-    "y": 0.79
+    "x": 0.28,
+    "y": 0.83
    }
   ]
  },
@@ -634,37 +634,37 @@
   "whole": "A ripe Roxburgh rose hip with upright sepals, a compound leaf and a five-petaled flower",
   "section": "Firm yellow flesh around a hollow, where pale hairy seeds sit on a raised base",
   "width": 12.2,
-  "note": "One scale throughout; the hip is 3.8 cm wide, a cultivated size. Flower and ripe hip share a twig here, but they come in different seasons.",
+  "note": "One scale throughout; the hip is 3.8 cm wide, a cultivated size, and its prickles are drawn slightly thick. Flower and ripe hip share a twig here, but they come in different seasons.",
   "parts": [
    {
     "text": "Upright sepal",
-    "x": 0.63,
-    "y": 0.5
+    "x": 0.626,
+    "y": 0.518
    },
    {
     "text": "Withered styles",
-    "x": 0.62,
-    "y": 0.582
-   },
-   {
-    "text": "Firm yellow flesh",
-    "x": 0.727,
-    "y": 0.69
+    "x": 0.618,
+    "y": 0.588
    },
    {
     "text": "Hollow center",
-    "x": 0.625,
-    "y": 0.632
+    "x": 0.585,
+    "y": 0.63
+   },
+   {
+    "text": "Prickle",
+    "x": 0.775,
+    "y": 0.645
    },
    {
     "text": "Hairy seeds",
-    "x": 0.602,
-    "y": 0.692
+    "x": 0.592,
+    "y": 0.688
    },
    {
-    "text": "Soft prickle",
-    "x": 0.768,
-    "y": 0.715
+    "text": "Firm yellow flesh",
+    "x": 0.715,
+    "y": 0.735
    }
   ]
  },
