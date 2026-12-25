@@ -11,7 +11,8 @@
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "node --experimental-strip-types --test tests/*.test.mjs",
-    "check": "npm test && npm run build"
+    "check": "npm test && npm run build",
+    "e2e": "playwright test --trace off"
   },
   "dependencies": {
     "@fontsource-variable/archivo": "5.3.1",

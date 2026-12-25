@@ -32,7 +32,7 @@ export function Globe({ pins, focus, onFocus, onOpen, frame, start, tilt = 0.72,
     for (const p of latest.current.pins) {
       const el = marks.current.get(p.id); if (!el) continue
       const q = project(p.home[0], p.home[1], view), on = q.z > 0.04
-      el.style.transform = `translate3d(${q.x.toFixed(1)}px,${q.y.toFixed(1)}px,0)`; el.style.opacity = on ? String(Math.min(1, (q.z - 0.04) * 6)) : '0'; el.style.visibility = on ? 'visible' : 'hidden'
+      el.style.transform = `translate3d(${q.x.toFixed(1)}px,${q.y.toFixed(1)}px,0)`; el.style.opacity = on ? String(Math.min(1, (q.z - 0.04) * 6)) : '0'; el.style.visibility = on || el === document.activeElement ? 'visible' : 'hidden'
     }
   }
   const nearest = (x: number, y: number, within: number, squash = 0.75) => {
@@ -107,7 +107,9 @@ export function Globe({ pins, focus, onFocus, onOpen, frame, start, tilt = 0.72,
   const key = (e: KeyboardEvent) => {
     const i = pins.findIndex((p) => p.id === focus), step = e.key === 'ArrowRight' || e.key === 'ArrowDown' ? 1 : e.key === 'ArrowLeft' || e.key === 'ArrowUp' ? -1 : 0
     if (!step) return
-    e.preventDefault(); const next = pins[(i + step + pins.length) % pins.length]; onFocus?.(next.id, 'key'); requestAnimationFrame(() => marks.current.get(next.id)?.focus({ preventScroll: true }))
+    e.preventDefault(); const next = pins[(i + step + pins.length) % pins.length], el = marks.current.get(next.id); onFocus?.(next.id, 'key')
+    // The next pin may still be on the far side. A hidden button cannot take focus, so show it first and let the globe turn to it.
+    if (el) { el.style.visibility = 'visible'; el.focus({ preventScroll: true }) }
   }
   return (
     <div ref={box} className={`globe${still ? ' still' : ''}`} role="group" aria-label={label} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onKeyDown={key}>

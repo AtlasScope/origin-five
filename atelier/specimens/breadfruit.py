@@ -67,15 +67,40 @@ def rind_color(P):
     c = mix(c, dye('#7c8636'), 0.62 * np.exp(-(b / 0.085) ** 2)); return mix(c, dye('#5f4526'), 0.9 * np.exp(-(d / 0.085) ** 4))
 
 
+LIGHT = R0.T @ (np.array([-0.9, 0.95, 1.25]) / 1.811)  # the key light, in the axes of the fruit
+
+
+def calm(N):
+    """Less relief where the rind turns from the light, so the strokes there follow the round form. The outline keeps its bumps."""
+    return lerp(1, 0.42, smooth(0.42, 0.02, N @ LIGHT) * smooth(0.12, 0.40, N[..., 2]))
+
+
+def outlined(m, P, N):
+    """Faces in the shade as separate pieces in alternating tags, so their borders print as drawn lines. Lit faces stay open."""
+    i = face_field(P)[2].reshape(-1); n = len(C0); s = np.bincount(i, (N @ LIGHT).reshape(-1), n) / np.maximum(np.bincount(i, minlength=n), 1); a, b = i[m['f'][:, 0]], i[m['f'][:, 2]]; near = [set() for _ in range(n)]
+    for x, y in np.unique(np.stack([a, b], -1)[a != b], axis=0): near[x].add(y); near[y].add(x)
+    c = np.zeros(n, int)
+    for k in np.nonzero(s < 0.36 + 0.10 * ((np.arange(n) * 0.618) % 1 - 0.5))[0]: c[k] = min(set(range(1, 12)) - {c[j] for j in near[k]})
+    out = []
+    for t in np.unique(c): f = m['f'][c[a] == t]; used, inv = np.unique(f, return_inverse=True); out.append(dict(m, v=m['v'][used], f=inv.reshape(f.shape), c=m['c'][used], tag=f'fruit {t}' if t else 'fruit'))
+    return out
+
+
+def surface_shell():
+    """Far side of the fruit. It is never seen, it only casts the shadow."""
+    def fn(U, V): P, N = base(U, math.pi + V * math.pi); Q = P + N * (relief(P) * smooth(0, 0.01, U))[..., None]; fn.P = P; return Q[..., 0], Q[..., 1], Q[..., 2]
+    return surface(fn, 420, 420, lambda U, V, P: rind_color(fn.P), tag='fruit', gloss=0.30)
+
+
 def rind(half=False):
     """Fine mesh where the light falls, a coarse shell underneath to cast the shadow."""
     def patch(nu, nv, a0, a1):
         def fn(U, V):
-            a = a0 + V * (a1 - a0); P, N = base(U, a); fn.P = P; h = relief(P)
+            a = a0 + V * (a1 - a0); P, N = base(U, a); fn.P, fn.N = P, N; h = relief(P) * (1 if half else calm(N))
             if half: e = np.where(V < 0.5, a0, a1); h = lerp(relief(base(U, e)[0]), h, smooth(0.02, 0.3, np.minimum(a - a0, a1 - a)))  # nothing juts past the knife edge
             Q = P + N * (h * smooth(0, 0.01, U))[..., None]; return Q[..., 0], Q[..., 1], Q[..., 2]
-        return surface(fn, nu, nv, lambda U, V, P: rind_color(fn.P), tag='fruit', gloss=0.30)
-    return [patch(420, 420, math.pi, TAU)] + ([] if half else [patch(800, 820, -0.12, math.pi + 0.12)])
+        m = surface(fn, nu, nv, lambda U, V, P: rind_color(fn.P), tag='fruit', gloss=0.30); return [m] if half else outlined(m, fn.P, fn.N)
+    return patch(420, 420, math.pi, TAU) if half else [surface_shell()] + patch(800, 820, -0.12, math.pi + 0.12)
 
 
 def stalk(half=False):

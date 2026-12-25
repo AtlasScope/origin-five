@@ -1,0 +1,134 @@
+import { expect, test, type Page } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+import { ROSTER } from '../src/data/roster.ts'
+
+const index = JSON.parse(readFileSync(new URL('../src/data/index.json', import.meta.url), 'utf8')) as { plants: { id: string; cells: Record<string, object | null>; gate: Record<string, { state: string }> }[]; five: { id: string; brief: string }[] }
+const IDS = index.plants.map((p) => p.id)
+
+/** Fail on any page error or console error, whichever test it happens in. */
+test.beforeEach(async ({ page }) => {
+  page.on('pageerror', (e) => { throw e })
+  page.on('console', (m) => { if (m.type() === 'error') throw new Error(`console: ${m.text()}`) })
+})
+const open = async (page: Page, hash: string) => { await page.goto(`/#/${hash}`); await expect(page.locator('main h1').first()).toBeVisible() }
+const isTouch = (page: Page) => (page.viewportSize()?.width ?? 0) < 1000
+const isDesktop = (page: Page) => (page.viewportSize()?.width ?? 0) >= 1000
+
+test('atlas: the product switch reorders the shelf at once', async ({ page }) => {
+  await open(page, '')
+  await expect(page.locator('canvas').first()).toBeVisible()
+  const first = () => page.locator('.cabinet li').first().innerText(), one = await first()
+  // The new order is in the page by the time the tap handler returns. The globe turns afterwards.
+  const ms = await page.evaluate(() => {
+    const top = () => document.querySelector('.cabinet li')!.textContent, times = [2, 0, 1, 2, 0].map((i) => { const was = top(), t = performance.now(); document.querySelectorAll<HTMLInputElement>('.switch input')[i].click(); return top() === was ? Infinity : performance.now() - t })
+    return times.sort((x, y) => x - y)[2]
+  })
+  test.info().annotations.push({ type: 'product switch', description: `${ms.toFixed(0)} ms, median of five` })
+  expect(ms).toBeLessThan(150)
+  await page.locator('.switch label').nth(1).click(); await expect.poll(first).not.toBe(one)
+})
+
+test('atlas: pins work from the keyboard and open an exhibit', async ({ page }) => {
+  await open(page, '')
+  const pin = page.locator('.globe .pin[tabindex="0"]'); await pin.focus(); const from = await pin.getAttribute('aria-label')
+  await page.keyboard.press('ArrowRight')
+  await expect(page.locator('.globe .pin:focus')).not.toHaveAttribute('aria-label', from!)
+  await page.keyboard.press('Enter')
+  await expect(page).toHaveURL(/#\/plant\//)
+  await expect(page.locator('main h1')).toBeVisible()
+})
+
+for (const id of IDS) test(`exhibit ${id}: opens, cuts, cites`, async ({ page }) => {
+  await open(page, `plant/${id}`)
+  await expect(page.locator('main h1')).toHaveText(ROSTER.find((p) => p.id === id)!.name)
+  const knife = page.getByRole('slider').first(); await knife.focus(); await page.keyboard.press('End'); await expect(knife).toHaveValue('100')
+  const cite = page.locator('button.cite').first(); await cite.click()
+  const sheet = page.locator('dialog.sheet[open]'); await expect(sheet.locator('blockquote').first()).not.toBeEmpty()
+  await expect(sheet.locator('a').first()).toHaveAttribute('href', /^https:\/\//)
+  await page.keyboard.press('Escape'); await expect(sheet).toHaveCount(0); await expect(cite).toBeFocused()
+  expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
+})
+
+test('bench: the dose moves by keyboard and the numbers follow', async ({ page }) => {
+  await open(page, 'plant/baobab')
+  const bench = page.locator('.bench'); await bench.scrollIntoViewIfNeeded()
+  const dose = bench.getByRole('slider'), before = await bench.innerText(); await dose.focus()
+  for (let i = 0; i < 6; i++) await page.keyboard.press('ArrowRight')
+  await expect.poll(async () => bench.innerText()).not.toBe(before)
+})
+
+test('acidity: the slider separates measured colors from drawn ones', async ({ page }) => {
+  await open(page, 'plant/butterfly-pea')
+  const acid = page.locator('.acid'); await acid.scrollIntoViewIfNeeded(); const s = acid.getByRole('slider').first(); await s.focus(); await page.keyboard.press('Home')
+  const low = await acid.innerText(); await page.keyboard.press('End'); await expect.poll(() => acid.innerText()).not.toBe(low)
+  await expect(acid).toContainText(/Measured, \d+ readings/); await expect(acid).toContainText('Drawn by us'); await expect(acid).toContainText('Nothing here predicts how long')
+})
+
+test('ranking: priorities change by keyboard, reach zero, and survive a shared link', async ({ page, context }) => {
+  await open(page, 'ranking')
+  if (!isDesktop(page)) await page.getByRole('button', { name: 'Change priorities' }).click()
+  const all = page.locator('.priorities input[type=range]'); await expect(all).toHaveCount(7)
+  await all.nth(0).focus(); await page.keyboard.press('Home'); await expect(all.nth(0)).toHaveValue('0')
+  await all.nth(4).focus(); await page.keyboard.press('End'); await expect(all.nth(4)).toHaveValue('10')
+  const order = await page.locator('.rows ol .row-name').allInnerTexts(), link = page.url(); expect(link).toMatch(/w=/)
+  const other = await (await context.browser()!.newContext({ viewport: page.viewportSize()! })).newPage(); await other.goto(link)
+  await expect(other.locator('.rows ol .row-name').first()).toBeVisible(); await expect.poll(async () => (await other.locator('.rows ol .row-name').allInnerTexts()).map((t) => t.split('\n')[0])).toEqual(order.map((t) => t.split('\n')[0]))
+  for (let i = 0; i < 7; i++) { await all.nth(i).focus(); await page.keyboard.press('Home') }
+  await expect(page.locator('main h1')).toBeVisible(); expect(await page.locator('main').innerText()).not.toMatch(/NaN|Infinity|undefined/)
+})
+
+test('ranking: held plants are listed apart and never numbered', async ({ page }) => {
+  await open(page, 'ranking'); const held = index.plants.filter((p) => p.cells.sparkling && p.gate.sparkling.state !== 'open').length
+  await expect(page.locator('.held li')).toHaveCount(held)
+  await expect(page.locator('.rows ol > li')).toHaveCount(index.plants.filter((p) => p.cells.sparkling && p.gate.sparkling.state === 'open').length)
+})
+
+test('blind draft: names stay hidden until the pick, then a friend can take the same challenge', async ({ page, context }) => {
+  await open(page, 'draft')
+  const names = ROSTER.flatMap((p) => [p.name, p.latin.split(' ').slice(0, 2).join(' ')]), html = await page.locator('main').innerHTML()
+  for (const n of names) expect(html.toLowerCase(), `${n} leaked`).not.toContain(n.toLowerCase())
+  await expect(page.locator('.board input[type=radio]')).toHaveCount(5)
+  await page.locator('.board label').nth(1).click(); await page.getByRole('button', { name: /^Back plant B/ }).click()
+  await expect(page.locator('main h1')).toContainText('Now make it'); await page.locator('.board label').nth(3).click(); await page.getByRole('button', { name: /Switch to D/ }).click()
+  await expect(page.locator('main h1')).toContainText('You backed'); await expect(page.locator('.shift')).toContainText('What moved')
+  const link = page.url(); expect(link).toMatch(/c=/)
+  const friend = await (await context.browser()!.newContext({ viewport: page.viewportSize()! })).newPage(); await friend.goto(link)
+  await expect(friend.locator('header p').first()).toContainText('A friend dealt you these five')
+  const mine = await page.locator('.shown b').allInnerTexts(); await friend.locator('.board label').nth(0).click(); await friend.getByRole('button', { name: /^Back plant A/ }).click(); await friend.locator('.board label').nth(0).click(); await friend.getByRole('button', { name: /Stay with A/ }).click()
+  expect(await friend.locator('.shown b').allInnerTexts()).toEqual(mine); await expect(friend.locator('.friend')).toContainText('Your friend backed')
+})
+
+test('pilot briefs: each of the five prints on one page, saves a sheet and shares its priorities', async ({ page }) => {
+  for (const f of index.five) {
+    await open(page, `pilot/${f.brief}/${f.id}`); await expect(page.locator('.pi-ask p')).not.toBeEmpty(); await expect(page.locator('.pi-src li').first()).toBeAttached()
+    const pdf = (await page.pdf({ format: 'Letter' })).toString('latin1'); expect((pdf.match(/\/Type\s*\/Page[^s]/g) ?? []).length, `${f.id} pages`).toBe(1)
+  }
+  const [file] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /CSV|spreadsheet/i }).click()])
+  const csv = readFileSync(await file.path(), 'utf8'); expect(csv).toContain('Pilot question'); expect(csv).toContain('https://'); expect(csv.split('\n').length).toBeGreaterThan(18)
+})
+
+test('sharing hands over a link with the product and the priorities in it', async ({ page, context }) => {
+  // Phones get the share sheet. Everything else gets the link on the clipboard.
+  await page.addInitScript(() => { Object.assign(navigator, { share: (d: { url: string }) => { (window as unknown as { sent: string }).sent = d.url; return Promise.resolve() } }) })
+  if (!isTouch(page)) await context.grantPermissions(['clipboard-read', 'clipboard-write'])
+  await open(page, 'ranking?b=smoothie&u=aside'); await expect(page).toHaveURL(/b=smoothie/)
+  await page.getByRole('button', { name: 'Share this ranking' }).click()
+  const url = isTouch(page) ? await page.evaluate(() => (window as unknown as { sent: string }).sent) : (await expect(page.getByRole('status')).toHaveText('Link copied'), await page.evaluate(() => navigator.clipboard.readText()))
+  expect(url).toContain('b=smoothie'); expect(url).toContain('u=aside')
+})
+
+for (const w of [320, 360, 430, 768, 1024]) test(`no page scrolls sideways at ${w} pixels`, async ({ page }, info) => {
+  test.skip(info.project.name !== 'phone', 'width is set here, so one project is enough')
+  await page.setViewportSize({ width: w, height: 800 })
+  for (const h of ['', 'plant/butterfly-pea', 'ranking', 'draft', `pilot/${index.five[0].brief}/${index.five[0].id}`, 'method']) { await open(page, h); expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth), h || 'atlas').toBeLessThanOrEqual(0) }
+})
+
+test('without WebGL every plant is still drawn and reachable', async ({ page }) => {
+  await page.addInitScript(() => { for (const C of [HTMLCanvasElement, OffscreenCanvas] as unknown as { prototype: { getContext: (...a: unknown[]) => unknown } }[]) { const g = C.prototype.getContext; C.prototype.getContext = function (t: unknown, ...a: unknown[]) { return /webgl/.test(String(t)) ? null : g.call(this, t, ...a) } } })
+  await open(page, ''); await expect(page.locator('.globe[data-ready] canvas')).toBeVisible()
+  await open(page, 'plant/butterfly-pea'); await expect(page.locator('.flat').first()).toBeAttached()
+})
+
+test('unknown addresses and broken links fail softly', async ({ page }) => {
+  for (const h of ['nowhere', 'plant/unicorn-root', 'pilot/sparkling/unicorn-root', 'draft?c=%%%', 'ranking?w=zzz&e=Q']) { await page.goto(`/#/${h}`); await page.reload(); await expect(page.locator('main h1').first()).toBeVisible() }
+})

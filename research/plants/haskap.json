@@ -70,10 +70,16 @@
    ]
   },
   {
-   "name": "Jagoda kamczacka (Kamchatka berry)",
+   "name": "Jagoda kamczacka",
    "where": "Poland",
    "claims": [
-    "pl-name",
+    "pl-name"
+   ]
+  },
+  {
+   "name": "Kamchatka berry",
+   "where": "English papers from Poland",
+   "claims": [
     "kamchatka"
    ]
   }
@@ -845,12 +851,13 @@
     ]
    },
    {
-    "text": "In fermented goat milk it looks pinkish purple. The red reading rose with the dose, from 2.43 at 1% juice to 10.89 at 6%.",
+    "text": "In fermented goat milk it looks pinkish purple. The red reading rose with the dose, from 2.43 at 1% juice to 10.89 at 6%. The juice had been concentrated to 15 °Brix.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "kefir-pink",
-     "kefir-red0"
+     "kefir-red0",
+     "kefir-recipe"
     ]
    },
    {
@@ -895,10 +902,12 @@
     ]
    },
    {
-    "text": "A sorbet with 45% haskap scored 6.42 of 9 with 117 people. Raspberry, strawberry and blackcurrant scored 7.25 to 7.78. The haskap recipe held 5% sugar and the raspberry one 20%, so it was not an even match.",
+    "text": "A sorbet with 45% haskap scored 6.42 of 9 with 117 people. Raspberry, strawberry and blackcurrant scored 7.25 to 7.78, but had two to four times the sweetener. The authors suspect the acidity, aroma and very dark color of haskap.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
+     "sorbet-sugar3",
+     "sorbet-why",
      "sorbet-hask",
      "sorbet-rasp",
      "sorbet-straw",
@@ -951,21 +960,24 @@
   ],
   "stability": [
    {
-    "text": "After four months at 20 °C in the dark, plain haskap juice kept 64% of its anthocyanins. Apple juice with 30% haskap kept 45%, and with 10% it kept 34%.",
+    "text": "In glass at 20 °C in the dark, plain haskap juice (pH 2.6 to 2.7) kept 64% of its anthocyanins after four months. Apple juice with 30% haskap kept 45%, and with 10% (pH 3.0 to 3.4) it kept 34%.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "mix-kept",
      "mix-heat",
-     "mix-months"
+     "mix-months",
+     "pure-ph",
+     "mix-ph"
     ]
    },
    {
-    "text": "In a light cabinet at 40 °C, the main pigment in thinned juice fell from 727 to 160 mg per 100 g dry in 24 days. With the best additive, 39% of all anthocyanins were left.",
+    "text": "In a light cabinet at 40 °C and pH 3.42, the main pigment in thinned juice fell from 727 to 160 mg per 100 g dry in 24 days. With the best additive, 39% of all anthocyanins were left.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "light-how",
+     "light-weak",
      "light-cut",
      "light-best"
     ]
@@ -975,7 +987,8 @@
     "subject": "extract",
     "level": "process",
     "claims": [
-     "heat-8h"
+     "heat-8h",
+     "heat-ph4"
     ]
    },
    {
@@ -1331,15 +1344,16 @@
     ]
    },
    "stability": {
-    "text": "In apple juice at 20 °C in the dark, 34% of the red pigment was left after four months. The drink stayed red but turned toward orange. Under light at 40 °C, the main pigment in thinned juice fell from 727 to 160 mg per 100 g dry in 24 days. We found no test in a clear soda bottle.",
+    "text": "In apple juice in glass, at pH 3.0 to 3.4 and 20 °C in the dark, 34% of the red pigment was left after four months. The drink turned toward orange. In a light cabinet at pH 3.42 and 40 °C, the main pigment in thinned juice fell by 78% in 24 days. We found no test in a clear soda bottle.",
     "grade": "B",
     "claims": [
      "mix-kept",
      "mix-heat",
      "mix-months",
-     "mix-red",
+     "mix-ph",
      "mix-orange",
      "light-how",
+     "light-weak",
      "light-cut"
     ]
    },
@@ -1381,7 +1395,7 @@
     ]
    },
    "function": {
-    "text": "Nobody has published a taste score for this dose. In a berry smoothie, 0.5% haskap extract cut the final score from 4.19 to 3.17 of 5. The authors point to tartness and bitterness. In fermented goat milk, 4% juice raised liking from 3.93 to 4.60 of 5, and 6% cut it to 3.28.",
+    "text": "We found no taste score for this dose. In a berry smoothie, 0.5% haskap extract cut the final score from 4.19 to 3.17 of 5. The authors point to tartness and bitterness. In fermented goat milk, 4% juice raised liking from 3.93 to 4.60 of 5, and 6% cut it to 3.28.",
     "grade": "C",
     "claims": [
      "smooth-score",
@@ -1393,7 +1407,7 @@
     ]
    },
    "stability": {
-    "text": "In fermented goat milk with haskap juice, the red reading did not move in 21 days at 4 °C. That is one lab, and it read color, not pigment. We found no test of dried powder in a cold fruit drink, and none of high-pressure treatment.",
+    "text": "In fermented goat milk with haskap juice, the red reading did not move in 21 days at 4 °C. That is one lab. It read color, not pigment, and shows the pH only in a chart. We found no test of dried powder in a cold fruit drink, and none of high-pressure treatment.",
     "grade": "C",
     "claims": [
      "kefir-red0",
@@ -1414,7 +1428,7 @@
     ]
    },
    "objection": {
-    "text": "Nobody has scored this dose in a smoothie, and bitterness ran from 3.1 to 7.8 of 9 between varieties. In a test with 117 people, raspberry, strawberry and blackcurrant sorbets all beat haskap.",
+    "text": "We found no taste score for this dose in a smoothie, and bitterness ran from 3.1 to 7.8 of 9 between varieties. With 117 people, haskap sorbet lost to raspberry, strawberry and blackcurrant, though it had less sweetener.",
     "claims": [
      "bit-3",
      "bit-scale",
@@ -1422,10 +1436,13 @@
      "sorbet-hask",
      "sorbet-rasp",
      "sorbet-straw",
-     "sorbet-black"
+     "sorbet-black",
+     "sorbet-sugar",
+     "sorbet-sugar2",
+     "sorbet-sugar3"
     ]
    },
-   "alternative": "Blackcurrant powder. It gives a similar dark color and tartness, and blackcurrant sorbets outscored haskap in the same test.",
+   "alternative": "Blackcurrant powder. It is also dark and tart, and blackcurrant sorbets outscored haskap in the same test, with more sweetener.",
    "pilot": "With 6 g of a low-bitter variety in 240 mL, do 60 adults score the smoothie within half a point of the same recipe with blackcurrant powder?"
   },
   "snack": {
@@ -1514,6 +1531,14 @@
    "settle": "A supplier's test report for each lot."
   },
   {
+   "text": "How 6 g of powder tastes, thickens and settles in 240 mL of smoothie. We found no test.",
+   "settle": "A bench trial with three doses, scored by a panel and left standing for 14 days at 4 °C."
+  },
+  {
+   "text": "How much of the red survives a short bake. One cookie study reports only the amount left after baking.",
+   "settle": "Pigment measured in the dough and in the baked piece from one batch."
+  },
+  {
    "text": "Whether daily haskap juice changes inflammation in people. A trial with 120 adults at Montana State is registered, and we found no result yet.",
    "settle": "The published result of trial NCT06546020."
   }
@@ -1522,19 +1547,19 @@
   "bit-3": {
    "source": "bitter3",
    "quote": "CX showing the highest average bitterness score of 7.8 ± 0.52, followed by LHT with a moderate bitterness score of 6.0 ± 0.34, and LJL recording the lowest bitterness score of 3.1 ± 0.25",
-   "at": "Bitter taste levels evaluation of three varieties of ...",
+   "at": "Results, bitterness scores",
    "level": "sensory"
   },
   "bit-orchard": {
    "source": "bitter3",
    "quote": "harvested at full ripeness in mid-June from the same experimental orchard (Harbin, Heilongjiang, China)",
-   "at": "Materials and chemicals",
+   "at": "Methods, materials",
    "level": "sensory"
   },
   "bit-scale": {
    "source": "bitter3",
    "quote": "rated using a structured 9-point scale, where 1 represented “not bitter at all” and 9 indicated “extremely bitter.”",
-   "at": "Sensory evaluation of bitter taste levels",
+   "at": "Methods, taste test",
    "level": "sensory"
   },
   "look": {
@@ -1593,7 +1618,7 @@
   },
   "mix-heat": {
    "source": "apple",
-   "quote": "they were pasteurized at 85 °C for 15 min and immediately cooled to 20 °C. The juices were stored at 20 °C, in the absence of light",
+   "quote": "The obtained juices were poured into glasses and packed, following which they were pasteurized at 85 °C for 15 min and immediately cooled to 20 °C. The juices were stored at 20 °C, in the absence of light",
    "at": "Section 2.3",
    "level": "process"
   },
@@ -1678,7 +1703,7 @@
   "mem-extract": {
    "source": "memory",
    "quote": "Obtained by alcohol extraction and then freeze-dried, the extract was standardized to contain 25% anthocyanins.",
-   "at": "Haskap berry interventions",
+   "at": "Methods, haskap drinks",
    "level": "composition"
   },
   "sask-breed": {
@@ -1828,7 +1853,7 @@
   "bit-panel": {
    "source": "bitter3",
    "quote": "The sensory panel was composed of 15 members (8 females and 7 males, aged 25–45 years) and underwent specialized bitterness recognition training",
-   "at": "Sensory evaluation of bitter taste levels",
+   "at": "Methods, taste test",
    "level": "sensory"
   },
   "dm-low": {
@@ -2050,19 +2075,19 @@
   "light-weak": {
    "source": "light",
    "quote": "The blue honeysuckle fruits were mixed with distilled water at a ratio of 1:4 (w/v) … The pH of the juice was measured and recorded as 3.42",
-   "at": "Preparation of BHJ",
+   "at": "Methods, making the juice",
    "level": "process"
   },
   "light-how": {
    "source": "light",
    "quote": "The samples were then stored for 24 d at 40 °C in a light incubator",
-   "at": "Preparation of BHJ co-pigmented with polyphenol co-pigments",
+   "at": "Methods, storage test",
    "level": "process"
   },
   "light-red": {
    "source": "light",
    "quote": "the original BHJ retained its bright red color for 12 d during storage; however, with prolonged storage, significant color fading occurred",
-   "at": "Effects of co-pigments on the color of BHJ during storage",
+   "at": "Results, color in storage",
    "level": "process"
   },
   "kefir-pink": {
@@ -2075,6 +2100,12 @@
    "source": "goat",
    "quote": "a* | 0 | −1.72 ± 0.19 eA | 2.43 ± 0.03 dA | 4.85 ± 0.05 cA | 8.30 ± 0.46 bA | 10.89 ± 0.04 aA",
    "at": "Table 1, day 0, 0 to 6% juice",
+   "level": "process"
+  },
+  "kefir-recipe": {
+   "source": "goat",
+   "quote": "The remaining BHJ was evaporated at 45 °C to 15 degrees Brix (°Bx) with a rotary evaporator. The concentrated BHJ was pasteurized at 65 °C for 30 min.",
+   "at": "Section 2.2",
    "level": "process"
   },
   "cook-dark": {
@@ -2092,7 +2123,7 @@
   "bit-why": {
    "source": "bitter3",
    "quote": "Flavonoids, amino acids and derivatives, phenolic acids, and lipids constituted the most abundant classes of potential bitterness-associated metabolites identified in blue honeysuckle.",
-   "at": "Screening and differential analysis of potential bitter ...",
+   "at": "Results, likely bitter compounds",
    "level": "composition"
   },
   "bit-wild": {
@@ -2111,6 +2142,18 @@
    "source": "tasters",
    "quote": "Participants (n = 115) in at-home sensory tests scored these fruits for overall liking (OL, 9-point hedonic scale)",
    "at": "Abstract",
+   "level": "sensory"
+  },
+  "sorbet-sugar3": {
+   "source": "sorbet",
+   "quote": "Strawberry (Rumba) | 55.0 | 32.0 | 10.0",
+   "at": "Table 18, fruit, water and sucrose in g/100 g",
+   "level": "process"
+  },
+  "sorbet-why": {
+   "source": "sorbet",
+   "quote": "it had the highest bioactive density but lower liking and purchase intention, probably because of its acidity, characteristic aroma, and very dark appearance",
+   "at": "Section 3",
    "level": "sensory"
   },
   "sorbet-hask": {
@@ -2200,18 +2243,24 @@
   "light-cut": {
    "source": "light",
    "quote": "after 24 d of storage, most anthocyanin contents in BHJ significantly decreased … The cyanidin-3-glucoside content decreased from 727.03 ± 10.07 to 160.08 ± 6.39 mg/100 g DW",
-   "at": "Characterization and quantification of anthocyanins in BHJ",
+   "at": "Results, pigments in storage",
    "level": "process"
   },
   "light-best": {
    "source": "light",
    "quote": "the highest anthocyanin retention rates were observed with higher concentrations of quercetin (1:20) and catechin (1:10) added to BHJ, yielding rates of 38.62 ± 2.32 %",
-   "at": "Effect of co-pigments on TAC in BHJ during storage",
+   "at": "Results, pigments in storage",
    "level": "process"
   },
   "heat-8h": {
    "source": "heat",
-   "quote": "Extracts incubated for 8 h at pH 2.5, lost 21% of the initial C3G content at 70 °C, and lost 95% of the initial C3G content at 90 °C. Extracts at pH 4.0 followed a similar trend losing 53% of the C3G content at 70 °C versus a 98% loss at 90 °C.",
+   "quote": "Extracts incubated for 8 h at pH 2.5, lost 21% of the initial C3G content at 70 °C, and lost 95% of the initial C3G content at 90 °C",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "heat-ph4": {
+   "source": "heat",
+   "quote": "Extracts at pH 4.0 followed a similar trend losing 53% of the C3G content at 70 °C versus a 98% loss at 90 °C",
    "at": "Section 3.1",
    "level": "process"
   },
@@ -2338,13 +2387,13 @@
   "run-time": {
    "source": "runners",
    "quote": "a concomitant decrease (p < 0.05) in the 5 km time of 20.9 s in the Haskap group in comparison to the placebo control (Figure 3). No other parameters were different between groups.",
-   "at": "Submaximal Test",
+   "at": "Results, running tests",
    "level": "human"
   },
   "run-tte": {
    "source": "runners",
    "quote": "There was an increase (p < 0.05) of 20 s in the time to exhaustion (TTE) during the V˙O2peak in the Haskap group compared to the placebo control",
-   "at": "Submaximal Test",
+   "at": "Results, running tests",
    "level": "human"
   },
   "run-gut": {
@@ -2380,7 +2429,7 @@
   "mem-squash": {
    "source": "memory",
    "quote": "Varying doses of haskap berry extract powder were mixed with low-flavonoid lemon squash",
-   "at": "Haskap berry interventions",
+   "at": "Methods, haskap drinks",
    "level": "human"
   },
   "mem-good": {
@@ -2733,7 +2782,8 @@
    "ref": "PMC13250768",
    "read": "full text",
    "title": "Antioxidant Potential of a Wide Range of Commercial Fruit Powders and Grits for Food Applications",
-   "year": 2026
+   "year": 2026,
+   "why": "A 2026 correction to this paper changes an author affiliation only."
   },
   "eu": {
    "type": "regulation",

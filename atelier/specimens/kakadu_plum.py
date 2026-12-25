@@ -4,9 +4,9 @@ at about one quarter of that scale so that they fit behind the fruits.
 Section: two fruits halved lengthwise, one with its fibrous stone left whole, one with the stone sawn through."""
 from atelier import *
 
-FRAME = (0.02, 0.26, 10.0, 1.10)
+FRAME = (0.36, 0.70, 9.3, 1.10)
 TWIG = [(1.62, 4.92, 1.05), (1.18, 4.16, 1.12), (0.62, 3.36, 1.18), (0.16, 2.78, 1.22), (-0.06, 2.42, 1.24)]
-SPIKE = [(0.24, 2.96, 1.22), (0.56, 2.20, 1.42), (0.50, 1.15, 1.50), (0.27, 0.15, 1.46), (0.24, -0.80, 1.30), (0.36, -1.58, 1.08)]
+SPIKE = [(0.24, 2.96, 1.22), (0.57, 2.26, 1.42), (0.53, 1.36, 1.50), (0.32, 0.50, 1.46), (0.26, -0.34, 1.30), (0.35, -1.02, 1.08)]
 
 # ---------------------------------------------------------------- helpers
 
@@ -77,9 +77,9 @@ def glint(m, size=9.0, soft=8.0, color='#fbf8e4', amt=0.8, ragged=2.5, freq=2.2)
 
 # ---------------------------------------------------------------- fruit
 # c center, h heading and e tilt of the beak toward the reader, s scale, at on the spike, cut: None, 'stone' whole or 'sawn'
-FRUITS = [dict(c=(-1.16, -1.02, 1.02), h=-114, e=7, s=1.06, at=0.56, k=1, cut='stone'), dict(c=(1.78, -1.14, 0.98), h=-61, e=11, s=1.03, at=0.64, k=2, cut=None), dict(c=(0.20, -3.02, 0.92), h=-99, e=6, s=1.09, at=1.0, k=3, cut='sawn')]
+FRUITS = [dict(c=(-1.17, -0.56, 1.02), h=-114, e=7, s=1.06, at=0.57, k=1, cut='stone'), dict(c=(1.84, -0.70, 0.98), h=-61, e=11, s=1.03, at=0.66, k=2, cut=None), dict(c=(0.19, -2.46, 0.92), h=-99, e=6, s=1.09, at=1.0, k=3, cut='sawn')]
 BASE = -1.05  # where the stalk meets the fruit
-BODY = [(-1.05, 0), (-1.035, 0.165), (-0.965, 0.365), (-0.79, 0.585), (-0.51, 0.735), (-0.13, 0.790), (0.25, 0.755), (0.55, 0.635), (0.75, 0.475), (0.875, 0.320), (0.955, 0.205), (1.045, 0.130), (1.155, 0.078), (1.255, 0.043), (1.30, 0.022), (1.31, 0)]
+BODY = [(-1.05, 0), (-1.035, 0.165), (-0.965, 0.365), (-0.79, 0.585), (-0.51, 0.735), (-0.13, 0.790), (0.26, 0.760), (0.56, 0.655), (0.76, 0.505), (0.885, 0.340), (0.955, 0.215), (1.035, 0.142), (1.145, 0.092), (1.245, 0.052), (1.297, 0.026), (1.31, 0)]
 STONE = [(-0.74, 0), (-0.72, 0.105), (-0.63, 0.245), (-0.41, 0.400), (-0.08, 0.485), (0.22, 0.460), (0.48, 0.350), (0.67, 0.200), (0.79, 0.080), (0.83, 0)]
 
 
@@ -163,13 +163,13 @@ def whole_fruit(b): R, c = pose(b); return glint(move(skin(b), R, c, b['s']), 4,
 
 
 def spike():
-    """The wiry fruiting axis with its stalks, two of them left bare by fallen fruit and one young fruit."""
+    """The wiry fruiting axis with its stalks, one of them left bare by a fallen fruit, and one young fruit."""
     cs = spl(SPIKE); tan = lambda s, a, t, P: mix(pins(clamp(0.5 + 0.7 * noise(P, 2.0) + 0.2 * np.cos(a - 1)), [(0, '#8f6a48'), (0.5, '#b08a5c'), (1, '#c6b07a')]), ink('#7a5238'), 0.5 * smooth(0.25, 0.6, noise(P, 6)))
     warts = [0.14, 0.25, 0.36, 0.47, 0.56, 0.62, 0.72, 0.83, 0.92]; out = stem(SPIKE, lambda t: 0.070 - 0.016 * t + sum(0.026 * np.exp(-((t - w) / 0.009) ** 2) for w in warts) + 0.05 * smooth(0.05, 0, t), tan, lambda s, a, t: 0.006 * noise(np.stack([np.cos(a) * 3, np.sin(a) * 3, s * 2], -1), 1.5), 340, 26, tag='spike', gloss=0.2)
     for b in FRUITS:
         R, c = pose(b); d = R[:, 0]; base = c + d * BASE * b['s']; at = np.array(cs(b['at'])); pts = [at, at * 0.55 + base * 0.45 + np.array([0, 0.09, 0.05]), base - d * 0.10, base + d * 0.012] if b['at'] < 1 else [at, (at + base) / 2 + np.array([0.02, 0, 0.01]), base + d * 0.012]
         out += stem(pts, lambda t: 0.048 + 0.048 * smooth(0.60, 0.97, t) + 0.034 * smooth(0.16, 0, t), lambda s, a, t, P: mix(pins(clamp(t + 0.25 * noise(P, 3)), [(0, '#b1905f'), (0.5, '#bdab6c'), (1, '#a9ae66')]), ink('#8e6b44'), 0.4 * smooth(0.2, 0.6, noise(P, 7))), None, 90, 20, tag='stalk')
-    for t, h, L in ((0.335, 14, 0.34), (0.83, 200, 0.36)):
+    for t, h, L in ((0.80, 168, 0.36),):
         p = np.array(cs(t)); g = math.radians(h); e = p + np.array([math.cos(g), math.sin(g), 0.1]) * L; out += stem([p, (p + e) / 2 + np.array([0, 0.04, 0.02]), e], lambda t: 0.036 + 0.018 * smooth(0.9, 1, t), tan, None, 50, 14, tag='stalk')
     p = np.array(cs(0.44)); e = p + np.array([-0.46, 0.05, 0.10]); out += stem([p, (p + e) / 2 + np.array([0, 0.05, 0.02]), e], lambda t: 0.036 + 0.02 * smooth(0.8, 1, t), tan, None, 50, 14, tag='stalk')
     young = lathe([(x * 0.33, r * 0.27) for x, r in BODY], 120, 120, lambda U, V, P: mix(pins(clamp(0.4 + 0.5 * fbm(P, 3, 2)), [(0, '#8fa85a'), (1, '#b7c67c')]), ink('#7b8f4a'), 0.5 * smooth(0.5, 1, np.cos(V * TAU * 5))), lambda P, a, t: 0.014 * np.cos(5 * a) * smooth(0, 0.3, t) * smooth(1, 0.7, t), tag='young', gloss=0.4); d = unit([-0.80, -0.62, 0.05]); out.append(move(young, axes(d), e + d * 0.36)); return out
@@ -201,7 +201,7 @@ def green(k):
     return top, under
 
 
-def petiole(c, blade, n, tag, r=0.056):
+def petiole(c, blade, n, tag, r=0.066):
     """Leaf stalk from the twig into the blade: it lies half sunk at the leaf base and dives into the midrib."""
     mid = blade['v'].reshape(n[0], n[1], 3)[:, n[1] // 2]; a = mid[0]; k = [int(n[0] * q) for q in (0.05, 0.13, 0.24)]; side = np.cross(unit(a - c), [0, 0, 1.0]); sag = 0.045 * np.linalg.norm(a - c) * (1 if a[0] < c[0] else -1)
     pts = np.array([c, c * 0.66 + a * 0.34 + side * sag, c * 0.28 + a * 0.72 + side * sag * 0.9, a - [0, 0, 0.2 * r], mid[k[0]] - [0, 0, 0.45 * r], mid[k[1]] - [0, 0, 0.75 * r], mid[k[2]] - [0, 0, 1.1 * r]]); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(pts, axis=0), axis=1))]; ta = s[3] / s[-1]
@@ -211,11 +211,11 @@ def petiole(c, blade, n, tag, r=0.056):
 def leaves():
     """(on the twig, heading, petiole, length, width, bend, z at base, middle and tip, roll at base and tip, outline)"""
     cs = spl(TWIG); out = []; n = (300, 220)
-    rows = [(0.86, 160, 0.98, 3.05, 2.30, 18, 1.22, 1.20, 0.60, 8, -10, ROUND), (0.96, 210, 0.92, 2.90, 2.36, 18, 1.02, 0.76, 0.28, -8, 12, OVATE), (0.70, 13, 1.00, 2.95, 2.24, -14, 1.28, 1.22, 0.56, -10, 8, OBOVATE), (0.93, -33, 1.10, 2.90, 2.16, -16, 1.08, 0.96, 0.50, 8, -8, ROUND), (0.97, 264, 0.90, 3.10, 2.40, -8, 0.46, 0.15, 0.10, 4, -4, OVATE), (0.74, 112, 0.62, 2.10, 1.56, -20, 0.74, 0.62, 0.30, 6, -8, ROUND)]
+    rows = [(0.86, 160, 0.98, 3.05, 2.30, 18, 1.22, 1.20, 0.60, 8, -10, ROUND), (0.96, 210, 0.92, 2.90, 2.36, 18, 1.02, 0.76, 0.28, -8, 12, OVATE), (0.70, 13, 1.00, 2.95, 2.24, -14, 1.28, 1.22, 0.56, -10, 8, OBOVATE), (0.93, -33, 1.10, 2.90, 2.16, -16, 1.08, 0.96, 0.50, 8, -8, ROUND), (0.97, 264, 0.86, 2.90, 2.40, -8, 0.92, 0.46, 0.09, 4, -4, OVATE), (0.72, 114, 0.56, 1.92, 1.50, -20, 0.74, 0.62, 0.30, 6, -8, ROUND)]
     for k, (t, h, pet, L, w, bend, z0, z1, z2, r0, r1, outline) in enumerate(rows):
         c = np.array(cs(t)); u = np.linspace(0, 1, 9); g = np.radians(h + bend * (u - 0.35)); d = np.stack([np.cos(g), np.sin(g)], 1); g0 = math.radians(h - bend * 0.55); start = c[:2] + np.array([math.cos(g0), math.sin(g0)]) * pet; xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 8, axis=0)]) + start; z = np.where(u <= 0.5, z0 + (z1 - z0) * np.sin(clamp(u * 2) * math.pi / 2), z1 + (z2 - z1) * (1 - np.cos(clamp(u * 2 - 1) * math.pi / 2)))
         top, under = green(k); m = leaf(np.column_stack([xy, z]), w, outline, top, under, (r0, r1), 0.10, 0.10, 7 if L > 2.5 else 6, 57, 0.015, 0.026, n, seed=k * 3.7 + 1, tag=f'leaf{k}', gloss=0.26); out += [m, petiole(c, m, n, f'leaf{k}')]
-    tip = np.array(cs(1.0)); fresh = lambda q, P: mix(mix(pins(clamp(0.5 + 0.6 * fbm(P, 1.6, 3) + 0.2 * q['panel']), [(0, '#a3b56a'), (0.5, '#b9c580'), (1, '#d0d49b')]), ink('#b98e62'), 0.55 * smooth(0.55, 1.0, np.abs(q['s']))), ink('#e0dcab'), clamp(0.8 * q['side'] + q['rib']))
+    tip = np.array(cs(1.0)); fresh = lambda q, P: mix(mix(pins(clamp(0.5 + 0.6 * fbm(P, 1.6, 3) + 0.2 * q['panel']), [(0, '#97b267'), (0.5, '#adc47c'), (1, '#c8d398')]), ink('#b98e62'), 0.40 * smooth(0.70, 1.0, np.abs(q['s']))), ink('#e0dcab'), clamp(0.8 * q['side'] + q['rib']))
     for k, (h, L, w, bend, z1, z2, roll) in enumerate([(232, 1.02, 0.46, 26, 1.50, 1.28, 30), (283, 0.86, 0.40, -30, 1.42, 1.22, -30)]):  # just unfolding
         u = np.linspace(0, 1, 7); g = np.radians(h + bend * (u - 0.3)); d = np.stack([np.cos(g), np.sin(g)], 1); xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 6, axis=0)]) + tip[:2]; z = tip[2] + (z1 - tip[2]) * np.sin(u * math.pi / 2) + (z2 - z1) * u ** 2
         out.append(leaf(np.column_stack([xy, z]), w, YOUNG, fresh, fresh, (roll * 0.4, roll), 0.34, 0.06, 6, 50, 0.010, 0.02, (150, 80), seed=k * 5.1 + 40, tag=f'young{k}', gloss=0.35))

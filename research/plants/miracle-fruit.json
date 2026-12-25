@@ -8,15 +8,19 @@
  "hook": {
   "text": "Chew this pulp and plain acid tastes sweet, 7.1 out of 10 in one panel. Warm the pulp to 60 °C for five minutes first and the score falls to 0.1.",
   "claims": [
-   "h2-score"
+   "h2-score",
+   "h2-scale",
+   "h2-acid"
   ]
  },
  "summary": {
-  "text": "A small red West African berry with little flavor of its own. Its protein, miraculin, makes sour foods taste sweet for 30 minutes to 2 hours. FDA accepts the powder only at trace levels in flavored waters and similar drinks, not soft drinks. Heat destroys the effect.",
+  "text": "A small red West African berry with little flavor of its own. Its protein, miraculin, makes sour foods taste sweet for 30 minutes to 2 hours. The only use FDA has not questioned is a trace amount in flavored waters and similar drinks, soft drinks excluded. Heat destroys the effect.",
   "claims": [
+   "fl-red",
+   "fl-native",
    "fl-plain",
-   "ef-eaten",
    "ef-last",
+   "fda-noq",
    "fda-level",
    "fda-scope",
    "ef-heat"
@@ -98,7 +102,8 @@
    "kind": "mixed",
    "text": "Single trees kept in home gardens and on farms. A 2021 survey found no plantations here.",
    "claims": [
-    "tr-benin"
+    "tr-benin",
+    "tr-zone"
    ]
   },
   {
@@ -107,7 +112,7 @@
    "lat": 25.47,
    "lon": -80.48,
    "kind": "cultivated",
-   "text": "Grown commercially in large pots under shade, because local soils are too alkaline.",
+   "text": "Grown commercially in large pots, because the plant does not tolerate the alkaline local soil.",
    "claims": [
     "fl-farm",
     "fl-yield"
@@ -147,7 +152,7 @@
   },
   {
    "place": "Benin and Ghana",
-   "text": "In a 2021 survey of 510 people from nine language groups, 497 mentions were of the fruit as a sweetener. It also helped with sour foods and unripe fruit, and sweetened local drinks.",
+   "text": "A 2021 survey of 510 people from nine language groups logged 497 reports of the fruit used as a sweetener. By older accounts it made sour food and unripe fruit easier to eat and sweetened local drinks.",
    "claims": [
     "us-n",
     "us-497",
@@ -156,7 +161,7 @@
   },
   {
    "place": "Benin",
-   "text": "The authors record a saying that whoever plants the tree, or one of their parents, will die before it bears fruit. They list such beliefs among the reasons it is planted less.",
+   "text": "The authors record a saying that whoever plants the tree, or one of their parents, will die before it bears fruit. They count such beliefs among the threats to the species.",
    "claims": [
     "us-saying"
    ]
@@ -184,7 +189,7 @@
   },
   {
    "name": "Anthocyanins",
-   "job": "Red skin pigments, only 0.051% to 0.062% of the powder.",
+   "job": "Red pigments, only 0.051% to 0.062% of the powder.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
@@ -276,6 +281,8 @@
    "year": 2026,
    "claims": [
     "h2-score",
+    "h2-scale",
+    "h2-acid",
     "h2-panel"
    ],
    "unitText": "points out of 10"
@@ -294,6 +301,8 @@
    "year": 2026,
    "claims": [
     "h2-score",
+    "h2-scale",
+    "h2-acid",
     "h2-panel"
    ],
    "unitText": "points out of 10"
@@ -312,6 +321,8 @@
    "year": 2026,
    "claims": [
     "h2-score",
+    "h2-scale",
+    "h2-acid",
     "h2-panel"
    ],
    "unitText": "points out of 10"
@@ -346,7 +357,8 @@
    "method": "ELISA, 25 °C, 60% humidity",
    "year": 2023,
    "claims": [
-    "fil-shelf",
+    "fil-week0",
+    "fil-week52",
     "fil-store"
    ],
    "n": "3 lots",
@@ -534,6 +546,7 @@
     "claims": [
      "fl-plain",
      "h2-score",
+     "h2-scale",
      "h2-panel",
      "h2-half"
     ]
@@ -613,18 +626,20 @@
     ]
    },
    {
-    "text": "Kept dry and cool, it lasts. Powder in sealed barrier pouches held 89% to 96% of its starting miraculin after 52 weeks at 25 °C.",
+    "text": "Kept dry and sealed, it lasts. Powder held 89% to 96% of its starting miraculin after 52 weeks at 25 °C. Readings ran up to a quarter higher at week 8, so the test itself is noisy.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "fil-shelf",
+     "fil-week0",
+     "fil-week8",
+     "fil-week52",
      "fil-store"
     ]
    }
   ],
   "processing": [
    {
-    "text": "The fresh berry spoils fast and its protein cannot take heat, so growers freeze or freeze-dry it. The authors of the 2026 taste study conclude that the pulp cannot be kept by pasteurizing.",
+    "text": "The fresh berry spoils fast and its protein cannot take heat, so growers freeze or freeze-dry it. The authors of the 2026 taste study conclude that pasteurizing cannot preserve the pulp.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -633,11 +648,12 @@
     ]
    },
    {
-    "text": "One filing disagrees on dry heat. It says purified, dry miraculin protein tolerates 60 to 120 °C. That is not the whole powder, which the filing did not heat.",
+    "text": "One filing disagrees on dry heat. It says purified, dry miraculin protein tolerates 60 to 120 °C. The same filing lists the whole powder as not tested.",
     "subject": "extract",
     "level": "process",
     "claims": [
-     "j-dry"
+     "j-dry",
+     "j-powder"
     ]
    }
   ]
@@ -653,7 +669,7 @@
    "duration": "2 hours after one drink",
    "outcome": "Taste of 0.1% citric acid afterwards",
    "result": "null",
-   "text": "The drink did not change how later sips of citric acid tasted. The company ran this unpublished test for its FDA filing and wanted no after-effect. The text gives no sweetness score for the drink itself.",
+   "text": "The drink did not change how later sips of citric acid tasted. The company ran this unpublished test for its FDA filing and expected no after-effect. The text gives no sweetness score for the drink itself.",
    "claims": [
     "fil-panel",
     "fil-none"
@@ -669,7 +685,7 @@
    "duration": "3 months",
    "outcome": "Electrical taste threshold, diet, quality of life",
    "result": "mixed",
-   "text": "Electrical taste scores showed no significant effect of treatment. Some diet and symptom scores favored the low dose. Ten people dropped out, six because sour foods tasted wrong. The maker supplied the tablets' powder and the placebo.",
+   "text": "The abstract reports better taste over time on the low dose. The results section finds no significant effect of treatment on the same test. Ten people dropped out, six because sour foods tasted wrong. The maker supplied the powder and the placebo.",
    "claims": [
     "cl-arms",
     "cl-null",
@@ -704,7 +720,7 @@
    "duration": "Single servings",
    "outcome": "Sweetness and liking",
    "result": "mixed",
-   "text": "The low-sugar popsicle tasted twice as sweet after the fruit, 58 against 29 mm on a 100 mm line. People did not like it any better.",
+   "text": "The low-sugar popsicle tasted twice as sweet after the fruit, 58 against 29 mm on a line scale. People did not like it any better.",
    "claims": [
     "wo-n",
     "wo-sweet"
@@ -802,11 +818,12 @@
   },
   {
    "topic": "Gut cells in a dish",
-   "text": "A 2025 lab study found that miraculin weakened a layer of human gut cells. This was a cell test, not a trial. The FDA filing expects 0.4 to 4 nM in a drink, a trace amount.",
+   "text": "In a 2025 lab test, 10 µM miraculin made a layer of human gut cells leak. FDA's file expects 0.4 to 4 nM in a drink, at least 2,500 times less. By our arithmetic a 0.7 g smoothie comes much closer. Another lab test found that pepsin, a stomach enzyme, breaks miraculin down fast.",
    "severity": "note",
    "claims": [
     "gut-hit",
-    "fil-nm"
+    "fil-nm",
+    "ta-pepsin"
    ]
   }
  ],
@@ -817,7 +834,7 @@
    "use": "Taste modifier in flavored or sweetened bottled water, coconut water and sugar cane drinks, up to 0.005%",
    "status": "other-use",
    "cite": "GRN 1144, Dec 20, 2023, corrected Jan 17, 2024",
-   "text": "FDA had no questions about this powder in these drinks only. A footnote excludes soft drinks. Neither the letter nor the company's answers mention carbonation. A sparkling citrus drink may count as a soft drink, so we hold it.",
+   "text": "FDA had no questions about this powder in these drinks only. A footnote excludes soft drinks. The file never mentions carbonation, and its added limits for heat-treated drinks name still ones. A sparkling citrus drink may count as a soft drink, so we hold it.",
    "briefs": [
     "sparkling"
    ],
@@ -825,7 +842,8 @@
     "fda-noq",
     "fda-level",
     "fda-scope",
-    "fil-cat"
+    "fil-cat",
+    "fil-still"
    ]
   },
   {
@@ -851,7 +869,7 @@
    "use": "Up to 6% in water-based drinks, carbonated drinks, juices and fruit smoothies",
    "status": "withdrawn",
    "cite": "GRN 1027, evaluation ceased Dec 2021",
-   "text": "The same Florida company asked for up to 6%, 1,200 times the level later accepted. FDA said the safety data did not support it. The company asked FDA to stop.",
+   "text": "The same Florida company asked for up to 6%, 1,200 times the level in its later notice. FDA said the safety data did not support it. The company asked FDA to stop.",
    "briefs": [
     "sparkling",
     "smoothie"
@@ -899,11 +917,12 @@
    "use": "Dried fruit in food supplements for adults, up to 0.7 g a day",
    "status": "other-use",
    "cite": "Implementing Regulation (EU) 2021/1974",
-   "text": "The EU allows the dried fruit in supplements only, not in drinks or foods. The label must say it is for adults, and not for pregnant or breastfeeding women.",
+   "text": "The EU allows the dried fruit in supplements only, not in drinks or foods. The label must say it is for adults, and not for pregnant or breastfeeding women. One company had sole use of the clearance for five years, to December 2026.",
    "briefs": [],
    "claims": [
     "eu-use",
-    "eu-label"
+    "eu-label",
+    "eu-sole"
    ]
   }
  ],
@@ -917,10 +936,11 @@
    ]
   },
   {
-   "text": "Florida has at least one commercial farm. It told FDA it sold about 19.8 million fresh fruits and 3.6 million powder servings over 10 years.",
+   "text": "Florida has at least one commercial farm. It told FDA it sold 19.8 million fresh fruits over 10 years. At the 1.39 g average weight in a Florida study, that is under 3 tonnes a year.",
    "claims": [
     "fil-sales",
-    "fl-farm"
+    "fl-farm",
+    "fl-weight"
    ]
   },
   {
@@ -943,7 +963,7 @@
    ]
   },
   {
-   "text": "At home in West Africa the tree is losing ground. One 2021 paper calls it threatened there, and most people surveyed in Benin and Ghana said stands are shrinking fast.",
+   "text": "At home in West Africa the tree is losing ground. A 2021 paper calls it threatened there, though not worldwide. Most people surveyed in Benin and Ghana said stands are shrinking fast.",
    "claims": [
     "tr-status",
     "us-fewer"
@@ -990,10 +1010,11 @@
     ]
    },
    "stability": {
-    "text": "This brief calls for heat, and heat ends the effect. Pulp held at 60 °C for 5 minutes scored 0.1 out of 10 for induced sweetness, against 7.1 raw. Acid is fine: miraculin worked from pH 2 to 10 in EFSA's file. We found no test in a carbonated drink.",
+    "text": "This brief calls for heat, and heat ends the effect. Pulp held at 60 °C for 5 minutes scored 0.1 out of 10 for induced sweetness, against 7.1 raw. In water, an hour above 50 °C did the same to the protein. Acid is fine, from pH 2 to 10. We found no test in a carbonated drink.",
     "grade": "B",
     "claims": [
      "h2-score",
+     "j-wet",
      "ef-heat"
     ]
    },
@@ -1007,7 +1028,7 @@
     ]
    },
    "objection": {
-    "text": "FDA accepted a level at which the company's own tasters noticed no after-effect, and the heat step in this brief would destroy the protein anyway.",
+    "text": "At the only level in FDA's letter, the company's own tasters noticed no after-effect. The heat step in this brief would destroy the protein anyway.",
     "claims": [
      "fda-level",
      "fil-none",
@@ -1094,7 +1115,8 @@
     "grade": "B",
     "claims": [
      "h1-table",
-     "fil-shelf",
+     "fil-week0",
+     "fil-week52",
      "fil-store"
     ]
    },
@@ -1179,7 +1201,7 @@
   },
   "fda-color": {
    "source": "s-letter",
-   "quote": "describes miracle fruit powder as a red or red-brown to pink colored powder. As such, the use of miracle fruit powder in food products may constitute a color additive use",
+   "quote": "There is no GRAS provision for color additives … red or red-brown to pink colored powder. As such, the use of miracle fruit powder in food products may constitute a color additive use",
    "at": "Potential requirement for a color additive petition",
    "level": "regulatory"
   },
@@ -1261,10 +1283,22 @@
    "at": "Table 2.5.1-1",
    "level": "composition"
   },
-  "fil-shelf": {
+  "fil-week0": {
    "source": "s-filing",
-   "quote": "0 | 545 | 519 | 538 … 52 | 487 | 495 | 519",
-   "at": "Table 2.6-1, miraculin in µg/g at week 0 and week 52",
+   "quote": "0 | 545 | 519 | 538",
+   "at": "Table 2.6-1, miraculin in µg/g at week 0",
+   "level": "process"
+  },
+  "fil-week8": {
+   "source": "s-filing",
+   "quote": "8 | 684 | 614 | 627",
+   "at": "Table 2.6-1, miraculin in µg/g at week 8",
+   "level": "process"
+  },
+  "fil-week52": {
+   "source": "s-filing",
+   "quote": "52 | 487 | 495 | 519",
+   "at": "Table 2.6-1, miraculin in µg/g at week 52",
    "level": "process"
   },
   "fil-store": {
@@ -1345,6 +1379,12 @@
    "at": "GRAS panel summary, Table 2, shelf life in days",
    "level": "process"
   },
+  "j-powder": {
+   "source": "s-994f",
+   "quote": "Miracle Fruit Powder | 210a,b | NT",
+   "at": "GRAS panel summary, Table 2: heat shock not tested",
+   "level": "process"
+  },
   "j-dry": {
    "source": "s-994f",
    "quote": "Miracle fruit protein was demonstrated to be tolerant of heat shock from 60 to 120°C",
@@ -1385,6 +1425,12 @@
    "source": "s-eu",
    "quote": "this food supplement should be consumed by adults only excluding pregnant and lactating women",
    "at": "Annex",
+   "level": "regulatory"
+  },
+  "eu-sole": {
+   "source": "s-eu",
+   "quote": "For a period of 5 years from 5 December 2021, only the initial applicant",
+   "at": "Article 1",
    "level": "regulatory"
   },
   "eu-peanut": {
@@ -1473,7 +1519,7 @@
   },
   "uk-daniell": {
    "source": "s-uk",
-   "quote": "noting that West Africans consumed it before eating a number of acidic native foods",
+   "quote": "written by a British surgeon, F.W. Daniell (Daniell, 1852), noting that West Africans consumed it before eating a number of acidic native foods",
    "at": "History of use, on Daniell 1852",
    "level": "history"
   },
@@ -1539,13 +1585,13 @@
   },
   "h2-half": {
    "source": "s-heat2",
-   "quote": "the remanence time of the sweet taste induced by native miraculin in Sisrè pulp was 1 h 30 min",
+   "quote": "the remanence time of the sweet taste induced by native miraculin in … Sisrè pulp was 1 h 30 min",
    "at": "Section 3.3",
    "level": "sensory"
   },
   "h2-brown": {
    "source": "s-heat2",
-   "quote": "all heated pulps exhibited a visually brown hue after heating, whereas unheated pulp was pink",
+   "quote": "all heated pulps exhibited a visually brown hue after … heating, whereas unheated pulp was pink",
    "at": "Section 3.2",
    "level": "process"
   },
@@ -1557,9 +1603,21 @@
   },
   "h2-wash": {
    "source": "s-heat2",
-   "quote": "extraction solvent consisting of 0.5 M NaCl at pH 6.8",
-   "at": "Section 2.4.1",
+   "quote": "the supernatant was discarded and 30 … mL of extraction solvent consisting of 0.5 M NaCl at pH 6.8",
+   "at": "Section 2.4.1, after two water rinses",
    "level": "process"
+  },
+  "h2-scale": {
+   "source": "s-heat2",
+   "quote": "by putting a mark on a 10-cm unstructured",
+   "at": "Section 2.3.2",
+   "level": "sensory"
+  },
+  "h2-acid": {
+   "source": "s-heat2",
+   "quote": "The citric acid solution with a concentration of 0.01 M and pH = 2.3",
+   "at": "Section 2.3.4",
+   "level": "sensory"
   },
   "cl-arms": {
    "source": "s-clinmir",
@@ -1683,7 +1741,13 @@
   },
   "gut-hit": {
    "source": "s-gut",
-   "quote": "was significantly disrupted with both miraculin and mogroside V",
+   "quote": "Using sub-toxic concentrations of the sweeteners, 10 µM for 24 h, we found that both miraculin and mogroside V cause a significant increase in leak of FITC-dextran",
+   "at": "Results, barrier function",
+   "level": "in vitro"
+  },
+  "ta-pepsin": {
+   "source": "s-tafazoli",
+   "quote": "Miraculin was shown to be fully and rapidly digested by pepsin in an in vitro digestibility assay",
    "at": "Abstract",
    "level": "in vitro"
   },
@@ -1707,9 +1771,27 @@
   },
   "fl-farm": {
    "source": "s-florida",
-   "quote": "Florida where the plants are commercially grown",
+   "quote": "Miracle fruit plants are grown in large pots (~20 gallon) … intolerance for alkaline soils as are common in southern … Florida where the plants are commercially grown",
    "at": "Maintenance",
    "level": "market"
+  },
+  "fl-red": {
+   "source": "s-florida",
+   "quote": "species is valued primarily for its small, red fruit",
+   "at": "Introduction",
+   "level": "market"
+  },
+  "fl-native": {
+   "source": "s-florida",
+   "quote": "is native to tropical … West Africa but grows well in subtropical Florida",
+   "at": "Introduction",
+   "level": "market"
+  },
+  "fl-weight": {
+   "source": "s-florida",
+   "quote": "samples was 1.39 g and ranged from 0.13 to 2.96 grams per",
+   "at": "Average fruit weight",
+   "level": "composition"
   },
   "fl-yield": {
    "source": "s-florida",
@@ -1761,13 +1843,13 @@
   },
   "us-saying": {
    "source": "s-uses",
-   "quote": "Someone who plants a miracle plant will die or one of his parents will die before the tree starts bearing fruits",
+   "quote": "was confirmed as one of the threats factors for the species. An example of such superstition is that “Someone who plants a miracle plant will die or one of his parents will die before the tree starts bearing fruits”",
    "at": "Discussion",
    "level": "history"
   },
   "us-fewer": {
    "source": "s-uses",
-   "quote": "the number of miracle plants stands in their environment has been sharply decreasing",
+   "quote": "most of the respondents confirmed the number of miracle plants stands in their environment has been sharply decreasing",
    "at": "Discussion",
    "level": "market"
   },
@@ -1785,14 +1867,20 @@
   },
   "tr-status": {
    "source": "s-traits",
-   "quote": "S. dulcificum is threatened and endangered in West Africa",
+   "quote": "Globally classified as a Least Concern species (Link 1), S. dulcificum is threatened and endangered in West Africa",
    "at": "Background",
    "level": "market"
   },
   "tr-benin": {
    "source": "s-traits",
-   "quote": "While in the Guineo-Congolian zone the species was exclusively observed as individual trees",
+   "quote": "the miracle plant was found in two production systems, namely home garden, and on-farm … While in the Guineo-Congolian zone the species was exclusively observed as individual trees",
    "at": "Results, holding systems",
+   "level": "market"
+  },
+  "tr-zone": {
+   "source": "s-traits",
+   "quote": "respondents from the Guineo-Congolian (Benin) and the Deciduous forest (Ghana) zones",
+   "at": "Abstract",
    "level": "market"
   },
   "ng-home": {
@@ -1991,10 +2079,17 @@
    "title": "Developing improvement strategies for management of the Sisrè berry plant [Synsepalum dulcificum (Schumach & Thonn.) Daniell] based on end-users’ preferences in Southern Nigeria",
    "year": 2023
   },
+  "s-tafazoli": {
+   "type": "journal",
+   "ref": "31421212",
+   "read": "abstract",
+   "title": "Safety assessment of miraculin using in silico and in vitro digestibility analyses",
+   "year": 2019
+  },
   "s-gut": {
    "type": "journal",
    "ref": "PMC12749673",
-   "read": "abstract",
+   "read": "full text",
    "title": "The non-synthetic sweeteners, miraculin and mogroside V, but not stevia, disrupt the intestinal epithelial barrier function through a sweet taste receptor-dependent mechanism",
    "year": 2025
   },
