@@ -2,18 +2,21 @@
 Section: the root cut lengthwise; its thin ends dip under the knife and stay whole."""
 from atelier import *
 from scipy.interpolate import PchipInterpolator, CubicSpline
-FRAME = (0.15, -0.67, 19.0, 1.17)
+FRAME = (0.40, -0.67, 19.0, 1.17)
 
 # ---------------------------------------------------------------- the root
-# Axis along local X: neck at 0, tail at 16.4. The cut plane is local z = 0.
-PROF = np.array([(0, 0.18), (0.6, 0.20), (1.2, 0.33), (1.9, 0.72), (2.8, 1.42), (3.9, 2.08), (5.4, 2.58), (7.2, 2.74), (8.9, 2.60), (10.5, 2.14), (11.9, 1.50), (13.0, 0.92), (14.0, 0.48), (15.0, 0.24), (16.0, 0.11), (16.5, 0.0)])
+# Axis along local X: the thin stalk leaves the vine at -1.3, the neck is at 0, the tail at 16.4. The cut plane is local z = 0.
+PROF = np.array([(-1.3, 0.150), (-0.6, 0.155), (0, 0.175), (0.6, 0.21), (1.2, 0.33), (1.9, 0.72), (2.8, 1.42), (3.9, 2.08), (5.4, 2.58), (7.2, 2.74), (8.9, 2.60), (10.5, 2.14), (11.9, 1.50), (13.0, 0.92), (14.0, 0.48), (15.0, 0.24), (16.0, 0.11), (16.5, 0.0)])
 _s = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(PROF, axis=0).T))]); _s /= _s[-1]
 FX, FR = PchipInterpolator(_s, PROF[:, 0]), PchipInterpolator(_s, PROF[:, 1])
-R0, T0 = rot(0, 0, 208) @ rot(0, 1.5, 0) @ rot(11, 0, 0), np.array([7.25, 3.15, 1.75])   # bedded low so its shadow stays short
+ROLL = math.radians(11)
+R0, T0 = rot(0, 0, 208) @ rot(0, 1.5, 0) @ rot(math.degrees(ROLL), 0, 0), np.array([7.25, 3.15, 1.75])   # bedded low so its shadow stays short
 
 
 def bow(x): return 0.62 * np.sin((x - 0.5) * math.pi / 15.5) - 0.10 * np.sin(x * 0.75) - 0.045 * np.maximum(x - 12.5, 0) ** 2
-def dip(x): return -0.75 * (np.maximum(2.6 - x, 0) / 2.6) ** 2 - 1.30 * (np.maximum(x - 11.8, 0) / 4.7) ** 2
+def dip(x):
+    """How far the axis sinks below the knife. It meets the skin slowly at both ends, so the cut face closes in a rounded tip."""
+    return -0.45 * smooth(3.2, 1.5, x) - 0.33 * (np.clip(1.5 - x, 0, 1.5) / 1.5) ** 1.4 + 0.16 * np.minimum(x, 0) - 0.48 * smooth(12.0, 14.0, x) - 0.80 * (np.clip(x - 13.6, 0, 3) / 2.9) ** 1.3
 
 
 def eyes():
@@ -53,10 +56,24 @@ def skin_color(x, a, r, P, mk):
 def ends(x): return smooth(0.6, 2.2, x) * smooth(16.0, 14.2, x)
 
 
+def cut_edges():
+    """For each side of the axis: the angle at which the knife leaves the skin, and the half width of the cut face. The width is that of the skin there or,
+    since the face is rolled to the light, of the lifted half's outline if that stands wider on the plate. So whole and section share one outline."""
+    x = np.linspace(PROF[0, 0], PROF[-1, 0], 2400); u = np.linspace(0, 1, 6000); r = np.maximum(FR(np.interp(x, FX(u), u)), 0); d = dip(x); out = [x]
+    for sg in (-1, 1):
+        a = lambda b: np.where(sg < 0, math.pi - b, b); R = lambda b: np.maximum(r + skin(x, a(b), r) * ends(x), 0); b = 0 * x
+        for _ in range(3): b = np.arcsin(np.clip(-d / np.maximum(R(b), 1e-6), -1, 1))
+        w = R(b) * np.cos(b)
+        for e in np.linspace(0.05, 0.60, 12): z = d + R(b + e) * np.sin(b + e); w = np.maximum(w, np.where(z > 0, R(b + e) * np.cos(b + e) - sg * z * math.tan(ROLL), 0))
+        out += [b, w]
+    return out
+
+
 def root(cut=False, nu=560, nv=440):
     """The skin. When cut, only the arc below the knife is kept; where the axis dips the whole circle survives."""
+    xe, b0, _, b1, _ = cut_edges() if cut else [None] * 5
     def fn(U, V):
-        x, r = FX(U), np.maximum(FR(U), 0); d = dip(x); al = np.arcsin(np.clip(-d / np.maximum(r, 1e-6), -1, 1)); a = (math.pi - al) + V * (math.pi + 2 * al) if cut else V * TAU; fn.mk = marks(x, a, r); fn.x, fn.a, fn.r = x, a, r; q = np.maximum(r + skin(x, a, r, fn.mk) * ends(x), 0); z = d + q * np.sin(a); return x, q * np.cos(a) + bow(x), (np.minimum(z, 0) if cut else z)
+        x, r = FX(U), np.maximum(FR(U), 0); d = dip(x); a = lerp(math.pi - np.interp(x, xe, b0), TAU + np.interp(x, xe, b1), V) if cut else V * TAU; fn.mk = marks(x, a, r); fn.x, fn.a, fn.r = x, a, r; q = np.maximum(r + skin(x, a, r, fn.mk) * ends(x), 0); z = d + q * np.sin(a); return x, q * np.cos(a) + bow(x), (np.minimum(z, 0) if cut else z)
     m = surface(fn, nu, nv, lambda U, V, P: skin_color(fn.x, fn.a, fn.r, P, fn.mk), close_v=not cut, tag='root', gloss=0.16); return m
 
 
@@ -65,35 +82,39 @@ def root(cut=False, nu=560, nv=440):
 
 def flesh(q, streak, fleck, P):
     """Colour from depth. q = 0 at the heart, 1 at the skin; the cambium ring sits at 0.86."""
-    c = ramp(clamp(q / 0.86), [(0, '#612a9a'), (0.45, '#572290'), (0.85, '#4b1c82'), (1, '#3f176f')]); c = mix(c, '#3a1467', 0.65 * clamp(-streak * 1.5)); c = mix(c, '#a57ad2', 0.88 * smooth(0.14, 0.62, streak)); c = mix(c, '#d9c3ea', 0.60 * fleck)
-    cort = ramp(clamp((q - 0.86) / 0.14), [(0, '#7a42a4'), (0.6, '#87499c'), (0.86, '#7a3872'), (1, '#4d1f3a')]); c = mix(c, cort, smooth(0.85, 0.875, q)); c = mix(c, '#3f1668', 0.80 * np.exp(-((q - 0.845) / 0.012) ** 2)); c = mix(c, '#d8bfe6', 0.80 * np.exp(-((q - 0.868) / 0.010) ** 2)); return c * (1 + 0.12 * fbm(P, 1.4, 3))[..., None]
+    c = ramp(clamp(q / 0.86), [(0, '#6f2d92'), (0.45, '#642588'), (0.85, '#561d78'), (1, '#481765')]); c = mix(c, '#43135c', 0.65 * clamp(-streak * 1.5)); c = mix(c, '#b182cc', 0.88 * smooth(0.14, 0.62, streak)); c = mix(c, '#e2cbe8', 0.60 * fleck)
+    cort = ramp(clamp((q - 0.86) / 0.14), [(0, '#6c2f88'), (0.6, '#6f3080'), (0.86, '#652a60'), (1, '#4a1d38')]); c = mix(c, cort, smooth(0.85, 0.875, q)); c = mix(c, '#491560', 0.60 * np.exp(-((q - 0.842) / 0.016) ** 2)); c = mix(c, '#d3b2da', 0.55 * np.exp(-((q - 0.868) / 0.010) ** 2)); return c * (1 + 0.12 * fbm(P, 1.4, 3))[..., None]
 
 
 def cut_root():
+    """Lengthwise face. k runs from skin to skin, x along the axis."""
+    xe, _, w0, _, w1 = cut_edges()
     def fn(U, V):
-        k = V * 2 - 1; x, r = FX(U), np.maximum(FR(U), 0); d = dip(x); al = np.arcsin(np.clip(-d / np.maximum(r, 1e-6), -1, 1)); a = np.where(k < 0, math.pi + al, -al); w = np.maximum(r + skin(x, a, r) * ends(x), 0) * np.cos(al); y = k * w; rho = np.abs(k); P = np.stack([x, y, 0 * x], -1)
+        k = V * 2 - 1; x = FX(U); w = np.where(k < 0, np.interp(x, xe, w0), np.interp(x, xe, w1)); y = k * w; rho = np.abs(k); P = np.stack([x, y, 0 * x], -1)
         depth = 0.40 / np.maximum(w, 0.45); q = np.where(rho < 1 - depth, rho / np.maximum(1 - depth, 1e-3) * 0.86, 0.86 + (rho - 1 + depth) / depth * 0.14)
         kk = k + 0.05 * noise(np.stack([x * 0.35, k * 1.5, 0 * x], -1), 1.0, 7); s1 = noise(np.stack([x * 0.26, kk * 7.5, 0 * x], -1), 1.0, 6); s2 = noise(np.stack([x * 0.55, kk * 17, 0 * x], -1), 1.0, 8); streak = (0.75 * s1 + 0.55 * s2) * smooth(0.86, 0.72, q)
         f1, _, i = worley(np.stack([x * 1.1, y * 3.4, 0 * x], -1), 1.0, 3); fleck = 0.8 * smooth(0.26, 0.06, f1) * (i > 0.60) * smooth(0.84, 0.70, q)
-        fn.q, fn.streak, fn.fleck = q, streak, fleck; z = 0.050 * streak + 0.022 * fleck - 0.050 * np.exp(-((q - 0.855) / 0.016) ** 2) + 0.020 * smooth(0.87, 0.93, q) - 0.06 * smooth(0.965, 1, rho) ** 2; return x, y + bow(x), z * smooth(0, 0.5, w)
+        fn.q, fn.streak, fn.fleck = q, streak, fleck; z = 0.050 * streak + 0.022 * fleck - 0.026 * np.exp(-((q - 0.855) / 0.016) ** 2) + 0.012 * smooth(0.87, 0.93, q) - 0.06 * smooth(0.965, 1, rho) ** 2; return x, y + bow(x), z * smooth(0, 0.5, w)
     return surface(fn, 620, 400, lambda U, V, P: flesh(fn.q, fn.streak, fn.fleck, P), tag='cut', gloss=0.21)
 
 
 def slice_(center, radius, thick, R, k):
-    """A cross-cut disc with skin edge, ring and pale flecks strung along the radii."""
+    """A cross-cut disc: skin edge, cambium ring with beads of latex, and cloudy flesh crossed by short broken rays and scattered vessels."""
     rim = lambda a: radius * (1 + 0.030 * np.cos(a * 2 + 1.3 * k) + 0.022 * np.cos(a * 5 + 2 * k) + 0.022 * noise(np.stack([np.cos(a) * 1.6, np.sin(a) * 1.6, 0 * a + k], -1), 1.0, 7)); st = {}
+    rng = np.random.default_rng(40 + k); beads = [(TAU * rng.random(), 0.872 + 0.012 * rng.normal(), 0.030 + 0.030 * rng.random()) for _ in range(26)]
     def hf(x, y, rho, a):
         ca, sa = np.cos(a), np.sin(a); P = np.stack([x, y, 0 * x + 3 * k], -1); depth = 0.36 / radius; q = np.where(rho < 1 - depth, rho / (1 - depth) * 0.86, 0.86 + (rho - 1 + depth) / depth * 0.14); q = q + 0.012 * noise(np.stack([ca * 3, sa * 3, 0 * a + k], -1), 1.0, 2) * smooth(0.6, 0.85, q)
-        tw = a + 0.10 * noise(np.stack([rho * 3, 2 * ca, 2 * sa], -1), 1.0, 9); s1 = noise(np.stack([6.5 * np.cos(tw), 6.5 * np.sin(tw), rho * 1.7 + k], -1), 1.0, 6); s2 = noise(np.stack([13 * np.cos(tw), 13 * np.sin(tw), rho * 2.6 + k], -1), 1.0, 8); streak = (0.80 * s1 + 0.60 * s2) * smooth(0.86, 0.74, q) * smooth(0.03, 0.30, rho) + 0.55 * noise(P, 2.0, 5) * smooth(0.35, 0.05, rho)
-        b = (np.round(a / TAU * 34) / 34 * TAU); dew = np.exp(-((np.abs((a - b)) * rho * radius) / 0.045) ** 2 - ((q - 0.868) / 0.013) ** 2) * (np.random.default_rng(k + 9).random(35)[np.round(a / TAU * 34).astype(int) % 34] > 0.55); st['c'] = flesh(q, streak, dew, P)
-        return thick + 0.055 * streak * smooth(0, 0.3, rho) - 0.050 * np.exp(-((q - 0.852) / 0.016) ** 2) + 0.045 * dew - 0.06 * smooth(0.965, 1.0, rho) ** 2
-    top = section_disc(rim, hf, lambda x, y, rho, a: st['c'], 220, 640, tag=f'slice{k}', gloss=0.45)
+        cloud = fbm(P, 0.85, 4, 5); tw = a + 0.16 * noise(P, 1.1, 9); ray = noise(np.stack([15 * np.cos(tw), 15 * np.sin(tw), 5.5 * rho + k], -1), 1.0, 6) * smooth(0.10, 0.45, rho); streak = (1.15 * cloud + 0.46 * ray + 0.10 * np.cos(q * 26 + 1.5 * cloud) + 0.16 * smooth(0.60, 0.10, rho)) * smooth(0.86, 0.74, q)
+        f1, _, i = worley(P + 0.10 * noise(P, 3.0, 11)[..., None], 3.4, 4 + k); vessel = 0.7 * smooth(0.24, 0.02, f1) * (i > 0.40) * smooth(0.83, 0.74, q); bead = np.zeros(x.shape)
+        for ab, qb, rb in beads: d = np.hypot(((a - ab + math.pi) % TAU - math.pi) * rho * radius, (q - qb) / 0.86 * (radius - 0.36)); bead = np.maximum(bead, clamp(1 - (d / rb) ** 2) ** 0.5)
+        st['c'] = mix(flesh(q, streak, vessel, P), '#ead6e6', 0.80 * smooth(0.05, 0.55, bead)); return thick + 0.014 * streak - 0.022 * np.exp(-((q - 0.852) / 0.016) ** 2) + 0.045 * bead - 0.06 * smooth(0.965, 1.0, rho) ** 2
+    top = section_disc(rim, hf, lambda x, y, rho, a: st['c'], 260, 760, tag=f'slice{k}', gloss=0.3)
     def side(U, V): a = V * TAU; r = rim(a) * (1 + 0.014 * np.sin(U * math.pi)); return r * np.cos(a), r * np.sin(a), (thick - 0.06) * (1 - U)
     edge = surface(side, 26, 640, lambda U, V, P: mix('#6b2a49', '#984459', clamp(0.5 + fbm(P, 1.2, 3, k))), close_v=True, tag=f'rim{k}', gloss=0.3); return [move(m, R, center) for m in (top, edge)]
 
 
 def lean(toward, deg): return rot(0, 0, toward) @ rot(0, -deg, 0) @ rot(0, 0, -toward)
-def slices(): return slice_((2.75, -8.30, 0.36), 2.30, 0.62, lean(-45, 9), 2) + slice_((-1.35, -7.25, 0.66), 2.55, 0.66, lean(-15, 14.5), 1)
+def slices(): return slice_((2.75, -8.30, 0.42), 2.30, 0.62, lean(-45, 10.5), 2) + slice_((-1.35, -7.25, 0.60), 2.55, 0.66, lean(-15, 13), 1)
 
 
 # ---------------------------------------------------------------- vine and leaf
@@ -129,25 +150,31 @@ def heart_leaf(L):
     return surface(fn, 210, 620, col, tag='leaf', gloss=0.28)
 
 
-NECK, OUTW = T0 + R0 @ np.array([0, bow(0.0), dip(0.0)]), -(R0 @ np.array([1.0, 0, 0]))
-VINE = [(0.35, 8.75, 0.42), (2.0, 8.72, 0.50), (4.5, 8.22, 0.55), (6.9, 6.85, 0.62), (8.25, 5.05, 0.78), tuple(NECK + OUTW * 0.75 + np.array([0.05, 0.18, 0])), tuple(NECK - OUTW * 0.25)]
+NODE = T0 + R0 @ np.array([-1.3, bow(-1.3), dip(-1.3)])
+VINE = [(0.35, 8.75, 0.42), (2.0, 8.72, 0.50), (4.5, 8.22, 0.55), (6.9, 6.95, 0.62), (8.15, 5.45, 0.76), tuple(NODE), (8.50, 2.45, 0.50), (8.12, 1.45, 0.24)]
 
 
 def vine():
-    def bark(U, V, P): n = fbm(P, 1.4, 3, 4); return mix(mix(mix('#7d9150', '#8d5a68', clamp(0.35 + 1.1 * n + 0.25 * np.cos(V * TAU + 1))), '#8f6a4c', smooth(0.62, 0.90, U + 0.05 * n)), '#c9cf94', 0.30 * (np.cos(V * TAU * 5) > 0.55))
-    knot = lambda t: 0.10 * np.exp(-((t - 0.125) / 0.012) ** 2) + 0.07 * np.exp(-((t - 0.52) / 0.012) ** 2); out = [tube(VINE, lambda t: (0.205 - 0.025 * t + knot(t)) * (t < 0.999) * (t > 0.001), 420, 30, bark, 'vine', False, gloss=0.3)]
+    """The stem runs from the leaf down to its cut end. The storage root hangs by a thin stalk from the swollen node, among a few feeder roots."""
+    p = np.array(VINE); q = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(p, axis=0), axis=1))]); tn = q[5] / q[-1]
+    def bark(U, V, P): n = fbm(P, 1.4, 3, 4); c = mix(mix(mix('#7d9150', '#8d5a68', clamp(0.35 + 1.1 * n + 0.25 * np.cos(V * TAU + 1))), '#8f6a4c', smooth(0.50, 0.74, U + 0.05 * n)), '#c9cf94', 0.30 * (np.cos(V * TAU * 5) > 0.55) * smooth(0.80, 0.60, U)); return mix(mix(c, '#6d4c38', 0.45 * smooth(0.0, 0.5, noise(P * np.array([1.0, 1.0, 3.0]), 3.0, 8)) * smooth(0.6, 0.8, U)), '#d9c79c', smooth(0.990, 0.996, U))
+    knot = lambda t: 0.10 * np.exp(-((t - 0.105) / 0.011) ** 2) + 0.07 * np.exp(-((t - 0.43) / 0.011) ** 2) + 0.085 * np.exp(-((t - tn) / 0.016) ** 2); out = [tube(VINE, lambda t: (0.205 - 0.015 * t + knot(t)) * (t < 0.9985) * (t > 0.001), 460, 30, bark, 'vine', False, gloss=0.3)]
     st = np.array([(1.75, 8.72, 0.60), (1.15, 8.10, 0.90), (0.25, 7.10, 1.05), (-0.85, 6.30, 0.98), (-1.75, 5.92, 0.84)]); out.append(tube(st, lambda t: 0.125 - 0.02 * t + 0.07 * np.exp(-t * 14), 160, 22, lambda U, V, P: mix(mix('#7d9150', '#9a5a72', clamp(0.5 + fbm(P, 1.3, 3))), '#c0c98a', 0.30 * (np.cos(V * TAU * 4) > 0.5)), 'petiole', gloss=0.3))
     out.append(along(heart_leaf(6.4), [(-1.75, 5.92, 0.80), (-3.6, 5.30, 0.90), (-5.6, 4.25, 0.72), (-7.30, 2.85, 0.30)], 9, -14))
     out.append(tube([(1.80, 8.84, 0.68), (2.02, 9.14, 0.82), (2.42, 9.34, 0.78)], lambda t: 0.10 * np.sin(math.pi * (0.25 + 0.75 * t)) + 0.01, 40, 16, '#93a55c', 'bud', gloss=0.3)); return out
 
 
 def hairs():
-    """Feeder roots at the eyes, the tail and the neck."""
-    out = []; back = R0 @ np.array([1.0, 0, 0]); sd = R0 @ np.array([0, 1.0, 0])
-    for k, (x, side, L, ln) in enumerate([(9.6, -1, 1.5, 0.9), (12.9, -1, 1.7, 0.7), (14.1, 1, 1.6, 0.9), (15.0, -1, 1.1, 0.9)]):
-        r = float(np.interp(x, PROF[:, 0], PROF[:, 1])); p0 = R0 @ np.array([x, side * r * 0.96 + float(bow(x)), float(dip(x)) - 0.20 * r]) + T0; pts = []
-        for t in np.linspace(0, 1, 7): q = p0 + back * (ln * L * t + 0.10 * math.sin(4 * t + k)) + sd * side * L * (t * (1 - 0.35 * t) + 0.12 * math.sin(5 * t + 2 * k) * t); q[2] = lerp(p0[2], 0.07, float(smooth(0, 0.85, t))); pts.append(q)
-        out.append(tube(pts, lambda t: 0.038 * (1 - 0.90 * t), 110, 10, '#94694f', f'hair{k}'))
+    """Feeder roots along the storage root and at the node: they bend with the soil and thin to a thread on the paper."""
+    out = []; back = R0 @ np.array([1.0, 0, 0]); sd = R0 @ np.array([0, 1.0, 0]); rng = np.random.default_rng(8)
+    def thread(p, h, L, bend, r0, tag, k=8):
+        """A wire from p along heading h (radians in the plate), turned through `bend` by its end, with a slight waver."""
+        pts = [np.array(p, float)]
+        for j in range(k): f = (j + 0.5) / k; a = h + bend * f ** 1.3 + 0.13 * rng.normal(); q = pts[-1] + L / k * np.array([math.cos(a), math.sin(a), 0]); q[2] = lerp(p[2], 0.04, float(smooth(0, 0.6, (j + 1) / k))); pts.append(q)
+        out.append(tube(pts, lambda t: r0 * (1 - t) ** 1.3 + 0.009, 170, 12, '#94694f', tag))
+    for k, (x, side, L, lean_, bend, r0) in enumerate([(9.6, -1, 1.5, 55, 0.8, 0.030), (12.8, -1, 1.9, 58, -0.7, 0.034), (14.0, 1, 1.9, 48, 0.8, 0.032), (15.0, -1, 1.2, 72, 0.9, 0.026)]):
+        r = float(np.interp(x, PROF[:, 0], PROF[:, 1])); p0 = R0 @ np.array([x, side * r * 0.94 + float(bow(x)), float(dip(x)) - 0.20 * r]) + T0; t = math.radians(lean_); d = back * math.cos(t) + sd * side * math.sin(t); thread(p0, math.atan2(d[1], d[0]), L, bend, r0, f'hair{k}')
+    for k, (dx, dy, h, L, bend, r0) in enumerate([(0.10, 0.10, 0.15, 0.62, -1.0, 0.028), (0.08, -0.16, -0.70, 0.95, -0.7, 0.034), (-0.12, -0.42, -2.45, 1.3, 0.8, 0.032), (-0.30, -1.95, -2.75, 0.8, 0.7, 0.026)]): thread(NODE + np.array([dx, dy, -0.10 - 0.12 * k]), h, L, bend, r0, f'node{k}')
     return out
 
 

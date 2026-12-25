@@ -79,7 +79,7 @@
   "whole": "A whole black carrot with its leafy crown, and two slices",
   "section": "Cut lengthwise: purple outside, a pale line, then a violet to yellow-orange core",
   "width": 19.9,
-  "note": "One scale throughout; the root is 18 cm long. The leaves are short young ones. Some black carrots are purple to the center.",
+  "note": "One scale throughout; the root is 18.5 cm long. The leaves are short young ones. Some black carrots are purple to the center.",
   "parts": [
    {
     "text": "Purple phloem",
@@ -98,8 +98,8 @@
    },
    {
     "text": "Crown",
-    "x": 0.646,
-    "y": 0.337
+    "x": 0.648,
+    "y": 0.322
    },
    {
     "text": "Cut leaf stalk",
@@ -600,33 +600,33 @@
   "parts": [
    {
     "text": "Skin",
-    "x": 0.403,
-    "y": 0.436
+    "x": 0.786,
+    "y": 0.417
    },
    {
     "text": "Cortex",
-    "x": 0.45,
-    "y": 0.644
+    "x": 0.546,
+    "y": 0.622
    },
    {
     "text": "Cambium ring",
-    "x": 0.649,
-    "y": 0.582
+    "x": 0.655,
+    "y": 0.5655
    },
    {
     "text": "Violet flesh with paler streaks",
-    "x": 0.553,
-    "y": 0.522
+    "x": 0.54,
+    "y": 0.518
    },
    {
     "text": "Uncut tail",
-    "x": 0.184,
-    "y": 0.646
+    "x": 0.17,
+    "y": 0.645
    },
    {
     "text": "Slice across the root",
-    "x": 0.421,
-    "y": 0.796
+    "x": 0.405,
+    "y": 0.79
    }
   ]
  },
@@ -743,12 +743,12 @@
   "whole": "Three tart cherries on one spur, with two leaves and a cleaned stone",
   "section": "The front cherry halved: thin red skin, pale yellow flesh and a stone opened to show its kernel",
   "width": 8.55,
-  "note": "One scale throughout; the cherries are 2 cm wide. The leaves are drawn small.",
+  "note": "One scale throughout; the cherries are 2 cm wide. The leaves are drawn small and the stalks a little long.",
   "parts": [
    {
     "text": "Stalk cavity",
-    "x": 0.49,
-    "y": 0.648
+    "x": 0.52,
+    "y": 0.635
    },
    {
     "text": "Flesh",
@@ -762,13 +762,13 @@
    },
    {
     "text": "Kernel",
-    "x": 0.512,
+    "x": 0.511,
     "y": 0.716
    },
    {
     "text": "Skin",
-    "x": 0.605,
-    "y": 0.756
+    "x": 0.6045,
+    "y": 0.7555
    },
    {
     "text": "Cleaned stone",
