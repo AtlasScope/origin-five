@@ -2,9 +2,10 @@ import { useEffect, useRef, useState, type PointerEvent } from 'react'
 import { Press, type Ball } from './press'
 import { dpr, reducedMotion, useSize } from '../ui/useSize'
 
-export type Shape = { label: string; kind: 'molecule' | 'protein'; source: string; formula: string; mass: number | null; el: string; xyz: number[]; bonds: number[] }
+export type Shape = { label: string; kind: 'molecule' | 'protein' | 'crystal'; source: string; formula: string; mass: number | null; el: string; xyz: number[]; bonds: number[] }
 
 const RADIUS: Record<string, number> = { C: 0.36, O: 0.39, N: 0.39, S: 0.52, P: 0.5 }
+const TILT = 0.32 // resting tilt, radians
 const rgb = (h: string) => parseInt(h.slice(1), 16)
 const COLOR: Record<string, number> = { C: rgb('#a39a86'), O: rgb('#c8472c'), N: rgb('#3f6fae'), S: rgb('#d9a72c'), P: rgb('#e08f2e') }
 
@@ -19,9 +20,9 @@ export function ball(s: Shape): Ball {
 export function Molecule({ shape, className = '', max = 1 }: { shape: Shape; className?: string; max?: number }) {
   const box = useRef<HTMLDivElement>(null), cv = useRef<HTMLCanvasElement>(null), size = useSize(box), now = useRef(size), [on, setOn] = useState(false), [failed, setFailed] = useState(false)
   now.current = size
-  const s = useRef({ rx: -0.32, ry: 0.42, v: 0, vy: 0, raf: 0, last: 0, p: 0, t0: 0, drag: null as null | { x: number; y: number; t: number }, b: null as Ball | null })
+  const s = useRef({ rx: -TILT, ry: 0.42, v: 0, vy: 0, raf: 0, last: 0, p: 0, t0: 0, drag: null as null | { x: number; y: number; t: number }, b: null as Ball | null })
   const extent = useRef({ x: 1, y: 1 })
-  useEffect(() => { const b = ball(shape); s.current.b = b; extent.current = { x: Math.max(...b.atoms.map((a) => Math.hypot(a.x, a.z) + a.r)), y: Math.max(...b.atoms.map((a) => Math.hypot(a.y, a.z * 0.5) + a.r)) }; s.current.p = 0; s.current.t0 = 0; wake() }, [shape]) // eslint-disable-line
+  useEffect(() => { const b = ball(shape); s.current.b = b; extent.current = { x: Math.max(...b.atoms.map((a) => Math.hypot(a.x, a.z) + a.r)), y: Math.max(...b.atoms.map((a) => Math.abs(a.y) * Math.cos(TILT) + Math.hypot(a.x, a.z) * Math.sin(TILT) + a.r)) }; s.current.p = 0; s.current.t0 = 0; wake() }, [shape]) // eslint-disable-line
   useEffect(() => { const o = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { setOn(true); o.disconnect() } }, { rootMargin: '-8% 0px' }); o.observe(box.current!); return () => o.disconnect() }, [])
   const draw = () => {
     const q = s.current, c = cv.current, size = now.current, press = Press.get(); if (!c || !size || !q.b) return
@@ -51,7 +52,7 @@ export function Molecule({ shape, className = '', max = 1 }: { shape: Shape; cla
   const up = (e: PointerEvent) => { const q = s.current; if (q.drag && (e.timeStamp - q.drag.t > 80 || reducedMotion())) q.v = q.vy = 0; q.drag = null; wake() }
   const key = (e: React.KeyboardEvent) => { const d = e.key === 'ArrowLeft' ? -1 : e.key === 'ArrowRight' ? 1 : 0; if (d) { e.preventDefault(); s.current.ry += d * 0.35; wake() } }
   return (
-    <div ref={box} className={`molecule ${className}`} role="img" tabIndex={0} aria-label={`${shape.label}, ${shape.formula}. ${shape.kind === 'protein' ? 'Backbone of the protein, one bead per amino acid.' : 'Computed shape.'} Arrow keys turn it.`}
+    <div ref={box} className={`molecule ${className}`} role="img" tabIndex={0} aria-label={`${shape.label}, ${shape.formula}. ${{ protein: 'Backbone of the protein, one bead per amino acid.', crystal: 'Shape measured by X-ray.', molecule: 'Computed shape.' }[shape.kind]} Arrow keys turn it.`}
       onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onKeyDown={key}>
       {failed ? <p className="small">{shape.formula}</p> : <canvas ref={cv} aria-hidden="true" />}
     </div>

@@ -127,7 +127,7 @@ function Inside({ x }: { x: Exhibit }) {
       {drawn.length > 0 && <ul className={`molecules n${Math.min(drawn.length, 4)}`} tabIndex={0} aria-label="Molecules, turn them by dragging">{drawn.map((c) => { const s = SHAPES[c.shape!]; return (
         <li key={c.name}><Molecule shape={s} /><h3>{chem(c.name)}<Cite of={c.claims} /></h3><p>{c.job}</p><p className="small">{s.formula}{s.mass ? `, ${num(s.mass)} g/mol` : ''}. {atoms(s)} {s.source}</p></li>) })}</ul>}
       <div className="wrap">
-        {drawn.length > 0 && <p className="small">Each shape is one computed pose. Real molecules bend and turn.</p>}
+        {drawn.length > 0 && <p className="small">{drawn.some((c) => SHAPES[c.shape!].kind === 'crystal') ? 'The shape is one pose, measured in a crystal.' : 'Each shape is one computed pose.'} Real molecules bend and turn.</p>}
         {others.length > 0 && <ul className="others">{others.map((c) => <li key={c.name}><b>{chem(c.name)}.</b> {c.job}<Cite of={c.claims} /></li>)}</ul>}
         <Ranges all={x.measurements} />
       </div>

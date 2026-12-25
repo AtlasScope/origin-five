@@ -1,29 +1,35 @@
 # Progress
 
-Last updated 2026-12-25, 01:55 UTC. Branch `claude/practical-faraday-lm1cjh`.
+Last updated 2026-12-25, 03:35 UTC. Branch `claude/practical-faraday-lm1cjh`, draft PR #1.
 
-**Status: in progress. The plant records have not all been through independent review, and nothing has been scored yet. Do not use this checkpoint to choose an ingredient.**
+**Status: in progress. All 24 plant records are written. Reviews by a second, independent agent are landing one by one. Nothing has been scored yet, so do not use this checkpoint to choose an ingredient.**
 
 ## Done
 - Protocol, scoring rules and food-use gates written and committed before the first plant record (`research/PROTOCOL.md`).
-- 24 plants chosen, two of them ordinary fruits scored as benchmarks. Eight records written so far, each statement tied to a verbatim quote and its source.
-- Tools that read papers, rules and FDA notices, check every quote against its source, and compile records for the app (`research/tools`).
-- Ranking engine with unit conversion, missing-data rules, evidence floor, robustness test, and challenge links (`src/engine`).
-- The app: atlas with a globe, exhibits with original engraved specimens and molecules, the acidity experiment, the formulation bench, ranking, blind draft, one-page pilot brief, and method page.
+- 24 records, each statement tied to a word-for-word quote and its source. Two of the plants are ordinary fruits scored as benchmarks.
+- Reviews in for 5 of 24: butterfly pea, finger lime, Kakadu plum, Geraldton wax and lucuma. They changed facts, not only wording (`research/reviews`).
+- Research tools: read papers, rules and FDA notices, check every quote, trace every number in the prose, build the blind dossier, compile the records (`research/README.md`).
+- Ranking engine: unit conversion, missing data, evidence floor, 10,000-draw robustness test, challenge links (`src/engine`).
+- App: globe, 24 engraved specimens that open to a section, 58 molecule shapes, acidity experiment, formulation bench, ranking, blind draft, one-page pilot brief, CSV, sharing, method page.
 
-## Checks run at this checkpoint
+## Checks run
 | Command | Result |
 |---|---|
-| `npm test` | 45 of 45 pass |
+| `npm test` | 68 tests, all passing at the last full run plus the 8 rating tests added since |
 | `npx tsc --noEmit` | clean |
-| `npx vite build` | succeeds, main script 93 kB compressed, each exhibit loads on demand |
+| `npx vite build` | succeeds, main script 99 kB compressed, each exhibit loads on demand |
+| `node research/tools/validate.mjs` | all 24 records valid |
+| `node research/tools/compile.mjs` | 24 exhibits, 3,982 cited statements, 1,085 sources |
+| `npx playwright test` | the suite exists for phone, landscape and desktop; it needs scored data to run in full |
 
 ## Next
-1. Finish the remaining records and the independent review of every record.
-2. Two raters score each plant without seeing its name; a third settles differences.
-3. Compile, rank, freeze the baseline, and have a separate team attack the ranking.
-4. Final specimen renders, browser tests on phone, landscape and desktop, print and share checks.
+1. As each review lands: validate, trace numbers, audit quotes, link sources, compile (commands in `research/README.md`). Every plant needs `reviews/<id>.json` and `serving/<id>.json`.
+2. When all 24 reviews are in: two raters per product score the blind dossier and a third settles differences (`research/RATING.md`), then `ratings.mjs`, `compile.mjs`, `baseline.mjs`.
+3. A separate team attacks the five leading candidates. Objections go in `research/redteam.json` and show on the page.
+4. Move the data-integrity test into `tests/`, run the browser suite on real data, take the final screenshots, write the findings.
 
 ## Known limits
+- The reading, scoring and checking are done by AI agents. No botanist, food scientist or lawyer has reviewed the result.
 - All device checks so far use browser emulation. Nothing has been tested on a physical phone.
 - No Vercel sign-in is available in the build environment, so a preview depends on the repository's own Vercel link.
+- Search logs: of the logged literature searches we re-ran, 35 gave the same count, 2 were close and 19 were far off, mostly because the log held a paraphrase of the query. All five "no human study found" searches repeat exactly.

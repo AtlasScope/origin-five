@@ -7,6 +7,8 @@ broadest face looks at the reader. A real molecule bends and turns: the app says
 Miraculin and RuBisCO are proteins, so they are drawn as backbones: one bead per amino acid
 from AlphaFold models (CC BY 4.0). Miraculin is shown without its signal peptide. RuBisCO is
 built from eight large and eight small chains; one large chain of common duckweed is shown.
+Starch is a polymer. What is drawn is one measured coil, 13 glucose units long, from the X-ray
+structure of a 26-unit ring (PDB 1C58, 0.99 Å; doi 10.1073/pnas.96.8.4246).
 
 Usage: molecules.py [--fresh]    needs rdkit, numpy. Shapes already built are kept unless --fresh.
 """
@@ -28,6 +30,7 @@ LIST = [('ternatin-a1',       80436, 'Ternatin A1'), ('delphinidin-3-glucoside',
         ('cyanidin-3-glucosylrutinoside', 169588, 'Cyanidin 3-glucosylrutinoside'), ('peonidin-caffeoyl-hydroxybenzoyl', 178047, 'Peonidin 3-caffeoyl-p-hydroxybenzoyl sophoroside-5-glucoside'),
         ('corilagin', 3884, 'Corilagin'), ('procyanidin-b2', 75632, 'Procyanidin B2'), ('malic-acid', 30797, 'Malic acid'), ('globulol', 167415, 'Globulol'), ('2-phenylethanol', 49000, '2-Phenylethanol'), ('chlorogenic-acid', 16112, 'Chlorogenic acid'),
         ('tryptophan', 16828, 'Tryptophan'), ('lutein', 28838, 'Lutein'), ('linoleic-acid', 17351, 'Linoleic acid'), ('phytic-acid', 17401, 'Phytic acid'), ('cyanidin-3-sambubioside', 74811, 'Cyanidin 3-sambubioside'),
+        ('oleic-acid', 16196, 'Oleic acid'),
         ('6-gingerol', 10136, '6-Gingerol'), ('quercitrin', 17558, 'Quercitrin'), ('furfural', 34768, 'Furfural'), ('cyanidin-3-rhamnoside', 176110, 'Cyanidin 3-rhamnoside'), ('sweroside', 80907, 'Sweroside'), ('loganin', 15771, 'Loganin'),
         ('phylloquinone', 18067, 'Vitamin K1'), ('rosmarinic-acid', 50371, 'Rosmarinic acid'), ('geniposide', 5299, 'Geniposide'), ('beta-caryophyllene', 10357, 'Beta-caryophyllene'),
         # ChEBI has the black carrot pigment without its acid. Ferulic acid joins the free CH2OH of the glucose, which gives the published ion at m/z 919.
@@ -91,11 +94,36 @@ def protein(key, label, acc, first, note):
     return pack(key, label, f'UniProt {acc}, AlphaFold DB', f'{len(keep)} amino acids{note}', None, ['S' if ca[i][1] == 'CYS' else 'N' if ca[i][1] in ('HIS',) else 'C' for i in keep], P, bonds, 'protein')
 
 
+CRYSTALS = [('starch-coil', 'Starch, one coil of its chain', '1C58', 'A', range(1, 14), '13 glucose units')]
+
+
+def crystal(key, label, entry, chain, units, formula):
+    """A stretch of a sugar chain as measured. Its channel opens toward the reader."""
+    import shlex
+    cif = get(f'https://files.rcsb.org/download/{entry}.cif').decode().splitlines(); cols = [l.strip().split('.')[1] for l in cif if l.startswith('_atom_site.')]
+    rows = [dict(zip(cols, shlex.split(l))) for l in cif if l.startswith('HETATM')]
+    last = max(int(a['auth_seq_id']) for a in rows if a['label_asym_id'] == chain and a['label_comp_id'] == 'GLC')
+    # Unit i hands its O4 to unit i + 1, so the oxygen that closes the first unit belongs to the one before it.
+    keep = [a for a in rows if a['label_asym_id'] == chain and a['label_comp_id'] == 'GLC' and a['type_symbol'] != 'H' and a['label_alt_id'] in '.1'
+            and (int(a['auth_seq_id']) in units or (a['label_atom_id'] == 'O4' and int(a['auth_seq_id']) == (units[0] - 2) % last + 1))]
+    P = np.array([[float(a[f'Cartn_{c}']) for c in 'xyz'] for a in keep]); el = [a['type_symbol'] for a in keep]
+    D = np.linalg.norm(P[:, None] - P[None], axis=2); bonds = [(i, j, 1) for i in range(len(P)) for j in range(i + 1, len(P)) if D[i, j] < 1.68 and not el[i] == el[j] == 'O']
+    assert len(el) == 11 * len(units) + 1 and len(bonds) == 12 * len(units), (key, len(el), len(bonds))
+    link = np.array([p for p, a in zip(P, keep) if a['label_atom_id'] == 'O4']); step = link[6:] - link[:-6]; z = step.mean(0) / np.linalg.norm(step.mean(0))
+    x = np.cross([0.3, 1, 0.2], z); x /= np.linalg.norm(x); y = np.cross(z, x); Q = (P - P.mean(0)) @ np.array([z, x, y]).T
+    t = np.radians(72); Q = Q @ np.array([[np.cos(t), 0, -np.sin(t)], [0, 1, 0], [np.sin(t), 0, np.cos(t)]]).T
+    Q -= (Q.max(0) + Q.min(0)) / 2
+    # Molecule.tsx comes to rest turned by these two angles. Undo them, so the coil rests with its channel open to the reader.
+    a, b = -0.32, 0.735; M = np.array([[np.cos(b), 0, np.sin(b)], [np.sin(a) * np.sin(b), np.cos(a), -np.sin(a) * np.cos(b)], [-np.cos(a) * np.sin(b), np.sin(a), np.cos(a) * np.cos(b)]]); Q = Q @ M
+    return pack(key, label, f'Measured by X-ray in a ring-shaped relative of starch, PDB {entry}', formula, None, el, Q, bonds, 'crystal')
+
 if __name__ == '__main__':
     dst = os.path.join(ROOT, 'src/data/molecules.json'); have = {} if '--fresh' in sys.argv or not os.path.exists(dst) else json.load(open(dst))
     with ProcessPoolExecutor(3) as ex: new = dict(ex.map(small, [r for r in LIST if r[0] not in have]))
     for row in PROTEINS:
         if row[0] not in have: k, v = protein(*row); new[k] = v
-    out = {k: new.get(k) or have[k] for k in [r[0] for r in LIST + PROTEINS]}
+    for row in CRYSTALS:
+        if row[0] not in have: k, v = crystal(*row); new[k] = v
+    out = {k: new.get(k) or have[k] for k in [r[0] for r in LIST + PROTEINS + CRYSTALS]}
     json.dump(out, open(dst, 'w'), separators=(',', ':'))
     print(len(out), 'molecules', os.path.getsize(dst), 'bytes'); print({k: v['formula'] for k, v in out.items()})
