@@ -3,9 +3,11 @@ import { useSyncExternalStore } from 'react'
 /** Hash routing keeps the app static: any host can serve it and every state has a link. */
 export type Route = { path: string[]; query: URLSearchParams; key: string }
 
+/** A mangled link still has to open something, so a bad escape is read as plain text. */
+const plain = (s: string) => { try { return decodeURIComponent(s) } catch { return s } }
 function read(): Route {
   const raw = location.hash.replace(/^#\/?/, ''), [p, q = ''] = raw.split('?')
-  return { path: p.split('/').filter(Boolean).map(decodeURIComponent), query: new URLSearchParams(q), key: p }
+  return { path: p.split('/').filter(Boolean).map(plain), query: new URLSearchParams(q), key: p }
 }
 let now = read()
 const subs = new Set<() => void>()

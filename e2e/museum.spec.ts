@@ -143,5 +143,5 @@ test('without WebGL every plant is still drawn and reachable', async ({ page }) 
 })
 
 test('unknown addresses and broken links fail softly', async ({ page }) => {
-  for (const h of ['nowhere', 'plant/unicorn-root', 'pilot/sparkling/unicorn-root', 'draft?c=%%%', 'ranking?w=zzz&e=Q']) { await page.goto(`/#/${h}`); await page.reload(); await expect(page.locator('main h1').first()).toBeVisible() }
+  for (const h of ['nowhere', '%E0%A4%A', 'plant/%', 'plant/unicorn-root', 'pilot/sparkling/unicorn-root', 'draft?c=%%%', 'ranking?w=zzz&e=Q']) { await page.goto(`/#/${h}`); await page.reload(); await expect(page.locator('main h1').first()).toBeVisible() }
 })
