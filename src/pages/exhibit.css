@@ -101,7 +101,7 @@
 .crowd { margin-bottom: 10px; fill: var(--ink); overflow: visible }
 .trial-head b { font-size: 23px; font-weight: 600 }
 .lines { margin-top: 12px } .lines li { display: grid; grid-template-columns: 58px 1fr; border-top: 1px solid var(--rule-2); padding: 10px 0 } .lines li > b { font-weight: 600; padding-top: 4px; color: var(--ink-2) } .lines strong, .part strong { font-weight: 600 }
-.lines + p { margin-top: 12px }
+.lines + p { margin-top: 12px } .rule-form { margin-top: 24px; font-size: 21px; line-height: 1.2 } .rule-form + .lines { margin-top: 8px }
 .unknowns li { border-top: 1px dashed var(--ink-3); padding: 12px 0 } .unknowns { margin-top: 14px } .unknowns .small { margin-top: 5px }
 .doubt { font-size: 25px; line-height: 1.2; margin: 16px 0; padding-left: 14px; border-left: 3px solid var(--ink) }
 .changes li { border-top: 1px solid var(--rule-2); padding: 10px 0 } .changes s { color: var(--ink-3); text-decoration-thickness: 1px } .changes .small { margin-top: 3px }

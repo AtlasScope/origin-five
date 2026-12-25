@@ -151,8 +151,8 @@ export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {},
   return { ...keep, measurements: rec.measurements.map(measured), places: rec.places.map(({ iso3, ...p }) => p), claims, sources, why, cites, bench, review: review && { ...review, missed: review.missed.length }, ...extra }
 }
 
-/** Typographer's quotes for everything we wrote. Verbatim source quotes are never touched. */
-const curl = (t) => t.replace(/(^|[\s(\[“])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(\[“])'(?=\w)/g, '$1‘').replace(/'/g, '’')
+/** Typographer's quotes and true minus signs for everything we wrote. Verbatim source quotes are never touched. */
+export const curl = (t) => t.replace(/(^|[\s(\[“])-(?=\.?\d)/g, '$1−').replace(/(^|[\s(\[“])"/g, '$1“').replace(/"/g, '”').replace(/(^|[\s(\[“])'(?=\w)/g, '$1‘').replace(/'/g, '’')
 function typeset(v, key = '') {
   if (typeof v === 'string') return ['id', 'form', 'claim', 'cite', 'search', 'date', 'url', 'nutrient', 'unit', 'shape', 'pattern'].includes(key) ? v : curl(v)
   if (Array.isArray(v)) return key === 'claims' || key === 'briefs' ? v : v.map((x) => typeset(x, key))

@@ -1,8 +1,8 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { bare, num, span } from '../src/ui/num.ts'
-import { measured } from '../research/tools/compile.mjs'
+import { bare, lower, num, span } from '../src/ui/num.ts'
+import { curl, measured } from '../research/tools/compile.mjs'
 import { ROSTER } from '../src/data/roster.ts'
 
 const plants = ROSTER.map((r) => JSON.parse(readFileSync(new URL(`../src/data/plants/${r.id}.json`, import.meta.url), 'utf8')))
@@ -12,6 +12,8 @@ test('numbers print without false digits, and below zero with a true minus', () 
   assert.equal(span(26, 61.4), '26–61.4'); assert.equal(span(5, 5), '5'); assert.equal(span(null, 9), 'up to 9'); assert.equal(span(9, null), 'from 9'); assert.equal(span(null, null, 7.1), '7.1'); assert.equal(span(null, null), 'not reported')
   assert.equal(span(-2.83, -2.03), '−2.83 to −2.03', 'a dash between two minus signs cannot be read')
   assert.equal(bare('Two capsules a day. '), 'Two capsules a day')
+  assert.deepEqual(['A 12-week test', 'Ask FDA', 'FDA’s answer', 'HPLC of the juice'].map(lower), ['a 12-week test', 'ask FDA', 'FDA’s answer', 'HPLC of the juice'])
+  assert.equal(curl('from -11.32 to (-6.74), pH 3-4 and C-3 "kept"'), 'from −11.32 to (−6.74), pH 3-4 and C-3 “kept”')
 })
 test('the page gets the real unit, and every missing value as an explicit null', () => {
   const raw = { id: 'a', unit: 'other', unitText: 'µg/kg', typical: 754.7 }

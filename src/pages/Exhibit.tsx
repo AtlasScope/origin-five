@@ -1,4 +1,4 @@
-import { lazy, Suspense, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { Fragment, lazy, Suspense, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
 import { BRIEF, ENTRIES, PLATES, SUMMARY } from '../data/index.ts'
 import { CRITERION, GRADE, STATUS } from '../data/criteria.ts'
 import { loadPlant, type Exhibit, type Measurement, type Said, type Trial } from '../data/plant.ts'
@@ -82,7 +82,7 @@ function Label({ x }: { x: Exhibit }) {
         <div><dt>Part used</dt><dd>{x.foodPart}</dd></div>
         <div><dt>Family</dt><dd>{x.family}</dd></div>
         {x.otherNames.length > 0 && <div><dt>Also called</dt><dd>{x.otherNames.slice(0, 4).map((n, i) => <span key={n.name}>{i > 0 && ', '}<i>{n.name}</i> ({n.where})<Cite of={n.claims} /></span>)}</dd></div>}
-        {x.first && <div><dt>Oldest pressed specimen we found</dt><dd>{x.first.date}, {x.first.place}.{x.first.collector ? ` ${x.first.collector}.` : ''}{x.first.sure ? '' : ' Probably.'} <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a>{x.first.note && <span className="small"> {x.first.note}</span>}</dd></div>}
+        {x.first && <div><dt>Oldest pressed specimen we found</dt><dd>{x.first.date}, {x.first.place}.{x.first.collector ? ` ${x.first.collector}.` : ''} <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a><span className="small">{x.first.note ? ` ${x.first.note}` : ''}{x.first.date.startsWith('By') ? ' The exact year is unknown, so this is the latest it can be.' : x.first.sure ? '' : ' An undated sheet could be older.'}</span></dd></div>}
         {LABELS[x.id]?.note && <div><dt>The plate</dt><dd>{LABELS[x.id].note}</dd></div>}
         <div><dt>US foods naming it</dt><dd>{SUMMARY[x.id].labels === 0 ? 'None of 466,727' : `${SUMMARY[x.id].labels.toLocaleString('en-US')} of 466,727`}</dd></div>
       </dl>
@@ -103,7 +103,7 @@ function Verdict({ x, brief }: { x: Exhibit; brief: BriefId }) {
       <Switch value={brief} onChange={(v) => set({ brief: v })} />
       {!row || !b || !cells ? <p className="lead">{x.briefs.notes?.[brief] ?? 'No sensible use in this product, so it is not scored.'}</p> : <>
         <div className="v-head"><p className={`v-rank${row.open ? '' : ' held'}`}>{row.open ? <><b>{row.rank}</b><span className="small">of {n}</span></> : <b>Held</b>}</p>
-          <p>{b.job}{b.use.amount !== null ? <>, from {num(b.use.amount)} g per {BRIEF[brief].serving}</> : <>. The amount is unknown</>}.<Cite of={b.use.claims} /> {b.use.text}</p></div>
+          <p>{b.job}{b.use.amount === null ? '. The amount is unknown' : b.use.text.startsWith(`${num(b.use.amount)} g `) ? '' : `, at ${num(b.use.amount)} g per ${BRIEF[brief].serving}`}.<Cite of={b.use.claims} /> {b.use.text}</p></div>
         <p className={`v-gate${row.open ? '' : ' no'}`}><b className="data">{row.open ? 'Food use' : 'Held at the gate'}</b> {STATUS[gate.status]}. {gate.cite}.</p>
         <Bar parts={row.parts} h={18} />
         <ul className="v-cells">{CRITERIA.map((c) => { const part = row.parts.find((q) => q.id === c)!, cell = cells[c]; return (
@@ -228,11 +228,12 @@ const ruling = (r: Exhibit['regulatory'][number]) => {
     default: return r.market === 'US' ? `Nothing found for ${what || 'this use'}` : 'No approval found'
   }
 }
+/** What each rule says, kept under the form of the plant it speaks about. The form this product uses comes first. */
 function Rules({ x, brief }: { x: Exhibit; brief: BriefId }) {
-  const cite = SUMMARY[x.id].gate[brief].cite, rules = useMemo(() => { const w = (r: Exhibit['regulatory'][number]) => (r.market === 'US' && r.cite === cite && r.briefs.includes(brief) ? 0 : r.market === 'US' && r.briefs.includes(brief) ? 1 : r.market === 'US' ? 2 : 3); return [...x.regulatory].sort((a, b) => w(a) - w(b)) }, [x, brief, cite]), [shown, more] = useFirst(rules, 3, 'documents')
+  const cite = SUMMARY[x.id].gate[brief].cite, rules = useMemo(() => { const w = (r: Exhibit['regulatory'][number]) => (r.market === 'US' && r.cite === cite && r.briefs.includes(brief) ? 0 : r.market === 'US' && r.briefs.includes(brief) ? 1 : r.market === 'US' ? 2 : 3); const by = [...x.regulatory].sort((a, b) => w(a) - w(b)); return [...new Set(by.map((r) => r.form))].flatMap((f) => by.filter((r) => r.form === f)) }, [x, brief, cite]), [shown, more] = useFirst(rules, 3, 'documents'), forms = [...new Set(shown.map((r) => r.form))]
   return (
-    <Part title="What the rules say" id="rules"><ul className="lines">{shown.map((r) => <li key={r.market + r.form + r.use + r.cite}><b className="data">{r.market === 'other' ? 'Other' : r.market}</b>
-      <p><strong>{ruling(r)}.</strong> {r.text}<Cite of={r.claims} /> <span className="small">{r.cite}</span></p></li>)}</ul>{more}
+    <Part title="What the rules say" id="rules">{forms.map((f) => <Fragment key={f}>{x.forms.length > 1 && <h3 className="rule-form">{x.forms.find((y) => y.id === f)?.label ?? f}</h3>}<ul className="lines">{shown.filter((r) => r.form === f).map((r) => <li key={r.market + r.use + r.cite}><b className="data">{r.market === 'other' ? 'Other' : r.market}</b>
+      <p><strong>{ruling(r)}.</strong> {r.text}<Cite of={r.claims} /> <span className="small">{r.cite}</span></p></li>)}</ul></Fragment>)}{more}
       <p className="small">This is a reading of public documents, not legal advice.</p></Part>
   )
 }

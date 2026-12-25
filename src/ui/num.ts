@@ -12,7 +12,7 @@ export const span = (lo: number | null, hi: number | null, typical: number | nul
 /** Percent of a Daily Value, rounded the way a reader can use it. */
 export const dv = (p: number) => (p < 0.5 ? 'under 1%' : p < 10 ? `${+p.toFixed(1)}%` : `${Math.round(p)}%`)
 export const list = (a: string[]) => (a.length < 2 ? a.join('') : `${a.slice(0, -1).join(', ')} and ${a.at(-1)}`)
-export const lower = (t: string) => (/^[A-Z][a-z]/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t)
+export const lower = (t: string) => (/^(?:[A-Z][a-z]|A )/.test(t) ? t.charAt(0).toLowerCase() + t.slice(1) : t)
 export const upper = (t: string) => t.charAt(0).toUpperCase() + t.slice(1)
 /** A phrase from a record without its closing period, so a sentence can go on. */
 export const bare = (t: string) => t.trim().replace(/\.$/, '')
