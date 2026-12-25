@@ -10,11 +10,11 @@
 .sum table { width: 100%; font-size: 16px }
 .sum th, .sum td { padding: 8px 0 8px 12px; text-align: right; font-weight: 500; border-top: 1px solid var(--rule-2) }
 .sum th:first-child { text-align: left; padding-left: 0; font-weight: 600 }
-.sum tbody th { display: flex; align-items: center; gap: 9px }
+.sum .swatch { display: inline-block; margin-right: 9px; vertical-align: -2px }
 .sum thead th { border: 0; color: var(--ink-2); font-size: 13px; padding-block: 0 4px; font-weight: 500 }
 .sum tfoot tr:first-child > * { border-top: 1px solid var(--ink) }
 .sum tfoot b { font-size: 22px; font-weight: 680 }
-.sum tfoot th { font-weight: 500 }
+.sum tfoot th { font-weight: 500; text-wrap: balance }
 
 .qs { margin-top: 22px }
 .qs details { border-top: 1px solid var(--rule) }

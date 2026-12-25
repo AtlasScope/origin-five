@@ -181,7 +181,7 @@ function People({ x, brief }: { x: Exhibit; brief: BriefId }) {
   const sorted = useMemo(() => [...x.human].sort((a, b) => Number(b.controlled) - Number(a.controlled) || (b.n ?? 0) - (a.n ?? 0)), [x]), [shown, more] = useFirst(sorted, 3, 'studies')
   const tally = TALLY.map(([r, what]) => [x.human.filter((t) => t.result === r).length, what] as const).filter(([n]) => n > 0)
   return (
-    <Part title={x.human.length ? 'Tested in people' : 'Never tested in people'} id="people">
+    <Part title={x.human.length ? 'Tested in people' : 'No study in people found'} id="people">
       {x.noHumanEvidence && <p>{x.noHumanEvidence.text} <span className="small">We searched PubMed for “{x.noHumanEvidence.search}” on {x.noHumanEvidence.date} and got {x.noHumanEvidence.hits} results.</span></p>}
       {x.human.length > 1 && <p>{count(x.human.length)} studies. {tally.length === 1 ? `${x.human.length === 2 ? 'Both' : 'All'} ${tally[0][1]}` : upper(list(tally.map(([n, what]) => `${count(n).toLowerCase()} ${what}`)))}.</p>}
       <ul className="trials">{shown.map((t) => (
@@ -240,7 +240,7 @@ function Places({ x }: { x: Exhibit }) {
   )
 }
 const Tradition = ({ x }: { x: Exhibit }) => (x.tradition.length ? <Part title="Long-standing food use">{x.tradition.map((t) => <p key={t.text}><strong>{t.place}.</strong> {t.text}<Cite of={t.claims} /></p>)}</Part> : null)
-const Unknown = ({ x }: { x: Exhibit }) => <Part title="What nobody knows yet" id="unknown"><ul className="unknowns">{x.unknowns.map((u) => <li key={u.text}><p>{u.text}</p><p className="small">What would settle it: {lower(u.settle)}</p></li>)}</ul></Part>
+const Unknown = ({ x }: { x: Exhibit }) => <Part title="Still unknown" id="unknown"><ul className="unknowns">{x.unknowns.map((u) => <li key={u.text}><p>{u.text}</p><p className="small">What would settle it: {lower(u.settle)}</p></li>)}</ul></Part>
 
 const WORST = ['wrong', 'overstated', 'missing']
 function Second({ x }: { x: Exhibit }) {

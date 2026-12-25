@@ -64,7 +64,7 @@ export function Draft() {
           <div className="board-rows small" aria-hidden="true"><span />{CRITERIA.map((c) => <span key={c}>{CRITERION[c].name}</span>)}<span>US food use</span></div>
         </div>
       </fieldset>
-      <p className="draft-key small">Four squares is the best score. A question mark means nobody has measured it. Held means we found no US rule that covers this use.</p>
+      <p className="draft-key small">Four squares is the best score. A question mark means we found no measurement. Held means we found no US rule that covers this use.</p>
       <div className="draft-act">
         <p className="data" role="status">{hold ? <>Plant {h}: {SUMMARY[hold].use[brief]?.job ?? 'no defined job'}{SUMMARY[hold].labels > 0 ? `. ${SUMMARY[hold].labels.toLocaleString('en-US')} US foods name it` : '. No US food names it'}</> : 'Tap a card to look closer'}</p>
         <button className="act solid" disabled={!hold} onClick={back}>{round === 1 ? (h ? `Back plant ${h}` : 'Back a plant') : hold === picks[0] ? `Stay with ${h}` : `Switch to ${h}`}</button>

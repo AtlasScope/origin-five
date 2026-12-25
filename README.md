@@ -12,7 +12,7 @@ The share in the last column is how often the plant made the top five when we dr
 
 <!-- /picks -->
 
-AI agents did the reading, the scoring and the checking, under [rules fixed before the first plant record was written](research/PROTOCOL.md). No botanist, food scientist or food lawyer has reviewed the result. Nobody has made or tasted these products.
+AI agents did the reading, the scoring and the checking, under [rules fixed before the first plant record was written](research/PROTOCOL.md). No botanist, food scientist or food lawyer has reviewed the result. We have not made or tasted these products.
 
 ## Run it
 

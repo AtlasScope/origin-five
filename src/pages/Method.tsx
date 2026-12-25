@@ -69,7 +69,7 @@ export function Method() {
       {rows.length > 0 && (
         <section aria-labelledby="m-map">
           <h2 id="m-map">What is known, and how well</h2>
-          <p>One square per answer for {BRIEF[brief].long}. Darker means stronger evidence. An empty square means nobody has measured it.</p>
+          <p>One square per answer for {BRIEF[brief].long}. Darker means stronger evidence. A dashed square means we found no measurement.</p>
           <div className="map-key small">{GRADES.map((g) => <span key={g}><i className={`g g${g}`}>{g}</i>{GRADE[g]}</span>)}<span><i className="g g0">?</i>Unknown</span></div>
           <table className="map data"><thead><tr><th scope="col"><span className="vh">Plant</span></th>{CRITERIA.map((c) => <th key={c} scope="col"><span>{CRITERION[c].name}</span></th>)}</tr></thead>
             <tbody>{rows.map((r) => { const cells = SUMMARY[r.id].cells[brief]!; return <tr key={r.id} className={r.open ? '' : 'shut'}><th scope="row"><a href={href(`plant/${r.id}`)}>{r.name}</a></th>{CRITERIA.map((c) => <td key={c}><i className={`g g${cells[c].grade ?? 0}`}>{cells[c].grade ?? '?'}</i></td>)}</tr> })}</tbody>

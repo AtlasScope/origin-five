@@ -25,7 +25,7 @@ export type ColorSeries = {
   warning: string; table: string
 }
 export type Mark = { grams: number; kind: 'rule' | 'panel' | 'trial' | 'process'; label: string; text: string; claims: string[] }
-/** How the finished product would look. `photo` was read off a published photograph. `drawn` means nobody has measured or described it, so the color is ours. */
+/** How the finished product would look. `photo` was read off a published photograph. `drawn` means we found no measurement or description, so the color is ours. */
 export type Look = { hex: string; /** Set when the hue comes from the acidity series at this pH. */ pH?: number; word: string; basis: 'measured' | 'photo' | 'reported' | 'drawn'; text: string; claims: string[] }
 export type BenchItem = { ids: string[]; /** Only an average was published, so the weak lots are unknown. */ mean: boolean; nutrient: string; what: string; unit: string; low: number; high: number; lowDV: number; highDV: number }
 /**

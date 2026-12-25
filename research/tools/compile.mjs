@@ -105,7 +105,7 @@ export function cellsFor(rec, brief, rated, map, labels) {
   const top = best(rec, brief, map)[0], rows = top ? rec.measurements.filter((x) => top.ids.includes(x.id)) : []
   // A single published average hides the weak lots, so it cannot earn better than C.
   cells.delivery = delivery(top ? top.lowDV : null, top ? (top.mean ? 'C' : readGrade(rec, rows.flatMap((m) => m.claims))) : null, b.use.basis)
-  why.delivery = !top ? (b.use.amount == null ? 'Nobody has published a workable amount, so nutrients per serving cannot be worked out.' : 'No nutrient has been measured in the form this product would use.')
+  why.delivery = !top ? (b.use.amount == null ? 'We found no published amount for this product, so nutrients per serving cannot be worked out.' : 'We found no nutrient measured in the form this product would use.')
     : `${fmt(b.use.amount)} g brings ${top.lowDV < 1 ? 'under 1%' : `${top.mean ? 'about' : 'at least'} ${fmt(top.lowDV)}%`} of a Daily Value of ${lower(top.what)}, using ${top.mean ? 'the only average published' : 'the lowest value measured'}.`
   cites.delivery = [...new Set([...rows.flatMap((m) => m.claims), ...(b.use.amount == null ? [] : b.use.claims)])]
   const h = map?.human; cells.human = h ? human(h) : { points: null, grade: null }

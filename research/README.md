@@ -72,7 +72,7 @@ Then `python3 research/tools/market.py` rewrites `market.json`. One barcode coun
 
 - **Who read it.** Agents wrote, challenged and rated the records. They can share blind spots. A specialist should read any finalist before money is spent.
 - **What we could not open.** Papers behind a paywall were read as abstracts and graded C at best. FDA letters that exist only as scans or drafts are marked as unread.
-- **Search logs.** The records list the searches behind each "nobody has tested this". The five searches that support a claim of no human evidence reproduce exactly. Of the other logged searches that can be rerun, many were written from memory in slightly different words and return a different count. Treat those logs as a description of where we looked, not as an exact query history.
+- **Search logs.** The records list the searches behind each "we found no test". The five searches that support a claim of no human evidence reproduce exactly. Of the other logged searches that can be rerun, many were written from memory in slightly different words and return a different count. Treat those logs as a description of where we looked, not as an exact query history.
 - **Food use.** The gate is our reading of public US documents. A supplier may hold a private safety determination that nobody can look up.
 - **Labels.** Many labels say only "natural flavor" or "vegetable juice (color)". A low count is a floor.
 - **Blind rating.** Names and places were hidden, but an expert could still recognize some plants from their chemistry.
