@@ -1,0 +1,169 @@
+{
+ "id": "water-lentil",
+ "trials": [
+  {
+   "claim": "pea-n",
+   "form": "other",
+   "kind": "acute",
+   "grams": 64,
+   "why": "One meal of freeze-dried Lemna minor, not the powder in FDA's letter. Twelve people."
+  },
+  {
+   "claim": "spin-dose",
+   "form": "fresh",
+   "kind": "repeated",
+   "grams": 170,
+   "why": "Eleven days, 24 adults, fresh plants cooked in a warm meal."
+  },
+  {
+   "claim": "whey-design",
+   "form": "concentrate",
+   "kind": "acute",
+   "grams": 20,
+   "why": "Single doses of a Lemna protein concentrate and whey. Twelve people."
+  },
+  {
+   "claim": "mkp-design",
+   "form": "wolffia",
+   "kind": "acute",
+   "grams": null,
+   "why": "One test meal each. The dose is given as 30 g of protein, not grams of plant."
+  },
+  {
+   "claim": "mkg-design",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "A sugar-response test of one shake. The abstract gives neither the form nor the grams."
+  },
+  {
+   "claim": "mkt-design",
+   "form": "fresh",
+   "kind": "acute",
+   "grams": null,
+   "why": "A sugar-response test of raw plants in water, given in mL."
+  },
+  {
+   "claim": "mki-n",
+   "form": "fresh",
+   "kind": "repeated",
+   "grams": 100,
+   "why": "Eighteen months of a frozen-plant shake, but several other foods changed too."
+  }
+ ],
+ "measures": {
+  "protein-leaf": "leaf-protein",
+  "fiber-leaf": "leaf-protein",
+  "iron-leaf": "leaf-protein",
+  "copper-leaf": "leaf-protein",
+  "manganese-leaf": "leaf-protein",
+  "protein-powder": "powder",
+  "fiber-powder": "powder",
+  "manganese-powder": "powder",
+  "manganese-wolffia": "wolffia",
+  "iron-powder": "powder",
+  "iron-wolffia": "wolffia",
+  "vita-wolffia": "wolffia",
+  "vitk-wolffia": "wolffia",
+  "vitk-fresh": "fresh",
+  "vitk-concentrate": "concentrate",
+  "b12-wolffia": "wolffia",
+  "b12-concentrate": "concentrate"
+ },
+ "supplyGrade": "D",
+ "supplyWhy": "Output, shortage and bankruptcy come from trade press and the makers. No official figure was found.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 14.8,
+     "kind": "rule",
+     "label": "Top level for enhanced water",
+     "text": "4.1% of 360 g is the highest level the maker gave FDA for enhanced water. Soft drinks are not on the list.",
+     "claims": [
+      "f1256-water",
+      "a1256-notin"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#ebe6d6",
+    "word": "Milky, likely hazy",
+    "basis": "drawn",
+    "text": "Nobody has shown this protein in a soda. Its maker calls the powder white, and most related leaf proteins do not dissolve fully at pH 3, so we drew it cloudy.",
+    "claims": [
+     "f1256-white",
+     "nw-fig",
+     "lv-high"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 7.2,
+     "kind": "rule",
+     "label": "Level in FDA's letter",
+     "text": "3% of 240 g is the highest level the maker gave FDA for fruit smoothies.",
+     "claims": [
+      "f1256-smoothie",
+      "f1256-noq"
+     ]
+    },
+    {
+     "grams": 14.1,
+     "kind": "rule",
+     "label": "High-end intake for a whole day",
+     "text": "The maker told FDA that heavy eaters would get 14.1 g a day from all the listed foods together. One bottle at this level would use all of it.",
+     "claims": [
+      "f1256-exposure"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#ecc48d",
+    "word": "Paler than the fruit alone",
+    "basis": "drawn",
+    "text": "Nobody has published a photo or color reading of a smoothie with this protein. Its maker calls the powder white, so we drew a mango base made a little paler.",
+    "claims": [
+     "f1256-white"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 1.05,
+     "kind": "rule",
+     "label": "Cracker level in the 2018 filing",
+     "text": "3.5% of 30 g is the level the maker listed for crackers.",
+     "claims": [
+      "n742-crackers",
+      "f742-noq"
+     ]
+    },
+    {
+     "grams": 1.29,
+     "kind": "rule",
+     "label": "Chip level in the 2018 filing",
+     "text": "4.3% of 30 g is the level the maker listed for corn and potato chips.",
+     "claims": [
+      "n742-chips",
+      "f742-noq"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#9ca267",
+    "word": "Muted leaf green",
+    "basis": "reported",
+    "text": "The powder's maker says it colors food at normal use levels. Frying dulled the green of a related Wolffia powder, so expect a muted shade.",
+    "claims": [
+     "n742-tint",
+     "f742-green",
+     "wf-fry"
+    ]
+   }
+  }
+ }
+}
