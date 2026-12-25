@@ -1,0 +1,202 @@
+{
+ "id": "purple-sweet-potato",
+ "date": "2026-12-25",
+ "claimsChecked": 176,
+ "sourcesOpened": 90,
+ "changes": [
+  {
+   "field": "briefs.sparkling.stability",
+   "was": "Grade B. Tests disagree, and one variety kept 80% of its color through 18 hours of UV light",
+   "now": "Grade C. An extract lost 87% of its pigment in six months under fluorescent light and 51% in the dark",
+   "why": "The longest light test on this color was missing. The good light figure was the best of three varieties under a 254 nm lamp, which is not store light.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.anth-concentrate, briefs.sparkling.use",
+   "was": "0.3 to 1.6 mL a can of a 27 mg/mL concentrate",
+   "now": "Cut. The 1 g dose is now called our guess",
+   "why": "That liquid was refined in the lab with acetone and an acid column, then given to rats. It was not a food ingredient.",
+   "severity": "wrong"
+  },
+  {
+   "field": "hook",
+   "was": "More pigment, worse eating",
+   "now": "'Ayamurasaki' does not eat well, but 'Fukumurasaki' is excellent",
+   "why": "The same ministry table praises another deep purple variety, so the rule did not hold.",
+   "severity": "overstated"
+  },
+  {
+   "field": "safety[0]",
+   "was": "EFSA could not set a daily limit. Severity note",
+   "now": "EFSA could not reach a safety conclusion for any source but grape skin and blackcurrant. Severity watch",
+   "why": "The record left out the panel's main finding, which leaves this root's color without a clear EFSA verdict.",
+   "severity": "overstated"
+  },
+  {
+   "field": "regulatory[3]",
+   "was": "EFSA counted purple sweet potato among the common sources of E 163",
+   "now": "Color makers told EFSA so",
+   "why": "The sentence reports what the makers' trade group said. It is not EFSA's finding.",
+   "severity": "wrong"
+  },
+  {
+   "field": "regulatory[1], briefs.smoothie.job",
+   "was": "Dried root is food. Smoothie job: pink-lilac color and body",
+   "now": "Dried root is food, not a color. Smoothie job: body, with a pink tint",
+   "why": "Under 21 CFR 70.3(f) a food added for its color is a color additive. The color rule lists juice and a water infusion, not milled root.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.copper-powder, measurements.copper-flour",
+   "was": "No copper value",
+   "now": "3.68 to 7.36 mg per kg in 16 purple types, and 0.43 mg per 100 g in an Indonesian flour",
+   "why": "This raises a score. The snack's Delivery floor goes from 3.4% of a Daily Value (manganese) to 8.6% (copper), or from 1 point to 2.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.manganese-all, manganese-powder, fiber-powder and four more",
+   "was": "Averages only, with a manganese floor of 3.72 mg per kg from 86 types of every flesh color",
+   "now": "Ranges for the 16 purple types alone. Manganese is 6.55 to 20.02 mg per kg",
+   "why": "The supplement lists every type. The audit tool cannot open it, so these ranges were read outside the tool and checked against the averages in the text.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.potassium-flour, magnesium-flour, iron-powder",
+   "was": "One lab for potassium and magnesium, two for iron",
+   "now": "A second lab found about a quarter of the first lab's potassium and magnesium. Iron now differs almost ninefold across three labs",
+   "why": "One lab carried most of the mineral case.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.snack.function, briefs.snack.use",
+   "was": "75% purple flour was the top-scoring blend",
+   "now": "50%, 75% and 100% did not clearly differ, and the tasters had been told the ingredients",
+   "why": "The paper's own statistics show a tie, and the test was not blind. Fiber is now the value measured in the flakes, 6.00 g per 100 g.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.objection, behavior.taste[3]",
+   "was": "Bars with 80% to 90% purple sweet potato scored low",
+   "now": "Those bars were made from steamed root, and they turned brown outside when baked at 160 °C",
+   "why": "The record gave the taste scores but not the browning, which a snack buyer would notice at once.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie.function",
+   "was": "Water held rose from 49% to 66%, and a serving adds 0.7 to 1.6 g of fiber",
+   "now": "Day 30 added (46% to 55%), no taste panel, and 0.2 to 1.6 g of fiber",
+   "why": "The record gave day 0 only and skipped its own lowest fiber lab.",
+   "severity": "overstated"
+  },
+  {
+   "field": "human[0]",
+   "was": "Liver markers, mainly GGT, fell against placebo",
+   "now": "GGT was lower at week 8 (P=0.014) but not clearly at week 4 (P=0.081). One author is listed at Yakult in other papers",
+   "why": "The full PubMed abstract gives the week 4 miss. The author's link to the drink maker was not disclosed in what we could read.",
+   "severity": "overstated"
+  },
+  {
+   "field": "human[2]",
+   "was": "Blood pressure and ALT only",
+   "now": "GGT did not change, and nausea and a change in bowel habits were possibly linked to the drink",
+   "why": "GGT is the marker the other two trials rest on, so its failure here matters.",
+   "severity": "missing"
+  },
+  {
+   "field": "human[3], human[4]",
+   "was": "Two blood sugar tests appeared only as safety notes",
+   "now": "Both are listed as studies: 77.4 for the purple snack, about 84 for boiled root",
+   "why": "They are controlled tests in people, and one used the snack form. The Human score does not change.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.gi-boiled",
+   "was": "Glycemic index of boiled root: 84",
+   "now": "The same figure, marked approximate",
+   "why": "The authors call it an indication, because they did not measure available carbohydrate.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.objection",
+   "was": "One sparkling energy drink lists the color",
+   "now": "Rockstar and Gatorade have listed it too",
+   "why": "In the US label file, 23 of 25 ready-to-drink products with this root use it as a color. It is not a new idea in drinks.",
+   "severity": "overstated"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A six-month storage test of the color at 25 and 37 °C, in the dark and under fluorescent light. Only the abstract was open, and it gives no pH.",
+   "claims": [
+    "six-set",
+    "six-loss",
+    "six-more"
+   ]
+  },
+  {
+   "text": "A 15-day test aimed at sparkling drinks. It reports under 5% pigment loss at 4 or 25 °C, in light or dark, for an alcohol and citric acid extract.",
+   "claims": [
+    "chen-why",
+    "chen-set",
+    "chen-loss",
+    "chen-how"
+   ]
+  },
+  {
+   "text": "A heating test in real juices. The pigment lasted longer in apple and pear juice than in orange, lemon or grapefruit.",
+   "claims": [
+    "jui-list",
+    "jui-best"
+   ]
+  },
+  {
+   "text": "Whey protein protected the pigment from heat but sped up its color loss in a model drink.",
+   "claims": [
+    "whey-fade",
+    "whey-store"
+   ]
+  },
+  {
+   "text": "Extract dried onto soy, peanut or rice protein held its polyphenols for 24 weeks at up to 37 °C, with no color change seen.",
+   "claims": [
+    "dry-24",
+    "dry-how",
+    "dry-temp"
+   ]
+  },
+  {
+   "text": "A second yogurt study, with 2% powder in set yogurt for 10 days.",
+   "claims": [
+    "set-dose",
+    "set-hold",
+    "set-days"
+   ]
+  },
+  {
+   "text": "Glass held the color of a baked root nectar best of three packages.",
+   "claims": [
+    "nec-glass",
+    "nec-packs"
+   ]
+  },
+  {
+   "text": "A 2025 analysis of Indonesian purple flour, with potassium, magnesium and copper.",
+   "claims": [
+    "ind-k",
+    "ind-mg",
+    "ind-cu",
+    "ind-dry"
+   ]
+  },
+  {
+   "text": "US labels for Rockstar, Gatorade and a berry yogurt that list the root as a color.",
+   "claims": [
+    "lab-rock",
+    "lab-gator",
+    "lab-yog"
+   ]
+  }
+ ],
+ "doubt": "In the longest light test found, a color extract lost 87% of its pigment in six months under fluorescent light, and 51% in the dark. The liver trials that look good used a Japanese bottled drink with at least 9 times the pigment of a colored can, and people linked to its maker took part in them.",
+ "verdict": "weaker than claimed"
+}

@@ -6,10 +6,11 @@
  "family": "Convolvulaceae",
  "foodPart": "Storage root with purple flesh",
  "hook": {
-  "text": "More pigment, worse eating. Across nine varieties, high-pigment roots scored lower for taste, and Japan's farm ministry says its pigment variety does not eat well.",
+  "text": "The purple root bred for color is not the one to eat. Japan's farm ministry says 'Ayamurasaki' does not eat well, but calls 'Fukumurasaki' excellent.",
   "claims": [
-   "steam-bitter",
-   "maff-taste"
+   "maff-taste",
+   "maff-good",
+   "steam-bitter"
   ]
  },
  "summary": {
@@ -411,23 +412,6 @@
    ]
   },
   {
-   "id": "anth-concentrate",
-   "what": "Anthocyanins in a refined concentrate",
-   "form": "Concentrate made for a Yakult absorption study",
-   "subject": "extract",
-   "min": null,
-   "max": null,
-   "typical": 27,
-   "unit": "g/L",
-   "basis": "solution",
-   "converted": "27 mg per mL equals 27 g per L.",
-   "method": "HPLC",
-   "year": 2004,
-   "claims": [
-    "har-conc"
-   ]
-  },
-  {
    "id": "anth-trialdrink",
    "what": "Anthocyanins in trial drinks",
    "form": "Bottled root drinks from Japan",
@@ -465,37 +449,41 @@
   },
   {
    "id": "cqa-powder",
-   "what": "Caffeoylquinic acids, mean of 16 purple types",
+   "what": "Caffeoylquinic acids, 16 purple types",
    "form": "Whole root, dried at 60 °C and milled",
    "subject": "whole food",
-   "min": null,
-   "max": null,
+   "min": 3.03,
+   "max": 14.12,
    "typical": 8.17,
    "unit": "g/kg",
    "basis": "dry",
    "n": 16,
    "method": "HPLC",
    "year": 2024,
+   "converted": "Range read from the paper's supplementary Table S1 (types 71 to 86, all purple). The mean is in the text.",
    "claims": [
-    "acc-high"
+    "acc-high",
+    "acc-supp"
    ]
   },
   {
    "id": "fiber-powder",
-   "what": "Dietary fiber, mean of 16 purple types",
+   "what": "Dietary fiber, 16 purple types",
    "nutrient": "fiber",
    "form": "Whole root, dried at 60 °C and milled",
    "subject": "whole food",
-   "min": null,
-   "max": null,
+   "min": 13.05,
+   "max": 19.09,
    "typical": 16.4,
    "unit": "g/100 g",
    "basis": "dry",
    "n": 16,
    "method": "Enzymatic-gravimetric, AOAC 991.43",
    "year": 2024,
+   "converted": "Range read from the paper's supplementary Table S1 (types 71 to 86, all purple). The mean is in the text.",
    "claims": [
-    "acc-low"
+    "acc-low",
+    "acc-supp"
    ]
   },
   {
@@ -571,6 +559,24 @@
    ]
   },
   {
+   "id": "fiber-flakes",
+   "what": "Dietary fiber in the best-liked flakes",
+   "nutrient": "fiber",
+   "form": "Flakes with 75% purple flour, cooked at 200 °C",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 6.0,
+   "unit": "g/100 g",
+   "basis": "not stated",
+   "method": "Method not given; the table adds up to 100 without its moisture, so read as dry",
+   "year": 2026,
+   "claims": [
+    "fl-fiber",
+    "fl-cook"
+   ]
+  },
+  {
    "id": "fiber-africa",
    "what": "Dietary fiber, four southern African types",
    "nutrient": "fiber",
@@ -591,91 +597,154 @@
   },
   {
    "id": "manganese-powder",
-   "what": "Manganese, mean of 16 purple types",
+   "what": "Manganese, 16 purple types",
    "nutrient": "manganese",
    "form": "Whole root, dried at 60 °C and milled",
    "subject": "whole food",
-   "min": null,
-   "max": null,
+   "min": 6.55,
+   "max": 20.02,
    "typical": 11.4,
    "unit": "mg/kg",
    "basis": "dry",
    "n": 16,
    "method": "ICP-MS",
    "year": 2024,
+   "converted": "Range read from the paper's supplementary Table S1 (types 71 to 86, all purple). The mean is in the text.",
    "claims": [
-    "acc-low"
+    "acc-low",
+    "acc-supp"
    ]
   },
   {
-   "id": "manganese-all",
-   "what": "Manganese, 86 types of every flesh color",
-   "nutrient": "manganese",
-   "form": "Whole root, dried at 60 °C and milled; not purple only",
+   "id": "copper-powder",
+   "what": "Copper, 16 purple types",
+   "nutrient": "copper",
+   "form": "Whole root, dried at 60 °C and milled",
    "subject": "whole food",
-   "min": 3.72,
-   "max": 37.3,
-   "typical": 15.0,
+   "min": 3.68,
+   "max": 7.36,
+   "typical": null,
    "unit": "mg/kg",
    "basis": "dry",
-   "n": 86,
-   "method": "ICP-MS; the low end is a cautious floor for purple types",
+   "n": 16,
+   "method": "ICP-MS",
    "year": 2024,
+   "converted": "Read from the paper's supplementary Table S1 (types 71 to 86, all purple). The text gives 3.03 to 10.4 for all 86 types.",
    "claims": [
-    "acc-mn"
+    "acc-mn",
+    "acc-supp"
+   ]
+  },
+  {
+   "id": "copper-flour",
+   "what": "Copper in Indonesian flour",
+   "nutrient": "copper",
+   "form": "Flour from 'Ayamurasaki' roots, oven-dried at 70 °C",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 0.43,
+   "unit": "mg/100 g",
+   "basis": "as sold",
+   "method": "Atomic absorption",
+   "year": 2025,
+   "claims": [
+    "ind-cu",
+    "ind-dry"
    ]
   },
   {
    "id": "potassium-powder",
-   "what": "Potassium, mean of 16 purple types",
+   "what": "Potassium, 16 purple types",
    "nutrient": "potassium",
    "form": "Whole root, dried at 60 °C and milled",
    "subject": "whole food",
-   "min": null,
-   "max": null,
+   "min": 6.53,
+   "max": 22.85,
    "typical": 13.8,
    "unit": "g/kg",
    "basis": "dry",
    "n": 16,
    "method": "ICP-MS",
    "year": 2024,
+   "converted": "Range read from the paper's supplementary Table S1 (types 71 to 86, all purple). The mean is in the text.",
    "claims": [
-    "acc-high"
+    "acc-high",
+    "acc-supp"
+   ]
+  },
+  {
+   "id": "potassium-flour",
+   "what": "Potassium in Indonesian flour",
+   "nutrient": "potassium",
+   "form": "Flour from 'Ayamurasaki' roots, oven-dried at 70 °C",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 339.65,
+   "unit": "mg/100 g",
+   "basis": "as sold",
+   "method": "Atomic absorption; about a quarter of the Chinese lab's mean",
+   "year": 2025,
+   "claims": [
+    "ind-k",
+    "ind-dry"
    ]
   },
   {
    "id": "magnesium-powder",
-   "what": "Magnesium, mean of 16 purple types",
+   "what": "Magnesium, 16 purple types",
    "nutrient": "magnesium",
    "form": "Whole root, dried at 60 °C and milled",
    "subject": "whole food",
-   "min": null,
-   "max": null,
+   "min": 0.74,
+   "max": 1.85,
    "typical": 1.1,
    "unit": "g/kg",
    "basis": "dry",
    "n": 16,
    "method": "ICP-MS",
    "year": 2024,
+   "converted": "Range read from the paper's supplementary Table S1 (types 71 to 86, all purple). The mean is in the text.",
    "claims": [
-    "acc-high"
+    "acc-high",
+    "acc-supp"
+   ]
+  },
+  {
+   "id": "magnesium-flour",
+   "what": "Magnesium in Indonesian flour",
+   "nutrient": "magnesium",
+   "form": "Flour from 'Ayamurasaki' roots, oven-dried at 70 °C",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 26.12,
+   "unit": "mg/100 g",
+   "basis": "as sold",
+   "method": "Atomic absorption; about a quarter of the Chinese lab's mean",
+   "year": 2025,
+   "claims": [
+    "ind-mg",
+    "ind-dry"
    ]
   },
   {
    "id": "iron-powder",
-   "what": "Iron, two labs that disagree",
+   "what": "Iron, three labs that disagree",
    "nutrient": "iron",
    "form": "Dried root powder",
    "subject": "whole food",
-   "min": 20.8,
+   "min": 15.5,
    "max": 134,
    "typical": null,
    "unit": "mg/kg",
    "basis": "dry",
-   "converted": "2.08 mg/100 g is 20.8 mg/kg. 0.134 g/kg is 134 mg/kg. The labs differ sixfold.",
+   "converted": "1.55 mg/100 g is 15.5 mg/kg. 0.134 g/kg is 134 mg/kg, a mean of 16 types. The labs differ almost ninefold.",
    "method": "ICP; soil on roots milled whole may explain the high value",
    "year": 2024,
    "claims": [
+    "xz-fe",
     "saf-fe",
     "acc-low"
    ]
@@ -752,19 +821,21 @@
   },
   {
    "id": "sugar-powder",
-   "what": "Soluble sugars, mean of 16 purple types",
+   "what": "Soluble sugars, 16 purple types",
    "form": "Whole root, dried at 60 °C and milled",
    "subject": "whole food",
-   "min": null,
-   "max": null,
+   "min": 14.93,
+   "max": 29.04,
    "typical": 21.4,
    "unit": "g/100 g",
    "basis": "dry",
    "n": 16,
    "method": "HPLC, as fructose, glucose and sucrose",
    "year": 2024,
+   "converted": "Range read from the paper's supplementary Table S1 (types 71 to 86, all purple). The mean is in the text.",
    "claims": [
-    "acc-low"
+    "acc-low",
+    "acc-supp"
    ]
   },
   {
@@ -787,7 +858,7 @@
   {
    "id": "halflife-25",
    "what": "Pigment half-life at 25 °C, pH 4 and pH 3",
-   "form": "Purified pigment in buffer",
+   "form": "Purified pigment in buffer, kept in the dark",
    "subject": "extract",
    "min": 15.44,
    "max": 29.04,
@@ -798,7 +869,25 @@
    "year": 2024,
    "claims": [
     "ph-four",
-    "ph-three"
+    "ph-three",
+    "ph-dark"
+   ]
+  },
+  {
+   "id": "loss-six-months",
+   "what": "Pigment lost in six months at 25 °C",
+   "form": "Color extract, in the dark and under fluorescent light",
+   "subject": "extract",
+   "min": 50.7,
+   "max": 87.0,
+   "typical": null,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "From the abstract, which gives no pH. In the dark at 37 °C the loss was 89.0%",
+   "year": 2019,
+   "claims": [
+    "six-set",
+    "six-loss"
    ]
   },
   {
@@ -836,14 +925,14 @@
   {
    "id": "uv-left",
    "what": "Color left after 18 hours of UV light",
-   "form": "Pigment from 'Kankei 55' roots at pH 3.16",
+   "form": "Pigment from three purple varieties at pH 3.16",
    "subject": "extract",
-   "min": null,
-   "max": null,
-   "typical": 80,
+   "min": 68,
+   "max": 80,
+   "typical": null,
    "unit": "%",
    "basis": "solution",
-   "method": "Absorbance, share of the starting color",
+   "method": "Absorbance after UV light at 254 nm, share of the starting color",
    "year": 1996,
    "claims": [
     "hay-uv",
@@ -971,7 +1060,7 @@
   },
   {
    "id": "gi-boiled",
-   "what": "Glycemic index of boiled purple root",
+   "what": "Glycemic index of boiled purple root, approximate",
    "form": "Whole root boiled 30 minutes",
    "subject": "finished serving",
    "min": null,
@@ -981,11 +1070,12 @@
    "unitText": "glycemic index",
    "basis": "as sold",
    "n": 10,
-   "method": "Blood glucose in 10 people, glucose syrup as reference",
+   "method": "Blood glucose in 10 people against glucose; available carbohydrate was not measured",
    "year": 2022,
    "claims": [
     "gi-boiled",
-    "gi-ten"
+    "gi-ten",
+    "gi-approx"
    ]
   },
   {
@@ -1051,11 +1141,25 @@
     ]
    },
    {
-    "text": "Stirred into yogurt near pH 4.4, the powder read pink to lilac.",
+    "text": "Stirred into yogurt at 2% to 6%, the powder gave pinks of different strength.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "yog-pink"
+     "yog-shade",
+     "yog-dose"
+    ]
+   },
+   {
+    "text": "Cooked snacks come out muted. By color meter, flakes with 75% purple flour were a dusty mauve and biscuits with 30% a dark plum. Neither was a bright purple.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "fl-tint-l",
+     "fl-tint-a",
+     "fl-tint-b",
+     "bi-tint-l",
+     "bi-tint-a",
+     "bi-tint-b"
     ]
    }
   ],
@@ -1071,15 +1175,16 @@
     ]
    },
    {
-    "text": "Japan's farm ministry says the eating quality of 'Ayamurasaki', a variety bred for pigment, is not good.",
+    "text": "Variety decides. Japan's farm ministry says the pigment root 'Ayamurasaki' does not eat well. It calls 'Fukumurasaki', deep purple when steamed, sweet, moist and excellent to eat.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
-     "maff-taste"
+     "maff-taste",
+     "maff-good"
     ]
    },
    {
-    "text": "US tasters accepted sweet potatoes with unfamiliar flesh colors. They disliked bitterness, an astringent feel and leftover fibers.",
+    "text": "Tasters accepted sweet potatoes with unfamiliar flesh colors. They disliked bitterness, an astringent feel and leftover fibers.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
@@ -1088,13 +1193,17 @@
     ]
    },
    {
-    "text": "Snacks do not always win. Forty tasters gave a commercial bar 4.38 of 5 for taste. Bars with 80% to 90% purple sweet potato and soy scored 2.72 to 3.00.",
+    "text": "Snacks do not always win. Forty tasters gave a commercial bar 4.38 of 5 for taste. Bars of steamed purple root and soy scored 2.72 to 3.00. They baked brown outside and stayed purple inside.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
+     "bar-who",
      "bar-shop",
      "bar-p1",
-     "bar-p2"
+     "bar-p2",
+     "bar-make",
+     "bar-brown",
+     "bar-inside"
     ]
    }
   ],
@@ -1127,24 +1236,35 @@
   ],
   "stability": [
    {
-    "text": "In buffer the pigment did not fade in 32 days at 25 °C at pH 1 to 2. At pH 3 its half-life was 29 days, and at pH 4 it was 15 days.",
+    "text": "Over six months at 25 °C, a color extract lost about 51% of its pigment in the dark and 87% under fluorescent light. In the dark at 37 °C it lost 89%. The authors still rate it above other anthocyanins. The free abstract gives no pH.",
+    "subject": "extract",
+    "level": "in vitro",
+    "claims": [
+     "six-set",
+     "six-loss",
+     "six-more"
+    ]
+   },
+   {
+    "text": "In buffer kept in the dark at 25 °C, the pigment did not fade in 32 days at pH 1 to 2. At pH 3 its half-life was 29 days, and at pH 4 it was 15 days.",
     "subject": "extract",
     "level": "in vitro",
     "claims": [
      "ph-two",
      "ph-three",
-     "ph-four"
+     "ph-four",
+     "ph-dark"
     ]
    },
    {
-    "text": "At pH 5.5 an extract held its color for 30 days in the dark. Under UV or fluorescent light it dropped within 4 days, then climbed as breakdown products built up.",
+    "text": "A 15-day test aimed at sparkling drinks reports under 5% pigment loss at 4 or 25 °C, in light or dark. The extract was made with alcohol and citric acid, and the light level is not given.",
     "subject": "extract",
     "level": "in vitro",
     "claims": [
-     "he-ph",
-     "he-dark",
-     "he-light",
-     "he-rise"
+     "chen-why",
+     "chen-set",
+     "chen-loss",
+     "chen-how"
     ]
    },
    {
@@ -1167,12 +1287,33 @@
     ]
    },
    {
-    "text": "At pH 3.16, 'Kankei 55' pigment kept 75% of its color after 18 hours at 80 °C and 80% after 18 hours of UV light.",
+    "text": "Citrus juice is harder on it. Heated at 80 to 100 °C, the pigment held up better in apple and pear juice than in orange, lemon, grapefruit, tangerine or kiwi.",
+    "subject": "extract",
+    "level": "in vitro",
+    "claims": [
+     "jui-list",
+     "jui-best"
+    ]
+   },
+   {
+    "text": "At pH 5.5 an extract held its color for 30 days in the dark. Under UV or fluorescent light it dropped within 4 days, then climbed as breakdown products built up.",
+    "subject": "extract",
+    "level": "in vitro",
+    "claims": [
+     "he-ph",
+     "he-dark",
+     "he-light",
+     "he-rise"
+    ]
+   },
+   {
+    "text": "At pH 3.16, pigment from purple varieties kept 63% to 75% of its color after 18 hours at 80 °C, and 68% to 80% after 18 hours of UV light at 254 nm.",
     "subject": "extract",
     "level": "in vitro",
     "claims": [
      "hay-ph",
      "hay-heat",
+     "hay-tm",
      "hay-uv"
     ]
    },
@@ -1182,6 +1323,27 @@
     "level": "in vitro",
     "claims": [
      "aa-light"
+    ]
+   },
+   {
+    "text": "Nectars made from the root keep best cold. One held up better at 4 °C than at 25 °C over 12 weeks. In another, glass held the color best of three packages. We read only the abstracts.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "hhp-weeks",
+     "hhp-cold",
+     "nec-glass",
+     "nec-packs"
+    ]
+   },
+   {
+    "text": "Dried onto soy, peanut or rice protein, the polyphenols held for 24 weeks at 4, 20 or 37 °C, and the authors saw no color change. They did not measure the pigment on its own.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "dry-24",
+     "dry-how",
+     "dry-temp"
     ]
    },
    {
@@ -1221,6 +1383,15 @@
      "kim-steam",
      "xu-cook",
      "gz-cook"
+    ]
+   },
+   {
+    "text": "Protein cuts both ways. In a model drink, whey protein helped the pigment survive heat but sped up its color loss. In storage it made no clear difference.",
+    "subject": "extract",
+    "level": "in vitro",
+    "claims": [
+     "whey-fade",
+     "whey-store"
     ]
    },
    {
@@ -1271,12 +1442,17 @@
    "duration": "8 weeks",
    "outcome": "Liver enzymes in blood, mainly GGT",
    "result": "favorable",
-   "text": "Of 48 men enrolled, 38 finished. Liver markers, mainly GGT, fell against placebo. We read only the abstract, which names no funder. The dose is 9 to 45 times what a colored can would carry.",
+   "text": "Of 48 men, 38 finished. GGT was 27.9 IU/L below placebo at week 8 (P=0.014) but not clearly at week 4 (P=0.081). The abstract, all we read, names no funder. One author is listed at Yakult, which sells such a drink, in other papers. A colored can holds 9 to 45 times less pigment.",
    "claims": [
     "su-design",
     "su-n",
     "su-dose",
     "su-out",
+    "su-ggt",
+    "su-who",
+    "har-who",
+    "ok-yakult",
+    "op-sold",
     "efsa-soda"
    ]
   },
@@ -1309,7 +1485,7 @@
    "duration": "4 weeks",
    "outcome": "Blood pressure and liver enzymes",
    "result": "mixed",
-   "text": "Systolic pressure was lower on day 29 than on day 1, but the overall trend was not significant. The liver enzyme ALT went up. Yakult supplied the drink, and a Japanese government grant paid for the work.",
+   "text": "Systolic pressure was lower on day 29 than on day 1, but the overall trend was not significant. The liver enzyme ALT went up, and GGT did not change. Nausea and a change in bowel habits were possibly linked to the drink. Yakult supplied it, and a Japanese government grant paid.",
    "claims": [
     "op-dose",
     "op-who",
@@ -1317,18 +1493,63 @@
     "op-bp",
     "op-trend",
     "op-alt",
+    "op-ggt",
+    "op-side",
     "op-sold",
     "op-fund"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Single portions of three snacks and glucose, same people",
+   "n": 13,
+   "population": "Healthy young adults, seven men and six women",
+   "dose": "One 33 g portion of an extruded snack, 76% purple flour",
+   "duration": "One portion per test day",
+   "outcome": "Glycemic index",
+   "result": "mixed",
+   "text": "The purple snack without bean scored 77.4, which the authors class as high. With kidney bean in place of 40% of the purple flour it scored 53.1, which is low. This shows how fast the sugar arrives. It is not a health outcome.",
+   "claims": [
+    "ex-portion",
+    "ex-ref",
+    "ex-sex",
+    "ex-formula",
+    "ex-gi",
+    "ex-bean"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Single portions against glucose, same people, fixed order",
+   "n": 10,
+   "population": "Healthy students, average age 22",
+   "dose": "One 145 g portion of boiled purple root, or noodles made from purple flour",
+   "duration": "One portion per test day",
+   "outcome": "Glycemic index, approximate",
+   "result": "mixed",
+   "text": "Boiled root scored 84 and noodles from purple flour 64, where glucose is 100. The authors call these indications, because they did not work out available carbohydrate.",
+   "claims": [
+    "gi-ten",
+    "gi-age",
+    "gi-portion",
+    "gi-order",
+    "gi-boiled",
+    "gi-noodle",
+    "gi-approx"
    ]
   }
  ],
  "noHumanEvidence": null,
  "safety": [
   {
-   "topic": "Color intake limit",
-   "text": "EFSA reviewed anthocyanin colors in 2013 and could not set a numeric daily limit because the safety data were too thin. Purple sweet potato was one of the sources covered.",
-   "severity": "note",
+   "topic": "Color safety review",
+   "text": "In 2013 EFSA found no safety concern for water extracts of grape skin and blackcurrant. For anthocyanin colors from other sources, which include this root, it said missing data did not allow a conclusion. That is a data gap, not a finding of harm. It set no daily limit.",
+   "severity": "watch",
    "claims": [
+    "efsa-ok",
+    "efsa-other",
     "efsa-adi",
     "efsa-src"
    ]
@@ -1362,15 +1583,17 @@
   },
   {
    "topic": "Blood sugar",
-   "text": "An extruded snack with 76% purple flour had a glycemic index of 77.4 in 13 people, which counts as high. Boiled purple root scored 84 in ten people. Swapping 40% of the purple flour for kidney bean brought the snack to 53.1.",
+   "text": "An extruded snack with 76% purple flour had a glycemic index of 77.4 in 13 people, which counts as high. Kidney bean in place of 40% of the flour brought it to 53.1. In a rougher test of ten people, boiled root scored about 84 and purple flour noodles 64.",
    "severity": "watch",
    "claims": [
     "ex-gi",
     "ex-formula",
     "ex-people",
+    "ex-bean",
     "gi-boiled",
+    "gi-noodle",
     "gi-ten",
-    "ex-bean"
+    "gi-approx"
    ]
   },
   {
@@ -1408,7 +1631,7 @@
   },
   {
    "topic": "How much is absorbed",
-   "text": "Six people drank a root drink, and only 0.01% to 0.03% of the pigment turned up in their urine. In a later test with 87 people, one of the pigments reached urine within 2 hours.",
+   "text": "Six people drank a root drink, and only 0.01% to 0.03% of the pigment turned up in their urine. In a later test with 87 people, one of the pigments was found in urine 2 hours after the drink.",
    "severity": "note",
    "claims": [
     "har-urine",
@@ -1425,7 +1648,7 @@
    "use": "Coloring foods generally, at good manufacturing practice levels",
    "status": "listed",
    "cite": "21 CFR 73.260",
-   "text": "Covers juice pressed from mature fresh vegetables, or a water infusion of the dried vegetable. The rule names no species and no acid or solvent extraction. FDA withdrew its 2016 draft guide in 2017 and answers questions case by case.",
+   "text": "Covers juice pressed from mature fresh vegetables, or a water infusion of the dried vegetable. It names no species and no acid or solvent extraction. Foods with a federal identity standard are out unless that standard allows color. FDA withdrew its draft guide and answers case by case.",
    "briefs": [
     "sparkling",
     "smoothie",
@@ -1434,6 +1657,7 @@
    "claims": [
     "cfr-how",
     "cfr-use",
+    "cfr-std",
     "fda-wd",
     "fda-case"
    ]
@@ -1441,17 +1665,20 @@
   {
    "market": "US",
    "form": "powder",
-   "use": "Dried root as a food ingredient",
+   "use": "Dried root as a food ingredient, not as a color",
    "status": "conventional",
    "cite": "21 CFR 101.44; 21 CFR 101.12(b)",
-   "text": "FDA lists sweet potato among the 20 most eaten raw vegetables and sets a serving size for sweet potatoes. Neither rule mentions purple flesh or flour, so this rests on the root being an ordinary food.",
+   "text": "FDA lists sweet potato among the 20 most eaten raw vegetables and sets a serving size for it. Neither rule mentions purple flesh or flour. Under 21 CFR 70.3(f), a food added on purpose for its color is a color additive. The color rule covers juice or a water infusion, not milled root.",
    "briefs": [
     "smoothie",
     "snack"
    ],
    "claims": [
     "cfr-20",
-    "cfr-serve"
+    "cfr-serve",
+    "cfr-lemon",
+    "cfr-own",
+    "cfr-how"
    ]
   },
   {
@@ -1475,14 +1702,15 @@
    "use": "Anthocyanin color (E 163) in flavored drinks, with no set maximum",
    "status": "listed",
    "cite": "EFSA Journal 2013;11(4):3145",
-   "text": "EFSA counted purple sweet potato among the common sources of E 163. Flavored drinks used 25 mg per liter as a typical level and 120 as the most.",
+   "text": "Color makers told EFSA that purple sweet potato is a common source of E 163. Flavored drinks used 25 mg per liter as a typical level and 120 as the most. EFSA could not reach a safety conclusion for sources other than water extracts of grape skin and blackcurrant.",
    "briefs": [
     "sparkling"
    ],
    "claims": [
     "efsa-src",
     "efsa-soda",
-    "efsa-adi"
+    "efsa-ok",
+    "efsa-other"
    ]
   }
  ],
@@ -1544,7 +1772,7 @@
   "usGrown": true,
   "commercial": true,
   "scarcity": false,
-  "basis": "Purple roots are grown in Japan, China, Thailand and the US. National counts lump all sweet potatoes together. Japan alone reports area by variety, and we found no purple-only tonnage.",
+  "basis": "Purple roots are farmed in Japan, China, Thailand and the US. National counts lump all sweet potatoes together. We found area by variety only for Japan, and no purple-only tonnage.",
   "claims": [
    "ma-total",
    "xz-lo",
@@ -1559,31 +1787,39 @@
    "use": {
     "amount": 1,
     "basis": "working assumption",
-    "text": "No published soda recipe was found. EU drink levels mean 9 to 43 mg of pigment a can, or 0.3 to 1.6 mL of a 27 mg/mL concentrate.",
+    "text": "Our guess. No published soda recipe was found. EU drink levels mean 9 to 43 mg of pigment a can, so 1 g would have to hold about 1% to 4% pigment.",
     "claims": [
-     "efsa-soda",
-     "har-conc"
+     "efsa-soda"
     ]
    },
    "function": {
-    "text": "US rules let vegetable juice color foods generally. In acid the pigment reads magenta to pink, not purple. At this dose it brings color and little else.",
+    "text": "In buffer it reads magenta in strong acid and pink near neutral, so expect pink to magenta at pH 3, not purple. Rockstar and a sparkling berry lemonade energy drink have listed it as a color, beside black or purple carrot. At this dose it brings color and little else.",
     "grade": "B",
     "claims": [
-     "cfr-use",
-     "ph-fade"
+     "ph-fade",
+     "lab-rock",
+     "lab-soda",
+     "lab-name",
+     "lab-carbon",
+     "lab-carrot"
     ]
    },
    "stability": {
-    "text": "Tests disagree. Half the color was gone in 29 days in a pH 3 buffer at 25 °C, yet a lemon-juice drink in paper cartons lost 6% in about four weeks. At pH 3.16, one variety kept 80% of its color through 18 hours of UV light. We found no test in a clear soda bottle.",
-    "grade": "B",
+    "text": "In six months at 25 °C an extract lost 87% of its pigment under fluorescent light and 51% in the dark. In pH 3 buffer half was gone in 29 days. Yet a lemon-juice drink in cartons lost 6% in four weeks, and over a year in the dark the pigment outlasted grape. No clear soda bottle test was found.",
+    "grade": "C",
     "claims": [
+     "six-set",
+     "six-loss",
      "ph-three",
+     "ph-dark",
      "oki-six",
      "oki-temp",
      "oki-lemon",
      "oki-carton",
-     "hay-ph",
-     "hay-uv"
+     "op-dose",
+     "bassa-set",
+     "bassa-red",
+     "bassa-grape"
     ]
    },
    "handling": {
@@ -1597,23 +1833,23 @@
     ]
    },
    "objection": {
-    "text": "It is not new. A US sparkling energy drink with a berry lemonade flavor already lists it as a color, beside grape and carrot. It reads pink, not purple, and light weakens it. We found no published shelf test in a clear carbonated bottle.",
+    "text": "It fades in light, and it is not new. An extract lost 87% of its pigment in six months under fluorescent light. Rockstar, Gatorade and a sparkling berry lemonade drink have all listed it as a color. It reads pink, not purple.",
     "claims": [
+     "six-set",
+     "six-loss",
+     "lab-rock",
+     "lab-gator",
      "lab-soda",
      "lab-name",
-     "lab-carbon",
-     "lab-blend",
-     "lab-carrot",
-     "ph-fade",
-     "he-weak"
+     "ph-fade"
     ]
    },
    "alternative": "Black carrot juice color, covered by the same US vegetable juice rule and named on far more US labels.",
-   "pilot": "In a clear bottle at pH 3.2 with no added vitamin C, does the drink keep 80% of its color after 12 weeks at 25 °C under store lights?"
+   "pilot": "In a clear bottle at pH 3.2 and 25 °C under store lights, does this color keep 80% after 12 weeks, and outlast black carrot in the same drink?"
   },
   "smoothie": {
    "form": "powder",
-   "job": "Pink-lilac color and body",
+   "job": "Body, with a pink tint",
    "use": {
     "amount": 9.6,
     "basis": "published formulation",
@@ -1624,52 +1860,58 @@
     ]
    },
    "function": {
-    "text": "In yogurt near pH 4.4, 4% powder gave a pink-lilac color, and water holding rose from 49% to 66%. Instruments read it as firmer and creamier. A serving adds roughly 0.7 to 1.6 g of fiber.",
+    "text": "In stirred yogurt, 4% powder gave a pink color, and the yogurt held more water: 66% against 49% for plain on day 0, and 55% against 46% on day 30. Instruments read it as firmer. No taste panel was run. A serving adds only about 0.2 to 1.6 g of fiber, depending on the lab.",
     "grade": "B",
     "claims": [
-     "yog-pink",
+     "yog-shade",
      "yog-whc",
+     "yog-whc30",
      "yog-firm",
-     "bi-fiber",
-     "acc-low"
+     "saf-fib-lo",
+     "ten-fib-hi"
     ]
    },
    "stability": {
-    "text": "Over 30 days at 4 °C the yogurt lost 22% of its redness and most of its blue tone, and pH slipped to 4.33. A root nectar kept better at 4 °C than at 25 °C after pressure or heat. No fruit smoothie test was found.",
+    "text": "Over 30 days at 4 °C, stirred yogurt with 4% powder lost 22% of its redness and most of its blue tone, and pH slipped to 4.33. In a set yogurt with 2% powder, redness rose over 10 days. Neither study followed the pigment itself over time. No fruit smoothie test was found.",
     "grade": "B",
     "claims": [
      "yog-color",
      "yog-30",
      "yog-ph",
-     "hhp-cold"
+     "set-dose",
+     "set-hold",
+     "set-days"
     ]
    },
    "handling": {
-    "text": "Use cooked root, since raw flesh browns fast. Dry powder is easy to dose, but its starch thickens the drink. Puree flows only near 18% to 21% solids.",
+    "text": "Use cooked root, since raw flesh browns fast. Dry powder is easy to dose, but its starch thickens the drink. Puree flows only near 18% to 21% solids. In a heated model drink, whey protein sped up color loss.",
     "grade": "B",
     "claims": [
      "ph-ppo",
      "steed-solids",
-     "yog-firm"
+     "yog-firm",
+     "whey-fade"
     ]
    },
    "objection": {
-    "text": "It turns pink-lilac, not purple. High-pigment types score lower for taste, and the yogurt study had no taste panel. Blueberry brings color and flavor at once.",
+    "text": "Blueberry brings color and flavor at once, and a US berry yogurt has listed this root's powder for color. The US color rule covers its juice, not milled root. High-pigment types score lower for taste, and we found no taste panel for it in yogurt.",
     "claims": [
-     "yog-pink",
+     "lab-yog",
+     "cfr-how",
+     "cfr-lemon",
      "steam-bitter"
     ]
    },
    "alternative": "Blueberry or blackcurrant puree, which colors and flavors the smoothie together.",
-   "pilot": "After 45 days at 4 °C, do tasters like a berry smoothie with 4% purple powder as much as the same smoothie without it?"
+   "pilot": "After 45 days at 4 °C, do tasters like a berry smoothie with 4% powder from a good eating variety as much as the same smoothie without it?"
   },
   "snack": {
    "form": "powder",
-   "job": "Purple base with some fiber",
+   "job": "Dusty purple base with some fiber",
    "use": {
     "amount": 22.5,
     "basis": "published formulation",
-    "text": "22.5 g is 75% of 30 g, the top-scoring blend in a 100-person flake test. A puffed cereal used 55%. An extruded snack used 76%.",
+    "text": "22.5 g is 75% of 30 g, the best-scoring blend in a 100-person flake test, though 50% and 100% were not clearly different. A puffed cereal used 55%. An extruded snack used 76%.",
     "claims": [
      "fl-like",
      "fl-panel",
@@ -1678,23 +1920,25 @@
     ]
    },
    "function": {
-    "text": "Flakes with 75% purple flour, cooked at 200 °C, scored 8.31 of 9 overall against 5.19 for all blue corn. At published averages, 22.5 g brings 1.6 to 3.7 g of fiber and 0.26 mg of manganese.",
+    "text": "Flakes with 75% purple flour, cooked at 200 °C, scored 8.31 of 9 overall against 5.19 for all blue corn. The 100 tasters had been told the ingredients, and blends with 50% or 100% did about as well. The 75% flakes held 6.00 g of fiber per 100 g, so under 2 g in 30 g.",
     "grade": "A",
     "claims": [
      "fl-like",
      "fl-cook",
      "fl-panel",
-     "bi-fiber",
-     "acc-low"
+     "fl-told",
+     "fl-fiber"
     ]
    },
    "stability": {
-    "text": "Heat costs color. The 75% flakes lost 39% of their pigment and all-purple flakes 52%, while all-corn flakes lost 5%. Baking or frying cost another variety 11% to 45%. We found no test of color or crispness over shelf life.",
+    "text": "Heat costs color. The 75% flakes lost 39% of their pigment and all-purple flakes 52%. Baking cost another variety 11% and air-frying 45%. Dry storage may be kinder: extract bound to protein powders showed no color change in 24 weeks. No shelf test of a purple snack was found.",
     "grade": "B",
     "claims": [
      "fl-loss",
      "fl-cook",
-     "gz-cook"
+     "gz-bake",
+     "dry-24",
+     "dry-how"
     ]
    },
    "handling": {
@@ -1708,9 +1952,12 @@
     ]
    },
    "objection": {
-    "text": "Blue corn kept its pigment better: all-corn flakes ended with 82 mg per 100 g and all-purple flakes with 57. A 76% purple snack had a glycemic index of 77, and about 50 US snack labels already name the root.",
+    "text": "Blue corn holds its color better: all-corn flakes ended with 82 mg of pigment per 100 g, all-purple flakes with 57. Purple bars baked at 160 °C turned brown outside. A snack of 76% purple flour had a glycemic index of 77, which counts as high.",
     "claims": [
      "fl-left",
+     "bar-brown",
+     "bar-inside",
+     "bar-oven",
      "ex-gi",
      "ex-formula"
     ]
@@ -1722,8 +1969,8 @@
  },
  "unknowns": [
   {
-   "text": "How the color holds in a clear citrus soda bottle under store lights. A 2019 study tested it at pH 3 under light with vitamin C, but we could not read its figures.",
-   "settle": "Read that paper (doi 10.1021/acs.jafc.9b01672), then run 12 weeks in clear and foil-wrapped bottles at pH 3.2, with and without vitamin C."
+   "text": "How the color holds in a clear citrus soda bottle under store lights. The six-month light test gives no pH in its abstract, and a 2019 study at pH 3 with vitamin C could not be read.",
+   "settle": "Read 10.1111/ijfs.14163 and 10.1021/acs.jafc.9b01672. Then run 12 weeks at pH 3.2 in clear and wrapped bottles, with and without vitamin C."
   },
   {
    "text": "Whether color drawn out with acid or solvent still counts as vegetable juice under 21 CFR 73.260.",
@@ -1734,11 +1981,11 @@
    "settle": "Lab tests on three lots of powder and on the finished baked snack."
   },
   {
-   "text": "Real nutrient levels in a cooked US purple flour. USDA has no purple-fleshed entry. Fiber runs from 2.5 to 16.5 g per 100 g across labs, and one potassium table looks a hundredfold too low.",
-   "settle": "One accredited panel on the exact flour: fiber, potassium, manganese, iron and vitamin C."
+   "text": "Real nutrient levels in a US purple flour. Labs range from 2.5 to 19 g of fiber per 100 g and 3.4 to 23 g of potassium per kg. One potassium and one vitamin C table look wrong, so we left them out.",
+   "settle": "One accredited panel on the exact flour: fiber, potassium, manganese, copper, iron and vitamin C."
   },
   {
-   "text": "How many tonnes of purple roots are grown. Only Japan reports area by variety.",
+   "text": "How many tonnes of purple roots are grown. We found area by variety only for Japan.",
    "settle": "Supplier contracts, or a variety count from the US, Chinese and Thai farm agencies."
   },
   {
@@ -1939,12 +2186,6 @@
    "at": "Abstract",
    "level": "composition"
   },
-  "har-conc": {
-   "source": "harada",
-   "quote": "contained 27 mg/ml of anthocyanins",
-   "at": "Methods, concentrate",
-   "level": "composition"
-  },
   "ur-87": {
    "source": "urine87",
    "quote": "Eighty-seven healthy volunteers ingested a purple-fleshed sweet potato beverage",
@@ -2079,7 +2320,7 @@
   },
   "ok-yakult": {
    "source": "oki17pm",
-   "quote": "Yakult Central Institute, Kunitachi, Tokyo, Japan",
+   "quote": "IshikawaFFYakult Central Institute, Kunitachi, Tokyo, Japan",
    "at": "Author affiliations",
    "level": "market"
   },
@@ -2193,8 +2434,8 @@
   },
   "efsa-src": {
    "source": "efsa",
-   "quote": "applies to all 'common' sources: grape, black carrot, purple sweet potato, etc.",
-   "at": "Section on manufacturing",
+   "quote": "According to NATCOL anthocyanins (E 163) extracts are derived from a water soluble fraction of edible fruits or vegetables. The extraction process for E 163 products is generally very similar and applies to all 'common' sources: grape, black carrot, purple sweet potato, etc.",
+   "at": "Section on manufacturing. NATCOL is the trade group of color makers",
    "level": "regulatory"
   },
   "ten-hi": {
@@ -2235,8 +2476,8 @@
   },
   "hay-uv": {
    "source": "hayashi",
-   "quote": "sweet potato 'K 55' (the residual color ratio being 80%), 'YM'",
-   "at": "Results, 18 h of UV",
+   "quote": "sweet potato 'K 55' (the residual color ratio being 80%), 'YM' … (74%), red radish (69%) and 'TM' (68%)",
+   "at": "Results, three purple varieties after 18 h of UV light at 254 nm",
    "level": "in vitro"
   },
   "bar-p1": {
@@ -2272,7 +2513,7 @@
   "cfr-use": {
    "source": "cfr-color",
    "quote": "Vegetable juice may be safely used for the coloring of foods generally, in amounts consistent with good manufacturing practice, except that it may not be used to color foods for which standards of identity have been promulgated",
-   "at": "73.260(c)",
+   "at": "73.260(b)",
    "level": "regulatory"
   },
   "cfr-can2": {
@@ -2563,12 +2804,6 @@
    "at": "Section 2, flour",
    "level": "process"
   },
-  "lab-blend": {
-   "source": "label-soda",
-   "quote": "grape juice concentrate (color)",
-   "at": "Ingredient list",
-   "level": "market"
-  },
   "acc-low": {
    "source": "acc86",
    "quote": "TSS (21.4 g/100 g DW), TDF (16.4 g/100 g DW), calcium (2.16 g/kg DW), iron (0.134 g/kg DW), and manganese (11.4 mg/kg DW)",
@@ -2643,8 +2878,8 @@
   },
   "fl-like": {
    "source": "flake",
-   "quote": "Overall acceptance | 5.19 | 6.85 | 7.53 | 8.31 | 8.25",
-   "at": "Sensory table, 9-point scale: 0, 25, 50, 75, 100% purple flour",
+   "quote": "Overall acceptance | 5.19 ± 1.87a | 6.85 ± 1.40ab | 7.53 ± 2.11b | 8.31 ± 1.65b | 8.25 ± 2.04b",
+   "at": "Table 3, 9-point scale: 0, 25, 50, 75, 100% purple flour. Scores that share a letter do not differ",
    "level": "sensory"
   },
   "ex-gi": {
@@ -2676,12 +2911,6 @@
    "quote": "results in starch gelatinization and cooked flavor",
    "at": "Abstract, practical application",
    "level": "process"
-  },
-  "he-weak": {
-   "source": "he15",
-   "quote": "light exposure can intensively weaken anthocyanins stability",
-   "at": "Section 3.4",
-   "level": "in vitro"
   },
   "uc-hi": {
    "source": "uc",
@@ -2749,12 +2978,6 @@
    "at": "Area by variety, all sweet potatoes, 2019 to 2024, hectares",
    "level": "market"
   },
-  "yog-pink": {
-   "source": "yogurt",
-   "quote": "At pH values close to 4.50 (Table 1), in general, anthocyanins tend to have a pink–lilac color",
-   "at": "Section 3.2",
-   "level": "process"
-  },
   "fl-where": {
    "source": "flake",
    "quote": "The raw materials were obtained from the community of Buenos Aires El Apompo, Tuxtepec, Oaxaca, Mexico.",
@@ -2802,6 +3025,408 @@
    "quote": "ALT (IU/l) | 39 ± 16 | 22 ± 10 | 24 ± 10 | 29 ± 14 | 34 ± 14 | <0.0001",
    "at": "Table 1: before the study, then days 1, 15, 29 and 43. The drink stopped on day 29",
    "level": "human"
+  },
+  "maff-good": {
+   "source": "maff",
+   "quote": "蒸しいもの肉色は濃い紫色。糖度が高くしっ ふくむらさき 長紡錘 赤紫 紫 中 やや上 中 とりとした食感で食味が優れる。焼きいもに向",
+   "at": "Variety table. In English: flesh deep purple when steamed, high in sugar, moist, excellent eating quality, suited to baking",
+   "level": "sensory"
+  },
+  "six-set": {
+   "source": "stor6",
+   "quote": "6‐month storage stability under different conditions: avoid from light at 25 (AL25) and 37 °C (AL37) and under fluorescent light at 25 °C (FL25)",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "six-more": {
+   "source": "stor6",
+   "quote": "The PFSPAs were more stable during storage than other anthocyanins",
+   "at": "Abstract, the authors' view",
+   "level": "in vitro"
+  },
+  "bassa-grape": {
+   "source": "bassa87",
+   "quote": "a commercial sample of enocyanin from grapes … those containing enocyanin were much less stable",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "six-loss": {
+   "source": "stor6",
+   "quote": "The degradation ratios of PFSP anthocyanins (PFSPAs) under AL25, AL37 and FL25 were around 50.7%, 89.0% and 87.0% respectively.",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "chen-set": {
+   "source": "chen19",
+   "quote": "PSPAE were settled under 4, 25, 37, and 55 °C in dark or being illuminated to mimic the various storage situations after processing. The anthocyanin content, color appearance and degradation index were measured at the storage date of 0, 3, 6, 9, 12, and 15 days.",
+   "at": "Section 2.7",
+   "level": "in vitro"
+  },
+  "chen-loss": {
+   "source": "chen19",
+   "quote": "Storage at 4 °C and 25 °C, regardless of light or dark environment, did not result in significant change in color appearance and the change of anthocyanin content was less than 5%",
+   "at": "Section 3.4",
+   "level": "in vitro"
+  },
+  "chen-how": {
+   "source": "chen19",
+   "quote": "60% ethanol with 1% citric acid is considered the most suitable method",
+   "at": "Section 3.1, the extract used",
+   "level": "process"
+  },
+  "chen-why": {
+   "source": "chen19",
+   "quote": "to evaluate the potential of using the anthocyanin extracts in sparkling drinks",
+   "at": "Introduction",
+   "level": "process"
+  },
+  "jui-list": {
+   "source": "juices13",
+   "quote": "fruit juices (apple, pear, grapefruit, orange, tangerine, kiwifruit, and lemon) were coloured with PSPAs",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "jui-best": {
+   "source": "juices13",
+   "quote": "were investigated at 80, 90, and 100°C. A higher stability of anthocyanins was obtained in aqueous solutions with pH 3 and 4 and in apple and pear juices.",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "whey-fade": {
+   "source": "whey20",
+   "quote": "WP and SP improved the thermal stability of the PFSPAE, but WP accelerated the color loss of the extract",
+   "at": "Abstract. WP is whey protein, in a model drink",
+   "level": "in vitro"
+  },
+  "whey-store": {
+   "source": "whey20",
+   "quote": "the addition of SP and WP showed non-significant effect on the storage stability of the PFSPAE",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "dry-24": {
+   "source": "protein15",
+   "quote": "polyphenols were remarkably stable at all tested temperatures over 24 weeks of storage with no significant differences, and with no change in color",
+   "at": "Results, stability of bound polyphenols",
+   "level": "process"
+  },
+  "dry-how": {
+   "source": "protein15",
+   "quote": "defatted soy flour, light peanut flour, or rice protein concentrate complexed with purple sweet potato extract (DSF-PSP, LPF-PSP, and RPC-PSP)",
+   "at": "Methods",
+   "level": "process"
+  },
+  "dry-temp": {
+   "source": "protein15",
+   "quote": "Polyphenols captured in the matrices were gauged over time up to 6 months of storage at 4, 20, or 37°C.",
+   "at": "Methods",
+   "level": "process"
+  },
+  "set-dose": {
+   "source": "setyog",
+   "quote": "lyophilized sweet potatoes were added at varying rates (0%, 1%, and 2%)",
+   "at": "Methods",
+   "level": "process"
+  },
+  "set-hold": {
+   "source": "setyog",
+   "quote": "During the storage period, L* values decreased and a* values increased in all samples (p < 0.05).",
+   "at": "Results, color. a* is redness",
+   "level": "process"
+  },
+  "set-days": {
+   "source": "setyog",
+   "quote": "kept in a refrigerator at 4°C ± 1°C for 10 days or until all analyses were finished",
+   "at": "Methods",
+   "level": "process"
+  },
+  "yog-shade": {
+   "source": "yogurt",
+   "quote": "LP provided different intensities and shades of pink coloration to yogurt",
+   "at": "Abstract. LP is the freeze-dried root powder",
+   "level": "process"
+  },
+  "yog-whc30": {
+   "source": "yogurt",
+   "quote": "30 | 45.51 | 49.88 | 54.97 | 60.95",
+   "at": "Table 3, percent water held on day 30: plain, 2%, 4%, 6% powder",
+   "level": "process"
+  },
+  "hhp-weeks": {
+   "source": "hhp",
+   "quote": "shelf life prediction during 12weeks of storage at 4 and 25°C",
+   "at": "Abstract, nectar treated by pressure or flash heat",
+   "level": "process"
+  },
+  "nec-glass": {
+   "source": "nectar18",
+   "quote": "glass-bottled BPSPN performed the comprehensive retention of color parameters",
+   "at": "Abstract. BPSPN is a nectar of baked purple root",
+   "level": "process"
+  },
+  "nec-packs": {
+   "source": "nectar18",
+   "quote": "All three packages",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "ph-dark": {
+   "source": "ph24",
+   "quote": "Stability was explored in the dark under 25 °C or 65 °C",
+   "at": "Methods",
+   "level": "in vitro"
+  },
+  "hay-tm": {
+   "source": "hayashi",
+   "quote": "Tanegashima murasaki | 80 | 79 | 78 | 76 | 63",
+   "at": "Table 3, percent color left after up to 18 h at 80 °C",
+   "level": "in vitro"
+  },
+  "gz-bake": {
+   "source": "gz9",
+   "quote": "Air-fried, fried and stir-fried cooking induced the greatest losses in total content of anthocyanin (44.87%, 31.97% and 31.38%, respectively), followed by baking (11.01%)",
+   "at": "Results, cooking losses",
+   "level": "process"
+  },
+  "bar-who": {
+   "source": "bar",
+   "quote": "Forty moderately trained panelists",
+   "at": "Methods, sensory test",
+   "level": "sensory"
+  },
+  "bar-make": {
+   "source": "bar",
+   "quote": "steaming the purple sweet potatoes for 10 min",
+   "at": "Methods",
+   "level": "process"
+  },
+  "bar-oven": {
+   "source": "bar",
+   "quote": "placed in a gas oven at 160°C for 30 min",
+   "at": "Methods",
+   "level": "process"
+  },
+  "bar-brown": {
+   "source": "bar",
+   "quote": "The colors of the PSPS snack bars were brown.",
+   "at": "Results. The authors blame browning reactions and palm sugar",
+   "level": "process"
+  },
+  "bar-inside": {
+   "source": "bar",
+   "quote": "the inside of the sample was purple",
+   "at": "Results, color",
+   "level": "process"
+  },
+  "fl-told": {
+   "source": "flake",
+   "quote": "All panelists were informed about the study objectives and the ingredients used in the formulations prior to participation",
+   "at": "Methods, sensory test",
+   "level": "sensory"
+  },
+  "fl-fiber": {
+   "source": "flake",
+   "quote": "Fiber | 3.03 ± 0.13 | 5.80 ± 0.09 | 5.86 ± 0.17 | 6.00 ± 0.28 | 8.72 ± 0.31",
+   "at": "Table 1, g per 100 g: 0, 25, 50, 75, 100% purple flour",
+   "level": "composition"
+  },
+  "fl-tint-l": {
+   "source": "flake",
+   "quote": "Luminosity (L*) | 69.47 ± 0.46c | 62.26 ± 0.07b | 58.94 ± 0.29ab | 57.32 ± 0.23ª | 56.15 ± 2.97ª",
+   "at": "Table 1: 0, 25, 50, 75, 100% purple flour",
+   "level": "process"
+  },
+  "fl-tint-a": {
+   "source": "flake",
+   "quote": "Chromaticity +red to −green (a*) | 6.31 ± 0.22ª | 10.26 ± 0.50b | 12.43 ± 0.36c | 13.67 ± 0.25d | 12.80 ± 0.41cd",
+   "at": "Table 1: 0, 25, 50, 75, 100% purple flour",
+   "level": "process"
+  },
+  "fl-tint-b": {
+   "source": "flake",
+   "quote": "Chromaticity +yellow to −blue (b*) | 4.42 ± 0.07d | 1.70 ± 0.43c | 0.83 ± 0.19b | 0.21 ± 0.01ª | 1.80 ± 0.08c",
+   "at": "Table 1: 0, 25, 50, 75, 100% purple flour",
+   "level": "process"
+  },
+  "bi-tint-l": {
+   "source": "biscuit",
+   "quote": "L∗ | 85.55a ± 0.03 | 50.93b ± 0.01 | 41.10c ± 0.01 | 35.76d ± 0.01",
+   "at": "Table 3, lightness: 0, 10, 20, 30% purple flour",
+   "level": "process"
+  },
+  "bi-tint-a": {
+   "source": "biscuit",
+   "quote": "a∗ | 2.51f ± 0.01 | 17.66e ± 0.01 | 23.01d ± 0.02 | 24.93c ± 0.01",
+   "at": "Table 3, redness: 0, 10, 20, 30% purple flour",
+   "level": "process"
+  },
+  "bi-tint-b": {
+   "source": "biscuit",
+   "quote": "b∗ | 22.10a ± 0.04 | 3.35b ± 0.01 | −1.62c ± 0.01 | −2.70d ± 0.02",
+   "at": "Table 3, yellow to blue: 0, 10, 20, 30% purple flour",
+   "level": "process"
+  },
+  "acc-supp": {
+   "source": "acc86",
+   "quote": "Table 2 and Table S1 present the nutrient composition of 86 sweet potato accessions",
+   "at": "Section 3.1. Table S1 is in the supplement; types 71 to 86 are the purple ones",
+   "level": "composition"
+  },
+  "xz-fe": {
+   "source": "xz8",
+   "quote": "xz8-SH | 6.12 ± 0.03 | 1.16 ± 0.01 | 298.19 ± 7.52b | 1.55 ± 0.06",
+   "at": "Table 5, lowest of nine regions: protein, zinc, calcium, iron, mg/100 g dry",
+   "level": "composition"
+  },
+  "ind-dry": {
+   "source": "indoflour",
+   "quote": "oven-dried at 70°C for 7 days",
+   "at": "Methods, flour from 'Ayamurasaki' roots",
+   "level": "process"
+  },
+  "ind-k": {
+   "source": "indoflour",
+   "quote": "Potassium (K) | 339.65 | 340.07 | 0.12",
+   "at": "Table 2, mg/100 g: plain flour, fermented flour, percent change",
+   "level": "composition"
+  },
+  "ind-mg": {
+   "source": "indoflour",
+   "quote": "Magnesium (Mg) | 26.12 | 27.34 | 4.67",
+   "at": "Table 2, mg/100 g: plain flour, fermented flour, percent change",
+   "level": "composition"
+  },
+  "ind-cu": {
+   "source": "indoflour",
+   "quote": "Cuprum (Cu) | 0.43 | 0.39 | −9.3",
+   "at": "Table 2, mg/100 g: plain flour, fermented flour, percent change",
+   "level": "composition"
+  },
+  "su-ggt": {
+   "source": "suda-pm",
+   "quote": "-16.8 IU/l, 95% CI -36.2 to 2.5, P=0.081 at 4 weeks; -26.7 IU/l, 95% CI -47.6 to -5.7, P=0.014 at 6 weeks and -27.9 IU/l, 95% CI -49.9 to -5.9; P=0.014 at 8 weeks",
+   "at": "Abstract, GGT against placebo",
+   "level": "human"
+  },
+  "su-who": {
+   "source": "suda-pm",
+   "quote": "IshikawaFFHatakeyamaMMMiyawakiMM",
+   "at": "Author list",
+   "level": "market"
+  },
+  "har-who": {
+   "source": "harada",
+   "quote": "and Fumiyasu I SHIKAWA1 1 Yakult Central Institute for Microbiological Research",
+   "at": "First page, authors",
+   "level": "market"
+  },
+  "op-ggt": {
+   "source": "oki16",
+   "quote": "For the GGT level, no significant changes were found during the study period after removing one outlier",
+   "at": "Results, liver enzymes",
+   "level": "human"
+  },
+  "op-side": {
+   "source": "oki16",
+   "quote": "two events (nausea and change in bowel habits) were considered possibly related to the treatment",
+   "at": "Results, safety",
+   "level": "human"
+  },
+  "ex-portion": {
+   "source": "extrude",
+   "quote": "The extruded products that must be consumed by the subjects were 33, 37.7, and 41 g for F0, F1, and F2, respectively",
+   "at": "Section 2.4",
+   "level": "human"
+  },
+  "ex-ref": {
+   "source": "extrude",
+   "quote": "The reference food was 25 g of D(+)-Glucose anhydrous",
+   "at": "Section 2.4",
+   "level": "human"
+  },
+  "ex-sex": {
+   "source": "extrude",
+   "quote": "13 participating subjects, including seven males (53.85%) and six females (46.15%)",
+   "at": "Section 2.4",
+   "level": "human"
+  },
+  "gi-noodle": {
+   "source": "gi22",
+   "quote": "Purple sweet potato noodles | 63.50 ± 7.29",
+   "at": "Table 6",
+   "level": "human"
+  },
+  "gi-approx": {
+   "source": "gi22",
+   "quote": "this research called these results shown in Figure 4 indication because available carbohydrates were not calculated",
+   "at": "Section 3.4.4",
+   "level": "human"
+  },
+  "gi-order": {
+   "source": "gi22",
+   "quote": "In order, food interventions given after pure glucose syrup were boiled purple sweet potatoes, purple sweet potato noodles, and resistant starch-rich purple sweet potato noodles.",
+   "at": "Section 3.4.2",
+   "level": "human"
+  },
+  "gi-portion": {
+   "source": "gi22",
+   "quote": "Boiled purple sweet potatoes | 34.48 | 145.00 | 1450.03",
+   "at": "Table 4: percent carbohydrate, grams per person, grams for ten people",
+   "level": "human"
+  },
+  "gi-age": {
+   "source": "gi22",
+   "quote": "The average age of respondent subjects was 22 years",
+   "at": "Section 3.4.1",
+   "level": "human"
+  },
+  "efsa-ok": {
+   "source": "efsa",
+   "quote": "aqueous grape skin and blackcurrant extracts are unlikely to be of safety concern",
+   "at": "Conclusions",
+   "level": "regulatory"
+  },
+  "efsa-other": {
+   "source": "efsa",
+   "quote": "The Panel considered that the absence of characterisation of extracts from other production sources and using non-aqueous extraction methods did not allow conclusions on their safety.",
+   "at": "Discussion",
+   "level": "regulatory"
+  },
+  "cfr-lemon": {
+   "source": "cfr-coldef",
+   "quote": "where a food substance such as beet juice is deliberately used as a color, as in pink lemonade, it is a color additive",
+   "at": "70.3(f)",
+   "level": "regulatory"
+  },
+  "cfr-own": {
+   "source": "cfr-coldef",
+   "quote": "Food ingredients such as cherries, green or red peppers, chocolate, and orange juice which contribute their own natural color when mixed with other foods are not regarded as color additives",
+   "at": "70.3(f)",
+   "level": "regulatory"
+  },
+  "cfr-std": {
+   "source": "cfr-color",
+   "quote": "it may not be used to color foods for which standards of identity have been promulgated under section 401 of the act, unless the use of added color is authorized by such standards",
+   "at": "73.260(b)",
+   "level": "regulatory"
+  },
+  "lab-rock": {
+   "source": "label-rockstar",
+   "quote": "PURPLE SWEET POTATO JUICE EXTRACT (COLOR), BLACK CARROT JUICE CONCENTRATE (COLOR)",
+   "at": "Ingredient list",
+   "level": "market"
+  },
+  "lab-gator": {
+   "source": "label-gatorade",
+   "quote": "PURPLE SWEET POTATO JUICE (COLOR)",
+   "at": "Ingredient list",
+   "level": "market"
+  },
+  "lab-yog": {
+   "source": "label-yogurt",
+   "quote": "ORGANIC PURPLE SWEET POTATO POWDER (FOR COLOR)",
+   "at": "Ingredient list",
+   "level": "market"
   }
  },
  "sources": {
@@ -3238,6 +3863,97 @@
    "read": "full text",
    "title": "Irradiation of Sweetpotatoes From Hawaii (Federal Register, February 18, 2004)",
    "year": 2004
+  },
+  "stor6": {
+   "type": "journal",
+   "ref": "10.1111/ijfs.14163",
+   "read": "abstract",
+   "title": "Anthocyanin composition and storage degradation kinetics of anthocyanins-based natural food colourant from purple-fleshed sweet potato",
+   "year": 2019
+  },
+  "chen19": {
+   "type": "journal",
+   "ref": "PMC6770014",
+   "read": "full text",
+   "title": "Stability and Quality of Anthocyanin in Purple Sweet Potato Extracts",
+   "year": 2019
+  },
+  "juices13": {
+   "type": "journal",
+   "ref": "23194545",
+   "read": "abstract",
+   "title": "Identification and thermal stability of purple-fleshed sweet potato anthocyanins in aqueous solutions with various pH values and fruit juices",
+   "year": 2013
+  },
+  "whey20": {
+   "type": "journal",
+   "ref": "32224423",
+   "read": "abstract",
+   "title": "Effects of β-cyclodextrin, whey protein, and soy protein on the thermal and storage stability of anthocyanins obtained from purple-fleshed sweet potatoes",
+   "year": 2020
+  },
+  "protein15": {
+   "type": "journal",
+   "ref": "PMC4576965",
+   "read": "full text",
+   "title": "Novel value-added uses for sweet potato juice and flour in polyphenol- and protein-enriched functional food ingredients",
+   "year": 2015
+  },
+  "setyog": {
+   "type": "journal",
+   "ref": "PMC11921013",
+   "read": "full text",
+   "title": "Effect of Lyophilised Sweet Potato on the Quality and Nutritional Characteristics of Set Yogurt",
+   "year": 2025
+  },
+  "nectar18": {
+   "type": "journal",
+   "ref": "10.1016/j.lwt.2018.04.037",
+   "read": "abstract",
+   "title": "Effects of ultra-high temperature treatment and packages on baked purple sweet potato nectar",
+   "year": 2018
+  },
+  "indoflour": {
+   "type": "journal",
+   "ref": "PMC12415148",
+   "read": "full text",
+   "title": "Enhancing the nutritional profile of purple sweet potato flour through fermentation with Lactiplantibacillus plantarum InaCC B157: A functional food perspective",
+   "year": 2025
+  },
+  "cfr-coldef": {
+   "type": "regulation",
+   "ref": "cfr:21/70.3",
+   "read": "page",
+   "title": "21 CFR 70.3 Definitions (color additives)",
+   "year": 2026
+  },
+  "label-rockstar": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2491060",
+   "read": "page",
+   "title": "USDA FoodData Central, Branded Foods: Rockstar Energy Drink",
+   "year": 2023
+  },
+  "label-gatorade": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/1457366",
+   "read": "page",
+   "title": "USDA FoodData Central, Branded Foods: Gatorade Fierce Strawberry",
+   "year": 2021
+  },
+  "label-yogurt": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2212829",
+   "read": "page",
+   "title": "USDA FoodData Central, Branded Foods: Berry Patch Organic Whole Milk Yogurt",
+   "year": 2021
+  },
+  "suda-pm": {
+   "type": "dataset",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=17299464&retmode=xml",
+   "read": "page",
+   "title": "PubMed record 17299464, with the full abstract and author list",
+   "year": 2008
   }
  },
  "searches": [
@@ -3259,7 +3975,14 @@
   "Minerals. Europe PMC: (TITLE:\"purple\" AND (TITLE:\"sweet potato\" OR TITLE:\"sweetpotato\" OR TITLE:\"sweet potatoes\")) AND potassium AND (manganese OR magnesium) AND (flour OR root OR powder) AND (ICP OR \"atomic absorption\") (1 record)",
   "Supply. Europe PMC: (\"purple sweet potato\" OR \"purple-fleshed sweet potato\" OR \"purple sweetpotato\") AND (acreage OR hectares OR production) AND (Kagoshima OR Okinawa OR Kyushu) (17 records)",
   "Supply. Web search, Japanese: いも・でん粉に関する資料 かんしょ 品種別作付面積 アヤムラサキ ムラサキマサリ ちゅら恋紅 ha 農林水産省 参考統計表",
-  "USDA FoodData Central branded labels, release 2026-10-29: 221 of 466,727 barcodes name this root, 51 of them chips and snacks. By our word match, about 132 list it as a color.",
+  "Color in storage. Europe PMC: TITLE:\"sweet potato\" AND (TITLE:\"natural colorant\" OR TITLE:\"natural colourant\" OR TITLE:\"food colorant\" OR TITLE:pigment OR TITLE:colorant OR TITLE:colourant) AND (storage OR stability) (7 records, 1 of them the six-month light and dark test)",
+  "Drinks in storage. Europe PMC: (\"purple sweet potato\" OR \"purple-fleshed sweet potato\" OR \"purple sweetpotato\" OR \"red-fleshed sweet potato\" OR \"red-fleshed sweetpotato\") AND (TITLE:nectar OR TITLE:beverage OR TITLE:beverages OR TITLE:drink OR TITLE:drinks OR TITLE:juice OR TITLE:carbonated) AND (storage OR \"shelf life\" OR light) (25 records)",
+  "Dairy. Europe PMC: (\"purple sweet potato\" OR \"purple-fleshed sweet potato\" OR \"purple sweetpotato\" OR \"purple sweet potatoes\") AND (TITLE:yogurt OR TITLE:yoghurt OR TITLE:smoothie OR TITLE:kefir OR TITLE:\"fermented milk\" OR TITLE:milk OR TITLE:\"ice cream\") AND (color OR colour OR anthocyanin) (11 records)",
+  "Powder in storage. Europe PMC: (TITLE:\"sweet potato\" OR TITLE:\"sweetpotato\") AND TITLE:purple AND (TITLE:powder OR TITLE:flour) AND (\"storage\" AND (\"water activity\" OR \"shelf life\" OR \"months\")) (5 records)",
+  "More minerals. Europe PMC: (\"purple-fleshed\" OR \"purple sweet potato\" OR \"purple sweetpotato\" OR \"purple flesh\") AND (\"sweet potato\" OR sweetpotato) AND manganese AND (root OR tuber OR flour) AND (mineral OR minerals) (38 records)",
+  "Set aside: a 2019 study of plain purple powder stored for 12 months, 10.1080/10942912.2019.1620765. It carries a correction notice that we could not open.",
+  "Could not open: a 1998 open-label Japanese study of the root juice and liver enzymes, reference 18 in PMC4965517",
+  "USDA FoodData Central branded labels, release 2026-10-29: 221 of 466,727 barcodes name this root. 51 are chips and snacks. 25 are ready-to-drink, and 23 of those list it as a color, among them Gatorade, Rockstar, Monster, V8 Splash and BodyArmor. Many of these labels are years old. Black carrot is on 1,230 barcodes.",
   "USDA FoodData Central Foundation and SR Legacy foods: no purple-fleshed sweet potato entry",
   "Kew World Checklist through GBIF: Ipomoea batatas. Native from Mexico to Venezuela and Ecuador. Okinawa, Hawaii, Peru and New Guinea are listed as introduced."
  ]

@@ -1,0 +1,57 @@
+{
+ "id": "sea-buckthorn",
+ "trials": [
+  { "claim": "larmo8", "form": "puree", "kind": "repeated", "grams": 28, "why": "Three months, 233 people. The papers say berries. A 2021 review says puree." },
+  { "claim": "hyper", "form": "puree", "kind": "repeated", "grams": 90, "why": "Ninety days, 90 mL a day. A related paper by the same team gives three 30 g bottles." },
+  { "claim": "igr", "form": "puree", "kind": "repeated", "grams": null, "why": "Five weeks, 90 mL a day. The paper gives no weight." },
+  { "claim": "eccl", "form": "juice", "kind": "repeated", "grams": null, "why": "Eight weeks of juice. The abstract gives no volume." },
+  { "claim": "mort", "form": "puree", "kind": "acute", "grams": null, "why": "One test meal per visit. The abstract gives no weight." },
+  { "claim": "lipem", "form": "powder", "kind": "acute", "grams": null, "why": "One fatty test meal per visit, with dried and crushed berries." },
+  { "claim": "glu10", "form": "powder", "kind": "acute", "grams": 40, "why": "One breakfast per visit, with dried and crushed berries. Ten men." },
+  { "claim": "leht", "form": "other", "kind": "uncontrolled", "grams": 20, "why": "Whole air-dried berries, not powder, and no berry-free diet to compare." },
+  { "claim": "czech", "form": "juice", "kind": "uncontrolled", "grams": null, "why": "Before and after, no control group. The abstract gives 50 mL a day." },
+  { "claim": "const", "form": "other", "kind": "repeated", "grams": 0.5, "why": "A fruit extract in capsules, not a food." },
+  { "claim": "dial", "form": "other", "kind": "repeated", "grams": 2, "why": "The oil in capsules, tested in dialysis patients." },
+  { "claim": "oatnull", "form": "other", "kind": "repeated", "grams": 0.4, "why": "A flavonol extract stirred into oatmeal for four weeks." },
+  { "claim": "plt", "form": "other", "kind": "repeated", "grams": 5, "why": "The berry oil, tested against coconut oil for four weeks." }
+ ],
+ "measures": {
+  "vitc-puree": "puree",
+  "vitc-clear": "juice-defatted",
+  "vitc-powder": "powder",
+  "vitc-freeze": { "form": "powder", "moisture": 10 },
+  "vitc-hotair": { "form": "powder", "moisture": 10 },
+  "vitc-juice": { "form": "juice", "density": 1.04 },
+  "vitc-sinensis": { "form": "juice", "density": 1.04 },
+  "vitc-europe": { "form": "juice", "density": 1.04 },
+  "vitc-trial": "other"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "The tonnage comes from a journal review that cites a Chinese professional committee, not official harvest statistics.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    { "grams": 18, "kind": "panel", "label": "Fine in beer, bad in a rye drink", "text": "At 5%, defatted juice scored highest in wheat beer, though not significantly above plain. In a rye soft drink, 5% juice cut the taste score from 3.4 to 1.8 of 5.", "claims": ["beer5", "beerscore", "kvplain", "kvjuice", "kvscale5"] },
+    { "grams": 36, "kind": "panel", "label": "Beer judged too sour", "text": "At 10%, the authors said consumers would not accept the wheat beer because of its highly acidic taste.", "claims": ["beer10"] }
+   ],
+   "look": { "hex": "#efe0ae", "word": "Pale straw, a little cloudy", "basis": "drawn", "text": "Nobody has published the color of such a soda. Defatted juice did not darken wheat beer, and enzyme-treated juice came out opalescent, so we drew it pale and cloudy.", "claims": ["beercol", "opal"] }
+  },
+  "smoothie": {
+   "marks": [
+    { "grams": 16.8, "kind": "panel", "label": "Yogurt held level overall", "text": "7% berries, as sweetened puree, did not change the overall quality of a yogurt significantly. Its odor was liked less.", "claims": ["yog7", "yogsame", "yogodor"] },
+    { "grams": 28, "kind": "trial", "label": "Daily amount in a null trial", "text": "Three months at 28 g a day did not change colds, digestive infections or blood lipids in healthy adults.", "claims": ["larmo8", "larmo9", "larpuree"] },
+    { "grams": 60, "kind": "panel", "label": "Lowest level in 18 smoothies", "text": "Published smoothies held 25 to 50% sea buckthorn. Those with 75% other fruit were among the best liked. The abstract does not say if it was juice or puree.", "claims": ["smooth"] },
+    { "grams": 90, "kind": "trial", "label": "Daily amount in a second trial", "text": "Ninety days at about this amount did not change total or LDL cholesterol in 111 adults with high cholesterol. An inflammation marker fell moderately.", "claims": ["hyper", "hyper90"] }
+   ],
+   "look": { "hex": "#efb45a", "word": "Warm apricot orange", "basis": "drawn", "text": "Drawn from the orange pigments in the pulp. We found no color reading for a smoothie. Yogurt with the puree kept its color for four weeks at 4 °C.", "claims": ["bcar", "yogcol"] }
+  },
+  "snack": {
+   "marks": [
+    { "grams": 0.3, "kind": "process", "label": "Acrylamide up by 20%", "text": "Cookies with 1% dried berry held 20% more acrylamide than plain ones. Their quality score was not significantly lower.", "claims": ["ck123", "ckscore"] },
+    { "grams": 0.9, "kind": "panel", "label": "Cookie score held, bread fell", "text": "At 3%, cookies scored 8.50 of 10 against 9.08 for plain, not a significant gap. Bread at 3% fell from 29.80 to 27.36 of 30.", "claims": ["ckscore", "ckscale", "breadsc", "breadscale"] },
+    { "grams": 1.5, "kind": "process", "label": "Worse score, much more acrylamide", "text": "At 5%, cookies scored 6.17 of 10, significantly below plain, and held 729.60 µg/kg of acrylamide. The EU benchmark is 350.", "claims": ["ckscore", "ckscale", "ck5", "ck350"] }
+   ],
+   "look": { "hex": "#a78148", "word": "Golden brown", "basis": "measured", "text": "Cookies with 3% dried berry read L* 56.35, a* 7.83 and b* 35.78. Plain ones were lighter, at L* 68.48.", "claims": ["ckcol3", "ckcol0"] }
+  }
+ }
+}

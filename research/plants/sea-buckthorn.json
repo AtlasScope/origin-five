@@ -6,7 +6,7 @@
  "family": "Elaeagnaceae",
  "foodPart": "Berry juice, puree and dried berry",
  "hook": {
-  "text": "With air in the jar, pasteurized puree lost at least 82% of its vitamin C in three months at 2 °C. Its color barely changed.",
+  "text": "Pasteurized puree kept dark at 2 °C, with air in the jar, lost at least 82% of its vitamin C in three months. Its color barely changed.",
   "claims": [
    "store3",
    "past80",
@@ -15,7 +15,7 @@
   ]
  },
  "summary": {
-  "text": "A small, sour berry from a thorny shrub. Its juice holds 3.1 to 5.1 g of acid per 100 mL, so a small dose sours and flavors a drink. Vitamin C runs from almost none to 13 g per liter of juice, depending on the type of plant. Fresh juice splits into cream, juice and sediment overnight.",
+  "text": "A small, sour berry from a thorny shrub. Juice of seven varieties held 3.1 to 5.1 g of acid per 100 mL, so a small dose sours and flavors a drink. Vitamin C runs from almost none to 13 g per liter of juice, depending on the type of plant. Fresh juice splits into cream, juice and sediment overnight.",
   "claims": [
    "names",
    "juice7",
@@ -54,9 +54,9 @@
   },
   {
    "name": "Khilghitu",
-   "where": "Chitral, Pakistan",
+   "where": "Kho people, Chitral, Pakistan",
    "claims": [
-    "zakh"
+    "khowakhi"
    ]
   },
   {
@@ -149,7 +149,7 @@
    "lat": 53.86,
    "lon": 19.49,
    "kind": "cultivated",
-   "text": "Researchers trap the sea buckthorn fruit fly on two plantations here. The pest can destroy an entire harvest.",
+   "text": "Researchers trapped the sea buckthorn fruit fly on two plantations here. The pest can destroy an entire harvest.",
    "claims": [
     "polsite",
     "fly"
@@ -192,7 +192,7 @@
  "tradition": [
   {
    "place": "Uvs Province, Mongolia",
-   "text": "Visitors buy a package of sea buckthorn products as a souvenir. Residents give the same package as a present when they travel to other provinces.",
+   "text": "Visitors buy a package of sea buckthorn products as a souvenir. Residents give the same package as a present to people from other provinces.",
    "claims": [
     "uvsgift"
    ]
@@ -220,9 +220,9 @@
   },
   {
    "place": "Chitral, Pakistan",
-   "text": "The fruit is eaten as a snack. People of one village in Broghil also collect it to sell.",
+   "text": "Kho and Wakhi people eat the fruit as a snack. People of one village in Broghil also collect it to sell.",
    "claims": [
-    "zakh",
+    "khowakhi",
     "chitral"
    ]
   }
@@ -268,12 +268,13 @@
   },
   {
    "name": "Beta-carotene and other carotenoids",
-   "job": "Pigments in the pulp. Their total did not change significantly in three months of puree storage.",
+   "job": "Pigments in the pulp. The total held for three months in dark storage, but beta-carotene fell in one of two cultivars.",
    "pubchemCid": 5280489,
    "signature": false,
    "claims": [
     "bcar",
-    "store3car"
+    "store3car",
+    "bcarfall"
    ]
   },
   {
@@ -359,8 +360,49 @@
    ]
   },
   {
+   "id": "vitc-freeze",
+   "what": "Vitamin C",
+   "nutrient": "vitaminC",
+   "form": "Freeze-dried berries",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 311.27,
+   "unit": "mg/100 g",
+   "basis": "dry",
+   "method": "Titration, berries dried to under 10% moisture",
+   "year": 2023,
+   "claims": [
+    "freeze",
+    "drybasis",
+    "drymoist"
+   ]
+  },
+  {
+   "id": "vitc-hotair",
+   "what": "Vitamin C",
+   "nutrient": "vitaminC",
+   "form": "Berries dried in hot air",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 114.4,
+   "unit": "mg/100 g",
+   "basis": "dry",
+   "method": "Titration, berries dried to under 10% moisture",
+   "year": 2023,
+   "converted": "570 mg per 100 g in fresh berries on a dry basis, less the 79.93% lost in hot air",
+   "claims": [
+    "dryfresh",
+    "drybasis",
+    "drying",
+    "drymoist"
+   ]
+  },
+  {
    "id": "vitc-juice",
    "what": "Vitamin C",
+   "nutrient": "vitaminC",
    "form": "Whole pressed juice, seven varieties, two seasons",
    "subject": "whole food",
    "min": 29,
@@ -377,6 +419,7 @@
   {
    "id": "vitc-sinensis",
    "what": "Vitamin C",
+   "nutrient": "vitaminC",
    "form": "Juice of wild Chinese berries (subsp. sinensis)",
    "subject": "whole food",
    "min": 4,
@@ -393,6 +436,7 @@
   {
    "id": "vitc-europe",
    "what": "Vitamin C",
+   "nutrient": "vitaminC",
    "form": "Juice of European and Russian berries",
    "subject": "whole food",
    "min": 0.02,
@@ -409,6 +453,7 @@
   {
    "id": "vitc-trial",
    "what": "Vitamin C",
+   "nutrient": "vitaminC",
    "form": "Sweetened, thickened puree used in a blood sugar trial",
    "subject": "finished serving",
    "min": null,
@@ -425,7 +470,7 @@
   },
   {
    "id": "vitc-cold",
-   "what": "Vitamin C left after 3 months at 2 °C, with air",
+   "what": "Vitamin C left after 3 months at 2 °C, dark, with air",
    "form": "Pasteurized berry puree, cultivar Sol",
    "subject": "whole food",
    "min": null,
@@ -441,7 +486,7 @@
   },
   {
    "id": "vitc-ambient",
-   "what": "Vitamin C left after 3 months at 18 °C, with air",
+   "what": "Vitamin C left after 3 months at 18 °C, dark, with air",
    "form": "Pasteurized berry puree, cultivar Sol",
    "subject": "whole food",
    "min": null,
@@ -652,20 +697,35 @@
   },
   {
    "id": "vite-berry",
-   "what": "Alpha-tocopherol (vitamin E)",
-   "nutrient": "vitaminE",
+   "what": "Vitamin E compounds, all forms",
    "form": "Whole berries, two subspecies",
    "subject": "whole food",
-   "min": 42.6,
-   "max": 124.6,
+   "min": 56,
+   "max": 140,
    "typical": null,
    "unit": "mg/kg",
    "basis": "not stated",
    "method": "Not stated in the abstract",
    "year": 2002,
-   "converted": "All vitamin E forms were 56 to 140 mg/kg. Alpha-tocopherol was 76 to 89% of that, so 56 x 0.76 to 140 x 0.89",
    "claims": [
     "vite"
+   ]
+  },
+  {
+   "id": "acr-berry",
+   "what": "Acrylamide",
+   "form": "Dried berry before it goes into a dough",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 754.7,
+   "unit": "other",
+   "basis": "not stated",
+   "method": "Dried fruit used in the first cookie study",
+   "year": 2024,
+   "unitText": "µg/kg",
+   "claims": [
+    "sbf"
    ]
   },
   {
@@ -755,6 +815,41 @@
    ]
   },
   {
+   "id": "acr-22-0",
+   "what": "Acrylamide",
+   "form": "Another cookie recipe with no berry",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 1290.77,
+   "unit": "other",
+   "basis": "dry",
+   "method": "Measured after 8 minutes at 200 °C",
+   "year": 2022,
+   "unitText": "µg/kg",
+   "claims": [
+    "ck22row"
+   ]
+  },
+  {
+   "id": "acr-22-1",
+   "what": "Acrylamide",
+   "form": "The same recipe, 1% of flour swapped for freeze-dried berry",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 136.06,
+   "unit": "other",
+   "basis": "dry",
+   "method": "Measured after 8 minutes at 200 °C",
+   "year": 2022,
+   "unitText": "µg/kg",
+   "claims": [
+    "ck22row",
+    "ck22mix"
+   ]
+  },
+  {
    "id": "lead-shop",
    "what": "Lead",
    "form": "Berries from a supermarket, one sample",
@@ -785,12 +880,30 @@
    "claims": [
     "pbmine"
    ]
+  },
+  {
+   "id": "cadmium-mine",
+   "what": "Cadmium",
+   "form": "Berries from coal mine waste heaps, three samples",
+   "subject": "whole food",
+   "min": 0.032,
+   "max": 0.041,
+   "typical": null,
+   "unit": "mg/kg",
+   "basis": "fresh",
+   "method": "Romanian survey of seven samples",
+   "year": 2021,
+   "claims": [
+    "cdmine1",
+    "cdmine3",
+    "pbmine"
+   ]
   }
  ],
  "behavior": {
   "color": [
    {
-    "text": "Defatted juice does not turn a drink orange. Wheat beer got paler as juice went in, from 25.1 to 23.1 EBC color units at 10%.",
+    "text": "Defatted juice added no color to wheat beer. The beer got slightly paler as juice went in, from 25.1 to 23.1 EBC color units at 10%.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -798,11 +911,12 @@
     ]
    },
    {
-    "text": "Puree color changed little in three months at 2 °C. At 18 °C it turned darker and duller.",
+    "text": "Puree kept dark for three months changed color little at 2 °C. At 18 °C it turned darker and duller.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "col2"
+     "col2",
+     "past80"
     ]
    },
    {
@@ -811,6 +925,15 @@
     "level": "process",
     "claims": [
      "yogcol"
+    ]
+   },
+   {
+    "text": "Cookies with 3% dried berry baked darker than plain ones. Lightness fell from 68.48 to 56.35 on a scale of 100.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ckcol0",
+     "ckcol3"
     ]
    }
   ],
@@ -833,14 +956,60 @@
     ]
    },
    {
-    "text": "A sweetened drink with 80% juice averaged 3.0 out of 10 overall with 60 tasters. They blamed its sour taste and its smell.",
+    "text": "A sugar-sweetened drink with 80% juice and three herb extracts averaged 3.0 of 10 with 60 tasters. None said they would buy it. The authors blame its sour taste and its smell.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
-     "rec800",
+     "drinkherb",
      "score3",
+     "drinkscale",
      "sixty",
      "why"
+    ]
+   },
+   {
+    "text": "In kvass, a rye bread soft drink at about pH 4.15, 5% juice cut the taste score from 3.4 to 1.8 of 5. On that scale 2 means too sour, too sweet or out of balance. A second batch fell from 4.3 to 2.2. With black chokeberry juice it scored 4.8.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "kvplain",
+     "kvjuice",
+     "kvscale",
+     "kvscale5",
+     "kvplain2",
+     "kvjuice2",
+     "kvchoke",
+     "kvph"
+    ]
+   },
+   {
+    "text": "Almost 30% of children disliked a bar with the berry and pumpernickel, the lowest rated of five. In a later study, liking of a sea buckthorn bar rose significantly after repeated tastings.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "bar30",
+     "barlow",
+     "barrep"
+    ]
+   },
+   {
+    "text": "Yogurt with 10% sweetened puree scored 3.87 of 5 on day 29, the lowest in its test. Overall quality did not differ significantly, but its odor was liked less.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "yogscore",
+     "yog7",
+     "yogsame",
+     "yogodor"
+    ]
+   },
+   {
+    "text": "A 5% blend with blackcurrant and cranberry lifted the total score of a corn and rice puff from 21.90 to 22.80. It did not lift buckwheat or chickpea puffs.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "extscore",
+     "extmix"
     ]
    }
   ],
@@ -860,34 +1029,49 @@
     "claims": [
      "hph"
     ]
+   },
+   {
+    "text": "Juice clouded the rye drink. At 5%, the clarity score fell from 3.8 to 2.2 of 5. The paper does not say whether that juice had its oil removed.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "kvplain",
+     "kvjuice",
+     "kvmaker"
+    ]
    }
   ],
   "stability": [
    {
-    "text": "Puree in jars with air kept 17.8% of its vitamin C after three months at 2 °C and 2.5% at 18 °C. A second cultivar kept almost none.",
+    "text": "Puree kept dark in jars with air held 17.8% of its vitamin C after three months at 2 °C and 2.5% at 18 °C. A second cultivar held almost none.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "store3",
+     "past80",
      "oxygen"
     ]
    },
    {
-    "text": "Wheat beer with 5% juice held 2.5 mg of vitamin C per 100 mL a month after bottling at 20 °C. The juice supplied about 2.2 mg by our arithmetic, so little was lost.",
+    "text": "Wheat beer with 5% juice, about pH 4 with live yeast, held 2.5 mg of vitamin C per 100 mL a month after bottling at 20 °C. The juice supplied about 2.2 mg by our arithmetic, so little was lost.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "beervc",
      "beermonth",
+     "beerph",
      "dejuice"
     ]
    },
    {
-    "text": "A chilled sugar syrup of the juice showed no change in the tracked compounds, vitamin C included, over eight weeks.",
+    "text": "A chilled syrup at pH 2.7 to 2.8 and 35 to 40 °Brix held its vitamin C for eight weeks. The same paper cites a chilled, heat-treated juice that lost almost 86% in three months.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "syr8"
+     "syr8",
+     "syrweeks",
+     "syrph",
+     "loss86"
     ]
    },
    {
@@ -909,12 +1093,22 @@
   ],
   "processing": [
    {
-    "text": "Pasteurizing itself costs little. An 80% juice drink went from 1,206 to 1,194 mg of vitamin C per liter.",
+    "text": "Heating can cost little or a lot. An 80% juice drink went from 1,206 to 1,194 mg of vitamin C per liter when pasteurized. Five minutes in boiling water cut it significantly in another juice.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "rec800",
-     "past"
+     "past",
+     "boil",
+     "boilhow"
+    ]
+   },
+   {
+    "text": "Making juice concentrate cost 50% of the vitamin C.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "conc"
     ]
    },
    {
@@ -926,11 +1120,13 @@
     ]
    },
    {
-    "text": "Pressure of 450 MPa for 10 minutes brought bacteria in the juice to the detection limit. The authors still call for cold storage.",
+    "text": "Pressure of 450 MPa for 10 minutes brought bacteria in juice to the detection limit, but the authors still call for cold storage. It left 85.93 to 89.77% of the enzyme that breaks down pectin working, so the juice may still separate.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "hppcold"
+     "hppcold",
+     "pme",
+     "pmewhat"
     ]
    },
    {
@@ -951,14 +1147,15 @@
    "design": "Randomized, double-blind, placebo-controlled; two papers from one trial",
    "n": 233,
    "population": "Healthy adults",
-   "dose": "28 g of sea buckthorn berry a day",
+   "dose": "28 g of sea buckthorn berries a day. A 2021 review says this was puree",
    "duration": "3 months",
    "outcome": "Colds, digestive infections and blood lipids",
    "result": "null",
    "text": "The number and length of colds and digestive infections did not differ significantly from placebo. Blood lipids did not change. C-reactive protein, a marker of inflammation, fell by a median 0.059 mg/L more than on placebo.",
    "claims": [
     "larmo8",
-    "larmo9"
+    "larmo9",
+    "larpuree"
    ]
   },
   {
@@ -967,13 +1164,16 @@
    "design": "Randomized, double-blind, placebo-controlled",
    "n": 111,
    "population": "Adults with high cholesterol",
-   "dose": "90 mL of puree a day",
+   "dose": "90 mL of puree a day. A related paper by the same team gives three 30 g bottles",
    "duration": "90 days",
    "outcome": "Blood lipids and inflammation markers",
    "result": "null",
-   "text": "Total cholesterol, LDL cholesterol and triglycerides did not change. The inflammation marker hsCRP fell moderately in the puree group.",
+   "text": "Total cholesterol, LDL cholesterol and triglycerides did not change. The inflammation marker hsCRP fell moderately on puree. A 2022 pooling of 15 studies found lower blood lipids only in people whose lipids were already abnormal.",
    "claims": [
-    "hyper"
+    "hyper",
+    "hyper90",
+    "hyperdes",
+    "meta15"
    ]
   },
   {
@@ -986,25 +1186,27 @@
    "duration": "5 weeks",
    "outcome": "Fasting and two-hour blood glucose",
    "result": "mixed",
-   "text": "Fasting glucose fell by a median 0.14 mmol/L on puree and rose by 0.07 on placebo. The two-hour reading stayed level. A fruit company made both test products.",
+   "text": "Fasting glucose fell by a median 0.14 mmol/L on puree and rose by 0.07 on placebo (p = 0.045). The fall on puree was not significant by itself (p = 0.224). The two-hour reading did not differ. A fruit company made both products.",
    "claims": [
     "igr",
+    "igrown",
     "igprod"
    ]
   },
   {
    "subject": "whole food",
    "controlled": true,
-   "design": "Placebo-controlled",
+   "design": "Placebo-controlled; the abstract does not say if it was randomized",
    "n": 20,
    "population": "Healthy men",
-   "dose": "Sea buckthorn juice; the abstract gives no volume",
+   "dose": "Juice with 462 mg of vitamin C a day; the abstract gives no volume",
    "duration": "8 weeks",
    "outcome": "Cholesterol, platelet clumping and ICAM-1",
    "result": "null",
-   "text": "Total cholesterol, LDL cholesterol, platelet clumping and the vessel marker ICAM-1 did not differ between the juice and placebo groups.",
+   "text": "Total cholesterol, LDL cholesterol, platelet clumping and the vessel marker ICAM-1 did not differ between juice and placebo. LDL became moderately harder to oxidize on the juice.",
    "claims": [
-    "eccl"
+    "eccl",
+    "ecclmore"
    ]
   },
   {
@@ -1040,17 +1242,35 @@
   },
   {
    "subject": "whole food",
+   "controlled": true,
+   "design": "Crossover meal test with a berry-free control",
+   "n": 10,
+   "population": "Healthy men of normal weight",
+   "dose": "40 g of dried, crushed berries with 50 g of glucose, once",
+   "duration": "Single breakfasts",
+   "outcome": "Blood glucose and insulin after a meal",
+   "result": "mixed",
+   "text": "The meal with whole dried berries lowered the peak insulin response to 50 g of glucose. That is a large serving, taken once, in ten people.",
+   "claims": [
+    "glu10",
+    "glu40"
+   ]
+  },
+  {
+   "subject": "whole food",
    "controlled": false,
    "design": "Randomized crossover of four berry diets, no berry-free control",
    "n": 80,
    "population": "Overweight and obese women",
-   "dose": "Daily berries; the abstract gives no weight",
+   "dose": "20 g of air-dried berries a day",
    "duration": "33 to 35 days per diet",
    "outcome": "Waist, weight and blood vessel markers",
    "result": "mixed",
    "text": "Waist size fell by 1.1 cm during the sea buckthorn period and by 1.2 cm during the bilberry period. With no berry-free diet to compare, the cause is open.",
    "claims": [
-    "leht"
+    "leht",
+    "leht20",
+    "lehtair"
    ]
   },
   {
@@ -1078,9 +1298,10 @@
    "duration": "28 days",
    "outcome": "Complete spontaneous bowel movements",
    "result": "favorable",
-   "text": "Complete bowel movements rose from 1.5 to 2.6 a week on the extract. The sponsor, EPO S.r.l., supplied the product. This was a capsule, not a food.",
+   "text": "Complete bowel movements rose from 1.5 to 2.6 a week on the extract and did not change on placebo. The sponsor, EPO S.r.l., supplied the product. This was a capsule, not a food.",
    "claims": [
     "const",
+    "constpl",
     "cos"
    ]
   },
@@ -1098,6 +1319,38 @@
    "claims": [
     "dial"
    ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo-controlled crossover",
+   "n": 14,
+   "population": "Men with slightly raised cholesterol",
+   "dose": "0.4 g of flavonol extract a day in oatmeal",
+   "duration": "4 weeks",
+   "outcome": "Oxidized LDL, CRP and homocysteine",
+   "result": "null",
+   "text": "None of the three blood markers changed significantly. The extract supplied 78 mg of flavonols a day, without the rest of the berry.",
+   "claims": [
+    "oatnull",
+    "oat14",
+    "oatdes"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Crossover in random order against coconut oil",
+   "n": 12,
+   "population": "Healthy men with normal blood lipids",
+   "dose": "5 g of sea buckthorn berry oil a day",
+   "duration": "4 weeks",
+   "outcome": "Blood lipids, glucose and platelet clumping",
+   "result": "mixed",
+   "text": "Platelets clumped less on the berry oil. Blood lipids and glucose did not change. The authors call the study small and preliminary. This was the oil, not the juice or puree.",
+   "claims": [
+    "plt"
+   ]
   }
  ],
  "noHumanEvidence": null,
@@ -1105,33 +1358,50 @@
   {
    "topic": "Acrylamide in baked goods",
    "severity": "limit",
-   "text": "Plain cookies held 297.83 µg/kg of acrylamide. With 3% dried berry they held 353.90, and with 5% they held 729.60. The paper cites an EU benchmark of 350 for this food. The dried berry itself held 754.70 before baking, so test the powder as well as the snack.",
+   "text": "Two cookie studies disagree. In one, 5% dried berry took acrylamide from 297.83 to 729.60 µg/kg, and 1 to 3% added 16 to 20%. In the other, a 1% swap for flour cut it by 89%, but its plain cookie held 1,290.77. The EU benchmark is 350. Test your own recipe.",
    "claims": [
     "ck0",
-    "ck3",
     "ck5",
-    "ck350",
-    "sbf"
+    "ck123",
+    "ck22cut",
+    "ck22row",
+    "ck22mix",
+    "ck350"
    ]
   },
   {
    "topic": "Metals from polluted ground",
    "severity": "watch",
-   "text": "Berries from a mine waste heap held 0.053 mg/kg of lead and 0.041 of cadmium, near the EU cadmium limit of 0.05 the paper uses. A supermarket sample held 0.012 of lead and no detectable cadmium. Only seven samples were tested, so ask where wild berries grew.",
+   "text": "Three of four samples from mine waste heaps held 0.032 to 0.041 mg/kg of cadmium. The EU limit for berries is now 0.030. The paper passed them against an older 0.05. Farm berries held 0.002, and none was found in a shop sample. Ask where wild berries grew.",
    "claims": [
+    "cdmine1",
+    "cdmine3",
     "pbmine",
+    "eucd",
     "pblimit",
+    "cdfarm",
     "pbshop"
    ]
   },
   {
    "topic": "Mixed-up plant material",
    "severity": "watch",
-   "text": "In a DNA test of dried market berries, three samples gave signals for two subspecies and one could not be read. Vitamin C differs widely between subspecies, so ask for proof of origin.",
+   "text": "In a DNA test of five dried market samples, three gave signals for two subspecies and one could not be read. Vitamin C differs widely between subspecies, so ask for proof of origin.",
    "claims": [
+    "dnafive",
     "dnamix",
     "dnanot",
     "subsp"
+   ]
+  },
+  {
+   "topic": "Blood thinners",
+   "severity": "watch",
+   "text": "In 12 men, 5 g of the berry oil a day for four weeks slowed platelet clumping. Juice did not in 20 men. We found no trial with warfarin. Whole juice held 0.7 to 3.6% pulp oil in one study, so people on blood thinners should ask a doctor first.",
+   "claims": [
+    "plt",
+    "eccl",
+    "juice7"
    ]
   },
   {
@@ -1227,7 +1497,7 @@
  ],
  "supply": [
   {
-   "text": "China holds most of the planting. One review counts about 2.07 million hectares there, 1.35 million of them planted. Mongolia, India, Romania, Russia and Pakistan follow with 5,700 to 20,000 each.",
+   "text": "China holds most of the planting. One review counts about 2.07 million hectares there, wild and planted together. Mongolia, India, Romania, Russia and Pakistan follow with 5,700 to 20,000 each.",
    "claims": [
     "area"
    ]
@@ -1259,6 +1529,13 @@
     "fly",
     "dieb"
    ]
+  },
+  {
+   "text": "US brands already sell it. One cold-pressed blend lists the juice third of five ingredients, and one popcorn lists the powder third. We found no public FDA document that covers either use.",
+   "claims": [
+    "usshot",
+    "uspop"
+   ]
   }
  ],
  "supplyFacts": {
@@ -1286,7 +1563,7 @@
    "use": {
     "amount": 18,
     "basis": "published formulation",
-    "text": "18 g in 360 mL is 5% by volume, the level that scored highest in a carbonated wheat beer. It adds about 0.6 g of acid by our arithmetic. We found no soda recipe.",
+    "text": "18 g in 360 mL is 5% by volume, the level that scored highest in a wheat beer, though not significantly above plain. It adds about 0.6 g of acid by our arithmetic. We found no soda recipe.",
     "claims": [
      "beer5",
      "beerscore",
@@ -1294,42 +1571,56 @@
     ]
    },
    "function": {
-    "text": "Eleven expert tasters scored wheat beer with 5% juice 4.13 and 4.28 out of 5. Plain beer got 3.86 and 3.91, not a significant gap. The authors found the 5% beer balanced and fruity. At 10% they judged it too sour for consumers. It adds no orange color.",
-    "grade": "B",
+    "text": "Tests clash at 5%. In wheat beer, 11 experts found defatted juice balanced and fruity, with no significant gain over plain. In a rye soft drink, ten tasters cut the taste score from 3.4 to 1.8 of 5 once a commercial juice went in. At 10%, the authors judged the beer too sour for consumers.",
+    "grade": "C",
     "claims": [
      "beerscore",
      "panel11",
      "fruity5",
      "beer10",
-     "beercol"
+     "kvplain",
+     "kvjuice",
+     "kvscale5",
+     "kvworse",
+     "kvpanel"
     ]
    },
    "stability": {
-    "text": "Two tests point opposite ways. Bottled beer with live yeast held about all the vitamin C the juice brought, by our arithmetic, after a month at 20 °C. Puree in jars with air kept 2.5% after three months at 18 °C. No test in a clear soda under light was found.",
+    "text": "No test in a clear soda under light was found. Heating juice added fatty, sweaty and cooked smells, which work against a fruity note. Beer with live yeast, about pH 4, held nearly all of the vitamin C for a month at 20 °C. Puree with air kept 2.5% after three months at 18 °C.",
     "grade": "C",
     "claims": [
+     "offodor",
      "beervc",
      "beermonth",
+     "beerph",
      "dejuice",
      "store3",
      "oxygen"
     ]
    },
    "handling": {
-    "text": "The juice must first be split into a water part and an oil part. A Polish maker supplied it that way for the beer study, with 0.04 g of fat per 100 g. It did not hurt the foam. Haze was not reported, and haze would show in a clear soda.",
-    "grade": "B",
+    "text": "Buy it with the oil removed. A Polish maker supplied it that way, with 0.04 g of fat per 100 g, so that oil would not hurt the beer foam. Haze is the open risk. Enzyme-treated juice came out opalescent, and juice cut the clarity of a rye soft drink from 3.8 to 2.2 of 5.",
+    "grade": "C",
     "claims": [
      "beersep",
+     "beerlipid",
      "maker",
      "dejuice",
-     "beerfoam"
+     "beerfoam",
+     "opal",
+     "kvplain",
+     "kvjuice"
     ]
    },
    "objection": {
-    "text": "You lose the orange when you remove the oil, and the taste is hard to love. Of 60 people who tried a drink with 80% juice, nobody would buy the sugar-sweetened version.",
+    "text": "It can spoil the drink. At this same 5%, juice cut the taste score of a rye soft drink from 3.4 to 1.8 of 5. With black chokeberry juice it scored 4.8. Where sea buckthorn did no harm, in wheat beer, it did not beat plain. Lemon already does the sour job.",
     "claims": [
-     "beercol",
-     "sixty"
+     "kvplain",
+     "kvjuice",
+     "kvchoke",
+     "kvscale5",
+     "kvworse",
+     "beerscore"
     ]
    },
    "alternative": "Lemon juice for the sourness, or passion fruit juice for a sour and fruity note.",
@@ -1344,43 +1635,49 @@
     "text": "28 g is the daily amount in a three-month trial, about 12% of 240 mL. Published smoothies used 25 to 50%. A tested yogurt used about 7%.",
     "claims": [
      "larmo9",
+     "larpuree",
      "smooth",
      "yog7"
     ]
    },
    "function": {
-    "text": "Newly made, 28 g brings about 17 to 28 mg of vitamin C, 19 to 31% of the Daily Value by our arithmetic. Yogurt with the puree scored 3.87 of 5 on day 29, the lowest in its test. Of 18 smoothies, those with 75% other fruit or 50% vegetables were liked most.",
+    "text": "Newly made, 28 g brings about 17 to 28 mg of vitamin C, 19 to 31% of the Daily Value by our arithmetic. Yogurt with sweetened puree scored level with the others overall, though its odor was liked less. Of 18 smoothies, those with 75% other fruit or 50% vegetables were liked most.",
     "grade": "B",
     "claims": [
      "newpur",
-     "yogscore",
+     "yogsame",
+     "yogodor",
      "smooth"
     ]
    },
    "stability": {
-    "text": "Pasteurized puree in jars with air kept 17.8% of its vitamin C after three months at 2 °C. A second cultivar kept almost none. The authors think the oxygen in the jars was the main cause. Color changed little. A chilled sugar syrup showed no loss in eight weeks.",
+    "text": "Puree kept dark at 2 °C, in jars with air, held 17.8% of its vitamin C after three months. A second cultivar held almost none. The authors blame the oxygen. Plain juice lost 11 to 12% in a week at 6 °C. A syrup held it for eight weeks, but at 35 to 40 °Brix, far sweeter than a smoothie.",
     "grade": "B",
     "claims": [
      "store3",
+     "past80",
      "oxygen",
-     "col2",
-     "syr8"
+     "week",
+     "syr8",
+     "syrweeks",
+     "syrph"
     ]
    },
    "handling": {
-    "text": "The juice separates, so it needs homogenizing or gum. The puree in one trial contained 0.9% gums, 2.9% sweeteners and 0.6% lye solution. Pressure treatment brought bacteria to the detection limit, but the juice still had to stay cold.",
+    "text": "The juice separates, so makers steady it. The puree in one trial held 0.9% gums, 2.9% sweeteners and 0.6% lye solution. Pressure brought bacteria to the detection limit but left 85.93 to 89.77% of an enzyme that breaks down pectin, so the cloud may still settle. Keep it cold.",
     "grade": "B",
     "claims": [
      "needstab",
-     "hph",
      "iggum",
      "igsweet",
      "igacid",
-     "hppcold"
+     "hppcold",
+     "pme",
+     "pmewhat"
     ]
    },
    "objection": {
-    "text": "Vitamin C is the reason to buy it, and it fades. After three months with air, 28 g of the better puree would bring about 5 mg instead of 28. Children are a hard sell too: 104 of them ranked its juice among the products they liked least.",
+    "text": "Vitamin C is the reason to buy it, and it fades. After three months with air, 28 g of the better puree would bring about 5 mg instead of 28. Children are a hard sell too: 104 of them rated its juice among the products they liked least.",
     "claims": [
      "store3",
      "newpur",
@@ -1392,7 +1689,7 @@
   },
   "snack": {
    "form": "powder",
-   "job": "Tart fruit flavor",
+   "job": "Berry flavor",
    "use": {
     "amount": 0.9,
     "basis": "published formulation",
@@ -1403,49 +1700,61 @@
     ]
    },
    "function": {
-    "text": "Twelve tasters gave cookies with 3% dried berry 8.50 for overall quality and plain ones 9.08. The authors call 1 to 3% similar to plain. The berry taste rose from 3.50 at 1% to 6.33 at 3%. Bread was less forgiving: 3% cut its score from 29.80 to 27.36.",
+    "text": "Twelve tasters gave cookies with 3% dried berry 8.50 of 10 and plain ones 9.08, not a significant gap. Berry taste rose from 3.50 at 1% to 6.33 at 3%. Bread held level at 1% but fell from 29.80 to 27.36 of 30 at 3%. A second cookie fell from 4.14 to 3.79 of 5 at 1%.",
     "grade": "A",
     "claims": [
      "ckscore",
-     "cksim",
      "cktaste",
      "panel12",
-     "breadsc"
+     "ckscale",
+     "breadsc",
+     "breadscale",
+     "ck22taste",
+     "ck22scale",
+     "ck22mix"
     ]
    },
    "stability": {
-    "text": "Extruded snacks with a 5% blend of three berry powders held 10.47 to 18.91 mg of vitamin C per 100 g. That is 37 to 68% of what went in, by our arithmetic. In another study, drying alone cost at least 45.39%. No shelf-life test of a snack with this berry was found.",
+    "text": "Puffed snacks with a 5% blend of three berry powders held 10.47 to 18.91 mg of vitamin C per 100 g, 37 to 68% of what went in by our arithmetic. The authors say true retention cannot be worked out. Drying alone cost at least 45.39% elsewhere. No shelf-life test of such a snack was found.",
     "grade": "C",
     "claims": [
      "extC",
      "extmixC",
      "extmix",
+     "extcav",
      "drying"
     ]
    },
    "handling": {
-    "text": "The berry carries asparagine, which turns into acrylamide in the oven. Cookies went from 297.83 µg/kg plain to 353.90 at 3% and 729.60 at 5%. The EU benchmark is 350. Treating berry pomace with an enzyme cut it by 35 to 64% in biscuits.",
+    "text": "Studies disagree on acrylamide. Baked at 200 °C, 1 to 3% berry raised it 16 to 20% and 5% took it to 729.60 µg/kg, against an EU benchmark of 350. In another cookie, 1% cut it by 89%. An enzyme step lowers it, but the mash was first neutralized from pH 3.4 to 6.8, which removes the sourness.",
     "grade": "A",
     "claims": [
-     "asnHigh",
-     "ck0",
-     "ck3",
+     "ckbake",
+     "ck123",
      "ck5",
      "ck350",
-     "enzyme"
+     "ck22cut",
+     "ck22mix",
+     "enzyme",
+     "enzph"
     ]
    },
    "objection": {
-    "text": "It raises acrylamide and gives little back. By our arithmetic, 0.9 g of powder brings about 3 mg of vitamin C, and that is before baking. The plain cookie still scored higher, though not significantly.",
+    "text": "On its own, it never scored significantly above plain. Almost 30% of children disliked a bar with it and pumpernickel, the lowest rated of five. By our arithmetic, 0.9 g brings about 1 to 3 mg of vitamin C before baking. It may also raise acrylamide.",
     "claims": [
-     "ck0",
-     "ck3",
+     "ckscore",
+     "breadsc",
+     "ck22taste",
+     "bar30",
+     "barlow",
      "powVC",
-     "ckscore"
+     "dryfresh",
+     "drying",
+     "ck123"
     ]
    },
-   "alternative": "Freeze-dried raspberry or sour cherry powder for a tart fruit flavor.",
-   "pilot": "With an asparaginase step, does a baked snack with 3% berry powder stay under 350 µg/kg of acrylamide in three production runs?"
+   "alternative": "Freeze-dried raspberry or sour cherry powder for a berry flavor.",
+   "pilot": "At 3% berry powder, does a baked snack stay under 350 µg/kg of acrylamide in three production runs and score at least level with the plain version among 60 tasters?"
   },
   "notes": {}
  },
@@ -1465,6 +1774,10 @@
   {
    "text": "How the defatted juice looks and tastes in a carbonated soda under light. We found no such test and no haze reading.",
    "settle": "Clear and foil-wrapped bottles at pH 3.0, tasted and measured every two weeks for 12 weeks."
+  },
+  {
+   "text": "Why acrylamide rose with the berry in one cookie study and fell by 89% in another.",
+   "settle": "One recipe baked with and without the same powder, tested by an accredited lab."
   },
   {
    "text": "How much fruit China harvests for food. Published figures run from 80,000 to 8.5 million tonnes a year.",
@@ -1540,12 +1853,6 @@
    "source": "ningxia",
    "quote": "Hippophae rhamnoides L. | Shajizi | Fruit/Leaf | Snacks/tea | Fresh fruit/leaf tea",
    "at": "Table of wild edible plants",
-   "level": "history"
-  },
-  "zakh": {
-   "source": "chitral",
-   "quote": "Hippophae rhamnoides L. | Khilghitu | Frt | Snack",
-   "at": "Table 2",
    "level": "history"
   },
   "butter": {
@@ -2183,6 +2490,426 @@
    "quote": "enriched with a 5% blend of berry powders (sea buckthorn, blackcurrant, cranberry) … Snacks were produced via high-temperature short-time extrusion (120–160 °C)",
    "at": "Abstract",
    "level": "process"
+  },
+  "bcarfall": {
+   "source": "nofima",
+   "quote": "Storage affected βcarotene in LOTTA negatively, while total carotenoids were not significantly affected",
+   "at": "Results, Carotenoids",
+   "level": "process"
+  },
+  "beerph": {
+   "source": "beer",
+   "quote": "pH | 4.54 c ± 0.03 | 3.95 b ± 0.05 | 3.73 a ± 0.03 | 4.64 d ± 0.04 | 3.99 b ± 0.05 | 3.73 a ± 0.03",
+   "at": "Table 1, cultivars Elixer and Lawina",
+   "level": "process"
+  },
+  "beerlipid": {
+   "source": "beer",
+   "quote": "Lipids present in the oil fraction bind into protein–lipid complexes with soluble low-molecular-weight proteins originating from the malts and they reduce the stability of the structure of the beer head",
+   "at": "Introduction",
+   "level": "process"
+  },
+  "kvplain": {
+   "source": "kvass",
+   "quote": "control kvass 28 | 3.8 ± 0.1 b | 4.1 ± 0.2 b | 3.8 ± 0.7 bc | 3.4 ± 0.8 bc | 15.1 ± 1.2 bc",
+   "at": "Table 2, scale 1 to 5: clarity, smell, color, taste, total",
+   "level": "sensory"
+  },
+  "kvjuice": {
+   "source": "kvass",
+   "quote": "SB (J) 5% | 2.2 ± 0.2 a | 2.7 ± 0.2 b | 3.2 ± 0.2 b | 1.8 ± 0.4 a | 9.9 ± 0.4 a",
+   "at": "Table 2, 5% sea buckthorn juice, same order",
+   "level": "sensory"
+  },
+  "kvplain2": {
+   "source": "kvass",
+   "quote": "control kvass 34 | 4.7 ± 0.7 bc | 4.4 ± 0.7 cd | 4.0 ± 0.8 bc | 4.3 ± 0.8 bc | 17.4 ± 1.2 cd",
+   "at": "Table 2, second batch, same order",
+   "level": "sensory"
+  },
+  "kvjuice2": {
+   "source": "kvass",
+   "quote": "SB (J) 5% | 2.0 ± 0.0 a | 3.0 ± 0.1 b | 3.3 ± 0.4 b | 2.2 ± 0.2 a | 10.5 ± 0.4 a",
+   "at": "Table 2, second batch, 5% sea buckthorn juice, same order",
+   "level": "sensory"
+  },
+  "kvchoke": {
+   "source": "kvass",
+   "quote": "BC (J) 5% | 4.3 ± 0.3 b | 4.8 ± 0.9 cd | 5.0 ± 0.1 c | 4.8 ± 0.4 c | 18.9 ± 0.6 e",
+   "at": "Table 2, 5% black chokeberry juice, same order",
+   "level": "sensory"
+  },
+  "kvscale": {
+   "source": "kvass",
+   "quote": "2 | small-colored, non-uniform | not very pleasant | slightly less uniform and homogeneous, not very characteristic of the additives used | unharmonized, too sour or too sweet, less characteristic of the additives used",
+   "at": "Table 1, what 2 of 5 points means: clarity, smell, color, taste",
+   "level": "sensory"
+  },
+  "kvscale5": {
+   "source": "kvass",
+   "quote": "5 | very clear and uniform, slightly cloudy | very pleasant, sour, slightly yeasty",
+   "at": "Table 1, the top score",
+   "level": "sensory"
+  },
+  "kvworse": {
+   "source": "kvass",
+   "quote": "The use of the additive to sea buckthorn juice resulted in the significant deterioration of the organoleptic properties, including taste, compared to the control sample and other kvasses with additives",
+   "at": "Conclusions",
+   "level": "sensory"
+  },
+  "kvpanel": {
+   "source": "kvass",
+   "quote": "The organoleptic evaluation of kvass was performed by 10 trained panelists",
+   "at": "Methods 2.2.3",
+   "level": "sensory"
+  },
+  "kvph": {
+   "source": "kvass",
+   "quote": "The pH value of the tested control kvasses did not vary and averaged 4.15",
+   "at": "Results 3.2",
+   "level": "process"
+  },
+  "kvmaker": {
+   "source": "kvass",
+   "quote": "SB (J)—the juice of sea buckthorn fruits (Premium Rosa Sp. z o.o., Złotokłos, Poland)",
+   "at": "Methods 2.1",
+   "level": "market"
+  },
+  "opal": {
+   "source": "bev",
+   "quote": "provided an opalescent juice",
+   "at": "Abstract, enzyme-treated juice",
+   "level": "process"
+  },
+  "drinkherb": {
+   "source": "drink",
+   "quote": "Sea buckthorn | 800 | T | 50 | - | horsetail, chamomile, nettle",
+   "at": "Table 1, juice and sugar in g/kg, then herb extracts",
+   "level": "process"
+  },
+  "barlow": {
+   "source": "bars",
+   "quote": "The pumpernickel/sea buckthorn bar was rated lowest for appearance, smell, flavour/taste and texture",
+   "at": "Results, acceptance ratings",
+   "level": "sensory"
+  },
+  "bar30": {
+   "source": "bars",
+   "quote": "The sea buckthorn bar was disliked by almost 30% of the children",
+   "at": "Results, acceptance ratings",
+   "level": "sensory"
+  },
+  "barrep": {
+   "source": "barsrep",
+   "quote": "Liking rose significantly for children exposed to the disliked sea buckthorn bar",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "boil": {
+   "source": "pulsed",
+   "quote": "TP treatment significantly decreased ascorbic acid content (p < 0.01)",
+   "at": "Results 3.3, TP is heat treatment",
+   "level": "process"
+  },
+  "boilhow": {
+   "source": "pulsed",
+   "quote": "sterilization in a boiling water bath at 100 °C for 5 min",
+   "at": "Methods 2.2, heat treatment",
+   "level": "process"
+  },
+  "conc": {
+   "source": "gutz",
+   "quote": "The production of the concentrated juice resulted in 50% depletion of TAA",
+   "at": "Abstract, TAA is total ascorbic acid",
+   "level": "process"
+  },
+  "syrph": {
+   "source": "syrup",
+   "quote": "The final syrups were characterized by the following values: pH 2.7 and 2.8, electrical conductivity 0.87 and 1.2 ms/cm, 35°Brix (density 1,130 kg/m3) and 40°Brix",
+   "at": "Methods 2.1",
+   "level": "process"
+  },
+  "syrweeks": {
+   "source": "syrup",
+   "quote": "Independent from the treatment, the samples were stable over 8 weeks of storage at 4°C",
+   "at": "Abstract. The methods section says 8 °C",
+   "level": "process"
+  },
+  "loss86": {
+   "source": "syrup",
+   "quote": "observed an almost 86% decrease in vitamin C content during a 3-month storage period at refrigeration conditions in thermal pasteurized sea buckthorn juices",
+   "at": "Results 3.3, on an earlier study by Manea and Buruleanu",
+   "level": "process"
+  },
+  "pme": {
+   "source": "hpp",
+   "quote": "PME residual activity remained relatively high in all treated samples, ranging approximately from 85.93% to 89.77%",
+   "at": "Results, enzyme activities. PME breaks down pectin",
+   "level": "process"
+  },
+  "pmewhat": {
+   "source": "hpp",
+   "quote": "PME is associated with pectin degradation, influencing juice cloud stability and texture",
+   "at": "Results, enzyme activities",
+   "level": "process"
+  },
+  "ckcol0": {
+   "source": "cookie",
+   "quote": "C | 21.07 c ± 1.60 | 68.48 d ± 2.94 | 6.44 a ± 1.76 | 38.99 d ± 0.64",
+   "at": "Table 1, plain cookie: hardness, then L*, a*, b*",
+   "level": "process"
+  },
+  "ckcol3": {
+   "source": "cookie",
+   "quote": "SB3 | 11.41 a ± 0.93 | 56.35 b ± 1.50 | 7.83 b ± 0.80 | 35.78 c ± 0.61",
+   "at": "Table 1, 3% dried berry, same order",
+   "level": "process"
+  },
+  "ckscale": {
+   "source": "cookie",
+   "quote": "The numerical interval scale ranging from 1 to 10 points was used to evaluate the sensory quality of the cookies",
+   "at": "Methods 3.9",
+   "level": "sensory"
+  },
+  "breadscale": {
+   "source": "bread",
+   "quote": "The sensory evaluation of the products obtained was performed using a 30-point scale method",
+   "at": "Methods 3.12",
+   "level": "sensory"
+  },
+  "drinkscale": {
+   "source": "drink",
+   "quote": "Overall Acceptance(0–10 Point)F0.05(7472) = 45.965 | Willingness to Purchase (%)",
+   "at": "Table 4, column heads",
+   "level": "sensory"
+  },
+  "yogsame": {
+   "source": "yog",
+   "quote": "There were no significant differences between yoghurt treatments in terms of sensory quality",
+   "at": "Results 2.6",
+   "level": "sensory"
+  },
+  "yogodor": {
+   "source": "yog",
+   "quote": "Only the odor was less desirable in SBPY when compared to other treatments",
+   "at": "Results 2.6, SBPY is the sea buckthorn yogurt",
+   "level": "sensory"
+  },
+  "ck123": {
+   "source": "cookie",
+   "quote": "The addition of 1% (SB1), 2% (SB2), and 3% (SB3) of dried sea buckthorn fruit resulted in 20%, 16%, and 19% increases in acrylamide content, respectively",
+   "at": "Results 2.6",
+   "level": "process"
+  },
+  "ck22mix": {
+   "source": "cookie22",
+   "quote": "5 g of the corresponding freeze-dried fruits were added to biscuit dough instead of 5 g of wheat flour",
+   "at": "Methods, wheat cookie preparation, 500 g flour",
+   "level": "process"
+  },
+  "ck22cut": {
+   "source": "cookie22",
+   "quote": "The acrylamide content was significantly decreased by 59% (hawthorn), 71% (rowan), 87% (wild rose), 89% (sea buckthorn)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "ck22row": {
+   "source": "cookie22",
+   "quote": "Acrylamide content  (µg·1000 g−1 dm) | 81.98 ± 0.95 a | 173.90 ± 0.54 d | 120.26 ± 1.09 b | 524.96 ± 1.98 f | 370.63 ± 1.76 e | 136.06 ± 0.65 c | 1290.77 ± 1.23 g",
+   "at": "Table 4, last two columns are sea buckthorn and plain",
+   "level": "process"
+  },
+  "ck22taste": {
+   "source": "cookie22",
+   "quote": "the control cookies (4.14 points) (p > 0.05). The overall rating of the other cookies, with the addition of chokeberries (3.90 points), sea buckthorns (3.79 points), elderberries (3.71 points) and hawthorns (3.45 points), was lower in a statistically significant way",
+   "at": "Results 2.1, scale 1 to 5",
+   "level": "sensory"
+  },
+  "ck22scale": {
+   "source": "cookie22",
+   "quote": "a panel of 15 trained people assessed the baked cookies. A five-point scale was used",
+   "at": "Methods 3.2.1",
+   "level": "sensory"
+  },
+  "extcav": {
+   "source": "extr",
+   "quote": "absolute retention rates cannot be definitively calculated in this study due to the absence of pre-extrusion vitamin quantification in the raw blends",
+   "at": "Discussion 3.2",
+   "level": "process"
+  },
+  "extscore": {
+   "source": "extr",
+   "quote": "Total Score | 21.90 ± 0.15 c | 22.80 ± 0.18 a | 22.40 ± 0.15 b | 22.10 ± 0.18 b | 22.30 ± 0.15 b | 22.30 ± 0.18 b",
+   "at": "Table 5, corn and rice, buckwheat, chickpea, each plain then with berry",
+   "level": "sensory"
+  },
+  "enzph": {
+   "source": "bisc",
+   "quote": "The remaining sea buckthorn mash (4.0 kg) underwent pH adjustment from pH 3.4 to 6.8 by adding sodium hydrogen carbonate",
+   "at": "Methods, before the enzyme step",
+   "level": "process"
+  },
+  "freeze": {
+   "source": "dry",
+   "quote": "The retention of ascorbic acid was higher in the VFD samples at 311.27 mg/100 g",
+   "at": "Results 3.7, freeze-dried berries, dry basis",
+   "level": "composition"
+  },
+  "drymoist": {
+   "source": "dry",
+   "quote": "The drying was stopped when the moisture content decreased below 10%",
+   "at": "Methods 2.2",
+   "level": "composition"
+  },
+  "drybasis": {
+   "source": "dry",
+   "quote": "expressed as the dry basis (mg/100 g DW)",
+   "at": "Methods 2.10",
+   "level": "composition"
+  },
+  "dryfresh": {
+   "source": "dry",
+   "quote": "The content of ascorbic acid in fresh sea buckthorn berries was 570 mg/100 g",
+   "at": "Results 3.7, dry basis",
+   "level": "composition"
+  },
+  "cdmine1": {
+   "source": "metal",
+   "quote": "sample 1 | 19.37 | 7.38 | 0.59 | 0.033 | 0.032",
+   "at": "Table 3, mine heap sample 1: iron, copper, chromium, lead, cadmium",
+   "level": "composition"
+  },
+  "cdmine3": {
+   "source": "metal",
+   "quote": "sample 3 | 25.89 | 3.56 | 0.88 | 0.047 | 0.039",
+   "at": "Table 3, mine heap sample 3, same order",
+   "level": "composition"
+  },
+  "cdfarm": {
+   "source": "metal",
+   "quote": "sample 5 | 3.41 | 1.17 | 0.21 | 0.006 | 0.002",
+   "at": "Table 3, farm garden sample 5, same order",
+   "level": "composition"
+  },
+  "eucd": {
+   "source": "eumetal",
+   "quote": "Berries and small fruits, except products listed in 3.2.1.4 … 0,030 … 3.2.1.4 … Raspberries … 0,040",
+   "at": "Annex I, cadmium, points 3.2.1.3 and 3.2.1.4, mg/kg wet weight",
+   "level": "regulatory"
+  },
+  "dnafive": {
+   "source": "dna",
+   "quote": "SBB_D5 | Mixture of both ssp. sinensis and ssp. mongolica berries (?)",
+   "at": "Table 1, last of the five dried market samples",
+   "level": "composition"
+  },
+  "khowakhi": {
+   "source": "chitral",
+   "quote": "Hippophae rhamnoides L. | Khilghitu | ZakhKhusgik | Frt | Snack",
+   "at": "Table 2, Kho name, then Wakhi names",
+   "level": "history"
+  },
+  "igrown": {
+   "source": "igr",
+   "quote": "FPG (mmol/L) | 6.04 (0.86) | 5.80 (0.91) | −0.14 (0.74) | 0.224 | 5.73 (0.71) | 5.79 (0.56) | 0.07 (0.69) | 0.155 | 0.045 *",
+   "at": "Table 5, fasting glucose: puree, then placebo",
+   "level": "human"
+  },
+  "hyperdes": {
+   "source": "igr",
+   "quote": "a previous double-blind, randomized, placebo-controlled trial conducted by our team showed that the high-sensitivity C-reactive protein concentration was decreased in the SB group in patients with hypercholesterolemia",
+   "at": "Introduction, on the 90-day trial",
+   "level": "human"
+  },
+  "hyper90": {
+   "source": "hypermet",
+   "quote": "take a bottle of of sea buckthorn berries (Hippophae rhamnoides L. subsp. Sinensis) puree (30 g) three times a day for 90 days",
+   "at": "Methods 2.2",
+   "level": "human"
+  },
+  "meta15": {
+   "source": "meta",
+   "quote": "Fifteen studies were involved in the meta-analysis … subgroup analysis showed that sea buckthorn supplementation reduced lipids only in people with abnormal lipid metabolism",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "ecclmore": {
+   "source": "eccl",
+   "quote": "Additional daily intakes of vitamin C, alpha-tocopherol, beta-carotene and flavonoids through SBJ supplementation were 462, 3.2, 1.0 and 355 mg respectively … SBJ supplementation also resulted in a moderate decrease in the susceptibility of LDL to oxidation",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "leht20": {
+   "source": "lehtall",
+   "quote": "Daily doses of berry diets were 20 g SBs",
+   "at": "Methods, study products",
+   "level": "human"
+  },
+  "lehtair": {
+   "source": "lehtall",
+   "quote": "SBs were air-dried berries of Hippophaë rhamnoides ssp. turkistanica",
+   "at": "Methods, study products",
+   "level": "human"
+  },
+  "larpuree": {
+   "source": "polyrev",
+   "quote": "229 healthy subjects (mean age 31.05 ± 8.9 years) | Participants consumed 16.7 mg/day of sea buckthorn extract or placebo, added to 28 g of puree",
+   "at": "Table 3, on the 2009 trial",
+   "level": "human"
+  },
+  "glu10": {
+   "source": "glu",
+   "quote": "Ten healthy normal-weight male volunteers consumed four study breakfasts … All the meals contained yoghurt and glucose (50 g) … dried and crushed whole berries (meal B1) … Meal B1 suppressed the postprandial peak insulin response when compared with meal A",
+   "at": "Abstract, meal A is the control",
+   "level": "human"
+  },
+  "glu40": {
+   "source": "igr",
+   "quote": "40 g of dried SB together with yogurt (200 g) and glucose (50 g)",
+   "at": "Introduction, on the 2010 test",
+   "level": "human"
+  },
+  "oatnull": {
+   "source": "oat",
+   "quote": "The flavonols, ingested with oatmeal porridge, did not have a significant effect on the levels of oxidized low-density lipoprotein, C-reactive protein, and homocysteine",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "oat14": {
+   "source": "polyrev",
+   "quote": "14 healthy males (46.6 ± 5.6 years) with a slightly elevated total cholesterol level | 0.4 g of extract, added to the porridge, contained: 78 mg of total flavonol aglycones",
+   "at": "Table 3, on the 2006 trial",
+   "level": "human"
+  },
+  "oatdes": {
+   "source": "polyrev",
+   "quote": "Double-blind, placebo-controlled, crossover study | 185 g of an oatmeal porridge supplemented with a flavonols extract of sea buckthorn",
+   "at": "Table 3, on the 2006 trial",
+   "level": "human"
+  },
+  "plt": {
+   "source": "oilplt",
+   "quote": "Twelve healthy normolipidemic men were recruited and each volunteer consumed SBO and fractionated coconut oil (control) 5 g per day for a period of 4 weeks in a random order … Phospholipid fatty acids, plasma lipids, and glucose were unaffected by SBO supplementation. Instead, a clear decrease in the rate of adenosine-5'-diphosphate-induced platelet aggregation and maximum aggregation were found",
+   "at": "Abstract, SBO is the berry oil",
+   "level": "human"
+  },
+  "constpl": {
+   "source": "const",
+   "quote": "compared to no change in the placebo group",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "usshot": {
+   "source": "kor",
+   "quote": "SEA BUCKTHORN COLD-PRESSED JUICE … ORANGE JUICE*, PINEAPPLE JUICE*, SEA BUCKTHORN JUICE*, LEMON JUICE*, BAOBAB POWDER*",
+   "at": "Product name and ingredient list",
+   "level": "market"
+  },
+  "uspop": {
+   "source": "pop",
+   "quote": "POPCORN, SUNFLOWER OIL, SEA BUCKTHORN POWDER",
+   "at": "Ingredient list",
+   "level": "market"
   }
  },
  "sources": {
@@ -2594,25 +3321,138 @@
    "read": "abstract",
    "title": "Children's hedonic response to berry products: Effect of chemical composition of berries and hTAS2R38 genotype on liking",
    "year": 2012
+  },
+  "kvass": {
+   "type": "journal",
+   "ref": "PMC10855404",
+   "read": "full text",
+   "title": "Comparison of the Antioxidant and Sensorial Properties of Kvass Produced from Mountain Rye Bread with the Addition of Selected Plant Raw Materials",
+   "year": 2024
+  },
+  "cookie22": {
+   "type": "journal",
+   "ref": "PMC9458165",
+   "read": "full text",
+   "title": "Antioxidative Properties and Acrylamide Content of Functional Wheat-Flour Cookies Enriched with Wild-Grown Fruits",
+   "year": 2022
+  },
+  "bars": {
+   "type": "journal",
+   "ref": "PMC3337749",
+   "read": "full text",
+   "title": "Acceptance of Nordic snack bars in children aged 8-11 years",
+   "year": 2012
+  },
+  "barsrep": {
+   "type": "journal",
+   "ref": "21868139",
+   "read": "abstract",
+   "title": "Effects of repeated exposure on acceptance of initially disliked and liked Nordic snack bars in 9-11 year-old children",
+   "year": 2012
+  },
+  "pulsed": {
+   "type": "journal",
+   "ref": "PMC11202788",
+   "read": "full text",
+   "title": "Effects of Pulsed Electric Field and High-Pressure Processing Treatments on the Juice Yield and Quality of Sea Buckthorn",
+   "year": 2024
+  },
+  "eumetal": {
+   "type": "regulation",
+   "ref": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32023R0915",
+   "read": "page",
+   "title": "Commission Regulation (EU) 2023/915 on maximum levels for certain contaminants in food, Annex I",
+   "year": 2023
+  },
+  "lehtall": {
+   "type": "journal",
+   "ref": "PMC3778864",
+   "read": "full text",
+   "title": "Effects of sea buckthorn and bilberry on serum metabolites differ according to baseline metabolic profiles in overweight women: a randomized crossover trial",
+   "year": 2013,
+   "why": "Second paper from the same trial. It gives the daily amounts."
+  },
+  "hypermet": {
+   "type": "journal",
+   "ref": "PMC9407212",
+   "read": "full text",
+   "title": "Dietary Supplementation with Sea Buckthorn Berry Puree Alters Plasma Metabolomic Profile and Gut Microbiota Composition in Hypercholesterolemia Population",
+   "year": 2022,
+   "why": "Related paper by the same team. It gives the daily dose in grams."
+  },
+  "glu": {
+   "type": "journal",
+   "ref": "20823898",
+   "read": "abstract",
+   "title": "Postprandial hyperglycemia and insulin response are affected by sea buckthorn (Hippophaë rhamnoides ssp. turkestanica) berry and its ethanol-soluble metabolites",
+   "year": 2010
+  },
+  "oat": {
+   "type": "journal",
+   "ref": "16968106",
+   "read": "abstract",
+   "title": "Absorption of flavonols derived from sea buckthorn (Hippophaë rhamnoides L.) and their effect on emerging risk factors for cardiovascular disease in humans",
+   "year": 2006
+  },
+  "polyrev": {
+   "type": "review",
+   "ref": "PMC7833401",
+   "read": "full text",
+   "title": "Polyphenols and Human Health: The Role of Bioavailability",
+   "year": 2021,
+   "why": "Used only for the size, design and dose of two trials whose abstracts leave them out."
+  },
+  "oilplt": {
+   "type": "journal",
+   "ref": "11120446",
+   "read": "abstract",
+   "title": "Sea buckthorn berry oil inhibits platelet aggregation",
+   "year": 2000
+  },
+  "meta": {
+   "type": "review",
+   "ref": "36043374",
+   "read": "abstract",
+   "title": "Effects of sea buckthorn (Hippophae rhamnoides L.) on factors related to metabolic syndrome: A systematic review and meta-analysis of randomized controlled trial",
+   "year": 2022
+  },
+  "kor": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2643250",
+   "read": "page",
+   "title": "USDA FoodData Central, Branded Foods: Potent-C Sea Buckthorn Cold-Pressed Juice, KOR Shots, FDC ID 2643250",
+   "year": 2023
+  },
+  "pop": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2385197",
+   "read": "page",
+   "title": "USDA FoodData Central, Branded Foods: Sea Buckthorn Himalayan Sea Salt Veganpop, Rob's Brands, FDC ID 2385197",
+   "year": 2022
   }
  },
  "searches": [
   "PubMed: (\"sea buckthorn\"[tiab] OR seabuckthorn[tiab] OR Hippophae[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR randomi*[tiab] OR placebo[tiab] OR crossover[tiab]) AND (humans[mh] OR volunteers[tiab] OR participants[tiab] OR patients[tiab] OR subjects[tiab]) (50 records)",
-  "PubMed: plant names AND (juice OR beverage OR smoothie OR puree OR drink) (150 records)",
-  "PubMed: plant names AND (storage OR stability OR \"vitamin C\") terms (61 records)",
-  "PubMed: plant names AND (smoothie* OR sensory OR consumer OR liking OR acceptab* OR palatab* OR \"off-flavor\" OR rancid*) in title or abstract (85 records)",
-  "PubMed: plant names AND (cadmium OR lead OR \"heavy metals\" OR toxicity OR allerg* OR adverse) (148 records)",
-  "Against vitamin C loss. Europe PMC: long storage of vitamin C in sea buckthorn juice or puree (15 records). A sugar syrup and a bottled beer kept it.",
-  "Against the trial results that favor it. PubMed trial list above, read for null results: colds, blood lipids, platelets and dialysis outcomes were null.",
-  "Against acrylamide risk. Europe PMC: sea buckthorn in baked or extruded snacks (32 records). Both baking studies that measured it found more with untreated berry. An enzyme step lowered it.",
-  "Europe PMC: sea buckthorn AND (carbonated OR sparkling OR \"soft drink\") (3 records, none in a soda)",
-  "Europe PMC: sea buckthorn AND (warfarin OR antiplatelet) (55 records, no trial of juice or puree with warfarin found)",
-  "Europe PMC: sea buckthorn production volumes (255 records) and annual output (9 open papers)",
+  "PubMed: (hippophae OR \"sea buckthorn\" OR seabuckthorn) AND (randomized controlled trial[pt] OR clinical trial[pt]) (36 records)",
+  "PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (meta-analysis[pt] OR \"systematic review\"[pt] OR \"meta-analysis\"[ti]) (12 records)",
+  "PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (smoothie OR beverage OR drink OR juice OR snack OR extrudate OR extruded OR cookie OR cookies OR biscuit OR cracker OR bar) (198 records)",
+  "PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (sensory OR astringency OR sourness OR bitterness OR consumer OR \"off-flavor\" OR \"off-flavour\") (142 records)",
+  "PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (toxicity OR adverse OR allergy OR allergen OR anaphylaxis OR interaction OR platelet OR warfarin OR cadmium OR \"heavy metals\" OR pesticide) (367 records)",
+  "PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (warfarin OR anticoagulant OR \"platelet aggregation\" OR \"vitamin K\" OR phylloquinone) (34 records, no trial with warfarin)",
+  "PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (adulteration OR authenticity OR authentication OR mislabel) (16 records)",
+  "Against vitamin C loss. PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (\"ascorbic acid\" OR \"vitamin C\") AND (storage OR stability OR degradation OR pasteurization OR shelf) (36 records)",
+  "Against the trial results that favor it. PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (\"does not\" OR \"did not\" OR \"no effect\" OR unstable OR \"no significant\") (154 records)",
+  "Against acrylamide risk. Europe PMC: (TITLE:\"sea buckthorn\" OR TITLE:seabuckthorn OR ABSTRACT:\"sea buckthorn\") AND acrylamide (7 records, one found that the berry lowers it)",
+  "Europe PMC: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (carbonated OR sparkling OR kombucha OR \"soft drink\" OR lemonade OR tonic) AND (juice OR beverage) (134 records, none tests a soda)",
+  "Europe PMC: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND TITLE:(juice OR puree OR beverage OR smoothie OR drink OR nectar) AND (stability OR storage OR \"shelf life\" OR separation OR sediment OR creaming) (84 records)",
+  "Europe PMC: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND TITLE:(snack OR extruded OR extrudate OR cracker OR cookie OR cookies OR biscuit OR bread OR bar OR muffin OR cereal) (44 records)",
+  "Europe PMC: (TITLE:\"sea buckthorn\" OR TITLE:seabuckthorn OR TITLE:hippophae) AND (\"annual production\" OR \"annual output\" OR \"annual yield\" OR \"tons annually\" OR \"tonnes per year\" OR \"tons per year\") (7 records)",
   "FDA GRAS notice inventory, December 17, 2026: buckthorn, Hippophae, seaberry (0 of 1,375 notices)",
   "FDA Substances Added to Food, and 21 CFR 73, 74, 101, 145, 146, 170, 172, 180, 182, 184 and 189: buckthorn, Hippophae (0 matches)",
-  "USDA FoodData Central analytic foods: buckthorn (0 foods)",
+  "eCFR and Federal Register: buckthorn, Hippophae. The only rule for the berry is 40 CFR 180.41, a crop list for pesticide limits",
+  "USDA FoodData Central, branded foods, release 2026-10-29: buckthorn (27 of 466,727 barcodes, 17 brand owners). Analytic foods: 0",
   "Kew World Checklist of Vascular Plants: Hippophae rhamnoides, Hippophae sinensis, Elaeagnus rhamnoides",
-  "EMBL-EBI UniChem and Wikidata: PubChem numbers for the eight named compounds, because PubChem itself did not answer",
+  "EMBL-EBI UniChem: PubChem numbers for the eight named compounds, because PubChem itself did not answer",
   "Two papers were set aside because they are retracted: PMID 27522605 and PMC11475300"
  ]
 }

@@ -15,7 +15,7 @@
  "kokum": { "(-)-Hydroxycitric acid": "hydroxycitric-acid", "Garcinol": "garcinol", "Cyanidin 3-sambubioside": "cyanidin-3-sambubioside" },
  "lucuma": { "Violaxanthin": "violaxanthin" },
  "miracle-fruit": { "Miraculin": "miraculin", "Citric acid": "citric-acid" },
- "purple-sweet-potato": { "Peonidin 3-caffeoyl-p-hydroxybenzoyl-sophoroside-5-glucoside": "peonidin-caffeoyl-hydroxybenzoyl" },
+ "purple-sweet-potato": { "Peonidin 3-caffeoyl-p-hydroxybenzoyl-sophoroside-5-glucoside": "peonidin-caffeoyl-hydroxybenzoyl", "Caffeoylquinic acids, including chlorogenic acid": "chlorogenic-acid", "Starch": "starch-coil" },
  "roxburgh-rose": { "Vitamin C (ascorbic acid)": "vitamin-c", "Malic acid": "malic-acid" },
  "sansho": { "Hydroxy-α-sanshool": "hydroxy-alpha-sanshool", "Citronellal": "citronellal" },
  "sea-buckthorn": { "Malic acid": "malic-acid", "Palmitoleic acid": "palmitoleic-acid", "Isorhamnetin, bound to sugars": "isorhamnetin", "Vitamin C (ascorbic acid)": "vitamin-c" },
