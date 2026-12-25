@@ -13,12 +13,13 @@
   ]
  },
  "summary": {
-  "text": "A sticky evergreen shrub of California and Oregon. Its leaf holds flavanones that blunt some bitter tastes, caffeine among them. The proof is for purified compounds at about 100 mg per liter of water. Flavor chemists reported that crude leaf extracts had off-flavors and lacked the effect.",
+  "text": "A sticky evergreen shrub of California and Oregon. Its leaf holds flavanones that blunt some bitter tastes, caffeine among them. The proof is for purified compounds at about 100 mg per liter of water. Whole leaf extracts are far less convincing. One paper reports no masking, and a flavor company's own patent calls it weak.",
   "claims": [
    "us-shrub",
    "ley-caf",
    "fle",
-   "rei-lack"
+   "rei-lack",
+   "pat-weak"
   ]
  },
  "otherNames": [
@@ -165,7 +166,7 @@
   },
   {
    "name": "Eriodictyol",
-   "job": "Softens caffeine. It also masked guaifenesin, a cough medicine, where homoeriodictyol failed.",
+   "job": "Softens caffeine. In a 2022 panel it also masked guaifenesin, a cough medicine, where homoeriodictyol failed.",
    "pubchemCid": 440735,
    "signature": true,
    "claims": [
@@ -176,12 +177,13 @@
   },
   {
    "name": "Eriolic acid C",
-   "job": "Reached 15% of the dry leafy tops. It takes sterubin's place in one plant type. We found no report of its own taste.",
+   "job": "Reached 15% of the dry leafy tops. It replaces sterubin in one plant type. Some acids of this family taste bitter or woody.",
    "pubchemCid": null,
    "signature": true,
    "claims": [
     "sh-range",
-    "sh-type"
+    "sh-type",
+    "rei-off"
    ]
   },
   {
@@ -196,7 +198,7 @@
   },
   {
    "name": "Hesperetin",
-   "job": "Masked the cough medicine guaifenesin at 100 ppm, where homoeriodictyol failed. The leafy tops held 9 to 26 mg per gram.",
+   "job": "In a 2022 panel, 100 ppm masked guaifenesin, where homoeriodictyol failed. The leafy tops held 9 to 26 mg per gram.",
    "pubchemCid": 72281,
    "signature": false,
    "claims": [
@@ -207,11 +209,12 @@
   },
   {
    "name": "Rosmarinic acid",
-   "job": "A large share of the leaf, at 22 to 53 mg per gram. We found no test of its effect on taste here.",
+   "job": "A large share of the leaf, at 22 to 53 mg per gram. It has been reported to taste bitter itself.",
    "pubchemCid": 5281792,
    "signature": false,
    "claims": [
-    "sh-range"
+    "sh-range",
+    "ra-bitter"
    ]
   }
  ],
@@ -299,6 +302,42 @@
    "year": 2026,
    "claims": [
     "sh-range"
+   ]
+  },
+  {
+   "id": "hed-extract",
+   "what": "Homoeriodictyol in a commercial leaf extract",
+   "min": null,
+   "max": null,
+   "form": "Swiss extract, spray-dried on 30% gum arabic",
+   "subject": "extract",
+   "typical": 55.1,
+   "unit": "mg/g",
+   "basis": "as sold",
+   "method": "UPLC, run by the extract's supplier",
+   "year": 2025,
+   "claims": [
+    "jo-mix",
+    "jo-lab",
+    "jo-make"
+   ]
+  },
+  {
+   "id": "sterubin-extract",
+   "what": "Sterubin in a commercial leaf extract",
+   "min": null,
+   "max": null,
+   "form": "Swiss extract, spray-dried on 30% gum arabic",
+   "subject": "extract",
+   "typical": 48.0,
+   "unit": "mg/g",
+   "basis": "as sold",
+   "method": "UPLC, run by the extract's supplier",
+   "year": 2025,
+   "claims": [
+    "jo-mix",
+    "jo-lab",
+    "jo-make"
    ]
   },
   {
@@ -405,7 +444,7 @@
  "behavior": {
   "color": [
    {
-    "text": "In 1887, water run through the leaves came out dark brown and somewhat bitter. A crude extract could tint a clear drink. We found no color readings.",
+    "text": "In 1887, water run through the leaves came out moderately dark brown and somewhat bitter. A crude extract could tint a clear drink. We found no color readings.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -423,35 +462,51 @@
     ]
    },
    {
-    "text": "Crude extract: flavor chemists described extracts of two yerba santa species as bitter, herbal, medicinal, phenolic or astringent, and lacking in bitter masking.",
+    "text": "Crude extract: flavor chemists described extracts of two yerba santa species as bitter, herbal, medicinal, phenolic or astringent, and lacking in bitter masking. Symrise's patent is a little kinder: a weak effect on quinine and a strong herb-like taste.",
     "subject": "extract",
     "level": "sensory",
     "claims": [
-     "rei-lack"
+     "rei-lack",
+     "pat-weak",
+     "pat-own"
     ]
    },
    {
-    "text": "Purified salt: it cut the bitterness of compounds such as salicin, amarogentin, paracetamol and quinine by 10 to 40%. For caffeine and amarogentin, the effect leveled off as the dose rose.",
-    "subject": "extract",
-    "level": "sensory",
-    "claims": [
-     "ley-range"
-    ]
-   },
-   {
-    "text": "A separate panel of 12 compared five bitter blockers. The salt worked best on caffeine and was one of the two best on catechin, a bitter compound in tea.",
-    "subject": "extract",
-    "level": "sensory",
-    "claims": [
-     "jff"
-    ]
-   },
-   {
-    "text": "It is not a general blocker. The salt did nothing for bitter linoleic acid emulsions. At 100 ppm, homoeriodictyol also failed to mask guaifenesin, a cough medicine. That panel had 25 to 31 trained tasters.",
+    "text": "Purified salt: it cut the bitterness of salicin, amarogentin, paracetamol, quinine and others by 10 to 40%. For caffeine and amarogentin the effect leveled off at higher doses. In another test, homoeriodictyol made resveratrol 19% less bitter to 10 tasters.",
     "subject": "extract",
     "level": "sensory",
     "claims": [
      "ley-range",
+     "resv"
+    ]
+   },
+   {
+    "text": "An outside check: a Canadian university panel of 12 found the salt the best of five blockers on caffeine. A review lists drops of 15% on caffeine and 33% on catechin there, and about 45% on caffeine for Symrise's panel of 8. Caffeine strengths differed.",
+    "subject": "extract",
+    "level": "sensory",
+    "claims": [
+     "jff",
+     "jff-who",
+     "andr-12",
+     "andr-8"
+    ]
+   },
+   {
+    "text": "The closest soda test is in Symrise's 2015 patent. A carbonated lemon drink with less stevia sweetener, plus the purified salt, hesperetin and phloretin, tasted less bitter and no less sweet. The patent gives no scores.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "pat2-soda",
+     "pat2-own"
+    ]
+   },
+   {
+    "text": "It is not a general blocker. The salt did nothing for bitter linoleic acid emulsions. Reports conflict on guaifenesin, a cough medicine. A review says the salt masked it in 2005, but homoeriodictyol at 100 ppm failed with 25 to 31 trained tasters in 2022.",
+    "subject": "extract",
+    "level": "sensory",
+    "claims": [
+     "ley-range",
+     "andr-guai",
      "bel-null",
      "bel-n"
     ]
@@ -488,21 +543,32 @@
     ]
    },
    {
-    "text": "In cells, homoeriodictyol did not block the bitter receptor that responds to saccharin. The dose was 13 times lower than in taste tests, so this does not settle the question for diet drinks.",
+    "text": "In cells, homoeriodictyol did not block a bitter receptor that saccharin sets off, at a dose 13 times below taste tests. Three other leaf compounds did. Four trained tasters gave inconsistent results on one of them, and it barely dissolves in water.",
     "subject": "extract",
     "level": "in vitro",
     "claims": [
-     "fle"
+     "fle",
+     "fle-other",
+     "fle-taste"
     ]
    }
   ],
   "solubility": [
    {
-    "text": "Crude resin dislikes water and acid. In 1887, adding water to an alcohol extract caused \"a dense milkiness,\" and strong acid threw the resin out in \"curdy flakes.\"",
+    "text": "Crude resin dislikes water and acid. In 1887, adding water to an alcohol solution of the resin caused \"a dense milkiness,\" and strong acid threw the resin out in \"curdy flakes.\"",
     "subject": "extract",
     "level": "process",
     "claims": [
      "ro-milk"
+    ]
+   },
+   {
+    "text": "A modern extract, made with 35% alcohol and dried onto gum arabic, was dissolved in saline for a 2025 mouse study. The paper does not say whether the liquid was clear.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "jo-make",
+     "jo-pbs"
     ]
    },
    {
@@ -517,11 +583,12 @@
   ],
   "stability": [
    {
-    "text": "We found no test in an acidic, heated or lit drink. The 1970 National Formulary told pharmacists to keep the extract in light-resistant containers, away from direct sun and excessive heat.",
+    "text": "We found no test in an acidic, heated or lit drink. A 2021 review says it is unknown how long the purified salt keeps. In 1970, US pharmacists were told to store the extract in light-resistant containers, away from direct sun and excessive heat.",
     "subject": "extract",
     "level": "process",
     "claims": [
-     "nf-ext"
+     "nf-ext",
+     "andr-life"
     ]
    },
    {
@@ -535,11 +602,13 @@
   ],
   "processing": [
    {
-    "text": "Alcohol is the traditional solvent. The official 1970 extract used four parts alcohol to one part water, by volume.",
+    "text": "Alcohol is the traditional solvent. The official 1970 extract used four parts alcohol to one part water, by volume. A commercial Swiss extract uses 35% alcohol and is spray-dried on gum arabic.",
     "subject": "extract",
     "level": "process",
     "claims": [
-     "nf-ext"
+     "nf-ext",
+     "jo-make",
+     "jo-lab"
     ]
    },
    {
@@ -552,12 +621,12 @@
     ]
    },
    {
-    "text": "Part of the old trick may be chemistry, not taste. Rother reported that the leaf resin bound quinine into an insoluble salt, and that stronger acids broke it apart. It may not carry over to an acidic drink.",
+    "text": "Part of the old trick may be chemistry, not taste. Rother reported that the leaf resin bound quinine into an insoluble salt, and that stronger acids broke it apart. But he also said the syrup erased quinine's taste when taken right after it.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "ro-bind",
-     "ro-syrup"
+     "ro-after"
     ]
    }
   ]
@@ -569,16 +638,22 @@
    "design": "Randomized, triple-masked, placebo-controlled, parallel groups",
    "n": 49,
    "population": "24 overweight and 25 obese women, mean age 47.5",
-   "dose": "400 mg a day of dry extract, in two capsules",
+   "dose": "400 mg a day of a commercial leaf extract, in two capsules. The paper can be read as twice that.",
    "duration": "12 weeks",
-   "outcome": "Body weight and body fat",
-   "result": "mixed",
-   "text": "Body weight, the registered main outcome, and body fat fell against placebo in the obese women (P = .042 and .044). The abstract gives no result for the whole group. The company Mibelle sponsored the trial. We read only the abstract and registry entry.",
+   "outcome": "Body weight, the registered main outcome",
+   "result": "null",
+   "text": "Across all the women, weight did not differ reliably from placebo (0.9 kg, P = .086). Only the obese subgroup lost more (2.1 kg, P = .042). Side effects were similar in both groups. Mibelle, which makes the extract, sponsored it, yet the paper declares no competing interests.",
    "claims": [
+    "wt-main",
+    "wt-obese",
+    "wt-ae",
     "mod-res",
     "nct-who",
+    "wt-who",
     "nct-design",
-    "nct-dose"
+    "nct-dose",
+    "wt-dose",
+    "wt-prod"
    ]
   },
   {
@@ -591,7 +666,7 @@
    "duration": "Single doses",
    "outcome": "Hunger ratings and breakfast eaten",
    "result": "mixed",
-   "text": "Energy eaten at breakfast rose 9.5% when the pure salt was taken with glucose, but not when it was taken alone. This points the other way from the weight trial. Symrise, which patents the salt, helped fund it. We read only the abstract.",
+   "text": "Energy eaten at breakfast rose 9.5% when the pure salt was taken with glucose, but not when it was taken alone. Symrise, which patents the salt, helped fund it. We read only the abstract.",
    "claims": [
     "hoch",
     "own-hoch",
@@ -608,14 +683,14 @@
    "duration": "One 30-second rinse",
    "outcome": "Bitterness of a caffeine solution",
    "result": "favorable",
-   "text": "Caffeine tasted about 58% less bitter after the rinse (95% range, 36 to 80%). There was no placebo rinse for patients, only in a pretest with healthy people. The rinse was about 15 times stronger than earlier taste tests. Symrise supplied the salt. A Vienna science fund paid.",
+   "text": "Caffeine tasted about 58% less bitter after the rinse (95% range, 36 to 80%). Patients got no placebo. The authors say a placebo-controlled pretest in healthy people also found masking. The rinse was about 15 times stronger than earlier taste tests. Symrise supplied the salt.",
    "claims": [
     "zeh-res",
     "zeh-n",
     "zeh-dose",
     "zeh-plac",
+    "zeh-pre",
     "zeh-gift",
-    "zeh-paid",
     "fle"
    ]
   }
@@ -634,9 +709,11 @@
   },
   {
    "topic": "Whole leaf extract",
-   "text": "We found no toxicity study of the leaf extract at masking doses. The authors of the 2026 crop study say in vivo, clinical and toxicology studies are still needed.",
+   "text": "We found no toxicity study of the leaf extract. In a 12-week trial of a commercial extract, side effects were about as common as on placebo, and none was serious. The authors of the 2026 crop study say clinical and toxicology studies are still needed.",
    "severity": "watch",
    "claims": [
+    "wt-ae",
+    "wt-dose",
     "sh-tox"
    ]
   },
@@ -646,6 +723,15 @@
    "severity": "watch",
    "claims": [
     "doo"
+   ]
+  },
+  {
+   "topic": "Effects beyond taste",
+   "text": "The pure compound may act beyond taste. In small studies, 30 mg of its salt with glucose raised breakfast intake, and a 2017 abstract reports that it blunted caffeine's effect on stomach acid in healthy people.",
+   "severity": "note",
+   "claims": [
+    "hoch",
+    "gas"
    ]
   },
   {
@@ -736,22 +822,27 @@
  ],
  "supply": [
   {
-   "text": "The leaf we could trace is gathered from the wild. One US herb seller lists it as wild-harvested, with the USA as its origin. We found no published harvest tonnage.",
+   "text": "The leaf we could trace is gathered from the wild. One US herb seller lists it as wild-harvested in the USA. The Forest Service describes pruning wild plants for US and export markets. We found no public harvest tonnage.",
    "claims": [
-    "mrh-wild"
+    "mrh-wild",
+    "gtr-prune",
+    "gtr-market"
    ]
   },
   {
-   "text": "The only planting we found is a 2024 research plot in Oregon. Its authors kept their seed sites secret to protect critical wild populations from overharvest.",
+   "text": "The only planting we found is a 2024 research plot in Oregon. The Forest Service says it can be grown, though it may be difficult. The plot's authors kept their seed sites secret to protect critical wild populations from overharvest.",
    "claims": [
     "sh-field",
+    "gtr-market",
     "sh-hide"
    ]
   },
   {
-   "text": "The plant is common in places. USDA calls it abundant in some annual grasslands and oak woodlands.",
+   "text": "Not scarce, but watched. USDA calls it abundant in some oak woodlands. NatureServe ranks it G4, or apparently secure, yet its 2002 review noted falling populations and rising demand. In 2001 an herb group had the genus on a \"To Watch\" list.",
    "claims": [
-    "us-abund"
+    "us-abund",
+    "ns-rank",
+    "gtr-watch"
    ]
   },
   {
@@ -762,10 +853,20 @@
    ]
   },
   {
-   "text": "Two species can sit behind one name. FDA lists only E. californicum. The patent for making the salt accepts E. californicum or E. angustifolium.",
+   "text": "Two species can sit behind one name. FDA lists only E. californicum, but the patent for making the salt also accepts E. angustifolium. A lab method published in 2023 was run on both and can check raw material.",
    "claims": [
     "cfr-row",
-    "pat-spp"
+    "pat-spp",
+    "wang"
+   ]
+  },
+  {
+   "text": "One commercial extract has a published analysis. Its Swiss supplier, Mibelle, measured 55.1 mg of homoeriodictyol and 48.0 mg of sterubin per gram, on 30% gum arabic. The product promises at least 4.0% homoeriodictyol.",
+   "claims": [
+    "jo-mix",
+    "jo-lab",
+    "jo-make",
+    "wt-prod"
    ]
   },
   {
@@ -777,16 +878,21 @@
    ]
   },
   {
-   "text": "The purified salt barely registers in trade data. JECFA's table shows 0.1 kg a year for the USA and none for Europe. At 36 mg a can, that is about 2,800 cans.",
+   "text": "The purified salt barely registers in trade. JECFA's table shows 0.1 kg a year for the USA, the smallest figure it prints. At 36 mg a can, that is at most about 2,800 cans. A 2021 review calls the salt not commercially available.",
    "claims": [
-    "jec-table"
+    "jec-table",
+    "jec-small",
+    "fle",
+    "andr-sale"
    ]
   },
   {
-   "text": "Symrise, a flavor company, holds a US patent that claims drinks, milk products and snacks with these maskers. Google Patents shows it active until January 30, 2027. Ask a patent lawyer before launch.",
+   "text": "Symrise, a flavor company, holds two US patents. One claims these maskers in drinks, milk products and snacks. Google Patents shows it active to January 30, 2027. The other pairs them with stevia sweeteners, to April 5, 2031. Ask a lawyer.",
    "claims": [
     "pat-own",
-    "pat-claim"
+    "pat-claim",
+    "pat2-own",
+    "pat2-claim"
    ]
   },
   {
@@ -804,11 +910,12 @@
   "usGrown": true,
   "commercial": true,
   "scarcity": false,
-  "basis": "One US herb seller lists wild-harvested leaf of US origin. The only planting we found is a 2024 research plot in Oregon. No agency or trade tonnage is public. The species is native only to Oregon and California.",
+  "basis": "One US herb seller lists wild-harvested leaf of US origin. The Forest Service describes wild pruning for US and export markets. The only planting we found is a 2024 research plot in Oregon. No agency or trade tonnage is public.",
   "claims": [
    "mrh-wild",
-   "sh-field",
-   "us-abund"
+   "gtr-prune",
+   "gtr-market",
+   "sh-field"
   ]
  },
  "briefs": {
@@ -825,36 +932,40 @@
     ]
    },
    "function": {
-    "text": "Poor match. The masking proof is for purified compounds at 100 mg per liter, and the best-proven target is caffeine, which this drink lacks. At 25 ppm, a 1:1 extract carries about 1% of that dose. A team that included the patent holder's staff reported that crude extracts lack masking.",
+    "text": "Weak match. The closest test is a patent's carbonated stevia drink, where the purified salt worked in a blend, with no scores. At 25 ppm, a commercial extract with 55 mg of homoeriodictyol per gram gives about 1% of the 100 mg per liter used in taste tests. Whole extracts mask weakly or not at all.",
     "grade": "C",
     "claims": [
-     "rei-lack",
-     "own-rei",
-     "fle",
-     "jff",
+     "pat2-soda",
      "fema-65",
-     "sh-range"
+     "jo-mix",
+     "fle",
+     "rei-lack",
+     "pat-weak"
     ]
    },
    "stability": {
-    "text": "Not measured. We found no study of the extract or its flavanones in an acidic, heated or lit drink. The 1970 National Formulary says to keep the extract away from direct sun and excessive heat.",
+    "text": "Not measured. We found no study of the extract or its flavanones in an acidic, heated or lit drink. A 2021 review says it is unknown how long the purified salt keeps. The 1970 National Formulary says to keep the extract away from direct sun and excessive heat.",
     "grade": null,
     "claims": [
+     "andr-life",
      "nf-ext"
     ]
    },
    "handling": {
-    "text": "Haze is the risk. Water turned an alcohol extract milky, and strong acid dropped the resin out in flakes. That was a crude extract in 1887, at an unstated dose. The purified salt dissolved at 3.8 g per liter with citric acid.",
+    "text": "Haze is the risk. In 1887, water turned an alcohol solution of the leaf resin milky, and strong acid dropped the resin out in flakes. The strength was not stated. A modern extract made with 35% alcohol was dissolved in saline, but the paper does not say if it was clear.",
     "grade": "C",
     "claims": [
      "ro-milk",
-     "pat-sol"
+     "jo-make",
+     "jo-pbs"
     ]
    },
    "objection": {
-    "text": "You would be buying a story, not a proven masker. The evidence belongs to purified compounds. Flavor chemists called yerba santa products \"too aromatic\" for many foods.",
+    "text": "At flavor levels it is unlikely to mask anything. Reaching the tested dose would take about 0.65 g of a commercial extract per can, over 70 times the old trade maximum. Flavor chemists call such extracts bitter, herbal and medicinal.",
     "claims": [
-     "ley-arom",
+     "fema-65",
+     "jo-mix",
+     "fle",
      "rei-lack"
     ]
    },
@@ -875,9 +986,12 @@
     ]
    },
    "function": {
-    "text": "No smoothie test was found. In model drinks with bitter catechin, the best blends paired cyclodextrin with a sweetener, not the yerba santa salt. In a fruit smoothie with olive leaf, sugar alone cut bitterness by 24.9%.",
+    "text": "No smoothie test was found. At 25 ppm the extract brings about 1% of the masker dose used in taste tests. In model drinks with bitter catechin, the best blends paired cyclodextrin with a sweetener, not the yerba santa salt. In a fruit smoothie with olive leaf, sugar alone cut bitterness by 24.9%.",
     "grade": "C",
     "claims": [
+     "fema-65",
+     "jo-mix",
+     "fle",
      "jfs",
      "olive"
     ]
@@ -888,18 +1002,20 @@
     "claims": []
    },
    "handling": {
-    "text": "Likely the easiest of the three, since a thick, cloudy drink hides haze. The resin still has to arrive dissolved, in alcohol for example, because water turned an alcohol extract milky. This is our inference from old extract work.",
+    "text": "Likely the easiest of the three, since a thick, cloudy drink hides haze. The resin still has to arrive dissolved or spray-dried, because water turned an alcohol solution of it milky. This is our inference from old extract work.",
     "grade": "D",
     "claims": [
      "ro-milk",
-     "nf-ext"
+     "jo-make"
     ]
    },
    "objection": {
-    "text": "Greens and plant proteins hold many bitter compounds at once. This masker works on some and fails on others. It did nothing for a bitter fatty acid or for guaifenesin.",
+    "text": "Greens and plant proteins hold many bitter compounds at once. Even the purified masker works on some and fails on others, such as a bitter fatty acid. At flavor levels the leaf extract brings about 1% of the dose those tests used.",
     "claims": [
      "ley-range",
-     "bel-null"
+     "fema-65",
+     "jo-mix",
+     "fle"
     ]
    },
    "alternative": "Sweet fruit such as banana, or a little sugar. Sugar already has a measured effect in a fruit smoothie.",
@@ -918,10 +1034,13 @@
     ]
    },
    "function": {
-    "text": "No snack test was found. The closest clue is negative: the purified salt did nothing for bitter emulsions of linoleic acid, a fatty acid. The crude extract brings bitter, medicinal notes of its own.",
+    "text": "No snack test was found. The closest clue is negative: the purified salt did nothing for bitter emulsions of linoleic acid, a fatty acid. At 400 ppm, a commercial extract would bring about a fifth of the masker dose used in water tests, along with bitter, medicinal notes of its own.",
     "grade": "C",
     "claims": [
      "ley-range",
+     "fema-65",
+     "jo-mix",
+     "fle",
      "rei-lack"
     ]
    },
@@ -931,10 +1050,10 @@
     "claims": []
    },
    "handling": {
-    "text": "A few milligrams per serving must be spread evenly, so the resin needs a carrier such as alcohol or a dry powder base. The official extract was made with alcohol. This is our inference, not a test.",
+    "text": "A few milligrams per serving must be spread evenly. One commercial extract already comes spray-dried on 30% gum arabic, which should help. We found no test in a dough. This is our inference.",
     "grade": "D",
     "claims": [
-     "nf-ext"
+     "jo-make"
     ]
    },
    "objection": {
@@ -957,7 +1076,7 @@
   },
   {
    "text": "Whether any yerba santa leaf extract sold today masks bitterness in a finished food or drink.",
-   "settle": "A blind panel on the finished product, with the extract dosed by its measured homoeriodictyol content."
+   "settle": "A blind panel on the finished product, with the extract dosed by its measured homoeriodictyol content, up to 100 mg per liter."
   },
   {
    "text": "How long homoeriodictyol lasts at pH 3 with heat treatment and light.",
@@ -969,7 +1088,7 @@
   },
   {
    "text": "How much leaf is gathered each year, and where.",
-   "settle": "The herb trade's tonnage survey, or harvest records from two wild-harvest suppliers."
+   "settle": "The herb trade group AHPA's tonnage survey, which is for members, or harvest records from two wild-harvest suppliers."
   },
   {
    "text": "What intake of leaf extract is safe above flavor levels.",
@@ -1070,12 +1189,6 @@
    "quote": "The Committee identified NOAELs for eriodictyol in the diet for 90 days as 968 mg/kg bw per day for males and 983 mg/kg bw per day for females, corresponding to the highest levels tested",
    "at": "Eriodictyol, 90-day study",
    "level": "animal"
-  },
-  "ley-arom": {
-   "source": "s-ley05",
-   "quote": "they are actually too aromatic to be useful for many food or pharmaceutical applications",
-   "at": "Abstract",
-   "level": "sensory"
   },
   "ley-caf": {
    "source": "s-ley05",
@@ -1365,12 +1478,6 @@
    "at": "Acknowledgements",
    "level": "human"
   },
-  "zeh-paid": {
-   "source": "s-zeh",
-   "quote": "This research was kindly funded by Vienna Science and Technology Fund (WWTF)",
-   "at": "Funding",
-   "level": "human"
-  },
   "doo": {
    "source": "s-doo",
    "quote": "Only homoeriodictyol selectively inhibited human CYP1B1 (IC(50) 0.24 microM)",
@@ -1484,6 +1591,204 @@
    "quote": "Wildharvested … Botanical Name: … Eriodictyon californicum … Origin: … USA",
    "at": "Product details",
    "level": "market"
+  },
+  "wt-main": {
+   "source": "s-modpdf",
+   "quote": "Regarding the overall study population (overweight and obese women), a nonsignificant trend toward a body weight reduction was observed (P = .086) and an overall difference of 0.9 kg was observed between the body weight change of both intervention groups",
+   "at": "Results, all women",
+   "level": "human"
+  },
+  "wt-obese": {
+   "source": "s-modpdf",
+   "quote": "(P = .042). A difference of 2.1 kg was observed between the body weight changes of both intervention groups at the end of",
+   "at": "Results, obese women only",
+   "level": "human"
+  },
+  "wt-ae": {
+   "source": "s-modpdf",
+   "quote": "95 AEs were reported (placebo: n = 50 AE by 16 subjects; Santa herba: n = 45 AEs by 15 subjects). No serious adverse events (SAEs)",
+   "at": "Results, side effects",
+   "level": "human"
+  },
+  "wt-dose": {
+   "source": "s-modpdf",
+   "quote": "Santa herba extract (400 mg) (n = 25) and … placebo (400 mg) (n = 25) were orally ingested as capsules … for 12 weeks twice daily, together with main meals",
+   "at": "Methods, study intervention",
+   "level": "human"
+  },
+  "wt-prod": {
+   "source": "s-modpdf",
+   "quote": "homoeriodictyol … 4.0% … aerial parts of Santa herba (E. californicum) … (DER 2.0–4.0:1) (Mibelle AG, Switzerland). Gum arabic",
+   "at": "Methods, study intervention. The homoeriodictyol content is \"at least\" 4.0%",
+   "level": "composition"
+  },
+  "wt-who": {
+   "source": "s-modpdf",
+   "quote": "Address correspondence to: Torsten Grothe, PhD, Mibelle Group Biochemistry … No competing financial interests exist",
+   "at": "First page and author disclosure",
+   "level": "human"
+  },
+  "jo-mix": {
+   "source": "s-jo",
+   "quote": "Quantitative evaluation identified homoeriodictyol (55.1 mg/g) and sterubin (48.0 mg/g) as the dominant constituents, along with a smaller proportion of eriodictyol (6.9 mg/g)",
+   "at": "Section 3.1, analysis of the commercial extract",
+   "level": "composition"
+  },
+  "jo-lab": {
+   "source": "s-jo",
+   "quote": "The flavonoid composition of the SHE was analyzed by the supplier, Mibelle AG (Buchs, Switzerland), using UPLC",
+   "at": "Section 2.2",
+   "level": "composition"
+  },
+  "jo-make": {
+   "source": "s-jo",
+   "quote": "prepared by extracting the dry aerial parts of Eriodictyon californicum with 35% ethanol at 18°C for 1 h by percolation, followed by vacuum concentration and spray drying on 30% gum arabic as a carrier",
+   "at": "Section 2.1",
+   "level": "process"
+  },
+  "jo-pbs": {
+   "source": "s-jo",
+   "quote": "For animal administration, the SHE powder was freshly dissolved in phosphate-buffered saline (PBS)",
+   "at": "Section 2.1",
+   "level": "process"
+  },
+  "andr-8": {
+   "source": "s-andr",
+   "quote": "In a human sensory panel … of 8 people … homoeriodictyol sodium … salt (0.31mM) reduced the … perceived bitterness of … 2.58mM caffeine by around … 45%",
+   "at": "Table on homoeriodictyol sodium salt, citing the 2005 paper",
+   "level": "sensory"
+  },
+  "andr-12": {
+   "source": "s-andr",
+   "quote": "In a separate human panel … (n=12), 0.31mM … homoeriodictyol sodium … salt reduced the perceived … bitterness of 1.1mM … caffeine and 6.2mM (+) … catechin by 15% and 33% … respectively",
+   "at": "Table on homoeriodictyol sodium salt, citing the Canadian panel",
+   "level": "sensory"
+  },
+  "andr-guai": {
+   "source": "s-andr",
+   "quote": "HED decreased the … perceived bitterness of a … range of bitter tastants with … (guaifenesin, paracetamol, … quinine, denatonium … benzoate, salicin and … amarogentin)",
+   "at": "Table on homoeriodictyol sodium salt, citing the 2005 paper",
+   "level": "sensory"
+  },
+  "andr-life": {
+   "source": "s-andr",
+   "quote": "length of … time HED sodium salt … is stable for is … unknown",
+   "at": "Table on homoeriodictyol sodium salt",
+   "level": "process"
+  },
+  "andr-sale": {
+   "source": "s-andr",
+   "quote": "Homoeriodictyol … sodium salt itself is … not commercially … available",
+   "at": "Table on homoeriodictyol sodium salt",
+   "level": "market"
+  },
+  "resv": {
+   "source": "s-resv",
+   "quote": "in a sensory trial with 10 untrained panelists … A mean 19 ± 6% reduction of the RSV-induced bitter taste intensity was achieved by co-administration of 50 ppm of the bitter-masking, TAS2R43 antagonist homoeriodictyol (HED)",
+   "at": "Abstract. RSV is resveratrol",
+   "level": "sensory"
+  },
+  "ra-bitter": {
+   "source": "s-resv",
+   "quote": "trans-resveratrol (RSV) and rosmarinic acid (RA) in various immune-competent cell models … Because both compounds have been reported to taste bitter",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "gas": {
+   "source": "s-gas",
+   "quote": "reduced by homoeriodictyol (HED), a known inhibitor of caffeine's bitter taste. This inhibitory effect of HED on caffeine-induced GAS was verified in healthy human subjects",
+   "at": "Abstract. GAS is gastric acid secretion",
+   "level": "human"
+  },
+  "pat-weak": {
+   "source": "s-pat-use",
+   "quote": "Concentrated extracts of Herba Santa or simple aqueous or alcoholic extracts of the same … exhibit a weak bitter-masking action towards quinine … the extracts display a rather strong herb-like inherent taste",
+   "at": "Description, background",
+   "level": "sensory"
+  },
+  "pat2-soda": {
+   "source": "s-pat-sol",
+   "quote": "filled into bottles and carbonated … at a lower dosage of the sweetener in preparations G-H, with a significant reduction in bitterness and astringency the sweetness compared to C was not reduced",
+   "at": "Application Example 3, lemon soft drink. G and H hold the sodium or potassium salt with rebaudioside A, hesperetin and phloretin. No scores are given",
+   "level": "sensory"
+  },
+  "pat2-claim": {
+   "source": "s-pat-sol",
+   "quote": "1 to 1,000 ppm of one or more sweeteners selected from the group consisting of stevioside, rebaudioside A … 0.5 to 300 ppm of one or more bitterness-masking aroma substances or flavourings selected from the group consisting of eriodictyol, homoeriodictyol … hesperitin and phloretin",
+   "at": "Claim 1",
+   "level": "market"
+  },
+  "pat2-own": {
+   "source": "s-pat-sol",
+   "quote": "Symrise AG … Active, expires 2031-04-05",
+   "at": "Status shown by Google Patents, which calls it an assumption",
+   "level": "market"
+  },
+  "fle-other": {
+   "source": "s-fle",
+   "quote": "sakuranetin (2) and 6-methoxysakuranetin (9), and the flavone, jaceosidin (10), are antagonists of hTAS2R31",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "fle-taste": {
+   "source": "s-fle",
+   "quote": "in a panel of four trained tasters … While the test results were inconsistent, two flavorists reported sakuranetin (2) to have an effect … The limited aqueous solubility of sakuranetin (2), however precluded a full evaluation",
+   "at": "Results and discussion",
+   "level": "sensory"
+  },
+  "zeh-pre": {
+   "source": "s-zeh",
+   "quote": "Since we successfully proved the bitter-masking effect of a rinse-and-spit solution containing Na-HED in a placebo-controlled study with healthy volunteers",
+   "at": "Results. The numbers are in the supplement",
+   "level": "human"
+  },
+  "rei-off": {
+   "source": "s-rei10",
+   "quote": "The flavor properties of some of the isolated new compounds were evaluated; they showed strong off-flavor characteristics, such as bitter, astringent, phenolic, or woody",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "ro-after": {
+   "source": "s-rother",
+   "quote": "extinguishing the bitter taste of quinine … taken immediately after the use of mixtures",
+   "at": "Page 225",
+   "level": "history"
+  },
+  "jec-small": {
+   "source": "s-jecfa",
+   "quote": "Values > 0 but < 0.1 kg are reported as 0.1 kg",
+   "at": "Table 2, note on volumes",
+   "level": "regulatory"
+  },
+  "gtr-prune": {
+   "source": "s-gtr",
+   "quote": "Leaves are pruned, leaving most … of the plant intact. For commercial quantities, harvest … only in patches where plants are sufficiently abundant",
+   "at": "Page 66, harvest techniques",
+   "level": "market"
+  },
+  "gtr-market": {
+   "source": "s-gtr",
+   "quote": "Can be cultivated. May be difficult but … can be done if the correct growing medium is created … food flavoring in … beverages and baked goods … Types of markets: International and domestic",
+   "at": "Pages 65 and 66",
+   "level": "market"
+  },
+  "gtr-watch": {
+   "source": "s-gtr",
+   "quote": "Eriodictyon is on United Plant Savers North … American medicinal plants “To Watch” list",
+   "at": "Page 66, areas of concern",
+   "level": "market"
+  },
+  "ns-rank": {
+   "source": "s-ns",
+   "quote": "\"roundedGRank\":\"G4\" … does not appear to be a significant threat to native populations, except potentially in parts of southern California … \"grankReviewDate\":\"2002-03-28\" … Demand as a medicinal has increased over the last ten years … Populations have declined over the past ten years",
+   "at": "Rank, reasons, threats and trend. The trend is credited to a 1999 report",
+   "level": "market"
+  },
+  "wang": {
+   "source": "s-wang",
+   "quote": "E. californicum (n = 85) … E. angustifolium (n = 8) … quality assessment of raw material and commercial herbal products containing different Eriodictyon species",
+   "at": "Abstract",
+   "level": "composition"
   }
  },
  "sources": {
@@ -1770,20 +2075,85 @@
    "title": "Yerba Santa, Mountain Rose Herbs product page",
    "year": 2026,
    "why": "Trade page. It is the only open statement we found of how leaf sold in the US is gathered."
+  },
+  "s-modpdf": {
+   "type": "journal",
+   "ref": "https://www.ideactifs.com/pdf/news/news_60f03c07041ea9_90668346.pdf",
+   "read": "full text",
+   "title": "A Food Supplement with Antioxidative Santa Herba Extract Modulates Energy Metabolism and Contributes to Weight Management (publisher's PDF)",
+   "year": 2021,
+   "why": "Open access paper (CC-BY), read from the copy on an ingredient distributor's site. DOI 10.1089/jmf.2021.0016."
+  },
+  "s-jo": {
+   "type": "journal",
+   "ref": "PMC12173955",
+   "read": "full text",
+   "title": "Therapeutic Potential of Santa Herba Extract in Obesity: Impact on Lipid Metabolism and Hormonal Balance",
+   "year": 2025,
+   "why": "A mouse study. Used here only for how the commercial extract is made and what is in it."
+  },
+  "s-andr": {
+   "type": "review",
+   "ref": "https://discovery.ucl.ac.uk/10114160/1/1-s2.0-S0939641120303179-main.pdf",
+   "read": "page",
+   "title": "Bitter-blockers as a taste masking strategy: A systematic review towards their utility in pharmaceuticals",
+   "year": 2021,
+   "why": "Accepted manuscript in University College London's repository. It gives panel sizes and results for two papers we could read only as abstracts. DOI 10.1016/j.ejpb.2020.10.017."
+  },
+  "s-gtr": {
+   "type": "agency",
+   "ref": "https://research.fs.usda.gov/download/treesearch/3075.pdf",
+   "read": "page",
+   "title": "Special forest products: species information guide for the Pacific Northwest (US Forest Service, PNW-GTR-513)",
+   "year": 2001,
+   "why": "Pages 65 and 66 cover this species."
+  },
+  "s-ns": {
+   "type": "dataset",
+   "ref": "https://explorer.natureserve.org/api/data/taxon/ELEMENT_GLOBAL.2.136633",
+   "read": "page",
+   "title": "NatureServe Explorer: Eriodictyon californicum",
+   "year": 2002,
+   "why": "Conservation status record. The rank was last reviewed in 2002."
+  },
+  "s-wang": {
+   "type": "journal",
+   "ref": "37473504",
+   "read": "abstract",
+   "title": "Chemical characterization and quantitative determination of flavonoids and phenolic acids in yerba santa (Eriodictyon spp.) using UHPLC/DAD/Q-ToF",
+   "year": 2023
+  },
+  "s-resv": {
+   "type": "journal",
+   "ref": "33461297",
+   "read": "abstract",
+   "title": "Bitter Sensing TAS2R50 Mediates the trans-Resveratrol-Induced Anti-inflammatory Effect on Interleukin 6 Release in HGF-1 Cells in Culture",
+   "year": 2021
+  },
+  "s-gas": {
+   "type": "journal",
+   "ref": "28696284",
+   "read": "abstract",
+   "title": "Caffeine induces gastric acid secretion via bitter taste signaling in gastric parietal cells",
+   "year": 2017
   }
  },
  "searches": [
-  "Kew range: Eriodictyon californicum (native to Oregon and California only, no introduced range; older books and one seller also say northern Mexico)",
+  "Kew range: Eriodictyon californicum (native to Oregon and California only; NatureServe, older books and one seller also say Baja California or northern Mexico)",
   "21 CFR 172.510, 101.22 and 170.3",
   "FDA GRAS notice inventory: homoeriodictyol, eriodictyon, yerba santa, flavanone (0 records each; a control search for rebaudioside returned 62)",
   "USDA FoodData Central Branded labels: yerba santa, eriodictyon, homoeriodictyol, mountain balm (0 of 466,727 barcodes)",
   "PubMed: (Eriodictyon[tiab] OR \"yerba santa\"[tiab] OR \"santa herba\"[tiab] OR homoeriodictyol[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR placebo[tiab]) (3 records, 2 relevant)",
-  "Disconfirming, masking: (homoeriodictyol[tiab] OR Eriodictyon[tiab]) AND (\"no effect\"[tiab] OR \"did not\"[tiab] OR \"not effective\"[tiab]) AND bitter*[tiab] (2 records)",
-  "Disconfirming, masking in foods: Europe PMC, homoeriodictyol AND (beverage OR juice OR \"soy milk\" OR protein OR chocolate OR \"green tea\") AND bitterness AND (panel OR sensory) (36 records; found the guaifenesin panel where it failed)",
+  "Disconfirming, masking: (homoeriodictyol[tiab] OR Eriodictyon[tiab]) AND (\"no effect\"[tiab] OR \"did not\"[tiab] OR \"not effective\"[tiab]) AND bitter*[tiab] (2 records; one is the resveratrol panel, where it worked)",
+  "Disconfirming, masking in foods: Europe PMC, homoeriodictyol AND (beverage OR juice OR \"soy milk\" OR protein OR chocolate OR \"green tea\") AND bitterness AND (panel OR sensory) (34 records on recount; found the guaifenesin panel where it failed)",
   "Disconfirming, stability: homoeriodictyol[tiab] AND (stability[tiab] OR storage[tiab] OR beverage[tiab] OR solubility[tiab]) (7 records, none on a stored drink)",
   "Disconfirming, solubility in acid: homoeriodictyol, water solubility, citric acid, precipitation (web and patents)",
   "Disconfirming, safety: (Eriodictyon[tiab] OR \"yerba santa\"[tiab]) AND (toxicity[tiab] OR dermatitis[tiab] OR adverse[tiab]) (1 record)",
   "Tradition: Native American Ethnobotany Database, USDA plant guide, Karok Ethnobotany, Chumash papers in Europe PMC",
-  "Supply: herb trade tonnage survey, Forest Service species review, NatureServe and at-risk plant list (members only, blocked, or not opened)"
+  "Supply: Forest Service species guide and NatureServe record (both opened), herb trade tonnage survey (members only), United Plant Savers page (blocked by a bot check, seen only in search results)",
+  "PubMed, everything on the plant: Eriodictyon[tiab] OR \"yerba santa\"[tiab] OR \"santa herba\"[tiab] OR \"herba santa\"[tiab] (35 records; found the 2025 mouse study with the only published analysis of a commercial extract)",
+  "Disconfirming, main outcome: full text of the 2021 weight trial (found the null result for the whole group)",
+  "Disconfirming, independent replication: bitter blocker reviews, and Gaudette and Pickering 2012 to 2016 (a 2016 follow-up on catechin could not be opened)",
+  "Patents: Symrise, homoeriodictyol, sweetener, soft drink (found the second patent and its lemon drink test)"
  ]
 }
