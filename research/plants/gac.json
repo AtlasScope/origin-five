@@ -210,20 +210,24 @@
   },
   {
    "name": "Zeaxanthin",
-   "job": "A yellow pigment. The one full paper we could read found very little.",
+   "job": "A yellow pigment. One paper found 9 µg per gram of fresh aril. A 2024 paper found 520 to 1,490 µg per gram of dry aril.",
    "pubchemCid": 5280899,
    "signature": false,
    "claims": [
-    "ao-zea"
+    "ao-zea",
+    "upm-lo",
+    "upm-hi",
+    "upm-basis"
    ]
   },
   {
    "name": "Vitamin C",
-   "job": "One paper found 44.8 mg per 100 g of gac juice. We found no second value to check it against.",
+   "job": "Not settled. A preprint lists 44.8 mg per 100 g of aril juice. A report lists 80 to 100 mg per 100 g of dried powder, with no source.",
    "pubchemCid": 54670067,
    "signature": false,
    "claims": [
-    "jc-vitc"
+    "jc-vitc",
+    "au-vitc"
    ]
   },
   {
@@ -271,6 +275,43 @@
    "claims": [
     "bc-lo",
     "bc-hi"
+   ]
+  },
+  {
+   "id": "lyc-44",
+   "what": "Lycopene, highest of 44 samples",
+   "form": "ripe aril",
+   "subject": "whole food",
+   "min": null,
+   "max": 7.76,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "fresh",
+   "n": "44 samples from Australia, Thailand and Vietnam",
+   "method": "HPLC and light absorbance; abstract only",
+   "year": 2017,
+   "claims": [
+    "wim-lyc",
+    "wim-n"
+   ]
+  },
+  {
+   "id": "bc-44",
+   "what": "Beta-carotene, highest of 44 samples",
+   "form": "ripe aril",
+   "subject": "whole food",
+   "min": null,
+   "max": 9.6,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "fresh",
+   "n": "44 samples from Australia, Thailand and Vietnam",
+   "method": "HPLC and light absorbance; abstract only",
+   "year": 2017,
+   "converted": "The abstract gives 9.60. The paper's text gives 8.27 as the highest, so the two do not agree.",
+   "claims": [
+    "wim-bc",
+    "wim-n"
    ]
   },
   {
@@ -471,6 +512,69 @@
    ]
   },
   {
+   "id": "lyc-2024",
+   "what": "Lycopene",
+   "form": "ripe aril, freeze-dried for the test",
+   "subject": "whole food",
+   "min": 31.69,
+   "max": 103.7,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "dry",
+   "n": "7 ripe fruits from Malaysia",
+   "method": "HPLC. The paper's own nutrient table adds up to 188 g per 100 g, so treat with care",
+   "year": 2024,
+   "claims": [
+    "upm-lo",
+    "upm-hi",
+    "upm-basis",
+    "upm-n",
+    "upm-sum"
+   ]
+  },
+  {
+   "id": "bc-2024",
+   "what": "Beta-carotene",
+   "form": "ripe aril, freeze-dried for the test",
+   "subject": "whole food",
+   "min": 2.89,
+   "max": 6.45,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "dry",
+   "n": "7 ripe fruits from Malaysia",
+   "method": "HPLC. The paper's own nutrient table adds up to 188 g per 100 g, so treat with care",
+   "year": 2024,
+   "claims": [
+    "upm-lo",
+    "upm-hi",
+    "upm-basis",
+    "upm-n",
+    "upm-sum"
+   ]
+  },
+  {
+   "id": "zea-2024",
+   "what": "Zeaxanthin",
+   "form": "ripe aril, freeze-dried for the test",
+   "subject": "whole food",
+   "min": 0.52,
+   "max": 1.49,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "dry",
+   "n": "7 ripe fruits from Malaysia",
+   "method": "HPLC. The paper's own nutrient table adds up to 188 g per 100 g, so treat with care",
+   "year": 2024,
+   "claims": [
+    "upm-lo",
+    "upm-hi",
+    "upm-basis",
+    "upm-n",
+    "upm-sum"
+   ]
+  },
+  {
    "id": "lyc-low",
    "what": "Lycopene, lowest report",
    "form": "fresh aril",
@@ -597,8 +701,7 @@
   },
   {
    "id": "vitc-juice",
-   "what": "Vitamin C, the only value found",
-   "nutrient": "vitaminC",
+   "what": "Vitamin C, not confirmed",
    "form": "gac aril juice",
    "subject": "whole food",
    "min": null,
@@ -606,10 +709,27 @@
    "typical": 44.8,
    "unit": "mg/100 g",
    "basis": "not stated",
-   "method": "Titration with a dye (DCPIP)",
+   "method": "Titration with a dye (DCPIP). Its drinks read 4 times what this could supply",
    "year": 2024,
    "claims": [
-    "jc-vitc"
+    "jc-vitc",
+    "nec-vitc"
+   ]
+  },
+  {
+   "id": "vitc-powder",
+   "what": "Vitamin C, not confirmed",
+   "form": "freeze-dried aril powder",
+   "subject": "whole food",
+   "min": 80,
+   "max": 100,
+   "typical": null,
+   "unit": "mg/100 g",
+   "basis": "as sold",
+   "method": "Table in an Australian government report, no source given",
+   "year": 2013,
+   "claims": [
+    "au-vitc"
    ]
   },
   {
@@ -645,6 +765,24 @@
    ]
   },
   {
+   "id": "fat-house",
+   "what": "Fat",
+   "form": "ripe aril, greenhouse crop",
+   "subject": "whole food",
+   "min": 4.8,
+   "max": 6.9,
+   "typical": null,
+   "unit": "%",
+   "basis": "fresh",
+   "method": "Oil by weight of dry aril, two ripe stages",
+   "year": 2016,
+   "converted": "0.27 g/g dry at 82.31% moisture gives 4.8%. 0.25 g/g dry at 72.51% moisture gives 6.9%.",
+   "claims": [
+    "gh-oil",
+    "gh-water"
+   ]
+  },
+  {
    "id": "ph-aril",
    "what": "pH",
    "form": "ripe aril, greenhouse crop",
@@ -661,19 +799,21 @@
    ]
   },
   {
-   "id": "ph-malay",
+   "id": "ph-2024",
    "what": "pH",
    "form": "ripe aril",
    "subject": "whole food",
    "min": null,
    "max": null,
-   "typical": 5.63,
+   "typical": 5.54,
    "unit": "pH",
    "basis": "fresh",
-   "method": "Method not stated",
-   "year": 2019,
+   "n": "7 ripe fruits from Malaysia",
+   "method": "Average",
+   "year": 2024,
    "claims": [
-    "my-ph"
+    "upm-ph",
+    "upm-n"
    ]
   },
   {
@@ -807,6 +947,42 @@
    ]
   },
   {
+   "id": "bc-dried",
+   "what": "Beta-carotene",
+   "form": "dried aril powder, no carrier",
+   "subject": "whole food",
+   "min": 4513.7,
+   "max": 5930.1,
+   "typical": null,
+   "unit": "µg/g",
+   "basis": "dry",
+   "method": "Three drying methods: lowest air, highest microwave",
+   "year": 2014,
+   "claims": [
+    "por-air",
+    "por-micro",
+    "por-basis"
+   ]
+  },
+  {
+   "id": "lyc-dried",
+   "what": "Lycopene",
+   "form": "dried aril powder, no carrier",
+   "subject": "whole food",
+   "min": 3653.3,
+   "max": 9350.1,
+   "typical": null,
+   "unit": "µg/g",
+   "basis": "dry",
+   "method": "Three drying methods: lowest air, highest microwave",
+   "year": 2014,
+   "claims": [
+    "por-air",
+    "por-micro",
+    "por-basis"
+   ]
+  },
+  {
    "id": "bc-freeze",
    "what": "Beta-carotene",
    "form": "freeze-dried aril powder, 5% maltodextrin",
@@ -840,17 +1016,18 @@
   },
   {
    "id": "bc-foam",
-   "what": "Beta-carotene, predicted at the best setting",
+   "what": "Beta-carotene across drying trials",
    "form": "foam-dried aril powder with egg white",
    "subject": "whole food",
-   "min": null,
-   "max": null,
-   "typical": 395.88,
+   "min": 267.76,
+   "max": 410.62,
+   "typical": null,
    "unit": "µg/g",
    "basis": "not stated",
-   "method": "Model of drying trials",
+   "method": "Range of the drying trials",
    "year": 2024,
    "claims": [
+    "foam-range",
     "foam"
    ]
   },
@@ -876,22 +1053,24 @@
    ]
   },
   {
-   "id": "vita-powder-high",
+   "id": "vita-powder-dried",
    "what": "Vitamin A activity, calculated",
    "nutrient": "vitaminA",
-   "form": "freeze-dried aril powder, 5% maltodextrin",
+   "form": "dried aril powder, no carrier",
    "subject": "whole food",
-   "min": null,
-   "max": null,
-   "typical": 304250,
+   "min": 37614,
+   "max": 49418,
+   "typical": null,
    "unit": "µg/100 g",
    "basis": "dry",
-   "converted": "36.51 mg/g is 3,651 mg, or 3,651,000 µg, per 100 g. 3,651,000 ÷ 12 = 304,250.",
    "as": "retinol activity equivalents",
-   "method": "Calculated from beta-carotene; method not given",
-   "year": 2020,
+   "method": "Calculated from beta-carotene",
+   "year": 2014,
+   "converted": "Low: 4513.7 µg/g is 451,370 µg per 100 g, ÷ 12. High: 5930.1 µg/g is 593,010 µg per 100 g, ÷ 12.",
    "claims": [
-    "fd-bc",
+    "por-air",
+    "por-micro",
+    "por-basis",
     "rae"
    ]
   },
@@ -1084,6 +1263,24 @@
    ]
   },
   {
+   "id": "keep-frozen",
+   "what": "Beta-carotene left after 1 year at -15 °C",
+   "form": "frozen aril in polyethylene bags",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 84,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "Not stated in the abstract",
+   "year": 2015,
+   "converted": "11,300 ÷ 13,500 µg per 100 g",
+   "claims": [
+    "kan-frozen",
+    "kan-bag"
+   ]
+  },
+  {
    "id": "loss-dry",
    "what": "Carotenoids lost in making powder",
    "form": "aril powder, five samples",
@@ -1178,14 +1375,22 @@
     ]
    },
    {
-    "text": "Acid did not remove the tint. The yellow reading was 7.2 in the drink at pH 2.7 and 5.3 in the one at pH 4.6. The two also differ in sweetener.",
+    "text": "A Vietnamese team also found 5% too pale. With 5% gac flesh its drink was a light red the authors called unattractive, so they chose 10%. This step ran near pH 6.2, before passion fruit went in.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "dt-pale",
+     "dt-ph6"
+    ]
+   },
+   {
+    "text": "Acid did not remove the color in two days. Juice from equal parts aril and water read 34 for red and 41 for yellow after it fermented to pH 3.2. Plain, at pH 6.3, it read 33 and 52.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "nec-b",
-     "nec-ph",
-     "nec-t1",
-     "nec-t3"
+     "kf-juice",
+     "kf-acid",
+     "kf-plain"
     ]
    },
    {
@@ -1198,12 +1403,25 @@
     ]
    },
    {
-    "text": "Freeze-dried powder turned gummies yellow-orange. The best-liked sample went dull in storage at room temperature.",
+    "text": "A 0.5% blend of freeze-dried aril and pulp turned gummies yellow-orange. At room temperature they went dull within 2 weeks. Yeast and mold ended the test at 8 weeks.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "gm-color",
-     "gm-dose"
+     "gm-blend",
+     "gm-room",
+     "gm-dull",
+     "gm-mold"
+    ]
+   },
+   {
+    "text": "Dough takes the color. Macaroni with 5% aril puree read 14.8 for red and 32.3 for yellow after 5 minutes of boiling, against 0.6 and 7.0 without gac.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "mac-5",
+     "mac-plain",
+     "mac-boil",
+     "mac-puree"
     ]
    },
    {
@@ -1236,13 +1454,37 @@
     ]
    },
    {
-    "text": "Bread with the most gac aril scored above plain bread. Pasta with 5 to 10% ripe gac powder and milk with 0.4% gac extract scored about the same as the plain versions.",
+    "text": "Bread with the most gac aril, and gummies with 0.5 to 1.5% dried aril, scored above the plain versions. Pasta with 5 to 10% ripe gac powder and milk with 0.4% gac extract scored about the same as plain.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
      "br-like",
+     "gm-dose",
+     "gm-above",
      "pasta",
      "mk-taste"
+    ]
+   },
+   {
+    "text": "The upper limit is unclear. A Vietnamese team wrote that a drink with 15 to 20% gac flesh smelled harsh and tasted bitter. Its own table disagrees: one 15% version scored 4.0 for taste, and the 10% version it chose scored 3.4.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "dt-harsh",
+     "dt-t15",
+     "dt-t10"
+    ]
+   },
+   {
+    "text": "In a second Vietnamese study, tasters liked about 6% aril best: 150 g of aril and 130 to 150 g of passion fruit juice in 8 parts water, filtered. That was the least water it tried. Fifty people judged the drinks.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "ct-aril",
+     "ct-range",
+     "ct-best",
+     "ct-panel",
+     "ct-filter"
     ]
    }
   ],
@@ -1257,13 +1499,14 @@
     ]
    },
    {
-    "text": "Powder dissolves only in part, and the carrier matters: 41 to 72% in a tray-dried study and 81 to 86% in a spray-dried one.",
+    "text": "Powder dissolves only in part: 41 to 72% in a tray-dried study. A spray-dried powder reached 81 to 86%, but it was made from juice that had been spun and filtered first.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "pw-gl",
      "pw-mdt",
-     "sp-wsi"
+     "sp-wsi",
+     "sp-filter"
     ]
    },
    {
@@ -1282,6 +1525,14 @@
     "claims": [
      "fi-6x",
      "fi-melon"
+    ]
+   },
+   {
+    "text": "Expect sediment in an acid drink. In a gac and lime juice drink, more lime juice brought more sediment. We could read only the abstract.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "lm-sed"
     ]
    }
   ],
@@ -1327,19 +1578,19 @@
     ]
    },
    {
-    "text": "The tint outlasted the pigment. After 3 months at 34 °C the yellow reading was 4.5, down from 7.2. The milder stevia drink read 5.3 at the start and 6.4 after 3 months at 5 °C.",
+    "text": "Do not take the tint as proof of pigment. After 3 months at 5 °C the yellow reading of the drink without gac rose from 1.0 to 7.1. The one with gac read 5.0.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "nec-heat",
-     "nec-t3",
+     "nec-t1",
+     "nec-score",
      "nec-b",
-     "nec-b-w3",
      "nec-b-c3"
     ]
    },
    {
-    "text": "Treat that nectar study with care. Yeast and bacteria grew after pasteurizing, and pH fell from 2.7 to 1.6 at 34 °C. The drinks also began with twice the beta-carotene their gac juice could supply.",
+    "text": "Treat that nectar study with care. Yeast and bacteria grew after pasteurizing, and pH fell from 2.7 to 1.6 at 34 °C. The drinks also began with twice the beta-carotene, and about four times the vitamin C, that their juices could supply.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -1349,7 +1600,9 @@
      "nec-ph-w3",
      "nec-t1",
      "jc-bc",
-     "nec-bc0"
+     "nec-bc0",
+     "jc-vitc",
+     "nec-vitc"
     ]
    },
    {
@@ -1373,7 +1626,7 @@
     ]
    },
    {
-    "text": "Cold helps powder. The closed-vial study expects half the pigment to be gone in 10 days at 25 °C, 48 days at 10 °C and 92 days at 4 °C. An older one kept 70% for 4 months under vacuum below 25 °C.",
+    "text": "Cold helps powder. The closed-vial study expects half the beta-carotene to be gone in 10 days at 25 °C and 92 days at 4 °C. For lycopene it expects 26 and 357 days. An older powder kept 70% of its carotenoids for 4 months under vacuum below 25 °C.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -1382,12 +1635,41 @@
     ]
    },
    {
-    "text": "Strong heat costs pigment. A water extract held at 121 °C kept 22% of its beta-carotene and 16% of its lycopene.",
+    "text": "Strong heat costs pigment. A water extract held at 121 °C kept 22% of its beta-carotene and 16% of its lycopene. The paper gives the time as 5 minutes in one place and 15 in others.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "mk-heat",
-     "mk-121"
+     "mk-121",
+     "mk-15"
+    ]
+   },
+   {
+    "text": "Milder heat takes hours. In aril paste held at 70 to 90 °C, half the lycopene was gone in 6 to 13 hours and half the beta-carotene in 9 to 20 hours. We could read only the abstract.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "ps-temp",
+     "ps-lyc",
+     "ps-bc"
+    ]
+   },
+   {
+    "text": "An acid drink can stay clean. A Vietnamese gac and passion fruit drink at pH 3.0, heated at 85 °C for 6 minutes, showed no rise in germs for 4 weeks in clear glass. Color in storage and the storage temperature are not given.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "dt-keep",
+     "dt-glass"
+    ]
+   },
+   {
+    "text": "Frozen aril keeps most of its pigment. A Thai project held it at -15 °C for a year, and beta-carotene fell from 13.5 to 11.3 mg per 100 g. We could read only the abstract.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "kan-frozen",
+     "kan-bag"
     ]
    }
   ],
@@ -1492,10 +1774,10 @@
   {
    "topic": "High beta-carotene lots",
    "severity": "limit",
-   "text": "Twelve grams of aril can carry 2 to 68 mg of beta-carotene. EFSA notes a higher lung cancer risk in heavy smokers given 20 mg a day or more as a supplement. A high intake can also turn skin orange, which is harmless and fades.",
+   "text": "Twelve grams of aril can carry 2 to 115 mg of beta-carotene. EFSA notes a higher lung cancer risk in heavy smokers given 20 mg a day or more as a supplement. A high intake can also turn skin orange, which is harmless and fades.",
    "claims": [
     "bc-lo",
-    "bc-hi",
+    "wim-bc",
     "ef-20",
     "ef-skin"
    ]
@@ -1503,11 +1785,12 @@
   {
    "topic": "Low acid",
    "severity": "limit",
-   "text": "Three papers put ripe aril or its juice at pH 5.6 to 6.7. FDA treats foods above pH 4.6 as low-acid. Yeast, mold and bacteria grew in the one pasteurized gac drink we found. Keep the puree frozen, and prove the acid level and heat step.",
+   "text": "Four papers put ripe aril or its juice at pH 5.5 to 6.7. FDA treats foods above pH 4.6 as low-acid. Yeast, mold and bacteria grew in one pasteurized gac nectar. Keep the puree frozen, and prove the acid level and the heat step.",
    "claims": [
-    "my-ph",
+    "upm-ph",
     "jc-ph",
     "gh-ph",
+    "kf-plain",
     "low-acid",
     "nec-grow",
     "nec-heat"
@@ -1540,6 +1823,15 @@
     "rv-adult",
     "nct-one",
     "nct-none"
+   ]
+  },
+  {
+   "topic": "Marketing runs ahead of the data",
+   "text": "A 2019 review says marketing has spread wrong and unverified information about gac. It adds that extra micronutrients bring healthy people no significant advantage. We could read only the abstract. Make no health claim.",
+   "severity": "watch",
+   "claims": [
+    "myth-mkt",
+    "myth-supp"
    ]
   }
  ],
@@ -1614,7 +1906,7 @@
    "status": "none-found",
    "cite": "EU Novel Food status Catalogue, read 25 Dec 2026",
    "briefs": [],
-   "text": "None of the catalogue's 1,005 entries names gac. The entry for bitter melon, a close relative, covers that species only. Ask a national food authority before selling in Europe.",
+   "text": "No entry in the catalogue names gac. The entry for bitter melon, a close relative, covers that species only. Ask a national food authority before selling in Europe.",
    "claims": [
     "eu-bitter"
    ]
@@ -1644,18 +1936,21 @@
    ]
   },
   {
-   "text": "Frozen storage bridges the gap. A Tuyen Quang cooperative freezes its products before shipping, so plan for a frozen chain.",
+   "text": "Frozen storage bridges the gap. A Tuyen Quang cooperative freezes its products before shipping. A Thai project kept aril at -15 °C for a year and lost about 16% of its beta-carotene. Plan for a frozen chain.",
    "claims": [
     "tq-cold",
-    "au-frozen"
+    "au-frozen",
+    "kan-frozen",
+    "kan-bag"
    ]
   },
   {
-   "text": "Quality is uneven. Across seven papers, beta-carotene in the aril runs from 0.009 to 5.7 mg per gram. A 2026 Vietnamese study says inconsistent yields hold the trade back. Ask for an HPLC pigment test on every lot.",
+   "text": "Quality is uneven, and so is the testing. Reports of beta-carotene in the aril run from 0.009 to 9.6 mg per gram. A 2026 Vietnamese study says inconsistent yields hold the trade back. Ask for an HPLC pigment test on every lot.",
    "claims": [
     "ku-low",
     "bc-lo",
     "bc-hi",
+    "wim-bc",
     "ao-bc",
     "gh-bc",
     "nh-fresh",
@@ -1710,7 +2005,7 @@
     ]
    },
    "function": {
-    "text": "Weak. At 5% the nectar measured pale yellow, not red. Fifty people scored it 7.7 of 9, against 7.5 without gac. The aril is mild and low in acid, so it adds little sourness. We found no test with bubbles or citrus.",
+    "text": "Weak. A still nectar with 5% gac juice measured pale yellow, not red, and scored 7.7 of 9 against 7.5 without gac. One Vietnamese study found 5% too pale and chose 10%. In another, tasters liked about 6% best. The aril is mild and low in acid. We found no test with bubbles.",
     "grade": "B",
     "claims": [
      "nec-t1",
@@ -1718,12 +2013,17 @@
      "nec-b",
      "nec-score",
      "nec-panel",
+     "dt-pale",
+     "dt-final",
+     "ct-aril",
+     "ct-range",
+     "ct-best",
      "mild",
      "jc-ph"
     ]
    },
    "stability": {
-    "text": "Poor in the one test we found. After 3 months at 34 °C, 11% of the beta-carotene and 12% of the lycopene were left, and the yellow reading fell from 7.2 to 4.5. That drink was still, not carbonated. Yeast grew in it, and its light and package are not stated.",
+    "text": "Poor in the one pigment test we found. A still nectar at pH 2.7 kept 11% of its beta-carotene and 12% of its lycopene after 3 months at 34 °C, and yeast grew in it. A gac and passion fruit drink at pH 3.0 stayed clean for 4 weeks in clear glass, but its color was not tracked.",
     "grade": "C",
     "claims": [
      "nec-ph",
@@ -1732,20 +2032,23 @@
      "nec-bc-w3",
      "nec-ly0",
      "nec-ly-w3",
-     "nec-b",
-     "nec-b-w3",
-     "nec-grow"
+     "nec-grow",
+     "dt-keep",
+     "dt-glass"
     ]
    },
    "handling": {
-    "text": "Hard in a clear drink. The aril is 11 to 22% fat, and its pigments do not disperse in water without an emulsifier. Fine filters hold carotenoids back, so filtering for clarity takes out the color. It comes frozen, and it stains.",
+    "text": "Hard in a clear drink. The aril is about 5 to 22% fat, and its pigments do not disperse in water without an emulsifier. Fine filters hold carotenoids back, so filtering for clarity takes out the color. In one gac drink, more lime juice brought more sediment. It comes frozen, and it stains.",
     "grade": "C",
     "claims": [
+     "gh-oil",
+     "gh-water",
      "fat-11",
      "ish-fat",
      "na-water",
      "fi-melon",
      "fi-6x",
+     "lm-sed",
      "au-frozen",
      "nutty"
     ]
@@ -1763,7 +2066,7 @@
     ]
    },
    "alternative": "Beta-carotene sold as a color. US rules list it for foods in general (21 CFR 73.95), and it gives yellow to orange.",
-   "pilot": "Does a carbonated citrus drink with 5% emulsified gac aril keep its color, with no oil ring or sediment, for 8 weeks in light at room temperature?"
+   "pilot": "Does a carbonated citrus drink with 5 or 10% emulsified gac aril look orange on day one, and keep that color with no oil ring or sediment for 8 weeks in light at room temperature?"
   },
   "smoothie": {
    "form": "aril",
@@ -1780,7 +2083,7 @@
    },
    "function": {
     "text": "Twelve grams holds 2.4 to 68 mg of beta-carotene by the 15-sample study, or 22% to 633% of the Daily Value for vitamin A. Two other papers point to about 1%. The tint is pale at 5%. Taste held up in a fermented drink with 5 to 10% gac.",
-    "grade": "B",
+    "grade": "C",
     "claims": [
      "bc-lo",
      "bc-hi",
@@ -1794,7 +2097,7 @@
     ]
    },
    "stability": {
-    "text": "A nectar that began at pH 4.6 kept 62% of its beta-carotene and 47% of its lycopene after 1 month at 5 °C. After 3 months, 21% and 26% were left, though the pale tint held. Yeast grew and the pH fell to 3.1, so it is a weak guide. We found no high-pressure test.",
+    "text": "A nectar that began at pH 4.6 kept 62% of its beta-carotene and 47% of its lycopene after 1 month at 5 °C. After 3 months, 21% and 26% were left. Yeast grew and the pH fell to 3.1, so it is a weak guide. Its light and package are not stated. We found no high-pressure test.",
     "grade": "C",
     "claims": [
      "nec-t3",
@@ -1807,17 +2110,15 @@
      "nec-ly0",
      "nec-ly-c1",
      "nec-bc-c3",
-     "nec-ly-c3",
-     "nec-b",
-     "nec-b-c3"
+     "nec-ly-c3"
     ]
    },
    "handling": {
-    "text": "Easier than a clear drink, since haze does not matter. The aril ships frozen and is not acidic, at pH 5.6 to 6.7, so the recipe must bring the pH down. Separation in a smoothie was not measured.",
+    "text": "Easier than a clear drink, since haze does not matter. The aril ships frozen and is not acidic, at pH 5.5 to 6.7, so the recipe must bring the pH down. Separation in a smoothie was not measured.",
     "grade": "C",
     "claims": [
      "au-frozen",
-     "my-ph",
+     "upm-ph",
      "gh-ph",
      "low-acid"
     ]
@@ -1840,23 +2141,27 @@
    "form": "powder",
    "job": "Orange to red color",
    "use": {
-    "amount": 1.5,
+    "amount": 0.3,
     "basis": "published formulation",
-    "text": "5% of 30 g. A pasta study swapped 5 to 10% of the wheat flour for ripe gac powder. This is far above the bar level reported for the stopped FDA notice.",
+    "text": "1% of 30 g. A Vietnamese team picked 1% dried aril for rice porridge after 30 students tasted it. That is 1,000 times the bar level reported for the stopped FDA notice.",
     "claims": [
-     "pasta",
+     "por-level",
+     "por-panel",
+     "por-score",
      "au-level"
     ]
    },
    "function": {
-    "text": "It colors dough, and people accept it. Bread with gac aril scored above plain bread, and pasta with 5 to 10% powder matched plain pasta. Depending on the powder, 1.5 g holds 0.3 to 55 mg of beta-carotene, or 3% to 507% of a Daily Value for vitamin A.",
+    "text": "It colors dough. Macaroni with 5% aril puree read 14.8 for red and 32.3 for yellow, against 0.6 and 7.0 plain. Gummies with 0.5 to 1.5% dried aril scored above plain ones. By two powder studies, 0.3 g holds 0.07 to 1.8 mg of beta-carotene, or under 1% to 16% of a Daily Value for vitamin A.",
     "grade": "C",
     "claims": [
-     "br-like",
-     "br-color",
-     "pasta",
+     "mac-5",
+     "mac-plain",
+     "mac-puree",
+     "gm-dose",
+     "gm-above",
      "pw-md",
-     "fd-bc",
+     "por-micro",
      "rae",
      "dv-a"
     ]
@@ -1888,14 +2193,16 @@
     ]
    },
    "objection": {
-    "text": "The powder's only US safety notice was stopped at the maker's request, and we could not learn why. No study shows how much color survives baking. Listed colors already do this job.",
+    "text": "The powder's only US safety notice was stopped at the maker's request, and we could not learn why. It reportedly covered 10 mg per kg of bar. This use needs 1,000 times that. No study shows how much color survives baking.",
     "claims": [
      "grn-what",
-     "grn-stop"
+     "grn-stop",
+     "au-level",
+     "por-level"
     ]
    },
    "alternative": "Paprika or annatto. Both are listed US food colors (21 CFR 73.340 and 73.30) and give orange to red.",
-   "pilot": "How much of the color and beta-carotene is left after a cracker with 5% gac powder is baked at 160 °C and stored for 12 weeks at room temperature?"
+   "pilot": "How much of the color and beta-carotene is left after a cracker with 1% dried gac aril is baked at 160 °C and stored for 12 weeks at room temperature?"
   },
   "notes": {}
  },
@@ -1905,20 +2212,24 @@
    "settle": "Read FDA's letter of 10 Sep 2010 and the notice for GRN 346, or ask FDA or the company for copies."
   },
   {
-   "text": "Whether the two lowest beta-carotene reports, near 0.01 mg per gram, are real or weak extractions. The next lowest average for fresh aril is 0.1 mg per gram.",
+   "text": "Whether the two lowest beta-carotene reports, near 0.01 mg per gram, are real or weak extractions. The next lowest averages for fresh aril are near 0.1 mg per gram.",
    "settle": "HPLC of beta-carotene, with a full extraction, on at least five commercial lots of frozen aril."
   },
   {
-   "text": "What high pressure does to gac in a smoothie, and what baking or extrusion does to its pigments. No study was found.",
-   "settle": "HPLC of beta-carotene and lycopene before and after each step, on one lot."
+   "text": "What high pressure does to gac in a smoothie, and what baking or hot extrusion does to its pigments. We found no study that measured either.",
+   "settle": "HPLC of beta-carotene and lycopene before and after each step, on one lot. A 2023 paper on drying gac macaroni at 80 °C (doi 10.24275/rmiq/alim23103) is the closest start."
   },
   {
-   "text": "How gac behaves in a carbonated drink kept in light. The closest test was a still nectar in which yeast grew. Its light and package are not stated.",
+   "text": "How gac behaves in a carbonated drink kept in light. The closest tests were still drinks. One lost its pigment and grew yeast. The other did not track color.",
    "settle": "An 8-week shelf test in light. Check color, oil ring, sediment and pigment every 2 weeks."
   },
   {
-   "text": "How much zeaxanthin the aril holds. One paper found 9 µg per gram. The index entry of a 2024 paper reports 350 to 1,490, but we could not open that paper.",
-   "settle": "Read the 2024 paper in Pertanika, or run zeaxanthin by HPLC on the lots you plan to buy."
+   "text": "How much zeaxanthin the aril holds. One paper found 9 µg per gram of fresh aril. A 2024 paper found 520 to 1,490 µg per gram of dry aril, but its nutrient table adds up to 188 g per 100 g.",
+   "settle": "Run zeaxanthin by HPLC on the lots you plan to buy."
+  },
+  {
+   "text": "How much vitamin C the aril holds. The only measured value comes from a preprint whose drinks read about four times what their juices could supply.",
+   "settle": "HPLC of vitamin C on frozen aril from three suppliers."
   },
   {
    "text": "What the adult trial of gac oil in Taiwan found. It ended in July 2023. The registry shows no results and we found no paper.",
@@ -2123,31 +2434,31 @@
   "gh-lyc": {
    "source": "s-mature",
    "quote": "Lycopene (mg/g FW) | 0.45 ± 0.09c | 0.28 ± 0.00b",
-   "at": "Table 3, stages 4 and 5",
+   "at": "Table 5, stages 4 and 5",
    "level": "composition"
   },
   "gh-bc": {
    "source": "s-mature",
    "quote": "β‐carotene (mg/g FW) | 0.33 ± 0.05d | 0.21 ± 0.02bc",
-   "at": "Table 3, stages 4 and 5",
+   "at": "Table 5, stages 4 and 5",
    "level": "composition"
   },
   "gh-brix": {
    "source": "s-mature",
    "quote": "Total soluble solid, TSS (°Brix) | 15.80 ± 0.13d | 13.90 ± 0.87e",
-   "at": "Stages 4 and 5",
+   "at": "Table 4, stages 4 and 5",
    "level": "composition"
   },
   "gh-ph": {
    "source": "s-mature",
    "quote": "pH | 6.73 ± 0.13a | 6.52 ± 0.14a",
-   "at": "Stages 4 and 5",
+   "at": "Table 4, stages 4 and 5",
    "level": "composition"
   },
   "gh-water": {
    "source": "s-mature",
    "quote": "Aril | 82.31 ± 0.25d | 72.51 ± 1.61a",
-   "at": "Moisture, stages 4 and 5",
+   "at": "Table 3, moisture, stages 4 and 5",
    "level": "composition"
   },
   "gh-site": {
@@ -2208,12 +2519,6 @@
    "source": "s-malay",
    "quote": "Lycopene and β -carotene were found to be significantly high (P < 0.05) in aril [(579.3 ± 22.7) and (621.0 ± 35.0) μg/g DW]",
    "at": "Abstract",
-   "level": "composition"
-  },
-  "my-ph": {
-   "source": "s-malay",
-   "quote": "the peroxide was 5.63 mEq/kg oil and pH was 5.63",
-   "at": "Section 3.1",
    "level": "composition"
   },
   "my-season": {
@@ -2368,7 +2673,7 @@
   },
   "sp-half": {
    "source": "s-spray",
-   "quote": "9.9, 48.4, and 91.6 days at 25 °C, 10 °C, and 4 °C",
+   "quote": "For β-carotene, the estimated shelf-life (retention of 50% of β-carotene) was 9.9, 48.4, and 91.6 days at 25 °C, 10 °C, and 4 °C. The shelf-life of lycopene was 26, 176, and 357 days at 25 °C, 10 °C, and 4 °C",
    "at": "Shelf-life estimate",
    "level": "process"
   },
@@ -2466,12 +2771,6 @@
    "source": "s-nectar",
    "quote": "b* | Initial | 7.23a | 1.02b | 5.25a",
    "at": "Table 3, start",
-   "level": "process"
-  },
-  "nec-b-w3": {
-   "source": "s-nectar",
-   "quote": "Ambient | 3 | 4.48a | 1.62b | 7.11a",
-   "at": "Table 3, b*, month 3",
    "level": "process"
   },
   "nec-b-c3": {
@@ -2618,12 +2917,6 @@
    "at": "Methods",
    "level": "process"
   },
-  "gm-color": {
-   "source": "s-gummy",
-   "quote": "appeared yellow-orange and received the highest acceptance score … changed to a dull colour and a softer texture gel during storage",
-   "at": "Abstract",
-   "level": "process"
-  },
   "br-aril": {
    "source": "s-bread",
    "quote": "aril was collected, pureed, and frozen at −18°C",
@@ -2641,12 +2934,6 @@
    "quote": "Gac aril gave a higher acceptance score than the lesser content and control sample",
    "at": "Abstract",
    "level": "sensory"
-  },
-  "br-color": {
-   "source": "s-bread",
-   "quote": "Gac aril created beautiful natural color",
-   "at": "Discussion",
-   "level": "process"
   },
   "br-bc": {
    "source": "s-bread",
@@ -3001,6 +3288,330 @@
    "quote": "Organic Gac fruits were harvested from Jia Cheng Agricultural Technology Co., Ltd. in Wanluan Township, Pingtung County, Taiwan",
    "at": "Materials",
    "level": "market"
+  },
+  "wim-n": {
+   "source": "s-wim",
+   "quote": "44 M. cochinchinensis aril samples collected from Australia, Thailand and Vietnam",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "wim-lyc": {
+   "source": "s-wim",
+   "quote": "The highest lycopene content was observed in samples collected from Ha Noi (7.76 mg/g)",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "wim-bc": {
+   "source": "s-wim",
+   "quote": "The highest β-carotene content was observed in a sample from Nam Dinh (9.60 mg/g)",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "upm-n": {
+   "source": "s-upm",
+   "quote": "Seven mature gac fruits",
+   "at": "Methods, samples",
+   "level": "composition"
+  },
+  "upm-basis": {
+   "source": "s-upm",
+   "quote": "Carotenoids composition (mg/g, dry material)",
+   "at": "Table 5, heading",
+   "level": "composition"
+  },
+  "upm-lo": {
+   "source": "s-upm",
+   "quote": "2.89±0.01 | 31.69±0.12 | 3.23±0.44 | 0.52±0.02",
+   "at": "Table 5, aril, low end: beta-carotene, lycopene, astaxanthin, zeaxanthin",
+   "level": "composition"
+  },
+  "upm-hi": {
+   "source": "s-upm",
+   "quote": "6.45±0.01 | 103.7±0.15 | 1.35±0.00 | 1.49±0.03",
+   "at": "Table 5, aril, high end: beta-carotene, lycopene, lutein, zeaxanthin",
+   "level": "composition"
+  },
+  "upm-ph": {
+   "source": "s-upm",
+   "quote": "Aril had higher acidity (pH 5.54±0.02",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "upm-sum": {
+   "source": "s-upm",
+   "quote": "Arils 90.7±0.12b 6.3 ± 0.55c 55.6 ± 0.91 a … 22.3 ± 2.33a 5.8 ± 0.32ab 7.0 ± 4.37c … * g/100g fresh sample",
+   "at": "Table 3, aril: moisture, ash, carbohydrate, fat, protein, fiber",
+   "level": "composition"
+  },
+  "por-level": {
+   "source": "s-porridge",
+   "quote": "the most suitable concentration of the powder incorporated into the rice porridge was 1% (w/w)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "por-score": {
+   "source": "s-porridge",
+   "quote": "High average score of the rice porridge product with the addition of 1.0 and 1.5% of Gac … aril powder were obtained",
+   "at": "Section 3, porridge, on Figure 6",
+   "level": "sensory"
+  },
+  "por-panel": {
+   "source": "s-porridge",
+   "quote": "evaluated by 30 trained healthy students aged between 19 and 23",
+   "at": "Section 2.4.5",
+   "level": "sensory"
+  },
+  "por-air": {
+   "source": "s-porridge",
+   "quote": "Air-drying | 42.4±0.3a | 3653.3±351.3a | 4513.7±29.3a",
+   "at": "Table 3. The last two columns are lycopene and beta-carotene",
+   "level": "composition"
+  },
+  "por-micro": {
+   "source": "s-porridge",
+   "quote": "Microwave-drying | 40.4±0.2c | 9350.1±252.0c | 5930.1±303.5b",
+   "at": "Table 3. The last two columns are lycopene and beta-carotene",
+   "level": "composition"
+  },
+  "por-basis": {
+   "source": "s-porridge",
+   "quote": "the fresh and dried powder samples were expressed as μg/g aril (dry basis, d.b.)",
+   "at": "Section 2.4",
+   "level": "composition"
+  },
+  "mac-plain": {
+   "source": "s-macaroni",
+   "quote": "the L*, a*, b* of the control sample were 69.33, 0.56 and 6.98",
+   "at": "Table 2, note",
+   "level": "process"
+  },
+  "mac-5": {
+   "source": "s-macaroni",
+   "quote": "63.49 ±0.97 | 14.76 ±0.35 | 32.29 ±0.63 | 11.09 ±0.32 | 44.54 ±2.03",
+   "at": "Table 2, 5% aril and 1% xanthan gum: L*, a*, b*, beta-carotene, lycopene",
+   "level": "process"
+  },
+  "mac-boil": {
+   "source": "s-macaroni",
+   "quote": "and the colors of all the samples were measured after … the macaroni had been boiled for a fixed time of 5 min",
+   "at": "Results, color",
+   "level": "process"
+  },
+  "mac-puree": {
+   "source": "s-macaroni",
+   "quote": "arils were pureed, frozen at –18oC",
+   "at": "Methods, raw material",
+   "level": "process"
+  },
+  "ps-temp": {
+   "source": "s-paste",
+   "quote": "heating temperatures (70 °C to 90 °C for up to 14 h)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "ps-lyc": {
+   "source": "s-paste",
+   "quote": "values for lycopene ranged from 5.75 to 12.81 h",
+   "at": "Abstract, half-lives",
+   "level": "process"
+  },
+  "ps-bc": {
+   "source": "s-paste",
+   "quote": "while β-carotene displayed values of 9.48–20.2 h",
+   "at": "Abstract, half-lives",
+   "level": "process"
+  },
+  "dt-pale": {
+   "source": "s-dongthap",
+   "quote": "khi sử dụng 5% thịt quả, sản phẩm có … màu đỏ nhạt, không đẹp mắt, ở tỉ lệ thịt quả 10% có … điểm cảm quan cao nhất",
+   "at": "Section 3.1: at 5% gac flesh a pale red that is not attractive, at 10% the highest score",
+   "level": "sensory"
+  },
+  "dt-harsh": {
+   "source": "s-dongthap",
+   "quote": "còn tỉ lệ 15% và 20% dịch quả, sản phẩm … có mùi gắt, vị đắng",
+   "at": "Section 3.1: at 15 and 20% a harsh smell and a bitter taste",
+   "level": "sensory"
+  },
+  "dt-final": {
+   "source": "s-dongthap",
+   "quote": "The obtained products of 15% … blended passon, 10% gac, sugar 180Bx taste good with pleasant color and flavor",
+   "at": "English summary",
+   "level": "sensory"
+  },
+  "dt-t10": {
+   "source": "s-dongthap",
+   "quote": "18 | 6,27 | 3,3 | 3,4 | 3,1",
+   "at": "Table 1, 10% gac, the version chosen: sugar, pH, smell, taste, color",
+   "level": "sensory"
+  },
+  "dt-t15": {
+   "source": "s-dongthap",
+   "quote": "16 | 6,29 | 3,5 | 4,0 | 3,8",
+   "at": "Table 1, 15% gac: sugar, pH, smell, taste, color",
+   "level": "sensory"
+  },
+  "dt-ph6": {
+   "source": "s-dongthap",
+   "quote": "14 | 6,17 | 3,0 | 2,3 | 2,3",
+   "at": "Table 1, 5% gac: sugar, pH, smell, taste, color",
+   "level": "process"
+  },
+  "ct-aril": {
+   "source": "s-cantho",
+   "quote": "Màng gấc được cân định lượng 150 g",
+   "at": "Section 2.1.3: 150 g of gac aril in every mix",
+   "level": "sensory"
+  },
+  "ct-range": {
+   "source": "s-cantho",
+   "quote": "ranged from 50 to 200 g (MCS weight … of 150 g) and dilution ratio of MCSP juice with water (1:8 to 1:15)",
+   "at": "Abstract: passion fruit juice, gac, and water",
+   "level": "sensory"
+  },
+  "ct-best": {
+   "source": "s-cantho",
+   "quote": "The MCSP juice … about 150:130-150 (g/g) and the dilution ratio of water of 1:8 to create the … product with the highest sensory value and bioactive compounds",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "ct-panel": {
+   "source": "s-cantho",
+   "quote": "Số lượng cảm quan viên … là 50 người",
+   "at": "Section 2.2.2: 50 people said yes or no to the drink",
+   "level": "sensory"
+  },
+  "ct-filter": {
+   "source": "s-cantho",
+   "quote": "lọc sạch phần hỗn … hợp thu được",
+   "at": "Section 2.1.3: the blended mix was filtered",
+   "level": "process"
+  },
+  "dt-keep": {
+   "source": "s-dongthap",
+   "quote": "chọn chế độ thanh trùng ở nhiệt độ 85oC, thời … gian giữ nhiệt 6 phút có giá trị P= 9,88 cho sản … phẩm cuối có pH=3,0; mật số vi sinh vật không … tăng sau 4 tuần bảo quản",
+   "at": "Section 4: 85 °C for 6 minutes, final pH 3.0, germ counts did not rise in 4 weeks of storage",
+   "level": "process"
+  },
+  "dt-glass": {
+   "source": "s-dongthap",
+   "quote": "do sản phẩm được bảo quản trong bao bì thủy tinh … trắng",
+   "at": "Section 3.5: the product was stored in clear glass",
+   "level": "process"
+  },
+  "lm-sed": {
+   "source": "s-lime",
+   "quote": "an increase in the amount of lime juice caused … an escalation in external colour, odour and sediments",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "kf-juice": {
+   "source": "s-kefir",
+   "quote": "(Gac aril 1 kg extracted with drinking water 1 L)",
+   "at": "Methods, juice",
+   "level": "process"
+  },
+  "kf-acid": {
+   "source": "s-kefir",
+   "quote": "T2 | 26.17 | 34.11±3 | 40.81 | 6.52 | 4.52 | 3.16",
+   "at": "Table 1, fermented juice: L*, a*, b* at 48 hours, then pH at 0, 24 and 48 hours",
+   "level": "process"
+  },
+  "kf-plain": {
+   "source": "s-kefir",
+   "quote": "T1 | 44.32 | 33.08±2 | 51.83 | 6.52 | 6.44 | 6.30",
+   "at": "Table 1, plain juice: L*, a*, b* at 48 hours, then pH at 0, 24 and 48 hours",
+   "level": "process"
+  },
+  "myth-mkt": {
+   "source": "s-myth",
+   "quote": "promoted by marketing departments injecting so many wrong and unverified information",
+   "at": "Abstract",
+   "level": "market"
+  },
+  "myth-supp": {
+   "source": "s-myth",
+   "quote": "their supplementation on healthy populations brings no significant advantage",
+   "at": "Abstract, on micronutrients",
+   "level": "human"
+  },
+  "kan-frozen": {
+   "source": "s-ishs",
+   "quote": "The beta-carotene content decreased slightly after one year of storage (to 11,300 μg from 13,500 μg 100 g-1)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "kan-bag": {
+   "source": "s-ishs",
+   "quote": "packed in polyethylene bags, and stored at -15°C to be available year-round",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "gh-oil": {
+   "source": "s-mature",
+   "quote": "Oil content (g/g DW) | 0.27 ± 0.02c | 0.25 ± 0.01c",
+   "at": "Table 5, stages 4 and 5",
+   "level": "composition"
+  },
+  "sp-filter": {
+   "source": "s-spray",
+   "quote": "Gac aril and water (1:5 w/v) were centrifuged at 8,000 g at 20 °C for 15 min … The supernatant was filtered twice",
+   "at": "Methods, aril extract",
+   "level": "process"
+  },
+  "mk-15": {
+   "source": "s-milk",
+   "quote": "extracted by hot water and treated under 121°C for 15 min",
+   "at": "Text, a second description of the same step",
+   "level": "process"
+  },
+  "gm-blend": {
+   "source": "s-gummy",
+   "quote": "blends (0.5 g/100 g) of FD Gac aril and pulp at a ratio of 75:25 appeared yellow-orange and received the highest acceptance score",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "gm-above": {
+   "source": "s-gummy",
+   "quote": "The WPC-mixed gelatin gummy coloured with FD Gac powders received higher hedonic scores than the control with no colourant added",
+   "at": "Section 3.4.2",
+   "level": "sensory"
+  },
+  "gm-room": {
+   "source": "s-gummy",
+   "quote": "with a total of 0.5% colourant added to WPC-gelatin mixed gummy stored at room temperature",
+   "at": "Section 3.4.1",
+   "level": "process"
+  },
+  "gm-dull": {
+   "source": "s-gummy",
+   "quote": "Significant differences in lightness (L∗) after two weeks of storage occurred, with decreases from 85.01 ± 0.05 to 43.75 ± 0.10",
+   "at": "Section 3.4.2",
+   "level": "process"
+  },
+  "gm-mold": {
+   "source": "s-gummy",
+   "quote": "The gummy samples did not last beyond eight weeks due to the excessive amounts of yeast and mould growth",
+   "at": "Section 3.4.2",
+   "level": "process"
+  },
+  "nec-vitc": {
+   "source": "s-nectar",
+   "quote": "Ascorbic acid | Initial | 27.42b | 19.42b | 41.14a",
+   "at": "Table 2, mg per 100 g at the start, for T1, T2 and T3",
+   "level": "process"
+  },
+  "foam-range": {
+   "source": "s-foam",
+   "quote": "The β-carotene content ranged from 267.76 μg/g to 410.62 μg/g",
+   "at": "Results, drying trials",
+   "level": "composition"
+  },
+  "au-vitc": {
+   "source": "s-rirdc",
+   "quote": "Vitamin C 80-100 mg/100g",
+   "at": "Table 2, freeze-dried powder. No source or method given",
+   "level": "composition"
   }
  },
  "sources": {
@@ -3368,20 +3979,95 @@
    "read": "full text",
    "title": "A Study on the Enhancement of Storage Stability in Formulated Gac Fruit Oil and Its Encapsulated Form",
    "year": 2025
+  },
+  "s-wim": {
+   "type": "journal",
+   "ref": "10.1007/s13197-017-2719-0",
+   "read": "abstract",
+   "title": "Comparative analysis of carotenoid content in Momordica cochinchinensis (Cucurbitaceae) collected from Australia, Thailand and Vietnam",
+   "year": 2017,
+   "why": "The full text opened once and then sat behind a bot check, so only the abstract is quoted. The text gives the top beta-carotene value as 8.27 in one line and 9.60 in the next."
+  },
+  "s-upm": {
+   "type": "journal",
+   "ref": "https://pertanika.upm.edu.my/resources/files/Pertanika%20PAPERS/JTAS%20Vol.%2047%20(2)%20May.%202024/09%20JTAS-2906-2023.pdf",
+   "read": "full text",
+   "title": "Physicochemical Properties, Proximate Composition, and Carotenoid Content of Momordica cochinchinensis L. Spreng (Gac) Fruit",
+   "year": 2024
+  },
+  "s-porridge": {
+   "type": "journal",
+   "ref": "https://li01.tci-thaijo.org/index.php/fabjournal/article/download/77453/62111/185646",
+   "read": "full text",
+   "title": "Gac aril powder processing by using microwave drying and its incorporation into the rice porridge product",
+   "year": 2014
+  },
+  "s-macaroni": {
+   "type": "journal",
+   "ref": "https://www.food.actapol.net/pub/7_1_2023.pdf",
+   "read": "full text",
+   "title": "Gac aril and gum xanthan supplementation in wheat macaroni pasta production",
+   "year": 2023
+  },
+  "s-paste": {
+   "type": "journal",
+   "ref": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?format=json&resultType=core&query=EXT_ID:IND608634910",
+   "read": "abstract",
+   "title": "Lycopene and beta-carotene thermal degradation kinetics and colour-antioxidant changes in gac (Momordica cochinchinensis) fruit aril paste",
+   "year": 2024,
+   "why": "Abstract record at Europe PMC for doi 10.1111/ijfs.17005. The paper itself is behind the publisher's wall."
+  },
+  "s-dongthap": {
+   "type": "journal",
+   "ref": "https://dthujs.vn/index.php/dthujs/article/download/729/655/1376",
+   "read": "full text",
+   "title": "Nghiên cứu chế biến nước uống từ quả gấc và quả chanh dây (Making drinks from Momordica cochinchinensis and Passiflora incarnata)",
+   "year": 2017
+  },
+  "s-cantho": {
+   "type": "journal",
+   "ref": "https://ctujsvn.ctu.edu.vn/index.php/ctujsvn/article/download/2843/976/976",
+   "read": "full text",
+   "title": "Ứng dụng phương pháp phân tích thành phần chính và hồi quy logistic trong đánh giá cảm quan nước ép gấc - chanh dây (Statistics applied to the taste of gac and passion fruit juice)",
+   "year": 2018
+  },
+  "s-lime": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.26656/fr.2017.8(5).195",
+   "read": "abstract",
+   "title": "Product development of gac fruit juice incorporated with lime juice",
+   "year": 2024,
+   "why": "Abstract record at Crossref. The journal's PDF address returned an error."
+  },
+  "s-kefir": {
+   "type": "journal",
+   "ref": "https://www.asianjab.com/media/2026/01/AJAB-2025-153.pdf",
+   "read": "full text",
+   "title": "Enhancing carotenoid contents, antioxidant properties and cytotoxicity against human colon adenocarcinoma (HT-29) of gac aril juice (Momordica cochinchinensis Spreng) through kefir grain fermentation and hydrolytic enzyme treatment",
+   "year": 2026
+  },
+  "s-myth": {
+   "type": "review",
+   "ref": "31284852",
+   "read": "abstract",
+   "title": "Behind the Myth of the Fruit of Heaven, a Critical Review on Gac (Momordica cochinchinensis Spreng.) Contribution to Nutrition",
+   "year": 2019
   }
  },
  "searches": [
-  "PubMed: gac, gac fruit, gac aril, xoi gac or Momordica cochinchinensis. 147 records, titles read.",
-  "PubMed: the gac names AND clinical trial publication types. 4 records: the children's trial, a skin cream trial and two poultry vaccine trials. The cream's final formula left gac out, and it was not a food, so it is not listed.",
+  "PubMed: (\"gac fruit\" OR \"gac aril\" OR \"xoi gac\" OR \"Momordica cochinchinensis\") (153 records, all titles read)",
+  "PubMed: (\"gac fruit\" OR \"gac aril\" OR \"xoi gac\" OR \"Momordica cochinchinensis\") AND (clinical trial[pt] OR randomized controlled trial[pt]) (4 records: the children's trial, a skin cream trial and two poultry vaccine trials. The cream's final formula left gac out)",
   "ClinicalTrials.gov: gac fruit. 1 record, NCT07623070, one group, no results.",
-  "PubMed: the gac names AND (allergy OR anaphylaxis OR poisoning OR toxicity). Disconfirming, for safety. 10 records, none on allergy in people.",
-  "PubMed: the gac names AND (high pressure OR extrusion OR cracker OR snack). Disconfirming, for the smoothie and snack. 0 records.",
-  "Europe PMC: gac AND (extruded OR cracker), and gac AND (high pressure OR pasteurized). No test of either process on gac.",
-  "PubMed: the gac names AND (emulsion OR beverage OR drink OR juice OR smoothie). 4 records, none carbonated.",
+  "PubMed, disconfirming, safety: (\"gac fruit\" OR \"gac aril\" OR \"xoi gac\" OR \"Momordica cochinchinensis\") AND (allergy OR anaphylaxis OR poisoning OR toxicity) (19 records, none on allergy in people)",
+  "Europe PMC, disconfirming, safety: (\"gac fruit\" OR \"gac aril\" OR \"Momordica cochinchinensis\") AND (\"acute toxicity\" OR \"subchronic\" OR \"subacute toxicity\" OR \"LD50\" OR mutagenic* OR genotoxic*) AND aril (9 records, no feeding study of the aril)",
+  "PubMed, disconfirming, heat and pressure: (\"gac fruit\" OR \"gac aril\" OR \"xoi gac\" OR \"Momordica cochinchinensis\") AND (\"high pressure\" OR extrusion OR cracker OR snack) (14 records, none tests either process on gac)",
+  "Europe PMC, disconfirming, heat: (\"gac fruit\" OR \"gac aril\" OR \"Momordica cochinchinensis\") AND (extruded OR cracker) (10 records, none on gac)",
+  "Europe PMC, disconfirming, heat and pressure: (\"gac fruit\" OR \"gac aril\" OR \"Momordica cochinchinensis\") AND (\"high pressure\" OR pasteurized) (47 records, no high-pressure test of gac)",
+  "PubMed: (\"gac fruit\" OR \"gac aril\" OR \"xoi gac\" OR \"Momordica cochinchinensis\") AND (emulsion OR beverage OR drink OR juice OR smoothie) (7 records, none carbonated)",
   "OpenAlex: gac nectar, juice and drink storage. Disconfirming, for color stability. Found the nectar study: about 90% of the pigment lost in 3 months at 34 °C.",
   "OpenAlex and PubMed: gac aril carotenoids by HPLC. Disconfirming, for pigment content. Found a report of 0.009 mg of beta-carotene per gram.",
-  "OpenAlex and Europe PMC: gac aril vitamin C and minerals. One vitamin C value found, no mineral values.",
-  "Europe PMC: gac AND zeaxanthin. The high reports could not be opened or quoted.",
+  "OpenAlex titles: Gac fruit (122 works), Gac aril (68) and Momordica cochinchinensis (368), titles read. Found the macaroni, porridge, lime juice, kefir and Vietnamese drink papers.",
+  "Europe PMC: (\"gac fruit\" OR \"gac aril\" OR \"Momordica cochinchinensis\") AND zeaxanthin (52 records)",
   "FDA GRAS notice inventory: gac. One notice, GRN 346. The archived letter and notice were tried many times and never opened.",
   "US federal rules (eCFR search): Momordica, gac fruit, cochinchinensis, Chinese cucumber. Only pesticide, plant import, seed and weed rules came up. Nothing in FDA title 21 names gac.",
   "EU Novel Food status Catalogue, full list of 1,005 entries: Momordica, gac, cochinchinensis. No entry for gac.",
