@@ -13,10 +13,10 @@
   ]
  },
  "summary": {
-  "text": "A sour red fruit sold mostly as juice, frozen pulp and dried powder. Pulps in this record held 873 to 3,636 mg of vitamin C per 100 g, so about 10 g brings a Daily Value. Heat breaks down its red faster than its vitamin C. It is already on US labels, so it serves here as a benchmark.",
+  "text": "A sour red fruit sold mostly as juice, frozen pulp and dried powder. Pulps in this record held 538 to 3,636 mg of vitamin C per 100 g, so a Daily Value takes about 2.5 to 17 g. Heat breaks down its red faster than its vitamin C. It is already on US labels, so it serves here as a benchmark.",
   "claims": [
    "br-red",
-   "pulp-low",
+   "retail-low",
    "pulp-high",
    "dv-c",
    "red-rate",
@@ -231,12 +231,12 @@
    ]
   },
   {
-   "name": "Furfural",
-   "job": "One of four main aroma compounds in a steam-distilled sample of the fruit.",
+   "name": "3-Methyl-3-butenol",
+   "job": "An alcohol that, with its esters, is thought to give the fruit its own flavor.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
-    "aroma-4"
+    "fruity-ester"
    ]
   }
  ],
@@ -245,18 +245,22 @@
    "id": "vitc-juice",
    "what": "Vitamin C",
    "nutrient": "vitaminC",
-   "form": "pulp and juice, lowest to highest of five sources",
+   "form": "pulp and juice, lowest to highest of eight sources",
    "subject": "whole food",
-   "min": 873,
+   "min": 538.37,
    "max": 3636.43,
-   "typical": 1600,
+   "typical": null,
    "unit": "mg/100 g",
    "basis": "as sold",
-   "n": "5 sources",
+   "n": "8 sources",
    "method": "Varies by source",
    "year": 2025,
-   "converted": "USDA prints the typical value as 1.60E+3 mg.",
+   "converted": "The low value is printed as 538,37. It is the weakest of three artisan pulps sold in Macapá, Brazil.",
    "claims": [
+    "retail-low",
+    "retail-n",
+    "retail-start",
+    "tocan-mean",
     "pulp-low",
     "bottle-start",
     "usda-c",
@@ -289,7 +293,7 @@
    "id": "vitc-powder",
    "what": "Vitamin C",
    "nutrient": "vitaminC",
-   "form": "dried powders, weakest to strongest of five sources",
+   "form": "dried juice powders, weakest to strongest of five sources",
    "subject": "whole food",
    "min": 1593.2,
    "max": 25860,
@@ -612,9 +616,45 @@
    ]
   },
   {
+   "id": "clear-loss",
+   "what": "Vitamin C lost in 90 days at 25 °C",
+   "form": "still, clear acerola and cashew apple drink, glass (low) or PET (high)",
+   "subject": "finished serving",
+   "min": 4,
+   "max": 6.6,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "AOAC ascorbic acid method, modified",
+   "year": 2004,
+   "claims": [
+    "sport-loss",
+    "sport-days",
+    "sport-made"
+   ]
+  },
+  {
+   "id": "frozen-loss",
+   "what": "Vitamin C lost in 90 days at −18 °C",
+   "form": "two commercial frozen pulps, pasteurized (low) or not (high)",
+   "subject": "whole food",
+   "min": 58.77,
+   "max": 79.33,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "n": "2 brands",
+   "method": "Brazil's health ministry method, not named",
+   "year": 2009,
+   "claims": [
+    "retail-90",
+    "retail-cold"
+   ]
+  },
+  {
    "id": "pw-keep",
    "what": "Vitamin C kept after 30 days",
-   "form": "foam-dried powder, at 40 °C (low) or 4 to 6 °C (high)",
+   "form": "foam-dried powder in sealed foil, 40 °C (low) or 4 to 6 °C (high)",
    "subject": "whole food",
    "min": 60.47,
    "max": 71.32,
@@ -624,13 +664,32 @@
    "method": "Iodine titration",
    "year": 2025,
    "claims": [
-    "pw-store"
+    "pw-store",
+    "pw-foil"
+   ]
+  },
+  {
+   "id": "freeze-dried-keep",
+   "what": "Vitamin C kept after 120 days",
+   "form": "freeze-dried pulp in amber glass, 25 °C (low) or 4 °C with gum (high)",
+   "subject": "whole food",
+   "min": 65.2,
+   "max": 88.9,
+   "typical": null,
+   "unit": "%",
+   "basis": "dry",
+   "method": "Titration with a dye",
+   "year": 2017,
+   "claims": [
+    "fd-low",
+    "fd-gum",
+    "fd-pack"
    ]
   },
   {
    "id": "hygro",
    "what": "Water taken up from damp air",
-   "form": "spray-dried powder on maltodextrin",
+   "form": "spray-dried powder on maltodextrin, 7 days at 25 °C, 75% humidity",
    "subject": "whole food",
    "min": null,
    "max": null,
@@ -640,7 +699,8 @@
    "method": "Weight gain",
    "year": 2026,
    "claims": [
-    "pw-hygro"
+    "pw-hygro",
+    "hygro-how"
    ]
   }
  ],
@@ -667,11 +727,12 @@
     ]
    },
    {
-    "text": "A pasteurized soda with 12% acerola did not change color in 30 days. It also held two dyes, so this does not show that the juice's own red lasts.",
+    "text": "The red rides on the pulp. In soda preserved with benzoate the pulp sank, and the liquid above it turned pale yellow. Pasteurized soda kept its color for 30 days, but it held two dyes, so that does not show the juice's own red lasts.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
-     "soda-12",
+     "soda-red-pulp",
+     "soda-pale",
      "soda-kept-color",
      "soda-dye",
      "soda-stop"
@@ -687,21 +748,42 @@
     ]
    },
    {
-    "text": "Cold does not stop the change. In juice from 40 varieties held at 9 °C, the biggest color shift came in the first 15 days.",
+    "text": "Cold does not stop the change. Juice from 40 varieties shifted color and turned yellower over 60 days at 9 °C.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "geno-color",
+     "geno-turn",
+     "geno-yellow",
      "geno-cold"
     ]
    },
    {
-    "text": "In sour cherry juice kept for 12 months, acerola protected the red better than ascorbic acid did.",
+    "text": "In sour cherry juice kept 12 months at 20 °C, acerola held the red pigment best. It lost 21.1%, against 58% with ascorbic acid and 81.7% with neither. Yet the juice's overall color shifted most with acerola.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "cherry-red",
+     "cherry-loss",
+     "cherry-shift",
      "apple-store"
+    ]
+   },
+   {
+    "text": "Vitamin C can fade red pigments. In one lab test, adding it to a solution of açaí pigment raised the rate of breakdown 110-fold.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "fade-110"
+    ]
+   },
+   {
+    "text": "In bread, the dose decides. At 0.1% in wheat bread, acerola powder made no clear change in color. Sweet bread made with the pulp came out yellower, then turned orange and darker over five days.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "bread-dose",
+     "bread-color",
+     "sweet-how",
+     "sweet-look"
     ]
    }
   ],
@@ -717,12 +799,15 @@
     ]
    },
    {
-    "text": "Soda with 12% acerola juice scored between 6 and 7 of 9. It also had added acerola flavor and two dyes, so the score is not for the juice alone.",
+    "text": "Two small panels gave pasteurized soda with 12% acerola juice 5.4 to 6.4 of 9. One of them also tried it with benzoate and gave that 6.6 to 6.9, not a significant gap. Both held added acerola flavor, so this is not the juice alone.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
      "soda-12",
-     "soda-like",
+     "soda-score-p",
+     "soda-both",
+     "soda-scale",
+     "soda-ns",
      "soda-dye"
     ]
    },
@@ -744,6 +829,18 @@
      "press-how",
      "press-heat"
     ]
+   },
+   {
+    "text": "In plain cow's milk yogurt, acerola powder cut the taste score from 4.70 to 3.50 of 5 with 50 judges. The same vitamin C as ascorbic acid scored 3.70. Acerola also turned the yogurt light pink.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "yog-taste",
+     "yog-scale",
+     "yog-n",
+     "yog-equal",
+     "yog-pink"
+    ]
    }
   ],
   "solubility": [
@@ -754,6 +851,16 @@
     "claims": [
      "soda-sink",
      "soda-stop"
+    ]
+   },
+   {
+    "text": "Fine filtering helps. A filtered acerola and cashew apple drink grew hazier over 90 days at 25 °C, but the eye could not see it.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "sport-made",
+     "sport-haze",
+     "sport-days"
     ]
    },
    {
@@ -778,7 +885,7 @@
     ]
    },
    {
-    "text": "Air seems to matter more than heat. A mango and acerola drink lost 15% of its vitamin C at 70 °C for 25 minutes, and 41.6% under ultrasound. Sterilized at 121 °C in sealed pouches, it showed no clear loss.",
+    "text": "How it is heated matters. A mango and acerola drink lost 15% of its vitamin C in 25 minutes at 70 °C, and 41.6% under ultrasound. After 5.7 minutes at 121 °C in sealed pouches it showed no clear loss.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -814,7 +921,19 @@
     ]
    },
    {
-    "text": "Acerola's vitamin C did not outlast plain ascorbic acid. In apple juice kept 12 months at 20 °C, 15.2% was lost with acerola and 7.98% with ascorbic acid. In sour cherry juice it was 45.47% and 16.4%.",
+    "text": "A clear drink can hold its vitamin C. A still acerola and cashew apple drink at pH 3.77 lost 4% in glass and 6.6% in PET over 90 days at 25 °C. It held a preservative and had been heated to 120 °C for 5 seconds. The paper does not mention light.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "sport-made",
+     "sport-mix",
+     "sport-how",
+     "sport-loss",
+     "sport-days"
+    ]
+   },
+   {
+    "text": "Acerola's vitamin C did not outlast plain ascorbic acid. In apple juice kept 12 months at 20 °C, 15.2% was lost with acerola and 7.98% with ascorbic acid. In sour cherry juice it was 45.47% and 16.4%. In fermented milk at 5 °C they were about even.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -822,7 +941,10 @@
      "apple-aa",
      "cherry-acerola",
      "cherry-aa",
-     "apple-store"
+     "apple-store",
+     "milk-0",
+     "milk-21",
+     "milk-cold"
     ]
    },
    {
@@ -838,7 +960,7 @@
     ]
    },
    {
-    "text": "Cold results vary. A 1987 handbook says juice in a home fridge loses 20% in 18 days. Fermented milk with acerola kept about 94% for 21 days at 5 °C. Fresh juice at 9 °C fell until day 45, then read higher at day 60, so that test was noisy.",
+    "text": "Cold results vary. A 1987 handbook says juice in a home fridge loses 20% in 18 days. Fermented milk with acerola kept about 94% for 21 days at 5 °C. A pasteurized six-fruit juice lost some in 180 days at 5 °C but was still well liked.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -846,12 +968,13 @@
      "milk-0",
      "milk-21",
      "milk-cold",
-     "geno-cold",
-     "geno-fall"
+     "six-mix",
+     "six-how",
+     "six-store"
     ]
    },
    {
-    "text": "Freezing worked best after a heat step. Pasteurized pulp lost about 3% in four months. Whole raw fruit lost 19% at −18 °C and 43% at −12 °C. The worst of six frozen purées lost 39% in ten months.",
+    "text": "Frozen results vary. Pasteurized pulp lost about 3% of its vitamin C in four months in one test. Whole raw fruit lost 19% at −18 °C and 43% at −12 °C. The worst of six frozen purées lost 39% in ten months.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -862,11 +985,39 @@
     ]
    },
    {
-    "text": "Powder fades in warm, damp air. One foam-dried powder kept 63% of its vitamin C after 30 days at room temperature. A spray-dried one, stored at 75% humidity, lost 78 to 91% in 30 days, a later paper reports.",
+    "text": "Commercial packs did worse. Two Brazilian brands in plastic bags lost 59% (pasteurized) and 79% (not) of their vitamin C in 90 days at −18 °C. The authors suspect the clear bags, which let in light and air, and poor transport.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "retail-90",
+     "retail-cold",
+     "retail-why",
+     "retail-ship"
+    ]
+   },
+   {
+    "text": "Powder fades even when sealed. Foam-dried powder in sealed foil kept 63% of its vitamin C after 30 days at about 30 °C. Freeze-dried pulp in amber glass kept 65 to 72% after 120 days at 25 °C. Flour from dried fruit, in plastic, lost 24 to 80% in 75 days.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "pw-store",
+     "pw-foil",
+     "pw-room",
+     "fd-low",
+     "fd-gum",
+     "fd-pack",
+     "flour-loss",
+     "flour-how"
+    ]
+   },
+   {
+    "text": "Damp air is worse. After 14 days at about 30 °C, foam-dried powder held 2,523 mg of vitamin C per 100 g at 10% humidity and 1,115 mg at 84%. A later paper says a spray-dried one at 75% humidity lost 78% in 30 days at 30 °C.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pw-damp",
+     "pw-damp-how",
+     "pw-damp-room",
      "spray-loss",
      "spray-damp"
     ]
@@ -890,6 +1041,35 @@
     "claims": [
      "two-reads",
      "two-tests"
+    ]
+   },
+   {
+    "text": "Do not plan on USDA's 1,600 mg per 100 g. Four brands of frozen pulp, sampled monthly in Brazil in 2024, averaged 788 to 807 mg. The legal minimum there is 800.",
+    "subject": "whole food",
+    "level": "composition",
+    "claims": [
+     "usda-c",
+     "tocan-mean",
+     "tocan-how",
+     "br-min"
+    ]
+   },
+   {
+    "text": "Ask how much of a powder is fruit. One encapsulated powder was 6.4% acerola concentrate and held 124 mg of vitamin C per 100 g. A commercial powder used in bread held 15.62 g.",
+    "subject": "whole food",
+    "level": "composition",
+    "claims": [
+     "enc-share",
+     "enc-low",
+     "pw-es"
+    ]
+   },
+   {
+    "text": "Origin matters too. In the 1950s, fruit in Guatemala averaged 17 mg of vitamin C per 100 g, against 1,420 mg in fruit flown in from Florida, a 1987 handbook says.",
+    "subject": "whole food",
+    "level": "composition",
+    "claims": [
+     "m-guat"
     ]
    },
    {
@@ -917,6 +1097,16 @@
     "claims": [
      "bars-like"
     ]
+   },
+   {
+    "text": "US label rules give fruit some room. Vitamin C that comes in with a fruit ingredient must hold at least 80% of the amount on the label. If ascorbic acid is added too, the total must hold 100%.",
+    "subject": "finished serving",
+    "level": "regulatory",
+    "claims": [
+     "label-class",
+     "label-80",
+     "label-100"
+    ]
    }
   ]
  },
@@ -924,17 +1114,19 @@
   {
    "subject": "whole food",
    "controlled": true,
-   "design": "Crossover, single doses at least 14 days apart",
+   "design": "Single doses, 14 or more days apart, juice in its own round, no randomizing reported",
    "n": 6,
    "population": "Healthy men in Japan, aged 22 to 26",
    "dose": "Diluted juice with 50 mg vitamin C, against 50 mg ascorbic acid in water",
    "duration": "Single doses, followed for 6 hours",
    "outcome": "Vitamin C in blood and urine",
    "result": "mixed",
-   "text": "Blood vitamin C tended to rise more after the juice, and less left in the urine at 1, 2 and 5 hours. Only six men took part. The first author worked for Nichirei, which supplied the fruit. A 2013 review found no difference between food and synthetic vitamin C in longer studies.",
+   "text": "Blood vitamin C rose \"a little\" more after the juice, a trend in six men. Less left in the urine at 1, 2 and 5 hours. The first author worked for Nichirei, which supplied the fruit. A 2013 review found no difference between food and synthetic vitamin C in longer studies.",
    "claims": [
     "uch-main",
+    "uch-little",
     "uch-urine",
+    "uch-round",
     "uch-dose",
     "uch-who",
     "uch-gap",
@@ -1035,12 +1227,16 @@
    ]
   },
   {
-   "topic": "Swapped or weak fruit",
-   "text": "A 2025 DNA study cites evidence that other fruit, such as cherries, is passed off as acerola. Strength varies too. In the 1950s, fruit in Guatemala averaged 17 mg of vitamin C per 100 g, against 1,420 mg in fruit flown in from Florida.",
-   "severity": "note",
+   "topic": "Products with little or no acerola",
+   "text": "A 2022 study tested ten supplements bought online. Only three showed signs of acerola powder, and the rest seemed to hold little or none. A firm that makes the powder took part. A 2025 DNA study cites evidence that other fruit, such as cherries, is passed off as acerola.",
+   "severity": "watch",
    "claims": [
-    "dna-swap",
-    "m-guat"
+    "nmr-ten",
+    "nmr-buy",
+    "nmr-three",
+    "nmr-absent",
+    "nmr-firm",
+    "dna-swap"
    ]
   },
   {
@@ -1135,9 +1331,10 @@
    ]
   },
   {
-   "text": "Part of the crop never becomes juice. Fruit is commonly sold green, to drug makers who extract the vitamin C.",
+   "text": "Part of the crop never becomes juice. Fruit is commonly sold green, to drug makers who extract the vitamin C. In the São Francisco valley 30% is sold green and 70% ripe, a 2023 thesis says.",
    "claims": [
-    "br-green"
+    "br-green",
+    "br-split"
    ]
   },
   {
@@ -1187,20 +1384,22 @@
     ]
    },
    "function": {
-    "text": "A fresh 360 mL serving held roughly 9 to 12 Daily Values of vitamin C. Its acid, 0.12%, is what the juice would bring, at pH 3.23 to 3.40. Tasters gave it between 6 and 7 of 9. The recipe also had two dyes and added acerola flavor, so color and taste were not shown for the juice alone.",
+    "text": "A fresh 360 mL serving held roughly 9 to 12 Daily Values of vitamin C. Its acid, 0.12%, is what the juice would bring, at pH 3.23 to 3.40. Two small panels gave the pasteurized soda 5.4 to 6.4 of 9. It also had two dyes and added acerola flavor, so color and taste were not shown for the juice alone.",
     "grade": "A",
     "claims": [
      "soda-hi",
      "soda-lo",
      "soda-qb0",
      "soda-juice",
-     "soda-like",
+     "soda-score-p",
+     "soda-both",
+     "soda-scale",
      "soda-dye",
      "dv-c"
     ]
    },
    "stability": {
-    "text": "Pasteurized soda kept 76 to 90% of its vitamin C for 30 days, then the test ended. Bottles were amber glass, and the temperature was not given. Light matters: pulp in bare glass lost 22.08% in 40 days at room temperature, against 10.40% in foil.",
+    "text": "Pasteurized soda in amber glass kept 76 to 90% of its vitamin C for 30 days, then the test ended. A still, clear acerola and cashew apple drink with preservative, at pH 3.77, lost 4% in glass and 6.6% in PET over 90 days at 25 °C. Neither paper covers store light, which doubled the loss in pulp.",
     "grade": "B",
     "claims": [
      "soda-hi",
@@ -1209,19 +1408,26 @@
      "soda-30",
      "soda-amber",
      "soda-stop",
+     "sport-made",
+     "sport-how",
+     "sport-mix",
+     "sport-loss",
+     "sport-days",
      "light-clear",
-     "light-foil",
-     "jar-40"
+     "light-foil"
     ]
    },
    "handling": {
-    "text": "Pasteurized soda kept its color but tasted cooked. Soda with benzoate had no odd taste, but pulp and dye sank within 30 days. Filter the juice and keep the heat step short. Skip benzoate, which can form benzene with vitamin C.",
+    "text": "Filled soda bottles began to burst at 79 °C, so pasteurizing took 36 minutes at up to 76.3 °C and left a cooked taste. A still drink of filtered juice took 120 °C for 5 seconds. Filtering removes the pulp that sinks, but the red sits on it. Skip benzoate, which can form benzene with vitamin C.",
     "grade": "B",
     "claims": [
+     "soda-burst",
+     "soda-heat",
      "soda-cooked",
-     "soda-kept-color",
+     "sport-made",
+     "sport-how",
      "soda-sink",
-     "soda-stop",
+     "soda-red-pulp",
      "benz-how"
     ]
    },
@@ -1237,20 +1443,22 @@
     ]
    },
    "alternative": "Plain ascorbic acid with lemon juice.",
-   "pilot": "In a clear bottle with 1 to 2% filtered acerola juice, how much vitamin C and color are left after 12 weeks on a lit shelf at 25 °C?"
+   "pilot": "On a lit shelf at 25 °C, does a clear bottle with 1 to 2% filtered acerola juice hold 80% of its vitamin C for 12 weeks without browning, next to the same dose of ascorbic acid?"
   },
   "smoothie": {
    "form": "juice",
-   "job": "Vitamin C and sour fruit taste",
+   "job": "Vitamin C in a fruit blend",
    "use": {
     "amount": 48,
     "basis": "published formulation",
-    "text": "19.9% of a mango and pineapple drink tested in 2026, scaled to 240 mL. A papaya nectar with 5% also passed its taste test. That is 12 g, which still covers a Daily Value.",
+    "text": "19.9% of a mango and pineapple drink tested in 2026, scaled to 240 mL. A papaya nectar with 5% also passed its taste test. That is 12 g, or about 65 to 440 mg of vitamin C, depending on the pulp.",
     "claims": [
      "drink-mix",
      "nectar-5",
-     "pulp-low",
-     "dv-c"
+     "nectar-score",
+     "nectar-panel",
+     "retail-low",
+     "pulp-high"
     ]
    },
    "function": {
@@ -1265,7 +1473,7 @@
     ]
    },
    "stability": {
-    "text": "Held at 70 °C for 25 minutes, this drink lost 15% of its vitamin C. Cold storage is less sure. Fermented milk with acerola kept about 94% for 21 days at 5 °C, but a 1987 handbook says juice in a home fridge loses 20% in 18 days. We found no open test of vitamin C after high pressure.",
+    "text": "Held at 70 °C for 25 minutes, this drink lost 15% of its vitamin C. The paper has no fridge test. Fermented milk with acerola kept about 94% for 21 days at 5 °C, but a 1987 handbook says juice in a home fridge loses 20% in 18 days. We found no open test of vitamin C after high pressure.",
     "grade": "B",
     "claims": [
      "drink-heat",
@@ -1277,27 +1485,33 @@
     ]
    },
    "handling": {
-    "text": "Pulp comes frozen, so it needs a freezer and a thaw step. Heat shows: a cashew apple, acerola and melon juice held at 90 °C for one minute turned yellow and tasted cooked and stale. Pressure-treated samples stayed orange and tasted fresh.",
+    "text": "Pulp comes frozen, and freezer results clash. Pasteurized pulp lost 3% of its vitamin C in four months in one test, and 59% in 90 days in another. Heat shows: a mixed juice held at 90 °C for one minute turned yellow and tasted cooked. Pressure-treated samples stayed orange and tasted fresh.",
     "grade": "C",
     "claims": [
      "br-red",
+     "bottle-end",
+     "four-months",
+     "retail-90",
+     "retail-cold",
      "press-how",
      "press-heat",
      "press-fresh"
     ]
    },
    "objection": {
-    "text": "At this level a serving brings about 420 mg of vitamin C. That is above the 400 mg daily limit for the youngest children, and far past what an adult needs. Heat also dulls the red, so the pulp may add little color.",
+    "text": "Plain ascorbic acid gives a known dose. Pulps sold in two Brazilian cities held 538 to 1,853 mg of vitamin C per 100 g, and one brand lost 79% of it in 90 days in the freezer. At 48 g a serving can also pass the 400 mg daily limit for the youngest children.",
     "claims": [
+     "retail-low",
+     "retail-start",
+     "retail-90",
+     "retail-cold",
+     "drink-mix",
      "drink-loss",
-     "limit-c",
-     "dv-c",
-     "press-heat",
-     "m-heat"
+     "limit-c"
     ]
    },
    "alternative": "Orange juice, or plain ascorbic acid in any fruit base.",
-   "pilot": "With 5% acerola pulp and high-pressure treatment, how much vitamin C and red color does a berry smoothie keep through 45 days at 4 °C?"
+   "pilot": "With 5% acerola pulp and high-pressure treatment, does a berry smoothie hold 80% of its vitamin C and keep its red for 45 days at 4 °C, next to the same dose of ascorbic acid?"
   },
   "snack": {
    "form": "powder",
@@ -1305,7 +1519,7 @@
    "use": {
     "amount": 0.9,
     "basis": "published formulation",
-    "text": "3% by weight, the level that worked best in a gluten-free bread. Depending on the powder, 0.9 g holds 14 to 233 mg of vitamin C before baking.",
+    "text": "3% in place of rice flour, the level that worked best in a gluten-free bread, read here as 3% of a 30 g snack. Depending on the powder, 0.9 g holds 14 to 233 mg of vitamin C before baking.",
     "claims": [
      "gf-3",
      "gf-taste",
@@ -1314,7 +1528,7 @@
     ]
    },
    "function": {
-    "text": "Shown in bread, not in a dry snack. In wheat bread, 0.05 or 0.1% powder cut hardness by nearly half, as well as ascorbic acid did. As a vitamin source, 0.9 g of the weakest powder brings 16% of a Daily Value going in, before any loss in the oven.",
+    "text": "Shown in bread, not in a dry snack. In wheat bread, 0.05 or 0.1% powder cut hardness by nearly half, as well as ascorbic acid did. As a vitamin source, 0.9 g of the weakest juice powder brings 16% of a Daily Value going in, before any loss in the oven.",
     "grade": "C",
     "claims": [
      "bread-soft",
@@ -1325,7 +1539,7 @@
     ]
    },
    "stability": {
-    "text": "Not measured for acerola in a dry snack. Bread with plain ascorbic acid kept half after baking. Extruded berry snacks kept an estimated 37 to 68%. Sweet bread made with acerola pulp in place of water held 33.67 mg per 100 g, and that fell over five days.",
+    "text": "Not measured for acerola in a dry snack. Bread with plain ascorbic acid kept half after baking. Extruded berry snacks kept an estimated 37 to 68%. Sweet bread made with acerola pulp in place of water held 33.67 mg per 100 g. That fell over five days, and the bread darkened.",
     "grade": "C",
     "claims": [
      "bake-half",
@@ -1333,32 +1547,37 @@
      "extrude-est",
      "sweet-c",
      "sweet-how",
-     "sweet-fade"
+     "sweet-fade",
+     "sweet-look"
     ]
    },
    "handling": {
-    "text": "A dry powder that goes into the flour. It takes up water from damp air. Its strength varied 16-fold between sources, so buy by vitamin C content. One powder kept 63% of its vitamin C for 30 days at room temperature. Another reportedly lost 78% in warm, damp air.",
+    "text": "A dry powder that goes into the flour. Strength varied 16-fold between sources, so buy by vitamin C content. Sealed in foil, one powder kept 63% of its vitamin C for 30 days at about 30 °C. After 14 days at 84% humidity, it held less than half of what it held at 10%.",
     "grade": "B",
     "claims": [
-     "pw-hygro",
      "pw-low",
      "pw-top",
      "pw-store",
-     "spray-loss",
-     "spray-damp"
+     "pw-foil",
+     "pw-room",
+     "pw-damp",
+     "pw-damp-how",
+     "pw-damp-room"
     ]
    },
    "objection": {
-    "text": "No US rule we found covers the powder in a snack, and baking could destroy half its vitamin C. In the same bread test, 0.01% ascorbic acid softened the bread as well, at a known strength.",
+    "text": "No US rule we found covers the powder in a snack, and baking could destroy half its vitamin C. In wheat bread, 0.01% ascorbic acid softened the crumb as well. Of ten acerola supplements tested in 2022, only three showed signs of the fruit.",
     "claims": [
      "fda-juice",
      "bake-half",
      "bread-dose",
-     "bread-soft"
+     "bread-soft",
+     "nmr-ten",
+     "nmr-three"
     ]
    },
    "alternative": "Plain ascorbic acid, added to the dough or dusted on after baking.",
-   "pilot": "If acerola powder is dusted on after baking, how much vitamin C is left after 12 weeks in a sealed pouch at 25 °C?"
+   "pilot": "If acerola powder is dusted on after baking, is 80% of its vitamin C left after 12 weeks in a sealed pouch at 25 °C?"
   },
   "notes": {}
  },
@@ -1368,8 +1587,12 @@
    "settle": "Vitamin C by HPLC at days 0, 14, 28 and 45 in one pressure-treated batch."
   },
   {
-   "text": "How a clear bottle holds up under store light. The only soda test used amber glass and ended at 30 days.",
+   "text": "How a clear bottle holds up under store light. The soda test used amber glass for 30 days. A still drink held for 90 days in glass and PET, but the paper does not mention light.",
    "settle": "A 12-week shelf test of clear and amber bottles under store light at 25 °C."
+  },
+  {
+   "text": "How much vitamin C frozen pulp loses before it reaches you. Two tests disagree widely, and the worse one suspects the clear bags and transport.",
+   "settle": "Vitamin C by HPLC on arrival and after 90 days at −18 °C, in lots from two suppliers."
   },
   {
    "text": "How much vitamin C survives in a cracker, puff or bar. We found no before-and-after test with acerola.",
@@ -1384,8 +1607,8 @@
    "settle": "Read the 2002 report in full and ask an allergist about later cases."
   },
   {
-   "text": "How much acerola is grown outside Brazil today, and what share is picked green.",
-   "settle": "Crop figures from Vietnam and Japan, and a processor's intake by ripeness."
+   "text": "How much acerola is grown outside Brazil today. We found the planted area of one Vietnamese district and no crop weights.",
+   "settle": "Crop figures from Vietnam and Japan, or intake records from a processor there."
   },
   {
    "text": "How much lead, cadmium and pesticide residue is in powder sold in the US. We found no survey.",
@@ -1655,12 +1878,6 @@
    "source": "athletes",
    "quote": "quercitrin and aceronidin were the most abundant polyphenolic compounds",
    "at": "Results, analysis of the pulp",
-   "level": "composition"
-  },
-  "aroma-4": {
-   "source": "aroma",
-   "quote": "isolated from acerola fruit by simultaneous steam distillation-solvent extraction … furfural, hexadecanoic acid, 3-methyl-3-butenol, and limonene were found to be the major constituents",
-   "at": "Abstract",
    "level": "composition"
   },
   "bottle-start": {
@@ -1939,22 +2156,10 @@
    "at": "Abstract",
    "level": "process"
   },
-  "geno-color": {
-   "source": "diss",
-   "quote": "a maior mudança de cor aconteceu entre os primeiros 15 dias de armazenamento",
-   "at": "Results, color",
-   "level": "process"
-  },
   "geno-cold": {
    "source": "diss",
-   "quote": "foram então armazenados a 9ºC, sendo avaliados aos 0, 15, 30, 45, 60 dias após",
-   "at": "Chapter 1, methods",
-   "level": "process"
-  },
-  "cherry-red": {
-   "source": "hung",
-   "quote": "For cherry juice samples, treatment with acerola was found to be more stable in terms of … anthocyanin content compared to ascorbic acid-treated samples as well as control samples.",
-   "at": "Summary",
+   "quote": "realizado com 40 genótipos de acerola … foram armazenados a 9ºC em câmara fria, e foram avaliados aos 0, 15, 30, 45 e 60 dias",
+   "at": "Abstract",
    "level": "process"
   },
   "apple-store": {
@@ -1965,7 +2170,7 @@
   },
   "drink-who": {
    "source": "drink",
-   "quote": "The sensory acceptance test, conducted with 73 elderly participants aged 60 to 89 years",
+   "quote": "The sensory acceptance test, conducted with 73 elderly participants aged 60 to 89 years, demonstrated high acceptance of the product using a nine-point hedonic scale",
    "at": "Section 3.1",
    "level": "sensory"
   },
@@ -1973,12 +2178,6 @@
    "source": "drink",
    "quote": "The average hedonic score was 8.11",
    "at": "Section 3.1",
-   "level": "sensory"
-  },
-  "soda-like": {
-   "source": "soda",
-   "quote": "between 6 (I liked lightly) and 7 (I liked regularly)",
-   "at": "Summary",
    "level": "sensory"
   },
   "smooth-27": {
@@ -2125,12 +2324,6 @@
    "at": "Section 3.2",
    "level": "process"
   },
-  "geno-fall": {
-   "source": "diss",
-   "quote": "teor de ácido ascórbico apresentou uma diminuição até 45 dias, seguindo de … aumento até 60 dias de armazenamento refrigerado dos sucos",
-   "at": "Chapter 1, results",
-   "level": "process"
-  },
   "fruit-frozen": {
    "source": "yam",
    "quote": "fruits stored at -12oC and -18oC showed 869±12 and 1.223±148 mg vit.C/100g, representing losses of 43% and 19%, respectively",
@@ -2145,7 +2338,7 @@
   },
   "spray-loss": {
    "source": "foam",
-   "quote": "spray-dried acerola powder exhibited reductions in vitamin C content of 77.8 and 91.3% after 30 days of storage",
+   "quote": "exhibited reductions in vitamin C content of 77.8 and 91.3% after 30 days of storage … at 30 and 40°C, respectively",
    "at": "Results, storage, citing the 2020 spray-drying study",
    "level": "process"
   },
@@ -2453,6 +2646,402 @@
    "source": "sweet",
    "quote": "these values gradually decreased over time",
    "at": "Abstract",
+   "level": "process"
+  },
+  "retail-low": {
+   "source": "pubvet",
+   "quote": "polpa artesanal a variação ocorreu entre 538,37 e",
+   "at": "Results, lowest of three artisan pulps, vitamin C in mg/100 g",
+   "level": "composition"
+  },
+  "retail-n": {
+   "source": "pubvet",
+   "quote": "No estudo foram utilizadas 6 … amostras, sendo que 3 eram polpas produzidas artesanalmente",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "retail-start": {
+   "source": "ceppa",
+   "quote": "01 | 1853.37 | 0 | 736.18 | 0",
+   "at": "Table 1, day 1: pasteurized pulp (mg/100 g, % lost), unheated pulp (same)",
+   "level": "composition"
+  },
+  "retail-90": {
+   "source": "ceppa",
+   "quote": "90 | 772.87 | 58.77 | 149.56 | 79.33",
+   "at": "Table 1, day 90: pasteurized pulp (mg/100 g, % lost), unheated pulp (same)",
+   "level": "process"
+  },
+  "retail-why": {
+   "source": "ceppa",
+   "quote": "As causas desse elevado percentual … de perda também podem estar relacionadas ao tipo de embalagem utilizada (sacos plásticos). … Esses apresentam considerável transparência, permitindo a incidência de luz sobre o produto, ou … vedação ineficiente possibilitando trocas gasosas",
+   "at": "Results, possible causes",
+   "level": "process"
+  },
+  "retail-ship": {
+   "source": "ceppa",
+   "quote": "Talvez as condições de transporte até Roraima não … tenham sido as ideais",
+   "at": "Results, comparison with the 2003 study",
+   "level": "process"
+  },
+  "retail-cold": {
+   "source": "ceppa",
+   "quote": "mantidas congeladas em freezer horizontal a -18ºC",
+   "at": "Methods",
+   "level": "process"
+  },
+  "tocan-mean": {
+   "source": "tocan",
+   "quote": "AA (mg/100g) 803,50C ± 54,86 807,40D± 60,69 787,91B± 60,04 806,77A± 52,15",
+   "at": "Table 1, vitamin C, brands A to D",
+   "level": "composition"
+  },
+  "tocan-how": {
+   "source": "tocan",
+   "quote": "Foram analisadas 48 amostras de quatro marcas distintas (A, B, C e D), coletadas mensalmente ao longo de 2024",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "br-min": {
+   "source": "redfruit",
+   "quote": "a minimum of 800 mg/100 g is required for acerola pulp",
+   "at": "Discussion of vitamin C",
+   "level": "regulatory"
+  },
+  "sport-made": {
+   "source": "sport",
+   "quote": "Acerola and cashew apple juices were clarified and mixed to other formulation ingredients",
+   "at": "Methods",
+   "level": "process"
+  },
+  "sport-how": {
+   "source": "sport",
+   "quote": "sodium salts, sucrose, water and preservative. After that, the mix was sterilized at 120 C/5s",
+   "at": "Methods",
+   "level": "process"
+  },
+  "sport-mix": {
+   "source": "sport",
+   "quote": "0.33 g malic acid/100g; pH 3.77; 274 mg vitamin C/100g",
+   "at": "Results, final drink",
+   "level": "composition"
+  },
+  "sport-loss": {
+   "source": "sport",
+   "quote": "Vitamin C losses in glass and PET bottles were 4% … and 6.6%, respectively",
+   "at": "Results, shelf life",
+   "level": "process"
+  },
+  "sport-days": {
+   "source": "sport",
+   "quote": "during 90 … days of storage at room temperature (25ºC)",
+   "at": "Results, shelf life",
+   "level": "process"
+  },
+  "sport-haze": {
+   "source": "sport",
+   "quote": "Haze has increased during the room temperature storage, although it was not verified … through the visual observation",
+   "at": "Results, shelf life",
+   "level": "process"
+  },
+  "fd-low": {
+   "source": "fdry",
+   "quote": "freeze dried acerola pulp without gum Arabic stored at 25 oC presented the lowest … retention and after 120 days, only 65.2% of its initial AA concentration still remained",
+   "at": "Section 3.5.1",
+   "level": "process"
+  },
+  "fd-gum": {
+   "source": "fdry",
+   "quote": "after 120 days, a remarkable retention of 88.9% e 72.2% was observed for … dried pulp samples kept at 4 oC and 25 oC, respectively",
+   "at": "Section 3.5.1, pulp with gum arabic",
+   "level": "process"
+  },
+  "fd-pack": {
+   "source": "fdry",
+   "quote": "Freeze dried acerola samples (5 g) in amber glass recipients were divided into two groups and … stored at 4 °C (RU 10%) and 25 °C (RU 62%)",
+   "at": "Section 2.8",
+   "level": "process"
+  },
+  "flour-loss": {
+   "source": "flour",
+   "quote": "76,2% e 80%, 23,9% e 55%, ou 37,9% e 65% para as farinhas com e sem sementes desidratadas a 60",
+   "at": "Abstract, vitamin C lost, with and without seeds, dried at 60, 70 and 80 °C",
+   "level": "process"
+  },
+  "flour-how": {
+   "source": "flour",
+   "quote": "armazenada em temperatura ambiente em embalagens de polietileno … de 75 dias",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "pw-foil": {
+   "source": "foam",
+   "quote": "Acerola powder (10 g) was packaged in laminated … aluminium bags, sealed, and stored at various temperatures",
+   "at": "Methods, storage",
+   "level": "process"
+  },
+  "pw-damp": {
+   "source": "foam",
+   "quote": "decreased from 2522.67 to 1114.67 mg/100 g DM",
+   "at": "Results, vitamin C at 10 to 84% humidity",
+   "level": "process"
+  },
+  "pw-damp-how": {
+   "source": "foam",
+   "quote": "when RH rose from 10 to 84% over 14 days of storage",
+   "at": "Results, humidity test at room temperature",
+   "level": "process"
+  },
+  "enc-low": {
+   "source": "enc",
+   "quote": "Vitamin C (mg/100 g d.w.) | 123.83 ± 11.02",
+   "at": "Table 6",
+   "level": "composition"
+  },
+  "enc-share": {
+   "source": "enc",
+   "quote": "refined sunflower oil (7.6%), concentrated juice (6.4%)",
+   "at": "Section 2.4, share of dry weight",
+   "level": "composition"
+  },
+  "nmr-ten": {
+   "source": "nmr",
+   "quote": "samples from 10 commercial food supplements were subjected to the quantitative analysis of AA",
+   "at": "Section 2.2.4",
+   "level": "market"
+  },
+  "nmr-buy": {
+   "source": "nmr",
+   "quote": "All acerola-based food supplements were purchased online",
+   "at": "Section 3.1",
+   "level": "market"
+  },
+  "nmr-three": {
+   "source": "nmr",
+   "quote": "Only the D.S.1, 5, and 7 spectra seemed to contain signals from acerola powder",
+   "at": "Section 2.1.2 (D.S. means dietary supplement)",
+   "level": "market"
+  },
+  "nmr-absent": {
+   "source": "nmr",
+   "quote": "The absence of expected metabolites in the other samples suggested a low amount or absence of acerola powder in these products",
+   "at": "Section 2.1.2",
+   "level": "market"
+  },
+  "nmr-firm": {
+   "source": "nmr",
+   "quote": "They were transformed into acerola powder as part of the company activity",
+   "at": "Section 3.1, on EVEAR Extraction",
+   "level": "market"
+  },
+  "fade-110": {
+   "source": "fade",
+   "quote": "The addition of three different levels of AA to the solution of açai anthocyanins resulted in a 110-fold increase in the degradation rate",
+   "at": "Abstract (AA is ascorbic acid)",
+   "level": "process"
+  },
+  "soda-pale": {
+   "source": "soda",
+   "quote": "sendo que o líquido sobrenadante apresentou coloração amarela clara semelhante ao … refrigerante sem corante",
+   "at": "Results, shelf life, benzoate-preserved drinks",
+   "level": "sensory"
+  },
+  "soda-red-pulp": {
+   "source": "soda",
+   "quote": "os pigmentos naturais do suco de fruta estão … associados às partículas de polpa da fruta",
+   "at": "Results, shelf life",
+   "level": "process"
+  },
+  "soda-score-p": {
+   "source": "soda",
+   "quote": "10 7 5 4 7 6 8 3 3 5,4a … 11 8 7 4 4 7 7 6 6 6,1a … 12 7 4 6 5 8 7 7 7 6,4a",
+   "at": "Table 13, eight tasters and their average, 10, 11 and 12 °Brix, pasteurized",
+   "level": "sensory"
+  },
+  "soda-ns": {
+   "source": "soda",
+   "quote": "had attributed higher marks for the chemically preserved soft … but the differences among the averages did not present statistical significance",
+   "at": "Summary",
+   "level": "sensory"
+  },
+  "soda-burst": {
+   "source": "soda",
+   "quote": "garrafa atingira 79ºC as garrafas começavam a estourar",
+   "at": "Section 9.6",
+   "level": "process"
+  },
+  "soda-heat": {
+   "source": "soda",
+   "quote": "a temperatura chegou ao máximo … de 76,3 ºC com tempo total de 36 minutos",
+   "at": "Section 9.6.1",
+   "level": "process"
+  },
+  "yog-taste": {
+   "source": "yogurt",
+   "quote": "Taste | 4.70 ± 0.48 | 3.50 ± 0.97 | 3.70 ± 0.67",
+   "at": "Table 2, cow's milk yogurt: plain, with acerola, with ascorbic acid",
+   "level": "sensory"
+  },
+  "yog-n": {
+   "source": "yogurt",
+   "quote": "a panel of 50 judges",
+   "at": "Methods",
+   "level": "sensory"
+  },
+  "yog-equal": {
+   "source": "yogurt",
+   "quote": "The amount of acerola added was intended in such amount to provide the same amount of vitamin C as it was added in the form of L‐ascorbic acid",
+   "at": "Results, vitamin C",
+   "level": "process"
+  },
+  "yog-pink": {
+   "source": "yogurt",
+   "quote": "The addition of acerola to the yoghurts changed the color of these milk products from white to light pink",
+   "at": "Results, sensory",
+   "level": "sensory"
+  },
+  "six-mix": {
+   "source": "six",
+   "quote": "acai, camu-camu, acerola, cashew apple, yellow mombin, and pineapple",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "six-how": {
+   "source": "six",
+   "quote": "pasteurized at 85 °C for 30 s, hot-filled in glass bottles, and stored in refrigerated conditions (5 °C)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "six-store": {
+   "source": "six",
+   "quote": "the storage time negatively influenced the sensory quality and reduced the ascorbic acid content of both the formulations. Further, the acceptability and the nutritional quality were still high in these products after 180-days of storage",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "cherry-loss": {
+   "source": "hung",
+   "quote": "antocianin tartalom minél hatékonyabb megtartása (veszteség kontrollnál 81,7%, aszkorbinsavas kezelésenél 58%, acerolás kezelésnél 21,1%)",
+   "at": "New results, point 3: red pigment lost in 12 months (untreated, ascorbic acid, acerola)",
+   "level": "process"
+  },
+  "cherry-shift": {
+   "source": "hung",
+   "quote": "ΔE* érték a kontroll minta esetében 3,11, az aszkorbinsavval kezelt minta esetében 3,46, míg az acerolával kezelt lé esetében 8,81 volt",
+   "at": "Results, color of sour cherry juice after 12 months (untreated, ascorbic acid, acerola)",
+   "level": "process"
+  },
+  "geno-turn": {
+   "source": "diss",
+   "quote": "juice obtained from all genotypes showed color changes … during 60 days of storage",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "geno-yellow": {
+   "source": "diss",
+   "quote": "o armazenamento do suco causou amarelecimento dos sucos … dos genótipos",
+   "at": "Results, color",
+   "level": "process"
+  },
+  "br-split": {
+   "source": "diss",
+   "quote": "com comercialização 70% madura e 30% … verde",
+   "at": "Chapter 1, on the São Francisco valley",
+   "level": "market"
+  },
+  "hygro-how": {
+   "source": "green",
+   "quote": "maintained a relative humidity of 75%. The system was maintained at 25 °C for 7 days",
+   "at": "Methods, hygroscopicity",
+   "level": "process"
+  },
+  "fruity-ester": {
+   "source": "aroma",
+   "quote": "The amounts of esters, 3-methyl-3-butenol, and their various esters were thought to contribute to the unique flavor of the acerola fruit",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "uch-little": {
+   "source": "uchida",
+   "quote": "acid in plasma after acerola juice ingestion was a little … greater than that of ascorbic acid alone (Table 2)",
+   "at": "Discussion",
+   "level": "human"
+  },
+  "uch-round": {
+   "source": "uchida",
+   "quote": "The same and more subjects volunteered for the acerola … juice ingestion study",
+   "at": "Methods",
+   "level": "human"
+  },
+  "label-80": {
+   "source": "dv",
+   "quote": "meets the definition of a Class II nutrient, the nutrient content of the composite must be at least equal to 80 percent of the value for that nutrient declared on the label",
+   "at": "101.9(g)(4)(ii)",
+   "level": "regulatory"
+  },
+  "label-class": {
+   "source": "dv",
+   "quote": "When a nutrient is naturally occurring (indigenous) in a food or an ingredient that is added to a food, the total amount of such nutrient in the final food product is subject to class II requirements, except that when an exogenous source of the nutrient is also added",
+   "at": "101.9(g)(3)(ii)",
+   "level": "regulatory"
+  },
+  "label-100": {
+   "source": "dv",
+   "quote": "must be formulated to be at least equal to the value for that nutrient declared on the label",
+   "at": "101.9(g)(4)(i)",
+   "level": "regulatory"
+  },
+  "bread-color": {
+   "source": "bread",
+   "quote": "it reduced the hardness of white and wholemeal breads, without significant changes in crust or crumb colour",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "sweet-look": {
+   "source": "sweet",
+   "quote": "Enriched bread is softer and more yellowish than control bread, became harder, orange and darker over storage.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "nectar-score": {
+   "source": "nectar",
+   "quote": "The overall acceptance of nectars of different formulations varied from 5 … to more than 7",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "nectar-panel": {
+   "source": "nectar",
+   "quote": "The sensory tests were carried out with 22 non-trained panelists using a structured 9-point hedonic scale",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "soda-both": {
+   "source": "soda",
+   "quote": "10 ºBrix Pasteurizado 4 6 4 5 8 4 7 8 6 5,8a … Químico 6 7 7 7 7 7 7 8 6 6,9a … 11 ºBrix Pasteurizado 8 5 7 8 5 8 7 5 3 6,2a … Químico 9 7 6 7 7 5 6 6 6 6,6a … 12 ºBrix Pasteurizado 8 5 5 9 5 6 7 3 8 6,2a … Químico 7 6 7 8 5 8 7 6 7 6,8a",
+   "at": "Table 16, the same nine tasters and their average, pasteurized and with benzoate, 10, 11 and 12 °Brix",
+   "level": "sensory"
+  },
+  "soda-scale": {
+   "source": "soda",
+   "quote": "a escala utilizada foi de … 1 (desgostei muitíssimo) a 9 (gostei muitíssimo)",
+   "at": "Section 6.2, on the tasting",
+   "level": "sensory"
+  },
+  "yog-scale": {
+   "source": "yogurt",
+   "quote": "using a 5‐point hedonic scale",
+   "at": "Methods, sensory analysis",
+   "level": "sensory"
+  },
+  "pw-room": {
+   "source": "foam",
+   "quote": "29-31°C (room temperature), and 40°C",
+   "at": "Methods, storage",
+   "level": "process"
+  },
+  "pw-damp-room": {
+   "source": "foam",
+   "quote": "was examined at room temperature (29-31°C) under",
+   "at": "Results, humidity test",
    "level": "process"
   }
  },
@@ -2863,6 +3452,84 @@
    "read": "full text",
    "title": "Berry Powder-Enriched Gluten-Free Extruded Snacks: Nutritional Quality and Antioxidant Potential",
    "year": 2026
+  },
+  "ceppa": {
+   "type": "journal",
+   "ref": "https://revistas.ufpr.br/alimentos/article/download/22039/14403",
+   "read": "full text",
+   "year": 2009,
+   "title": "Perda de vitamina C durante o armazenamento de polpa de acerola congelada"
+  },
+  "pubvet": {
+   "type": "journal",
+   "ref": "https://www.pubvet.com.br/uploads/bbdf5c5337b108a592261e82eb495cf5.pdf",
+   "read": "full text",
+   "year": 2018,
+   "title": "Análise físico-química de polpas de acerola (Malpighia glabra L.) artesanais e industriais congeladas"
+  },
+  "tocan": {
+   "type": "journal",
+   "ref": "https://remunom.ojsbr.com/multidisciplinar/article/download/4664/4514",
+   "read": "full text",
+   "year": 2025,
+   "title": "Physicochemical and microbiological parameters of frozen acerola pulp (Malpighia emarginata) marketed in Paraíso do Tocantins, Brazil"
+  },
+  "sport": {
+   "type": "book",
+   "ref": "https://ainfo.cnptia.embrapa.br/digital/bitstream/item/100252/1/2004-002.pdf",
+   "read": "full text",
+   "year": 2004,
+   "title": "Process development for obtaining a clarified sport drink from natural juices (conference paper, ICEF9)",
+   "why": "Embrapa paper given at a 2004 engineering congress (ICEF9). It is the only clear acerola drink followed at room temperature that we found."
+  },
+  "fdry": {
+   "type": "journal",
+   "ref": "https://www.macrothink.org/journal/index.php/jfi/article/viewFile/11795/9518",
+   "read": "full text",
+   "year": 2017,
+   "title": "Freeze Dried Acerola (Malpighia emarginata) Pulp and Pomace: Physicochemical Attributes, Phytochemical Content and Stability during Storage"
+  },
+  "enc": {
+   "type": "journal",
+   "ref": "PMC11120112",
+   "read": "full text",
+   "year": 2024,
+   "title": "Encapsulation of W/O/W Acerola Emulsion by Spray Drying: Optimization, Release Kinetics, and Storage Stability"
+  },
+  "flour": {
+   "type": "journal",
+   "ref": "https://doaj.org/api/search/articles/doi:10.1590/1981-6723.8315",
+   "read": "abstract",
+   "year": 2017,
+   "title": "Produção e estabilidade de conservação de farinha de acerola desidratada em diferentes temperaturas"
+  },
+  "six": {
+   "type": "journal",
+   "ref": "PMC6838290",
+   "read": "abstract",
+   "year": 2019,
+   "title": "Tropical fruit juice: effect of thermal treatment and storage time on sensory and functional properties"
+  },
+  "nmr": {
+   "type": "journal",
+   "ref": "PMC9458237",
+   "read": "full text",
+   "year": 2022,
+   "title": "Development, Validation, and Use of 1H-NMR Spectroscopy for Evaluating the Quality of Acerola-Based Food Supplements and Quantifying Ascorbic Acid"
+  },
+  "fade": {
+   "type": "journal",
+   "ref": "10.1016/j.foodchem.2006.09.047",
+   "read": "abstract",
+   "year": 2007,
+   "title": "The high ascorbic acid content is the main cause of the low stability of anthocyanin extracts from acerola"
+  },
+  "yogurt": {
+   "type": "journal",
+   "ref": "PMC9632197",
+   "read": "full text",
+   "year": 2022,
+   "title": "Effect of vitamin C fortification on the quality of cow's and goat's yoghurt"
   }
  },
  "searches": [
@@ -2897,6 +3564,13 @@
   "EU novel food catalogue: could not be opened",
   "IBGE Agricultural Census 2017, table 6955, acerola, Brazil and Pernambuco",
   "Web: Gò Công acerola area and exports; Okinawa production; Florida and Puerto Rico growing",
-  "USDA FoodData Central branded labels, release 2026-10-29. 579 barcodes from 188 brand owners name acerola. Juices, breads, energy drinks and powdered drinks lead."
+  "USDA FoodData Central branded labels, release 2026-10-29. 579 barcodes from 188 brand owners name acerola. Juices, breads, energy drinks and powdered drinks lead.",
+  "PubMed, second reader, older names only: (\"Barbados cherry\" OR \"Malpighia emarginata\" OR \"Malpighia glabra\" OR \"Malpighia punicifolia\") NOT acerola (34 records, none on drinks, snacks or allergy that the first search missed)",
+  "PubMed, second reader, disconfirming for authenticity: acerola AND (adulteration OR authenticity OR counterfeit OR \"quality control\") (5 records, one test of supplements added)",
+  "PubMed, second reader: acerola AND powder AND (storage OR \"shelf life\") (7 records, one encapsulated powder added)",
+  "PubMed, second reader: acerola AND (yogurt OR yoghurt OR dairy OR milk) (9 records, one taste test added)",
+  "PubMed, second reader: acerola AND anthocyanin AND \"ascorbic acid\" AND (degradation OR stability) (5 records)",
+  "OpenAlex, second reader, in Portuguese and English: retail and frozen acerola pulp, acerola powder in storage, clarified acerola drinks. Three pulp studies, two powder studies and one clear drink added.",
+  "Left out: a 2020 acerola and hibiscus juice test whose vitamin C rose from 83 to 400 mg per 100 g in storage, capsules made from acerola extracts, and an acerola tea bag."
  ]
 }

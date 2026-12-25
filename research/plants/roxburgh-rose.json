@@ -2544,7 +2544,8 @@
    "source": "s13",
    "quote": "Each patient took 120 ml/d rosa roxburghii tratt preparation or SOD-enriched rosa roxburghii tratt orally for one month",
    "at": "Abstract",
-   "level": "human"
+   "level": "human",
+   "note": "120 mL at 1.04 g per mL, our density estimate, is 124.8 g."
   },
   "s13-grp": {
    "source": "s13",
