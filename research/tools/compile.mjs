@@ -126,6 +126,9 @@ function supplyWhy(f) {
   return `${f.harvest === 'wild' ? 'Gathered from the wild' : f.harvest === 'mixed' ? 'Farmed and gathered' : f.harvest === 'cultivated' ? 'Farmed' : 'Sold'} ${where}${f.tonnes ? `, about ${f.tonnes.toLocaleString('en-US')} t ${f.tonnesYear ? `in ${f.tonnesYear}` : 'a year'}` : ', with no published tonnage'}${f.scarcity ? '. Scarcity is documented' : ''}.`
 }
 
+/** A measurement as the page shows it: its real unit in place of the code "other", and every missing value an explicit null. */
+export const measured = ({ unitText, ...m }) => ({ ...m, unit: m.unit === 'other' ? unitText : m.unit, min: m.min ?? null, max: m.max ?? null, typical: m.typical ?? null })
+
 /** Everything one exhibit page needs, with sources numbered in reading order. */
 export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {}, bench = {}, extra = {} }) {
   const used = [], see = (list) => { for (const c of list ?? []) if (rec.claims[c] && !used.includes(c)) used.push(c) }
@@ -145,7 +148,7 @@ export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {},
     claims[c] = id === rec.claims[c].source ? rec.claims[c] : { ...rec.claims[c], source: id }
   }
   const { schema, searches, supplyFacts, claims: _c, sources: _s, ...keep } = rec
-  return { ...keep, places: rec.places.map(({ iso3, ...p }) => p), claims, sources, why, cites, bench, review: review && { ...review, missed: review.missed.length }, ...extra }
+  return { ...keep, measurements: rec.measurements.map(measured), places: rec.places.map(({ iso3, ...p }) => p), claims, sources, why, cites, bench, review: review && { ...review, missed: review.missed.length }, ...extra }
 }
 
 /** Typographer's quotes for everything we wrote. Verbatim source quotes are never touched. */
@@ -184,7 +187,7 @@ export function sideFor(id, data) {
 }
 function sourceFor(s, lib) {
   const l = lib[s.ref] ?? {}
-  return { type: s.type, ref: s.ref, read: s.read, title: l.title ?? s.title, year: l.year ?? s.year ?? null, url: l.url ?? '', ...(l.by && { by: l.by }), ...(l.where && { where: l.where.replace(/\s*\(.*\)$/, '').replace(/\.$/, '') }), ...(l.doi && { doi: l.doi }), ...(l.retracted && { retracted: true }) }
+  return { type: s.type, ref: s.ref, read: s.read, title: l.title ?? s.title, year: l.year ?? s.year ?? null, url: l.url ?? '', ...(l.by && { by: l.by }), ...(l.where && { where: l.where.replace(/\s*\(.*\)$/, '').replace(/ : .*$/, '').replace(/\.$/, '') }), ...(l.doi && { doi: l.doi }), ...(l.retracted && { retracted: true }) }
 }
 
 const sheet = (s) => s ? { date: s.date, place: s.place, collector: s.collector, herbarium: s.herbarium, catalog: s.catalog, url: s.url, sure: s.sure, ...(s.note && { note: s.note }) } : null

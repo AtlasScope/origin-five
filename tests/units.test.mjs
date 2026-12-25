@@ -1,0 +1,28 @@
+import test from 'node:test'
+import assert from 'node:assert/strict'
+import { readFileSync } from 'node:fs'
+import { bare, num, span } from '../src/ui/num.ts'
+import { measured } from '../research/tools/compile.mjs'
+import { ROSTER } from '../src/data/roster.ts'
+
+const plants = ROSTER.map((r) => JSON.parse(readFileSync(new URL(`../src/data/plants/${r.id}.json`, import.meta.url), 'utf8')))
+
+test('numbers print without false digits, and below zero with a true minus', () => {
+  assert.deepEqual([0, 0.0091, 3.14159, 123.456, 12345.6, -0.41, -41.59, -1200].map(num), ['0', '0.0091', '3.14', '123.5', '12,346', '−0.41', '−41.59', '−1,200'])
+  assert.equal(span(26, 61.4), '26–61.4'); assert.equal(span(5, 5), '5'); assert.equal(span(null, 9), 'up to 9'); assert.equal(span(9, null), 'from 9'); assert.equal(span(null, null, 7.1), '7.1'); assert.equal(span(null, null), 'not reported')
+  assert.equal(span(-2.83, -2.03), '−2.83 to −2.03', 'a dash between two minus signs cannot be read')
+  assert.equal(bare('Two capsules a day. '), 'Two capsules a day')
+})
+test('the page gets the real unit, and every missing value as an explicit null', () => {
+  const raw = { id: 'a', unit: 'other', unitText: 'µg/kg', typical: 754.7 }
+  assert.deepEqual(measured(raw), { id: 'a', unit: 'µg/kg', min: null, max: null, typical: 754.7 })
+  assert.deepEqual(measured({ id: 'b', unit: 'mg/g', min: 1, max: 2 }), { id: 'b', unit: 'mg/g', min: 1, max: 2, typical: null })
+})
+test('every measurement in the museum has a unit a reader knows and a value that prints', () => {
+  for (const p of plants) for (const m of p.measurements) {
+    const at = `${p.id} ${m.id}`
+    assert.ok(m.unit && m.unit !== 'other' && m.unit !== 'undefined', `${at}: unit ${m.unit}`)
+    for (const k of ['min', 'max', 'typical']) assert.ok(m[k] === null || Number.isFinite(m[k]), `${at}: ${k} is ${m[k]}`)
+    assert.match(span(m.min, m.max, m.typical), /\d/, at)
+  }
+})

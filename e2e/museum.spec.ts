@@ -46,6 +46,11 @@ for (const id of IDS) test(`exhibit ${id}: opens, cuts, cites`, async ({ page })
   const sheet = page.locator('dialog.sheet[open]'); await expect(sheet.locator('blockquote').first()).not.toBeEmpty()
   await expect(sheet.locator('a').first()).toHaveAttribute('href', /^https:\/\//)
   await page.keyboard.press('Escape'); await expect(sheet).toHaveCount(0); await expect(cite).toBeFocused()
+  // Open every folded list. One missing number in a record once blanked the whole museum from here.
+  const folded = page.locator('main button[aria-expanded=false]')
+  for (let n = await folded.count(); n > 0; n--) await folded.first().click()
+  await expect(folded).toHaveCount(0); await expect(page.locator('main h1')).toHaveText(ROSTER.find((p) => p.id === id)!.name)
+  expect((await page.locator('.range-num .data').allInnerTexts()).filter((s) => /^(other|undefined|null)\b/.test(s))).toEqual([])
   expect(await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)).toBeLessThanOrEqual(0)
 })
 
@@ -140,6 +145,20 @@ test('without WebGL every plant is still drawn and reachable', async ({ page }) 
   await page.addInitScript(() => { for (const C of [HTMLCanvasElement, OffscreenCanvas] as unknown as { prototype: { getContext: (...a: unknown[]) => unknown } }[]) { const g = C.prototype.getContext; C.prototype.getContext = function (t: unknown, ...a: unknown[]) { return /webgl/.test(String(t)) ? null : g.call(this, t, ...a) } } })
   await open(page, ''); await expect(page.locator('.globe[data-ready] canvas')).toBeVisible()
   await open(page, 'plant/butterfly-pea'); await expect(page.locator('.flat').first()).toBeAttached()
+})
+
+test('a room or a record that never arrives says so and leaves the way out open', async ({ page }) => {
+  page.removeAllListeners('pageerror'); page.removeAllListeners('console') // the errors are the point here
+  const room = /assets\/Ranking-[^/]*\.js/, record = /assets\/baobab-[^/]*\.js/, nav = (name: string) => page.getByRole('navigation', { name: 'Main' }).getByRole('link', { name }).click(), h1 = page.locator('main h1')
+  await page.route(room, (r) => r.abort()); await page.route(record, (r) => r.abort())
+  await open(page, ''); await nav('Ranking'); await expect(h1).toHaveText('This room did not open')
+  await nav('Atlas'); await expect(page.locator('.cabinet li').first()).toBeVisible()
+  await open(page, 'pilot/smoothie/baobab'); await expect(page.locator('main')).toContainText('This brief did not load')
+  await open(page, 'plant/baobab'); await expect(page.locator('main')).toContainText('This record did not load')
+  await page.unroute(record); await page.getByRole('button', { name: 'Try again' }).click(); await expect(page.locator('.hook')).toBeVisible()
+  // One lost part leaves the rest of its page standing.
+  await page.route(/assets\/Acid-[^/]*\.js/, (r) => r.abort()); await open(page, 'plant/butterfly-pea')
+  await expect(page.locator('main')).toContainText('The acidity test did not load'); await expect(page.getByRole('heading', { name: 'How it behaves' })).toBeVisible(); await expect(h1).toHaveText('Butterfly pea')
 })
 
 test('unknown addresses and broken links fail softly', async ({ page }) => {

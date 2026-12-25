@@ -15,10 +15,11 @@ import { Knife, type PlatePart } from '../press/Knife'
 import { Molecule, type Shape } from '../press/Molecule'
 import { href } from '../router'
 import { set, useStore } from '../store'
+import { Catch, Lost, Plain } from '../ui/Catch'
 import { Cite, Citations } from '../ui/Cite'
 import { Finder } from '../ui/Finder'
 import { useFirst, useWide } from '../ui/Rest'
-import { list, lower, num, span, upper, words as count } from '../ui/num'
+import { bare, list, lower, num, span, upper, words as count } from '../ui/num'
 import { Switch } from '../ui/Switch'
 import { Bar, Swatch, Textures } from '../ui/Texture'
 import shapes from '../data/molecules.json'
@@ -32,7 +33,7 @@ export function ExhibitPage({ id }: { id: string }) {
   useEffect(() => { let on = true; setX(null); setLost(false); loadPlant(id).then((d) => on && setX(d), () => on && setLost(true)); return () => { on = false } }, [id])
   const order = useMemo(() => rank(ENTRIES, brief, DEFAULTS), [brief])
   const seq = [...order.filter((r) => r.open), ...order.filter((r) => !r.open)].map((r) => r.id), rest = PLATES.map((r) => r.id).filter((r) => !seq.includes(r)), all = [...seq, ...rest], next = all[(all.indexOf(id) + 1) % all.length]
-  if (!p) return <div className="wrap"><h1>No such plate</h1><p><a href="#/">Back to the atlas</a></p></div>
+  if (!p) return <Plain title="No such plate"><p><a href="#/">Back to the atlas</a></p></Plain>
   const stops = useMemo(() => (x ? [['inside', 'What is inside'], ['bench', 'One serving'], x.color && ['acid', 'Acid and color'], x.fading && ['fading', 'Fading'], x.side && ['side', 'Side by side'], ['behaves', 'Behavior'], ['people', 'People'], ['safety', 'Safety'], ['rules', 'Rules'], ['places', 'Growing'], ['unknown', 'Unknowns'], ['sources', 'Sources']].filter((s): s is string[] => !!s).map(([id, name]) => ({ id, name })) : []), [x])
   const words: (typeof LABELS)[string] = LABELS[id] ?? { whole: `${p.name}, whole`, section: `${p.name}, cut open` }
   const head = (
@@ -41,7 +42,7 @@ export function ExhibitPage({ id }: { id: string }) {
       <div className="ex-say wrap">
         <header><h1>{p.name}</h1><p className="latin">{x?.scientific ?? p.latin}</p></header>
         {x && <><p className="hook">{x.hook.text}<Cite of={x.hook.claims} /></p><p>{x.summary.text}<Cite of={x.summary.claims} /></p></>}
-        {lost && <p>This record could not be loaded. Check your connection and try again.</p>}
+        {lost && <Lost what="This record" />}
         {x && <Label x={x} />}
         {x && <Verdict x={x} brief={brief} />}
       </div>
@@ -54,7 +55,7 @@ export function ExhibitPage({ id }: { id: string }) {
         <Finder name={p.name} stops={stops} />
         <Inside x={x} />
         <Bench x={x} />
-        {x.color && <Suspense fallback={<div className="acid-wait" />}><Acid id={p.id} name={p.name} data={x.color} /></Suspense>}
+        {x.color && <Catch at={p.id} or={<section className="wrap" id="acid"><Lost what="The acidity test" /></section>}><Suspense fallback={<div className="acid-wait" />}><Acid id={p.id} name={p.name} data={x.color} /></Suspense></Catch>}
         {x.fading && <Fading x={x} />}
         {x.side && <Side id={x.id} tests={x.side} />}
         <div className="ex-rest wrap">
@@ -70,7 +71,7 @@ const Part = ({ title, children, id }: { title: string; children: ReactNode; id?
 
 function Label({ x }: { x: Exhibit }) {
   const p = BY_ID[x.id], [range, setRange] = useState<{ native: number; introduced: number } | null>(null)
-  useEffect(() => { let on = true; loadGeo().then((g) => { const r = g.ranges[x.id]; if (on && r) setRange({ native: r.native.length, introduced: r.introduced.length }) }); return () => { on = false } }, [x.id])
+  useEffect(() => { let on = true; loadGeo().then((g) => { const r = g.ranges[x.id]; if (on && r) setRange({ native: r.native.length, introduced: r.introduced.length }) }).catch(() => {}); return () => { on = false } }, [x.id])
   const pins: Pin[] = useMemo(() => [{ id: p.id, name: p.name, home: p.home, tint: p.tint, rank: null, held: false }], [p])
   const frame = useCallback((w: number, h: number) => ({ x: w / 2, y: h / 2, r: Math.min(w, h) * 0.47 }), [])
   return (
@@ -141,6 +142,11 @@ function Inside({ x }: { x: Exhibit }) {
 }
 
 /** Measured ranges. Rows share an axis only when they share a unit and a substance. */
+/** The unit follows the number, except that a percent sign hugs it and pH goes first. */
+function Amount({ m }: { m: Measurement }) {
+  const pH = m.unit === 'pH', part = m.unit === '%', unit = [!pH && !part && m.unit, m.as && `as ${m.as}`].filter(Boolean).join(' '), basis = m.basis === 'not stated' ? 'basis not stated' : m.basis === 'solution' ? 'in solution' : m.basis === 'fresh' || m.basis === 'dry' ? `${part && !m.as ? 'by ' : ''}${m.basis} weight` : m.basis
+  return <p className="range-num"><b>{pH && 'pH '}{span(m.min, m.max, m.typical)}{part && '%'}</b> <span className="data">{unit && `${unit}, `}{basis}</span><Cite of={m.claims} /></p>
+}
 function Ranges({ all }: { all: Measurement[] }) {
   const groups = useMemo(() => {
     const g = new Map<string, Measurement[]>()
@@ -154,7 +160,7 @@ function Ranges({ all }: { all: Measurement[] }) {
       <div className="range-grid">{shown.map((g) => { const top = Math.max(...g.map(hi)), axis = g.length > 1 && top > 0; return (
         <section key={g[0].id} className="range"><h4>{g[0].nutrient ? DAILY_VALUE[g[0].nutrient as Nutrient].label : g[0].what}</h4>
           {g.map((m) => <div key={m.id} className="range-row">
-            <p className="range-num"><b>{span(m.min, m.max, m.typical)}</b> <span className="data">{m.unit}{m.as ? ` as ${m.as}` : ''}, {m.basis === 'not stated' ? 'basis not stated' : m.basis === 'fresh' || m.basis === 'dry' ? `${m.basis} weight` : m.basis}</span><Cite of={m.claims} /></p>
+            <Amount m={m} />
             {axis && <span className="range-line" aria-hidden="true"><i style={{ left: `${(lo(m) / top) * 100}%`, right: `${100 - (hi(m) / top) * 100}%` }} /></span>}
             <p className="small">{m.typical !== null && (m.min !== null || m.max !== null) ? `Typical ${num(m.typical)}. ` : ''}{m.nutrient && m.what !== DAILY_VALUE[m.nutrient as Nutrient].label ? `${m.what}. ` : ''}{upper(m.form)}. {m.subject === 'whole food' ? 'Whole food' : m.subject === 'extract' ? 'Extract, not the food itself' : 'Finished serving'}{m.n ? `, ${m.n}` : ''}{m.year ? `, ${m.year}` : ''}</p>
           </div>)}
@@ -188,7 +194,7 @@ function People({ x, brief }: { x: Exhibit; brief: BriefId }) {
         <li key={t.text}>{t.n !== null && <Crowd n={t.n} />}
           <p className="trial-head"><b>{RESULT[t.result]}</b> <span className="data">{t.n === null ? 'Group size not reported' : `${t.n.toLocaleString('en-US')} ${t.n === 1 ? 'person' : 'people'}`}, {lower(t.duration)}</span></p>
           <p>{t.text}<Cite of={t.claims} /></p>
-          <p className="small">{t.design}. {t.subject === 'extract' ? 'They took an extract' : t.subject === 'whole food' ? 'They ate the food' : 'They had a finished product'}: {t.dose}. {t.controlled ? '' : 'No control group.'}</p></li>))}</ul>
+          <p className="small">{bare(t.design)}. {t.subject === 'extract' ? 'They took an extract' : t.subject === 'whole food' ? 'They ate the food' : 'They had a finished product'}: {bare(t.dose)}. {t.controlled ? '' : 'No control group.'}</p></li>))}</ul>
       {more}
       {x.human.length > 0 && use?.amount != null && <p className="small">For comparison, our {BRIEF[brief].name.toLowerCase()} would hold {num(use.amount)} g per {BRIEF[brief].serving}. None of these results is a claim about that product.</p>}
     </Part>

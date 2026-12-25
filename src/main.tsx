@@ -7,6 +7,7 @@ import './pages/exhibit.css'
 import './pages/draft.css'
 import './pages/pilot.css'
 import './pages/method.css'
+import { Catch, Plain } from './ui/Catch'
 import { Shell } from './ui/Shell'
 import { Atlas } from './pages/Atlas'
 import type { BriefId } from './engine/types.ts'
@@ -28,8 +29,13 @@ function Page() {
     case 'draft': return <Draft />
     case 'pilot': return <Pilot key={path.join()} brief={path[1] as BriefId} id={path[2] ?? ''} />
     case 'method': return <Method />
-    default: return <div className="wrap"><h1>Nothing hangs here</h1><p><a href="#/">Back to the atlas</a></p></div>
+    default: return <Plain title="Nothing hangs here"><p><a href="#/">Back to the atlas</a></p></Plain>
   }
 }
+/** One room at a time. A room that breaks leaves the rest of the museum open. */
+function Room() {
+  const { key } = useRoute()
+  return <Catch at={key}><Suspense fallback={<div className="wait" />}><Page /></Suspense></Catch>
+}
 remember()
-createRoot(document.getElementById('root')!).render(<StrictMode><Shell><Suspense fallback={<div className="wait" />}><Page /></Suspense></Shell></StrictMode>)
+createRoot(document.getElementById('root')!).render(<StrictMode><Shell><Room /></Shell></StrictMode>)

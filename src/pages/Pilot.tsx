@@ -10,6 +10,7 @@ import { BRIEFS, CRITERIA, type BriefId } from '../engine/types.ts'
 import { Plate } from '../press/Plate'
 import { href, mark, useRoute } from '../router'
 import { set, shareQuery, useStore } from '../store'
+import { Lost, Plain } from '../ui/Catch'
 import { Citations, Cite } from '../ui/Cite'
 import { lower, num } from '../ui/num'
 import { download, printPage, share } from '../ui/share'
@@ -25,18 +26,18 @@ const inShort = (s: Source) => {
 
 /** One page a buyer can print, send or argue with. */
 export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
-  const { query } = useRoute(), { settings } = useStore(), [x, setX] = useState<Exhibit | null>(null), [y, setY] = useState<Exhibit | null>(null), [said, say] = useState('')
+  const { query } = useRoute(), { settings } = useStore(), [x, setX] = useState<Exhibit | null>(null), [y, setY] = useState<Exhibit | null>(null), [lost, setLost] = useState(false), [said, say] = useState('')
   const read = useRef(false)
   if (!read.current) { read.current = true; if (query.get('w') || query.get('e') || query.get('u')) queueMicrotask(() => set({ brief, settings: decodeSettings(query) })) }
   const q = useMemo(() => { const { b: _b, ...rest } = shareQuery({ brief, settings }); return rest }, [brief, settings])
   useEffect(() => { mark(`pilot/${brief}/${id}`, q) }, [brief, id, q])
   const rows = useMemo(() => rank(ENTRIES, brief, settings), [brief, settings]), open = rows.filter((r) => r.open), row = rows.find((r) => r.id === id)
   const rival = open.find((r) => r.id !== id && r.rank >= (row?.rank ?? 1)) ?? open.filter((r) => r.id !== id).at(-1), turn = useMemo(() => (row && rival ? flip(ENTRIES, brief, settings, id, rival.id) : null), [row, rival, brief, settings, id])
-  useEffect(() => { let on = true; loadPlant(id).then((d) => on && setX(d), () => {}); return () => { on = false } }, [id])
+  useEffect(() => { let on = true; loadPlant(id).then((d) => on && setX(d), () => on && setLost(true)); return () => { on = false } }, [id])
   useEffect(() => { let on = true; if (rival) loadPlant(rival.id).then((d) => on && setY(d), () => on && setY(null)); return () => { on = false } }, [rival?.id])
   const p = BY_ID[id], b = x?.briefs[brief], cells = SUMMARY[id]?.cells[brief]
-  if (!p || !BRIEFS.includes(brief)) return <div className="wrap"><h1>No such brief</h1></div>
-  if (!x) return <div className="pilot wrap"><h1>{p.name}</h1></div>
+  if (!p || !BRIEFS.includes(brief)) return <Plain title="No such brief"><p><a href="#/ranking">See the ranking</a></p></Plain>
+  if (!x) return lost ? <Plain title={p.name}><Lost what="This brief" /></Plain> : <div className="pilot wrap"><h1>{p.name}</h1></div>
   if (!b || !row || !cells) return <div className="pilot wrap"><h1>{p.name} has no place in {A[brief]}</h1><p>{x.briefs.notes?.[brief]}</p><p className="acts"><a className="act" href={href(`plant/${id}`)}>Open the exhibit</a></p></div>
   const red = (x.redTeam ?? []).filter((t) => t.brief === brief)
   const save = async () => {

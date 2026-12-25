@@ -79,6 +79,7 @@ const files = import.meta.glob<{ default: Exhibit }>('./plants/*.json'), held = 
 /** Each exhibit is its own file, fetched when a visitor walks up to it. */
 export function loadPlant(id: string): Promise<Exhibit> {
   const f = files[`./plants/${id}.json`]
-  if (!held.has(id)) held.set(id, f ? f().then((m) => m.default) : Promise.reject(new Error(`No record for ${id}`)))
+  // A failed load is forgotten, so the next visit asks again.
+  if (!held.has(id)) held.set(id, f ? f().then((m) => m.default).catch((e) => { held.delete(id); throw e }) : Promise.reject(new Error(`No record for ${id}`)))
   return held.get(id)!
 }

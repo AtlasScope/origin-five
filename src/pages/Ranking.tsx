@@ -10,6 +10,7 @@ import { BRIEFS, CRITERIA, DEFAULTS, DEFAULT_WEIGHTS, type BriefId, type Criteri
 import { Plate } from '../press/Plate'
 import { href, mark, useRoute } from '../router'
 import { get, set, shareQuery, useStore } from '../store'
+import { Lost } from '../ui/Catch'
 import { share } from '../ui/share'
 import { Choice, Slider } from '../ui/Slider'
 import { Switch } from '../ui/Switch'
@@ -92,8 +93,8 @@ function Line({ row, brief, move, sure, near, open, onToggle, weights }: { row: 
 }
 
 function Detail({ row, brief, weights, sure, near, part }: { row: Row; brief: BriefId; weights: Settings['weights']; sure?: Robust; near?: Robust; part: string }) {
-  const [x, setX] = useState<Exhibit | null>(null)
-  useEffect(() => { let on = true; loadPlant(row.id).then((d) => on && setX(d)); return () => { on = false } }, [row.id])
+  const [x, setX] = useState<Exhibit | null>(null), [lost, setLost] = useState(false)
+  useEffect(() => { let on = true; loadPlant(row.id).then((d) => on && setX(d), () => on && setLost(true)); return () => { on = false } }, [row.id])
   const cells = SUMMARY[row.id].cells[brief]!, use = SUMMARY[row.id].use[brief], total = CRITERIA.reduce((t, c) => t + weights[c], 0)
   const need = sure?.central && (Object.entries(sure.central) as [CriterionId, number][]).sort((a, b) => b[1] - a[1]).slice(0, 2).map(([c]) => CRITERION[c].name.toLowerCase())
   return (
@@ -106,6 +107,7 @@ function Detail({ row, brief, weights, sure, near, part }: { row: Row; brief: Br
             {x?.why[brief]?.[c.id] && <td className="why">{x.why[brief]![c.id]}</td>}
           </tr>
         ))}</tbody></table>
+      {lost && <Lost what="The reason for each score" />}
       {sure && near && <p className="small">First place under {pct(sure.first)} of all priorities. With yours moved up or down by half, it stays in the top five {pct(near.top)} of the time.{need && sure.top > 0 && sure.top < 0.6 ? ` It needs a buyer who cares most about ${need[0]} and ${need[1]}.` : ''}</p>}
       <p className="acts"><a className="act" href={href(`plant/${row.id}`)}>Open the exhibit</a><a className="act" href={href(`pilot/${brief}/${row.id}`)}>Pilot brief</a></p>
     </div>

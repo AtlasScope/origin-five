@@ -78,7 +78,7 @@
 .others { margin-top: 16px } .others li { padding: 8px 0; border-top: 1px solid var(--rule-2) } .others b { font-weight: 600 }
 .ranges { margin-top: 34px } .ranges h3 { font-size: 26px; margin-bottom: 4px }
 .range { padding: 14px 0 12px; border-top: 1px solid var(--rule) } .range h4 { font: 600 15px/1.2 var(--data); font-stretch: 84% }
-.range-row { margin-top: 8px } .range-num b { font-size: 32px; line-height: 1; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap }
+.range-row { margin-top: 8px } .range-num { margin-bottom: 3px } .range-num b { font-size: 32px; line-height: 1; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap }
 .range-line { display: block; position: relative; height: 12px; margin: 5px 0 5px; background: linear-gradient(var(--ink), var(--ink)) 0 50% / 100% 1px no-repeat }
 .range-line i { position: absolute; top: 1px; bottom: 1px; min-width: 3px; background: var(--ink) }
 .ranges .act { margin-top: 14px }
