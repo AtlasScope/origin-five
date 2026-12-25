@@ -9,7 +9,7 @@ from scipy.spatial import Delaunay, cKDTree
 FRAME = (-0.15, 0.0, 20.4, 1.19)
 R0, T0 = rot(0, 0, -83), (-0.45, -4.55, 4.62)  # stalk end up, nipple down
 PROF = [(-4.90, 0), (-4.87, 0.60), (-4.64, 1.50), (-4.05, 2.62), (-2.98, 3.72), (-1.55, 4.42), (0.05, 4.62), (1.65, 4.38), (3.00, 3.69), (4.00, 2.76), (4.66, 1.80), (5.10, 1.11), (5.44, 0.74), (5.74, 0.49), (5.94, 0.25), (6.0, 0)]
-FLAT = 0.78  # the near side is modeled a little flatter than life. Seen from straight above the outline is the same, and the shade keeps its color
+FLAT = 0.68  # the near side is modeled a little flatter than life. Seen from straight above the outline is the same, and the shade keeps its color
 PAPER = np.array([0.914, 0.898, 0.847])
 
 
@@ -211,7 +211,7 @@ def shoot(half=False):
     return out
 
 
-def loose_seed(): return [seed((1.62, 1.16, 1.02), 34, 212, (6.55, -8.15, 1.08), 'loose seed')]
+def loose_seed(): return [seed((1.62, 1.16, 1.02), 30, 212, (-7.35, -8.35, 1.08), 'loose seed')]  # on the lit side, so the scar prints pale
 
 
 def whole(): return shoot() + loose_seed() + [move(m, R0, T0) for m in fruit() + calyx()], FRAME

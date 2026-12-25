@@ -9,10 +9,11 @@
  *
  *   node research/tools/ratings.mjs            check the raw rows and write research/ratings.json
  *   node research/tools/ratings.mjs --splits   print the cells where the first two readers differ
+ *   node research/tools/ratings.mjs --resolve  put real claim keys back where the dossier printed neutral ones (run once, before any record changes)
  */
 import { readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { codes } from './dossier.mjs'
+import { aliases, codes } from './dossier.mjs'
 
 const R = join(import.meta.dirname, '..'), read = (p) => JSON.parse(readFileSync(join(R, p), 'utf8')), BRIEFS = ['sparkling', 'smoothie', 'snack'], RATED = ['function', 'stability', 'handling'], GRADES = ['A', 'B', 'C', 'D']
 const same = (a, b) => a.points === b.points && a.grade === b.grade
@@ -25,6 +26,12 @@ export function agreement(pairs) {
   for (const [a, b] of scored) { O[a][b]++; r[a]++; c[b]++ }
   let seen = 0, chance = 0; for (let i = 0; i < k; i++) for (let j = 0; j < k; j++) { const w = (i - j) ** 2 / (k - 1) ** 2; seen += w * O[i][j]; chance += (w * r[i] * c[j]) / m }
   return { cells: n, exact, scored: m, withinOne: within, kappa: chance > 0 ? +(1 - seen / chance).toFixed(2) : null, knownSplit: pairs.filter(([a, b]) => (a === null) !== (b === null)).length, table }
+}
+
+/** Real claim keys for the neutral ones a dossier prints. */
+export function resolve(raw, recs) {
+  const by = Object.fromEntries(recs.map((r) => [codes(recs.map((x) => x.id))[r.id], Object.fromEntries(Object.entries(aliases(r)).map(([k, shown]) => [shown, k]))]))
+  return Object.fromEntries(Object.entries(raw).map(([k, v]) => [k, BRIEFS.includes(k) ? Object.fromEntries(Object.entries(v).map(([who, rows]) => [who, rows.map((r) => ({ ...r, claims: r.claims.map((c) => by[r.code]?.[c] ?? c) }))])) : v]))
 }
 
 export function merge(raw, recs) {
@@ -52,7 +59,8 @@ export function merge(raw, recs) {
 }
 
 if (process.argv[1] === import.meta.filename) {
-  const raw = read('ratings-raw.json'), recs = readdirSync(join(R, 'plants')).filter((f) => f.endsWith('.json')).sort().map((f) => read(`plants/${f}`)), out = merge(raw, recs)
+  const raw = read('ratings-raw.json'), recs = readdirSync(join(R, 'plants')).filter((f) => f.endsWith('.json')).sort().map((f) => read(`plants/${f}`)), out = merge(resolve(raw, recs), recs)
+  if (process.argv.includes('--resolve')) { writeFileSync(join(R, 'ratings-raw.json'), JSON.stringify(resolve(raw, recs), null, 1) + '\n'); process.exit(0) }
   if (process.argv.includes('--splits')) { for (const s of out.open) console.log(`${s.brief} ${s.code} ${s.criterion}: ${s.a.points}${s.a.grade ?? ''} / ${s.b.points}${s.b.grade ?? ''}`); process.exit(0) }
   out.faults.forEach((f) => console.log('ERROR', f)); console.log(out.agreement)
   if (out.faults.length) process.exit(1)

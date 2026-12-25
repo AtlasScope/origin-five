@@ -46,7 +46,7 @@ def sepal(sk, az, L, W, lift, under, seed, tag):
     wf = PchipInterpolator([0, 0.18, 0.45, 0.66, 0.84, 0.95, 1], [0.56, 0.78, 0.98, 1.0, 0.80, 0.46, 0.0])
     def shape(p, q):
         w = W / 2 * wf(p) * (1 + 0.04 * np.sin(p * 9 + seed)); x, r, nx, nr = sk.at(0.12 + p * L)
-        th = 0.085 * clamp(1 - np.abs(q) ** 2.4) ** 0.5 * clamp(1 - np.abs(2 * p - 1) ** 3.2) ** 0.5 * (1.08 - 0.30 * p) + 0.004; off = 0.085 + under + lift * p ** 1.8 - 0.07 * q * q + 0.02 * np.sin(q * 4 + seed) * p - 0.014 * np.exp(-(q / 0.18) ** 2) * smooth(0.95, 0.4, p); return w, x, r, nx, nr, th, off
+        th = 0.085 * clamp(1 - np.abs(q) ** 2.4) ** 0.5 * clamp(1 - np.abs(2 * p - 1) ** np.where(p < 0.5, 3.2, 1.7)) ** 0.5 + 0.003; off = 0.085 + under + lift * p ** 1.8 - 0.07 * q * q + 0.02 * np.sin(q * 4 + seed) * p - 0.014 * np.exp(-(q / 0.18) ** 2) * smooth(0.95, 0.4, p); return w, x, r, nx, nr, th, off
     def fn(U, V):
         a = V * TAU; q = np.cos(a); w, x, r, nx, nr, th, off = shape(U, q); off = off + np.sin(a) * th; y = r + nr * off; fn.q = q; z = q * w; return x + nx * off, y * math.cos(az) - z * math.sin(az), y * math.sin(az) + z * math.cos(az)
     def col(U, V, P):

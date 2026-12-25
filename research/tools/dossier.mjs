@@ -26,6 +26,12 @@ export function hider(rec) {
   return (s) => { const t = String(s ?? '').replace(plant, '[plant]'); return place ? t.replace(place, '[place]') : t }
 }
 
+/** Some claim keys carry a plant's name. Those are printed as x1, x2 and so on, and ratings.mjs turns them back. */
+export function aliases(rec) {
+  const hide = hider(rec), taken = new Set(Object.keys(rec.claims)); let n = 0
+  return Object.fromEntries(Object.keys(rec.claims).map((k) => { if (hide(k) === k) return [k, k]; do n++; while (taken.has(`x${n}`)); return [k, `x${n}`] }))
+}
+
 /** Small seeded shuffle, so a dossier can be printed again exactly. */
 export function shuffled(list, seed) {
   let s = seed >>> 0; const next = () => { s = (s + 0x6d2b79f5) >>> 0; let t = s; t = Math.imul(t ^ (t >>> 15), t | 1); t ^= t + Math.imul(t ^ (t >>> 7), t | 61); return ((t ^ (t >>> 14)) >>> 0) / 4294967296 }
@@ -38,9 +44,9 @@ const load = () => readdirSync(join(R, 'plants')).filter((f) => f.endsWith('.jso
 export const codes = (ids) => Object.fromEntries(shuffled([...ids].sort(), 2026).map((id, i) => [id, `P${String(i + 1).padStart(2, '0')}`]))
 
 function sheet(rec, brief, code, full) {
-  const hide = hider(rec), b = rec.briefs[brief], out = [`## ${code}`]
+  const hide = hider(rec), shown = aliases(rec), b = rec.briefs[brief], out = [`## ${code}`]
   if (!b) return [...out, `Not proposed for this product: ${hide(rec.briefs.notes?.[brief])}`, ''].join('\n')
-  const quote = (ids = []) => ids.map((k) => { const c = rec.claims[k], s = rec.sources[c.source]; return `   - [${k}] “${hide(c.quote)}” (${s.type ?? 'source'} ${s.year ?? 'no year'}, read: ${s.read ?? 'not stated'}${c.at ? `, ${hide(c.at)}` : ''})` }), used = new Set()
+  const quote = (ids = []) => ids.map((k) => { const c = rec.claims[k], s = rec.sources[c.source]; return `   - [${shown[k]}] “${hide(c.quote)}” (${s.type ?? 'source'} ${s.year ?? 'no year'}, read: ${s.read ?? 'not stated'}${c.at ? `, ${hide(c.at)}` : ''})` }), used = new Set()
   const block = (title, x) => { if (!x?.text) return; out.push(`**${title}.** ${hide(x.text)}`, ...quote(x.claims)); x.claims?.forEach((k) => used.add(k)) }
   out.push(`**Form.** ${hide(rec.forms.find((f) => f.id === b.form)?.label ?? b.form)}`, `**Job in this product.** ${hide(b.job)}`)
   block(`Amount per serving${b.use.amount === null ? '' : `, ${b.use.amount} g`} (${b.use.basis})`, b.use)

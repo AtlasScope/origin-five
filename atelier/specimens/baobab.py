@@ -52,7 +52,7 @@ def base(u, a, inset=0.0):
     return P + N * (0.10 * np.cos(5 * a + 0.5 + 0.10 * x) * mid + 0.30 * fbm(P, 0.17, 2, 3) - inset)[..., None], N
 
 
-def worn(P): return smooth(0.10, 0.46, fbm(P * (0.42, 1.25, 1.25), 0.55, 5, 9, 0.62))
+def worn(P): return smooth(0.235, 0.315, fbm(P * (0.36, 1.25, 1.25), 0.55, 4, 9, 0.55) + 0.050 * noise(P * (0.6, 1, 1), 4.0, 3) + 0.030 * noise(P, 9.0, 8))  # where the velvet has rubbed off
 
 
 def nap(P): return 0.016 * noise(P, 6.0, 4) + 0.010 * noise(P, 11.0, 5) + 0.030 * fbm(P * (0.5, 1, 1), 1.3, 3, 6) - 0.022 * worn(P)
@@ -60,7 +60,7 @@ def nap(P): return 0.016 * noise(P, 6.0, 4) + 0.010 * noise(P, 11.0, 5) + 0.030 
 
 def skin_color(P, N):
     f = fbm(P * (0.7, 1, 1), 0.24, 4, 2); c = mix(dye('#8f8f4c'), dye('#b7a568'), smooth(-0.28, 0.34, f + 0.02 * P[..., 0])); c = c * (1 + 0.16 * noise(P, 6.0, 4) + 0.10 * noise(P, 2.4, 7))[..., None]
-    c = mix(c, dye('#6b5d38'), 0.72 * worn(P)); return mix(c, dye('#d8cc97'), 0.62 * (1 - np.abs(N[..., 2])) ** 2.6)  # velvet pales where the nap is seen edge on
+    c = mix(c, dye('#5f5131'), 0.80 * worn(P)); return mix(c, dye('#d8cc97'), 0.62 * (1 - np.abs(N[..., 2])) ** 2.6)  # velvet pales where the nap is seen edge on
 
 
 def outline(n=1100):
@@ -75,13 +75,7 @@ def pod(half=False):
         def fn(U, V):
             P, N = base(U, a0 + V * (a1 - a0)); fn.P, fn.N = P, N; Q = bend(P + N * (nap(P) * smooth(0, 0.01, U) * smooth(1, 0.99, U))[..., None]); return Q[..., 0], Q[..., 1], np.minimum(Q[..., 2], knife(Q[..., 0], Q[..., 1]) - 0.16) if half else Q[..., 2]
         return surface(fn, nu, nv, lambda U, V, P: skin_color(fn.P, fn.N), tag='pod', gloss=0.05)
-    return [patch(300, 300, math.pi - 0.3, TAU + 0.3)] + ([] if half else [patch(900, 560, -0.08, math.pi + 0.08)]) + [fringe()]
-
-
-def fringe(n=520, seed=6):
-    """The nap seen in profile: short hairs standing off the outline."""
-    rng = np.random.default_rng(seed); o, m = outline(2400); k = rng.integers(0, len(o), n); a = rng.normal(0.30, 0.40, n); d = m[k] / np.linalg.norm(m[k], axis=1, keepdims=True); d = np.stack([d[:, 0] * np.cos(a) - d[:, 1] * np.sin(a), d[:, 0] * np.sin(a) + d[:, 1] * np.cos(a)], -1); keep = rng.random(n) < 0.15 + 0.85 * smooth(-0.15, 0.35, noise(np.stack([o[k, 0], o[k, 1], 0 * a], -1), 0.9, 5)); L = np.where(keep, rng.uniform(0.05, 0.15, n), 0.0)[:, None]; w = np.stack([-d[:, 1], d[:, 0]], -1) * 0.010; p = o[k] - d * 0.05; z = rng.uniform(-0.6, 0.1, n)
-    v = np.stack([p - w, p + w, p + d * (L + 0.05) + w * 0.3, p + d * (L + 0.05) - w * 0.3], 1).reshape(-1, 2); return dict(v=np.concatenate([v, np.repeat(z, 4)[:, None]], 1), f=np.arange(4 * n).reshape(-1, 4), c=np.repeat(mix(dye('#cabb82'), dye('#a89a5e'), rng.random(n)), 4, 0), tag='pod', gloss=0.05)
+    return [patch(300, 300, math.pi - 0.3, TAU + 0.3)] + ([] if half else [patch(900, 560, -0.08, math.pi + 0.08)])
 
 
 # ------------------------------------------------------------ stalk and calyx

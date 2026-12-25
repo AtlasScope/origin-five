@@ -1,11 +1,11 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { codes, hider, shuffled } from '../research/tools/dossier.mjs'
-import { agreement, merge } from '../research/tools/ratings.mjs'
+import { aliases, codes, hider, shuffled } from '../research/tools/dossier.mjs'
+import { agreement, merge, resolve } from '../research/tools/ratings.mjs'
 
 const ids = ['aaa', 'bbb', 'ccc']
-const rec = (id) => ({ id, briefs: { sparkling: {}, smoothie: null, snack: null }, claims: { c1: {}, c2: {} } })
+const rec = (id) => ({ id, common: `Plant ${id}`, scientific: `${id} species`, otherNames: [], places: [], briefs: { sparkling: {}, smoothie: null, snack: null }, claims: { c1: {}, c2: {} } })
 const row = (id, criterion, points, grade, claims = ['c1'], why = 'Kept most of its color for a month in the dark.') => ({ code: codes(ids)[id], criterion, points, grade, why, claims })
 const full = (points, grade) => ids.flatMap((id) => ['function', 'stability', 'handling'].map((c) => row(id, c, points, grade)))
 const raw = (first, second, third) => ({ date: '2026-12-25', sparkling: { first, second, third }, smoothie: {}, snack: {} })
@@ -20,9 +20,16 @@ test('no published dossier gives a plant away by name', () => {
   const dir = new URL('../research/plants/', import.meta.url)
   for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
     const r = JSON.parse(readFileSync(new URL(f, dir), 'utf8')), hide = hider(r), genus = r.scientific.split(' ')[0], said = JSON.stringify([r.briefs, r.behavior, r.unknowns, Object.values(r.claims).map((c) => [c.quote, c.at])])
-    const plain = said.replace(/"form":"[^"]*"/g, ''), out = hide(plain)
+    const plain = said.replace(/"form":"[^"]*"/g, ''), out = hide(plain), shown = Object.values(aliases(r))
+    assert.equal(new Set(shown).size, shown.length, `${r.id}: two claims share a label`); for (const k of shown) assert.equal(hide(k), k, `${r.id}: label ${k}`)
     for (const w of [r.common, genus]) assert.doesNotMatch(out, new RegExp(`(?<!\\p{L})${w}(?!\\p{L})`, 'iu'), `${r.id}: ${w}`)
   }
+})
+
+test('neutral claim labels turn back into the real ones', () => {
+  const r = { ...rec('aaa'), common: 'Lucuma', scientific: 'Lucuma bifera', otherNames: [], places: [], claims: { 'kb-lucuma': {}, x1: {}, plain: {} } }
+  assert.deepEqual(aliases(r), { 'kb-lucuma': 'x2', x1: 'x1', plain: 'plain' })
+  const out = resolve({ date: 'd', sparkling: { first: [{ code: codes(['aaa']).aaa, claims: ['x2', 'plain'] }] } }, [r]); assert.deepEqual(out.sparkling.first[0].claims, ['kb-lucuma', 'plain'])
 })
 
 test('codes stay put and orders repeat for a seed', () => {
