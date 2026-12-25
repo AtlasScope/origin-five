@@ -10,7 +10,7 @@ import { DAILY_VALUE, type Nutrient } from '../engine/units.ts'
 import { Bench } from './Bench'
 import { Fading } from './Fading'
 import { Globe, loadGeo, type Pin } from '../globe/Globe'
-import { Knife } from '../press/Knife'
+import { Knife, type PlatePart } from '../press/Knife'
 import { Molecule, type Shape } from '../press/Molecule'
 import { href } from '../router'
 import { set, useStore } from '../store'
@@ -23,7 +23,7 @@ import { Bar, Swatch, Textures } from '../ui/Texture'
 import shapes from '../data/molecules.json'
 import labels from '../data/labels.json'
 
-const SHAPES = shapes as unknown as Record<string, Shape>, LABELS = labels as Record<string, { whole: string; section: string; parts?: string[] }>
+const SHAPES = shapes as unknown as Record<string, Shape>, LABELS = labels as unknown as Record<string, { whole: string; section: string; width?: number; note?: string; parts?: PlatePart[] }>
 const Acid = lazy(() => import('./Acid'))
 
 export function ExhibitPage({ id }: { id: string }) {
@@ -33,10 +33,10 @@ export function ExhibitPage({ id }: { id: string }) {
   const seq = [...order.filter((r) => r.open), ...order.filter((r) => !r.open)].map((r) => r.id), rest = PLATES.map((r) => r.id).filter((r) => !seq.includes(r)), all = [...seq, ...rest], next = all[(all.indexOf(id) + 1) % all.length]
   if (!p) return <div className="wrap"><h1>No such plate</h1><p><a href="#/">Back to the atlas</a></p></div>
   const stops = useMemo(() => (x ? [['inside', 'What is inside'], ['bench', 'One serving'], x.color && ['acid', 'Acid and color'], x.fading && ['fading', 'Fading'], ['behaves', 'Behavior'], ['people', 'People'], ['safety', 'Safety'], ['rules', 'Rules'], ['places', 'Growing'], ['unknown', 'Unknowns'], ['sources', 'Sources']].filter((s): s is string[] => !!s).map(([id, name]) => ({ id, name })) : []), [x])
-  const words = LABELS[id] ?? { whole: `${p.name}, whole`, section: `${p.name}, cut open` }
+  const words: (typeof LABELS)[string] = LABELS[id] ?? { whole: `${p.name}, whole`, section: `${p.name}, cut open` }
   const head = (
     <div className="ex-first">
-      <div className="ex-plate"><Knife id={id} whole={words.whole} section={words.section} /></div>
+      <div className="ex-plate"><Knife id={id} whole={words.whole} section={words.section} parts={words.parts} cm={words.width} /></div>
       <div className="ex-say wrap">
         <header><h1>{p.name}</h1><p className="latin">{x?.scientific ?? p.latin}</p></header>
         {x && <><p className="hook">{x.hook.text}<Cite of={x.hook.claims} /></p><p>{x.summary.text}<Cite of={x.summary.claims} /></p></>}
@@ -80,6 +80,7 @@ function Label({ x }: { x: Exhibit }) {
         <div><dt>Family</dt><dd>{x.family}</dd></div>
         {x.otherNames.length > 0 && <div><dt>Also called</dt><dd>{x.otherNames.slice(0, 4).map((n, i) => <span key={n.name}>{i > 0 && ', '}<i>{n.name}</i> ({n.where})<Cite of={n.claims} /></span>)}</dd></div>}
         {x.first && <div><dt>Oldest pressed specimen we found</dt><dd>{x.first.date}, {x.first.place}.{x.first.collector ? ` ${x.first.collector}.` : ''}{x.first.sure ? '' : ' Probably.'} <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a>{x.first.note && <span className="small"> {x.first.note}</span>}</dd></div>}
+        {LABELS[x.id]?.note && <div><dt>The plate</dt><dd>{LABELS[x.id].note}</dd></div>}
         <div><dt>US foods naming it</dt><dd>{SUMMARY[x.id].labels === 0 ? 'None of 466,727' : `${SUMMARY[x.id].labels.toLocaleString('en-US')} of 466,727`}</dd></div>
       </dl>
       <p className="label-no data">Plate {p.no}</p>

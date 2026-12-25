@@ -10,6 +10,14 @@
 .knife-key input { appearance: none; -webkit-appearance: none; width: 100%; height: 44px; margin: 0; background: linear-gradient(var(--ink), var(--ink)) center / 100% 1px no-repeat; cursor: pointer }
 .knife-key input::-webkit-slider-thumb { -webkit-appearance: none; width: 4px; height: 24px; background: var(--ink); box-shadow: 0 0 0 5px var(--paper) }
 .knife-key input::-moz-range-thumb { width: 4px; height: 24px; background: var(--ink); border: 0; border-radius: 0; box-shadow: 0 0 0 5px var(--paper) }
+/* Part names: numbers with a key on a phone, words on the plate at a desk. */
+.parts { position: absolute; inset: 0; pointer-events: none; container-type: inline-size } .parts svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible }
+.parts path { fill: none; stroke: var(--ink); stroke-width: 1.2; vector-effect: non-scaling-stroke; opacity: 0; transition: opacity 0.25s } .parts .halo { stroke: var(--paper); stroke-width: 3.6 } .parts [data-on] path { opacity: 1 } .parts [data-on] .halo { opacity: 0.8 }
+.part-dot { position: absolute; width: 5px; height: 5px; margin: -2.5px; border-radius: 50%; background: var(--ink); box-shadow: 0 0 0 1.5px var(--paper) }
+.part-name { position: absolute; transform: translateY(-50%); line-height: 1; white-space: nowrap } .part-name i { position: absolute; left: -9.5px; top: -9.5px; width: 19px; height: 19px; border-radius: 50%; background: var(--ink); color: var(--paper); font-size: 12px; font-weight: 640; line-height: 19px; font-style: normal; text-align: center; box-shadow: 0 0 0 2px var(--paper) } .part-name b { display: none }
+.part-dot, .part-name { opacity: 0; transition: opacity 0.25s } .part-dot[data-on], .part-name[data-on] { opacity: 1 }
+.knife-foot { display: flex; align-items: flex-end; gap: 6px 20px; padding: 4px var(--pad) 0 } .knife-foot ol { display: flex; flex-wrap: wrap; gap: 2px 13px; flex: 1 } .knife-foot li { color: var(--ink-3); transition: color 0.25s } .knife-foot li[data-on] { color: var(--ink) } .knife-foot li i { font-style: normal; font-weight: 640; margin-right: 4px }
+.scale { flex: none; margin-left: auto; display: grid; justify-items: center; gap: 2px; color: var(--ink) } .scale i { height: 6px; border: solid var(--ink); border-width: 0 1px 1px }
 .molecule { width: 100%; height: 100%; position: relative; touch-action: pan-y; cursor: grab }
 .molecule canvas { width: 100%; height: 100% }
 
@@ -111,11 +119,13 @@
   .ex-rest { max-width: 760px; margin-inline: auto }
 }
 @media (max-height: 520px) { .finder { position: static } .exhibit h2[id] { scroll-margin-top: 14px } }
-@media (min-width: 620px) and (max-height: 520px) { .ex-plate .knife-plate { max-height: calc(100svh - 110px); aspect-ratio: auto !important; height: calc(100svh - 110px) } }
+@media (min-width: 620px) and (max-height: 520px) { .ex-plate .knife-plate { height: calc(100svh - 110px); width: auto; margin-inline: auto } }
 @media (min-width: 1000px) and (min-height: 521px) {
   .ex-first { grid-template-columns: minmax(0, 1fr) minmax(0, 620px); column-gap: 56px; max-width: 1480px; margin: 0 auto; padding: 0 var(--pad) }
   .ex-say { padding: 0 } .ex-say header { padding-top: 5vh }
-  .ex-plate { padding-top: 4vh } .ex-plate .knife { max-width: calc(100svh - 150px); margin: 0 auto }
+  .ex-plate { padding-top: 4vh } .ex-plate .knife { max-width: calc((100svh - 196px) * var(--ratio)); margin: 0 auto }
+  .part-name i { display: none } .part-name b { display: block; position: absolute; top: 0; transform: translateY(-50%); font: 600 clamp(12px, 2.52cqw, 15px)/1.1 var(--data); font-stretch: 84%; padding: 2px 5px; background: rgb(from var(--paper) r g b / 0.86) } .part-name.r b { left: 0 } .part-name.l b { right: 0 }
+  .knife-foot ol { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%) } .knife-foot { padding-top: 6px }
   .ex-say h1 { font-size: clamp(64px, 6.2vw, 96px) } .ex-say .latin { font-size: 27px } .hook { font-size: 33px }
   .exhibit h2 { font-size: 46px }
   .label { grid-template-columns: 190px 1fr; padding: 18px 22px } .label .globe { width: 190px; height: 190px; grid-row: 1 / 8 } .label dl > div, .label dl > div:nth-child(-n + 2) { grid-column: 2; padding: 6px 0; border-top: 1px solid var(--rule); grid-row: auto; align-self: stretch } .label dl > div:first-child { border: 0 }

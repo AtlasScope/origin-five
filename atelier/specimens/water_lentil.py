@@ -28,10 +28,11 @@ def veins(x, y, L, W):
     return np.minimum(np.abs(y) + end * 0.5, np.abs(np.abs(y) - side) + end)
 
 
-def chambers(x, y, rho, seed):
-    """Distance in cm to the nearest wall between two air chambers (up to 0.3 mm wide, smaller toward the margin)."""
-    rng = np.random.default_rng(seed); a = 0.0295; gx, gy = np.meshgrid(np.arange(-10, 11), np.arange(-8, 9)); pts = np.stack([(gx + 0.5 * (gy % 2)) * a, gy * a * 0.866], -1).reshape(-1, 2) + rng.uniform(-0.25, 0.25, (21 * 17, 2)) * a
-    k = 1 + 0.14 * rho ** 4; q = np.stack([x * k, y * k], -1); d, i = cKDTree(pts).query(q, k=3); p = pts[i]; f = lambda j: (d[..., j] ** 2 - d[..., 0] ** 2) / (2 * np.linalg.norm(p[..., j, :] - p[..., 0, :], axis=-1)); return np.minimum(f(1), f(2))
+def chambers(x, y, rho, seed, W):
+    """Distance in cm to the nearest wall between two air chambers. This species has 13 to 15 across its widest part, all about one size;
+    the flat form of Lemna gibba has only 7 or 8 (de Sloover 1966, cited by de Lange and Pieterse 1973)."""
+    rng = np.random.default_rng(seed); a = W / 11.0; gx, gy = np.meshgrid(np.arange(-15, 16), np.arange(-12, 13)); pts = np.stack([(gx + 0.5 * (gy % 2)) * a, gy * a * 0.866], -1).reshape(-1, 2) + rng.uniform(-0.25, 0.25, (31 * 25, 2)) * a
+    k = 1 + 0.06 * rho ** 4; q = np.stack([x * k, y * k], -1); d, i = cKDTree(pts).query(q, k=3); p = pts[i]; f = lambda j: (d[..., j] ** 2 - d[..., 0] ** 2) / (2 * np.linalg.norm(p[..., j, :] - p[..., 0, :], axis=-1)); return np.minimum(f(1), f(2))
 
 
 def frond(name, knife=None):
@@ -48,18 +49,18 @@ def frond(name, knife=None):
         turn = clamp((r - 0.945) / 0.055); return EDGE * (0.5 + 0.5 * np.sqrt(1 - turn ** 2)) + CROWN * (1 - r ** 2.4) + 0.0011 * np.exp(-(y / (0.05 * W)) ** 2) * smooth(0.95, 0.5, r) + 0.0011 * fbm(np.stack([x, y, 0 * x + seed], -1), 7, 2)
     curl = lambda g, r: 0.0036 * np.exp(-np.abs(g) / 0.012) * smooth(0.95, 0.88, r)  # the freed edge of the skin stands up a little
     def upper(U, V):
-        x, y = plan(U, V); r = rho(x, y); nv = veins(x, y, L, W); w = chambers(x, y, r, seed); v = np.exp(-(nv / 0.0022) ** 2) * smooth(1, 0.8, r); g = gap(x, y) if knife else 0 * x - 1
-        mem.update(x=x, y=y, r=r, v=v, w=w, g=g); return place(x, y, top(x, y, r) - 0.0005 * v + 0.0002 * smooth(0.001, 0.008, w) + (curl(g, r) if knife else 0))
+        x, y = plan(U, V); r = rho(x, y); nv = veins(x, y, L, W); w = chambers(x, y, r, seed, W); v = np.exp(-(nv / 0.0022) ** 2) * smooth(1, 0.8, r); g = gap(x, y) if knife else 0 * x - 1
+        mem.update(x=x, y=y, r=r, v=v, w=w, g=g); return place(x, y, top(x, y, r) - 0.0005 * v + 0.0002 * smooth(0.001, 0.006, w) + (curl(g, r) if knife else 0))
     def skin(U, V, P):
-        m = mem; r = m['r']; n = fbm(P + seed, 7, 3); base = mix(mix('#4f8f1e', '#79b134', clamp(0.5 + 0.9 * n + 0.22 * math.sin(seed * 2.1))), '#9cc746', young * 0.8); base = mix(base, '#3f7917', 0.42 * smooth(0.10 * L, -0.45 * L, m['x']) * (1 - young)); base = mix(base, '#a6cf5c', 0.17 * smooth(0.002, 0.009, m['w']) * smooth(0.98, 0.8, r)); base = mix(base, '#b9d873', 0.75 * smooth(0.930, 0.975, r)); base = mix(base, '#cfe292', 0.42 * m['v'])
-        a = math.radians(128) - math.radians(head); e, k = 2 * m['x'] / L, 2 * m['y'] / W; q = np.hypot(e, k) + 1e-9; side = (e * math.cos(a) + k * math.sin(a)) / q; wet = np.exp(-((r - 0.76 + 0.05 * n) / 0.085) ** 2) * smooth(0.62, 0.97, side + 0.10 * n) * (0.62 + 0.38 * smooth(0.001, 0.006, m['w'])) * (1 - 0.5 * m['v']); return mix(base, '#f4f8e0', 0.66 * wet)
+        m = mem; r = m['r']; n = fbm(P + seed, 7, 3); base = mix(mix('#4f8f1e', '#79b134', clamp(0.5 + 0.9 * n + 0.22 * math.sin(seed * 2.1))), '#9cc746', young * 0.8); base = mix(base, '#3f7917', 0.42 * smooth(0.10 * L, -0.45 * L, m['x']) * (1 - young)); base = mix(base, '#a6cf5c', 0.17 * smooth(0.0015, 0.0065, m['w']) * smooth(0.98, 0.8, r)); base = mix(base, '#b9d873', 0.75 * smooth(0.930, 0.975, r)); base = mix(base, '#cfe292', 0.42 * m['v'])
+        a = math.radians(128) - math.radians(head); e, k = 2 * m['x'] / L, 2 * m['y'] / W; q = np.hypot(e, k) + 1e-9; side = (e * math.cos(a) + k * math.sin(a)) / q; wet = np.exp(-((r - 0.76 + 0.05 * n) / 0.085) ** 2) * smooth(0.62, 0.97, side + 0.10 * n) * (0.62 + 0.38 * smooth(0.0008, 0.0045, m['w'])) * (1 - 0.5 * m['v']); return mix(base, '#f4f8e0', 0.66 * wet)
     def under(U, V): x, y = plan(U, V); r = rho(x, y); return place(x, y, EDGE * 0.5 - (EDGE * 0.5 + BELLY * (1 - r ** 3)) * np.sqrt(clamp(1 - clamp((r - 0.93) / 0.07) ** 2)))
     n = (640, 470) if knife else (300, 230); t = surface(upper, *n, skin, tag=name, gloss=0.55, sss=0.004); out = [surface(under, 160, 130, lambda U, V, P: mix('#9cc255', '#bcd785', V), tag=name, gloss=0.3)]
     if not knife: return out + [t]
     f = t['f']; G, R = mem['g'].reshape(-1)[f], mem['r'].reshape(-1)[f]; rim = (R > 0.948).all(1); out.append({**t, 'f': f[(G < 0).any(1) | rim]})
     def bed(U, V):  # the bared tissue: each chamber is a well between thin green walls
-        x, y = plan(U, V); r = rho(x, y); nv = veins(x, y, L, W); w = chambers(x, y, r, seed); node = smooth(0.0125, 0.0175, np.hypot(x + 0.27 * L, y)); o = smooth(0.0012, 0.0030, w) * smooth(0.925, 0.900, r) * node * smooth(0.0030, 0.0050, nv)
-        mem.update(r=r, o=o, v=np.exp(-(nv / 0.0030) ** 2) * smooth(1, 0.8, r) + 1 - node); return place(x, y, top(x, y, r) - 0.0035 * smooth(0.955, 0.935, r) - 0.0085 * o)
+        x, y = plan(U, V); r = rho(x, y); nv = veins(x, y, L, W); w = chambers(x, y, r, seed, W); node = smooth(0.0125, 0.0175, np.hypot(x + 0.27 * L, y)); o = smooth(0.0008, 0.0023, w) * smooth(0.925, 0.900, r) * node * smooth(0.0030, 0.0050, nv)
+        mem.update(r=r, o=o, v=np.exp(-(nv / 0.0030) ** 2) * smooth(1, 0.8, r) + 1 - node); return place(x, y, top(x, y, r) - 0.0035 * smooth(0.955, 0.935, r) - 0.0066 * o)
     def tissue(U, V, P): m = mem; q = np.where((m['o'] > 0.35)[..., None], mix('#c3dc92', '#f8f9ea', smooth(0.45, 1.0, m['o'])), mix('#62992a', '#e6edb6', clamp(m['v']))); return mix(q, '#4a861e', smooth(0.918, 0.934, m['r']))
     b = surface(bed, *n, tissue, tag=name + '-cut', gloss=0.25); out.append({**b, 'f': f[(G > -0.004).any(1) & ~rim]})
     q = np.linspace(-W / 2, W / 2, 4001); ok = rho(line(q), q) < 0.95; q0, q1 = q[ok][[0, -1]]

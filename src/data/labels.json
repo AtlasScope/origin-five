@@ -1,1 +1,1298 @@
-{}
+{
+"acerola": {
+"whole": "Three acerola fruits on a leafy twig, with a fringed pink flower and three loose stones",
+"section": "One fruit cut across and one cut lengthwise, showing the winged stones inside",
+"width": 10.3,
+"note": "One scale throughout; the fruits are 2.1 to 2.5 cm across. The inside of the sawn stones is inferred from related plants.",
+"parts": [
+{
+"text": "Fringed petal",
+"x": 0.868,
+"y": 0.429,
+"ax": 0.868,
+"ay": 0.0642,
+"side": "l"
+},
+{
+"text": "Whole stone",
+"x": 0.7095,
+"y": 0.6205,
+"ax": 0.858,
+"ay": 0.6396,
+"side": "r"
+},
+{
+"text": "Juicy orange flesh",
+"x": 0.525,
+"y": 0.688,
+"ax": 0.638,
+"ay": 0.8566,
+"side": "r"
+},
+{
+"text": "One seed per stone",
+"x": 0.459,
+"y": 0.636,
+"ax": 0.568,
+"ay": 0.9132,
+"side": "r"
+},
+{
+"text": "Thin red skin",
+"x": 0.465,
+"y": 0.786,
+"ax": 0.418,
+"ay": 0.9604,
+"side": "l"
+},
+{
+"text": "Winged stone, sawn",
+"x": 0.3935,
+"y": 0.672,
+"ax": 0.238,
+"ay": 0.7623,
+"side": "l"
+}
+]
+},
+"baobab": {
+"whole": "A baobab pod on its stalk, with a seven-part leaf, two pieces of pulp and one clean seed",
+"section": "Inside the woody shell: blocks of chalky pulp, kidney-shaped seeds and reddish strands",
+"width": 23.4,
+"note": "One scale throughout; the pod is 17 cm long. The stalk is cut short and the leaf is drawn small.",
+"parts": [
+{
+"text": "Woody shell",
+"x": 0.458,
+"y": 0.52,
+"ax": 0.618,
+"ay": 0.54,
+"side": "r"
+},
+{
+"text": "Clean seed",
+"x": 0.69,
+"y": 0.849,
+"ax": 0.758,
+"ay": 0.8817,
+"side": "r"
+},
+{
+"text": "Chalky pulp",
+"x": 0.408,
+"y": 0.833,
+"ax": 0.288,
+"ay": 0.965,
+"side": "l"
+},
+{
+"text": "Seed in pulp",
+"x": 0.174,
+"y": 0.563,
+"ax": 0.158,
+"ay": 0.3483,
+"side": "l"
+},
+{
+"text": "Reddish strands",
+"x": 0.318,
+"y": 0.459,
+"ax": 0.218,
+"ay": 0.29,
+"side": "l"
+}
+]
+},
+"black-carrot": {
+"whole": "A whole black carrot with its leafy crown, and two slices",
+"section": "Cut lengthwise: purple outside, a pale line, then a violet to yellow-orange core",
+"width": 19.9,
+"note": "One scale throughout; the root is 18 cm long. The leaves are short young ones. Some black carrots are purple to the center.",
+"parts": [
+{
+"text": "Purple phloem",
+"x": 0.472,
+"y": 0.446,
+"ax": 0.418,
+"ay": 0.4121,
+"side": "l"
+},
+{
+"text": "Cambium line",
+"x": 0.575,
+"y": 0.481,
+"ax": 0.458,
+"ay": 0.3431,
+"side": "l"
+},
+{
+"text": "Crown",
+"x": 0.646,
+"y": 0.337,
+"ax": 0.528,
+"ay": 0.2569,
+"side": "l"
+},
+{
+"text": "Cut leaf stalk",
+"x": 0.727,
+"y": 0.282,
+"ax": 0.538,
+"ay": 0.1793,
+"side": "l"
+},
+{
+"text": "Cambium ring in a slice",
+"x": 0.723,
+"y": 0.727,
+"ax": 0.638,
+"ay": 0.8431,
+"side": "l"
+},
+{
+"text": "Core (xylem)",
+"x": 0.475,
+"y": 0.527,
+"ax": 0.358,
+"ay": 0.481,
+"side": "l"
+}
+]
+},
+"breadfruit": {
+"whole": "A breadfruit on its cut stalk, with one large, deeply lobed leaf",
+"section": "Cut in half: the stalk runs on as a club-shaped core, and each ray is one of the many flowers that fused",
+"width": 36,
+"note": "One scale throughout; the fruit is 19 cm across and the leaf 31 cm long.",
+"parts": [
+{
+"text": "Thin rind",
+"x": 0.601,
+"y": 0.7,
+"ax": 0.728,
+"ay": 0.6966,
+"side": "r"
+},
+{
+"text": "Shrunken ovaries",
+"x": 0.359,
+"y": 0.766,
+"ax": 0.768,
+"ay": 0.7655,
+"side": "r"
+},
+{
+"text": "Creamy flesh",
+"x": 0.47,
+"y": 0.83,
+"ax": 0.508,
+"ay": 0.9638,
+"side": "r"
+},
+{
+"text": "Gaps between flowers",
+"x": 0.2,
+"y": 0.745,
+"ax": 0.208,
+"ay": 0.9638,
+"side": "r"
+},
+{
+"text": "Club-shaped core",
+"x": 0.318,
+"y": 0.61,
+"ax": 0.188,
+"ay": 0.481,
+"side": "l"
+},
+{
+"text": "Cut stalk",
+"x": 0.205,
+"y": 0.4,
+"ax": 0.128,
+"ay": 0.4121,
+"side": "l"
+}
+]
+},
+"butterfly-pea": {
+"whole": "One butterfly pea flower from the front, with a leaf and a young pod",
+"section": "Half the banner petal cut away to show a wing petal, the stamens and the calyx",
+"width": 5.8,
+"note": "The scale fits the flower, drawn 4 cm wide. The leaf and the young pod are drawn smaller than life.",
+"parts": [
+{
+"text": "Bracteole",
+"x": 0.527,
+"y": 0.412,
+"ax": 0.538,
+"ay": 0.3635,
+"side": "r"
+},
+{
+"text": "Calyx tube",
+"x": 0.505,
+"y": 0.475,
+"ax": 0.598,
+"ay": 0.4905,
+"side": "r"
+},
+{
+"text": "Young pod",
+"x": 0.85,
+"y": 0.55,
+"ax": 0.758,
+"ay": 0.5381,
+"side": "l"
+},
+{
+"text": "Wing petal",
+"x": 0.427,
+"y": 0.6,
+"ax": 0.638,
+"ay": 0.6175,
+"side": "r"
+},
+{
+"text": "Anthers",
+"x": 0.583,
+"y": 0.681,
+"ax": 0.678,
+"ay": 0.681,
+"side": "r"
+},
+{
+"text": "Banner petal",
+"x": 0.27,
+"y": 0.72,
+"ax": 0.158,
+"ay": 0.7683,
+"side": "l"
+}
+]
+},
+"cacao-pulp": {
+"whole": "A ripe cacao pod, with three loose beans in their white pulp",
+"section": "The front of the husk lifted away: seeds in rows, each wrapped in white pulp",
+"width": 19.8,
+"note": "One scale throughout; the pod is 19 cm long. We drew the 31 seeds on the near side. More lie behind them.",
+"parts": [
+{
+"text": "Seed in its coat of pulp",
+"x": 0.404,
+"y": 0.508,
+"ax": 0.318,
+"ay": 0.2283,
+"side": "l"
+},
+{
+"text": "Woody stalk",
+"x": 0.746,
+"y": 0.119,
+"ax": 0.758,
+"ay": 0.0425,
+"side": "r"
+},
+{
+"text": "Violet seed inside a cut bean",
+"x": 0.732,
+"y": 0.865,
+"ax": 0.728,
+"ay": 0.954,
+"side": "l"
+},
+{
+"text": "Thick pale husk",
+"x": 0.245,
+"y": 0.413,
+"ax": 0.198,
+"ay": 0.3611,
+"side": "l"
+},
+{
+"text": "Warty skin",
+"x": 0.309,
+"y": 0.289,
+"ax": 0.248,
+"ay": 0.2814,
+"side": "l"
+}
+]
+},
+"canary-seed": {
+"whole": "A ripening head of canary grass with its top leaf, and fifteen loose seeds in their hulls",
+"section": "The head halved along its axis, one white grain in each floret, and four loose seeds opened",
+"width": 4.7,
+"note": "One scale throughout; the loose seeds are 5 to 5.6 mm long. The leaf is drawn short, and the bran thicker than life so it can be seen.",
+"parts": [
+{
+"text": "Winged glume",
+"x": 0.632,
+"y": 0.362,
+"ax": 0.728,
+"ay": 0.3548,
+"side": "r"
+},
+{
+"text": "Brown kernel",
+"x": 0.876,
+"y": 0.834,
+"ax": 0.868,
+"ay": 0.6504,
+"side": "l"
+},
+{
+"text": "Starch",
+"x": 0.768,
+"y": 0.788,
+"ax": 0.768,
+"ay": 0.7026,
+"side": "l"
+},
+{
+"text": "Yellow kernel",
+"x": 0.486,
+"y": 0.861,
+"ax": 0.328,
+"ay": 0.8591,
+"side": "l"
+},
+{
+"text": "Germ",
+"x": 0.341,
+"y": 0.399,
+"ax": 0.248,
+"ay": 0.3635,
+"side": "l"
+},
+{
+"text": "Central axis",
+"x": 0.456,
+"y": 0.4,
+"ax": 0.278,
+"ay": 0.2852,
+"side": "l"
+}
+]
+},
+"finger-lime": {
+"whole": "One finger lime on its thorny twig, with loose juice vesicles",
+"section": "Cut lengthwise: juice vesicles packed inside a thin rind",
+"width": 11,
+"note": "One scale throughout; the fruit is 8.7 cm long, the leaves 2 cm and the spines 9 mm.",
+"parts": [
+{
+"text": "Spine",
+"x": 0.437,
+"y": 0.252,
+"ax": 0.398,
+"ay": 0.29,
+"side": "l"
+},
+{
+"text": "Central axis",
+"x": 0.474,
+"y": 0.551,
+"ax": 0.548,
+"ay": 0.4567,
+"side": "r"
+},
+{
+"text": "Juice vesicle",
+"x": 0.501,
+"y": 0.628,
+"ax": 0.408,
+"ay": 0.69,
+"side": "l"
+},
+{
+"text": "Loose vesicle",
+"x": 0.302,
+"y": 0.743,
+"ax": 0.238,
+"ay": 0.74,
+"side": "l"
+},
+{
+"text": "Thin rind",
+"x": 0.318,
+"y": 0.547,
+"ax": 0.268,
+"ay": 0.5817,
+"side": "l"
+},
+{
+"text": "Stalk",
+"x": 0.189,
+"y": 0.312,
+"ax": 0.138,
+"ay": 0.3483,
+"side": "l"
+}
+]
+},
+"gac": {
+"whole": "A ripe gac on the vine, with a leaf, a tendril, one torn aril and a bare seed",
+"section": "Thick spongy flesh around oily red arils, two of them sliced to show the seed",
+"width": 21.4,
+"note": "One scale throughout; the fruit is 14 cm long with its spines, which are spaced a little wider than life.",
+"parts": [
+{
+"text": "Oily red aril",
+"x": 0.447,
+"y": 0.52,
+"ax": 0.758,
+"ay": 0.5211,
+"side": "r"
+},
+{
+"text": "Spongy flesh",
+"x": 0.56,
+"y": 0.6,
+"ax": 0.758,
+"ay": 0.6037,
+"side": "r"
+},
+{
+"text": "Torn aril",
+"x": 0.727,
+"y": 0.735,
+"ax": 0.848,
+"ay": 0.6679,
+"side": "r"
+},
+{
+"text": "Bare seed",
+"x": 0.852,
+"y": 0.905,
+"ax": 0.778,
+"ay": 0.9615,
+"side": "l"
+},
+{
+"text": "Sliced seed",
+"x": 0.276,
+"y": 0.611,
+"ax": 0.148,
+"ay": 0.8239,
+"side": "l"
+},
+{
+"text": "Soft spines",
+"x": 0.117,
+"y": 0.56,
+"ax": 0.108,
+"ay": 0.4385,
+"side": "l"
+}
+]
+},
+"grains-of-paradise": {
+"whole": "A pod of grains of paradise with its beak, one leaf and loose seeds",
+"section": "A thin fibrous husk around white pulp packed with angular red-brown seeds",
+"width": 11.1,
+"note": "One scale throughout; the pod is 5.8 cm long without its beak, and the loose seeds 3.3 to 4.2 mm. The leaf is drawn short.",
+"parts": [
+{
+"text": "Thin fibrous husk",
+"x": 0.327,
+"y": 0.441,
+"ax": 0.228,
+"ay": 0.2088,
+"side": "l"
+},
+{
+"text": "Beak left by the calyx",
+"x": 0.655,
+"y": 0.241,
+"ax": 0.708,
+"ay": 0.1737,
+"side": "r"
+},
+{
+"text": "Seeds, 3 to 4 mm",
+"x": 0.57,
+"y": 0.563,
+"ax": 0.718,
+"ay": 0.5596,
+"side": "r"
+},
+{
+"text": "Sliced seed, white inside",
+"x": 0.449,
+"y": 0.557,
+"ax": 0.628,
+"ay": 0.6123,
+"side": "r"
+},
+{
+"text": "Loose seed, cut",
+"x": 0.696,
+"y": 0.823,
+"ax": 0.668,
+"ay": 0.9105,
+"side": "l"
+},
+{
+"text": "White pulp",
+"x": 0.365,
+"y": 0.618,
+"ax": 0.428,
+"ay": 0.7965,
+"side": "r"
+}
+]
+},
+"haskap": {
+"whole": "Haskap berries hanging in pairs below their leaves",
+"section": "Cut lengthwise: two ovaries with tiny flat seeds, wrapped in one fleshy cup",
+"width": 10.8,
+"note": "One scale throughout; the berries are 2.5 to 2.8 cm long, a large cultivated size. The size of the seeds is our estimate.",
+"parts": [
+{
+"text": "Seed",
+"x": 0.732,
+"y": 0.698,
+"ax": 0.898,
+"ay": 0.6768,
+"side": "r"
+},
+{
+"text": "Rimmed tip",
+"x": 0.584,
+"y": 0.77,
+"ax": 0.588,
+"ay": 0.9179,
+"side": "r"
+},
+{
+"text": "Ovary",
+"x": 0.283,
+"y": 0.897,
+"ax": 0.208,
+"ay": 0.9625,
+"side": "l"
+},
+{
+"text": "Waxy bloom",
+"x": 0.425,
+"y": 0.545,
+"ax": 0.268,
+"ay": 0.6679,
+"side": "l"
+},
+{
+"text": "Fused bracts",
+"x": 0.256,
+"y": 0.56,
+"ax": 0.198,
+"ay": 0.5429,
+"side": "l"
+}
+]
+},
+"jagua": {
+"whole": "A jagua fruit on its twig, with one leaf and a spill of blue juice",
+"section": "Cream flesh turning blue where it meets air, around a core packed with flat seeds",
+"width": 19,
+"note": "One scale throughout; the fruit is 10.4 by 8.9 cm. The whole fruit leans toward you and the cut face lies flat, so their outlines differ a little.",
+"parts": [
+{
+"text": "Spilled blue juice",
+"x": 0.741,
+"y": 0.801,
+"ax": 0.748,
+"ay": 0.8827,
+"side": "r"
+},
+{
+"text": "Flesh turning blue in air",
+"x": 0.497,
+"y": 0.594,
+"ax": 0.638,
+"ay": 0.725,
+"side": "r"
+},
+{
+"text": "Flat seeds",
+"x": 0.43,
+"y": 0.588,
+"ax": 0.528,
+"ay": 0.8827,
+"side": "r"
+},
+{
+"text": "Calyx tube",
+"x": 0.27,
+"y": 0.81,
+"ax": 0.238,
+"ay": 0.8651,
+"side": "l"
+},
+{
+"text": "Central core",
+"x": 0.332,
+"y": 0.582,
+"ax": 0.158,
+"ay": 0.7688,
+"side": "l"
+},
+{
+"text": "Firm cream flesh",
+"x": 0.154,
+"y": 0.533,
+"ax": 0.158,
+"ay": 0.2872,
+"side": "r"
+}
+]
+},
+"kakadu-plum": {
+"whole": "Three ripe Kakadu plums on their spike below a crown of leaves",
+"section": "Thin pale flesh around one woody stone, left whole in one fruit and sawn in the other",
+"width": 10,
+"note": "The scale fits the fruits and stones. The leaves are drawn at about a quarter of that scale, and the twig is reduced too.",
+"parts": [
+{
+"text": "Short beak",
+"x": 0.742,
+"y": 0.706,
+"ax": 0.868,
+"ay": 0.6255,
+"side": "r"
+},
+{
+"text": "Thin flesh",
+"x": 0.595,
+"y": 0.8,
+"ax": 0.718,
+"ay": 0.8618,
+"side": "r"
+},
+{
+"text": "Sawn stone wall",
+"x": 0.506,
+"y": 0.858,
+"ax": 0.458,
+"ay": 0.9255,
+"side": "l"
+},
+{
+"text": "Kernel",
+"x": 0.514,
+"y": 0.778,
+"ax": 0.378,
+"ay": 0.8709,
+"side": "l"
+},
+{
+"text": "Woody stone",
+"x": 0.356,
+"y": 0.6,
+"ax": 0.248,
+"ay": 0.6709,
+"side": "l"
+}
+]
+},
+"kokum": {
+"whole": "Two kokum fruits, one on the twig, with a leaf and two pieces of dried rind",
+"section": "Cut lengthwise and across: thick crimson rind, juicy white pulp and a ring of seven seeds",
+"width": 11,
+"note": "One scale throughout; the fruits are 3.9 and 3.5 cm wide.",
+"parts": [
+{
+"text": "White pulp",
+"x": 0.412,
+"y": 0.48,
+"ax": 0.448,
+"ay": 0.368,
+"side": "r"
+},
+{
+"text": "Dried rind",
+"x": 0.315,
+"y": 0.79,
+"ax": 0.168,
+"ay": 0.818,
+"side": "l"
+},
+{
+"text": "Seed kernel",
+"x": 0.362,
+"y": 0.489,
+"ax": 0.178,
+"ay": 0.728,
+"side": "l"
+},
+{
+"text": "Crimson rind",
+"x": 0.14,
+"y": 0.535,
+"ax": 0.138,
+"ay": 0.648,
+"side": "l"
+},
+{
+"text": "Whole seed",
+"x": 0.219,
+"y": 0.52,
+"ax": 0.128,
+"ay": 0.378,
+"side": "l"
+},
+{
+"text": "Sepal",
+"x": 0.297,
+"y": 0.345,
+"ax": 0.208,
+"ay": 0.308,
+"side": "l"
+}
+]
+},
+"lucuma": {
+"whole": "A ripening lucuma under its leaves, with one loose seed",
+"section": "Dry, yolk-yellow flesh under thin skin, with two glossy seeds, one turned to show its pale scar",
+"width": 20.4,
+"note": "The scale fits the fruit, 11 cm long, and the seeds. The leaves are drawn at about half size.",
+"parts": [
+{
+"text": "Glossy seed",
+"x": 0.557,
+"y": 0.69,
+"ax": 0.848,
+"ay": 0.6958,
+"side": "r"
+},
+{
+"text": "Thin skin",
+"x": 0.692,
+"y": 0.64,
+"ax": 0.758,
+"ay": 0.6454,
+"side": "r"
+},
+{
+"text": "Dry flesh",
+"x": 0.5,
+"y": 0.82,
+"ax": 0.418,
+"ay": 0.9647,
+"side": "l"
+},
+{
+"text": "Pale scar",
+"x": 0.433,
+"y": 0.69,
+"ax": 0.238,
+"ay": 0.7378,
+"side": "l"
+},
+{
+"text": "Calyx",
+"x": 0.489,
+"y": 0.459,
+"ax": 0.248,
+"ay": 0.5445,
+"side": "l"
+}
+]
+},
+"miracle-fruit": {
+"whole": "Ripe, ripening and green miracle fruit on a branch tip, with two loose seeds",
+"section": "Cut lengthwise: thin pulp around one large glossy seed with a long pale scar",
+"width": 10,
+"note": "One scale throughout; the red berries are 2.2 to 2.6 cm long. The leaves are drawn small to keep the berries large.",
+"parts": [
+{
+"text": "Pinkish-white pulp",
+"x": 0.635,
+"y": 0.493,
+"ax": 0.758,
+"ay": 0.1232,
+"side": "r"
+},
+{
+"text": "Glossy seed coat",
+"x": 0.6625,
+"y": 0.543,
+"ax": 0.788,
+"ay": 0.4804,
+"side": "r"
+},
+{
+"text": "Thin red skin",
+"x": 0.5332,
+"y": 0.6722,
+"ax": 0.608,
+"ay": 0.7214,
+"side": "r"
+},
+{
+"text": "Long pale scar",
+"x": 0.4786,
+"y": 0.7393,
+"ax": 0.478,
+"ay": 0.8911,
+"side": "l"
+},
+{
+"text": "Flower buds",
+"x": 0.391,
+"y": 0.5165,
+"ax": 0.288,
+"ay": 0.525,
+"side": "l"
+},
+{
+"text": "Young green berry",
+"x": 0.377,
+"y": 0.451,
+"ax": 0.238,
+"ay": 0.3018,
+"side": "l"
+}
+]
+},
+"purple-sweet-potato": {
+"whole": "A purple sweet potato on its vine, with one heart-shaped leaf and two slices",
+"section": "Cut lengthwise: violet flesh with paler streaks and a faint ring just inside the skin",
+"width": 19,
+"note": "One scale throughout; the root is 16.5 cm long. The cut stops short of both ends, so the neck and tail stay whole.",
+"parts": [
+{
+"text": "Violet flesh with paler streaks",
+"x": 0.553,
+"y": 0.522,
+"ax": 0.408,
+"ay": 0.4,
+"side": "l"
+},
+{
+"text": "Cambium ring",
+"x": 0.649,
+"y": 0.582,
+"ax": 0.778,
+"ay": 0.6906,
+"side": "r"
+},
+{
+"text": "Slice across the root",
+"x": 0.421,
+"y": 0.796,
+"ax": 0.298,
+"ay": 0.8957,
+"side": "l"
+},
+{
+"text": "Cortex",
+"x": 0.45,
+"y": 0.644,
+"ax": 0.238,
+"ay": 0.7504,
+"side": "l"
+},
+{
+"text": "Uncut tail",
+"x": 0.184,
+"y": 0.646,
+"ax": 0.148,
+"ay": 0.6991,
+"side": "l"
+},
+{
+"text": "Skin",
+"x": 0.403,
+"y": 0.436,
+"ax": 0.288,
+"ay": 0.4513,
+"side": "l"
+}
+]
+},
+"roxburgh-rose": {
+"whole": "A ripe Roxburgh rose hip with upright sepals, a compound leaf and a five-petaled flower",
+"section": "Firm yellow flesh around a hollow, where pale hairy seeds sit on a raised base",
+"width": 12.2,
+"note": "One scale throughout; the hip is 3.8 cm wide, a cultivated size. Flower and ripe hip share a twig here, but they come in different seasons.",
+"parts": [
+{
+"text": "Withered styles",
+"x": 0.62,
+"y": 0.582,
+"ax": 0.598,
+"ay": 0.4056,
+"side": "l"
+},
+{
+"text": "Hollow center",
+"x": 0.625,
+"y": 0.632,
+"ax": 0.538,
+"ay": 0.4704,
+"side": "l"
+},
+{
+"text": "Upright sepal",
+"x": 0.63,
+"y": 0.5,
+"ax": 0.718,
+"ay": 0.5259,
+"side": "r"
+},
+{
+"text": "Soft prickle",
+"x": 0.768,
+"y": 0.715,
+"ax": 0.838,
+"ay": 0.9611,
+"side": "r"
+},
+{
+"text": "Firm yellow flesh",
+"x": 0.727,
+"y": 0.69,
+"ax": 0.678,
+"ay": 0.9611,
+"side": "l"
+},
+{
+"text": "Hairy seeds",
+"x": 0.602,
+"y": 0.692,
+"ax": 0.518,
+"ay": 0.8407,
+"side": "l"
+}
+]
+},
+"sansho": {
+"whole": "A sansho twig with paired thorns and ripening husks",
+"section": "Opened fruits: a thin warty husk, its pale lining and one glossy black seed",
+"width": 6.1,
+"note": "One scale throughout.",
+"parts": [
+{
+"text": "Oil glands",
+"x": 0.534,
+"y": 0.537,
+"ax": 0.718,
+"ay": 0.4157,
+"side": "r"
+},
+{
+"text": "Pale lining of empty husk",
+"x": 0.552,
+"y": 0.645,
+"ax": 0.668,
+"ay": 0.4852,
+"side": "r"
+},
+{
+"text": "Halved seed",
+"x": 0.657,
+"y": 0.625,
+"ax": 0.778,
+"ay": 0.5374,
+"side": "r"
+},
+{
+"text": "Black seed",
+"x": 0.743,
+"y": 0.679,
+"ax": 0.868,
+"ay": 0.607,
+"side": "r"
+},
+{
+"text": "Husk wall",
+"x": 0.4145,
+"y": 0.63,
+"ax": 0.358,
+"ay": 0.7809,
+"side": "l"
+},
+{
+"text": "Paired thorns",
+"x": 0.273,
+"y": 0.66,
+"ax": 0.168,
+"ay": 0.6765,
+"side": "l"
+}
+]
+},
+"sea-buckthorn": {
+"whole": "A thorny sea buckthorn twig covered in berries, with three loose ones",
+"section": "Front berries cut open: thin skin, juicy orange flesh and one brown seed each",
+"width": 8.6,
+"note": "One scale throughout; the berries are 8 to 9.5 mm long. The size of the seeds is our estimate.",
+"parts": [
+{
+"text": "Juicy flesh",
+"x": 0.529,
+"y": 0.349,
+"ax": 0.368,
+"ay": 0.3086,
+"side": "l"
+},
+{
+"text": "Silvery leaf underside",
+"x": 0.805,
+"y": 0.293,
+"ax": 0.798,
+"ay": 0.0414,
+"side": "l"
+},
+{
+"text": "Empty seed socket",
+"x": 0.837,
+"y": 0.897,
+"ax": 0.828,
+"ay": 0.9638,
+"side": "l"
+},
+{
+"text": "Brown seed",
+"x": 0.315,
+"y": 0.709,
+"ax": 0.238,
+"ay": 0.6966,
+"side": "l"
+},
+{
+"text": "Thorn",
+"x": 0.294,
+"y": 0.541,
+"ax": 0.208,
+"ay": 0.5328,
+"side": "l"
+}
+]
+},
+"tart-cherry": {
+"whole": "Three tart cherries on one spur, with two leaves and a cleaned stone",
+"section": "The front cherry halved: thin red skin, pale yellow flesh and a stone opened to show its kernel",
+"width": 8.55,
+"note": "One scale throughout; the cherries are 2 cm wide. The leaves are drawn small.",
+"parts": [
+{
+"text": "Stalk cavity",
+"x": 0.49,
+"y": 0.648,
+"ax": 0.518,
+"ay": 0.4893,
+"side": "r"
+},
+{
+"text": "Skin",
+"x": 0.605,
+"y": 0.756,
+"ax": 0.778,
+"ay": 0.8643,
+"side": "r"
+},
+{
+"text": "Stone wall",
+"x": 0.518,
+"y": 0.762,
+"ax": 0.558,
+"ay": 0.9625,
+"side": "r"
+},
+{
+"text": "Kernel",
+"x": 0.512,
+"y": 0.716,
+"ax": 0.468,
+"ay": 0.9357,
+"side": "l"
+},
+{
+"text": "Cleaned stone",
+"x": 0.261,
+"y": 0.874,
+"ax": 0.218,
+"ay": 0.9357,
+"side": "l"
+},
+{
+"text": "Flesh",
+"x": 0.431,
+"y": 0.714,
+"ax": 0.228,
+"ay": 0.7929,
+"side": "l"
+}
+]
+},
+"water-lentil": {
+"whole": "Common duckweed on still water, one white root under each frond, beside grains of Wolffia",
+"section": "The skin lifted from the two front fronds: a honeycomb of air chambers, three veins and the node they spring from",
+"width": 1.1,
+"note": "One scale throughout; the fronds are up to 3.9 mm long and the Wolffia grains 0.6 to 0.7 mm. The roots are drawn short and a little thick.",
+"parts": [
+{
+"text": "Node",
+"x": 0.404,
+"y": 0.332,
+"ax": 0.238,
+"ay": 0.1981,
+"side": "l"
+},
+{
+"text": "Green skin",
+"x": 0.494,
+"y": 0.266,
+"ax": 0.398,
+"ay": 0.141,
+"side": "l"
+},
+{
+"text": "Air chamber",
+"x": 0.581,
+"y": 0.39,
+"ax": 0.748,
+"ay": 0.36,
+"side": "r"
+},
+{
+"text": "Wolffia, halved",
+"x": 0.838,
+"y": 0.542,
+"ax": 0.678,
+"ay": 0.6457,
+"side": "l"
+},
+{
+"text": "Vein",
+"x": 0.512,
+"y": 0.349,
+"ax": 0.518,
+"ay": 0.5695,
+"side": "r"
+},
+{
+"text": "Root cap",
+"x": 0.485,
+"y": 0.916,
+"ax": 0.428,
+"ay": 0.8933,
+"side": "l"
+}
+]
+},
+"waxflower": {
+"whole": "A flowering sprig of Geraldton waxflower with needle leaves",
+"section": "One flower halved, and a slice of leaf showing its three sides and oil glands",
+"width": 5.55,
+"note": "The scale fits the sprig. The loose leaf slice is drawn about six times larger.",
+"parts": [
+{
+"text": "Nectar cup",
+"x": 0.712,
+"y": 0.6,
+"ax": 0.798,
+"ay": 0.4769,
+"side": "r"
+},
+{
+"text": "Style",
+"x": 0.75,
+"y": 0.607,
+"ax": 0.878,
+"ay": 0.5282,
+"side": "r"
+},
+{
+"text": "Stamen",
+"x": 0.807,
+"y": 0.63,
+"ax": 0.878,
+"ay": 0.6051,
+"side": "r"
+},
+{
+"text": "Petal",
+"x": 0.84,
+"y": 0.664,
+"ax": 0.928,
+"ay": 0.6735,
+"side": "r"
+},
+{
+"text": "Oil gland",
+"x": 0.852,
+"y": 0.822,
+"ax": 0.878,
+"ay": 0.8872,
+"side": "r"
+},
+{
+"text": "Ovary with ovules",
+"x": 0.674,
+"y": 0.639,
+"ax": 0.668,
+"ay": 0.6991,
+"side": "l"
+}
+]
+},
+"yerba-santa": {
+"whole": "A flowering shoot of yerba santa, with one flower enlarged",
+"section": "Flowers cut lengthwise, and a folded leaf showing its white felted underside",
+"width": 11.8,
+"note": "The scale fits the shoot. The loose flower at lower right is drawn 2.6 times larger.",
+"parts": [
+{
+"text": "Glossy upper face",
+"x": 0.735,
+"y": 0.366,
+"ax": 0.778,
+"ay": 0.2983,
+"side": "r"
+},
+{
+"text": "Anther",
+"x": 0.822,
+"y": 0.83,
+"ax": 0.838,
+"ay": 0.7567,
+"side": "r"
+},
+{
+"text": "Style",
+"x": 0.752,
+"y": 0.8485,
+"ax": 0.748,
+"ay": 0.7817,
+"side": "l"
+},
+{
+"text": "Corolla tube wall",
+"x": 0.8,
+"y": 0.903,
+"ax": 0.788,
+"ay": 0.965,
+"side": "l"
+},
+{
+"text": "Ovary",
+"x": 0.645,
+"y": 0.846,
+"ax": 0.638,
+"ay": 0.7817,
+"side": "l"
+},
+{
+"text": "White felted underside",
+"x": 0.305,
+"y": 0.655,
+"ax": 0.288,
+"ay": 0.89,
+"side": "l"
+}
+]
+}
+}

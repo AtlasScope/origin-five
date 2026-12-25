@@ -14,7 +14,7 @@
 .pips.basis { font-size: 13px; font-weight: 600; align-items: end }
 .pips.no { color: var(--ink-3); font-weight: 500 }
 .board-rows { position: absolute; inset: 0; display: grid; grid-template-rows: 47px repeat(8, var(--row)); pointer-events: none }
-.board-rows span + span { border-top: 1px solid var(--rule); padding: 3px 0 0 5px; font-weight: 600; color: var(--ink); font-size: 12.5px }
+.board-rows span + span { border-top: 1px solid var(--rule); padding: 3px 0 0 5px; font-weight: 600; color: var(--ink); font-size: 12.5px; font-stretch: 76%; white-space: nowrap }
 .draft-key { margin-top: 10px }
 .draft-act { position: sticky; z-index: 20; bottom: calc(var(--bar) + var(--bottom)); margin: 8px calc(-1 * var(--pad)) 0; padding: 10px var(--pad) 12px; background: var(--paper); border-top: 1px solid var(--rule); display: grid; grid-template-columns: 1fr auto; gap: 14px; align-items: center }
 .shown { display: grid; grid-template-columns: 1fr 1fr; gap: 20px 16px; margin-top: 18px }
@@ -30,7 +30,7 @@
 @media (prefers-reduced-motion: no-preference) { .shown li { animation: turn 0.55s var(--ease) calc(var(--i) * 90ms) backwards } @keyframes turn { from { opacity: 0; transform: rotateY(70deg) } } }
 @media (min-width: 620px) {
   .cards { column-gap: 12px; padding-left: 128px }
-  .board-rows span + span { padding: 0; display: flex; align-items: end; padding-bottom: 7px; font-size: 14.5px }
+  .board-rows span + span { padding: 0; display: flex; align-items: end; padding-bottom: 7px; font-size: 14.5px; font-stretch: 86% }
   .pips i { width: 16px; height: 13px } .pips { gap: 3px }
   .shown { grid-template-columns: repeat(5, 1fr) } .shown li:first-child { grid-column: auto } .shown li:first-child .plate { width: 100% }
 }

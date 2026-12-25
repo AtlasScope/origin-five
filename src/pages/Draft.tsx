@@ -66,7 +66,7 @@ export function Draft() {
               </label>
             )
           })}
-          <div className="board-rows small" aria-hidden="true"><span />{CRITERIA.map((c) => <span key={c}>{CRITERION[c].name}</span>)}<span>US food-use basis</span></div>
+          <div className="board-rows small" aria-hidden="true"><span />{CRITERIA.map((c) => <span key={c}>{CRITERION[c].name}</span>)}<span>US food use</span></div>
         </div>
       </fieldset>
       <p className="draft-key small">Four squares is the best score. A question mark means nobody has measured it.</p>

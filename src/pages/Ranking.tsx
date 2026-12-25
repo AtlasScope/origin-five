@@ -6,7 +6,7 @@ import { loadPlant, type Exhibit } from '../data/plant.ts'
 import { moves, rank, sameWeights, type Row } from '../engine/rank.ts'
 import { robustness, type Robust } from '../engine/robust.ts'
 import { decodeSettings } from '../engine/share.ts'
-import { BRIEFS, CRITERIA, DEFAULTS, DEFAULT_WEIGHTS, type BriefId, type CriterionId, type Settings } from '../engine/types.ts'
+import { BRIEFS, CRITERIA, DEFAULTS, DEFAULT_WEIGHTS, type BriefId, type CriterionId, type Settings, type Status } from '../engine/types.ts'
 import { Plate } from '../press/Plate'
 import { href, mark, useRoute } from '../router'
 import { get, set, shareQuery, useStore } from '../store'
@@ -17,6 +17,8 @@ import { Bar, Swatch, Textures } from '../ui/Texture'
 import { useFlip } from '../ui/useFlip'
 import { reducedMotion } from '../ui/useSize'
 
+/** Every way to be held, from the nearest miss to a plain no. */
+const WHY_HELD: Status[] = ['withdrawn', 'other-use', 'crop-only', 'none-found', 'not-permitted']
 const pct = (x: number) => (x > 0 && x < 0.005 ? 'under 1%' : `${Math.round(x * 100)}%`)
 
 export function Ranking() {
@@ -57,8 +59,11 @@ export function Ranking() {
         </ol>
         {held.length > 0 && (
           <section className="held" aria-labelledby="held"><h2 id="held">Held at the food-use gate</h2>
-            <p>These are scored but not recommended. No public US document covers this use.</p>
-            <ul>{held.map((r) => <li key={r.id}><a href={href(`plant/${r.id}`)}><b>{r.name}</b><span className="small">{STATUS[SUMMARY[r.id].gate[brief].status]}. On points alone it would rank {r.rank}.</span></a></li>)}</ul>
+            <p>These are scored but not recommended, because no public US document covers this use. Under each is the place its points alone would earn.</p>
+            {WHY_HELD.map((s) => [s, held.filter((r) => SUMMARY[r.id].gate[brief].status === s)] as const).filter(([, l]) => l.length > 0).map(([s, l]) => (
+              <div key={s} className="held-why"><h3>{STATUS[s]}</h3>
+                <ul>{l.map((r) => <li key={r.id}><a href={href(`plant/${r.id}`)}><Plate id={r.id} alt="" still /><span><b>{r.name}</b><i className="small">{r.rank === 1 ? 'Would lead' : `Would rank ${r.rank}`}</i></span></a></li>)}</ul></div>
+            ))}
           </section>
         )}
         <p className="equation data">Score = 25 × Σ(priority × points) ÷ Σ(priority), with points from 0 to 4. <a href={href('method')}>How each point is earned</a></p>
