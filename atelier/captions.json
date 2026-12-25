@@ -192,28 +192,33 @@
   "parts": [
    {
     "text": "Thick pale husk",
-    "x": 0.245,
-    "y": 0.413
+    "x": 0.296,
+    "y": 0.323
    },
    {
-    "text": "Seed in its coat of pulp",
-    "x": 0.404,
-    "y": 0.508
+    "text": "Thin woody layer",
+    "x": 0.395,
+    "y": 0.25
    },
    {
     "text": "Warty skin",
-    "x": 0.309,
-    "y": 0.289
+    "x": 0.739,
+    "y": 0.4
+   },
+   {
+    "text": "Seed in its coat of pulp",
+    "x": 0.419,
+    "y": 0.446
    },
    {
     "text": "Woody stalk",
-    "x": 0.746,
-    "y": 0.119
+    "x": 0.726,
+    "y": 0.121
    },
    {
     "text": "Violet seed inside a cut bean",
-    "x": 0.732,
-    "y": 0.865
+    "x": 0.706,
+    "y": 0.86
    }
   ]
  },
@@ -335,37 +340,37 @@
   "whole": "A pod of grains of paradise with its beak, one leaf and loose seeds",
   "section": "A thin fibrous husk around white pulp packed with angular red-brown seeds",
   "width": 11.1,
-  "note": "One scale throughout; the pod is 5.8 cm long without its beak, and the loose seeds 3.3 to 4.2 mm. The leaf is drawn short.",
+  "note": "One scale throughout; the pod is 6 cm long without its beak, and the seeds 3 to 4 mm. The leaf is drawn short.",
   "parts": [
    {
     "text": "Thin fibrous husk",
-    "x": 0.327,
-    "y": 0.441
+    "x": 0.358,
+    "y": 0.411
    },
    {
     "text": "White pulp",
-    "x": 0.365,
-    "y": 0.618
+    "x": 0.548,
+    "y": 0.357
    },
    {
     "text": "Seeds, 3 to 4 mm",
-    "x": 0.57,
-    "y": 0.563
+    "x": 0.607,
+    "y": 0.446
    },
    {
     "text": "Sliced seed, white inside",
-    "x": 0.449,
-    "y": 0.557
+    "x": 0.429,
+    "y": 0.583
    },
    {
     "text": "Beak left by the calyx",
-    "x": 0.655,
-    "y": 0.241
+    "x": 0.661,
+    "y": 0.233
    },
    {
     "text": "Loose seed, cut",
-    "x": 0.696,
-    "y": 0.823
+    "x": 0.802,
+    "y": 0.764
    }
   ]
  },
@@ -406,37 +411,37 @@
   "whole": "A jagua fruit on its twig, with one leaf and a spill of blue juice",
   "section": "Cream flesh turning blue where it meets air, around a core packed with flat seeds",
   "width": 19,
-  "note": "One scale throughout; the fruit is 10.4 by 8.9 cm. The whole fruit leans toward you and the cut face lies flat, so their outlines differ a little.",
+  "note": "One scale throughout; the fruit is 10.4 by 8.8 cm. The leaf is near the small end for this tree.",
   "parts": [
    {
     "text": "Firm cream flesh",
-    "x": 0.154,
-    "y": 0.533
+    "x": 0.141,
+    "y": 0.565
    },
    {
     "text": "Flesh turning blue in air",
-    "x": 0.497,
-    "y": 0.594
+    "x": 0.501,
+    "y": 0.545
    },
    {
     "text": "Flat seeds",
-    "x": 0.43,
-    "y": 0.588
+    "x": 0.294,
+    "y": 0.505
    },
    {
-    "text": "Central core",
-    "x": 0.332,
-    "y": 0.582
+    "text": "Blue-black pulp between the seeds",
+    "x": 0.387,
+    "y": 0.612
    },
    {
-    "text": "Calyx tube",
-    "x": 0.27,
-    "y": 0.81
+    "text": "Calyx tube, cut",
+    "x": 0.274,
+    "y": 0.791
    },
    {
-    "text": "Spilled blue juice",
-    "x": 0.741,
-    "y": 0.801
+    "text": "Stain of the blue juice",
+    "x": 0.794,
+    "y": 0.805
    }
   ]
  },

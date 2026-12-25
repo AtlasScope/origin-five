@@ -279,42 +279,50 @@
 "parts": [
 {
 "text": "Seed in its coat of pulp",
-"x": 0.404,
-"y": 0.508,
+"x": 0.419,
+"y": 0.446,
 "ax": 0.318,
 "ay": 0.2283,
 "side": "l"
 },
 {
+"text": "Thin woody layer",
+"x": 0.395,
+"y": 0.25,
+"ax": 0.388,
+"ay": 0.1752,
+"side": "l"
+},
+{
 "text": "Woody stalk",
-"x": 0.746,
-"y": 0.119,
-"ax": 0.758,
-"ay": 0.0425,
+"x": 0.726,
+"y": 0.121,
+"ax": 0.738,
+"ay": 0.0336,
+"side": "r"
+},
+{
+"text": "Warty skin",
+"x": 0.739,
+"y": 0.4,
+"ax": 0.868,
+"ay": 0.4053,
 "side": "r"
 },
 {
 "text": "Violet seed inside a cut bean",
-"x": 0.732,
-"y": 0.865,
-"ax": 0.728,
+"x": 0.706,
+"y": 0.86,
+"ax": 0.698,
 "ay": 0.954,
 "side": "l"
 },
 {
 "text": "Thick pale husk",
-"x": 0.245,
-"y": 0.413,
-"ax": 0.198,
-"ay": 0.3611,
-"side": "l"
-},
-{
-"text": "Warty skin",
-"x": 0.309,
-"y": 0.289,
+"x": 0.296,
+"y": 0.323,
 "ax": 0.248,
-"ay": 0.2814,
+"ay": 0.2903,
 "side": "l"
 }
 ]
@@ -491,54 +499,54 @@
 "whole": "A pod of grains of paradise with its beak, one leaf and loose seeds",
 "section": "A thin fibrous husk around white pulp packed with angular red-brown seeds",
 "width": 11.1,
-"note": "One scale throughout; the pod is 5.8 cm long without its beak, and the loose seeds 3.3 to 4.2 mm. The leaf is drawn short.",
+"note": "One scale throughout; the pod is 6 cm long without its beak, and the seeds 3 to 4 mm. The leaf is drawn short.",
 "parts": [
 {
 "text": "Thin fibrous husk",
-"x": 0.327,
-"y": 0.441,
-"ax": 0.228,
+"x": 0.358,
+"y": 0.411,
+"ax": 0.238,
 "ay": 0.2088,
 "side": "l"
 },
 {
+"text": "White pulp",
+"x": 0.548,
+"y": 0.357,
+"ax": 0.498,
+"ay": 0.2789,
+"side": "l"
+},
+{
 "text": "Beak left by the calyx",
-"x": 0.655,
-"y": 0.241,
+"x": 0.661,
+"y": 0.233,
 "ax": 0.708,
-"ay": 0.1737,
+"ay": 0.1474,
 "side": "r"
 },
 {
 "text": "Seeds, 3 to 4 mm",
-"x": 0.57,
-"y": 0.563,
-"ax": 0.718,
-"ay": 0.5596,
-"side": "r"
-},
-{
-"text": "Sliced seed, white inside",
-"x": 0.449,
-"y": 0.557,
-"ax": 0.628,
-"ay": 0.6123,
+"x": 0.607,
+"y": 0.446,
+"ax": 0.738,
+"ay": 0.4544,
 "side": "r"
 },
 {
 "text": "Loose seed, cut",
-"x": 0.696,
-"y": 0.823,
-"ax": 0.668,
-"ay": 0.9105,
-"side": "l"
+"x": 0.802,
+"y": 0.764,
+"ax": 0.808,
+"ay": 0.6386,
+"side": "r"
 },
 {
-"text": "White pulp",
-"x": 0.365,
-"y": 0.618,
-"ax": 0.428,
-"ay": 0.7965,
+"text": "Sliced seed, white inside",
+"x": 0.429,
+"y": 0.583,
+"ax": 0.648,
+"ay": 0.586,
 "side": "r"
 }
 ]
@@ -595,53 +603,53 @@
 "whole": "A jagua fruit on its twig, with one leaf and a spill of blue juice",
 "section": "Cream flesh turning blue where it meets air, around a core packed with flat seeds",
 "width": 19,
-"note": "One scale throughout; the fruit is 10.4 by 8.9 cm. The whole fruit leans toward you and the cut face lies flat, so their outlines differ a little.",
+"note": "One scale throughout; the fruit is 10.4 by 8.8 cm. The leaf is near the small end for this tree.",
 "parts": [
 {
-"text": "Spilled blue juice",
-"x": 0.741,
-"y": 0.801,
-"ax": 0.748,
-"ay": 0.8827,
-"side": "r"
+"text": "Stain of the blue juice",
+"x": 0.794,
+"y": 0.805,
+"ax": 0.788,
+"ay": 0.8914,
+"side": "l"
 },
 {
 "text": "Flesh turning blue in air",
-"x": 0.497,
-"y": 0.594,
-"ax": 0.638,
+"x": 0.501,
+"y": 0.545,
+"ax": 0.648,
 "ay": 0.725,
 "side": "r"
 },
 {
-"text": "Flat seeds",
-"x": 0.43,
-"y": 0.588,
-"ax": 0.528,
-"ay": 0.8827,
+"text": "Blue-black pulp between the seeds",
+"x": 0.387,
+"y": 0.612,
+"ax": 0.428,
+"ay": 0.944,
 "side": "r"
 },
 {
-"text": "Calyx tube",
-"x": 0.27,
-"y": 0.81,
-"ax": 0.238,
-"ay": 0.8651,
+"text": "Calyx tube, cut",
+"x": 0.274,
+"y": 0.791,
+"ax": 0.208,
+"ay": 0.8564,
 "side": "l"
 },
 {
-"text": "Central core",
-"x": 0.332,
-"y": 0.582,
-"ax": 0.158,
-"ay": 0.7688,
+"text": "Flat seeds",
+"x": 0.294,
+"y": 0.505,
+"ax": 0.128,
+"ay": 0.7338,
 "side": "l"
 },
 {
 "text": "Firm cream flesh",
-"x": 0.154,
-"y": 0.533,
-"ax": 0.158,
+"x": 0.141,
+"y": 0.565,
+"ax": 0.148,
 "ay": 0.2872,
 "side": "r"
 }
