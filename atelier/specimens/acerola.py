@@ -86,7 +86,7 @@ def stone_r(th, ph, seed):
 def stone(put, L=1.0, size=1.0, seed=0, juice=0.0, tag='stone', nu=200, nv=360):
     """Local axes: X the long axis, stalk end at -X, +Y the back of the stone, Z sideways."""
     th = np.linspace(0, math.pi, nu); ph = np.linspace(0, TAU, nv, endpoint=False); TH, PH = np.meshgrid(th, ph, indexing='ij'); r = stone_r(TH, PH, seed) * size; hi, back = stone_r.high, stone_r.back; x = -np.cos(TH) * L / 2; ring = np.stack([0 * x, np.cos(PH), np.sin(PH)], -1); q = np.stack([x, 0 * x, 0 * x], -1) + ring * r[..., None]; P = put(q + ring * (0.0035 * fbm(q + seed, 5.0, 3))[..., None])
-    c = ramp(hi, [(0, '#b97c28'), (0.30, '#d3a040'), (0.55, '#e6c46f'), (0.80, '#f2e0a2'), (1, '#faf0c8')]); c = over(c, '#f3e3ae', 0.45 * smooth(0.1, 0.7, noise(np.stack([x * 2.2, r * 14, 0 * x + seed], -1))) * ~back); c = c * (1 + 0.10 * fbm(q + seed, 2.4, 3))[..., None]; return grid(P, over(c, '#e3a13a', juice * (1 - hi)), tag, True, gloss=0.10)
+    c = ramp(hi, [(0, '#c88c33'), (0.30, '#dcae52'), (0.55, '#eed288'), (0.80, '#f7e8b4'), (1, '#fdf5d6')]); c = over(c, '#f3e3ae', 0.45 * smooth(0.1, 0.7, noise(np.stack([x * 2.2, r * 14, 0 * x + seed], -1))) * ~back); c = c * (1 + 0.10 * fbm(q + seed, 2.4, 3))[..., None]; return grid(P, over(c, '#e3a13a', juice * (1 - hi)), tag, True, gloss=0.10)
 
 
 def sawn(put, size=1.0, seed=0, tag='stone', nr=110, na=480):
@@ -95,7 +95,7 @@ def sawn(put, size=1.0, seed=0, tag='stone', nr=110, na=480):
     ph = np.linspace(0, TAU, na, endpoint=False); Q, PH = np.meshgrid(np.linspace(0, 1, nr), ph, indexing='ij'); R = np.mean([stone_r(np.full(na, th), ph, seed) for th in np.linspace(1.42, 1.72, 9)], 0); R = np.fft.irfft(np.fft.rfft(R) * np.exp(-(np.arange(na // 2 + 1) * 0.062) ** 2 / 2), na)[None] * size * 1.03; r = Q * R; y, z = r * np.cos(PH), r * np.sin(PH)
     hole = size * 0.122 * (1 + 0.13 * np.cos(3 * PH) * -1 + 0.05 * np.sin(PH + seed) + 0.03 * np.sin(5 * PH + seed * 2)); d = r - hole; q = np.stack([y, z, 0 * y + seed], -1); lay = noise(np.stack([d * 34, np.cos(PH) * 1.6, np.sin(PH) * 1.6 + seed], -1), 1.0, 2)
     c = ramp(clamp((R - r) / 0.10), [(0, '#e0b750'), (0.35, '#f0d892'), (1, '#f7e9bb')]); c = over(c, '#dfb863', 0.40 * smooth(0.15, 0.6, lay) * smooth(0.02, 0.05, d)); fold = z - 0.030 * size * np.sin(y / size * 13 + seed) - 0.012 * size; ker = over(mix('#fdf8e6', '#f5e8c4', smooth(-0.6, 0.6, fbm(q, 5.0, 3))), '#c9a56a', 0.85 * gauss(fold, 0.0075) * smooth(-0.012, -0.035, d))
-    c = np.where((d < 0)[..., None], ker, c); c = over(c, '#8a5526', 0.95 * gauss(d + 0.004, 0.0105)); h = 0.012 * smooth(0.0, 0.035, R - r) - 0.020 * gauss(d, 0.014) + 0.030 * np.sqrt(clamp(-d / 0.10)) * (d < 0); return grid(put(np.stack([h, y, z], -1)), c, tag, True, gloss=0.15)
+    c = np.where((d < 0)[..., None], ker, c); c = over(c, '#8f5a2a', 0.95 * gauss(d + 0.004, 0.0125)); h = 0.050 * smooth(0.0, 0.024, R - r) - 0.024 + 0.010 * np.sqrt(clamp(-d / 0.10)) * (d < 0); return grid(put(np.stack([h, y, z], -1)), c, tag, True, gloss=0.15)
 
 
 # ---------------------------------------------------------------- fruit
@@ -238,7 +238,7 @@ def stalks():
 
 
 def blossom():
-    b = at(NODE['d']); c = np.array([3.08, 0.94, 1.05]); R = rot(-12, 10, 0); d = np.array([1.66, 1.27, 0.84]); back = lambda k: c - R @ np.array([0, 0, k]); return flower(c, R, 0.90) + [tube([b, (b[0] + 0.30, b[1] - 0.50, 0.66), back(0.55), back(0.12)], 0.042, 90, 14, '#a3a656', 'pedf'), tube([b, (b[0] + 0.04, b[1] - 0.6, 0.66), d + (0.01, 0.10, 0)], 0.036, 60, 12, '#a3a656', 'pedb')] + bud(d, rot(0, -10, -82), 0.92)
+    b = at(NODE['d']); c = np.array([3.08, 0.94, 1.05]); R = rot(-12, 10, 0); d = np.array([1.66, 1.27, 0.84]); back = lambda k: c - R @ np.array([0, 0, k]); return flower(c, R, 0.90) + [tube([b - (0, 0, 0.03), b + (0.07, -0.13, 0), (b[0] + 0.30, b[1] - 0.52, 0.62), back(0.55), back(0.12)], 0.042, 90, 14, '#a3a656', 'pedf'), tube([b - (0, 0, 0.03), b + (-0.02, -0.14, 0), (b[0] + 0.02, b[1] - 0.62, 0.62), d + (0.01, 0.10, 0)], 0.036, 60, 12, '#a3a656', 'pedb')] + bud(d, rot(0, -10, -82), 0.92)
 
 
 def loose():

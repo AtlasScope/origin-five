@@ -15,16 +15,17 @@
   ]
  },
  "summary": {
-  "text": "An Australian rainforest citrus filled with small round juice sacs, called pearls. They burst in the mouth and taste very sour. They came through a high-pressure test whole, but we found no test in a finished drink. US rules list citrus peel oil as a flavor. They name finger lime itself only as a crop.",
+  "text": "An Australian rainforest citrus filled with small round juice sacs, called pearls. They burst in the mouth and taste very sour. They came through a high-pressure test whole, but we found no test in a finished drink. US rules name the fruit only as a crop. A 1977 rule on citrus peel oils may not cover it, because the plant sat in another genus then.",
   "claims": [
    "rainforest",
    "vesicles",
    "pop",
    "sour",
    "hpp-intact",
-   "gras-oils",
    "citrus-peels",
-   "flavor-rule",
+   "rule-1977",
+   "genus-1915",
+   "genus-1998",
    "crop"
   ]
  },
@@ -91,13 +92,16 @@
   {
    "place": "Central and southern California, USA",
    "iso3": "USA",
-   "lat": 35.4,
-   "lon": -119.5,
+   "lat": 35.37,
+   "lon": -120.85,
    "kind": "cultivated",
-   "text": "Nearly all US fruit comes from here and Hawaii. A 2025 report counts 20,000 to 30,000 trees in California.",
+   "text": "Nearly all US fruit comes from here and Hawaii. Estimates run from 12,000 to 30,000 trees. Cold drove out some inland growers, while coastal farms do well.",
    "claims": [
     "us-where",
-    "california"
+    "california",
+    "trees-12",
+    "trees-cold",
+    "trees-coast"
    ]
   },
   {
@@ -172,7 +176,7 @@
   },
   {
    "name": "Citronellal",
-   "job": "A main scent compound in two of three Australian varieties tested, and 9% of the peel oil of the hybrid Faustrime.",
+   "job": "A main scent compound in two of three varieties in one lab. In another, four varieties held 1.7% or less in their peel oil.",
    "pubchemCid": 7794,
    "signature": true,
    "claims": [
@@ -220,11 +224,12 @@
   },
   {
    "name": "Vitamin C",
-   "job": "23 to 54 mg per 100 g of pulp in one study of five varieties. A review lists up to 115 mg.",
+   "job": "23 to 54 mg per 100 g of pulp in one study of four varieties and a hybrid. A review lists up to 115 mg.",
    "pubchemCid": 54670067,
    "signature": false,
    "claims": [
     "vitc-pulp",
+    "vitc-kinds",
     "vitc-spread"
    ]
   },
@@ -240,11 +245,12 @@
   },
   {
    "name": "Psoralen",
-   "job": "It makes skin react to light. Extract of Faustrime peel held about 21 times as much as extract of its pulp.",
+   "job": "It makes skin react to light. Extract of peel from the hybrid Faustrime held about 21 times as much as extract of its pulp.",
    "pubchemCid": 6199,
    "signature": false,
    "claims": [
     "psoralen",
+    "fau-hybrid",
     "light"
    ]
   }
@@ -253,7 +259,7 @@
   {
    "id": "vitc-pulp",
    "what": "Vitamin C",
-   "form": "fresh pulp (pearls), five varieties, Queensland",
+   "form": "fresh pulp (pearls), four varieties and one hybrid",
    "subject": "whole food",
    "min": 23,
    "max": 54,
@@ -263,9 +269,10 @@
    "method": "Not given in the abstract",
    "year": 2022,
    "nutrient": "vitaminC",
-   "n": "5 varieties",
+   "n": "5 cultivars, one a hybrid",
    "claims": [
-    "vitc-pulp"
+    "vitc-pulp",
+    "vitc-kinds"
    ]
   },
   {
@@ -354,12 +361,13 @@
    "typical": null,
    "unit": "other",
    "basis": "fresh",
-   "method": "Ten trained assessors, nine-point scale",
+   "method": "Ten trained assessors, nine-point quality scale. 5 is the sales threshold",
    "year": 2026,
    "unitText": "of 9 points",
    "claims": [
     "pop",
-    "panel"
+    "panel",
+    "panel-scale"
    ]
   },
   {
@@ -390,11 +398,12 @@
    "typical": 90,
    "unit": "days",
    "basis": "as sold",
-   "method": "600 MPa, then taste and microbe checks. No data tables",
+   "method": "600 MPa, then taste and microbe checks. Whole sacs reported only to day 10",
    "year": 2013,
    "claims": [
     "hpp-90",
-    "hpp-600"
+    "hpp-600",
+    "hpp-intact"
    ]
   },
   {
@@ -461,12 +470,14 @@
   ],
   "taste": [
    {
-    "text": "Very sour and barely sweet. Ten trained tasters scored sourness 7.0 to 7.6 out of 9 and sweetness 2.4 to 3.2.",
+    "text": "Very sour and barely sweet. Ten trained tasters gave sourness 7.0 to 7.6 and sweetness 2.4 to 3.2, on a scale where 9 is excellent. Another panel, cited in a 2025 review, also noted some astringency and bitterness.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
      "sour",
-     "panel"
+     "panel",
+     "panel-scale",
+     "astringent"
     ]
    },
    {
@@ -510,22 +521,24 @@
   ],
   "stability": [
    {
-    "text": "Pearls were whole after 600 MPa and after 10 days at 4 to 8 °C. Vacuum-packed pulp kept 90 days at 4 °C with little change in taste or microbes. At 8 °C, quality slipped after 30 days.",
+    "text": "Pearls were intact after 600 MPa and 10 days at 4 to 8 °C. Vacuum-packed pulp changed little over 90 days at 4 °C but slipped after 30 days at 8 °C. Packs held up to 6 months were still called acceptable. The report prints no counts or scores.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "hpp-600",
      "hpp-intact",
      "hpp-90",
+     "hpp-6mo",
      "hpp-8c"
     ]
    },
    {
-    "text": "Untreated, picked pearls lasted 13 days in a closed glass jar in a student test.",
+    "text": "Untreated, picked pearls lasted 13 days in a closed glass jar in a student test. A seller of frozen pearls says chilled pearls oxidize and cannot be kept on their own.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "jar-13"
+     "jar-13",
+     "chill-oxidize"
     ]
    },
    {
@@ -537,19 +550,22 @@
     ]
    },
    {
-    "text": "A seller claims 24 months for frozen pearls and says freezing the whole fruit damages many of them. We found no independent test.",
+    "text": "A seller claims 24 months for frozen pearls and says freezing the whole fruit damages many of them. Microscope images of frozen fruit do show cell parts breaking up. We found no test of the pop.",
     "subject": "whole food",
     "level": "market",
     "claims": [
      "frozen-24",
-     "ice"
+     "ice",
+     "cell-freeze"
     ]
    },
    {
-    "text": "In lemon, freeze-drying the juice sacs cost 83% of their aroma compounds. Citric acid fell from 53.4 to 44.5 mg per gram. Finger lime was not tested this way.",
+    "text": "Freezing alone took aroma compounds in lemon juice sacs from 2.78 to 1.29 mg per gram, in 4 hours at −40 °C. Freeze-drying took the loss to 83%, and citric acid fell from 53.4 to 44.5 mg per gram. Finger lime was not tested this way.",
     "subject": "whole food",
     "level": "process",
     "claims": [
+     "lemon-freeze",
+     "lemon-freeze-how",
      "fd-loss",
      "fd-acid"
     ]
@@ -582,10 +598,11 @@
     ]
    },
    {
-    "text": "No heat test of the pearls was found. Orange pulp darkened, smelled cooked and turned more bitter when pasteurized.",
+    "text": "Blanching whole fruit at 70 to 90 °C deepened the pulp color in most trials. The report does not say if the pearls stayed whole. Pasteurized orange pulp tasted less fresh and left a more bitter aftertaste.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
+     "blanch-color",
      "pasteur"
     ]
    },
@@ -614,25 +631,25 @@
    "claims": [
     "metals-cap",
     "arsenic",
-    "arsenic-others",
+    "metals-spread",
     "shop",
     "moisture",
     "fda-as",
+    "metals-lab2",
     "metal-doubt"
    ],
-   "text": "One lab found 18.7 mg of total arsenic per kg of dried fruit in a shop sample, or about 35 µg in 12 g at 84% water. FDA's level for inorganic arsenic in apple juice works out to about 2.5 µg a glass. Two other fruits in the test read 9.0 and 15.5. Test every lot."
+   "text": "One lab found 18.7 ± 6.9 mg of total arsenic per kg of dried shop fruit, or about 35 µg in 12 g of pearls. FDA's level for inorganic arsenic in apple juice is about 2.5 µg a glass. The lab's cadmium and lead ran about 35 times above another lab's, so all three are in doubt."
   },
   {
-   "topic": "Compounds that make skin react to light",
+   "topic": "Compounds that react with light and some drugs",
    "severity": "watch",
    "claims": [
     "red-psoralen",
-    "psoralen",
-    "fau-hybrid",
-    "distilled",
-    "light"
+    "light",
+    "fc-drugs",
+    "distilled"
    ],
-   "text": "These are furanocoumarins. A review reports them in red finger lime peel, from a 1998 survey we could not open. A hybrid had far more in its peel than in its pulp. Distilled citrus oil should hold almost none. Cold-pressed oil can hold a lot, so ask for a test."
+   "text": "These are furanocoumarins. In food they can also block an enzyme that clears many drugs. A review reports them in red finger lime peel, from a 1998 survey we could not open. Distilled citrus oil should hold almost none. Cold-pressed oil can hold a lot, so ask for a test."
   },
   {
    "topic": "Hybrids and cut powder",
@@ -650,10 +667,11 @@
    "claims": [
     "oxalate",
     "oxalate-hi",
+    "oxalate-lab2",
     "cyanide",
     "alkaloid"
    ],
-   "text": "Four lots of whole fruit held 0.09 to 0.16 g of oxalic acid per 100 g. Compounds that release cyanide were below the 0.1 mg per 100 g limit of the test. Finger lime samples reacted in an alkaloid screen, much as shop oranges and limes did."
+   "text": "Four lots of whole fruit held 0.09 to 0.16 g of oxalic acid per 100 g. Another lab found 0.08 to 0.20 mg per gram, about a tenth as much. Cyanide compounds were below the test's limit of 0.1 mg per 100 g. An alkaloid screen reacted much as it did to shop oranges and limes."
   },
   {
    "topic": "Fish embryo test",
@@ -670,17 +688,20 @@
    "market": "US",
    "form": "peel-oil",
    "use": "Natural flavor: essential oils, oleoresins and natural extractives",
-   "status": "listed",
+   "status": "other-use",
    "cite": "21 CFR 182.20 and 101.22(a)(3)",
    "briefs": [
     "sparkling"
    ],
-   "text": "FDA lists oils and extracts of citrus peels, \"Citrus spp.\", as GRAS, and its labeling rule counts them as natural flavors. Finger lime is not named, and the EPA files it under Microcitrus, so have counsel confirm the genus fits. Pearls, juice and ground fruit are not covered.",
+   "text": "The 1977 rule lists oils and extracts of citrus peels, \"Citrus spp.\", and never names finger lime. The plant was moved to Microcitrus in 1915 and back to Citrus in 1998, and the EPA still files it under Microcitrus. We found no agency that says the rule covers it, so this use is held.",
    "claims": [
     "gras-oils",
     "citrus-peels",
-    "flavor-rule",
-    "crop"
+    "rule-1977",
+    "genus-1915",
+    "genus-1998",
+    "crop",
+    "flavor-rule"
    ]
   },
   {
@@ -707,7 +728,7 @@
    "briefs": [
     "snack"
    ],
-   "text": "The same rule covers the raw crop only. Drying whole fruit also concentrates the peel. We found no public US document on dried finger lime.",
+   "text": "The same rule covers the raw crop only. We found no public US document on dried finger lime.",
    "claims": [
     "crop",
     "crop-why"
@@ -723,7 +744,7 @@
    ]
   },
   {
-   "text": "In the US, demand outstrips supply, says a University of Florida booklet. In Australia the reverse happens at peak season, and more growers are turning to freeze-drying.",
+   "text": "Only a few US growers produce it, and demand outstrips supply, says a University of Florida booklet. In Australia the reverse happens at peak season, and more growers are turning to freeze-drying.",
    "claims": [
     "us-demand",
     "surplus"
@@ -744,10 +765,12 @@
    ]
   },
   {
-   "text": "Whole fruit keeps about 10 days at room temperature. At 8 °C in closed punnets, about 80% was still saleable after 8 weeks. At 4 °C, chilling damage showed by week 3.",
+   "text": "Whole fruit lasts about 10 days at room temperature. After 8 weeks about 80% was still saleable at 4 °C, and at 8 °C in vented punnets. The authors favor 8 °C, since cold damage showed at 4 °C by week 3. One variety was tested.",
    "claims": [
     "warm-10",
-    "cold-8",
+    "week-8",
+    "punnet-holes",
+    "punnet-best",
     "chill-4"
    ]
   },
@@ -793,13 +816,12 @@
     ]
    },
    "stability": {
-    "text": "Not tested for this oil. A lemon oil drink held at 38 °C fell from 10 to 2.9 out of 10 in four weeks. Kaffir lime juice lost most of its main scent compound in 7 days at 35 °C. The pressure report says finger lime peel oil goes rancid quickly.",
-    "grade": "C",
+    "text": "Not tested for this oil. Lemon oil in a drink with 0.35% citric acid, held at 38 °C, fell from 10 to 2.9 out of 10 in four weeks. Four or less meant unacceptable. The pressure report says finger lime peel oil goes rancid quickly but gives no figures.",
+    "grade": "D",
     "claims": [
      "oil-scale",
      "oil-score",
      "oil-drink",
-     "pinene-loss",
      "oil-rancid"
     ]
    },
@@ -811,8 +833,9 @@
     ]
    },
    "objection": {
-    "text": "Take away the pearls and this is one more lime oil. Every variety smells different, and the only processing report calls the peel oil bitter and quick to go rancid.",
+    "text": "Take away the pearls and this is one more lime oil. FDA lists Key lime and lemon oil by name, but not this one. Every variety smells different, and the only processing report calls the peel oil bitter and quick to go rancid.",
     "claims": [
+     "named-oils",
      "chem-each",
      "oil-rancid"
     ]
@@ -832,43 +855,49 @@
     "text": "Scaled from a University of Florida guacamole: 45 to 50 g of pearls in about 945 mL is 11 to 13 g in 240 mL. We found no drink recipe that gives a weight."
    },
    "function": {
-    "text": "Ten trained tasters gave fresh pearls 7.4 and 8.0 out of 9 for pop, and 7.0 and 7.6 for sourness. They tasted plain cut fruit. Nobody has scored the pop inside a smoothie.",
+    "text": "Ten trained tasters, all new to the fruit, gave fresh pearls 7.4 and 8.0 for pop. On that scale 5 is good enough to sell and 9 is excellent. Sourness scored 7.0 and 7.6. They tasted plain cut fruit. Nobody has scored the pop inside a smoothie.",
     "grade": "C",
     "claims": [
      "pop",
      "sour",
-     "panel"
+     "panel",
+     "panel-scale"
     ]
    },
    "stability": {
-    "text": "Pearls stayed whole after 600 MPa and through 10 days at 4 to 8 °C. Vacuum-packed pulp kept 90 days at 4 °C with little change in taste. The report gives no data tables, and no smoothie was tested.",
-    "grade": "B",
+    "text": "One report says vacuum-packed pearls were intact after 600 MPa and 10 days at 4 to 8 °C, and that pulp changed little over 90 days at 4 °C. It prints no counts, and no smoothie was tested. Freezing alone cost lemon sacs about half their aroma compounds, and imported pearls are frozen.",
+    "grade": "C",
     "claims": [
      "hpp-600",
      "hpp-intact",
-     "hpp-90"
+     "hpp-90",
+     "lemon-freeze",
+     "to-usa"
     ]
    },
    "handling": {
-    "text": "Stir pearls in after blending, because blades would break them. The pressure trials found pearls packed in juice less appealing. Peel oil is bitter and must be kept out. Imported pearls arrive frozen.",
+    "text": "Stir pearls in after blending. A patent calls their membranes fragile. Peel oil is bitter and must be kept out. The pressure trials found pearls packed in juice less appealing. Burst strength differs by variety, so name one in the order. Imported pearls need a frozen chain.",
     "grade": "C",
     "claims": [
-     "hpp-juice",
+     "fragile",
      "oil-rancid",
      "mechanize",
+     "hpp-juice",
+     "burst-variety",
      "to-usa",
      "frozen-24"
     ]
    },
    "objection": {
-    "text": "The one pressure trial liked pearls best without liquid, and a smoothie is all liquid. They may sink, leak acid or lose their pop before the use-by date. Nobody has published that test.",
+    "text": "The one pressure trial found pearls less appealing when packed in juice, and a smoothie is mostly juice. One seller says chilled pearls oxidize readily. They may also sink, leak acid or lose their pop before the use-by date. Nobody has tested that.",
     "claims": [
      "hpp-juice",
+     "chill-oxidize",
      "breakage"
     ]
    },
    "alternative": "Frozen orange pulp cells, or juice beads set with alginate.",
-   "pilot": "After 600 MPa and 30 days at 4 °C in the finished smoothie, how many pearls in 100 are whole and still burst when bitten?"
+   "pilot": "After 600 MPa and 30 days at 4 °C in the finished smoothie, do at least 80 of 100 pearls still burst when bitten?"
   },
   "snack": {
    "form": "freeze-dried",
@@ -880,10 +909,11 @@
     "text": "Scattered on after baking, about 3% of a 30 g serving. We found no snack recipe that gives a weight of dried finger lime."
    },
    "function": {
-    "text": "The growers' co-op says dried pearls still pop in the mouth. We found no outside taste test, and none on a snack. Dried powder is also sold, as a flavor for drinks and yogurt.",
+    "text": "The growers' co-op says dried pearls still pop in the mouth. We found no outside test of that. A 2026 panel rated peel powders from three hybrids, and liking followed aroma more than color. Dried powder is sold as a flavor for drinks and yogurt. We found no test on a snack.",
     "grade": "D",
     "claims": [
      "pop-dried",
+     "powder-panel",
      "powders",
      "powder-use"
     ]
@@ -898,15 +928,16 @@
     ]
    },
    "handling": {
-    "text": "Fruit dipped in 90 °C water, sliced and freeze-dried reached 3.3 to 4% moisture. Above about 14% (dry basis) microbes can grow, so it needs a dry, sealed pack. Add it after the oven.",
-    "grade": "B",
+    "text": "Fruit blanched at 90 °C, sliced with its peel and freeze-dried reached 3.3 to 4% moisture. The blanching was meant to cut bitter peel oil and did not, and nobody checked the taste. Above about 14% (dry basis) microbes can grow, so it needs a dry, sealed pack. Add it after the oven.",
+    "grade": "C",
     "claims": [
      "fd-moist",
+     "fd-oil",
      "dry-14"
     ]
    },
    "objection": {
-    "text": "Only the seller says dried pearls still pop. If they do not, lime juice powder or citric acid gives the same sourness. Costly powder also invites cutting with common lime.",
+    "text": "Only the growers' co-op says dried pearls still pop. If they do not, lime juice powder or citric acid gives the same sourness. Costly powder also invites cutting with common lime.",
     "claims": [
      "pop-dried",
      "fake-risk"
@@ -923,8 +954,8 @@
    "settle": "Count whole and bursting pearls at days 0, 15 and 30 after 600 MPa, in the real smoothie at 4 °C."
   },
   {
-   "text": "Whether FDA would accept pearls or powder as an ingredient. The only US rule that names the fruit is about pesticides.",
-   "settle": "A GRAS review by a qualified panel, or a meeting with FDA before launch."
+   "text": "Whether FDA would accept the peel oil, the pearls or the powder. The only US rule that names the plant covers pesticides, and the plant changed genus after the citrus peel rule was written.",
+   "settle": "A written answer from FDA, or a GRAS review by a qualified panel, before launch."
   },
   {
    "text": "Whether the arsenic reading is real. It comes from one lab and one shop purchase. We found no second lab that reported arsenic.",
@@ -946,18 +977,21 @@
   "Web and Europe PMC: finger lime pearls high pressure, HPP, shelf life. Found the 2013 Australian report.",
   "Web: finger lime pearls frozen, thawed, texture, pop. Disconfirming, for texture. Only seller statements.",
   "Europe PMC: finger lime with carbonated, beverage or drink and pearls. No record.",
-  "Europe PMC: finger lime with pasteurized, heat or blanched. No heat test of pearls.",
+  "Europe PMC: finger lime with pasteurized, heat or blanched. 25 records, no heat test of pearls. The 2013 report blanched whole fruit.",
   "Europe PMC: juice sacs with canned, pasteurized or sterilized, and texture. Used orange pulp as the nearest case.",
   "Europe PMC: freeze-dried citrus juice vesicles aroma loss. Disconfirming, for the powder.",
   "Europe PMC and patents: citrus oil in acid drinks, storage, terpene breakdown. Disconfirming, for the oil.",
-  "Europe PMC: finger lime arsenic, cadmium, lead. Disconfirming, for safety.",
-  "Europe PMC: finger lime psoralen, bergapten, furanocoumarin. Disconfirming, for safety. A 2015 survey of citrus did not include finger lime.",
+  "Europe PMC: finger lime arsenic, cadmium, lead. 35 records. Disconfirming, for safety. Only one lab reported arsenic.",
+  "Europe PMC: finger lime psoralen, bergapten, furanocoumarin. 3 records. Disconfirming, for safety. A 2015 survey of citrus did not include finger lime.",
   "Europe PMC and web: finger lime allergy, phototoxicity, drug interaction. No case report found.",
   "Web: finger lime powder adulteration; Faustrime sold as finger lime.",
   "Web: Bundjalung name; Indigenous share of the native food trade; finger lime benefit-sharing agreement. No agreement found.",
   "FDA GRAS notice inventory and Substances Added to Food, December 2026 versions. No entry names finger lime.",
   "EU: Regulation 2018/62 food list, novel food entries and EFSA. No entry names finger lime as a food, so there is no EU row.",
-  "USDA FoodData Central branded labels, release 2026-10-29. None of 466,727 barcodes names finger lime."
+  "USDA FoodData Central branded labels, release 2026-10-29. None of 466,727 barcodes names finger lime.",
+  "IPNI and Mabberley 1998: which genus held the plant when FDA wrote its citrus peel rule. Disconfirming, for the gate.",
+  "PubMed: citrus juice sacs with frozen, freezing or thawed. 7 records. Disconfirming, for frozen pearls. None tested pop or texture.",
+  "PubMed: citrus australasica. All 25 titles read for missed taste tests. Found one 2026 panel on hybrid peel powders, abstract only."
  ],
  "claims": {
   "hpp-intact": {
@@ -1364,7 +1398,7 @@
   },
   "hpp-germs": {
    "source": "hpp",
-   "quote": "The microbiological challenge testing has proven that HPP treatment is very effective in inactivating pathogenic (E. coli, Lactobacillus plantarum) and spoilage (Saccharomyces cerevisiae) organism counts by 5 log cfu/g",
+   "quote": "HPP treatment of finger lime pearls/pulp at 600 MPa for 1 to 5 minutes @ 4°C … The microbiological challenge testing has proven that HPP treatment is very effective in inactivating pathogenic (E. coli, Lactobacillus plantarum) and spoilage (Saccharomyces cerevisiae) organism counts by 5 log cfu/g",
    "at": "HPP Research Outcomes, page 16",
    "level": "process"
   },
@@ -1382,8 +1416,8 @@
   },
   "pasteur": {
    "source": "orange",
-   "quote": "pasteurization produced darkening, appearance of a cooked smell and an increase in bitterness",
-   "at": "Abstract",
+   "quote": "PP was perceived as slightly more bitter and significantly less fresh (p < 0.05) than NPP … NPP was described as sweeter (p < 0.05) and less bitter (p < 0.05) than PP",
+   "at": "Results 3.2. PP is pasteurized pulp, NPP is not. The second half is about aftertaste",
    "level": "sensory"
   },
   "cookies": {
@@ -1408,12 +1442,6 @@
    "source": "metals",
    "quote": "FP | 7.2± | 18.7± | 1390.2± | 1.7±",
    "at": "Table S1. Row printed as FP, the caption lists FL. Order: Al, As, Ca, Cd",
-   "level": "composition"
-  },
-  "arsenic-others": {
-   "source": "metals",
-   "quote": "DP 114.2± 9.0± … NP 57.3± 15.5±",
-   "at": "Table S1. Arsenic is the second value: Davidson plum 9.0, native pepperberry 15.5 mg per kg dry",
    "level": "composition"
   },
   "shop": {
@@ -1532,7 +1560,7 @@
   },
   "us-demand": {
    "source": "ufbook",
-   "quote": "where demand … for them outstrips the supply",
+   "quote": "only a few growers in California and Florida produce these limes in the United States, where demand for them outstrips the supply",
    "at": "Introduction",
    "level": "market"
   },
@@ -1570,12 +1598,6 @@
    "source": "storage",
    "quote": "fruit in all packaging treatments at RT became unsaleable after approximately 10 days because of pronounced shrivelling and desiccation",
    "at": "Results",
-   "level": "process"
-  },
-  "cold-8": {
-   "source": "storage",
-   "quote": "approximately 80% of fruit in punnets remained saleable until the end of the trial",
-   "at": "Results, 8 °C for 8 weeks",
    "level": "process"
   },
   "chill-4": {
@@ -1626,12 +1648,6 @@
    "at": "Example 23",
    "level": "process"
   },
-  "pinene-loss": {
-   "source": "kaffir",
-   "quote": "β-pinene | 41.3 ± 1.4 | 2.82 ± 0.48 | 0.362 ± 0.072",
-   "at": "Table 1, day 0, then days 7 and 10 at 35 °C",
-   "level": "process"
-  },
   "oil-rancid": {
    "source": "hpp",
    "quote": "This oil component of the fruit is bitter in taste and quickly undergoes oxidative rancidity",
@@ -1672,6 +1688,168 @@
    "source": "drying",
    "quote": "14% d.b. for finger lime",
    "at": "Results, water sorption",
+   "level": "process"
+  },
+  "rule-1977": {
+   "source": "cfr182",
+   "quote": "42 FR 14640, Mar. 15, 1977",
+   "at": "history note under the table",
+   "level": "regulatory"
+  },
+  "named-oils": {
+   "source": "cfr182",
+   "quote": "Lemon … Citrus limon (L.) Burm. f. … Lime … Citrus aurantifolia Swingle",
+   "at": "table",
+   "level": "regulatory"
+  },
+  "genus-1915": {
+   "source": "mabberley",
+   "quote": "Microcitrus australasica (F. Mueller) Swingle, J. Wash. Acad. Sci. 5: 572 (1915)",
+   "at": "list of older names under Citrus australasica",
+   "level": "history"
+  },
+  "genus-1998": {
+   "source": "mabberley",
+   "quote": "Microcitrus Swingle are reunited with Citrus … Telopea 7(4): 1998",
+   "at": "abstract, and the page header",
+   "level": "history"
+  },
+  "metals-spread": {
+   "source": "metals",
+   "quote": "FP 7.2± 18.7± 1390.2± 1.7± … 1.4± … 1.7c 6.9a 35.8a 2.8a … 0.7a",
+   "at": "Table S1, finger lime row. Values, then the spread printed on the line below: arsenic 18.7 ± 6.9, cadmium 1.7 ± 2.8, lead 1.4 ± 0.7 mg per kg dry",
+   "level": "composition"
+  },
+  "metals-lab2": {
+   "source": "hpp",
+   "quote": "Cadmium (Cd) levels ranged between 0.004 mg/100g DW for pink finger lime … Green finger lime had 0.005 mg/100g DW … Both green and pink finger limes contained 0.004 mg/100 g DW of lead",
+   "at": "CSIRO review attached to the report, page 11, citing Konczak and Roulle 2011. Equal to 0.04 to 0.05 mg per kg",
+   "level": "composition"
+  },
+  "oxalate-lab2": {
+   "source": "hpp",
+   "quote": "Green 0.26 ± 0.01 46.8 ± 0.47 ND 0.08 ± 0.02 … Pink 0.91 ± 0.02 58.8 ± 1.70 ND 0.20 ± 0.03",
+   "at": "CSIRO review attached to the report, Table 4. The last value in each row is oxalic acid, mg per g fresh",
+   "level": "composition"
+  },
+  "fc-drugs": {
+   "source": "fcdiet",
+   "quote": "they can seriously affect drug metabolism due to the inhibition of the isoform CYP3A4 … The increase in bioavailability of many drugs can lead to cardiac disorders and respiratory depression",
+   "at": "Introduction, a background statement on furocoumarins in food",
+   "level": "in vitro"
+  },
+  "hpp-6mo": {
+   "source": "hpp",
+   "quote": "vacuum packaged, high pressure processed finger lime pearls were held under chilled conditions for up to 6 months … All the samples of chilled HPP finger lime products maintained acceptable levels of all quality attributes",
+   "at": "Market Validation, page 18",
+   "level": "process"
+  },
+  "blanch-color": {
+   "source": "hpp",
+   "quote": "Blanching (70°, 80° and 90°C for 30 sec – 7 min) … The colour of the finger lime pulp was also intensified by the blanching treatment in most of the experiments",
+   "at": "Pre-treatment, pages 11 and 12",
+   "level": "process"
+  },
+  "fd-oil": {
+   "source": "hpp",
+   "quote": "These treatments were selected specifically in an attempt to reduce the oil content in the peel in order to reduce the bitterness of the finished freeze dried products … In this study the bitterness of the final products was not assessed … Blanching and/ or ultrasound pre-treatments were not effective in reducing the oil content of the dehydrated material",
+   "at": "Stage 1, freeze-drying, pages 10 to 12",
+   "level": "process"
+  },
+  "chill-oxidize": {
+   "source": "seller",
+   "quote": "Finger lime pearls cannot be preserved as a stand-alone product by refrigeration as oxidation occurs readily",
+   "at": "body, a statement by a seller of frozen pearls",
+   "level": "market"
+  },
+  "cell-freeze": {
+   "source": "drying",
+   "quote": "The chloroplasts can also be observed breaking up and being exposed by the freezing … especially the drying process in both the muntries and the finger limes",
+   "at": "Section 4.4, electron microscope images",
+   "level": "process"
+  },
+  "lemon-freeze": {
+   "source": "lemonfd",
+   "quote": "Total | 2.78 ± 0.16 a | 1.65 ± 0.13 cd | 1.60 ± 0.09 cd | 1.05 ± 0.04 f | 0.80 ± 0.07 g | 1.29 ± 0.11 e",
+   "at": "Table 1, all aroma compounds, mg per g. First value fresh, last value after 4 hours of freezing in air",
+   "level": "process"
+  },
+  "lemon-freeze-how": {
+   "source": "lemonfd",
+   "quote": "frozen at −40 °C under normal pressure for 4 h before being freeze-dried",
+   "at": "Methods 2.2",
+   "level": "process"
+  },
+  "fragile": {
+   "source": "pearlpat",
+   "quote": "The delicacy/fragility of the vesicle membranes",
+   "at": "Background",
+   "level": "process"
+  },
+  "burst-variety": {
+   "source": "nastasi",
+   "quote": "bursting strength, and strain, varied significantly across varieties",
+   "at": "abstract",
+   "level": "process"
+  },
+  "panel-scale": {
+   "source": "italy",
+   "quote": "none had prior familiarity with finger lime or Faustrime … 5 = acceptable (marketability threshold), 7 = good, and 9 = excellent",
+   "at": "Methods 2.4",
+   "level": "sensory"
+  },
+  "astringent": {
+   "source": "review",
+   "quote": "tart with some astringency and bitterness",
+   "at": "flavor section, citing a panel by Smyth and others",
+   "level": "sensory"
+  },
+  "powder-panel": {
+   "source": "powders26",
+   "quote": "peel powders from three novel Australian finger lime hybrids … Sensory evaluation revealed that aroma attributes showed stronger correlations with liking than colour attributes",
+   "at": "abstract",
+   "level": "sensory"
+  },
+  "vitc-kinds": {
+   "source": "johnson",
+   "quote": "Durhams Emerald, Chartreuse, Rhyne Red, Red Champagne and a hybrid cultivar (P1f2-10)",
+   "at": "abstract",
+   "level": "composition"
+  },
+  "trees-12": {
+   "source": "nuffield",
+   "quote": "California has over 12 000 trees",
+   "at": "section 1.2.2",
+   "level": "market"
+  },
+  "trees-cold": {
+   "source": "nuffield",
+   "quote": "orchards of up to 2500 trees around Visalia found it unproductive due to the colder weather and removed all trees",
+   "at": "section on growing regions",
+   "level": "market"
+  },
+  "trees-coast": {
+   "source": "nuffield",
+   "quote": "Shanley Farms at Morro Bay, and Goodland Organics at Santa Barbara, which are closer to the coast and have a milder climate, are continuing to have success",
+   "at": "section on growing regions",
+   "level": "market"
+  },
+  "week-8": {
+   "source": "storage",
+   "quote": "Final marketability at Week 8 | 100% unsaleable | 100% unsaleable | 100% unsaleable | ~60% unsaleable | ~20% unsaleable | ~60% unsaleable | ~20% unsaleable | ~20% unsaleable | ~20% unsaleable",
+   "at": "Table 1. Order: cardboard, punnet, net bag at room temperature, then at 8 °C, then at 4 °C",
+   "level": "process"
+  },
+  "punnet-best": {
+   "source": "storage",
+   "quote": "storage at 8 °C in rPET punnets provided the best balance between quality retention and marketability among the combinations of packaging type and storage temperature examined",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "punnet-holes": {
+   "source": "storage",
+   "quote": "perforated 125 g recycled polyethylene terephthalate (rPET) blueberry punnets",
+   "at": "Methods, packaging",
    "level": "process"
   }
  },
@@ -1961,12 +2139,19 @@
    "year": 2026,
    "why": "A shop page. It shows a real sparkling drink that names finger lime as its flavor source."
   },
-  "kaffir": {
+  "mabberley": {
    "type": "journal",
-   "ref": "PMC11243363",
+   "ref": "https://archive.org/download/biostor-249957/biostor-249957.pdf",
    "read": "full text",
-   "title": "Evaluation of Terpene Decomposition in Kaffir Lime Juice during Storage Using Gas Chromatography-Mass Spectrometry and Proton Transfer Reaction-Mass Spectrometry",
-   "year": 2024
+   "title": "Australian Citreae with notes on other Aurantioideae (Rutaceae)",
+   "year": 1998
+  },
+  "powders26": {
+   "type": "journal",
+   "ref": "42628354",
+   "read": "abstract",
+   "title": "Aroma-driven sensory preferences in peel powders of three novel Australian native finger lime hybrids",
+   "year": 2026
   }
  }
 }

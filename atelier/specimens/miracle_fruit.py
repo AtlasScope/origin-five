@@ -1,9 +1,10 @@
 """Synsepalum dulcificum (Schumach. & Thonn.) Daniell. A fruiting branch tip, all parts at one scale.
-Three red berries and one young green one sit close to the twig under a terminal cluster of leaves; two loose seeds below.
-Section: the two front berries cut lengthwise. The hard seed is left whole, its pale scar in view."""
+Three red berries, one young green one and a knot of flower buds sit close to the twig under a terminal cluster of leaves; two loose seeds below.
+Section: the two front berries cut lengthwise. The hard seed is left whole, its long pale scar in view."""
 from atelier import *
 
-FRAME = (-0.28, -0.12, 11.7, 1.12)
+S = 10 / 11.7                                      # model units to centimeters: berries 2.2 to 2.6 cm long, inside the measured range
+FRAME = (-0.28 * S, -0.12 * S, 10.0, 1.12)
 LIGHT = np.array([-0.497, 0.525, 0.690])          # key light of the atelier
 HALF = (LIGHT + (0, 0, 1)) / np.linalg.norm(LIGHT + (0, 0, 1))
 rad = np.radians
@@ -50,7 +51,7 @@ def leaf(base, az, length, width, el=(30, -20), sweep=0, roll=0, twist=0, fold=0
     x0 = x - yy * 0.62 - 0.30 * yy ** 2 / width * 2 - 0.42 * smooth(0.70, 1.0, a) ** 2 * length / (pairs + 2); k = (x0 / length - 0.07) / 0.86 * (pairs + 0.5) + 0.42 * (s < 0) + 0.10 * noise(L3(U * 4, sd * 3, 3)); inr = smooth(0.0, 0.5, k) * smooth(pairs + 1.4, pairs + 0.6, k)
     d = np.abs(k - np.round(k)) * length * 0.86 / (pairs + 0.5) * 0.85; vein = gauss(d, 0.024) * inr * smooth(0.98, 0.72, a); quilt = (0.5 - 0.5 * np.cos(k * TAU)) * inr * smooth(0.02, 0.22, a) * smooth(1.0, 0.70, a)
     f1, f2, _ = worley(L3(x, y, 0.3), 5.2, seed); net = smooth(0.12, 0.02, f2 - f1) * smooth(0.02, 0.10, a); rib = gauss(yy, 0.026 + 0.034 * (1 - U))
-    h = fold * yy * (1 - 0.42 * a) + 0.06 * width * np.sin(U * 9 + seed * 2.1 + sd * 0.9) * a ** 2.4 + 0.030 * quilt - 0.010 * vein - 0.045 * rib - 0.0035 * net + 0.05 * noise(L3(x * 0.55, y * 0.55, 5))
+    h = fold * yy * (1 - 0.42 * a) + 0.06 * width * np.sin(U * 8 + seed * 2.1 + sd * 0.9) * a ** 2.4 * smooth(0.0, 0.75, w / width * 2) + 0.030 * quilt - 0.010 * vein - 0.045 * rib - 0.0035 * net + 0.05 * noise(L3(x * 0.55, y * 0.55, 5))
     P = C[:, None] + S[:, None] * y[..., None] + N[:, None] * h[..., None]; n = normals(P)
     g = 0.5 + 0.9 * fbm(L3(x * 0.6, y * 0.6, 7), 1.0, 3) + tone; top = mix(mix('#11381f', '#2a5828', clamp(g)), '#6d8c33', 0.75 * young * np.ones_like(g)); top = over(top, '#6f8d3d', 0.30 * smooth(0.90, 1.0, a) + 0.16 * smooth(0.35, 0.0, U)); top = over(top, '#7fa053', 0.16 * net + 0.52 * vein); top = over(top, '#b6c98a', 0.86 * rib)
     sp = np.einsum('ijk,k->ij', n, HALF); top = over(top, '#a9c4ad', 0.60 * smooth(0.945, 0.999, sp + 0.010 * noise(L3(x * 2.2, y * 2.2, 9))) * (1 - 0.6 * rib))
@@ -97,18 +98,18 @@ def berry(c, az, L=2.7, D=1.56, cut=False, tilt=0, seed=0, scar=-48, ripe=1.0, t
     th = np.linspace(0, math.pi, nu); an = np.linspace(a0, a1, m, endpoint=cut); TH, AN = np.meshgrid(th, an, indexing='ij')
     def at(TH, AN, off=0.0, rough=1.0): r = shape(TH, AN, L, D, seed, rough) + off * np.sin(TH) ** 0.5; return np.stack([-np.cos(TH) * (L / 2 + off), r * np.cos(AN), r * np.sin(AN)], -1)
     loc = at(TH, AN); P = put(loc); n = normals(P, wrap_v=not cut); n = n * np.sign((n * (P - c)).sum(-1).mean()); mott = fbm(loc + seed * 3.1, 0.9, 3)
-    k = mix('#b00a0f', '#8a0713', clamp(0.45 + 1.0 * mott)); k = over(k, '#c8310f', 0.55 * smooth(0.55, 0.12, TH) + 0.20 * smooth(0.2, 0.6, mott)); f1, _, i = worley(loc + seed, 5.5, 3); k = over(k, '#d9473a', 0.45 * smooth(0.13, 0.05, f1))
+    k = mix('#b00a0f', '#8a0713', clamp(0.45 + 1.0 * mott)); k = over(k, '#c8310f', 0.55 * smooth(0.55, 0.12, TH) + 0.20 * smooth(0.2, 0.6, mott)); f1, _, i = worley(loc + seed, 8.0, 3); k = over(k, '#e8786a', 0.50 * smooth(0.17, 0.07, f1))
     if ripe < 1: g = mix('#4f7029', '#7d9440', clamp(0.5 + mott)); g = over(g, '#a8b765', 0.6 * smooth(0.13, 0.05, f1)); t = clamp(ripe * 1.30 - 0.30 + (ripe > 0) * (0.45 * mott + 0.10 * np.cos(TH))); k = over(over(g, '#c4570f', smooth(0.15, 0.55, t)), k, smooth(0.45, 1.0, t))
-    ns = normals(put(at(TH, AN, 0.0, 0.0)), wrap_v=not cut); ns = ns * np.sign((ns * (P - c)).sum(-1).mean()); sp = np.einsum('ijk,k->ij', ns, HALF) + 0.0035 * noise(loc, 1.6, 6) + 0.0015 * noise(loc, 6, 7); k = over(k, '#d2352b' if ripe > 0.5 else '#9db35a', 0.55 * smooth(0.80, 0.97, sp)); k = over(k, '#fdf0e8', 0.96 * smooth(0.970, 0.988, sp)); back = smooth(0.42, 0.10, n[..., 2]) * smooth(0.35, 0.95, n[..., 0] * 0.66 - n[..., 1] * 0.75); k = over(k, '#d0555a' if ripe > 0.5 else '#a3b368', 0.30 * back)
+    ns = normals(put(at(TH, AN, 0.0, 0.0)), wrap_v=not cut); ns = ns * np.sign((ns * (P - c)).sum(-1).mean()); sp = np.einsum('ijk,k->ij', ns, HALF) + 0.004 * noise(loc, 1.6, 6) + 0.005 * noise(loc * (0.7, 6, 6), 1.0, 7); k = over(k, '#d2352b' if ripe > 0.5 else '#9db35a', 0.55 * smooth(0.80, 0.97, sp)); k = over(k, '#fce9df', 0.90 * smooth(0.976, 0.996, sp)); back = smooth(0.42, 0.10, n[..., 2]) * smooth(0.35, 0.95, n[..., 0] * 0.66 - n[..., 1] * 0.75); k = over(k, '#d0555a' if ripe > 0.5 else '#a3b368', 0.30 * back)
     out = [surface(lambda A, B: (P[..., 0], P[..., 1], P[..., 2]), nu, m, lambda A, B, _: k, close_v=not cut, tag=tag, gloss=0.74)]
-    # calyx: five short pointed lobes pressed to the base
-    TC, AC = np.meshgrid(np.linspace(0, 1, 40), np.linspace(a0, a1, 160 if cut else 320, endpoint=cut), indexing='ij'); lob = sepal(AC, seed); reach = 0.32 + 0.38 * lob; tt = TC * reach + 0.002; off = 0.055 * (1 - TC) ** 0.6 + 0.012; Q = put(at(tt, AC, off)); rib = 0.5 + 0.5 * np.cos(5 * AC + seed * 2)
-    kc = over(mix('#8b9146', '#6f7a37', TC), '#7a4d2a', 0.75 * smooth(0.62, 1.0, TC)); kc = over(kc, '#a9a95e', 0.35 * rib); out.append(surface(lambda A, B: (Q[..., 0], Q[..., 1], Q[..., 2]), 40, Q.shape[1], lambda A, B, _: kc, close_v=not cut, tag=tag + 'cal', gloss=0.15))
+    # calyx: a small brown cup with five blunt lobes, hugging the very base
+    reach = lambda a: 0.23 + 0.13 * sepal(a, seed); lift = lambda t: 0.050 * (1 - t) ** 0.6 + 0.016
+    TC, AC = np.meshgrid(np.linspace(0, 1, 40), np.linspace(a0, a1, 160 if cut else 320, endpoint=cut), indexing='ij'); Q = put(at(TC * reach(AC) + 0.002, AC, lift(TC))); g = fbm(np.stack([TC * 2, np.cos(AC) * 2, np.sin(AC) * 2 + seed], -1), 1.6, 3)
+    kc = over(mix('#9a7a4c', '#7d5c38', clamp(TC + 0.8 * g)), '#c0a271', 0.45 * smooth(0.05, 0.45, g)); kc = over(kc, '#5d3f26', 0.55 * smooth(0.80, 1.0, TC)); kc = kc if ripe > 0.5 else over(kc, '#8c8c48', 0.45); out.append(surface(lambda A, B: (Q[..., 0], Q[..., 1], Q[..., 2]), 40, Q.shape[1], lambda A, B, _: kc, close_v=not cut, tag=tag + 'cal', gloss=0.05))
     l = 0.24 if ripe > 0.5 else 0.46; e = put(np.array([[L / 2 - 0.02, 0, 0], [L / 2 + l * 0.45, 0.012, 0.01], [L / 2 + l, 0.07, 0.0]])); out.append(tube(e, lambda q: 0.034 * (1 - 0.55 * q), 30, 12, '#5b3520', tag + 'sty'))
-    for a in (0.0, math.pi) if cut else ():         # the knife shows the calyx as a thin green wedge against the skin
-        lb = float(sepal(a, seed)); tc = np.linspace(0, 1, 40); te = tc * (0.32 + 0.38 * lb) + 0.002; o = 0.055 * (1 - tc) ** 0.6 + 0.012
-        E = np.stack([put(at(te, 0 * te + a, o * q)) for q in np.linspace(0, 1, 6)], 1); out.append(surface(lambda A, B: (E[..., 0], E[..., 1], E[..., 2]), 40, 6, '#a7ad62', tag=tag + 'cal'))
-    if cut: out += [halfface(put, L, D, seed, tag, nu)] + seed_mesh(lambda q: put(q - (0, 0, 0.10)), L * 0.70, D * 0.63, scar, seed, tag + 'seed')
+    for a in (0.0, math.pi) if cut else ():         # the knife shows the calyx as a thin brown wedge against the skin
+        tc = np.linspace(0, 1, 40); te = tc * float(reach(a)) + 0.002; E = np.stack([put(at(te, 0 * te + a, lift(tc) * q)) for q in np.linspace(0, 1, 6)], 1); out.append(surface(lambda A, B: (E[..., 0], E[..., 1], E[..., 2]), 40, 6, '#c6a878', tag=tag + 'cal'))
+    if cut: out += [halfface(put, L, D, seed, tag, nu)] + seed_mesh(lambda q: put(q - (0, 0, 0.13)), L * 0.76, D * 0.64, scar, seed, tag + 'seed')
     return out
 
 
@@ -119,20 +120,24 @@ def halfface(put, L, D, seed, tag, nu):
         q = np.stack([x, y, 0 * x + seed], -1); fn.d, fn.q, fn.e, fn.an = d, q, e, np.arctan2(y * L / D, x); z = -0.030 * smooth(SKIN, 0.14, d) + 0.006 * fbm(q, 3.0, 3) * smooth(0.03, 0.12, d) - 0.05 * smooth(0.18, 0.34, d); W = put(np.stack([x, y, z], -1)); return W[..., 0], W[..., 1], W[..., 2]
     def col(U, V, P):
         d, q = fn.d, fn.q; fib = noise(np.stack([np.cos(fn.an) * 9, np.sin(fn.an) * 9, fn.e * 1.6 + seed], -1), 1.0, 2) * 0.6 + noise(np.stack([np.cos(fn.an) * 22, np.sin(fn.an) * 22, fn.e * 2.4 + seed], -1), 1.0, 4) * 0.4
-        k = ramp(d, [(0, '#9c0a10'), (SKIN * 1.05, '#a90f14'), (SKIN * 1.45, '#cf5a4c'), (SKIN * 1.45 + 0.030, '#ebb8a2'), (SKIN * 1.45 + 0.075, '#f3e1cd'), (0.20, '#f5ebda'), (0.27, '#ead8c4'), (0.34, '#c9a88f')]); k = over(k, '#dcc3b0', 0.45 * clamp(0.25 + 1.2 * fib) * smooth(0.06, 0.14, d)); return over(k, '#e6a898', 0.30 * clamp(fbm(q, 1.6, 3, 5) * 2.0) * smooth(0.05, 0.12, d))
-    return surface(fn, nu, 220, col, tag=tag + 'cut', gloss=0.3)
+        f1, f2, _ = worley(q + 0.08 * fbm(q, 3.0, 2)[..., None], 6.0, 5); cell = smooth(0.20, 0.02, f2 - f1); w = d + 0.018 * noise(q, 2.2, 9)
+        k = ramp(w, [(0, '#960a10'), (SKIN, '#a40e13'), (SKIN * 1.35, '#c9504a'), (SKIN * 1.35 + 0.035, '#e2a497'), (SKIN * 1.35 + 0.085, '#eccfc0'), (0.18, '#f0e2d3'), (0.24, '#e9dac9'), (0.30, '#d3b9a5'), (0.36, '#a98672')]); k = over(k, '#d3b09c', 0.42 * clamp(0.20 + 1.3 * fib) * smooth(0.06, 0.13, d)); k = over(k, '#fffaf0', 0.30 * cell * smooth(0.08, 0.14, d) * smooth(0.32, 0.26, d))
+        g = 0 * d
+        for c0, wd, dd in ((118, 0.30, 0.125), (146, 0.12, 0.150), (-52, 0.22, 0.130), (-24, 0.10, 0.160), (62, 0.10, 0.135)): t = (np.arctan2(q[..., 1] / D, q[..., 0] / L) - rad(c0) + math.pi) % TAU - math.pi; g = np.maximum(g, gauss(t, wd) * gauss(d - dd - 0.02 * noise(q, 3.0, 13), 0.017))
+        k = over(k, '#ffffff', 0.90 * smooth(0.40, 0.95, g + 0.25 * noise(q, 7.0, 3))); return over(k, '#b98f6a', 0.55 * gauss(q[..., 1] + 0.02 * np.sin(q[..., 0] * 9), 0.030) * smooth(-0.36 * L, -0.42 * L, q[..., 0]) * smooth(0.02, 0.06, d))
+    return surface(fn, nu, 260, col, tag=tag + 'cut', gloss=0.45)
 
 
-def seed_mesh(put, L=1.78, D=0.88, scar=-48, seed=0, tag='seed', nu=220):
-    """One seed: glossy dark testa and a broad, dull, pale scar running nearly its whole length. scar = azimuth of its midline (90 faces up).
-    Testa and scar are separate meshes that share an exact edge."""
-    th = np.linspace(0, math.pi, nu)[:, None]; x = -np.cos(th); edge = 0.60 * clamp(1 - np.abs(x / 0.93) ** 2.2) ** 0.80; edge = edge * (1 + 0.05 * noise(np.stack([x * 3.1, 0 * x + seed, 0 * x], -1)[..., :])) + 0.004; out = []
-    def face(da, inn):
-        TH = np.broadcast_to(th, da.shape); X = np.broadcast_to(x, da.shape); AN = rad(scar) + da; q = np.stack([X * L / 2, np.sin(TH) * np.cos(AN) * D / 2, np.sin(TH) * np.sin(AN) * D / 2 + seed], -1); ed = (np.abs((da + math.pi) % TAU - math.pi) - edge) * D / 2 * np.sin(TH)
-        r = D / 2 * np.sin(TH) ** 1.04 * (1 - 0.05 * smooth(0, -0.03, ed) + 0.030 * gauss(ed, 0.028) + 0.020 * inn * smooth(0, -0.05, ed) * fbm(q * (1.4, 5, 5), 1.0, 3)) * (1 + 0.012 * noise(q, 1.6, 2)); loc = np.stack([X * L / 2 * (1 + 0.02 * np.abs(X) ** 6), r * np.cos(AN), r * np.sin(AN)], -1); return put(loc), q, ed
-    P, q, ed = face(edge + (TAU - 2 * edge) * np.linspace(0, 1, 240)[None], 0); n = normals(P); n = n * np.sign((n * (P - put(np.zeros((1, 1, 3))))).sum(-1).mean()); sp = np.einsum('ijk,k->ij', n, HALF) + 0.006 * noise(q, 3, 2)
-    k = mix('#2f130a', '#1f0c06', clamp(0.5 + 1.1 * fbm(q, 1.5, 3))); k = over(k, '#4c2110', 0.30 * clamp(fbm(q * (0.6, 4, 4), 1.2, 3, 6) * 2)); k = over(k, '#6e3a20', 0.50 * smooth(0.90, 0.975, sp)); k = over(k, '#fff4e4', 0.95 * smooth(0.976, 0.990, sp)); out.append(surface(lambda A, B: (P[..., 0], P[..., 1], P[..., 2]), nu, 240, lambda A, B, _: k, tag=tag, gloss=0.80))
-    Q, q, ed = face(edge * np.linspace(-1, 1, 80)[None], 1); s = mix('#c79d68', '#a97b4a', clamp(0.45 + 1.3 * fbm(q * (1.2, 5, 5), 1.3, 4, 3))); s = over(s, '#7b4f2b', 0.45 * gauss(ed, 0.020)); out.append(surface(lambda A, B: (Q[..., 0], Q[..., 1], Q[..., 2]), nu, 80, lambda A, B, _: s, tag=tag + 'scar', gloss=0.08)); return out
+def seed_mesh(put, L=2.1, D=1.0, scar=-48, seed=0, tag='seed', nu=280):
+    """One seed, pointed at both ends. A glossy dark coat, and on the side that faced the core a broad, dull, pale scar from tip to tip, edged by a
+    thin cream line. scar = azimuth of its midline (90 faces up). Coat and scar are two meshes that share an exact edge and one tag."""
+    th = np.linspace(0, math.pi, nu)[:, None]; x = -np.cos(th); wob = lambda k: (0.64 - 0.20 * np.abs(x) ** 5) * (1 + 0.13 * noise(np.stack([x * 1.7, 0 * x + seed, 0 * x + k], -1)) + 0.05 * noise(np.stack([x * 6.5, 0 * x + seed, 0 * x + k], -1))); lo, hi = -wob(3.0), wob(8.0); out = []
+    def face(da):
+        TH = np.broadcast_to(th, da.shape); X = np.broadcast_to(x, da.shape); AN = rad(scar) + da; sn = np.sin(TH) ** 1.28; q = np.stack([X * L / 2, sn * np.cos(AN) * D / 2, sn * np.sin(AN) * D / 2 + seed], -1); w = (da + math.pi) % TAU - math.pi; ed = np.maximum(w - hi, lo - w) * D / 2 * sn
+        r = D / 2 * sn * (1 - 0.050 * smooth(0.0, -0.09, ed) + 0.036 * gauss(ed + 0.022, 0.026) + 0.026 * smooth(-0.02, -0.07, ed) * fbm(q * (1.3, 4, 4), 1.4, 4)) * (1 + 0.016 * noise(q, 1.4, 2)); return put(np.stack([X * L / 2 * (1 + 0.02 * np.abs(X) ** 6), r * np.cos(AN), r * np.sin(AN)], -1)), q, ed, X
+    P, q, ed, X = face(hi + (TAU + lo - hi) * np.linspace(0, 1, 260)[None]); n = normals(P); n = n * np.sign((n * (P - put(np.zeros((1, 1, 3))))).sum(-1).mean()); sp = np.einsum('ijk,k->ij', n, HALF) + 0.006 * noise(q * (0.6, 5, 5), 1.0, 2)
+    k = mix('#34150b', '#1c0a05', clamp(0.5 + 1.1 * fbm(q, 1.5, 3))); k = over(k, '#552613', 0.30 * clamp(fbm(q * (0.6, 4, 4), 1.2, 3, 6) * 2)); k = over(k, '#7a4226', 0.55 * smooth(0.88, 0.985, sp)); k = over(k, '#fdf0df', 0.92 * smooth(0.982, 0.996, sp)); k = over(k, '#9a7347', 0.75 * smooth(0.955, 0.995, np.abs(X) + 0.012 * noise(q, 6.0, 4))); out.append(surface(lambda A, B: (P[..., 0], P[..., 1], P[..., 2]), nu, 260, lambda A, B, _: k, tag=tag, gloss=0.80))
+    Q, q, ed, X = face(lo + (hi - lo) * np.linspace(0, 1, 170)[None]); f1, _, i = worley(q * (0.8, 1.5, 1.5), 7.0, 4); s = mix('#d8bc8e', '#a27c50', clamp(0.42 + 1.8 * fbm(q * (0.9, 4.5, 4.5), 1.3, 4, 3))); s = over(s, '#80603c', 0.55 * smooth(0.30, 0.10, f1) * (i > 0.45)); s = over(s, '#8a6842', 0.45 * smooth(0.05, 0.40, noise(q * (0.8, 9, 9), 1.0, 5))); s = over(s, '#f0e2bf', 0.92 * gauss(ed + 0.026, 0.026)); out.append(surface(lambda A, B: (Q[..., 0], Q[..., 1], Q[..., 2]), nu, 170, lambda A, B, _: s, tag=tag, gloss=0.05)); return out
 
 
 # ---------------------------------------------------------------- the plate
@@ -158,24 +163,39 @@ def plant():
 
 
 FRUIT = [  # center x y z, azimuth, length, diameter, tilt, ripeness, cut in the section view, scar azimuth, position on the twig
-    (1.10, -0.68, 1.22, -17, 3.0, 1.74, 0, 1.0, True, 143, 0.832), (-0.32, -3.12, 1.12, -57, 2.8, 1.64, 0, 1.0, True, 80, 0.605),
+    (1.10, -0.68, 1.22, -17, 3.0, 1.74, 0, 1.0, True, 158, 0.832), (-0.32, -3.12, 1.12, -57, 2.8, 1.64, 0, 1.0, True, 76, 0.605),
     (-2.72, -1.62, 1.08, 199, 2.6, 1.58, 4, 0.92, False, 0, 0.710), (-1.72, 0.52, 0.72, 176, 1.25, 0.74, -8, 0.0, False, 0, 0.930)]
 
 
 def fruit(cut):
     out = []
     for k, (x, y, z, az, L, D, tilt, ripe, can, sc, u) in enumerate(FRUIT):
-        out += berry((x, y, z), az, L, D, cut and can, tilt, k * 0.7 + 1, sc, ripe, f'berry{k}'); a = rad(az); b = np.array([x - math.cos(a) * L / 2, y - math.sin(a) * L / 2, z]); m = at(u); w = 0.6 + 0.4 * D / 1.7
-        out.append(tube([m, m + (b - m) * (0.45, 0.45, 0.75), b], lambda q, w=w: (0.078 + 0.036 * smooth(0.55, 1, q) + 0.012 * smooth(0.45, 0.15, q)) * w, 50, 20, lambda U, V, P: mix('#80763f', '#858c49', smooth(0.1, 0.5, U)), f'stalk{k}'))
+        out += berry((x, y, z), az, L, D, cut and can, tilt, k * 0.7 + 1, sc, ripe, f'berry{k}'); a = rad(az); b = np.array([x - math.cos(a) * L / 2, y - math.sin(a) * L / 2, z]); m = at(u); w = 0.6 + 0.4 * D / 1.7; d = (b - m) * (1, 1, 0); e = b + 0.10 * np.array([math.cos(a), math.sin(a), 0])
+        def col(U, V, P): c = over(mix('#7d6442', '#9a7a4c', smooth(0.1, 0.5, U)), '#c0a271', 0.45 * smooth(0.05, 0.5, fbm(P, 6.0, 3))); return c if ripe > 0.5 else over(c, '#8f9350', 0.6)
+        s = tube([m - (0, 0, 0.05), m + d * 0.38 + (0, 0, (z - m[2]) * 0.10), m + d * 0.72 + (0, 0, (z - m[2]) * 0.55), b, e], lambda q, w=w: (0.092 + 0.040 * smooth(0.45, 0.10, q) + 0.028 * smooth(0.6, 0.9, q)) * w, 70, 24, col, f'stalk{k}')
+        if cut and can: lid = s['v'][:, 2] > z; s = clamp_to_plane(s, z); s['c'] = np.where(lid[:, None], hexrgb('#d9c79a'), s['c'])         # the knife went through the end of the stalk too
+        out.append(s)
+    return out
+
+
+def buds():
+    """A knot of brown-felted flower buds in an old leaf axil."""
+    out = []; m = at(0.800)
+    for k, (az, l, up, s) in enumerate(((176, 0.24, 0.26, 1.0), (207, 0.30, 0.12, 0.92), (150, 0.27, 0.10, 0.84))):
+        a = rad(az); d = np.array([math.cos(a), math.sin(a), 0]); n = m + d * (0.12 + l) + (0, 0, up); felt = lambda U, V, P: over(over(mix('#a9835a', '#8a653f', clamp(0.5 + 1.2 * fbm(P, 3.0, 3))), '#cfb084', 0.45 * smooth(0.05, 0.5, noise(P, 14.0, 2))), '#6a4a2b', 0.55 * gauss(np.abs(((V * 5 + 0.2 * k) % 1) - 0.5), 0.07) * smooth(0.45, 0.7, U))
+        out.append(tube([m - (0, 0, 0.04), m + d * 0.12, n - d * 0.10 - (0, 0, up * 0.35), n + d * 0.04], lambda q: 0.050 + 0.020 * smooth(0.6, 1, q), 40, 14, '#94744a', f'bud{k}')); out.append(move(lathe([(0, 0.055), (0.10, 0.100), (0.25, 0.150), (0.40, 0.142), (0.52, 0.085), (0.575, 0.0)], 70, 80, felt, lambda P, ang, t: 0.008 * noise(P, 9.0, 4) - 0.012 * gauss(np.abs(((ang * 5 / TAU + 0.2 * k) % 1) - 0.5), 0.07) * smooth(0.45, 0.7, t), tag=f'bud{k}', gloss=0.05), rot(0, -12, az), n, s))
     return out
 
 
 def loose():
     out = []
-    for k, (x, y, az, sc) in enumerate([(3.05, -4.95, 12, 74), (4.05, -3.85, 118, 205)]):
-        R = rot(0, 0, az); out += seed_mesh(lambda P, R=R, x=x, y=y: P @ R.T + (x, y, 0.47), 1.95, 0.97, sc, k * 2.0 + 3, f'loose{k}')
+    for k, (x, y, az, sc) in enumerate([(3.05, -4.95, 12, 80), (4.05, -3.85, 118, 222)]):
+        R = rot(0, 0, az); out += seed_mesh(lambda P, R=R, x=x, y=y: P @ R.T + (x, y, 0.49), 2.10, 1.0, sc, k * 2.0 + 3, f'loose{k}')
     return out
 
 
-def whole(): return plant() + fruit(False) + loose(), FRAME
-def section(): return plant() + fruit(True) + loose(), FRAME
+def plate(cut): return [move(m, s=S) for m in plant() + fruit(cut) + buds() + loose()], FRAME
+
+
+def whole(): return plate(False)
+def section(): return plate(True)

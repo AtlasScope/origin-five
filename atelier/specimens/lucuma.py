@@ -1,13 +1,15 @@
 """Pouteria lucuma (Ruiz & Pav.) Kuntze, now also Lucuma bifera Molina. One ripening fruit hanging under a
 cluster of leaves at the tip of a twig, with a loose seed.
-Section: the front half of the fruit lifted away, two seeds left whole in their places."""
+Section: the front half of the fruit lifted away. One seed is left whole in its place, its scar turned to the
+axis of the fruit; the other has been lifted out and shows the smooth hollow it lay in."""
 from atelier import *
 from scipy.interpolate import CubicSpline
 from scipy.spatial import Delaunay, cKDTree
 
 FRAME = (-0.15, 0.0, 20.4, 1.19)
 R0, T0 = rot(0, 0, -83), (-0.45, -4.55, 4.62)  # stalk end up, nipple down
-PROF = [(-4.90, 0), (-4.88, 0.45), (-4.70, 1.15), (-4.25, 2.05), (-3.45, 3.08), (-2.3, 3.98), (-0.9, 4.50), (0.7, 4.42), (2.25, 3.74), (3.55, 2.64), (4.45, 1.60), (5.00, 0.96), (5.38, 0.64), (5.72, 0.45), (5.94, 0.24), (6.0, 0)]
+PROF = [(-4.90, 0), (-4.87, 0.60), (-4.64, 1.50), (-4.05, 2.62), (-2.98, 3.72), (-1.55, 4.42), (0.05, 4.62), (1.65, 4.38), (3.00, 3.69), (4.00, 2.76), (4.66, 1.80), (5.10, 1.11), (5.44, 0.74), (5.74, 0.49), (5.94, 0.25), (6.0, 0)]
+FLAT = 0.78  # the near side is modeled a little flatter than life. Seen from straight above the outline is the same, and the shade keeps its color
 PAPER = np.array([0.914, 0.898, 0.847])
 
 
@@ -29,16 +31,15 @@ def meridian(p):
 
 
 MER = meridian(PROF)
-SHOULDER = MER(np.linspace(0, 0.3, 60))[:2]
 
 
 def base(u, a):
     x, r, nx, nr = MER(u); c, s = np.cos(a), np.sin(a); P = np.stack(np.broadcast_arrays(x, r * c, r * s), -1); N = np.stack(np.broadcast_arrays(nx, nr * c, nr * s), -1)
-    return P + N * (0.20 * fbm(P, 0.16, 2, 5) + 0.05 * np.cos(5 * a + 0.6) * smooth(-2.2, -4.6, x))[..., None], N
+    Q = P + N * (0.20 * fbm(P, 0.16, 2, 5) + 0.05 * np.cos(5 * a + 0.6) * smooth(-2.2, -4.6, x))[..., None]; Q[..., 1] += 0.24 * smooth(2.4, 6.0, P[..., 0]); return Q, N  # the nipple sits a little askew
 
 
 def lenticels(P):
-    f, _, i = worley(P + 0.12 * noise(P, 1.5, 3)[..., None], 2.9, 4); return np.exp(-(f / (0.10 + 0.08 * i)) ** 3) * (i > 0.10), i
+    f, _, i = worley(P + 0.12 * noise(P, 1.5, 3)[..., None], 4.4, 4); return np.exp(-(f / (0.12 + 0.10 * i)) ** 3) * (i > 0.10), i
 
 
 def russet(P): return clamp(smooth(3.3, 5.1, P[..., 0] + 1.5 * fbm(P, 0.9, 4, 8)) + 0.9 * smooth(0.40, 0.62, fbm(P * (1, 1.5, 1.5), 0.75, 4, 12)))
@@ -49,7 +50,7 @@ def relief(P): l, _ = lenticels(P); return 0.018 * l + 0.012 * noise(P, 2.6, 2) 
 
 def skin_color(P):
     f = fbm(P, 0.17, 3, 3); ripe = smooth(-0.40, 0.46, f + 0.085 * P[..., 0] - 0.060 * P[..., 1] - 0.02)
-    c = mix(mix(dye('#7d9c40'), dye('#c0b445'), smooth(0.05, 0.55, ripe)), dye('#d59a3c'), smooth(0.48, 1.0, ripe)); c = c * (1 + 0.20 * fbm(P, 0.8, 4, 7))[..., None]
+    c = mix(mix(dye('#83994a'), dye('#b3a64c'), smooth(0.02, 0.52, ripe)), dye('#bd944c'), smooth(0.45, 1.0, ripe)); c = c * (1 + 0.20 * fbm(P, 0.8, 4, 7))[..., None]
     c = mix(c, dye('#6d8a37'), 0.35 * smooth(-3.0, -4.8, P[..., 0])); l, i = lenticels(P); c = mix(c, dye('#e9d98c'), l * (0.35 + 0.45 * i)); r = russet(P); return mix(c, dye('#8c5f33'), clamp(r * (0.55 + 0.7 * noise(P, 5.0, 9))))
 
 
@@ -59,25 +60,29 @@ LX, LY, _ = R0.T @ np.array([-0.69, 0.73, 0.0])
 def knife(x, y): return -0.19 * (x * LX + y * LY)  # the cut, tipped a few degrees to the light so the face prints clean
 
 
+def flat(z): return np.where(z > 0, z * FLAT, z)
+
+
 def fruit(half=False):
     def patch(nu, nv, a0, a1):
         def fn(U, V):
             P, N = base(U, a0 + V * (a1 - a0)); fn.P = P; Q = P + N * (relief(P) * smooth(0, 0.01, U) * smooth(1, 0.99, U))[..., None]
-            return Q[..., 0], Q[..., 1], np.minimum(Q[..., 2], knife(Q[..., 0], Q[..., 1]) - 0.10) if half else Q[..., 2]
-        return surface(fn, nu, nv, lambda U, V, P: skin_color(fn.P), tag='fruit', gloss=0.42)
+            return Q[..., 0], Q[..., 1], np.minimum(Q[..., 2], knife(Q[..., 0], Q[..., 1]) - 0.10) if half else flat(Q[..., 2])
+        return surface(fn, nu, nv, lambda U, V, P: skin_color(fn.P), tag='fruit', gloss=0.26)
     return [patch(260, 300, math.pi - 0.25, TAU + 0.25)] + ([] if half else [patch(640, 560, -0.1, math.pi + 0.1)])
 
 
 def calyx(half=False):
-    """Five dry, blunt sepals that stay on the shoulder of the fruit and curl away from it."""
-    out = []
+    """Five dry, blunt, overlapping sepals that stay on the fruit as a low open cup around the stalk. They stand in
+    mirror pairs about the plane of the cut, so the outline is the same before and after the knife."""
+    out = []; sink = float(knife(-4.9, 0.0)) - 0.05 if half else 0.0
     for k in range(5):
-        a0 = TAU * (k + 0.28) / 5
+        a0 = math.pi + TAU * k / 5; m = math.cos(a0)
         if half and math.sin(a0) > 0.05: continue
-        def fn(U, V, a0=a0, k=k):
-            t = U * (1.18 + 0.10 * math.sin(k * 1.9)); w = 0.52 * np.sqrt(clamp(1 - (U * 0.985) ** 2.6)) * (0.80 + 0.35 * U) * (1 + 0.06 * np.sin(U * 9 + k)); v = (V * 2 - 1) * w; curl = 0.95 + 0.22 * math.sin(k * 2.7 + 1); r = 0.24 + t * (1 - 0.42 * curl * U ** 1.5); a = a0 + v / np.maximum(r, 0.42); x = np.interp(r, SHOULDER[1], SHOULDER[0])
-            lift = 0.08 + 0.78 * curl * t ** 1.7 - 0.16 * (v / 0.5) ** 2 * (1 - 0.5 * U) + 0.03 * np.sin(U * 6 + k * 2); return x - lift, r * np.cos(a), r * np.sin(a)
-        out.append(surface(fn, 50, 34, lambda U, V, P: mix(dye('#b99562'), dye('#85603c'), clamp(0.30 + 0.8 * noise(P, 3.0, 5) + 0.5 * smooth(0.75, 1, U))), tag=f'sepal{k}', gloss=0.12))
+        def fn(U, V, a0=a0, m=m):
+            w = 0.66 * np.sqrt(clamp(1 - (U * 0.985) ** 3.0)) * (0.74 + 0.30 * U) * (1 + 0.04 * np.sin(U * 9 + m * 5)); v = (V * 2 - 1) * w; r = 0.26 + (0.62 - 0.05 * m) * U ** 0.8 + (0.17 + 0.05 * m) * U ** 3 + 0.05 * (np.abs(m) < 0.5) * U; a = a0 + v / np.maximum(r, 0.42)
+            up = 0.02 + (0.60 + 0.06 * m) * U ** 1.35 - 0.13 * (v / 0.6) ** 2 * U + 0.018 * np.sin(U * 8 + m * 4); q = np.stack([-4.86 - up, r * np.cos(a), r * np.sin(a)], -1); return q[..., 0], q[..., 1], np.minimum(q[..., 2], 0.02) + sink if half else flat(q[..., 2])
+        out.append(surface(fn, 60, 48, lambda U, V, P: mix(mix(dye('#b38c5a'), dye('#80593a'), clamp(0.35 + 0.8 * noise(P, 3.0, 5) + 0.35 * np.exp(-((V - 0.5) / 0.06) ** 2))), dye('#cfae78'), 0.6 * smooth(0.90, 1.0, U)), tag=f'sepal{k}', gloss=0.12))
     return out
 
 
@@ -97,7 +102,13 @@ def seed(size=(1.72, 1.22, 1.12), roll=0.0, turn=0.0, at=(0, 0, 0), tag='seed'):
     return surface(fn, 220, 220, col, close_v=True, tag=tag, gloss=0.62)
 
 
-SEEDS = [dict(size=(1.80, 1.25, 1.16), roll=-168, turn=7, at=(0.05, 1.42, 0.22), tag='seed1'), dict(size=(1.74, 1.22, 1.12), roll=-30, turn=-6, at=(-0.12, -1.40, 0.02), tag='seed2')]
+SEED = dict(size=(1.70, 1.22, 1.12), roll=38, turn=5, at=(0.10, 1.36, 0.10), tag='seed')
+HOLLOW = dict(size=(1.66, 1.20), turn=-6, at=(-0.12, -1.40)); DEEP = 1.05
+
+
+def oval(x, y, size, at, turn, **_):
+    """Place in the outline of a seed: relative radius, cm outside it, and coordinates along and across."""
+    t = math.radians(turn); X, Y = x - at[0], y - at[1]; X, Y = X * math.cos(t) + Y * math.sin(t), -X * math.sin(t) + Y * math.cos(t); k = np.hypot(X / size[0], Y / size[1]); return k, (k - 1) * np.minimum(np.hypot(X, Y) / np.maximum(k, 1e-3), 3.0), X, Y
 
 
 # ------------------------------------------------------------ cut face
@@ -121,19 +132,22 @@ def cut_face():
     u = np.linspace(0, 1, 900)
     def side(a): P, N = base(u, np.full_like(u, a)); return (P + N * (relief(P) * smooth(0, 0.01, u) * smooth(1, 0.99, u))[..., None])[:, :2]
     rim = np.concatenate([side(0.0), side(math.pi)[::-1][1:-1]])
-    def bed(x, y):  # how far outside the nearest seed, in cm
-        ds = []
-        for s in SEEDS:
-            a, b, _ = s['size']; t = math.radians(s['turn']); X, Y = x - s['at'][0], y - s['at'][1]; X, Y = X * math.cos(t) + Y * math.sin(t), -X * math.sin(t) + Y * math.cos(t); k = np.hypot(X / a, Y / b); ds.append((k - 1) * np.minimum(np.hypot(X, Y) / np.maximum(k, 1e-3), 3.0))
-        return np.minimum(*ds) + 0.05 * noise(np.stack([x, y, 0 * x], -1), 1.4, 8)
-    def strands(x, y):  # faint vessels running out from the seeds toward the skin
-        q = np.stack([x, y, 0 * x], -1); r, a = np.hypot(x * 0.82, y), np.arctan2(y, x * 0.82); w = (a * 11 + 1.3 * noise(q, 0.6, 3)) / math.pi; j = np.round(w); h = (j * 0.618) % 1; return np.exp(-((w - j) / 0.045) ** 2) * smooth(1.9 + h * 0.5, 2.9 + h * 0.4, r) * smooth(4.5 - h * 1.1, 3.0, r) * (0.35 + 0.65 * h)
+    AXIS = [np.array(q, float) for q in ([(-4.85, 0.0), (-3.9, 0.05), (-2.9, -0.02), (-2.0, 0.10), (-1.45, 0.42)], [(-2.9, -0.02), (-2.1, -0.32), (-1.6, -0.72)], [(-1.9, 0.02), (-0.6, -0.04), (0.8, -0.02), (2.1, 0.05), (3.4, 0.10)])]; tree = cKDTree(np.concatenate([resample(CubicSpline(np.linspace(0, 1, len(q)), q)(np.linspace(0, 1, 60)), 0.02) for q in AXIS]))
+    def strands(x, y):
+        """Faint vessels: a central strand from the stalk that sends a branch to each seed, and fine ones running out to the skin."""
+        q = np.stack([x, y, 0 * x], -1); mid = np.exp(-((tree.query(np.stack([x, y], -1) + 0.05 * np.stack([noise(q, 1.2, 1), noise(q, 1.2, 2)], -1))[0]) / (0.055 + 0.020 * smooth(-2, -5, x))) ** 2)
+        r, a = np.hypot(x * 0.84, y), np.arctan2(y, x * 0.84); w = (a * 13 + 1.5 * noise(q, 0.6, 3)) / math.pi; j = np.round(w); h = (j * 0.618) % 1; ray = np.exp(-((w - j) / 0.035) ** 2) * smooth(2.0 + h * 0.6, 2.9 + h * 0.4, r) * smooth(4.5 - h * 1.1, 3.0, r) * (0.25 + 0.5 * h); return np.maximum(ray * 0.7, 0.95 * mid * smooth(3.4, 1.2, x))
+    def beds(x, y):
+        q = np.stack([x, y, 0 * x], -1); rough = 0.045 * noise(q, 1.6, 8) + 0.015 * noise(q, 5.0, 3); k, b, _, _ = oval(x, y, **SEED); e, h, X, Y = oval(x, y, **HOLLOW); return k, b + rough, e + rough * 0.8, h + rough, X, Y
     def height(x, y, d):
-        q = np.stack([x, y, 0 * x], -1); b = bed(x, y); return knife(x, y) + 0.05 * smooth(0, 0.25, d) + 0.045 * fbm(q, 0.30, 2, 5) + 0.005 * noise(q, 2.6, 6) + 0.003 * noise(q, 8, 7) - 0.62 * smooth(0.14, -0.10, b) + 0.06 * np.exp(-((b - 0.26) / 0.16) ** 2) - 0.008 * strands(x, y)
+        q = np.stack([x, y, 0 * x], -1); k, b, e, h, X, Y = beds(x, y); near = np.minimum(b, h); meal = 0.012 * noise(q, 5.5, 6) + 0.009 * noise(q, 11, 7) - 0.024 * smooth(0.36, 0.66, noise(q, 3.4, 11)) - 0.018 * smooth(0.35, 0.6, noise(q, 7.0, 12))  # dry and mealy: fine grain and small crumbled pits
+        hole = np.sqrt(clamp(1 - e ** 2)) ** 1.15; attach = np.exp(-(X / 0.80) ** 2 - ((Y - 0.70) / 0.17) ** 2)
+        z = 0.05 * smooth(0, 0.25, d) + 0.045 * fbm(q, 0.30, 2, 5) + meal * smooth(-0.02, 0.10, near) + 0.05 * np.exp(-((near - 0.22) / 0.15) ** 2) - 0.012 * strands(x, y); return knife(x, y) + z - 0.70 * smooth(0.0, -0.16, b) - DEEP * hole + 0.035 * attach * noise(q, 5, 2) + 0.010 * noise(q, 2.2, 4) * (hole > 0)
     def color(x, y, d):
-        q = np.stack([x, y, 0 * x], -1); b = bed(x, y); c = mix(dye('#f6bf3f'), dye('#e79f2e'), clamp(0.40 + 1.2 * fbm(q, 0.33, 4, 2) + 0.30 * noise(q, 3.4, 4) + 0.15 * noise(q, 8, 5))); c = mix(c, dye('#f7d271'), 0.75 * smooth(0.75, 0.10, b)); c = mix(c, dye('#fae0a0'), 0.38 * strands(x, y)); c = mix(c, dye('#f4e6b4'), 0.85 * smooth(0.16, 0.07, b)); c = mix(c, dye('#b98a44'), smooth(0.05, -0.12, b))
+        q = np.stack([x, y, 0 * x], -1); k, b, e, h, X, Y = beds(x, y); near = np.minimum(b, h); c = mix(dye('#f6bf3f'), dye('#e59c2c'), clamp(0.40 + 1.2 * fbm(q, 0.33, 4, 2) + 0.32 * noise(q, 3.4, 4) + 0.22 * noise(q, 8, 5))); c = mix(c, dye('#dc9229'), 0.30 * smooth(0.36, 0.66, noise(q, 3.4, 11))); c = mix(c, dye('#f7d271'), 0.75 * smooth(0.70, 0.08, near)); c = mix(c, dye('#f9e29a'), 0.50 * strands(x, y)); c = mix(c, dye('#f4e6b4'), 0.85 * smooth(0.13, 0.05, near)); c = mix(c, dye('#a87a3c'), smooth(0.02, -0.10, b))
+        inner = mix(dye('#f3dfa6'), dye('#e2bd6c'), clamp(0.30 + 0.7 * fbm(q, 1.1, 3, 6) + 0.35 * smooth(0.55, 0.0, e))); inner = mix(inner, dye('#b98a4c'), 0.85 * np.exp(-(X / 0.86) ** 2 - ((Y - 0.70) / 0.20) ** 2)); c = mix(c, inner, smooth(1.02, 0.96, e))  # thin pale lining, darker where the seed was joined to the fruit
         c = mix(c, dye('#dcc650'), 0.8 * smooth(0.42, 0.16, d)); c = mix(c, dye('#98994a'), smooth(0.17, 0.09, d)); return mix(c, dye('#6f6a30'), smooth(0.07, 0.03, d))
-    return [sheet(rim, height, color, 0.034, 'cut', gloss=0.10)] + [seed(**s) for s in SEEDS]
+    return [sheet(rim, height, color, 0.030, 'cut', gloss=0.10), seed(**SEED)]
 
 
 # ------------------------------------------------------------ twig and leaves
@@ -143,9 +157,9 @@ def lance(path, W=2.6, tag='leaf', hue=0.5, nv=13, wave=0.05, fold=0.16, seedn=0
     """Oblanceolate leaf along a curved midrib path [(x, y, z), ...], widest beyond the middle, wedge-shaped at the base."""
     p = np.array(path, float); s = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(p, axis=0), axis=1))]); L = s[-1]; f = CubicSpline(s / L, p); rng = np.random.default_rng(seedn + 40); jit = rng.uniform(-0.18, 0.18, (2, 40))
     def fn(U, V):
-        t = 0.02 + 0.98 * U; S = V * 2 - 1; m = f(t); d = f(t, 1); d = d / np.linalg.norm(d, axis=-1, keepdims=True); N = np.stack([-d[..., 1], d[..., 0], 0 * t], -1); N /= np.linalg.norm(N, axis=-1, keepdims=True); B = np.cross(d, N)
-        k = clamp((t - 0.07) / 0.93); w = np.where(k < 0.60, np.sin(clamp(k / 0.60) * math.pi / 2) ** 1.35, np.cos(clamp((k - 0.60) / 0.40) * math.pi / 2) ** 0.72); w = W / 2 * w * (1 + 0.035 * np.sin(t * 17 + seedn + S * 0.8)) + 0.075; y = S * w; A = np.abs(S)
-        side = (S > 0).astype(int); ph = (t - 0.10 * A - 0.055 * A ** 2.2) * nv + 0.5 * side; j = np.clip(np.round(ph).astype(int), 0, 39); dv = (ph - j - 0.6 * jit[side, j] * A * 0.5) / nv * L * 0.80; ends = smooth(0.95, 0.78, A) * smooth(0.10, 0.17, t) * smooth(0.975, 0.93, t); fn.vein = np.exp(-(dv / 0.042) ** 2) * ends; quilt = (1 - np.exp(-(dv / 0.20) ** 2)) * ends
+        t = 0.02 + 0.98 * U ** 0.94; S = V * 2 - 1; m = f(t); d = f(t, 1); d = d / np.linalg.norm(d, axis=-1, keepdims=True); N = np.stack([-d[..., 1], d[..., 0], 0 * t], -1); N /= np.linalg.norm(N, axis=-1, keepdims=True); B = np.cross(d, N)
+        k = clamp((t - 0.13) / 0.87); w = np.where(k < 0.60, np.sin(clamp(k / 0.60) * math.pi / 2) ** 1.35, np.cos(clamp((k - 0.60) / 0.40) * math.pi / 2) ** 0.72); w = W / 2 * w * (1 + 0.035 * np.sin(t * 17 + seedn + S * 0.8)) + 0.075; y = S * w; A = np.abs(S)
+        side = (S > 0).astype(int); ph = (t - 0.10 * A - 0.055 * A ** 2.2) * nv + 0.5 * side; j = np.clip(np.round(ph).astype(int), 0, 39); dv = (ph - j - 0.6 * jit[side, j] * A * 0.5) / nv * L * 0.80; ends = smooth(0.95, 0.78, A) * smooth(0.17, 0.25, t) * smooth(0.975, 0.93, t); fn.vein = np.exp(-(dv / 0.042) ** 2) * ends; quilt = (1 - np.exp(-(dv / 0.20) ** 2)) * ends
         fn.mid = clamp(1 - np.abs(y) / (0.105 * (1 - 0.72 * t) + 0.012)); q = m + N * y[..., None]; fn.t, fn.S, fn.edge = t, S, w - np.abs(y); h = fold * np.abs(y) - 0.055 * y ** 2 + wave * np.sin(t * 9 + seedn * 1.7 + 0.9 * S) * A ** 2 * np.sign(S) * W * 0.5 + 0.075 * quilt + 0.030 * fn.vein + 0.10 * np.sqrt(fn.mid) + 0.006 * noise(q, 5.0, 3); q = q + B * h[..., None]; return q[..., 0], q[..., 1], q[..., 2]
     def col(U, V, P):
         c = mix(dye('#7da650'), dye('#58883f'), clamp(hue + 0.9 * fbm(P + seedn * 3, 0.45, 4, 5))); c = mix(c, dye('#a3c06c'), 0.62 * fn.vein); c = mix(c, dye('#a3ad58'), 0.60 * np.exp(-fn.edge / 0.05)); c = mix(c, dye('#e0e0a4'), smooth(0.0, 0.45, fn.mid)); c = mix(c, dye('#a5763f'), scorch * smooth(0.955, 0.985, fn.t + 0.02 * noise(P, 1.5, 8))); return mix(c, dye('#a08a55'), 0.7 * smooth(0.10, 0.02, fn.t))
@@ -169,7 +183,16 @@ def rod(path, radius, color, bump=None, tag='twig', nu=240, nv=64, cut=None, sla
 NODE = np.array([-0.75, 2.45, 2.9])
 
 
-def shoot():
+def pedicel(half=False):
+    """The stalk of the fruit. In the section the knife runs out obliquely through its base, so the vessels are seen entering the flesh."""
+    top = base(np.array(0.0), np.array(0.0))[0] @ R0.T + np.array(T0); face = T0[2] + float(knife(-4.9, 0.0)); z = (face - 0.10, face - 0.16, face - 0.35) if half else (T0[2] - 0.12, T0[2] - 0.20, T0[2] - 0.60)
+    m = rod([(*(top[:2] + (0.0, -0.03)), z[0]), (*(top[:2] + (-0.03, 0.60)), z[1]), (*(top[:2] + (-0.10, 1.23)), z[2]), NODE + (0.16, -0.02, 0.05)], lambda t: 0.23 + 0.07 * np.exp(-(t / 0.12) ** 2) + 0.10 * smooth(0.75, 1, t), lambda U, V, P: mix(dye('#94934f'), dye('#8b7147'), clamp(0.4 + 0.9 * noise(P, 2.2, 6))), lambda t, a: 0.02 * noise(np.stack([t * 9, np.cos(a) * 2, np.sin(a) * 2], -1), 1.0, 9), 'stalk', 220, 72, gloss=0.2)[0]
+    if not half: return [m]
+    v = m['v'].copy(); level = face + 0.01 + 0.75 * smooth(0.25, 1.35, v[:, 1] - top[1]); cut = smooth(0.0, 0.03, v[:, 2] - level); v[:, 2] = np.minimum(v[:, 2], level); st = noise(np.stack([v[:, 0] * 7, v[:, 1] * 0.8, 0 * cut], -1), 1.0, 4); m['v'] = v
+    m['c'] = mix(m['c'], mix(dye('#e9d79c'), dye('#c9a868'), clamp(0.4 + st)), cut); f = m['f']; flat_ = (cut[f] > 0.5).all(1); return [{**m, 'f': f[~flat_]}, {**m, 'f': f[flat_], 'tag': 'cut', 'gloss': 0.1}]
+
+
+def shoot(half=False):
     """Twig, stalk and the leaf cluster. Leaves are listed back to front: (heading, length, width, bend, hue, drop)."""
     out = []; scars = [(0.12, 1.1), (0.21, 2.3), (0.29, 0.6), (0.38, 1.9), (0.49, 1.0), (0.61, 2.5), (0.75, 1.4)]
     def bump(t, a): return sum(0.085 * np.exp(-((t - s) / 0.013) ** 2) * (0.25 + 0.75 * smooth(-0.3, 0.9, np.cos(a - b))) for s, b in scars) + 0.035 * noise(np.stack([t * 22, np.cos(a) * 1.6, np.sin(a) * 1.6], -1), 1.0, 4)
@@ -177,7 +200,7 @@ def shoot():
         a = V * TAU; c = mix(mix(dye('#b3a07a'), dye('#836e4e'), clamp(0.45 + 0.9 * fbm(P, 1.4, 4, 3))), dye('#7f8f4b'), 0.60 * smooth(0.24, 0.0, U)); g, _, i = worley(P * (1, 1, 1), 2.6, 6); c = mix(c, dye('#d8c79d'), 0.85 * np.exp(-(g / 0.13) ** 4) * (i > 0.35))  # leaf scars and corky lenticels
         return mix(c, dye('#5f4a33'), clamp(sum(np.exp(-(((U - s) / 0.011) ** 2 + ((np.cos(a - b) - 1) / 0.32) ** 2)) for s, b in scars)) * 0.85)
     out += rod([NODE + (0.10, -0.12, 0), NODE + (-1.70, 1.35, -0.10), NODE + (-3.9, 3.75, -0.45), NODE + (-6.05, 6.35, -0.95)], lambda t: 0.36 + 0.06 * t + 0.10 * np.exp(-(t / 0.05) ** 2), bark, bump, 'twig', 420, 72, '#e9dab0', 0.10, gloss=0.12)
-    top = np.array([-4.90, 0, 0]) @ R0.T + np.array(T0); out += rod([top + (0.0, 0.03, -0.12), top + (-0.03, 0.62, -0.20), top + (-0.10, 1.25, -0.60), NODE + (0.16, -0.02, 0.05)], lambda t: 0.23 + 0.07 * np.exp(-(t / 0.12) ** 2) + 0.10 * smooth(0.75, 1, t), lambda U, V, P: mix(dye('#94934f'), dye('#8b7147'), clamp(0.4 + 0.9 * noise(P, 2.2, 6))), lambda t, a: 0.02 * noise(np.stack([t * 9, np.cos(a) * 2, np.sin(a) * 2], -1), 1.0, 9), 'stalk', 120, 40, gloss=0.2)
+    out += pedicel(half)
     L = [(112, 6.6, 2.10, 10, 0.72, 0.1), (61, 8.3, 2.55, -10, 0.62, 0.3), (164, 7.6, 2.35, 20, 0.50, 0.5), (88, 7.7, 2.35, 9, 0.40, 0.7), (-9, 7.9, 2.45, -22, 0.68, 0.0), (28, 8.8, 2.75, -26, 0.42, 0.6), (193, 7.5, 2.40, 24, 0.62, 0.1), (70, 3.2, 1.00, -8, 0.10, 1.0), (176, 2.9, 0.95, 10, 0.12, 0.9), (104, 2.6, 0.85, 6, 0.05, 1.1), (45, 4.6, 1.35, 10, 0.05, 1.3), (138, 3.4, 1.05, -14, 0.0, 1.5)]
     for k, (h, n, w, bend, hue, lift) in enumerate(L):
         pts = []; q = NODE + (0.12 * math.cos(math.radians(h)), 0.12 * math.sin(math.radians(h)) + 0.15, 0.10 + 0.10 * k)
@@ -188,8 +211,8 @@ def shoot():
     return out
 
 
-def loose_seed(): return [seed((1.62, 1.16, 1.02), 12, 152, (6.55, -8.15, 1.04), 'loose seed')]
+def loose_seed(): return [seed((1.62, 1.16, 1.02), 34, 212, (6.55, -8.15, 1.08), 'loose seed')]
 
 
 def whole(): return shoot() + loose_seed() + [move(m, R0, T0) for m in fruit() + calyx()], FRAME
-def section(): return shoot() + loose_seed() + [move(m, R0, T0) for m in fruit(True) + calyx(True) + cut_face()], FRAME
+def section(): return shoot(True) + loose_seed() + [move(m, R0, T0) for m in fruit(True) + calyx(True) + cut_face()], FRAME

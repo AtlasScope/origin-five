@@ -5,6 +5,7 @@ from atelier import *
 from scipy.interpolate import PchipInterpolator
 from scipy.spatial import cKDTree
 FRAME = (-0.02, 0.67, 11.0, 1.0)
+SATIN, WET = 0.03, 0.45                               # skin and cut-face gloss, balanced so that the leaf prints equally dark in both views
 CA, CB = (-2.32, 0.62, 1.94), (1.62, 0.28, 1.67)      # centers of the hanging and the loose fruit
 RA, RB = rot(0, 0, -78), rot(0, 0, -62) @ rot(0, 64, 0)   # +x is the tip of the fruit, -x the stalk
 
@@ -31,7 +32,7 @@ def skin(P, a, t):
 
 
 def skin_color(U, V, P):
-    n = fbm(P, 0.42, 4, 2); f, _, i = worley(P, 2.6, 4); c = mix('#8e1a28', '#561c39', clamp(0.40 + 1.25 * n + 0.34 * (U - 0.4)))
+    n = fbm(P, 0.42, 4, 2); f, _, i = worley(P, 2.6, 4); c = mix('#96202c', '#5b1f3d', clamp(0.40 + 1.25 * n + 0.34 * (U - 0.4)))
     c = mix(c, '#b0402b', 0.55 * smooth(0.26, 0.03, U + 0.12 * n)); c = mix(c, '#a87389', 0.13 * smooth(-0.05, 0.55, fbm(P, 1.1, 4, 9)))
     g = fbm(P * (0.5, 3, 3), 1.4, 3, 12); c = mix(c, '#b99350', 0.34 * smooth(0.30, 0.55, g) * smooth(0.45, 0.10, U))   # dried latex stains near the stalk
     f2, _, j = worley(P, 4.4, 15); c = mix(c, '#dba08c', 0.55 * smooth(0.13, 0.07, f2) * (j > 0.35)); return mix(c, '#d3957c', 0.70 * smooth(0.10, 0.045, f))   # fine pale lenticels
@@ -158,7 +159,7 @@ def long_cut():
         d, th, g, core, P = geo(x, y); s = np.abs(y) - core; return -0.10 * smooth(-0.02, 0.05, g) + 0.115 * dome(g, s) + 0.014 * fbm(P, 5, 3) * (g < 0) + 0.018 * fbm(P * (1.0, 2.0, 1), 2.6, 3, 5) * dome(g, s)
     def color(x, y, k, t):
         d, th, g, core, P = geo(x, y); c = rind_color(d, th, P); pul = smin(g, np.abs(y) - core); j = ramp(clamp(pul / 0.55), JUICE); j = j * (1 + 0.10 * fbm(P * (1, 2.4, 1), 3.2, 3, 5))[..., None]; c = np.where((g > 0)[..., None], j, c); ax = smooth(0.03, -0.02, np.abs(y) - core) * smooth(-0.03, 0.03, g); c = mix(c, '#efd9b4', 0.9 * ax); return mix(c, '#ecd3a2', 0.85 * np.exp(-(y / (0.05 + 0.07 * smooth(-1.4, -1.65, x))) ** 2) * (g <= 0) * smooth(0.0, 0.05, d))
-    out = half_lathe(PA, color, height, 300, 200, skin_color, skin, 'fruitA', 'cutA', nr=460, gloss=0.26, face=dict(gloss=0.75)); mid = lambda x: 0.82 - 0.17 * x ** 2; rnd = lambda q: np.sign(q) * np.abs(q) ** 0.88
+    out = half_lathe(PA, color, height, 300, 200, skin_color, skin, 'fruitA', 'cutA', nr=460, gloss=SATIN, face=dict(gloss=WET)); mid = lambda x: 0.82 - 0.17 * x ** 2; rnd = lambda q: np.sign(q) * np.abs(q) ** 0.88
     def seed(U, V): a = V * TAU; x = 0.93 * rnd(np.cos(a)); y = 0.325 * rnd(np.sin(a)) * np.where(np.sin(a) > 0, 1.0, 0.88); return x * U, mid(x * U) + y * U, 0.085 - 0.05 * smooth(0.86, 1.0, U)
     out.append(surface(seed, 130, 300, lambda U, V, P: ramp(U, KERNEL) * (1 + 0.10 * fbm(P, 3.2, 3))[..., None], close_v=True, tag='seedcut', gloss=0.35))
     def tear(x, y): return np.sqrt(((x - 0.05) / 0.80) ** 2 + ((y + mid(x) - 0.01) / 0.27) ** 2) + 0.09 * fbm(np.stack([x, y, 0 * x], -1), 2.2, 3, 4)
@@ -178,14 +179,14 @@ def outline(m, c, bins=120):
 
 def cross_cut():
     """Fruit B, cut across: seven wedges of pulp around a small core, each with one flat seed."""
-    m = move(lathe(PB, 300, 340, skin_color, skin, tag='fruitB', gloss=0.26), RB, CB); z0 = CB[2]; R = outline(m, np.array(CB))
+    m = move(lathe(PB, 300, 340, skin_color, skin, tag='fruitB', gloss=SATIN), RB, CB); z0 = CB[2]; R = outline(m, np.array(CB))
     rng = np.random.default_rng(4); N = 7; A = np.arange(N) * TAU / N + 0.25 + rng.uniform(-0.08, 0.08, N); S = np.sort((A + np.roll(A, -1) + np.where(np.arange(N) == N - 1, TAU, 0)) / 2 % TAU)
     def geo(x, y, rho, an):
         r = np.hypot(x, y); P = np.stack([x, y, 0 * x], -1); d = R(an) * (1 - rho); th = 0.34 + 0.05 * fbm(P, 1.4, 2, 5); g = d - th; da = np.min(np.abs((an[..., None] + 0.05 * np.sin(r[..., None] * 4) - S + math.pi) % TAU - math.pi), -1); half = math.pi / N; sep = r * 2 * half / math.pi * np.sin(np.minimum(da / half, 1.0) * math.pi / 2); return r, P, d, th, g, sep
     def height(x, y, rho, an): r, P, d, th, g, sep = geo(x, y, rho, an); h = dome(g, sep) * smooth(0.08, 0.40, r); return -0.10 * smooth(-0.02, 0.05, g) + 0.105 * h + 0.014 * fbm(P, 5, 3) * (g < 0) + (0.022 * noise(np.stack([an * 8, r * 1.3, 0 * r], -1), 1.0, 3) + 0.018 * fbm(P, 2.4, 3, 8)) * h
     def color(x, y, rho, an):
         r, P, d, th, g, sep = geo(x, y, rho, an); c = rind_color(d, th, P); pul = smin(g, sep * 1.1, r - 0.12); w = np.stack([an * 9, r * 1.5, 0 * r], -1); j = ramp(clamp(pul / 0.40), JUICE) * (1 + 0.12 * noise(w, 1.0, 3) + 0.05 * fbm(P, 3, 2))[..., None]; c = np.where((g > 0)[..., None], j, c); return mix(c, '#f1e0bb', 0.85 * smooth(0.20, 0.10, r))
-    out = [cut_below(m, z0), move(section_disc(R, height, color, 320, 640, tag='cutB', gloss=0.75), None, CB)]
+    out = [cut_below(m, z0), move(section_disc(R, height, color, 320, 640, tag='cutB', gloss=WET), None, CB)]
     for i, a in enumerate(A):
         hl, hw, rc, skew = 0.40 + 0.05 * rng.random(), 0.185 + 0.03 * rng.random(), 0.88 + 0.04 * rng.random(), rng.uniform(-9, 9)
         def seed(U, V, hl=hl, hw=hw, i=i): t = V * TAU; x = hl * np.cos(t) * (1 + 0.05 * np.sin(2 * t + i)); y = hw * np.sin(t) * (1 + 0.16 * np.cos(t)); return x * U, y * U + 0.06 * (x * U / hl) ** 2 * (1 if i % 2 else -1), 0.085 - 0.05 * smooth(0.80, 1.0, U)
@@ -198,7 +199,7 @@ def place(ms, R, t): return [move(m, R, t) for m in ms]
 
 
 def whole():
-    A = [lathe(PA, 320, 360, skin_color, skin, tag='fruitA', gloss=0.26)] + calyx(PA, 42) + button(PA) + stalk(); B = [lathe(PB, 300, 340, skin_color, skin, tag='fruitB', gloss=0.26)] + calyx(PB, 24) + stub(PB) + button(PB)
+    A = [lathe(PA, 320, 360, skin_color, skin, tag='fruitA', gloss=SATIN)] + calyx(PA, 42) + button(PA) + stalk(); B = [lathe(PB, 300, 340, skin_color, skin, tag='fruitB', gloss=SATIN)] + calyx(PB, 24) + stub(PB) + button(PB)
     return fixed() + place(A, RA, CA) + place(B, RB, CB), FRAME
 
 

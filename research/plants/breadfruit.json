@@ -1,0 +1,2629 @@
+{
+ "schema": 1,
+ "id": "breadfruit",
+ "common": "Breadfruit",
+ "scientific": "Artocarpus altilis (Parkinson) Fosberg",
+ "family": "Moraceae",
+ "foodPart": "Fruit flesh, dried and milled",
+ "hook": {
+  "text": "In one lab test, raw breadfruit flour did not thicken cold water at all. The same flour, cooked once in an extruder, thickened at room temperature.",
+  "claims": [
+   "ex-cold",
+   "ex-25"
+  ]
+ },
+ "summary": {
+  "text": "Flour from a starchy tropical fruit that Pacific Islanders have eaten for thousands of years. It has almost no taste and makes a thick paste once cooked. FDA had no questions about its use in food in general. A 6 g snack dose brings only 1 to 2% of a day’s fiber, so it earns a place as a gluten-free base, not as a nutrient.",
+  "claims": [
+   "be-staple",
+   "grn-look",
+   "hu-paste",
+   "grn-scope",
+   "grn-ok",
+   "fk-share",
+   "fk-fiber",
+   "br-fiber",
+   "dv-fiber",
+   "no-gf"
+  ]
+ },
+ "otherNames": [
+  {
+   "name": "‘Ulu",
+   "where": "Hawaii and Samoa",
+   "claims": [
+    "no-names"
+   ]
+  },
+  {
+   "name": "Sukun",
+   "where": "Indonesia and Malaysia",
+   "claims": [
+    "no-names"
+   ]
+  },
+  {
+   "name": "Fruta de pan",
+   "where": "Spanish name used in the Caribbean",
+   "claims": [
+    "no-pan"
+   ]
+  },
+  {
+   "name": "Uto",
+   "where": "Fiji",
+   "claims": [
+    "no-uto"
+   ]
+  }
+ ],
+ "forms": [
+  {
+   "id": "flour",
+   "label": "Dried, milled fruit flour",
+   "claims": [
+    "grn-make",
+    "grn-look"
+   ]
+  },
+  {
+   "id": "precooked",
+   "label": "Pre-cooked (extruded) flour",
+   "claims": [
+    "ex-25"
+   ]
+  },
+  {
+   "id": "fruit",
+   "label": "Fresh or frozen fruit",
+   "claims": [
+    "pa-frozen",
+    "fj-nz"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "place": "Kona, Hawaii",
+   "iso3": "USA",
+   "lat": 19.6,
+   "lon": -155.9,
+   "kind": "cultivated",
+   "text": "The old Kona breadfruit belt is modeled at more than 100,000 trees. A few hundred remain. Growers in a Hawaii cooperative now look after almost 10,000 trees.",
+   "claims": [
+    "ha-belt",
+    "be-trees"
+   ]
+  },
+  {
+   "place": "American Samoa",
+   "iso3": "ASM",
+   "lat": -14.3,
+   "lon": -170.7,
+   "kind": "cultivated",
+   "text": "Trees here gave almost 2.5 million pounds of fruit in 2023, about 1,100 t. Most of it is eaten by the people who own the trees, or shared.",
+   "claims": [
+    "be-samoa",
+    "be-share"
+   ]
+  },
+  {
+   "place": "Apia, Samoa",
+   "iso3": "WSM",
+   "lat": -13.83,
+   "lon": -171.76,
+   "kind": "processing",
+   "text": "Flour from one Apia supplier was used in two of the main lab studies. Samoa’s frozen fruit exports had passed 350 t a year by 2018.",
+   "claims": [
+    "hu-from",
+    "ex-from",
+    "pa-frozen"
+   ]
+  },
+  {
+   "place": "Viti Levu, Fiji",
+   "iso3": "FJI",
+   "lat": -17.8,
+   "lon": 177.6,
+   "kind": "mixed",
+   "text": "Fruit used to come mostly from backyards, villages and forest. Export orchards now supply 10 to 13 t a year to New Zealand.",
+   "claims": [
+    "fj-small",
+    "fj-nz"
+   ]
+  },
+  {
+   "place": "Pohnpei, Micronesia",
+   "iso3": "FSM",
+   "lat": 6.88,
+   "lon": 158.22,
+   "kind": "cultivated",
+   "text": "Researchers recorded traditional breadfruit farming and storage here. Fermented breadfruit is still made every season in Micronesia.",
+   "claims": [
+    "nt-where",
+    "nt-still"
+   ]
+  },
+  {
+   "place": "Central Java, Indonesia",
+   "iso3": "IDN",
+   "lat": -7.2,
+   "lon": 110.1,
+   "kind": "cultivated",
+   "text": "The largest producer among Indonesia’s provinces. It grew 39,230 t of the country’s 156,630 t in 2023.",
+   "claims": [
+    "id-java",
+    "id-total"
+   ]
+  },
+  {
+   "place": "St. Vincent",
+   "iso3": "VCT",
+   "lat": 13.25,
+   "lon": -61.2,
+   "kind": "cultivated",
+   "text": "The first major Caribbean landing point, in 1793. Breadfruit was brought as cheap food for enslaved people on British plantations.",
+   "claims": [
+    "au-1793"
+   ]
+  },
+  {
+   "place": "Manabí, Ecuador",
+   "iso3": "ECU",
+   "lat": -0.97,
+   "lon": -80.28,
+   "kind": "cultivated",
+   "text": "Fruit from here went into the extruded flakes behind our snack brief.",
+   "claims": [
+    "fk-where"
+   ]
+  }
+ ],
+ "tradition": [
+  {
+   "place": "Pohnpei and Kosrae, Micronesia",
+   "text": "Surplus fruit is fermented in a pit lined with leaves. It turns into a tart, doughy paste that can last a year or more.",
+   "claims": [
+    "nt-where",
+    "nt-pit"
+   ]
+  },
+  {
+   "place": "Marshall Islands",
+   "text": "The fruit is baked, boiled, roasted, steamed, fried or made into soup. The fermented form was a reserve for times when food was scarce.",
+   "claims": [
+    "ma-cook",
+    "ma-store"
+   ]
+  },
+  {
+   "place": "Hawaii",
+   "text": "People carried a sterile, seedless variety here at least 800 years ago. Breadfruit can stand in for taro in poi.",
+   "claims": [
+    "ha-800",
+    "no-poi"
+   ]
+  },
+  {
+   "place": "Samoa",
+   "text": "Masi is breadfruit fermented with banana and Heliconia leaves into a paste, then cooked with coconut cream.",
+   "claims": [
+    "no-masi"
+   ]
+  },
+  {
+   "place": "Jamaica",
+   "text": "During the food shortages of World War II, many households dried breadfruit and pounded it into flour. Porridge made from the flour is a common dish.",
+   "claims": [
+    "ji-war",
+    "no-porridge"
+   ]
+  },
+  {
+   "place": "Grenada",
+   "text": "Oil down is breadfruit cooked with meat, coconut milk and dasheen leaves.",
+   "claims": [
+    "no-oil"
+   ]
+  },
+  {
+   "place": "Western Pacific",
+   "text": "DNA points to at least two origins. Most Polynesian and Melanesian varieties trace to one wild relative, Artocarpus camansi. Most Micronesian ones also carry a second species.",
+   "claims": [
+    "ze-two",
+    "ze-hyb"
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "Starch",
+   "job": "About 63 to 64% of two commercial flours. It thickens once cooked and puffs in an extruder.",
+   "pubchemCid": null,
+   "signature": true,
+   "claims": [
+    "hu-starch",
+    "hu-paste",
+    "fk-exp"
+   ]
+  },
+  {
+   "name": "Dietary fiber",
+   "job": "From about 4 to 11 g in 100 g of flour. A 6 g dose brings well under 1 g.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "br-fiber",
+    "fk-fiber"
+   ]
+  },
+  {
+   "name": "Resistant starch",
+   "job": "Starch that a lab digestion test leaves behind. It was 25% in one raw flour and higher after extrusion.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "rs-raw",
+    "rs-ext"
+   ]
+  },
+  {
+   "name": "Potassium",
+   "job": "The main mineral in the fruit. A 6 g dose of flour still brings only 1 to 2% of a Daily Value.",
+   "pubchemCid": 813,
+   "signature": false,
+   "claims": [
+    "jo-min",
+    "dv-k"
+   ]
+  },
+  {
+   "name": "Protein",
+   "job": "Only 3 to 6% of the flour in most tests. It holds every essential amino acid, and lab enzymes digested more of it than of wheat protein.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "hu-prot",
+    "br-prot",
+    "jo-prot",
+    "am-full",
+    "mi-dig"
+   ]
+  }
+ ],
+ "measurements": [
+  {
+   "id": "fiber-flour",
+   "what": "Dietary fiber",
+   "form": "flour, lowest to highest of two studies",
+   "subject": "whole food",
+   "min": 4.06,
+   "max": 11.0,
+   "typical": null,
+   "unit": "g/100 g",
+   "basis": "as sold",
+   "nutrient": "fiber",
+   "n": "5 flours, 2 studies",
+   "method": "AOAC methods. See the two rows below",
+   "year": 2025,
+   "converted": "Low: one Ecuador lot. High: Trinidad cultivar KB. Both read as per 100 g of flour as it is.",
+   "claims": [
+    "fk-fiber",
+    "br-fiber",
+    "br-dry"
+   ]
+  },
+  {
+   "id": "fiber-trinidad",
+   "what": "Dietary fiber, study by study",
+   "form": "flour from four Trinidad cultivars",
+   "subject": "whole food",
+   "min": 4.7,
+   "max": 11.0,
+   "typical": null,
+   "unit": "g/100 g",
+   "basis": "as sold",
+   "n": "4 cultivars",
+   "method": "AOAC 1990. The exact fiber test is not named",
+   "year": 2009,
+   "converted": "Read as flour as it is, because the same table lists 90.6 to 92.3 g of dry matter per 100 g.",
+   "claims": [
+    "br-fiber",
+    "br-dry"
+   ]
+  },
+  {
+   "id": "fiber-ecuador",
+   "what": "Fiber, study by study",
+   "form": "flour from one Ecuador lot",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 4.06,
+   "unit": "g/100 g",
+   "basis": "as sold",
+   "n": "1 lot, 3 replicates",
+   "method": "Methods say AOAC 985.29. The table names another standard",
+   "year": 2025,
+   "claims": [
+    "fk-fiber"
+   ]
+  },
+  {
+   "id": "potassium-dry",
+   "what": "Potassium",
+   "form": "dried fruit, 94 cultivars",
+   "subject": "whole food",
+   "min": 750,
+   "max": 1620,
+   "typical": null,
+   "unit": "mg/100 g",
+   "basis": "dry",
+   "nutrient": "potassium",
+   "n": "94 cultivars",
+   "method": "Not in the abstract",
+   "year": 2011,
+   "converted": "Printed as 7.5 to 16.2 mg/g. Multiply by 100 for mg per 100 g.",
+   "claims": [
+    "jo-min"
+   ]
+  },
+  {
+   "id": "protein-flour",
+   "what": "Protein",
+   "form": "flour, lowest to highest of three studies",
+   "subject": "whole food",
+   "min": 3.42,
+   "max": 10.12,
+   "typical": null,
+   "unit": "g/100 g",
+   "basis": "as sold",
+   "nutrient": "protein",
+   "n": "7 flours, 3 studies",
+   "method": "Nitrogen test. Kjeldahl in the Ecuador study",
+   "year": 2025,
+   "converted": "Low: Samoan flour. High: the Ecuador lot, twice the others. Its methods mention roasted seeds, so seed may be mixed in.",
+   "claims": [
+    "hu-prot",
+    "br-prot",
+    "fk-prot",
+    "fk-seed"
+   ]
+  },
+  {
+   "id": "starch-flour",
+   "what": "Starch",
+   "form": "two commercial flours, Samoa and Costa Rica",
+   "subject": "whole food",
+   "min": 62.68,
+   "max": 64.14,
+   "typical": null,
+   "unit": "g/100 g",
+   "basis": "as sold",
+   "n": "2 flours",
+   "method": "Enzyme kit",
+   "year": 2019,
+   "claims": [
+    "hu-starch"
+   ]
+  },
+  {
+   "id": "starch-resistant",
+   "what": "Resistant starch",
+   "form": "raw flour, one study",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 25.28,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "Lab digestion test",
+   "year": 2026,
+   "claims": [
+    "rs-raw"
+   ]
+  },
+  {
+   "id": "starch-resistant-ext",
+   "what": "Resistant starch",
+   "form": "extruded flour, same study",
+   "subject": "whole food",
+   "min": 34.37,
+   "max": 42.62,
+   "typical": null,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "Lab digestion test",
+   "year": 2026,
+   "claims": [
+    "rs-ext"
+   ]
+  },
+  {
+   "id": "cook-range",
+   "what": "Temperatures where the starch cooks",
+   "form": "two commercial flours in water",
+   "subject": "whole food",
+   "min": 71.33,
+   "max": 88.39,
+   "typical": null,
+   "unit": "other",
+   "basis": "solution",
+   "unitText": "°C",
+   "n": "2 flours",
+   "method": "Differential scanning calorimetry",
+   "year": 2019,
+   "converted": "71.33 is where cooking starts in flour A. 88.39 is where it ends in flour B.",
+   "claims": [
+    "hu-start",
+    "hu-end"
+   ]
+  },
+  {
+   "id": "cold-thick",
+   "what": "Thickness in water at 25 °C",
+   "form": "extruded flour, four extruder settings",
+   "subject": "whole food",
+   "min": 487.33,
+   "max": 1586.33,
+   "typical": null,
+   "unit": "other",
+   "basis": "solution",
+   "unitText": "cP",
+   "n": "4 settings",
+   "method": "Rapid Visco Analyser",
+   "year": 2020,
+   "converted": "Raw flour gave no reading (ND). The paper gives the weight of the test paste, not the share of flour in it.",
+   "claims": [
+    "ex-cold",
+    "ex-25"
+   ]
+  },
+  {
+   "id": "paste-thick",
+   "what": "Thickness of cooked paste",
+   "form": "raw flour, heated to 95 °C and cooled to 50 °C",
+   "subject": "whole food",
+   "min": 4188.67,
+   "max": 4310.0,
+   "typical": null,
+   "unit": "other",
+   "basis": "solution",
+   "unitText": "cP",
+   "n": "2 flours",
+   "method": "Rapid Visco Analyser",
+   "year": 2019,
+   "converted": "Wheat flour in the same test gave 1768.00 cP.",
+   "claims": [
+    "hu-paste"
+   ]
+  },
+  {
+   "id": "water-uptake",
+   "what": "Water held by the flour",
+   "form": "two commercial flours",
+   "subject": "whole food",
+   "min": 2.04,
+   "max": 3.32,
+   "typical": null,
+   "unit": "other",
+   "basis": "as sold",
+   "unitText": "g water per g flour",
+   "n": "2 flours",
+   "method": "Mix with water, then spin",
+   "year": 2019,
+   "converted": "Wheat flour in the same test held 1.25 g.",
+   "claims": [
+    "hu-water"
+   ]
+  },
+  {
+   "id": "soluble-raw",
+   "what": "Share that dissolves at 30 °C",
+   "form": "raw flour",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 11.34,
+   "unit": "%",
+   "basis": "solution",
+   "n": "1 flour",
+   "method": "1% in water, then spin",
+   "year": 2020,
+   "claims": [
+    "ex-sol"
+   ]
+  },
+  {
+   "id": "soluble-ext",
+   "what": "Share that dissolves at 30 °C",
+   "form": "extruded flour, four extruder settings",
+   "subject": "whole food",
+   "min": 25.76,
+   "max": 41.84,
+   "typical": null,
+   "unit": "%",
+   "basis": "solution",
+   "n": "4 settings",
+   "method": "1% in water, then spin",
+   "year": 2020,
+   "claims": [
+    "ex-sol"
+   ]
+  },
+  {
+   "id": "water-stored",
+   "what": "Moisture, start to week 16",
+   "form": "dry flour in foil packs at 25 °C",
+   "subject": "whole food",
+   "min": 7.32,
+   "max": 8.31,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "Moisture analyzer",
+   "year": 2025,
+   "claims": [
+    "pk-start",
+    "pk-moist",
+    "pk-how"
+   ]
+  },
+  {
+   "id": "swell-left",
+   "what": "Swelling power left after 16 weeks",
+   "form": "dry flour in foil packs at 25 °C",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 66,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "Swelling in water at 60 °C",
+   "year": 2025,
+   "converted": "2.44 g/g in week 16 divided by 3.71 g/g in week 0 is 66%.",
+   "claims": [
+    "pk-swell",
+    "pk-how"
+   ]
+  },
+  {
+   "id": "flake-puff",
+   "what": "Expansion of extruded flakes",
+   "form": "corn flakes with 20.7% breadfruit flour",
+   "subject": "finished serving",
+   "min": 3.6,
+   "max": 4.0,
+   "typical": null,
+   "unit": "other",
+   "basis": "not stated",
+   "unitText": "times the starting size",
+   "n": "3 recipes",
+   "method": "Expansion ratio",
+   "year": 2025,
+   "claims": [
+    "fk-exp",
+    "fk-share"
+   ]
+  },
+  {
+   "id": "flake-water",
+   "what": "Moisture in extruded flakes",
+   "form": "corn flakes with 20.7% breadfruit flour",
+   "subject": "finished serving",
+   "min": 10.5,
+   "max": 11.1,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "n": "3 recipes",
+   "method": "AOAC 925.10",
+   "year": 2025,
+   "claims": [
+    "fk-wet",
+    "fk-share"
+   ]
+  },
+  {
+   "id": "lead",
+   "what": "Lead",
+   "form": "flour from one Ecuador lot",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 0.085,
+   "unit": "mg/kg",
+   "basis": "as sold",
+   "n": "1 lot",
+   "method": "Not named",
+   "year": 2025,
+   "claims": [
+    "fk-metal"
+   ]
+  },
+  {
+   "id": "cadmium",
+   "what": "Cadmium",
+   "form": "flour from one Ecuador lot",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 0.012,
+   "unit": "mg/kg",
+   "basis": "as sold",
+   "n": "1 lot",
+   "method": "Not named",
+   "year": 2025,
+   "claims": [
+    "fk-metal"
+   ]
+  },
+  {
+   "id": "ph-flour",
+   "what": "pH of flour in water",
+   "form": "two commercial flours",
+   "subject": "whole food",
+   "min": 5.67,
+   "max": 6.09,
+   "typical": null,
+   "unit": "pH",
+   "basis": "solution",
+   "n": "2 flours",
+   "method": "pH meter",
+   "year": 2019,
+   "claims": [
+    "hu-ph"
+   ]
+  },
+  {
+   "id": "fiber-fresh",
+   "what": "Dietary fiber in raw fruit",
+   "form": "raw fruit",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 4.9,
+   "unit": "g/100 g",
+   "basis": "fresh",
+   "nutrient": "fiber",
+   "method": "Not named. USDA lists no sample count",
+   "year": 2019,
+   "claims": [
+    "us-fiber"
+   ]
+  },
+  {
+   "id": "potassium-fresh",
+   "what": "Potassium in raw fruit",
+   "form": "raw fruit",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 490,
+   "unit": "mg/100 g",
+   "basis": "fresh",
+   "nutrient": "potassium",
+   "n": "2 samples",
+   "method": "Not named",
+   "year": 2019,
+   "claims": [
+    "us-k"
+   ]
+  },
+  {
+   "id": "vitc-fresh",
+   "what": "Vitamin C in raw fruit",
+   "form": "raw fruit",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 29.0,
+   "unit": "mg/100 g",
+   "basis": "fresh",
+   "nutrient": "vitaminC",
+   "method": "Not named. USDA lists no sample count",
+   "year": 2019,
+   "claims": [
+    "us-vitc"
+   ]
+  }
+ ],
+ "behavior": {
+  "color": [
+   {
+    "text": "FDA’s letter describes the flour as yellow to off-white.",
+    "subject": "whole food",
+    "level": "regulatory",
+    "claims": [
+     "grn-look"
+    ]
+   },
+   {
+    "text": "Flour kept 16 weeks at 25 °C darkened a little. Lightness fell from 95.19 to 94.09 in foil packs and to 90.24 in thin plastic. The paper does not say whether the packs sat in light.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pk-light",
+     "pk-how"
+    ]
+   }
+  ],
+  "taste": [
+   {
+    "text": "Close to nothing. FDA’s letter says it has no characteristic taste or odor, and the maker’s notice calls it bland.",
+    "subject": "whole food",
+    "level": "regulatory",
+    "claims": [
+     "grn-look",
+     "no-taste"
+    ]
+   },
+   {
+    "text": "All-breadfruit cookies scored 5.42 of 9 for taste, against 7.33 for all-plantain cookies, with 20 student tasters.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "co-all",
+     "co-plant",
+     "co-panel"
+    ]
+   },
+   {
+    "text": "In an older test, 24 tasters accepted wheat biscuits with 33 to 67% breadfruit flour. They did not accept the biscuit made with 100%.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "bi-all",
+     "bi-panel"
+    ]
+   },
+   {
+    "text": "A food bar with about 25% breadfruit flour was acceptable to 81% of 62 tasters, and 19% disliked it. No bar without breadfruit was tasted beside it.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "ba-mix",
+     "ba-like",
+     "ba-panel"
+    ]
+   },
+   {
+    "text": "A fermented breadfruit drink with 15% sugar was described as fruity, sweet and sour. A version with less sugar tasted bitter and was liked least.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "dr-opt",
+     "dr-taste",
+     "dr-low",
+     "dr-bitter"
+    ]
+   }
+  ],
+  "solubility": [
+   {
+    "text": "Raw flour mostly stays solid. About 11% dissolved in water at 30 °C, against 26 to 42% after extrusion.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "ex-sol"
+    ]
+   },
+   {
+    "text": "Extruded flour thickened water at 25 °C, to between 487 and 1,586 cP depending on the extruder settings. Raw flour gave no reading.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "ex-cold",
+     "ex-25"
+    ]
+   },
+   {
+    "text": "Reports disagree about raw flour. A 2018 Pacific market study says flour made in Fiji thickens cold water at 1%, with no heat. It gives no measurement. Ask any supplier whether the flour was cooked first.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pa-cold",
+     "pa-one",
+     "ex-cold"
+    ]
+   },
+   {
+    "text": "Doubt very high fiber figures. FDA’s letter repeats 7.5 to 62.3% insoluble fiber, but the notice marks those values as extrapolated. Two studies that tested flour found 4 to 11% fiber. Many older papers measured crude fiber, a different test.",
+    "subject": "whole food",
+    "level": "composition",
+    "claims": [
+     "grn-fiber",
+     "no-insol",
+     "no-extrap",
+     "br-fiber",
+     "fk-fiber",
+     "br-crude"
+    ]
+   }
+  ],
+  "stability": [
+   {
+    "text": "Dry flour in foil packs went from 7.32 to 8.31% moisture in 16 weeks at 25 °C. In thin plastic it reached 9.03%.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pk-start",
+     "pk-moist",
+     "pk-how"
+    ]
+   },
+   {
+    "text": "Its swelling faded faster. In water at 60 °C, stored flour swelled to 2.44 g per g, down from 3.71 when fresh. That is a loss of about a third.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pk-swell",
+     "pk-how"
+    ]
+   },
+   {
+    "text": "Cooked paste sets as it cools. Paste from raw flour ended a heating and cooling test at 6,850 cP. Paste from extruded flour ended between 222 and 583 cP.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "ex-final"
+    ]
+   },
+   {
+    "text": "Fried breadfruit chips kept their fat about as well as potato chips, says a 1991 abstract.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ch-fat"
+    ]
+   },
+   {
+    "text": "The maker’s notice lists a shelf life of 1 to 2 years for the flour. We saw no test behind that figure in the notice.",
+    "subject": "whole food",
+    "level": "regulatory",
+    "claims": [
+     "no-life"
+    ]
+   }
+  ],
+  "processing": [
+   {
+    "text": "The starch starts to cook near 71 °C and finishes near 88 °C.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "hu-start",
+     "hu-end"
+    ]
+   },
+   {
+    "text": "Corn flakes with 20.7% breadfruit flour expanded 3.6 to 4.0 times in an extruder that reached 135 °C.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "fk-share",
+     "fk-exp",
+     "fk-heat"
+    ]
+   },
+   {
+    "text": "Another team extruded dried breadfruit into crisp pieces and names no other flour. We could read only the abstract.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ma-how",
+     "ma-crisp"
+    ]
+   },
+   {
+    "text": "Above 7% flour, a drink base became too thick to ferment.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "dr-7"
+    ]
+   },
+   {
+    "text": "In a lab digestion test, extrusion raised resistant starch from 25% to between 34 and 43%. That was measured in glassware, not in people.",
+    "subject": "whole food",
+    "level": "in vitro",
+    "claims": [
+     "rs-raw",
+     "rs-ext"
+    ]
+   },
+   {
+    "text": "Picked fruit ripens within 1 to 3 days, so it has to be dried, frozen or cooked quickly.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pk-ripe"
+    ]
+   }
+  ]
+ },
+ "human": [
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Acute test against white bread, abstract only",
+   "n": null,
+   "population": "Healthy volunteers, in groups of 8 to 10",
+   "dose": "Breadfruit, one serving. The abstract gives no weight",
+   "duration": "Single servings",
+   "outcome": "Glycemic index (glucose = 100)",
+   "result": "mixed",
+   "text": "Breadfruit scored 60, with a standard error of 9. That was significantly below cassava, at 94. The authors class it as intermediate, not low.",
+   "claims": [
+    "g4-60",
+    "g4-n",
+    "g4-mid"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Acute glycemic index test, abstract only",
+   "n": null,
+   "population": "Not given in the abstract",
+   "dose": "Boiled breadfruit, one serving",
+   "duration": "Single servings",
+   "outcome": "Glycemic index (white bread as the reference)",
+   "result": "mixed",
+   "text": "Boiled breadfruit scored 64, with a standard error of 7. The authors class it as low on a scale set by white bread. That scale is not the glucose scale, so this 64 and the 60 above cannot be compared directly.",
+   "claims": [
+    "g9-64"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Acute test against glucose, abstract only",
+   "n": 10,
+   "population": "Healthy adults",
+   "dose": "Breadfruit and 13 other starchy foods, one serving each",
+   "duration": "Single servings",
+   "outcome": "Glycemic index (glucose = 100)",
+   "result": "mixed",
+   "text": "The fourteen foods scored from 35 to 94. Roasting or baking tended to raise the score, and boiling to lower it. A baked snack is closer to the first group. The abstract does not give breadfruit’s own score.",
+   "claims": [
+    "g6-n",
+    "g6-food",
+    "g6-range",
+    "g6-roast"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": false,
+   "design": "Before and after, with no comparison group",
+   "n": 10,
+   "population": "People with diabetes at a university clinic in Nigeria",
+   "dose": "Cake, biscuits and puddings with breadfruit flour. Amount not given",
+   "duration": "3 days",
+   "outcome": "Blood sugar and glycemic index",
+   "result": "mixed",
+   "text": "The authors report lower blood sugar two hours after eating, but nothing was compared with it and the units are wrong (mol/L). Their glycemic index was 65.30 for breadfruit flour and 62.22 for wheat flour, so breadfruit did not come out lower.",
+   "claims": [
+    "ud-n",
+    "ud-food",
+    "ud-unit",
+    "ud-65"
+   ]
+  }
+ ],
+ "noHumanEvidence": null,
+ "safety": [
+  {
+   "topic": "Sulfites",
+   "severity": "limit",
+   "text": "Three of the flours in this record were made from fruit soaked in a sulfite solution. At 10 mg/kg or more in the finished food, sulfites are no longer exempt from the US label. Ask how the maker stops browning, and test for it.",
+   "claims": [
+    "fk-dip",
+    "pk-dip",
+    "ud-dip",
+    "so2-10"
+   ]
+  },
+  {
+   "topic": "Gluten-free claims",
+   "severity": "limit",
+   "text": "The flour is offered as a gluten-free stand-in for wheat. A gluten-free label still requires less than 20 ppm gluten in the finished food, so test for gluten picked up in shared mills.",
+   "claims": [
+    "no-gf",
+    "gf-20"
+   ]
+  },
+  {
+   "topic": "Blood sugar claims",
+   "severity": "limit",
+   "text": "FDA’s letter flags the notice’s glycemic index studies as a possible labeling problem. Results differ. One study rated boiled breadfruit low, one rated breadfruit intermediate, and one put its flour above wheat. Do not print “low glycemic” on this evidence.",
+   "claims": [
+    "grn-label",
+    "g9-64",
+    "g4-60",
+    "g4-mid",
+    "ud-65"
+   ]
+  },
+  {
+   "topic": "Latex and banana allergy",
+   "severity": "watch",
+   "text": "A road worker with a banana allergy got hives and a runny nose while cutting fig and breadfruit plants. His antibodies to breadfruit latex also reacted with rubber latex and banana. That was contact with the plant, not eating the flour.",
+   "claims": [
+    "la-case",
+    "la-cross"
+   ]
+  },
+  {
+   "topic": "Acrylamide",
+   "severity": "watch",
+   "text": "A survey of Caribbean foods, including home-cooked breadfruit, found none in boiled foods and 65 to 3,640 µg/kg in all the others. The abstract gives no separate figure for breadfruit. Test the finished snack.",
+   "claims": [
+    "ac-foods",
+    "ac-range"
+   ]
+  },
+  {
+   "topic": "Lead and cadmium",
+   "severity": "note",
+   "text": "One lot in Ecuador held 0.085 mg/kg lead and 0.012 mg/kg cadmium, both under that country’s limit. One lot is not a survey.",
+   "claims": [
+    "fk-metal"
+   ]
+  },
+  {
+   "topic": "Oxalate and other antinutrients",
+   "severity": "note",
+   "text": "The notice reports 100 to 192 mg of oxalate per 100 g of flour. The company concludes that such compounds are absent or no higher than in common grains, legumes or nuts.",
+   "claims": [
+    "no-oxal",
+    "grn-anti"
+   ]
+  },
+  {
+   "topic": "Animal test",
+   "severity": "note",
+   "text": "Mice ate breadfruit flour in place of all the wheat in their feed for three weeks. The authors saw no ill effects. One of the authors is the scientist who filed the FDA notice.",
+   "claims": [
+    "mi-diet",
+    "mi-3w",
+    "mi-safe"
+   ]
+  }
+ ],
+ "regulatory": [
+  {
+   "market": "US",
+   "form": "flour",
+   "use": "Ingredient in food in general, at good manufacturing practice levels",
+   "status": "no-questions",
+   "cite": "GRN 596, 21 Feb 2016",
+   "text": "FDA had no questions. The letter sets no gram limit. It excludes infant formula and foods that USDA regulates. FDA’s inventory entry is narrower: baked goods, breads, cereals, porridges and pasta. We follow the letter.",
+   "briefs": [
+    "sparkling",
+    "smoothie",
+    "snack"
+   ],
+   "claims": [
+    "grn-scope",
+    "grn-ok",
+    "grn-row"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "precooked",
+   "use": "Pre-cooked flour in any food",
+   "status": "other-use",
+   "cite": "GRN 596, 21 Feb 2016",
+   "text": "FDA’s letter describes fruit that is sliced, dried and milled. We found no mention of flour that was cooked or extruded first. Ask the supplier for a written safety conclusion that covers it.",
+   "briefs": [],
+   "claims": [
+    "grn-make"
+   ]
+  },
+  {
+   "market": "EU",
+   "form": "fruit",
+   "use": "Fruit as food",
+   "status": "conventional",
+   "cite": "EU Novel Food status Catalogue, POL-NF-00153",
+   "text": "The EU catalogue lists the fruit as not novel in food. The entry covers the fruit only and does not mention flour. The Commission calls the catalogue a non-binding tool.",
+   "briefs": [],
+   "claims": [
+    "eu-fruit",
+    "eu-status",
+    "eu-tool"
+   ]
+  }
+ ],
+ "supply": [
+  {
+   "text": "Indonesia counted 156,630 t of fruit in 2023. A quarter came from Central Java. We found no count of flour in any country.",
+   "claims": [
+    "id-total",
+    "id-java"
+   ]
+  },
+  {
+   "text": "The United States grows it too. Members of one Hawaii cooperative picked 212,000 pounds, about 96 t, in the latest fiscal year. American Samoa grew almost 2.5 million pounds in 2023.",
+   "claims": [
+    "be-coop",
+    "be-samoa"
+   ]
+  },
+  {
+   "text": "Flour is the weak link. FDA’s 2016 letter says the United States had no commercial-scale plant. A 2018 study found none in the Pacific island countries. A 2019 lab study did buy flour from Samoa and Costa Rica.",
+   "claims": [
+    "grn-plants",
+    "pa-none",
+    "hu-from",
+    "hu-from-b"
+   ]
+  },
+  {
+   "text": "Two US labels list the flour: a cracker that blends it with cassava and green banana flour, and a chocolate snack. A 2026 news report says it now goes into flours and pancake mixes in Hawaii.",
+   "claims": [
+    "la-crack",
+    "la-choc",
+    "be-flour"
+   ]
+  },
+  {
+   "text": "Fruit is seasonal, and storms matter. Hawaii’s main harvest can run from July to December. A University of Hawaii researcher said the 2026 storms had a strong impact on the trees.",
+   "claims": [
+    "be-season",
+    "be-storm"
+   ]
+  },
+  {
+   "text": "Check “regenerative” claims. One abstract credits an orchard with 69.1 tons of carbon per hectare in 20 years. Its own table labels that number CO2. Its per-tree figure and 120 trees per hectare give about 23.5 t of carbon.",
+   "claims": [
+    "ca-abs",
+    "ca-head",
+    "ca-table",
+    "ca-120"
+   ]
+  },
+  {
+   "text": "That figure is a projection from unpruned trees on good land. A 2026 study did measure soil under breadfruit in Hawaii, at 98 to 103 t of carbon per hectare. It sampled once, so it shows a stock, not a gain.",
+   "claims": [
+    "ca-high",
+    "so-stock",
+    "so-once"
+   ]
+  },
+  {
+   "text": "In a 2018 study of 38 Hawaii growers, most used no fertilizer, herbicide or irrigation, and 7% used pesticides.",
+   "claims": [
+    "ha-farm",
+    "ha-n"
+   ]
+  }
+ ],
+ "supplyFacts": {
+  "harvest": "cultivated",
+  "countries": 4,
+  "tonnes": 156630,
+  "tonnesYear": 2023,
+  "usGrown": true,
+  "commercial": true,
+  "scarcity": false,
+  "basis": "Indonesia’s statistics office counted 156,630 t of fruit in 2023, as quoted by Databoks. The record also cites growers in Samoa, Fiji and the United States. This is fruit. We found no figure for flour.",
+  "claims": [
+   "id-total",
+   "pa-frozen",
+   "fj-small",
+   "be-coop"
+  ]
+ },
+ "briefs": {
+  "sparkling": null,
+  "smoothie": {
+   "form": "flour",
+   "job": "Body, once the starch is cooked",
+   "use": {
+    "amount": 4.8,
+    "basis": "working assumption",
+    "text": "2% of 240 g, our assumption. A fermented drink study tried 2 to 7% flour and found more than 7% too thick. That drink used a water extract, not the whole flour.",
+    "claims": [
+     "dr-2",
+     "dr-7",
+     "dr-water"
+    ]
+   },
+   "function": {
+    "text": "It thickens only after cooking. Heated to 95 °C and cooled, two flours made pastes of 4,189 and 4,310 cP, against 1,768 for wheat. Raw flour gave no reading at 25 °C. Those pastes were not acidic, held no fruit and were probably far stronger than 2%.",
+    "grade": "C",
+    "claims": [
+     "hu-paste",
+     "ex-cold",
+     "ex-25"
+    ]
+   },
+   "stability": {
+    "text": "Not measured. We found no storage test of whole breadfruit flour in a chilled, acidic drink. Paste from raw flour sets hard as it cools, so the drink could thicken or separate in the fridge. That is our inference.",
+    "grade": null,
+    "claims": [
+     "ex-final"
+    ]
+   },
+   "handling": {
+    "text": "Plan a cooking step before blending. The starch starts to cook near 71 °C and finishes near 88 °C, so check that your heat step gets there. High pressure was not tested. Pre-cooked flour avoids this, but FDA’s letter does not mention it.",
+    "grade": "B",
+    "claims": [
+     "hu-start",
+     "hu-end",
+     "ex-25",
+     "grn-make"
+    ]
+   },
+   "objection": {
+    "text": "It adds starch and little else. 4.8 g brings 0.2 to 0.5 g of fiber and needs its own cooking step. We found no taste or storage test in a smoothie. Banana already gives body without any of that.",
+    "claims": [
+     "br-fiber",
+     "fk-fiber",
+     "hu-start"
+    ]
+   },
+   "alternative": "Banana puree or oat flour for body.",
+   "pilot": "Does a smoothie with 2% breadfruit flour, cooked to 90 °C before blending, keep the same thickness and smooth feel for 30 days at 4 °C?"
+  },
+  "snack": {
+   "form": "flour",
+   "job": "Gluten-free starch base",
+   "use": {
+    "amount": 6.2,
+    "basis": "published formulation",
+    "text": "20.7% of 30 g, the share in an extruded corn flake made in Ecuador. A food bar made with Kauai flour held about 25%, or 7.4 g.",
+    "claims": [
+     "fk-share",
+     "fk-corn",
+     "ba-mix"
+    ]
+   },
+   "function": {
+    "text": "Corn flakes with 20.7% breadfruit flour expanded up to 4.0 times. The best of three recipes scored 7.9 of 9 with 100 adults. All three held the same share of breadfruit, plus sugar and chocolate flavor. So the test cannot show what breadfruit adds.",
+    "grade": "B",
+    "claims": [
+     "fk-share",
+     "fk-corn",
+     "fk-exp",
+     "fk-best",
+     "fk-panel",
+     "fk-sugar",
+     "fk-choc"
+    ]
+   },
+   "stability": {
+    "text": "We found no shelf test of a baked or puffed breadfruit snack. Dry flour held up in foil for 16 weeks at 25 °C, but lost a third of its swelling at 60 °C. Fried chips kept their fat about as well as potato chips, says one abstract.",
+    "grade": "C",
+    "claims": [
+     "pk-moist",
+     "pk-swell",
+     "pk-how",
+     "ch-fat"
+    ]
+   },
+   "handling": {
+    "text": "Use it in a blend. Tasters turned down a biscuit made with only breadfruit flour. The ones they accepted, at 33 to 67%, also held wheat. The flakes ended at 10.5 to 11.1% moisture, above the 10% often advised, so plan a longer drying step. Check for sulfites.",
+    "grade": "B",
+    "claims": [
+     "bi-all",
+     "bi-panel",
+     "fk-wet",
+     "fk-dip",
+     "so2-10"
+    ]
+   },
+   "objection": {
+    "text": "It is a bland starch, so why not rice, corn or cassava? 6.2 g brings 0.3 to 0.7 g of fiber, 1 to 2% of a Daily Value. The low-glycemic story is weak: one small test put breadfruit flour at 65 and wheat flour at 62.",
+    "claims": [
+     "grn-look",
+     "br-fiber",
+     "fk-fiber",
+     "dv-fiber",
+     "ud-65"
+    ]
+   },
+   "alternative": "Cassava flour or green banana flour, alone or in a blend.",
+   "pilot": "Does a corn puff with 20% breadfruit flour beat the same puff with 20% cassava flour on crunch and liking, fresh and after 12 weeks at 25 °C?"
+  },
+  "notes": {
+   "sparkling": "We do not propose breadfruit for a clear citrus soda. FDA’s letter would allow it, but the flour is about 63% starch, so it would cloud the drink and settle. It also has almost no taste to offer. The one published breadfruit drink we found was made from a water extract. We found no carbonated one."
+  }
+ },
+ "unknowns": [
+  {
+   "text": "What breadfruit flour does for a puffed snack on its own. The one flake study made no version without it.",
+   "settle": "The same puff at 0, 10 and 20% breadfruit flour, scored by one panel."
+  },
+  {
+   "text": "How long a baked or puffed breadfruit snack stays crisp and fresh. No shelf test was found.",
+   "settle": "A 12-week test at 25 °C in foil. Check moisture, crunch and rancid smell every 2 weeks."
+  },
+  {
+   "text": "How the flour behaves in a chilled, acidic smoothie, cooked or raw, after high pressure or mild heat.",
+   "settle": "A 30-day test at 4 °C with raw, cooked and pre-cooked flour at 1 to 3%."
+  },
+  {
+   "text": "How much dietary fiber and potassium are in flour a US buyer can get. The studies we read tested other lots.",
+   "settle": "An AOAC 2011.25 fiber test and a mineral panel on three lots from each supplier."
+  },
+  {
+   "text": "The blood sugar response to a finished snack made with the flour. The better tests used boiled or roasted fruit.",
+   "settle": "A standard glycemic index test in at least 10 people, with the same snack made from rice flour beside it."
+  },
+  {
+   "text": "How much acrylamide forms when breadfruit flour is baked or extruded at 120 to 180 °C.",
+   "settle": "Acrylamide by LC-MS on pilot batches at three temperatures."
+  },
+  {
+   "text": "How much flour is made each year, by whom, and how steady it is through the year.",
+   "settle": "Written volumes, harvest months and lot tests from two or more flour makers."
+  },
+  {
+   "text": "Whether new breadfruit orchards raise soil carbon. The one soil study sampled once and had no plot without trees.",
+   "settle": "Repeated soil sampling over several years beside matched land without breadfruit."
+  }
+ ],
+ "claims": {
+  "grn-scope": {
+   "source": "grn",
+   "quote": "intended for use as an ingredient in food in general, excluding infant formula and products under the United States Department of Agriculture’s jurisdiction, at a level not to exceed current good manufacturing practices (cGMP).",
+   "at": "FDA letter, first page",
+   "level": "regulatory"
+  },
+  "grn-ok": {
+   "source": "grn",
+   "quote": "the agency has no questions at this time regarding PlantSMART’s conclusion that breadfruit flour is GRAS under the intended conditions of use, provided that cGMPs are followed.",
+   "at": "FDA letter, conclusions",
+   "level": "regulatory"
+  },
+  "grn-row": {
+   "source": "grn",
+   "quote": "For use as a gluten-free substitute for other flours in baked goods, breads, cereals, porridges, and pasta.",
+   "at": "Inventory entry, intended use",
+   "level": "regulatory"
+  },
+  "grn-make": {
+   "source": "grn",
+   "quote": "the breadfruits are sliced and then dehydrated. Finally, the dried breadfruits are milled into flour.",
+   "at": "FDA letter, method of manufacture",
+   "level": "regulatory"
+  },
+  "grn-look": {
+   "source": "grn",
+   "quote": "Breadfruit flour is described as a yellow to off-white powder without any characteristic taste or odor.",
+   "at": "FDA letter, identity",
+   "level": "regulatory"
+  },
+  "grn-plants": {
+   "source": "grn",
+   "quote": "PlantSMART notes that commercial scale facilities for the production of breadfruit flour do not yet exist in the United States",
+   "at": "FDA letter, method of manufacture",
+   "level": "market"
+  },
+  "grn-label": {
+   "source": "grn",
+   "quote": "This issue derives from studies cited by the notifier regarding the glycemic index of breadfruit after human consumption. … a food is misbranded if its labeling is false or misleading in any particular.",
+   "at": "FDA letter, potential labeling issues",
+   "level": "regulatory"
+  },
+  "grn-anti": {
+   "source": "grn",
+   "quote": "PlantSMART concludes that these anti-nutrients are either not detected or are present at levels that are similar or less than those present in other commonly consumed cereal grains, legumes, or nuts",
+   "at": "FDA letter, safety",
+   "level": "regulatory"
+  },
+  "grn-fiber": {
+   "source": "grn",
+   "quote": "0.2–11.4% soluble fiber, and 7.5–62.3% insoluble fiber.",
+   "at": "FDA letter, identity",
+   "level": "composition"
+  },
+  "no-extrap": {
+   "source": "notice",
+   "quote": "Values marked with * are extrapolated and based on the calculated average dry weight for breadfruit",
+   "at": "Note under the flour composition table",
+   "level": "composition"
+  },
+  "no-taste": {
+   "source": "notice",
+   "quote": "Taste | Bland",
+   "at": "Table 4, general description",
+   "level": "regulatory"
+  },
+  "no-life": {
+   "source": "notice",
+   "quote": "Shelf life | 1-2 years",
+   "at": "Product specification table",
+   "level": "regulatory"
+  },
+  "no-insol": {
+   "source": "notice",
+   "quote": "Insoluble Fiber (g) | 3.1* | 25.6* | 2.4 | 20 | 7.5* | 62.3*",
+   "at": "Flour composition table. The last two columns are flour, lowest and highest",
+   "level": "composition"
+  },
+  "no-oxal": {
+   "source": "notice",
+   "quote": "Breadfruit has an oxalate content between 100-192 mg/100g in the flour.",
+   "at": "Section on oxalate",
+   "level": "composition"
+  },
+  "no-gf": {
+   "source": "notice",
+   "quote": "It is intended to be used most frequently as a gluten-free alternative to wheat flour.",
+   "at": "Section 5.7",
+   "level": "regulatory"
+  },
+  "no-names": {
+   "source": "notice",
+   "quote": "sukun (Indonesia, Malaysia), ‘ulu (Hawai‘i, Samoa, Rotuma,",
+   "at": "Section on common names",
+   "level": "history"
+  },
+  "no-uto": {
+   "source": "notice",
+   "quote": "uto, buco (Fiji)",
+   "at": "Section on common names",
+   "level": "history"
+  },
+  "no-pan": {
+   "source": "notice",
+   "quote": "fruta de pan (Caribbean)",
+   "at": "Section on common names",
+   "level": "history"
+  },
+  "no-masi": {
+   "source": "notice",
+   "quote": "“masi,” fermented breadfruit with banana and Heliconia leaves to make a … paste, which is cooked with coconut cream",
+   "at": "Table of common dishes, Samoa",
+   "level": "history"
+  },
+  "no-poi": {
+   "source": "notice",
+   "quote": "Substitution for taro in poi, \"poi ulu\"",
+   "at": "Table of common dishes, Hawaii",
+   "level": "history"
+  },
+  "no-porridge": {
+   "source": "notice",
+   "quote": "Jamaica | Breadfruit flour-based porridge",
+   "at": "Table of common dishes, Jamaica",
+   "level": "history"
+  },
+  "no-oil": {
+   "source": "notice",
+   "quote": "“oil down” by cooking breadfruit, meat, coconut milk, and dasheen leaves",
+   "at": "Table of common dishes, Grenada",
+   "level": "history"
+  },
+  "eu-fruit": {
+   "source": "eu",
+   "quote": "entry concerns only the fruits (sorosus) of",
+   "at": "Entry text",
+   "level": "regulatory"
+  },
+  "eu-status": {
+   "source": "eu",
+   "quote": "NOT_NOVEL_IN_FOOD",
+   "at": "Status field",
+   "level": "regulatory"
+  },
+  "eu-tool": {
+   "source": "eu-about",
+   "quote": "Please note that the new Novel Food status Catalogue is a non-binding tool",
+   "at": "About the catalogue",
+   "level": "regulatory"
+  },
+  "dv-fiber": {
+   "source": "dv",
+   "quote": "Dietary Fiber Grams (g) 1 28",
+   "at": "Paragraph (c)(9), table of Daily Values. The 1 is a footnote mark",
+   "level": "regulatory"
+  },
+  "dv-k": {
+   "source": "dv",
+   "quote": "Potassium Milligrams (mg) 4,700",
+   "at": "Paragraph (c)(8), table of Daily Values",
+   "level": "regulatory"
+  },
+  "gf-20": {
+   "source": "gf",
+   "quote": "Any unavoidable presence of gluten in the food bearing the claim in its labeling is below 20 ppm gluten",
+   "at": "Paragraph (a)(3)",
+   "level": "regulatory"
+  },
+  "so2-10": {
+   "source": "so2",
+   "quote": "will be considered to be present in an insignificant amount only if no detectable amount of the agent is present in the finished food. A detectable amount of sulfiting agent is 10 parts per million (ppm or mg/kg) or more of the sulfite in the finished food.",
+   "at": "Paragraph (a)(4)",
+   "level": "regulatory"
+  },
+  "br-fiber": {
+   "source": "broomes",
+   "quote": "Dietary fibre | 4.7±0.5 a | 11.0±2.0 b | 8.4±0.5 ab | 8.4±0.8 ab",
+   "at": "Table 2, four cultivars",
+   "level": "composition"
+  },
+  "br-prot": {
+   "source": "broomes",
+   "quote": "Crude protein | 5.5±0.4 a | 4.1 ±0.1 b | 4.3±0.1 b | 4.9±0.1 ab",
+   "at": "Table 2, four cultivars",
+   "level": "composition"
+  },
+  "br-dry": {
+   "source": "broomes",
+   "quote": "Dry matter | 90.7±0.3 a | 92.3±0.4 b | 91.8±0.2 ab | 90.6±0.4 a",
+   "at": "Table 2, four cultivars",
+   "level": "composition"
+  },
+  "br-crude": {
+   "source": "broomes",
+   "quote": "most research investigated crude fibre instead of dietary fibre",
+   "at": "Results, nutritional composition",
+   "level": "composition"
+  },
+  "jo-min": {
+   "source": "jones",
+   "quote": "Depending on the cultivar, the fruit contained on a dry weight basis … 6.2–21.2μg/g Fe, 7.5–16.2mg/g K, 630–2281μg/g Mg",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "jo-prot": {
+   "source": "jones",
+   "quote": "the average protein content varied from 2.7 to 6.2% by dry weight",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "hu-starch": {
+   "source": "huang19",
+   "quote": "Starch | g/100 g | 64.14 | 62.68",
+   "at": "Table 1, breadfruit flours A and B",
+   "level": "composition"
+  },
+  "hu-prot": {
+   "source": "huang19",
+   "quote": "Protein | g/100 g | 3.42 | 4.67",
+   "at": "Table 1, breadfruit flours A and B",
+   "level": "composition"
+  },
+  "hu-ph": {
+   "source": "huang19",
+   "quote": "pH | 6.09 a | 5.67 c",
+   "at": "Table 2, breadfruit flours A and B",
+   "level": "composition"
+  },
+  "hu-water": {
+   "source": "huang19",
+   "quote": "WHC 6, g/g | 2.04 c | 3.32 a | 3.08 b | 1.25 d",
+   "at": "Table 2, breadfruit A, breadfruit B, banana, wheat",
+   "level": "process"
+  },
+  "hu-start": {
+   "source": "huang19",
+   "quote": "To (°C) | 71.33 c | 72.45 b",
+   "at": "Table 3, start of starch cooking, breadfruit flours A and B",
+   "level": "process"
+  },
+  "hu-end": {
+   "source": "huang19",
+   "quote": "Tc (°C) | 88.03 b | 88.39 b",
+   "at": "Table 3, end of starch cooking, breadfruit flours A and B",
+   "level": "process"
+  },
+  "hu-paste": {
+   "source": "huang19",
+   "quote": "Final Viscosity 9, cP | 4188.67 a | 4310.00 a | 2063.33 b | 1768.00 c",
+   "at": "Table 4, breadfruit A, breadfruit B, banana, wheat",
+   "level": "process"
+  },
+  "hu-from-b": {
+   "source": "huang19",
+   "quote": "Breadfruit flour B was sourced from Jungle Project (Alajuela, Costa Rica)",
+   "at": "Table 4, note",
+   "level": "market"
+  },
+  "hu-from": {
+   "source": "huang19",
+   "quote": "Breadfruit flour A was sourced from Natural Foods International (Apia, Western Samoa)",
+   "at": "Table 4, note",
+   "level": "market"
+  },
+  "us-fiber": {
+   "source": "usda",
+   "quote": "\"name\":\"Fiber, total dietary\" … \"value\":4.9",
+   "at": "Fiber, total dietary. No sample count is given",
+   "level": "composition"
+  },
+  "us-k": {
+   "source": "usda",
+   "quote": "\"name\":\"Potassium, K\" … \"value\":490,\"dataPoints\":2",
+   "at": "Potassium, K",
+   "level": "composition"
+  },
+  "us-vitc": {
+   "source": "usda",
+   "quote": "\"name\":\"Vitamin C, total ascorbic acid\" … \"value\":29.0",
+   "at": "Vitamin C, total ascorbic acid. No sample count is given",
+   "level": "composition"
+  },
+  "am-full": {
+   "source": "amino",
+   "quote": "all varieties contained a full spectrum of the essential amino acids",
+   "at": "Abstract, 49 cultivars",
+   "level": "composition"
+  },
+  "rs-raw": {
+   "source": "rs26",
+   "quote": "resistant starch (RS) content of untreated BF was 25.28%",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "rs-ext": {
+   "source": "rs26",
+   "quote": "After extrusion, RS content increased significantly to 34.37-42.62%",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "ex-cold": {
+   "source": "extr",
+   "quote": "Cold peak viscosity, cP | ND 3 | 726.00 b | 1586.33 a | 679.67 b | 487.33 c",
+   "at": "Table 3, raw flour then four extruded flours. ND means not detected",
+   "level": "process"
+  },
+  "ex-25": {
+   "source": "extr",
+   "quote": "When extruded flours were dispersed in water at 25 °C, the cold peak viscosity/initial viscosity observed for all extruded flours suggested the presence of pre-gelatinized starch.",
+   "at": "Results 3.1.3",
+   "level": "process"
+  },
+  "ex-final": {
+   "source": "extr",
+   "quote": "Final Viscosity, cP | 6850.00 a | 583.00 b | 542.00 b | 260.67 c | 222.33 c",
+   "at": "Table 3, raw flour then four extruded flours",
+   "level": "process"
+  },
+  "ex-sol": {
+   "source": "extr",
+   "quote": "At 30 °C, the solubility of extruded flours ranged from 25.76% to 41.84%, while the solubility of the native flour was 11.34%.",
+   "at": "Results 3.1.5",
+   "level": "process"
+  },
+  "ex-from": {
+   "source": "extr",
+   "quote": "Native breadfruit flour was provided by Natural Foods International (Apia, Western Samoa).",
+   "at": "Methods 2.1",
+   "level": "market"
+  },
+  "fk-corn": {
+   "source": "flake",
+   "quote": "Corn flour (%) | 62.11 | 52.11 | 54.03",
+   "at": "Table 1, formulas 1 to 3",
+   "level": "process"
+  },
+  "fk-share": {
+   "source": "flake",
+   "quote": "Breadfruit flour (%) | 20.70 | 20.70 | 20.70",
+   "at": "Table 1, formulas 1 to 3",
+   "level": "process"
+  },
+  "fk-sugar": {
+   "source": "flake",
+   "quote": "Sugar (%) | 12.42 | 17.42 | 16.00",
+   "at": "Table 1, formulas 1 to 3",
+   "level": "process"
+  },
+  "fk-choc": {
+   "source": "flake",
+   "quote": "Chocolate flavoring (%) | 0.62 | 3.62 | 3.62",
+   "at": "Table 1, formulas 1 to 3",
+   "level": "process"
+  },
+  "fk-best": {
+   "source": "flake",
+   "quote": "F3 exhibited the highest expansion (4.0 ± 0.1), greater hardness (14.7 ± 0.4 N), and the best overall liking (7.9 ± 0.33)",
+   "at": "Results, extruded flakes",
+   "level": "sensory"
+  },
+  "fk-exp": {
+   "source": "flake",
+   "quote": "Expansion | 3.6 ± 0.1 | C | 3.8 ± 0.1 | b | 4.0 ± 0.1",
+   "at": "Table 4, formulas 1 to 3",
+   "level": "process"
+  },
+  "fk-panel": {
+   "source": "flake",
+   "quote": "Sensory evaluation was performed with 100 untrained volunteer panelists",
+   "at": "Methods, sensory evaluation",
+   "level": "sensory"
+  },
+  "fk-heat": {
+   "source": "flake",
+   "quote": "at a barrel temperature profile of 80/110/135 °C and a screw speed of 200 rpm",
+   "at": "Methods, extrusion",
+   "level": "process"
+  },
+  "fk-dip": {
+   "source": "flake",
+   "quote": "pulp pieces were immersed in a 0.1% (w/v) sodium bisulfite solution for 2 min",
+   "at": "Methods, flour",
+   "level": "process"
+  },
+  "fk-wet": {
+   "source": "flake",
+   "quote": "flake moisture ranged from 10.5 to 11.1% (Table 4), slightly above the < 10% often recommended for ready-to-eat cereals",
+   "at": "Discussion",
+   "level": "process"
+  },
+  "fk-metal": {
+   "source": "flake",
+   "quote": "Cadmium (Cd) | mg/kg | 0.012 | 0.2 (INEN 616) | Within limit | INEN 616 | Lead (Pb) | mg/kg | 0.085",
+   "at": "Table 3",
+   "level": "composition"
+  },
+  "fk-fiber": {
+   "source": "flake",
+   "quote": "Fiber | % | 4.06 | 4.12 | 4.00 | 4.06 | NTE INEN 522",
+   "at": "Table 2",
+   "level": "composition"
+  },
+  "fk-prot": {
+   "source": "flake",
+   "quote": "Protein | % | 10.12 | 10.15 | 10.10 | 10.12",
+   "at": "Table 2",
+   "level": "composition"
+  },
+  "fk-seed": {
+   "source": "flake",
+   "quote": "The seeds were roasted, peeled, and chopped into small pieces",
+   "at": "Methods, flour",
+   "level": "process"
+  },
+  "fk-where": {
+   "source": "flake",
+   "quote": "Physiologically mature breadfruit was harvested in Manabí Province, Ecuador",
+   "at": "Methods, raw materials",
+   "level": "market"
+  },
+  "ma-crisp": {
+   "source": "ma",
+   "quote": "The best range of crispness of the extrudate was from 2.0 to 3.5N/s",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "ma-how": {
+   "source": "ma",
+   "quote": "dried breadfruit was extruded with a twin screw extruder and effects of barrel temperature, moisture content, feeding rate and screw speed on product physicochemical properties",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "dr-7": {
+   "source": "drink",
+   "quote": "Seven percent breadfruit flour was used because proportions higher than that resulted in a more viscous product that cannot be fermented.",
+   "at": "Results 3.4",
+   "level": "process"
+  },
+  "dr-water": {
+   "source": "drink",
+   "quote": "fermentation of a probiotic drink using a water extract of breadfruit flour",
+   "at": "Results 3.1",
+   "level": "process"
+  },
+  "dr-2": {
+   "source": "drink",
+   "quote": "Formulation 1: 5%S, 1%I, 2%BF at 30 °C",
+   "at": "Figure 4, caption. BF is breadfruit flour",
+   "level": "process"
+  },
+  "dr-taste": {
+   "source": "drink",
+   "quote": "the fermented breadfruit substrate beverage was characterised by a pale-yellow appearance, fruity flavour, and sweet and sour taste",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "dr-opt": {
+   "source": "drink",
+   "quote": "7% breadfruit flour, 1% inoculum, and 15% sugar after fermentation at 30 °C for 48 h",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "dr-low": {
+   "source": "drink",
+   "quote": "Formulation 4 happened to contain low sugar and higher concentration of cultures, which may explain why it was the least acceptable.",
+   "at": "Results, hedonic test",
+   "level": "sensory"
+  },
+  "dr-bitter": {
+   "source": "drink",
+   "quote": "Formulation 4 presented a bitter taste",
+   "at": "Results, descriptive tasting",
+   "level": "sensory"
+  },
+  "ba-mix": {
+   "source": "bar",
+   "quote": "Breadfruit flour | 125 | McBryde Garden, National Tropical Botanical Garden, Kauai, HI",
+   "at": "Table 1. All ingredients add up to 505 g",
+   "level": "process"
+  },
+  "ba-like": {
+   "source": "bar",
+   "quote": "81% of the panelists found the bar acceptable while 19% disliked the bar",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "ba-panel": {
+   "source": "bar",
+   "quote": "The product was evaluated by 62 volunteer semi-trained panelists.",
+   "at": "Methods, evaluation",
+   "level": "sensory"
+  },
+  "co-all": {
+   "source": "cookie",
+   "quote": "0:100:0 | 6.61 ± 1.19 c | 5.42 ± 1.28 a",
+   "at": "Table 8, all-breadfruit cookies: color, then taste",
+   "level": "sensory"
+  },
+  "co-plant": {
+   "source": "cookie",
+   "quote": "100:0:0 | 6.62 ± 1.63 c | 7.33 ± 1.31 d",
+   "at": "Table 8, all-plantain cookies: color, then taste",
+   "level": "sensory"
+  },
+  "co-panel": {
+   "source": "cookie",
+   "quote": "This was carried out using a 20-member panel consisting of students from the department",
+   "at": "Methods 2.12",
+   "level": "sensory"
+  },
+  "bi-all": {
+   "source": "biscuit",
+   "quote": "all the experimental products except the biscuit from the 100% breadfruit flour were adjudged to be acceptable in terms of overall quality",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "bi-panel": {
+   "source": "biscuit",
+   "quote": "biscuit samples made from wheat flour substituted with 33, 50, 67 and 100% breadfruit flour … The panel of 24 people evaluated each category",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "ch-fat": {
+   "source": "chips",
+   "quote": "produced a stable, crisp chip with lipid stability comparable to potato chips",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "pk-how": {
+   "source": "pack",
+   "quote": "stored within 16 weeks at 25oC",
+   "at": "Methods 2.1",
+   "level": "process"
+  },
+  "pk-dip": {
+   "source": "pack",
+   "quote": "the slices were soaked with a solution of Na2S2O5 0.45% (1:1, w:w) for 1 hour",
+   "at": "Methods 2.1",
+   "level": "process"
+  },
+  "pk-moist": {
+   "source": "pack",
+   "quote": "the powder in PA-Al was significantly stable with the lowest change to 8.31% compared to 8.7% and 8.58% of HDPE and PA samples; while that of LDPE flour was the highest (9.03%).",
+   "at": "Results, moisture",
+   "level": "process"
+  },
+  "pk-start": {
+   "source": "pack",
+   "quote": "the breadfruit flour was dried to an initial water content of 7.32%",
+   "at": "Results, moisture",
+   "level": "process"
+  },
+  "pk-swell": {
+   "source": "pack",
+   "quote": "PA+ Al | 3.71±0.02cx | 3.94±0.22dy | 2.85±0.07bx | 2.53±0.02aw | 2.50±0.02aw | 2.44±0.08ay",
+   "at": "Table 5, foil packs, swelling at 60 °C, weeks 0 to 16",
+   "level": "process"
+  },
+  "pk-light": {
+   "source": "pack",
+   "quote": "dropping from 95.19 to 90.24 compared to 92.36, 93.11, and 94.09 of HDPE, PA, and PA-Al samples, respectively",
+   "at": "Results, color",
+   "level": "process"
+  },
+  "pk-ripe": {
+   "source": "pack",
+   "quote": "Following harvest, breadfruit ripens rapidly within 1-3 days",
+   "at": "Introduction",
+   "level": "market"
+  },
+  "pa-cold": {
+   "source": "pacific",
+   "quote": "a particularly valuable natural thickener that can be derived from breadfruit flour by simply adding water. It is not necessary to heat the liquid",
+   "at": "Summary, processing characteristics",
+   "level": "process"
+  },
+  "pa-one": {
+   "source": "pacific",
+   "quote": "Breadfruit flour is instantly dispersible in cold water at low concentrations (1% w/v unheated)",
+   "at": "Section 2.4.1, conclusions from Fiji work",
+   "level": "process"
+  },
+  "pa-none": {
+   "source": "pacific",
+   "quote": "As yet, there is no commercial processing of breadfruit flour in the PICs.",
+   "at": "Section on flour",
+   "level": "market"
+  },
+  "pa-frozen": {
+   "source": "pacific",
+   "quote": "Frozen exports have continued to grow over the last decade and now exceed 350 tonnes annually",
+   "at": "Summary, Samoa",
+   "level": "market"
+  },
+  "g4-60": {
+   "source": "gi04",
+   "quote": "the GI of cassava (Manihot esculenta; 94 (sem 11)) was significantly higher than those of breadfruit (Artocarpus altilis; 60 (sem 9))",
+   "at": "Abstract, study 1",
+   "level": "human"
+  },
+  "g4-n": {
+   "source": "gi04",
+   "quote": "Groups of eight to ten healthy volunteers participated in three studies at two sites. GI was determined using a standard method with white bread and adjusted relative to glucose.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "g4-mid": {
+   "source": "gi04",
+   "quote": "the other tubers studied and sadha roti are intermediate-GI foods",
+   "at": "Abstract, conclusion",
+   "level": "human"
+  },
+  "g6-n": {
+   "source": "gi06",
+   "quote": "were determined using ten healthy subjects",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "g6-food": {
+   "source": "gi06",
+   "quote": "pumpkin (Cucurbita moschata), breadfruit (Artocarpus altilis), green banana (Musa sapientum)",
+   "at": "Abstract, list of foods",
+   "level": "human"
+  },
+  "g6-range": {
+   "source": "gi06",
+   "quote": "marked differences in GI among the different foods studied ranging from 35 (se 3) to 94 (se 8)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "g6-roast": {
+   "source": "gi06",
+   "quote": "The results indicate that foods processed by roasting or baking may result in higher GI. Conversely, boiling of foods may contribute to a lower GI diet.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "g9-64": {
+   "source": "gi09",
+   "quote": "categorized as low-GI foods (relative to white bread; Prima Crust Top), and the corresponding GI (+/- standard error of the mean) values were 70+/-8, 69+/-7, 67+/-9, 64+/-7",
+   "at": "Abstract. Breadfruit is the fourth food in the list",
+   "level": "human"
+  },
+  "ud-n": {
+   "source": "udo",
+   "quote": "Ten (10) diabetic patients were involved in the",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "ud-food": {
+   "source": "udo",
+   "quote": "cake, biscuits and puddings made from breadfruit flour as a major food ingredient, for a period of three days",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "ud-65": {
+   "source": "udo",
+   "quote": "evaluation of the glycemic index of breadfruit flour (65.30) shows that even though the values were a little higher than the glycemic index of the control flour (wheat flour = 62.22)",
+   "at": "Results 3.1",
+   "level": "human"
+  },
+  "ud-dip": {
+   "source": "udo",
+   "quote": "Blanching was done by soaking the sliced specimen into 0.02% concentration of KHSO3",
+   "at": "Methods 2.2",
+   "level": "process"
+  },
+  "ud-unit": {
+   "source": "udo",
+   "quote": "dropped from 20.19 mol/L to 18.96 mol/L after 120mins of feeding",
+   "at": "Results 3.1",
+   "level": "human"
+  },
+  "mi-dig": {
+   "source": "mice",
+   "quote": "about 87% (modified Lowry assay) or 89% (BCA assay) of the breadfruit protein was fully digested in the in vitro digestion model while 79% (modified Lowry assay) or 71% (BCA assay) of the wheat protein was fully digested",
+   "at": "Results, protein digestibility",
+   "level": "in vitro"
+  },
+  "mi-diet": {
+   "source": "mice",
+   "quote": "by replacing all the ground wheat and wheat components (~45.5% of 5LG4) with breadfruit flour",
+   "at": "Methods, mouse diet",
+   "level": "animal"
+  },
+  "mi-3w": {
+   "source": "mice",
+   "quote": "During the three-week-trial, there was no report of death or any abnormal clinical symptoms for both male and female BF-fed (breadfruit-fed) mice.",
+   "at": "Results, mice",
+   "level": "animal"
+  },
+  "mi-safe": {
+   "source": "mice",
+   "quote": "No negative health outcomes were observed in studies with in vitro or in vivo models",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "ac-range": {
+   "source": "acryl",
+   "quote": "Acrylamide has not been found in raw foods or foods which have been cooked by boiling. Its content in all other foods had concentrations in the range, 65-3,640 μg/kg.",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "ac-foods": {
+   "source": "acryl",
+   "quote": "home-prepared foods: breadfruit; Artocarpus altilis, banana fritters, and dumplings",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "la-case": {
+   "source": "latex",
+   "quote": "a road worker with a food allergy to banana, who developed urticaria and rhinitis when cutting shrubs of Ficus benjamina and breadfruit",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "la-cross": {
+   "source": "latex",
+   "quote": "specific IgE to breadfruit latex cross-reacted more strongly with latex of H. brasiliensis and banana than with latex of F. benjamina",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "ze-two": {
+   "source": "zerega",
+   "quote": "indicate at least two origins of breadfruit. Most Melanesian and Polynesian cultivars appear to have arisen over generations of vegetative propagation and selection from A. camansi.",
+   "at": "Abstract",
+   "level": "history"
+  },
+  "ze-hyb": {
+   "source": "zerega",
+   "quote": "most Micronesian breadfruit cultivars appear to be the result of hybridization between A. camansi-derived breadfruit and A. mariannensis",
+   "at": "Abstract",
+   "level": "history"
+  },
+  "au-1793": {
+   "source": "audi",
+   "quote": "most breadfruit there came from a single 1793 introduction aimed at providing a cheap food source for slaves forced to work on British plantations. St. Vincent was the first significant point of Caribbean introduction",
+   "at": "Abstract",
+   "level": "history"
+  },
+  "ha-800": {
+   "source": "hawaii18",
+   "quote": "A sterile, seedless variety of breadfruit was transported to Hawai‘i at least 800 years before present",
+   "at": "Introduction",
+   "level": "history"
+  },
+  "ha-belt": {
+   "source": "hawaii18",
+   "quote": "The Kona breadfruit belt was modeled to have consisted of more than 100,000 trees; it is now, however, reduced to a few hundred trees",
+   "at": "Introduction",
+   "level": "history"
+  },
+  "ha-farm": {
+   "source": "hawaii18",
+   "quote": "The majority of breadfruit farmers do not use fertilizers, herbicides, or irrigation, with a mere 7% of growers using pesticides",
+   "at": "Discussion",
+   "level": "market"
+  },
+  "ha-n": {
+   "source": "hawaii18",
+   "quote": "Practice (n = 38) | % Apply",
+   "at": "Table 2, heading",
+   "level": "market"
+  },
+  "ma-cook": {
+   "source": "marshall",
+   "quote": "The mature fruit can be baked, boiled, roasted, steamed, fried, or made into soup.",
+   "at": "Uses",
+   "level": "history"
+  },
+  "ma-store": {
+   "source": "marshall",
+   "quote": "Breadfruit preserved in this manner can be stored for 12 or more months before being eaten. Thus it has long served as an important emergency food in times when food is scarce",
+   "at": "Uses",
+   "level": "history"
+  },
+  "nt-pit": {
+   "source": "ntbg",
+   "quote": "The most widespread method is fermenting breadfruit in a leaf-lined pit. This process reduces the fruit to a tart doughy paste … Fermented breadfruit can last for a year or more.",
+   "at": "Ethnobotany",
+   "level": "history"
+  },
+  "nt-still": {
+   "source": "ntbg",
+   "quote": "is still made every season throughout Micronesia",
+   "at": "Ethnobotany",
+   "level": "history"
+  },
+  "nt-where": {
+   "source": "ntbg",
+   "quote": "Our work has focused on the islands of Pohnpei and Kosrae, Federated States of Micronesia",
+   "at": "Ethnobotany",
+   "level": "history"
+  },
+  "ji-war": {
+   "source": "jis",
+   "quote": "During the food shortages at the time of World War II, breadfruit was dried and pounded into flour in many households.",
+   "at": "Body of the report",
+   "level": "history"
+  },
+  "ca-abs": {
+   "source": "carbon",
+   "quote": "~69.1 tons of carbon per hectare in its above-ground biomass over a 20-year period",
+   "at": "Abstract",
+   "level": "market"
+  },
+  "ca-head": {
+   "source": "carbon",
+   "quote": "Extrapolation of total CO2 sequestration associated wtih a breadfruit orchard",
+   "at": "Table 3, title",
+   "level": "market"
+  },
+  "ca-table": {
+   "source": "carbon",
+   "quote": "20 | 39.2 | 343.8 | 82.5 | 162.9 | 33.0 | 195.9 | 69.1",
+   "at": "Table 3, year 20. The last two columns are carbon in kg per tree and CO2 in tons per hectare",
+   "level": "market"
+  },
+  "ca-120": {
+   "source": "carbon",
+   "quote": "To extrapolate to a per hectare basis we applied the industry standard of 120 trees per hectare.",
+   "at": "Results, carbon estimate",
+   "level": "market"
+  },
+  "ca-high": {
+   "source": "carbon",
+   "quote": "represent the higher end of carbon sequestration. This is unlikely to represent true orchard conditions, where trees would be pruned",
+   "at": "Discussion",
+   "level": "market"
+  },
+  "so-stock": {
+   "source": "soil",
+   "quote": "the upper 15 cm soil layer in breadfruit orchards stored, on average, 99.5 Mg C ha (range 98–103 Mg C ha−1)",
+   "at": "Discussion",
+   "level": "market"
+  },
+  "so-once": {
+   "source": "soil",
+   "quote": "we used a single sampling point",
+   "at": "Discussion, caveats",
+   "level": "market"
+  },
+  "id-total": {
+   "source": "databoks",
+   "quote": "Melansir data Badan Pusat Statistik (BPS), Indonesia memproduksi 156,63 ribu ton sukun pada 2023.",
+   "at": "First paragraph",
+   "level": "market"
+  },
+  "id-java": {
+   "source": "databoks",
+   "quote": "Jawa Tengah tercatat sebagai penghasil sukun terbesar nasional pada tahun lalu, yakni 39,23 ribu ton.",
+   "at": "Second paragraph",
+   "level": "market"
+  },
+  "be-coop": {
+   "source": "beat",
+   "quote": "212,000 pounds of ʻulu produced throughout the past fiscal year",
+   "at": "Second paragraph",
+   "level": "market"
+  },
+  "be-trees": {
+   "source": "beat",
+   "quote": "Those members currently look after almost 10,000 trees.",
+   "at": "Body",
+   "level": "market"
+  },
+  "be-samoa": {
+   "source": "beat",
+   "quote": "American Samoa produced almost 2.5 million pounds in 2023",
+   "at": "Body",
+   "level": "market"
+  },
+  "be-share": {
+   "source": "beat",
+   "quote": "breadfruit is mostly consumed by tree owners and the wider community as part of an informal sharing economy",
+   "at": "Body",
+   "level": "market"
+  },
+  "be-flour": {
+   "source": "beat",
+   "quote": "even into pancake mixes, flours and other ready-to-eat products",
+   "at": "First paragraphs",
+   "level": "market"
+  },
+  "be-storm": {
+   "source": "beat",
+   "quote": "clearly the storm systems have had a strong impact on the tree production",
+   "at": "Quote from a University of Hawaii researcher",
+   "level": "market"
+  },
+  "be-season": {
+   "source": "beat",
+   "quote": "at the height of harvest season, which can run from July to December",
+   "at": "Body",
+   "level": "market"
+  },
+  "be-staple": {
+   "source": "beat",
+   "quote": "ʻUlu, or breadfruit, is a staple throughout the Pacific Islands, where it has been used as a starch for thousands of years.",
+   "at": "Photo caption",
+   "level": "history"
+  },
+  "fj-small": {
+   "source": "fiji",
+   "quote": "Breadfruit production in Fiji is on a small scale, and until relatively recently was predominantly in backyards, around villages or harvested from forested areas. Export production is now mostly undertaken in specific orchards",
+   "at": "Production in Fiji",
+   "level": "market"
+  },
+  "fj-nz": {
+   "source": "fiji",
+   "quote": "volumes are small, usually 10–13 tonnes per year",
+   "at": "Production in Fiji",
+   "level": "market"
+  },
+  "la-crack": {
+   "source": "cracker",
+   "quote": "BREADFRUIT FLOUR, ORGANIC CASSAVA FLOUR, ORGANIC GREEN BANANA FLOUR",
+   "at": "Ingredient list, first three items",
+   "level": "market"
+  },
+  "la-choc": {
+   "source": "choc",
+   "quote": "PUFFED QUINOA, BREADFRUIT FLOUR",
+   "at": "Ingredient list, inside the maker’s blend",
+   "level": "market"
+  }
+ },
+ "sources": {
+  "grn": {
+   "type": "agency",
+   "ref": "grn:596",
+   "read": "full text",
+   "title": "FDA response letter, GRAS Notice No. GRN 000596: Breadfruit flour",
+   "year": 2016
+  },
+  "notice": {
+   "type": "agency",
+   "ref": "https://www.fda.gov/media/96374/download",
+   "read": "full text",
+   "title": "GRAS notice GRN 596 for breadfruit flour, as filed by PlantSMART Labs and posted by FDA",
+   "year": 2015
+  },
+  "eu": {
+   "type": "agency",
+   "ref": "https://ec.europa.eu/food/food-feed-portal/backend/api/policy-items/POL-NF-00153",
+   "read": "page",
+   "title": "EU Novel Food status Catalogue, entry POL-NF-00153: Artocarpus altilis, fruit",
+   "year": 2026
+  },
+  "eu-about": {
+   "type": "agency",
+   "ref": "https://food.ec.europa.eu/food-safety/novel-food/novel-food-status-catalogue_en",
+   "read": "page",
+   "title": "Novel Food status Catalogue (European Commission)",
+   "year": 2023
+  },
+  "dv": {
+   "type": "regulation",
+   "ref": "cfr:21/101.9",
+   "read": "full text",
+   "title": "21 CFR 101.9 Nutrition labeling of food",
+   "year": 2026
+  },
+  "gf": {
+   "type": "regulation",
+   "ref": "cfr:21/101.91",
+   "read": "full text",
+   "title": "21 CFR 101.91 Gluten-free labeling of food",
+   "year": 2026
+  },
+  "so2": {
+   "type": "regulation",
+   "ref": "cfr:21/101.100",
+   "read": "full text",
+   "title": "21 CFR 101.100 Food; exemptions from labeling",
+   "year": 2026
+  },
+  "broomes": {
+   "type": "journal",
+   "ref": "https://ageconsearch.umn.edu/record/256324/files/Broomes-Badrie-Nkrumah.pdf",
+   "read": "full text",
+   "title": "Effect of cultivar and maturity on yield and nutrient composition of breadfruit flour (Caribbean Food Crops Society, 45th meeting)",
+   "year": 2009
+  },
+  "jones": {
+   "type": "journal",
+   "ref": "10.1016/j.jfca.2011.04.002",
+   "read": "abstract",
+   "title": "Nutritional and morphological diversity of breadfruit (Artocarpus, Moraceae): Identification of elite cultivars for food security",
+   "year": 2011
+  },
+  "huang19": {
+   "type": "journal",
+   "ref": "PMC6915601",
+   "read": "full text",
+   "title": "The Compositional and Functional Attributes of Commercial Flours from Tropical Fruits (Breadfruit and Banana)",
+   "year": 2019
+  },
+  "usda": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/171714",
+   "read": "full text",
+   "title": "USDA FoodData Central, SR Legacy: Breadfruit, raw, FDC ID 171714",
+   "year": 2019
+  },
+  "amino": {
+   "type": "journal",
+   "ref": "25588988",
+   "read": "abstract",
+   "title": "Breadfruit (Artocarpus altilis): a source of high-quality protein for food security and novel food products",
+   "year": 2015
+  },
+  "rs26": {
+   "type": "journal",
+   "ref": "42176480",
+   "read": "abstract",
+   "title": "Effects of endogenous non-starch components on the starch digestibility of breadfruit flour based on extrusion modification technology",
+   "year": 2026
+  },
+  "extr": {
+   "type": "journal",
+   "ref": "PMC7465982",
+   "read": "full text",
+   "title": "Modification of Physicochemical Properties of Breadfruit Flour Using Different Twin-Screw Extrusion Conditions and Its Application in Soy Protein Gels",
+   "year": 2020
+  },
+  "flake": {
+   "type": "journal",
+   "ref": "PMC12875957",
+   "read": "full text",
+   "title": "Production and characterization of breadfruit flour (Artocarpus altilis): an alternative for the elaboration of flakes for children's alimentation",
+   "year": 2025,
+   "why": "A 2026 correction (10.3389/fnut.2026.1799573) changes author affiliations only. We read it."
+  },
+  "ma": {
+   "type": "journal",
+   "ref": "10.1016/j.lwt.2011.09.007",
+   "read": "abstract",
+   "title": "Properties of extruded expandable breadfruit products",
+   "year": 2012
+  },
+  "drink": {
+   "type": "journal",
+   "ref": "PMC6616536",
+   "read": "full text",
+   "title": "Development of a Probiotic Beverage Using Breadfruit Flour as a Substrate",
+   "year": 2019
+  },
+  "bar": {
+   "type": "journal",
+   "ref": "PMC5302335",
+   "read": "full text",
+   "title": "Preparation of a Breadfruit Flour Bar",
+   "year": 2016
+  },
+  "cookie": {
+   "type": "journal",
+   "ref": "PMC10969411",
+   "read": "full text",
+   "title": "Production and Characterization of Snacks Utilizing Composite Flour from Unripe Plantain (Musa paradisiaca), Breadfruit (Artocarpus altilis), and Cinnamon (Cinnamomum venum)",
+   "year": 2024
+  },
+  "biscuit": {
+   "type": "journal",
+   "ref": "10.1016/s1466-8564(03)00006-7",
+   "read": "abstract",
+   "title": "Compositional characteristics and sensory quality of biscuits, prawn crackers and fried chips produced from beadfruit",
+   "year": 2003
+  },
+  "chips": {
+   "type": "journal",
+   "ref": "10.1111/j.1365-2621.1991.tb08652.x",
+   "read": "abstract",
+   "title": "Breadfruit chips: preparation, stability and acceptability",
+   "year": 1991
+  },
+  "pack": {
+   "type": "journal",
+   "ref": "https://jst.tnu.edu.vn/jst/article/download/10660/pdf",
+   "read": "full text",
+   "title": "The effects of packaging materials on breadfruit flour’s physical and microbial properties during storage (TNU Journal of Science and Technology)",
+   "year": 2025
+  },
+  "pacific": {
+   "type": "web",
+   "ref": "https://pacificfarmers.com/wp-content/uploads/2019/09/Pacific-Island-Breadfruit-Market-and-Marketing-Final-Report-March-2018_final.pdf",
+   "read": "full text",
+   "title": "Pacific Island Breadfruit Market and Marketing Study, with a focus on Fiji and Samoa",
+   "year": 2018,
+   "why": "Market study published by a Pacific farmers’ network. It is the only region-wide account of flour and frozen fruit supply we could open."
+  },
+  "gi04": {
+   "type": "journal",
+   "ref": "15182400",
+   "read": "abstract",
+   "title": "Glycaemic index of selected staples commonly eaten in the Caribbean and the effects of boiling v. crushing",
+   "year": 2004
+  },
+  "gi06": {
+   "type": "journal",
+   "ref": "16925852",
+   "read": "abstract",
+   "title": "Food processing methods influence the glycaemic indices of some commonly eaten West Indian carbohydrate-rich foods",
+   "year": 2006
+  },
+  "gi09": {
+   "type": "journal",
+   "ref": "19418327",
+   "read": "abstract",
+   "title": "Carbohydrate-rich foods: glycaemic indices and the effect of constituent macronutrients",
+   "year": 2009
+  },
+  "udo": {
+   "type": "journal",
+   "ref": "https://wjarr.com/sites/default/files/WJARR-2021-0308.pdf",
+   "read": "full text",
+   "title": "Efficacy of breadfruit flour meal in the management of Diabetes Mellitus (World Journal of Advanced Research and Reviews)",
+   "year": 2021
+  },
+  "mice": {
+   "type": "journal",
+   "ref": "PMC7377419",
+   "read": "full text",
+   "title": "Breadfruit flour is a healthy option for modern foods and food security",
+   "year": 2020,
+   "why": "Susan Murch, who filed the breadfruit flour notice with FDA, is one of the authors."
+  },
+  "acryl": {
+   "type": "journal",
+   "ref": "25683419",
+   "read": "abstract",
+   "title": "Acrylamide in Caribbean foods - residual levels and their relation to reducing sugar and asparagine content",
+   "year": 2012
+  },
+  "latex": {
+   "type": "journal",
+   "ref": "11435736",
+   "read": "abstract",
+   "title": "Urticaria and rhinitis to shrubs of Ficus benjamina and breadfruit in a banana-allergic road worker: evidence for a cross-sensitization between Moracea, banana and latex",
+   "year": 2001
+  },
+  "zerega": {
+   "type": "journal",
+   "ref": "21653430",
+   "read": "abstract",
+   "title": "Complex origins of breadfruit (Artocarpus altilis, Moraceae): implications for human migrations in Oceania",
+   "year": 2004
+  },
+  "audi": {
+   "type": "journal",
+   "ref": "36608689",
+   "read": "abstract",
+   "title": "Linking breadfruit cultivar names across the globe connects histories after 230 years of separation",
+   "year": 2023
+  },
+  "hawaii18": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2071-1050/10/11/3965",
+   "read": "full text",
+   "title": "The Role of Breadfruit in Biocultural Restoration and Sustainability in Hawai‘i",
+   "year": 2018
+  },
+  "marshall": {
+   "type": "web",
+   "ref": "https://hawaii.edu/cpis/MI/plants/ma.html",
+   "read": "page",
+   "title": "Plants & Environments of the Marshall Islands: Mā (Artocarpus altilis)",
+   "year": 2026,
+   "why": "University of Hawaii page on Marshallese plant uses. Undated, read in December 2026. We found no journal paper with this detail."
+  },
+  "ntbg": {
+   "type": "web",
+   "ref": "https://ntbg.org/breadfruit/research/ethnobotany/",
+   "read": "page",
+   "title": "Breadfruit Institute, National Tropical Botanical Garden: Ethnobotany",
+   "year": 2026,
+   "why": "The institute describes its own fieldwork in Micronesia. Undated, read in December 2026."
+  },
+  "jis": {
+   "type": "agency",
+   "ref": "https://jis.gov.jm/breadfruit-being-promoted-as-part-of-food-security-thrust/",
+   "read": "page",
+   "title": "Breadfruit Being Promoted as Part of Food Security Thrust (Jamaica Information Service)",
+   "year": 2008
+  },
+  "carbon": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2071-1050/15/22/15682",
+   "read": "full text",
+   "title": "Determining Allometry and Carbon Sequestration Potential of Breadfruit (Artocarpus altilis) as a Climate-Smart Staple in Hawai‘i",
+   "year": 2023
+  },
+  "soil": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/1999-4907/17/3/300",
+   "read": "full text",
+   "title": "Domestication Level and Soil Fertility Differentially Alter Soil Carbon Sequestration Potential in Breadfruit (Artocarpus)",
+   "year": 2026
+  },
+  "databoks": {
+   "type": "web",
+   "ref": "https://databoks.katadata.co.id/en/agroindustri/multiple/65aeed440ed03ad/volume-produksi-sukun-menurut-provinsi",
+   "read": "page",
+   "title": "Volume Produksi Sukun Capai 156,63 Ribu Ton, 25% dari Jawa Tengah (Databoks)",
+   "year": 2024,
+   "why": "Data desk quoting Indonesia’s statistics office. The office’s own site refused our requests."
+  },
+  "beat": {
+   "type": "web",
+   "ref": "https://www.civilbeat.org/2026/09/ulu-on-the-up-hawaii-breadfruit-production-keeps-booming/",
+   "read": "page",
+   "title": "ʻUlu On The Up: Hawaiʻi Breadfruit Production Keeps Booming (Honolulu Civil Beat)",
+   "year": 2026,
+   "why": "News report quoting the growers’ cooperative, the state and USDA. We found no newer official count."
+  },
+  "fiji": {
+   "type": "agency",
+   "ref": "https://www.agriculture.gov.au/sites/default/files/sitecollectiondocuments/biosecurity/risk-analysis/plant-reviews/pacific-breadfruit-final-report.pdf",
+   "read": "full text",
+   "title": "Final report for the review of biosecurity import requirements for fresh breadfruit from Fiji, Samoa and Tonga (Australian Government)",
+   "year": 2019
+  },
+  "cracker": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2652906",
+   "read": "page",
+   "title": "USDA FoodData Central, Branded: Honey Sesame Breadfruit Crackers, Patagonia Provisions, FDC ID 2652906",
+   "year": 2023
+  },
+  "choc": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2542801",
+   "read": "page",
+   "title": "USDA FoodData Central, Branded: Mint Chip Dark Chocolate snack, Kuli Kuli, FDC ID 2542801",
+   "year": 2023
+  }
+ },
+ "searches": [
+  "PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]). One record.",
+  "PubMed: the same names AND (glycemic[tiab] OR glycaemic[tiab]). 11 records. Disconfirming, for the low-glycemic claim.",
+  "PubMed: the same names AND flour AND (extru* OR bak* OR bread OR snack OR gluten-free). 15 records.",
+  "PubMed: the same names AND (human* OR volunteers OR participants OR subjects) AND (diet OR consumption OR meal OR satiety OR glucose). 7 records.",
+  "PubMed: the same names AND (allerg* OR anaphylaxis OR latex). 4 records. Disconfirming, for safety.",
+  "PubMed: the same names AND (protein OR amino acid* OR mineral* OR potassium OR fiber OR fibre OR carotenoid*). 53 records.",
+  "PubMed: the same names AND (beverage* OR drink* OR juice OR smoothie* OR milk). 8 records, none a smoothie.",
+  "PubMed: the same names AND (hyperkal* OR potassium OR kidney OR renal OR \"drug interaction\"). 9 records, none on the fruit with kidney disease or a drug.",
+  "PubMed: the same names AND (domesticat* OR camansi OR origin*). 20 records.",
+  "PubMed: acrylamide AND (Caribbean OR Jamaica*). 12 records. Disconfirming, for baked and fried snacks.",
+  "PubMed: breadfruit AND (cesium OR caesium OR 137Cs OR plutonium). No records.",
+  "Europe PMC: breadfruit in the title AND (acrylamide OR cadmium OR arsenic OR \"heavy metals\" OR cesium). 4 records.",
+  "Europe PMC: breadfruit in the title AND (beverage OR drink OR juice OR smoothie OR milk). 13 records, none a whole-flour smoothie.",
+  "Europe PMC: breadfruit cookie, biscuit or cracker with sensory tests, without African breadfruit (Treculia). 10 records. Disconfirming, for taste.",
+  "OpenAlex: breadfruit extruded snack; extrusion breadfruit; breadfruit chips; breadfruit cracker. 7, 8, 10 and 0 records. Most snack hits are African breadfruit, a different plant.",
+  "OpenAlex: breadfruit smoothie; breadfruit beverage Artocarpus altilis. 0 and 8 records, mostly leaf teas.",
+  "OpenAlex: breadfruit agroforestry; breadfruit agroforestry carbon sequestration. 2 and 3 records. Disconfirming, for regenerative claims.",
+  "EU Novel Food status Catalogue data, 1,005 entries. Breadfruit is POL-NF-00153.",
+  "USDA FoodData Central branded labels, release 2026-10-29. 4 of 466,727 barcodes name breadfruit, and 2 of those name the flour.",
+  "Kew plant names list: Artocarpus altilis, A. camansi, A. mariannensis."
+ ]
+}

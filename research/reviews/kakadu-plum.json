@@ -1,0 +1,181 @@
+{
+ "id": "kakadu-plum",
+ "date": "2026-12-25",
+ "claimsChecked": 122,
+ "sourcesOpened": 43,
+ "changes": [
+  {
+   "field": "hook, places[0], compounds[0], measurements.vitc-trees",
+   "was": "Six trees gave 85 to 25,667 mg of vitamin C per 100 g dry, a 300-fold spread",
+   "now": "Hook is now the fake-powder study. The six trees are given as an average of 11,133, and the tree-to-tree spread as fivefold, from a 2024 study",
+   "why": "The paper's stated method cannot detect 85. By our arithmetic its limit is about 2,900 mg per 100 g, so the 300-fold spread is not real.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling, behavior.taste, unknowns",
+   "was": "No published soda recipe and no taste test in a drink",
+   "now": "A carbonated plum drink measured 34.8 mg of vitamin C per 100 mL. 142 people liked its 5.9% sugar version almost as much as a regular soda",
+   "why": "University of Queensland researchers made and tested such a drink. Their paper gives no plum level and no storage test.",
+   "severity": "wrong"
+  },
+  {
+   "field": "compounds[2]",
+   "was": "Storage at 40 °C did not change ellagic acid",
+   "now": "The free form held for 45 days, but the total fell by a quarter",
+   "why": "The abstract's statement holds only for the free form. The full paper's Table 2 shows the total falling from 25.8 to 19.3 mg per gram.",
+   "severity": "wrong"
+  },
+  {
+   "field": "safety[5]",
+   "was": "Blueberry was at least as toxic to cells as one plum powder",
+   "now": "Three plum powders halved liver cell survival at 1.1 to 8.5 mg per mL, against 55.4 for blueberry",
+   "why": "The paper's sentence contradicts its own Table 2, where a lower number means more toxic. We follow the table.",
+   "severity": "wrong"
+  },
+  {
+   "field": "safety[3]",
+   "was": "Fake powder is in circulation, on the word of Swiss reviewers",
+   "now": "An Australian study tested 13 powders bought online. Every one supplied from overseas was fake",
+   "why": "The record cited this study second hand and left out its result. It is the biggest buying risk for a US company.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability[0], briefs",
+   "was": "Fruit lost 25 to 52% of its vitamin C at 40 °C, storage time not given",
+   "now": "Dry powder lost 25% in 45 days at 40 °C under vacuum, or 43% if the fruit was blanched first",
+   "why": "Only the abstract had been read. The full paper tested the powder itself, which is the form these products would use.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.vitc-seeded, briefs",
+   "was": "Half a gram holds 59 to 150 mg of vitamin C",
+   "now": "That range is for commercial powder. Lab powder milled with the seed held about 32 mg",
+   "why": "A lower published value for a dried powder had been left out.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie.function, briefs.snack.function",
+   "was": "Grade B",
+   "now": "Grade C",
+   "why": "Only the composition of the powder was measured. Nobody has tested it in a smoothie or a dry snack.",
+   "severity": "overstated"
+  },
+  {
+   "field": "supply[1]",
+   "was": "About 50 to 67 tonnes a year in all, by our arithmetic",
+   "now": "Published totals conflict, from about 15 tonnes for all of Australia to more than 20 for one alliance",
+   "why": "The sum divided a ceiling reported in 2024 by a share reported in 2022.",
+   "severity": "overstated"
+  },
+  {
+   "field": "supply[6]",
+   "was": "A 2020 university page said the skin care patent was still current in other countries",
+   "now": "A US patent in the same family was granted in January 2025 and is listed as active to January 2027",
+   "why": "The page was out of date. The patent listing shows the family is live in the US.",
+   "severity": "missing"
+  },
+  {
+   "field": "regulatory[3]",
+   "was": "Australia clears the plum for general food use, filed under frozen puree",
+   "now": "The entry covers the fruit, names no form, and does not settle the status of a powder",
+   "why": "The Australian record has one line for the fruit and says nothing about form.",
+   "severity": "overstated"
+  },
+  {
+   "field": "safety[2]",
+   "was": "Reviewers could not finish the microbial assessment",
+   "now": "They also rated microbial quality adequate and the risk low",
+   "why": "The record gave only the unfavorable half of the finding.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.stability[3], behavior.stability[4]",
+   "was": "Frozen whole fruit lost 25%. A 2006 report found large losses in making sauce",
+   "now": "The 25% is rough. The 2006 summary gives no before-and-after figures",
+   "why": "Each reading used different fruit, and month three read above the start. The sauce statement has no numbers behind it.",
+   "severity": "overstated"
+  },
+  {
+   "field": "noHumanEvidence, safety[7]",
+   "was": "No clinical trial of the fruit, powder or extract",
+   "now": "No trial of eating or drinking it. One small trial tested a skin cream",
+   "why": "A 17-person cream trial exists outside PubMed. It says nothing about food.",
+   "severity": "missing"
+  },
+  {
+   "field": "otherNames",
+   "was": "Gubinge and Manmarlak, each an Indigenous name from northern Australia",
+   "now": "Man-morlak in Kunwinjku, An-morlak in Gundjeihmi and Kundedjnjenghmi, Gubinge in Western Australia",
+   "why": "A name belongs to a language. The spellings now come from the Bininj Kunwok language project.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.vitc-45, compounds[0]",
+   "was": "A range and average for 45 samples, and a ripeness link, both taken from other papers",
+   "now": "The values each study gives in its own abstract",
+   "why": "Second-hand numbers do not meet the protocol.",
+   "severity": "minor"
+  },
+  {
+   "field": "measurements.oxalate, measurements.fiber",
+   "was": "Oxalate up to 2,638. Fiber basis not stated",
+   "now": "Oxalate up to 2,717, the six-tree average. Fiber is on a dry basis",
+   "why": "Both facts are in tables of papers the record already cited.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A filtered, carbonated plum drink held 34.8 mg of vitamin C per 100 mL. The paper gives no plum level and no storage test.",
+   "claims": [
+    "drink-c",
+    "drink-made"
+   ]
+  },
+  {
+   "text": "142 people rated a soda with bush fruits and 5.9% sugar close behind a regular soda with 11.5%. Liking fell notably below that sugar level.",
+   "claims": [
+    "taste-142",
+    "taste-below"
+   ]
+  },
+  {
+   "text": "In an Australian test of 13 powders bought online, every one supplied from overseas was fake. A growers' alliance supplied the genuine samples, so it has a stake.",
+   "claims": [
+    "fake-13",
+    "fake-all",
+    "fake-genuine"
+   ]
+  },
+  {
+   "text": "In 45 days at 40 °C the fruit's antioxidant score fell by 80%. Its value against fat oxidation in a stored snack is unproven.",
+   "claims": [
+    "warm-dpph",
+    "warm-45"
+   ]
+  },
+  {
+   "text": "Muscadine grape juice, which also holds ellagic acid, formed sediment in storage at 20 °C. A clear plum drink could do the same.",
+   "claims": [
+    "sediment",
+    "sediment-ea"
+   ]
+  },
+  {
+   "text": "The university signed over the intellectual property in its plum soda to an Indigenous-owned cooperative. That is a possible partner, and a possible rival.",
+   "claims": [
+    "drink-owner",
+    "drink-coop"
+   ]
+  },
+  {
+   "text": "Three commercial powders had a water activity of 0.14 to 0.17. Swiss reviewers lacked that figure for the product they assessed.",
+   "claims": [
+    "aw",
+    "ch-micro"
+   ]
+  }
+ ],
+ "doubt": "A US buyer cannot assume a powder is Kakadu plum. In the one study we found, every powder supplied from overseas was fake. Genuine powder still does nothing here that ascorbic acid does not do at an exact dose, and nobody has published a storage test in any of the three products.",
+ "verdict": "weaker than claimed"
+}

@@ -1,0 +1,126 @@
+{
+ "id": "cacao-pulp",
+ "trials": [
+  {
+   "claim": "tr-dose",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A 330 mL bottle of juice a day for ten days, against a matched sugar drink. Ten men."
+  },
+  {
+   "claim": "gi-dose",
+   "form": "pulp",
+   "kind": "acute",
+   "grams": null,
+   "why": "One portion of pulp puree per test day, to measure blood sugar. Ten people."
+  }
+ ],
+ "measures": {
+  "potassium-pulp": "pulp",
+  "magnesium-pulp": "pulp",
+  "copper-pulp": "pulp",
+  "manganese-pulp": "pulp",
+  "fiber-pulp": "pulp",
+  "potassium-juice": "juice",
+  "magnesium-juice": "juice",
+  "copper-juice": "juice",
+  "manganese-juice": "juice",
+  "vitc-juice": "juice",
+  "potassium-brazil": {
+   "form": "juice",
+   "density": 1.06
+  },
+  "vitc-nigeria": {
+   "form": "juice",
+   "density": 1.06
+  },
+  "potassium-concentrate": "concentrate",
+  "copper-concentrate": "concentrate",
+  "manganese-concentrate": "concentrate",
+  "vitc-concentrate": "concentrate",
+  "fiber-concentrate": "concentrate",
+  "vitc-raw": "other"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "Journal papers and a Brazilian agency report document pulp output in these countries. No agency publishes current volumes.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 72,
+     "kind": "rule",
+     "label": "Limit in FDA's letter",
+     "text": "20% of a sweetened drink by weight is the highest level FDA was asked about. In a 360 g can that is 72 g.",
+     "claims": [
+      "fda-bev"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e3cb98",
+    "word": "Hazy pale gold",
+    "basis": "drawn",
+    "text": "Drawn from the maker's sheet, which calls the concentrate cloudy and golden brown, here diluted fifteenfold. Nobody has published a color for the finished drink.",
+    "claims": [
+     "sc-cloudy",
+     "sc-color"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 48,
+     "kind": "rule",
+     "label": "Limit in FDA's letter",
+     "text": "20% of a sweetened drink by weight is the highest level FDA was asked about. In a 240 g bottle that is 48 g.",
+     "claims": [
+      "fda-bev"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#efe6d3",
+    "word": "Creamy white",
+    "basis": "drawn",
+    "text": "Drawn. The maker's sheet calls the pulp white, so the other fruit in the recipe would decide the color.",
+    "claims": [
+     "sp-white"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 4.5,
+     "kind": "rule",
+     "label": "Limit for chips and crackers",
+     "text": "15% by weight is the highest level FDA was asked about for cereal bars, chips and crackers.",
+     "claims": [
+      "fda-chips"
+     ]
+    },
+    {
+     "grams": 15,
+     "kind": "rule",
+     "label": "Limit for cookies and nutrition bars",
+     "text": "Bakery products and nutrition bars may hold up to 50% concentrate by weight.",
+     "claims": [
+      "fda-bake",
+      "fda-nutbar"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#c79a5e",
+    "word": "Golden brown",
+    "basis": "drawn",
+    "text": "Drawn from the golden brown of the concentrate. We found no color reading for a baked or extruded snack.",
+    "claims": [
+     "sc-color"
+    ]
+   }
+  }
+ }
+}

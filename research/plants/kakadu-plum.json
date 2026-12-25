@@ -6,32 +6,31 @@
  "family": "Combretaceae",
  "foodPart": "Fruit flesh, usually as powder",
  "hook": {
-  "text": "Six trees near one Australian town bore ripe fruit with 85 to 25,667 mg of vitamin C per 100 g dry. That is a 300-fold spread.",
+  "text": "An Australian study tested 13 powders bought online as Kakadu plum. Every one supplied from overseas was fake.",
   "claims": [
-   "wide",
-   "six-trees",
-   "wadeye-loc",
-   "ripe-fruit"
+   "fake-13",
+   "fake-all"
   ]
  },
  "summary": {
-  "text": "A small, tart, bitter fruit that Aboriginal communities in northern Australia gather, mostly from wild trees. Dried to a pale powder, tested lots held 12 to 30 g of vitamin C per 100 g. Half a gram can carry 65% or more of the Daily Value. The powder also holds oxalate, and we found no US document that clears it as an ingredient.",
+  "text": "A small, tart, bitter fruit that Aboriginal communities in northern Australia gather, mostly from wild trees. Commercial powders tested at 12 to 30 g of vitamin C per 100 g, so half a gram can carry 65% or more of the Daily Value. It also holds oxalate. Fakes are on sale, and we found no US document that clears the powder as an ingredient.",
   "claims": [
    "tart-bitter",
    "mostly-wild",
    "ch-old",
    "ch-spec",
    "dv-c",
-   "ox-serve"
+   "ox-serve",
+   "fake-all"
   ]
  },
  "otherNames": [
   {
    "name": "Gubinge",
-   "where": "Indigenous name, northern Australia",
+   "where": "Western Australia",
    "claims": [
-    "names",
-    "billy"
+    "gubinge-wa",
+    "names"
    ]
   },
   {
@@ -42,10 +41,17 @@
    ]
   },
   {
-   "name": "Manmarlak",
-   "where": "Indigenous name, northern Australia",
+   "name": "Man-morlak",
+   "where": "Kunwinjku language",
    "claims": [
-    "names"
+    "morlak"
+   ]
+  },
+  {
+   "name": "An-morlak",
+   "where": "Gundjeihmi, Kundedjnjenghmi languages",
+   "claims": [
+    "morlak"
    ]
   },
   {
@@ -88,9 +94,9 @@
    "lat": -14.24,
    "lon": 129.52,
    "kind": "wild harvest",
-   "text": "Fruit from six trees here gave the 300-fold vitamin C spread. The Palngun Wurnangat women's organization and Thamarrurr Rangers helped pick it.",
+   "text": "Six trees here averaged 11,133 mg of vitamin C per 100 g dry. The Palngun Wurnangat women's organization and Thamarrurr Rangers helped pick the fruit.",
    "claims": [
-    "wide",
+    "tree-mean",
     "six-trees",
     "wadeye-loc",
     "wadeye-women"
@@ -129,7 +135,7 @@
    "lat": -18.7,
    "lon": 121.8,
    "kind": "wild harvest",
-   "text": "Ten trees sampled on Karajarri country ranged from 25 to 132 mg of vitamin C per gram of dry fruit.",
+   "text": "Ten trees sampled on Karajarri country ranged from 25 to 132 mg of vitamin C per gram of dry fruit, about a fivefold spread.",
    "claims": [
     "wa-vitc",
     "kar-yaw",
@@ -176,13 +182,12 @@
  "compounds": [
   {
    "name": "Vitamin C (ascorbic acid)",
-   "job": "The reason to use it. The amount swings with the tree, the ripeness and the way the fruit was stored.",
+   "job": "The reason to use it. It rose from 1.2% to 21.2% of dry weight as wild fruit ripened, and it also varies by tree and by handling.",
    "pubchemCid": 54670067,
    "signature": true,
    "claims": [
-    "wide",
-    "range-45",
-    "ripe-c",
+    "ripe-21",
+    "wa-vitc",
     "lot-why"
    ]
   },
@@ -199,12 +204,16 @@
   },
   {
    "name": "Ellagic acid",
-   "job": "A plant phenol, about 2.8 g per 100 g of dry powder. Storage at 40 °C did not change it.",
+   "job": "A plant phenol, 19 to 49 mg per gram of dry fruit across 20 trees. At 40 °C the free form held for 45 days, but the total fell by a quarter.",
    "pubchemCid": 5281855,
    "signature": false,
    "claims": [
-    "ellagic",
-    "ellagic-holds"
+    "ea-low",
+    "ea-high",
+    "ten-trees",
+    "ea-free-holds",
+    "ea-falls",
+    "warm-45"
    ]
   },
   {
@@ -231,21 +240,61 @@
    "unit": "mg/100 g",
    "basis": "as sold",
    "n": "four lab results plus batch certificates",
-   "converted": "Low: an opened bag from 2021, tested in 2026. High: supplier certificates. Typical: middle of three powders, given on a dry basis.",
+   "converted": "Low: an opened bag from 2021, tested in 2026. High: supplier certificates. Typical: middle of three powders, dry basis. The specification starts at 10,000.",
    "method": "Not named for the low and high values. HPLC for the three powders.",
    "year": 2026,
    "claims": [
     "ch-old",
     "ch-spec",
-    "three-powders"
+    "three-powders",
+    "ch-floor"
+   ]
+  },
+  {
+   "id": "vitc-seeded",
+   "what": "Vitamin C in powder milled with the seed",
+   "nutrient": "vitaminC",
+   "form": "freeze-dried whole fruit powder made in a lab, before storage",
+   "subject": "whole food",
+   "min": 64.4,
+   "max": 71.0,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "dry",
+   "n": "2 powders, 6 readings each",
+   "method": "UHPLC, both forms of the vitamin",
+   "year": 2022,
+   "claims": [
+    "warm-powder",
+    "warm-blanched",
+    "warm-seed"
+   ]
+  },
+  {
+   "id": "vitc-wa-dry",
+   "what": "Vitamin C, tree by tree",
+   "form": "ripe fruit, 20 wild trees, Karajarri and Yawuru sites",
+   "subject": "whole food",
+   "min": 25.2,
+   "max": 131.5,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "dry",
+   "n": "20 trees",
+   "method": "UHPLC, both forms of the vitamin",
+   "year": 2024,
+   "claims": [
+    "wa-vitc",
+    "ten-trees",
+    "kar-yaw"
    ]
   },
   {
    "id": "vitc-trees",
-   "what": "Vitamin C, tree by tree",
+   "what": "Vitamin C, average of six trees",
    "form": "ripe whole fruit, six trees near Wadeye",
    "subject": "whole food",
-   "min": 85,
+   "min": null,
    "max": 25667,
    "typical": 11133,
    "unit": "mg/100 g",
@@ -256,8 +305,12 @@
    "claims": [
     "wide",
     "tree-mean",
-    "ripe-fruit"
-   ]
+    "ripe-fruit",
+    "lod",
+    "lod-weigh",
+    "lod-dilute"
+   ],
+   "converted": "The paper's low value, 85, is left out. By our arithmetic it is below what its stated method could detect."
   },
   {
    "id": "vitc-wa-fresh",
@@ -280,22 +333,39 @@
   },
   {
    "id": "vitc-45",
-   "what": "Vitamin C across 45 collected samples",
-   "form": "dried fruit",
+   "what": "Vitamin C in the best of 45 samples",
+   "form": "dried fruit, six top samples from the Northern Territory",
    "subject": "whole food",
-   "min": 50,
-   "max": 32220,
-   "typical": 15190,
-   "unit": "mg/100 g",
+   "min": 173.5,
+   "max": 322.2,
+   "typical": null,
+   "unit": "mg/g",
    "basis": "dry",
-   "n": "45 samples",
-   "converted": "Figures as quoted in the 2026 Swiss report. The study's own abstract gives the top as 322.2 mg/g, the same value.",
-   "method": "Not stated in the abstract or the Swiss report",
+   "n": "6 of 45 samples",
+   "method": "Not stated in the abstract",
    "year": 2014,
    "claims": [
-    "range-45",
     "top-group",
     "accessions"
+   ]
+  },
+  {
+   "id": "vitc-drink",
+   "what": "Vitamin C in a carbonated plum drink",
+   "form": "filtered prototype with 5.9% added sugar; plum level not given",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 34.8,
+   "unit": "mg/100 mL",
+   "basis": "solution",
+   "n": "1 prototype, 3 readings",
+   "method": "HPLC",
+   "year": 2026,
+   "claims": [
+    "drink-c",
+    "drink-made",
+    "drink-sugar"
    ]
   },
   {
@@ -322,33 +392,55 @@
    "form": "freeze-dried fruit flesh",
    "subject": "whole food",
    "min": 1420,
-   "max": 2638,
+   "max": 2717,
    "typical": null,
    "unit": "mg/100 g",
    "basis": "dry",
-   "n": "2 studies",
+   "n": "1 pooled sample, and the average of 6 trees",
    "method": "HPLC after acid extraction",
    "year": 2020,
    "claims": [
     "ox-table",
+    "ox-six",
     "ox-will"
    ]
   },
   {
    "id": "ellagic",
    "what": "Ellagic acid, total",
-   "form": "three commercial powders",
+   "form": "three commercial powders from one harvest",
    "subject": "whole food",
    "min": 2823,
    "max": 2872,
    "typical": null,
    "unit": "mg/100 g",
    "basis": "dry",
-   "n": "3 powders",
+   "n": "3 processing batches",
    "method": "HPLC after hydrolysis",
    "year": 2023,
    "claims": [
-    "ellagic"
+    "ellagic",
+    "batches"
+   ]
+  },
+  {
+   "id": "ellagic-trees",
+   "what": "Ellagic acid, total, tree by tree",
+   "form": "ripe fruit, 20 wild trees, Karajarri and Yawuru sites",
+   "subject": "whole food",
+   "min": 19,
+   "max": 49.22,
+   "typical": null,
+   "unit": "mg/g",
+   "basis": "dry",
+   "n": "20 trees",
+   "method": "UHPLC",
+   "year": 2024,
+   "claims": [
+    "ea-low",
+    "ea-high",
+    "ten-trees",
+    "kar-yaw"
    ]
   },
   {
@@ -406,6 +498,24 @@
    ]
   },
   {
+   "id": "aw",
+   "what": "Water activity",
+   "form": "three commercial plum powders",
+   "subject": "whole food",
+   "min": 0.14,
+   "max": 0.17,
+   "typical": null,
+   "unit": "other",
+   "unitText": "aw, on a scale of 0 to 1",
+   "basis": "as sold",
+   "n": "3 powders",
+   "method": "Water activity meter at 25 °C",
+   "year": 2023,
+   "claims": [
+    "aw"
+   ]
+  },
+  {
    "id": "fiber",
    "what": "Total dietary fiber",
    "nutrient": "fiber",
@@ -415,12 +525,13 @@
    "max": null,
    "typical": 45.9,
    "unit": "g/100 g",
-   "basis": "not stated",
+   "basis": "dry",
    "n": "1 pooled sample",
    "method": "AOAC 985.29, accredited laboratory",
    "year": 2020,
    "claims": [
-    "fiber"
+    "fiber",
+    "fiber-dry"
    ]
   }
  ],
@@ -468,9 +579,20 @@
    {
     "subject": "whole food",
     "level": "composition",
-    "text": "The Swiss file calls the powder only slightly sour. We found no published tasting of the powder in a drink, smoothie or snack.",
+    "text": "The Swiss file calls the powder only slightly sour. We found no published tasting of the powder itself in a smoothie or snack.",
     "claims": [
      "ch-look"
+    ]
+   },
+   {
+    "subject": "finished serving",
+    "level": "sensory",
+    "text": "In a 2025 trial, 142 people tasted five sodas. A new one with bush fruits and 5.9% sugar came a close second to a regular soda with 11.5%. Liking fell notably below 5.9%. The drink also holds Davidson plum, so the score is not this plum's alone.",
+    "claims": [
+     "taste-142",
+     "taste-below",
+     "drink-sugar",
+     "drink-davidson"
     ]
    }
   ],
@@ -500,42 +622,67 @@
     "claims": [
      "enzyme"
     ]
+   },
+   {
+    "subject": "finished serving",
+    "level": "process",
+    "text": "For a 2026 prototype soda the fruit was filtered, then diluted and carbonated. The drink held under 0.1% fiber. The paper gives no haze or sediment result and does not say how much plum went in.",
+    "claims": [
+     "drink-made",
+     "drink-fiber"
+    ]
    }
   ],
   "stability": [
    {
     "subject": "whole food",
     "level": "process",
-    "text": "Frozen puree held its total vitamin C at −20 °C through month ten, once two low early readings are set aside. After month six, more of it was in the oxidized form.",
+    "text": "Powder milled with the seed lost 25% of its vitamin C in 45 days at 40 °C, sealed under vacuum. Blanching the fruit first raised the loss to 43%. The authors credit the vacuum with slowing the loss.",
+    "claims": [
+     "warm-powder",
+     "warm-blanched",
+     "warm-45",
+     "warm-vac",
+     "warm-vac-why",
+     "warm-seed"
+    ]
+   },
+   {
+    "subject": "whole food",
+    "level": "process",
+    "text": "In the same 45 days at 40 °C, the fruit's score in a common antioxidant test fell by 80% and its total phenols by 35%.",
+    "claims": [
+     "warm-dpph",
+     "warm-45"
+    ]
+   },
+   {
+    "subject": "whole food",
+    "level": "process",
+    "text": "Frozen puree, seed included, held its total vitamin C at −20 °C through month ten, once two low early readings are set aside. No reading was taken at the start. After month six, more of it was in the oxidized form.",
     "claims": [
      "puree-hold",
      "puree-20",
+     "puree-months",
+     "puree-10",
      "oxidize"
     ]
    },
    {
     "subject": "whole food",
     "level": "process",
-    "text": "Whole frozen fruit did worse. Vitamin C fell from 12,801 to 9,614 mg per 100 g dry in eight months, a 25% loss.",
+    "text": "Vacuum-packed frozen whole fruit read 12,801 mg per 100 g dry at the start and 9,614 after eight months, about 25% less. Month three read higher than the start, so treat the loss as rough.",
     "claims": [
      "whole-0",
-     "whole-8"
-    ]
-   },
-   {
-    "subject": "whole food",
-    "level": "process",
-    "text": "In a storage trial at 40 °C, meant to copy harvest-time heat, the fruit's vitamin C fell by 25 to 52%. Blanching added to the loss. The abstract gives no storage time.",
-    "claims": [
-     "warm-loss",
-     "warm-40",
-     "blanch-worse"
+     "whole-8",
+     "whole-3",
+     "whole-bag"
     ]
    },
    {
     "subject": "finished serving",
     "level": "process",
-    "text": "Results after cooking disagree. A lab sauce with 70% strained plum lost 17% of its vitamin C. An older government report found large losses on the way from frozen fruit to sauce.",
+    "text": "A lab sauce with 70% strained plum lost 17% of its vitamin C in processing. A 2006 government report also describes large losses from frozen fruit to sauce, but its summary gives no before-and-after figures.",
     "claims": [
      "sauce-loss",
      "sauce-form",
@@ -545,11 +692,12 @@
    {
     "subject": "whole food",
     "level": "process",
-    "text": "One bag of powder made in 2021, kept dark at 15 to 25 °C and opened several times, still tested at 11,715 mg per 100 g in January 2026. Its starting value was not recorded.",
+    "text": "One bag of powder from 2021, kept dark at 15 to 25 °C and opened several times, still tested at 11,715 mg per 100 g in January 2026. Its starting value is unknown. The company states 36 months of storage but ran no stability tests.",
     "claims": [
      "ch-old",
      "bag-opened",
-     "bag-unknown"
+     "bag-unknown",
+     "ch-no-test"
     ]
    }
   ],
@@ -560,6 +708,7 @@
     "text": "Heat and time before freezing matter. One Western Australian harvester freezes fruit the same day it is picked.",
     "claims": [
      "warm-loss",
+     "warm-45",
      "freeze-day"
     ]
    },
@@ -570,6 +719,17 @@
     "claims": [
      "ch-ratio",
      "belt"
+    ]
+   },
+   {
+    "subject": "whole food",
+    "level": "composition",
+    "text": "Ask whether the seed is milled in. Lab powder made from whole fruit, seed included, held 64 to 71 mg of vitamin C per gram dry. The weakest commercial powder tested held about 117 mg per gram.",
+    "claims": [
+     "warm-seed",
+     "warm-powder",
+     "warm-blanched",
+     "ch-old"
     ]
    },
    {
@@ -595,7 +755,7 @@
  },
  "human": [],
  "noHumanEvidence": {
-  "text": "PubMed lists no clinical trial of the fruit, powder or extract. What the nutrient tests show is composition, not an effect in people.",
+  "text": "We found no trial of eating or drinking the plum. PubMed and ClinicalTrials.gov list none. One small trial tested a skin cream. Nutrient tests show composition, not an effect in people.",
   "search": "(\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (randomized controlled trial[pt] OR controlled clinical trial[pt] OR clinical trial[pt])",
   "hits": 0,
   "date": "2026-12-25"
@@ -604,17 +764,18 @@
   {
    "topic": "Oxalate and kidney stones",
    "severity": "limit",
-   "text": "Half a gram holds about 7 to 13 mg of oxalate. Swiss reviewers say usual portions of spinach or rhubarb give more. People with kidney stones still need care: a 2020 paper cites advice to keep daily oxalate under 40 to 50 mg.",
+   "text": "Half a gram holds about 7 to 13 mg of oxalate. Swiss reviewers say usual portions of spinach or rhubarb give more. A 2020 paper cites advice to keep people with kidney stones under 40 to 50 mg a day. High vitamin C intake can also raise oxalate in urine.",
    "claims": [
     "ox-half",
     "ox-less",
-    "ox-limit"
+    "ox-limit",
+    "ox-urine"
    ]
   },
   {
    "topic": "Dose",
    "severity": "limit",
-   "text": "Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. They said a higher dose needs its own review. They do not recommend the powder for children, because just 0.1 to 0.2 g would cover the vitamin C need at ages 4 to 6.",
+   "text": "Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. A higher dose, such as two servings, needs its own review. They do not recommend the powder for children: 0.1 to 0.2 g would cover the vitamin C need at ages 4 to 6.",
    "claims": [
     "ch-dose",
     "ch-higher",
@@ -625,17 +786,22 @@
   {
    "topic": "Microbes",
    "severity": "watch",
-   "text": "The powder in the Swiss file is made without a pasteurization step. Reviewers could not finish the microbial assessment, because pH, water activity, yeast and mold data were missing. Ask for all four, lot by lot.",
+   "text": "The powder in the Swiss file has no pasteurization step. Reviewers rated its microbial quality adequate and the risk low. They could not finish the assessment, because pH, water activity, yeast and mold data were missing. Ask for all four, lot by lot.",
    "claims": [
     "ch-kill",
+    "ch-micro-ok",
     "ch-micro"
    ]
   },
   {
-   "topic": "Fake or spiked powder",
+   "topic": "Fake powder",
    "severity": "watch",
-   "text": "Swiss reviewers warn that fake powder is in circulation. One study showed that infrared testing can detect added synthetic vitamin C. Buy from a named harvest and test it.",
+   "text": "An Australian study tested 13 powders bought online. Every one supplied from overseas was fake. A growers' alliance gave the genuine samples, so it has a stake. Buy from a named harvest, and have the lot tested for isotopes, elements and added synthetic vitamin C.",
    "claims": [
+    "fake-13",
+    "fake-all",
+    "fake-genuine",
+    "fake-method",
     "ch-fake",
     "detect"
    ]
@@ -650,13 +816,15 @@
    ]
   },
   {
-   "topic": "Toxicity tests",
+   "topic": "Cell tests",
    "severity": "note",
-   "text": "Australia's medicines regulator says there is no evidence of toxicity from eating the fruit. In cell tests pure powder was more toxic than blends, but blueberry was at least as toxic as one powder. The authors still advise blends for children, middle-aged and elderly people.",
+   "text": "In dish tests, three plum powders halved liver cell survival at 1.1 to 8.5 mg per mL, against 55.4 for blueberry. In gut cells the two fruits scored alike. The authors advise blends for children, middle-aged and elderly people. Dish tests do not show harm in people.",
    "claims": [
-    "no-tox",
-    "cells",
-    "blueberry",
+    "cell-what",
+    "cell-1",
+    "cell-2",
+    "cell-8",
+    "cell-blue",
     "cells-advice"
    ]
   },
@@ -667,6 +835,16 @@
    "claims": [
     "fish",
     "fish-480"
+   ]
+  },
+  {
+   "topic": "No trial of eating it",
+   "severity": "note",
+   "text": "Australia's medicines regulator says there is no evidence of toxicity from eating the fruit. We found no trial that looked. The one placebo-controlled trial we found put a cream with 10% extract on the skin of 17 people for eight weeks.",
+   "claims": [
+    "no-tox",
+    "cream-17",
+    "cream-10"
    ]
   }
  ],
@@ -696,9 +874,10 @@
    "status": "none-found",
    "cite": "No EU document found. Swiss classification, 10 Jan 2025",
    "briefs": [],
-   "text": "Swiss authorities say the fruit was not eaten to a significant degree in the EU or Switzerland before May 15, 1997. That is the test for a novel food. We found no EU authorization or EFSA opinion.",
+   "text": "Swiss authorities say the fruit was not eaten to a significant degree in the EU or Switzerland before May 15, 1997. That is the test for a novel food. We found no EU authorization. In June 2026 the Swiss reviewers knew of no risk review by EFSA or an EU member state.",
    "claims": [
-    "ch-novel"
+    "ch-novel",
+    "eu-none"
    ]
   },
   {
@@ -717,11 +896,11 @@
   {
    "market": "other",
    "form": "puree",
-   "use": "General food use",
+   "use": "The fruit as food. The entry names no form",
    "status": "conventional",
-   "cite": "FSANZ Record of Views, December 2026",
+   "cite": "FSANZ Record of Views, December 2026 (view from 2008)",
    "briefs": [],
-   "text": "Australia and New Zealand treat it as a traditional food with a long history of use, not a novel food.",
+   "text": "Australia and New Zealand treat the fruit as a traditional food with a long history of use, not a novel food. The entry names no form, so it does not settle the status of a powder or extract.",
    "claims": [
     "au-food"
    ]
@@ -738,10 +917,11 @@
    ]
   },
   {
-   "text": "AgriFutures, a federal rural research body, says the alliance makes up about 30 to 40% of national output. By our arithmetic that suggests 50 to 67 tonnes a year in all. We found no official total.",
+   "text": "Published totals conflict. A 2018 news report put all of Australia at about 15 tonnes a year. A federal research body says the alliance alone picked more than 20 tonnes in 2018-19 and makes up 30 to 40% of national output.",
    "claims": [
-    "share",
-    "twenty"
+    "news-15",
+    "crop-1819",
+    "share"
    ]
   },
   {
@@ -773,11 +953,12 @@
    ]
   },
   {
-   "text": "Mary Kay sought a patent on plum extract for skin care. It was challenged in Australia, and the application was withdrawn there in October 2011. In 2020 a Sydney university said the patent was still current in other countries.",
+   "text": "Mary Kay's bid to patent plum extract for skin care was challenged in Australia and withdrawn there in October 2011. The family lives on in the US. A patent from January 2025 covers use on skin and is listed as active to January 2027.",
    "claims": [
     "marykay",
     "lapsed",
-    "elsewhere"
+    "us-grant",
+    "us-claim"
    ]
   },
   {
@@ -792,6 +973,19 @@
     "not-rare",
     "permit",
     "eighty"
+   ]
+  },
+  {
+   "text": "One recent project shared more. The University of Queensland signed over the intellectual property in its prototype plum soda to a cooperative that is fully Indigenous-owned.",
+   "claims": [
+    "drink-owner",
+    "drink-coop"
+   ]
+  },
+  {
+   "text": "At Wadeye, a business owned by the Wangka, Lirrga and Tjanpa peoples was named in 2018 as one of the main suppliers.",
+   "claims": [
+    "wadeye-own"
    ]
   }
  ],
@@ -818,54 +1012,62 @@
    "use": {
     "amount": 0.5,
     "basis": "working assumption",
-    "text": "The adult daily amount in the Swiss safety review, which includes stirring it into water. We found no published soda recipe. Two US kombucha labels give no amount.",
+    "text": "The adult daily amount in the Swiss safety review, which includes stirring it into water. A published plum soda does not state its plum level. Two US kombucha labels give no amount.",
     "claims": [
      "ch-dose",
-     "label-flavor"
+     "label-flavor",
+     "drink-made"
     ]
    },
    "function": {
     "grade": "B",
-    "text": "Half a gram holds about 59 to 150 mg of vitamin C across the powders tested, or 65 to 167% of the Daily Value before any loss. It adds no useful color. We found no taste test in a drink.",
+    "text": "A carbonated plum drink measured 34.8 mg of vitamin C per 100 mL, about 125 mg in 360 mL. Its plum level is not given. Half a gram of commercial powder holds 59 to 150 mg, or 65 to 167% of the Daily Value. Powder milled with the seed held about 32 mg. It adds no useful color.",
     "claims": [
+     "drink-c",
+     "drink-made",
      "ch-old",
      "ch-spec",
      "ch-half",
      "dv-c",
+     "warm-powder",
+     "warm-seed",
      "ch-look"
     ]
    },
    "stability": {
     "grade": "C",
-    "text": "No study of the plum in a carbonated, heated or light-exposed drink. The nearest data are mixed. A cooked sauce lost 17% of its vitamin C, and fruit held at 40 °C lost 25 to 52%. An older report found large losses in making sauce.",
+    "text": "The soda paper reports no storage test. Nothing was found for an acid, heated or light-exposed drink. The nearest data: powder lost 25% of its vitamin C in 45 days at 40 °C under vacuum, and a cooked sauce lost 17%.",
     "claims": [
-     "sauce-loss",
-     "warm-loss",
-     "warm-40",
-     "shop-sauce"
+     "warm-powder",
+     "warm-45",
+     "warm-vac",
+     "sauce-loss"
     ]
    },
    "handling": {
     "grade": "C",
-    "text": "By our arithmetic a fifth or more of the powder may not dissolve, and the Swiss file lists a coarse 600 to 800 micron grade. Expect to filter it. That powder had no kill step, so the drink needs one. Haze, sediment and foaming were not measured.",
+    "text": "Plan to filter it, as the prototype soda did. A fifth or more of the powder may not dissolve. The powder in the Swiss file is coarse and had no kill step. Sediment can come later: stored muscadine juice, which also holds ellagic acid, formed it in 50 to 120 days at 20 °C.",
     "claims": [
+     "drink-made",
      "solution",
      "acid-ph",
      "ch-sieve",
-     "ch-kill"
+     "ch-kill",
+     "sediment",
+     "sediment-ea"
     ]
    },
    "objection": {
-    "text": "Plain ascorbic acid gives a clear drink the same vitamin C at an exact dose. It brings no oxalate, grit or bitterness of its own. The plum's edge is its story, and that holds only if Aboriginal owners are paid and credited.",
+    "text": "Plain ascorbic acid gives a clear drink the same vitamin C at an exact dose, with no oxalate, grit or bitterness of its own. The plum's edge is its origin, and every powder supplied from overseas in an Australian study was fake.",
     "claims": [
      "ox-serve",
      "ch-sieve",
      "tart-bitter",
-     "failed"
+     "fake-all"
     ]
    },
    "alternative": "Ascorbic acid for an exact dose in a clear drink. Acerola if the vitamin C has to come from fruit.",
-   "pilot": "Put 0.5 g in 360 mL at pH 3.2 and pasteurize it. After 12 weeks at room temperature in light, how much vitamin C and sediment are there?"
+   "pilot": "After 12 weeks at 25 °C in light, does a filtered, pasteurized drink with 0.5 g in 360 mL at pH 3.2 keep 80% of its vitamin C, with no haze, sediment or bitterness?"
   },
   "smoothie": {
    "form": "powder",
@@ -881,24 +1083,29 @@
     ]
    },
    "function": {
-    "grade": "B",
-    "text": "Half a gram holds about 59 to 150 mg of vitamin C, or 65 to 167% of the Daily Value. The fruit is tart and bitter on its own. A thick, sweet base may cover 0.5 g, but we found no test in a smoothie.",
+    "grade": "C",
+    "text": "Half a gram of commercial powder holds 59 to 150 mg of vitamin C, or 65 to 167% of the Daily Value. Powder milled with the seed held about 32 mg. The fruit is tart and bitter on its own. A thick, sweet base may cover 0.5 g, but we found no test in a smoothie.",
     "claims": [
      "ch-old",
      "ch-spec",
      "ch-half",
      "dv-c",
+     "warm-powder",
+     "warm-seed",
      "tart-bitter"
     ]
    },
    "stability": {
     "grade": "C",
-    "text": "No study under high pressure or at 4 °C. At −20 °C, total vitamin C in puree held steady through month ten, while whole fruit lost 25% in eight months. A cooked sauce lost 17%.",
+    "text": "No study under high pressure or at 4 °C. Frozen puree held steady at −20 °C from month three through ten, while frozen whole fruit read about 25% lower after eight months. Dry powder lost 25% in 45 days at 40 °C under vacuum, and a cooked sauce lost 17%.",
     "claims": [
      "puree-hold",
      "puree-20",
      "whole-0",
      "whole-8",
+     "warm-powder",
+     "warm-45",
+     "warm-vac",
      "sauce-loss"
     ]
    },
@@ -912,9 +1119,10 @@
     ]
    },
    "objection": {
-    "text": "Lots vary, so a vitamin C claim needs a test on every one. Three powders from one harvest batch differed by 14%. Ascorbic acid does the job at an exact dose, with no oxalate of its own and no reliance on a small wild harvest.",
+    "text": "Ascorbic acid does the job at an exact dose, with no oxalate of its own and no reliance on a small wild harvest. The plum varies: three processing batches from one harvest spanned a 14% gap, so a vitamin C claim needs a test on every lot.",
     "claims": [
      "same-batch",
+     "batches",
      "three-powders",
      "ox-serve",
      "mostly-wild",
@@ -936,24 +1144,27 @@
     ]
    },
    "function": {
-    "grade": "B",
-    "text": "Half a gram holds about 59 to 150 mg of vitamin C, or 65 to 167% of the Daily Value, before storage loss. In raw beef patties 0.2 to 0.8% powder also slowed fat oxidation. We found no test of either in a dry snack.",
+    "grade": "C",
+    "text": "Half a gram of commercial powder holds 59 to 150 mg of vitamin C, or 65 to 167% of the Daily Value, before storage loss. Powder milled with the seed held about 32 mg. In raw beef patties 0.2 to 0.8% powder also slowed fat oxidation. We found no test of either in a dry snack.",
     "claims": [
      "ch-old",
      "ch-spec",
      "ch-half",
      "dv-c",
+     "warm-powder",
+     "warm-seed",
      "beef",
      "beef-dose"
     ]
    },
    "stability": {
     "grade": "C",
-    "text": "Baking and extrusion were not measured. Fruit held at 40 °C lost 25 to 52% of its vitamin C, and a cooked sauce lost 17%. One opened bag of dry powder from 2021, kept dark at 15 to 25 °C, still tested high in 2026. Its starting value is unknown.",
+    "text": "Baking and extrusion were not measured. Dry powder lost 25% of its vitamin C in 45 days at 40 °C, and that was sealed under vacuum, which the authors say slowed the loss. One opened bag from 2021, kept dark at 15 to 25 °C, still tested high in 2026. Its starting value is unknown.",
     "claims": [
-     "warm-loss",
-     "warm-40",
-     "sauce-loss",
+     "warm-powder",
+     "warm-45",
+     "warm-vac",
+     "warm-vac-why",
      "ch-old",
      "bag-opened",
      "bag-unknown"
@@ -961,24 +1172,25 @@
    },
    "handling": {
     "grade": "C",
-    "text": "A pale powder that can join a dry seasoning. It takes up moisture, so it needs a dry, dark pack. Swiss reviewers note that dosing 0.5 g exactly is hard, and here it must be spread evenly over 30 g.",
+    "text": "A pale powder that can join a dry seasoning. Tested powders were very dry, with water activity of 0.14 to 0.17, and they take up moisture, so use a dry, dark pack. Swiss reviewers note that dosing 0.5 g exactly is hard, and here it must be spread evenly over 30 g.",
     "claims": [
      "ch-look",
+     "aw",
      "damp",
      "ch-precise"
     ]
    },
    "objection": {
-    "text": "Storage at 40 °C cost the fruit 25 to 52% of its vitamin C, and we found no baking test. Swiss reviewers do not recommend the powder for children, so it is a poor fit for a family snack. Dusted on, it puts a sour, bitter taste first.",
+    "text": "Swiss reviewers do not recommend the powder for children, so it is a poor fit for a family snack. We found no baking test, and dry powder lost a quarter of its vitamin C in 45 days at 40 °C even under vacuum.",
     "claims": [
-     "warm-loss",
-     "warm-40",
      "ch-child",
-     "tart-bitter"
+     "warm-powder",
+     "warm-45",
+     "warm-vac"
     ]
    },
    "alternative": "Ascorbic acid in the seasoning for the vitamin. Freeze-dried raspberry powder for a tart fruit taste people know.",
-   "pilot": "Dust 0.5 g on 30 g of crackers after baking, or mix it into the dough. How much vitamin C is left in each after 12 weeks at room temperature?"
+   "pilot": "Dust 0.5 g on 30 g of baked crackers. After 12 weeks at 25 °C in a normal snack bag, is 80% of the vitamin C left, and do tasters like them as well as plain ones?"
   },
   "notes": {}
  },
@@ -988,41 +1200,50 @@
    "settle": "Ask each supplier for its GRAS conclusion and the data behind it. Have food counsel read it."
   },
   {
-   "text": "How the vitamin C holds up in an acid drink, under high pressure or in light. No study was found.",
-   "settle": "A 12-week shelf test beside the same drink made with ascorbic acid, with vitamin C by HPLC every two weeks."
+   "text": "How the vitamin C holds up in an acid drink, under high pressure or in light. The one published plum soda reports no storage test, and the thesis behind it would not open for us.",
+   "settle": "Ask the authors for shelf data. Then run 12 weeks beside the same drink made with ascorbic acid, with vitamin C by HPLC every two weeks."
   },
   {
    "text": "How much vitamin C survives baking or extrusion. No study was found.",
    "settle": "Vitamin C by HPLC in the raw mix, the baked snack and the snack after 12 weeks."
   },
   {
-   "text": "The oxalate in powder on sale today. Two studies of the fruit found 1,420 and 2,638 mg per 100 g dry, a nearly twofold gap.",
+   "text": "The oxalate in powder on sale today. Two studies of the fruit found 1,420 and 2,717 mg per 100 g dry, a nearly twofold gap.",
    "settle": "Total and soluble oxalate by HPLC on the lot you plan to buy."
   },
   {
-   "text": "How many tonnes Australia harvests each year. The only figures found are one alliance's harvest and its rough share.",
+   "text": "How many tonnes Australia harvests each year. Published figures conflict, and none is an official count.",
    "settle": "Ask NAAKPA and the Western Australian and Northern Territory permit offices for harvest returns."
   },
   {
-   "text": "At what level people start to taste bitterness in a product. The only panel tasted undiluted puree.",
+   "text": "At what level people start to taste bitterness in a product. One panel tasted undiluted puree, and the soda trial does not state its plum level.",
    "settle": "A triangle test at 0.25, 0.5 and 1 g per serving."
+  },
+  {
+   "text": "Whether plum powder on sale in the US is genuine. No US sample was tested in anything we found.",
+   "settle": "Isotope and element tests on the lot, against samples from a named grower group."
   }
  ],
  "searches": [
-  "PubMed, 25 Dec 2026. NAMES = (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]). 53 records.",
-  "PubMed: NAMES AND (randomized controlled trial[pt] OR controlled clinical trial[pt] OR clinical trial[pt]). 0 records.",
-  "PubMed: NAMES AND (volunteers[tiab] OR participants[tiab] OR placebo[tiab] OR humans[tiab]). 2 records, neither a trial of the plum. In one, volunteers took a probiotic and the plum juice was tested in cells and rats.",
-  "PubMed, looking for harm: NAMES AND (toxicity[tiab] OR toxic[tiab] OR adverse[tiab] OR allerg*[tiab] OR anaphyla*[tiab]). 11 records. Judged by title, none is an allergy report or a report of harm in people. One is the zebrafish test.",
-  "PubMed, looking for harm: NAMES AND (interaction*[tiab] OR CYP3A4[tiab] OR warfarin[tiab] OR cytochrome[tiab]). 3 records. Judged by title, none is a drug interaction study.",
-  "PubMed: NAMES AND (beverage*[tiab] OR juice*[tiab] OR drink*[tiab] OR smoothie*[tiab] OR kombucha[tiab]). 2 records, no product test.",
-  "PubMed: NAMES AND (extru*[tiab] OR baking[tiab] OR baked[tiab] OR bread[tiab] OR biscuit*[tiab] OR cookie*[tiab] OR snack*[tiab]). 0 records.",
+  "PubMed: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) (53 records, 25 Dec 2026)",
+  "PubMed: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (randomized controlled trial[pt] OR controlled clinical trial[pt] OR clinical trial[pt]) (0 records)",
+  "PubMed: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (volunteers[tiab] OR participants[tiab] OR placebo[tiab] OR humans[tiab]) (2 records, neither a trial of the plum. In one, volunteers took a probiotic and the plum juice was tested in cells and rats)",
+  "PubMed, looking for harm: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (toxicity[tiab] OR toxic[tiab] OR adverse[tiab] OR allerg*[tiab] OR anaphyla*[tiab]) (11 records. Judged by title, none is an allergy report or a report of harm in people. One is the zebrafish test)",
+  "PubMed, looking for harm: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (interaction*[tiab] OR CYP3A4[tiab] OR warfarin[tiab] OR cytochrome[tiab]) (3 records. Judged by title, none is a drug interaction study)",
+  "PubMed: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (beverage*[tiab] OR juice*[tiab] OR drink*[tiab] OR smoothie*[tiab] OR kombucha[tiab]) (2 records, no product test. The two papers on the plum soda are not in PubMed)",
+  "PubMed: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (extru*[tiab] OR baking[tiab] OR baked[tiab] OR bread[tiab] OR biscuit*[tiab] OR cookie*[tiab] OR snack*[tiab]) (0 records)",
+  "PubMed, looking for harm: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (adulterat*[tiab] OR authentic*[tiab] OR fraud*[tiab] OR infrared[tiab] OR isotop*[tiab]) (5 records)",
+  "PubMed: (\"Kakadu plum\"[tiab] OR \"Terminalia ferdinandiana\"[tiab] OR gubinge[tiab] OR \"billygoat plum\"[tiab] OR \"billy goat plum\"[tiab]) AND (stability[tiab] OR storage[tiab] OR shelf[tiab] OR degrad*[tiab] OR encapsul*[tiab] OR \"high pressure\"[tiab]) (2 records, one on beef patties and one on water in fruit)",
+  "ClinicalTrials.gov: Kakadu plum, Terminalia ferdinandiana, gubinge. 0 studies each, 25 Dec 2026. The Australian trial registry page did not show results to our tool.",
+  "Web: Kakadu plum clinical trial. One result, a skin cream trial published in Thailand in 2020.",
+  "Web and Crossref: Kakadu plum drink, soda, beverage, sensory trial. Found the University of Queensland soda: two journal papers, one preprint and one thesis.",
   "OpenAlex: Kakadu plum in beverages, yogurt, extruded snacks, biscuits, gummies, fruit leather, smoothies and high-pressure processing. No stability study in a drink or snack.",
   "Queensland government research archive (eRA): Kakadu plum. 7 records, four used here for storage, flavor, processing and tree-to-tree data.",
-  "FDA GRAS notice list and Substances Added to Food list, both last updated 17 Dec 2026: Terminalia, Kakadu, gubinge. 0 hits.",
+  "FDA GRAS notice list, Substances Added to Food list and color additive list: Kakadu, Terminalia. 0 hits each, 25 Dec 2026. The same search pages did find stevia, baobab and beet.",
   "21 CFR parts 73, 74, 101, 145, 146, 170, 172, 180, 182, 184 and 189, as of 22 Dec 2026: Terminalia, Kakadu, gubinge. 0 hits.",
   "USDA FoodData Central branded labels, release 2026-10-29: 2 barcodes, both cherry plum kombucha from one company.",
   "Web: EU novel food status, EFSA and Kakadu plum. Swiss documents found, no EU decision.",
-  "Not read: the Northern Territory tree management plan for 2019 to 2023. The government site refused the request, so its harvest figures are missing here."
+  "Refused or not open to us: the Northern Territory tree management plan for 2019 to 2023, the University of Queensland thesis on the soda, and the full text of the 2024 fraud study."
  ],
  "claims": {
   "epa-crop": {
@@ -1193,12 +1414,6 @@
    "at": "Abstract",
    "level": "composition"
   },
-  "ripe-c": {
-   "source": "phan22",
-   "quote": "Phan et al. (14) reported a positive correlation between vitamin C and an increase in fruit maturity in wild-harvested Kakadu plum",
-   "at": "Introduction",
-   "level": "composition"
-  },
   "acid-ph": {
    "source": "phan22",
    "quote": "S4 | 4.1 ± 0.1 | 4.8 ± 0.2 | 3.80 ± 0.01",
@@ -1274,12 +1489,6 @@
   "warm-loss": {
    "source": "blanch",
    "quote": "vitamin C decreased between 25 and 52% over the storage period",
-   "at": "Abstract",
-   "level": "process"
-  },
-  "warm-40": {
-   "source": "blanch",
-   "quote": "during storage at 40oC to mimic typical temperature when wild harvested",
    "at": "Abstract",
    "level": "process"
   },
@@ -1426,12 +1635,6 @@
    "quote": "Kakadu plum (>480 mg/L)",
    "at": "Abstract",
    "level": "animal"
-  },
-  "cells": {
-   "source": "zhou",
-   "quote": "The cytotoxicity of pure Kakadu plum powder is relatively higher",
-   "at": "Conclusions",
-   "level": "in vitro"
   },
   "soaked": {
    "source": "mcd",
@@ -1585,19 +1788,13 @@
   },
   "lapsed": {
    "source": "aupat",
-   "quote": "Application lapsed section 141(1)/reg 8.3(2) - applicant filed a written notice of withdrawal",
+   "quote": "2011-10-27 … Application lapsed section 141(1)/reg 8.3(2) - applicant filed a written notice of withdrawal",
    "at": "Legal events, 27 Oct 2011",
    "level": "regulatory"
   },
   "marykay": {
    "source": "uts",
    "quote": "cosmetics company Mary Kay tried to patent an extract from the Kakadu plum for a skin care range",
-   "at": "Article",
-   "level": "history"
-  },
-  "elsewhere": {
-   "source": "uts",
-   "quote": "While the patent was successfully challenged here, it remains current in other countries",
    "at": "Article",
    "level": "history"
   },
@@ -1636,18 +1833,6 @@
    "quote": "Approximately 1 g of freeze-dried powder samples was mixed with Milli-Q water (1:20; w/v)",
    "at": "Determination of total soluble solid content",
    "level": "composition"
-  },
-  "blanch-worse": {
-   "source": "blanch",
-   "quote": "blanching causes significant vitamin C loss",
-   "at": "Abstract",
-   "level": "process"
-  },
-  "ellagic-holds": {
-   "source": "blanch",
-   "quote": "neither blanching nor long-term storage at elevated temperature affect the EA content",
-   "at": "Abstract",
-   "level": "process"
   },
   "dry-color": {
    "source": "dry21",
@@ -1697,12 +1882,6 @@
    "at": "Section 3.1",
    "level": "market"
   },
-  "range-45": {
-   "source": "blv",
-   "quote": "durchschnittlich 15’190±9’260 (50±10 - 32'220±210) mg/100 g Trockengewicht bestimmt (n=45 Proben)",
-   "at": "Section 3.1",
-   "level": "composition"
-  },
   "ox-half": {
    "source": "blv",
    "quote": "Die vom Antragsteller vorgesehene tägliche Verzehrsmenge von ca. 0.5 g Kakadu-Pflaumen-Fruchtpulver entspricht somit ca. 7-13 mg Oxalsäure/Tag",
@@ -1720,12 +1899,6 @@
    "quote": "0.1- 0.2 g Pulver für einen Bedarf von 30 mg Vitamin C/Tag für 4-6 Jahre alte Kinder",
    "at": "Section 3.1",
    "level": "regulatory"
-  },
-  "blueberry": {
-   "source": "zhou",
-   "quote": "In HepG2 cells, the blueberry sample was more cytotoxic than the Kakadu plum pure powder (sample 1)",
-   "at": "Section 2.5",
-   "level": "in vitro"
   },
   "next-bitter": {
    "source": "flavor",
@@ -1756,6 +1929,348 @@
    "quote": "Kakadu plum: ** p < 0.01 for 480 mg/L compared to controls (0)",
    "at": "Section 3.4.1, mortality figure",
    "level": "animal"
+  },
+  "fake-13": {
+   "source": "ansto",
+   "quote": "evaluate the authenticity of 13 commercially available Kakadu plum powdered samples purchased online from Australian and overseas suppliers",
+   "at": "ANSTO news page, 31 May 2024",
+   "level": "market"
+  },
+  "fake-all": {
+   "source": "ansto",
+   "quote": "All the overseas supplied powders in the study were fakes, not derived from Kakadu plum",
+   "at": "ANSTO news page, 31 May 2024",
+   "level": "market"
+  },
+  "fake-genuine": {
+   "source": "ansto",
+   "quote": "NAAKPA provided the genuine samples for the study",
+   "at": "ANSTO news page, 31 May 2024",
+   "level": "market"
+  },
+  "fake-method": {
+   "source": "ansto",
+   "quote": "stable isotope analysis and X-ray fluorescence elemental profiling",
+   "at": "ANSTO news page, 31 May 2024",
+   "level": "process"
+  },
+  "gubinge-wa": {
+   "source": "wto",
+   "quote": "also widely known in Western Australia as Gubinge fruit",
+   "at": "Species description",
+   "level": "history"
+  },
+  "morlak": {
+   "source": "bininj",
+   "quote": "an-morlak … in Kundedjnjenghmi and Gundjeihmi, man-morlak in Kunwinjku",
+   "at": "Entry for the plum",
+   "level": "history"
+  },
+  "ripe-21": {
+   "source": "phan21",
+   "quote": "Vitamin C increased up to 20 folds (from 1.2 to 21.2% dry weight [DW]) from immature to mature stage, whereas ellagic acid decreased approximately three times (from 6.5 to 2.1% DW)",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "lod": {
+   "source": "williams",
+   "quote": "The LOD and LOQ … AA method was 2.9 and 8.1 mg/100 mL",
+   "at": "Section 2.11",
+   "level": "composition"
+  },
+  "lod-weigh": {
+   "source": "williams",
+   "quote": "AA was determined by weighing 100 mg of the freeze-dried sample … followed by 10 mL of extracting solution",
+   "at": "Section 2.10",
+   "level": "composition"
+  },
+  "lod-dilute": {
+   "source": "williams",
+   "quote": "1 mL of clear supernatant was added to a … 10 mL volumetric flask and made to volume with extracting solution",
+   "at": "Section 2.10",
+   "level": "composition"
+  },
+  "ox-six": {
+   "source": "williams",
+   "quote": "Average whole fruit (indiv.) | 2717 | 601",
+   "at": "Table 3",
+   "level": "composition"
+  },
+  "ox-urine": {
+   "source": "williams",
+   "quote": "a high intake of AA can … result in a moderate increase in urinary Ox",
+   "at": "Section 3.3",
+   "level": "human"
+  },
+  "ea-low": {
+   "source": "wa24",
+   "quote": "7 | 20.00 ± 0.24 | 12.28 ± 0.60 | 33.32 ± 0.80 | 19.00 ± 0.40",
+   "at": "Table 2, tree 7, total ellagic acid, Yawuru site",
+   "level": "composition"
+  },
+  "ea-high": {
+   "source": "wa24",
+   "quote": "2 | 24.60 ± 0.32 | 31.30 ± 0.22 | 29.42 ± 0.50 | 49.22 ± 1.30",
+   "at": "Table 2, tree 2, total ellagic acid, Yawuru site",
+   "level": "composition"
+  },
+  "ea-free-holds": {
+   "source": "blanch",
+   "quote": "the storage duration nor blanching has showed any effect … on the FEA and fatty acid contents",
+   "at": "Conclusion. FEA is free ellagic acid",
+   "level": "process"
+  },
+  "ea-falls": {
+   "source": "blanch",
+   "quote": "Control powder | 25.8 ± 0.8 | 20.7 ± 0.3 | 19.3 ± 0.6",
+   "at": "Table 2, total ellagic acid on days 0, 27 and 45",
+   "level": "process"
+  },
+  "warm-powder": {
+   "source": "blanch",
+   "quote": "Control Powder | 64.4 ± 1.2 | 48.3 ± 0.3 | 25.1 ± 1.7",
+   "at": "Table 1, total vitamin C on days 0 and 45, and percent lost",
+   "level": "process"
+  },
+  "warm-blanched": {
+   "source": "blanch",
+   "quote": "Blanch Powder | 71.0 ± 0.2 | 41.3 ± 0.5 | 43.3 ± 1.0",
+   "at": "Table 1, total vitamin C on days 0 and 45, and percent lost",
+   "level": "process"
+  },
+  "warm-45": {
+   "source": "blanch",
+   "quote": "The pouches containing either the whole fruit or fruit … powder samples were stored at 40 °C for 45 days",
+   "at": "Methods, storage trial",
+   "level": "process"
+  },
+  "warm-vac": {
+   "source": "blanch",
+   "quote": "The pouches were sealed and the air in the … pouch was completely removed using a vacuum seal",
+   "at": "Methods, storage trial",
+   "level": "process"
+  },
+  "warm-vac-why": {
+   "source": "blanch",
+   "quote": "of the stress protective effect of vacuum pack … aging",
+   "at": "Results, ellagic acid section, on why vitamin C fell slowly",
+   "level": "process"
+  },
+  "warm-seed": {
+   "source": "blanch",
+   "quote": "dry weight of the whole fruit powder including the seed",
+   "at": "Table 1 note",
+   "level": "composition"
+  },
+  "warm-dpph": {
+   "source": "blanch",
+   "quote": "DPPH radical scavenging capacity and total phenolic content of both blanched and control samples decreased by 80% and 35%, respectively",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "drink-c": {
+   "source": "drink",
+   "quote": "Vitamin C (mg/100 mL)# | 34.8 ± 0.2",
+   "at": "Table 1",
+   "level": "composition"
+  },
+  "drink-made": {
+   "source": "drink",
+   "quote": "the traditional foods undergo a filtration process, followed by … dilution and carbonation procedures",
+   "at": "Section 3.3",
+   "level": "process"
+  },
+  "drink-fiber": {
+   "source": "drink",
+   "quote": "Total dietary fibre (%)# | <0.1",
+   "at": "Table 1",
+   "level": "composition"
+  },
+  "drink-sugar": {
+   "source": "drink",
+   "quote": "Added sugar (%) | 5.9",
+   "at": "Table 1",
+   "level": "composition"
+  },
+  "drink-owner": {
+   "source": "drink",
+   "quote": "signed an agreement to transfer full ownership … of the IP related to the prototype beverage to BBIEC",
+   "at": "Section 3.4",
+   "level": "market"
+  },
+  "drink-coop": {
+   "source": "drink",
+   "quote": "a 100% Indigenous-owned, led and governed, for-purpose",
+   "at": "Section 3.4, on the cooperative BBIEC",
+   "level": "market"
+  },
+  "drink-davidson": {
+   "source": "uqnews",
+   "quote": "The low-sugar beverage also uses components of Davidson plum",
+   "at": "University news page",
+   "level": "market"
+  },
+  "taste-142": {
+   "source": "tasting",
+   "quote": "The results from 142 consumers reveal the full sugar soft drink (11.5% sugar) had the highest acceptability, closely followed by the low sugar novel formulation (5.9% sugar)",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "taste-below": {
+   "source": "tasting2",
+   "quote": "Acceptability declined notably below 5.9% sugar beverage sample",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "sediment": {
+   "source": "muscadine",
+   "quote": "sediments that formed during storage for 50 and 120 days at 20 degrees C",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "sediment-ea": {
+   "source": "muscadine",
+   "quote": "juices generally had higher concentrations of FE in sediments compared to wines",
+   "at": "Abstract. FE is free ellagic acid",
+   "level": "process"
+  },
+  "cream-17": {
+   "source": "cream",
+   "quote": "17 volunteers, both male and female of age between 25 and 60 years old",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cream-10": {
+   "source": "cream",
+   "quote": "10% Terminalia ferdinandiana extract cream and placebo cream were instructed to apply twice daily to periorbital area for 8 weeks",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cell-1": {
+   "source": "zhou",
+   "quote": "KP 1 | 6.2 ± 1.8 | 8.5 ± 1.3",
+   "at": "Table 2, dose that halves survival, gut cells then liver cells",
+   "level": "in vitro"
+  },
+  "cell-2": {
+   "source": "zhou",
+   "quote": "KP 2 | 13.3 ± 6.0 | 1.1 ± 0.006",
+   "at": "Table 2, dose that halves survival, gut cells then liver cells",
+   "level": "in vitro"
+  },
+  "cell-8": {
+   "source": "zhou",
+   "quote": "KP 8 | 1.8 ± 0.6 | 2.5 ± 1.1",
+   "at": "Table 2, dose that halves survival, gut cells then liver cells",
+   "level": "in vitro"
+  },
+  "cell-blue": {
+   "source": "zhou",
+   "quote": "Blueberry | 5.2 ± 4.3 | 55.4 ± 4.5",
+   "at": "Table 2, dose that halves survival, gut cells then liver cells",
+   "level": "in vitro"
+  },
+  "cell-what": {
+   "source": "zhou",
+   "quote": "IC50 values obtained in CyQUANT® NF Cell Proliferation Assay (mg/mL)",
+   "at": "Table 2 title",
+   "level": "in vitro"
+  },
+  "batches": {
+   "source": "zhou",
+   "quote": "three Kakadu plum fruit powder samples produced from different processing batches",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "aw": {
+   "source": "zhou",
+   "quote": "The water activity (aw) of all of the samples except Kakadu plum hemp ranged from 0.17 to 0.14",
+   "at": "Section 2.1",
+   "level": "composition"
+  },
+  "fiber-dry": {
+   "source": "ak20",
+   "quote": "Results are expressed as mean of triplicate experiments on a dry weight basis",
+   "at": "Table 1 note",
+   "level": "composition"
+  },
+  "puree-months": {
+   "source": "store15",
+   "quote": "Kakadu plum: puree including seed … sampled at 1, 2, 3, 4, 5, 6, 7, 8",
+   "at": "Methods, frozen storage trial",
+   "level": "process"
+  },
+  "puree-10": {
+   "source": "store15",
+   "quote": "10 | 13361 | 9600 | 3761",
+   "at": "Table of puree results, month 10",
+   "level": "process"
+  },
+  "whole-3": {
+   "source": "store15",
+   "quote": "3 | 13300 | 9829 | 1832",
+   "at": "Table of whole fruit results, month 3",
+   "level": "process"
+  },
+  "whole-bag": {
+   "source": "store15",
+   "quote": "individual whole fruit placed in polyethylene bags, vacuum sealed and blast frozen",
+   "at": "Methods, frozen storage trial",
+   "level": "process"
+  },
+  "ch-no-test": {
+   "source": "blv",
+   "quote": "Es wurden keine Stabilitätstests durchgeführt. Die Lagerung wird mit 36 Monaten angegeben",
+   "at": "Chapter 4",
+   "level": "process"
+  },
+  "ch-floor": {
+   "source": "blv",
+   "quote": "Vitamin C: 10'000 – 25'000 mg/100 g Pulver",
+   "at": "Chapter 5, specification",
+   "level": "composition"
+  },
+  "ch-micro-ok": {
+   "source": "blv",
+   "quote": "ist die mikrobiologische Qualität des Kakadu-Pflaumenpulvers als ausreichend und das gesundheitsgefährdende Potential als gering einzustufen",
+   "at": "Microbial assessment",
+   "level": "regulatory"
+  },
+  "eu-none": {
+   "source": "blv",
+   "quote": "Uns sind keine Risikobewertungen der EFSA, europäischer Mitgliedstaaten oder der Behörde für Lebensmittelsicherheit von Australien und Neuseeland (FSANZ) bekannt",
+   "at": "Existing assessments",
+   "level": "regulatory"
+  },
+  "news-15": {
+   "source": "nit",
+   "quote": "About 15 tonnes of Kakadu plums are currently available within Australia each year from wild harvesting",
+   "at": "News report, 22 Aug 2018",
+   "level": "market"
+  },
+  "wadeye-own": {
+   "source": "nit",
+   "quote": "owned by the Wangka, Lirrga and Tjanpa peoples and headquartered at Wadeye in the NT, is one of the main Kakadu plum suppliers",
+   "at": "News report, 22 Aug 2018",
+   "level": "market"
+  },
+  "crop-1819": {
+   "source": "pollin",
+   "quote": "In the 2018-19 season, the Northern Australia Aboriginal Kakadu Plum Alliance harvested more than 20 tonnes of Kakadu plum",
+   "at": "Project page",
+   "level": "market"
+  },
+  "us-grant": {
+   "source": "usnew",
+   "quote": "2025-01-07 … Application granted … Publication of US12186357B2 … Active … 2027-01-19 … Anticipated expiration",
+   "at": "Legal events",
+   "level": "regulatory"
+  },
+  "us-claim": {
+   "source": "usnew",
+   "quote": "A method of treating fine lines or wrinkles and/or moisturizing skin, the method comprising topically applying to the skin a composition comprising: 0.0001 wt. % to 5 wt. % of a kakadu plum fruit extract",
+   "at": "Claim 1",
+   "level": "regulatory"
   }
  },
  "sources": {
@@ -1866,11 +2381,10 @@
   },
   "blanch": {
    "type": "journal",
-   "ref": "https://api.crossref.org/works/10.1007/s11694-022-01581-1",
-   "read": "abstract",
-   "title": "Influence of blanching on the bioactive compounds of Terminalia ferdinandiana Exell fruit during storage",
-   "year": 2022,
-   "why": "The publisher's site returned a server fault (HTTP 503) on 25 Dec 2026. This is the abstract the publisher deposited with Crossref."
+   "ref": "https://d-nb.info/1274293677/34",
+   "read": "full text",
+   "title": "Influence of blanching on the bioactive compounds of Terminalia ferdinandiana Exell fruit during storage. Copy held by the German National Library, because the publisher's site was down on 25 Dec 2026",
+   "year": 2022
   },
   "sauce": {
    "type": "journal",
@@ -1979,6 +2493,93 @@
    "title": "US7175862B2 Method of preparing kakadu plum powder",
    "year": 2007,
    "why": "A patent describes how a maker processed the fruit. It is a company's own account, not a tested result."
+  },
+  "ansto": {
+   "type": "agency",
+   "ref": "https://ansto.gov.au/news/study-confirms-fraudulent-kakadu-plum-product-international-marketplace-jeopardising-authentic",
+   "read": "page",
+   "title": "Study confirms fraudulent Kakadu plum product is in the international marketplace, Australian Nuclear Science and Technology Organisation. It summarizes Keaney et al. 2024, Food Control, doi 10.1016/j.foodcont.2024.110468, which we could not open",
+   "year": 2024
+  },
+  "drink": {
+   "type": "journal",
+   "ref": "https://pureadmin.qub.ac.uk/ws/files/671356804/From_traditional_knowledge_to_market.pdf",
+   "read": "full text",
+   "title": "From traditional knowledge to market: A pathway for ethical commercialisation of Indigenous food products. Plants, People, Planet, doi 10.1002/ppp3.70168",
+   "year": 2026
+  },
+  "tasting": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.1111/joss.70008",
+   "read": "abstract",
+   "title": "A Hedonic Sensory Trial: Exploring the Relationship Between Sweet-Liker Status, Demographics, and Health Measures on Acceptability in a Beverage System. Journal of Sensory Studies",
+   "year": 2025
+  },
+  "tasting2": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.20944/preprints202510.2285.v1",
+   "read": "abstract",
+   "title": "Exploring Sweet-Liker Status as a Potential Driver for Sugar-Sweetened Beverage Acceptability (preprint, not peer reviewed, same 142 tasters)",
+   "year": 2025
+  },
+  "uqnews": {
+   "type": "web",
+   "ref": "https://news.uq.edu.au/2025-12-native-wonder-fruit-inspires-new-low-sugar-beverage-health-and-cultural-connection",
+   "read": "page",
+   "title": "Native wonder fruit inspires new low-sugar beverage for health and cultural connection, University of Queensland News",
+   "year": 2025,
+   "why": "The paper does not list every fruit in the drink. This is the university that made it."
+  },
+  "muscadine": {
+   "type": "journal",
+   "ref": "12083868",
+   "read": "abstract",
+   "title": "Ellagic acid and ellagitannins affect on sedimentation in muscadine juice and wine",
+   "year": 2002
+  },
+  "phan21": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.1111/ijfs.15350",
+   "read": "abstract",
+   "title": "The effect of maturity and season on health-related bioactive compounds in wild harvested fruit of Terminalia ferdinandiana (Exell). International Journal of Food Science and Technology",
+   "year": 2021
+  },
+  "cream": {
+   "type": "journal",
+   "ref": "https://rsujournals.rsu.ac.th/index.php/rgrc/article/view/1790",
+   "read": "abstract",
+   "title": "A Split-face Double-blind Randomized Placebo-controlled Trial of the Efficacy of Kakadu Plum Extract for Reduction of Periorbital Wrinkles. Rangsit Graduate Research Conference",
+   "year": 2020
+  },
+  "bininj": {
+   "type": "dataset",
+   "ref": "https://mayh-dja-kundulk.bininjkunwok.org.au/data/normalized-entries.json",
+   "read": "page",
+   "title": "Mayh dja Kundulk: Bininj Kunwok Field Guide, plant and animal entries",
+   "year": 2026
+  },
+  "nit": {
+   "type": "web",
+   "ref": "https://www.nit.com.au/plum-potential-bush-food-boosts-choccy-cosmetics-and-cereal/",
+   "read": "page",
+   "title": "Plum potential: bush food boosts choccy, cosmetics and cereal, National Indigenous Times",
+   "year": 2018,
+   "why": "A news report. We found no official national harvest total."
+  },
+  "pollin": {
+   "type": "agency",
+   "ref": "https://agrifutures.com.au/product/increasing-returns-to-kakadu-plum-growers-through-improved-pollination/",
+   "read": "page",
+   "title": "Increasing returns to Kakadu plum growers through improved pollination, AgriFutures Australia",
+   "year": 2022
+  },
+  "usnew": {
+   "type": "web",
+   "ref": "https://patents.google.com/patent/US12186357B2/en",
+   "read": "page",
+   "title": "US12186357B2 Compositions comprising kakadu plum extract or acai berry extract",
+   "year": 2025,
+   "why": "The page gives the grant date and the claims. Google says its legal status is an assumption, so check the US patent office before relying on it."
   }
  }
 }

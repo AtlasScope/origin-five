@@ -67,7 +67,7 @@ def rind_color(P):
     c = mix(c, dye('#7c8636'), 0.62 * np.exp(-(b / 0.085) ** 2)); return mix(c, dye('#5f4526'), 0.9 * np.exp(-(d / 0.085) ** 4))
 
 
-FLAT = 0.62  # the near side is modeled a little flatter than life. Seen from straight above the outline is the same, and the shade keeps its color
+FLAT = 0.52  # the near side is modeled a little flatter than life. Seen from straight above the outline is the same, and the shade keeps its color
 
 
 def outlined(m, P):
@@ -193,7 +193,7 @@ def leaf(L=31.0):
             for t in np.linspace(0.16, 0.90, 9):  # branch veins inside the lobe
                 for w in (-1, 1):
                     r = float(np.interp(t, [0, 0.3, 0.5, 0.66, 0.8, 0.95, 1], [1.5, 1.6, 1.9, 1.9, 1.4, 0.6, 0.1])) * scale ** 0.6 * 1.02; p0 = v[int(t * 39)]; e = g[int(t * 39)]; m = nrm[int(t * 39)] * w; fine.append((np.array([p0 + (e * 0.62 * k + e * 0.55 * k * k + m * k) * r for k in np.linspace(0, 1, 14)]), 0.060, 0.022))
-        end = [mid(0.835) + (0, side * 1.95), mid(0.885) + (0, side * 2.02), mid(0.94) + (0, side * 1.18), mid(0.975) + (0, side * 0.50)]; seg.append(spline(prev + end + [mid(1.0)])); parts[side] = np.concatenate([p[:-1] for p in seg])
+        end = [mid(0.835) + (0, side * 1.95), mid(0.885) + (0, side * 1.92), mid(0.935) + (0, side * 1.18), mid(0.972) + (0, side * 0.52), mid(0.996) + (0, side * 0.15)]; seg.append(spline(prev + end + [mid(1.014)])); parts[side] = np.concatenate([p[:-1] for p in seg])
         for s, n in ((0.70, 5.2), (0.765, 4.6), (0.825, 3.7), (0.88, 2.6), (0.93, 1.5)): fine.append((lobe(s, 40, n * 0.86, side), 0.075, 0.025))
     out = np.concatenate([parts[1], (parts[-1])[::-1]]); out = resample(out, 0.12); out = out + 0.055 * np.stack([noise(np.stack([out[:, 0], out[:, 1], 0 * out[:, 0]], -1), 0.9, s) for s in (1, 2)], -1)
     rib = mid(np.linspace(-0.0, 0.995, 200)); lat = [(v, 0.15, 0.035) for v in laterals]; memo = {}

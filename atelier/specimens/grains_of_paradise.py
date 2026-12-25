@@ -65,7 +65,7 @@ def shell(a0=0.0, a1=TAU, nv=640, flat=0.92, drop=0.0):
 
 
 def base(cut=False):
-    """Short stalk with dry, papery, overlapping scales. cut=True slices them with the pod: the front one is gone, the two at the sides show in profile."""
+    """Short stalk with dry, papery, overlapping scales. cut=True slices it with the pod; the scales come away with the front of the husk."""
     us = np.linspace(0, 1, 3000); fx, fr = FX(us), np.maximum(FR(us), 0)
     def stalk(U, V): a = V * TAU; x = -4.42 + 1.62 * U; r = 0.27 + 0.02 * np.sin(U * 15) + 0.03 * noise(np.stack([x * 2, np.cos(a) * 1.4, np.sin(a) * 1.4], -1), 1.0, 6); r = r * np.sqrt(clamp(U * 40)); z = r * np.sin(a) - 0.04; stalk.lat = np.cos(a); stalk.up = np.sin(a) > 0; return x, r * np.cos(a) - 0.10 * (1 - U) ** 1.5, np.minimum(z, -0.045) if cut else z
     def stalk_c(U, V, P):
@@ -73,22 +73,11 @@ def base(cut=False):
         if cut: w = ramp(np.abs(stalk.lat), [(0, '#f0dcb0'), (0.62, '#e6cb98'), (0.80, '#c49a62'), (1, '#8c683c')]) * (1 + 0.14 * noise(np.stack([P[..., 0] * 1.2, stalk.lat * 6, 0 * U], -1), 1.0, 3))[..., None]; c = np.where(stalk.up[..., None], w, c)
         return c
     out = [surface(stalk, 130, 60, stalk_c, close_v=True, tag='stalk', gloss=0.2)]
-    for k, (a0, x0, L, span, lift) in enumerate([(2.66, -3.30, 2.55, 0.72, 0.07), (0.52, -3.34, 2.40, 0.72, 0.06), (1.66, -3.62, 3.35, 0.80, 0.12)]):
-        if cut and k == 2: continue
-        side = (math.pi, 0.0, None)[k]
-        def rad(U, a, q): x = x0 + U * L; return np.maximum(np.interp(x, fx, fr, left=0), 0.285) + lift * smooth(0, 0.16, U) * (1 - 0.35 * U) + 0.10 * U ** 4 + 0.012 * np.cos(q * 24) + 0.018 * noise(np.stack([x * 1.4, q * 1.5, 0 * x + k], -1), 1.0, 4)
-        def turn(U, q): t = np.clip((U - 0.20) / 0.80, 0, 1); w = np.clip(1 - t ** 2.0, 0, 1) ** 1.75 * (1 + 0.05 * np.sin(U * 19 + 2 * (q > 0) + k)); return a0 + q * span * w + (0.10 if k == 2 else 0.05) * np.sin(U * 5.2 + k), w
-        top = 1.0
-        if cut: u = np.linspace(0, 1, 400); reach = u[(turn(u, 0 * u + 1)[0] > side) if k == 0 else (turn(u, 0 * u - 1)[0] < side)]; top = float(reach.max())          # how far up the scale reaches round the side
-        def fn(U, V):
-            U = U * top; q = V * 2 - 1; a, _ = turn(U, q)
-            if cut: a = np.maximum(a, side) if k == 0 else np.minimum(a, side)
-            r = rad(U, a, q); return x0 + U * L, r * np.cos(a), r * np.sin(a) * 0.95 - (0.02 if cut else 0)
+    for k, (a0, x0, L, span, lift) in enumerate([] if cut else [(2.66, -3.30, 2.55, 0.72, 0.07), (0.52, -3.34, 2.40, 0.72, 0.06), (1.66, -3.62, 3.35, 0.80, 0.12)]):
+        def fn(U, V, a0=a0, x0=x0, L=L, span=span, lift=lift, k=k):
+            q = V * 2 - 1; t = np.clip((U - 0.20) / 0.80, 0, 1); w = np.clip(1 - t ** 2.0, 0, 1) ** 1.75 * (1 + 0.05 * np.sin(U * 19 + 2 * (q > 0) + k)); a = a0 + q * span * w + (0.10 if k == 2 else 0.05) * np.sin(U * 5.2 + k); x = x0 + U * L; r = np.maximum(np.interp(x, fx, fr, left=0), 0.285) + lift * smooth(0, 0.16, U) * (1 - 0.35 * U) + 0.10 * U ** 4 + 0.012 * np.cos(q * 24) + 0.018 * noise(np.stack([x * 1.4, q * 1.5, 0 * x + k], -1), 1.0, 4); return x, r * np.cos(a), r * np.sin(a) * 0.95
         def col(U, V, P, k=k): q = V * 2 - 1; st = 0.6 * np.cos(q * 24) + 0.6 * noise(np.stack([U * 2, q * 9, 0 * U + k], -1), 1.0, 2); c = mix('#e2a570', '#b5623a', clamp(0.42 + 0.6 * st)); c = mix(c, '#c9502c', 0.45 * smooth(0.25, 0.7, U)); c = mix(c, '#f7dfb8', 0.75 * smooth(0.78, 0.98, np.abs(q))); return mix(c, '#7d4526', 0.65 * smooth(0.88, 1.0, U))
         out.append(surface(fn, n_(130), n_(90), col, tag=f'scale{k}', gloss=0.2))
-        if cut:                             # its sliced edge
-            def edge(U, V): w = U * top; r = rad(w, side, 0 * w + (side - a0) / span); return x0 + w * L, math.cos(side) * (r - 0.045 * (1 - V) * np.sqrt(clamp((1 - U) * 6))), 0 * w - 0.012
-            out.append(surface(edge, n_(120), 8, '#e9cda0', tag=f'scale{k}', gloss=0.1))
     return out
 
 
@@ -114,20 +103,22 @@ def seed_color(P, h, ridge, wart, lit):
 def warts(P): f, _, _ = worley(P, 7.6, 3, 0.7); return np.exp(-(f / 0.36) ** 2)
 
 
-def loose(center, r, seed, cut=False, n=(74, 110)):
-    rng = np.random.default_rng(seed); N, H = facets(rng, 15); R = rot(*(rng.random(3) * 360)); st = np.array([1.0, 0.92, 0.84]); h = rng.random(); hil = R @ np.array([1.0, 0, 0])
+def loose(center, r, seed, cut=False, n=(74, 110), tip=None, height=0.9):
+    """One seed: a rounded polyhedron with a warty coat and a small pale point where it was attached. tip = direction of that point on the paper."""
+    rng = np.random.default_rng(seed); N, H = facets(rng, 15); h = rng.random(); az = rng.random() * TAU if tip is None else tip; hil = np.array([math.cos(az), math.sin(az), 0.18]); hil /= np.linalg.norm(hil)
     def rad(D): return (np.maximum(np.einsum('...j,kj->...k', D, N), 0) / H) ** 16
     def fn(U, V):
-        th, ph = U * math.pi, V * TAU; D = np.stack([np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph), np.cos(th)], -1); q = rad(D); s = q.sum(-1) ** (-1 / 16); w = warts(D * r * 1.0 + seed * 1.7); P = D * (s * (1 + 0.095 * (w - 0.4)))[..., None] * r; fn.w = w; fn.e = 1 - q.max(-1) / q.sum(-1); fn.D = D; P = P * (1, 1, 0.9)
+        th, ph = U * math.pi, V * TAU; D = np.stack([np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph), np.cos(th)], -1); q = rad(D); s = q.sum(-1) ** (-1 / 16); w = warts(D * r * 1.0 + seed * 1.7); fn.tip = np.exp(-((1 - D @ hil) / 0.030) ** 1.5); P = D * (s * (1 + 0.095 * (w - 0.4)) + 0.10 * fn.tip)[..., None] * r; fn.w = w; fn.e = 1 - q.max(-1) / q.sum(-1); fn.D = D; P = P * (1, 1, height)
         if cut: P[..., 2] = np.minimum(P[..., 2], 0.0)
         return P[..., 0] + center[0], P[..., 1] + center[1], P[..., 2] + center[2]
     def col(U, V, P):
-        c = seed_color(P + seed, h, smooth(0.15, 0.5, fn.e), fn.w, fn.D @ LIGHT); tip = smooth(0.90, 0.97, fn.D @ hil); c = mix(c, '#e6cfa0', 0.85 * tip); g = smooth(0.975, 0.992, fn.D @ HALF); return mix(c, '#f7dcb6', 0.45 * g * fn.w)
+        c = seed_color(P + seed, h, smooth(0.15, 0.5, fn.e), fn.w, fn.D @ LIGHT); c = mix(c, '#e2c08c', 0.90 * fn.tip); g = smooth(0.975, 0.992, fn.D @ HALF); return mix(c, '#f7dcb6', 0.45 * g * fn.w)
     out = [surface(fn, n_(n[0]), n_(n[1]), col, close_v=True, tag=f'seed{seed % 9}', gloss=0.35)]
     if cut:
         def face(U, V):
             a = V * TAU; D = np.stack([np.cos(a), np.sin(a), 0 * a], -1); s = rad(D).sum(-1) ** (-1 / 16) * r * 1.01; return center[0] + D[..., 0] * s * U, center[1] + D[..., 1] * s * U, center[2] + 0.012 - 0.012 * smooth(0.75, 0.95, U)
-        def fcol(U, V, P): c = ramp(U + 0.03 * noise(P, 7, 2), [(0, '#fffaf0'), (0.70, '#f6ecd8'), (0.80, '#e9d4ae'), (0.84, '#7a3a20'), (1, '#8d4a28')]); x, y = (P[..., 0] - center[0]) / r, (P[..., 1] - center[1]) / r; e = np.hypot(x / 0.34, (y - 0.02) / 0.15); return mix(c, '#dcb878', 0.75 * smooth(1.15, 0.85, e))
+        ec, es, eo = math.cos(az + 1.4), math.sin(az + 1.4), 0.16 * rng.random()
+        def fcol(U, V, P): c = ramp(U + 0.03 * noise(P, 7, 2), [(0, '#fffaf0'), (0.70, '#f6ecd8'), (0.80, '#e9d4ae'), (0.84, '#7a3a20'), (1, '#8d4a28')]); x, y = (P[..., 0] - center[0]) / r, (P[..., 1] - center[1]) / r; e = np.hypot((x * ec + y * es - eo) / 0.30, (y * ec - x * es + 0.05) / 0.11 + 0.35 * noise(P, 5, 3)); return mix(c, '#dfc08a', 0.55 * smooth(1.2, 0.6, e))
         out.append(surface(face, n_(60), n_(120), fcol, close_v=True, tag=f'seed{seed % 9}', gloss=0.2))
     return out
 
@@ -171,7 +162,7 @@ def chamber():
     U = np.linspace(0, 1, 900); cx, cr = CX(U), np.maximum(CR(U), 0); o = np.argsort(cx); return ring(cx, cr, cr, 2400), lambda v: np.interp(v, cx[o], cr[o], left=-1, right=-1)
 
 
-def packing(ri, gap=0.385):
+def packing(ri, gap=0.372):
     """Seeds in two bands beside the central placenta, relaxed until they just fit."""
     rng = np.random.default_rng(5); gx = np.linspace(-2.6, 2.24, 400); n = int(2 * np.sum(np.maximum(ri(gx) - 0.29, 0)) * (gx[1] - gx[0]) / (0.835 * gap * gap)); Q = []
     while len(Q) < n:
@@ -189,12 +180,12 @@ def cut_pod():
     U = np.linspace(0, 1, 2400); c, fib = flesh(x, y, d, arc, y / np.maximum(np.interp(x, FX(U), np.maximum(FR(U), 0)), 0.08), e); c = mix(c, '#c98a56', 0.45 * smooth(-0.030, 0.0, e)); z = 0.016 * fib - 0.035 * smooth(0.06, 0.0, d) - 0.03 * smooth(-0.05, 0.0, e)
     # pulp: white and cottony. Every seed has its own coat of it, so fine creases run where two coats meet
     S = packing(ri); (d1, d2), _ = (q.reshape(sh + (2,)).transpose(2, 0, 1) for q in cKDTree(np.array(S)[:, :2]).query(XY.reshape(-1, 2) + 0.03 * np.stack([noise(P, 3.0, 21), noise(P, 3.0, 23)], -1).reshape(-1, 2), k=2)); gap = d2 - d1; crease = np.exp(-gap / 0.035) * smooth(0.45, 0.25, d1)
-    core = np.exp(-(y / (0.085 + 0.03 * noise(P, 2.0, 3))) ** 2) * smooth(2.30, 1.7, np.abs(x + 0.2)); cot = noise(np.stack([(x - 0.35 * np.abs(y)) * 7, y * 2.2, 0 * x], -1), 1.0, 11) + 0.7 * noise(P, 9.0, 14); pz = -0.055 + 0.075 * smooth(0, 0.17, gap) * smooth(0.40, 0.22, d1) + 0.022 * fbm(P, 2.2, 3, 7) + 0.008 * cot + 0.050 * core
-    pc = mix('#fffaf0', '#eadccb', clamp(0.24 + 0.8 * fbm(P, 2.4, 3, 9) + 0.30 * cot)); pc = mix(pc, '#f3dcae', 0.60 * core); pc = mix(pc, '#c9a08c', 0.50 * crease * (1 - core)); pc = mix(pc, '#e9b79c', 0.40 * smooth(0.16, 0.0, e)); pc = mix(pc, '#ffffff', 0.75 * smooth(0.30, 0.55, noise(np.stack([x * 3, y * 5, 0 * x], -1), 1.0, 29)))
+    core = np.exp(-(y / (0.085 + 0.03 * noise(P, 2.0, 3))) ** 2) * smooth(2.30, 1.7, np.abs(x + 0.2)); cot = noise(np.stack([(x - 0.35 * np.abs(y)) * 7, y * 2.2, 0 * x], -1), 1.0, 11) + 0.7 * noise(P, 9.0, 14); pz = 0.012 + 0.062 * smooth(0, 0.15, gap) * smooth(0.40, 0.22, d1) + 0.022 * fbm(P, 2.2, 3, 7) + 0.008 * cot + 0.035 * core
+    pc = mix('#fffaf0', '#eadccb', clamp(0.24 + 0.8 * fbm(P, 2.4, 3, 9) + 0.30 * cot)); pc = mix(pc, '#f3dcae', 0.60 * core); pc = mix(pc, '#cda794', 0.42 * crease * (1 - core)); pc = mix(pc, '#e9b79c', 0.40 * smooth(0.16, 0.0, e)); pc = mix(pc, '#ffffff', 0.75 * smooth(0.30, 0.55, noise(np.stack([x * 3, y * 5, 0 * x], -1), 1.0, 29)))
     rng = np.random.default_rng(8); seeds = []
-    for k, (a, b, r) in enumerate(S):                       # some pulp clings to the flank of most seeds
-        if rng.random() < 0.65: w = rng.random() * TAU; px, py = a + 0.93 * r * np.cos(w), b + 0.93 * r * np.sin(w); m = (np.abs(x - px) < 0.3) & (np.abs(y - py) < 0.3); u_, v_ = (x[m] - px) * np.cos(w) + (y[m] - py) * np.sin(w), -(x[m] - px) * np.sin(w) + (y[m] - py) * np.cos(w); pz[m] += 0.125 * np.exp(-(u_ / 0.065) ** 2 - (v_ / 0.12) ** 2)
-        sliced = rng.random() < 0.11; at = R0 @ np.array([a, b, 0.0]) + (*C0, ZC + (0.050 if sliced else 0.005 + 0.035 * rng.random())); seeds += loose(at, r * (1.04 if sliced else 1.0), 300 + k, sliced, (54, 80))
+    for k, (a, b, r) in enumerate(S):
+        sliced = rng.random() < 0.09; w = math.atan2(-b, 0.5) + rng.normal() * 0.5; at = R0 @ np.array([a, b, 0.0]) + (*C0, ZC + (0.080 if sliced else 0.010 + 0.030 * rng.random())); seeds += loose(at, r * (1.04 if sliced else 1.0), 300 + k, sliced, (54, 80), w + math.radians(AZ), 0.62)
+        if not sliced and rng.random() < 0.65: w += rng.normal() * 0.6; px, py = a + 0.93 * r * np.cos(w), b + 0.93 * r * np.sin(w); m = (np.abs(x - px) < 0.3) & (np.abs(y - py) < 0.3); u_, v_ = (x[m] - px) * np.cos(w) + (y[m] - py) * np.sin(w), -(x[m] - px) * np.sin(w) + (y[m] - py) * np.cos(w); pz[m] += 0.055 * np.exp(-(u_ / 0.060) ** 2 - (v_ / 0.12) ** 2)          # some pulp clings on the side of the placenta
     c = np.where((e > 0)[..., None], pc, c); z = np.where(e > 0, pz, z); return [move(mesh(np.stack([x, y, z], -1), c, tag='cut', gloss=0.45, sss=0.03), R0, (*C0, ZC))] + seeds
 
 

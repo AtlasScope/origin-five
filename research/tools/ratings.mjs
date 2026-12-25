@@ -20,10 +20,11 @@ const same = (a, b) => a.points === b.points && a.grade === b.grade
 /** How often two raters agreed, and Cohen's kappa with quadratic weights, which forgives near misses and punishes far ones. */
 export function agreement(pairs) {
   const n = pairs.length, exact = pairs.filter(([a, b]) => a === b).length, scored = pairs.filter(([a, b]) => a !== null && b !== null), within = scored.filter(([a, b]) => Math.abs(a - b) <= 1).length
+  const table = Array.from({ length: 6 }, () => Array(6).fill(0)); for (const [a, b] of pairs) table[a ?? 5][b ?? 5]++
   const k = 5, m = scored.length, O = Array.from({ length: k }, () => new Float64Array(k)), r = new Float64Array(k), c = new Float64Array(k)
   for (const [a, b] of scored) { O[a][b]++; r[a]++; c[b]++ }
   let seen = 0, chance = 0; for (let i = 0; i < k; i++) for (let j = 0; j < k; j++) { const w = (i - j) ** 2 / (k - 1) ** 2; seen += w * O[i][j]; chance += (w * r[i] * c[j]) / m }
-  return { cells: n, exact, scored: m, withinOne: within, kappa: chance > 0 ? +(1 - seen / chance).toFixed(2) : null, knownSplit: pairs.filter(([a, b]) => (a === null) !== (b === null)).length }
+  return { cells: n, exact, scored: m, withinOne: within, kappa: chance > 0 ? +(1 - seen / chance).toFixed(2) : null, knownSplit: pairs.filter(([a, b]) => (a === null) !== (b === null)).length, table }
 }
 
 export function merge(raw, recs) {

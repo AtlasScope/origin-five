@@ -215,7 +215,7 @@ def leaves():
         c = np.array(cs(t)); u = np.linspace(0, 1, 9); g = np.radians(h + bend * (u - 0.35)); d = np.stack([np.cos(g), np.sin(g)], 1); start = c[:2] + d[0] * (0.25 if L > 2.5 else 0.12); xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 8, axis=0)]) + start; z = np.where(u <= 0.5, z0 + (z1 - z0) * np.sin(clamp(u * 2) * math.pi / 2), z1 + (z2 - z1) * (1 - np.cos(clamp(u * 2 - 1) * math.pi / 2)))
         top, under = green(k); m = leaf(np.column_stack([xy, z]), w, OVAL, top, under, (r0, r1), 0.16, 0.13, 7 if L > 2.5 else 6, 50, 0.026, 0.016, n, seed=k * 3.7, tag=f'leaf{k}', gloss=0.22); out += [m, petiole(c, m, n, f'leaf{k}', 0.050 if L > 2.5 else 0.040)]
     tip = np.array(cs(1.0)); T = unit(cs(1.0, 1)); h0 = math.degrees(math.atan2(T[1], T[0])); fresh = lambda q, P: mix(mix(pins(clamp(0.5 + 0.6 * fbm(P, 1.6, 3) + 0.2 * q['panel']), [(0, '#92ab68'), (0.5, '#a9bd7e'), (1, '#c3cf9a')]), ink('#b07c5c'), 0.45 * smooth(0.6, 1.0, np.abs(q['s']))), ink('#cbd3a4'), clamp(0.7 * q['side'] + q['rib']))
-    for k, (dh, L, w, bend, roll) in enumerate([(24, 0.80, 0.27, 30, 24), (-26, 0.68, 0.24, -34, -26)]):  # the next pair, just unfolding
+    for k, (dh, L, w, bend, roll) in enumerate([(24, 0.80, 0.27, 30, 24), (4, 0.62, 0.22, -20, -22)]):  # the next pair, just unfolding
         u = np.linspace(0, 1, 7); g = np.radians(h0 + dh + bend * (u - 0.2)); d = np.stack([np.cos(g), np.sin(g)], 1); xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 6, axis=0)]) + tip[:2]; out.append(leaf(np.column_stack([xy, tip[2] + 0.10 * np.sin(u * 2.2)]), w, OVAL, fresh, fresh, (roll * 0.4, roll), 0.32, 0.06, 5, 48, 0.008, 0.02, (120, 60), seed=k * 5.1 + 40, tag=f'young{k}', gloss=0.3))
     return out
 

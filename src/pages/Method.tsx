@@ -13,7 +13,8 @@ import { Switch } from '../ui/Switch'
 import { Swatch, Textures } from '../ui/Texture'
 import { upper, words } from '../ui/num'
 
-type Log = { plants: number; claimsChecked: number; sourcesOpened: number; missed: number; counts: Record<'wrong' | 'overstated' | 'missing' | 'minor', number>; verdicts: Record<string, string>; log: { id: string; severity: string; field: string; why: string }[] }
+type Raters = { cells: number; exact: number; scored: number; withinOne: number; kappa: number | null; knownSplit: number; table: number[][] }
+type Log = { raters?: Raters; plants: number; claimsChecked: number; sourcesOpened: number; missed: number; counts: Record<'wrong' | 'overstated' | 'missing' | 'minor', number>; verdicts: Record<string, string>; log: { id: string; severity: string; field: string; why: string }[] }
 const method = raw as unknown as Log
 const pct = (x: number) => (x > 0 && x < 0.005 ? '<1%' : `${Math.round(x * 100)}%`)
 const n = (x: number) => x.toLocaleString('en-US')
@@ -29,7 +30,8 @@ export function Method() {
       <Textures />
       <header>
         <h1>How a plant earns its place</h1>
-        <p>Every score here rests on a published sentence you can open. This is each step, including the ones where we had to use judgment.</p>
+        <p>Every score here rests on a published sentence you can open. This is each step, including the ones that took judgment.</p>
+        <p>AI agents did the reading, the scoring and the checking, under rules written before they began. No botanist, food scientist or lawyer has reviewed the result. So trust the links, not us.</p>
         <div className="mt-brief"><p className="small">Examples below use</p><Switch value={brief} onChange={(b) => set({ brief: b })} /></div>
       </header>
 
@@ -50,7 +52,7 @@ export function Method() {
 
       <section aria-labelledby="m-q">
         <h2 id="m-q">Seven questions</h2>
-        <p>The rules and the priorities were fixed and committed on December 25, 2026, before the first plant record was finished. Three questions need judgment. Two raters score those separately, without seeing the plant’s name.</p>
+        <p>The rules and the priorities were fixed and committed on December 25, 2026, before the first plant record was finished. Four answers are computed from the record. Three need judgment.</p>
         {GROUPS.map(([g, name, list]) => (
           <div key={g} className="qs"><h3 className="small">{name}</h3>
             {list.map((c) => (
@@ -61,6 +63,8 @@ export function Method() {
           </div>
         ))}
       </section>
+
+      {method.raters && <Twice r={method.raters} />}
 
       {rows.length > 0 && (
         <section aria-labelledby="m-map">
@@ -101,7 +105,7 @@ export function Method() {
       {method.plants > 0 && (
         <section aria-labelledby="m-rev">
           <h2 id="m-rev">Somebody tried to break it</h2>
-          <p>A second researcher, who had not written the record, reopened the sources for {method.plants === SUMMARY_COUNT ? 'every plant' : `${method.plants} plants`} and looked for reasons to distrust it. They checked {n(method.claimsChecked)} statements and opened {n(method.sourcesOpened)} sources. {upper(changed())}.</p>
+          <p>A second agent, which had not written the record, reopened the sources for {method.plants === SUMMARY_COUNT ? 'every plant' : `${method.plants} plants`} and looked for reasons to distrust it. Together these skeptics checked {n(method.claimsChecked)} statements and opened {n(method.sourcesOpened)} sources. {upper(changed())}.</p>
           <ul className="log">{method.log.filter((c) => c.severity === 'wrong' || c.severity === 'overstated').slice(0, 12).map((c, i) => <li key={i}><a href={href(`plant/${c.id}`)}>{BY_ID[c.id].name}</a> {c.why}</li>)}</ul>
         </section>
       )}
@@ -126,6 +130,23 @@ export function Method() {
         <p>The engravings are original. We modeled each plant in three dimensions from botanical descriptions, and the site prints them on your screen as you look.</p>
       </section>
     </div>
+  )
+}
+const LEVELS = ['0', '1', '2', '3', '4', '?']
+/** Where two blind readers landed. The diagonal is agreement. */
+function Twice({ r }: { r: Raters }) {
+  const most = Math.max(...r.table.flat())
+  return (
+    <section aria-labelledby="m-two">
+      <h2 id="m-two">Read twice, without names</h2>
+      <p>Function, stability and handling need judgment. Two agents scored them alone, with plant and place names hidden and the sheets in a different order. They gave the same points {n(r.exact)} times out of {n(r.cells)}. Where both gave a number, they landed within one point {n(r.withinOne)} times out of {n(r.scored)}. A third agent reread the evidence and settled every difference.</p>
+      <figure className="twice">
+        <table className="data"><caption>Points from the first reader, down the side, and the second, across the top. The outlined squares are agreement.</caption>
+          <thead><tr><th scope="col"><span className="vh">First reader</span></th>{LEVELS.map((l) => <th key={l} scope="col"><span className="vh">Second reader </span>{l}</th>)}</tr></thead>
+          <tbody>{r.table.map((row, i) => <tr key={i}><th scope="row">{LEVELS[i]}</th>{row.map((k, j) => <td key={j} className={i === j ? 'eq' : ''}><i style={{ ['--s' as never]: Math.sqrt(k / most) }} /><span>{k || <span className="vh">0</span>}</span></td>)}</tr>)}</tbody>
+        </table>
+      </figure>
+    </section>
   )
 }
 const SUMMARY_COUNT = ENTRIES.length
