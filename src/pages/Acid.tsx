@@ -3,7 +3,6 @@ import type { ColorSeries } from '../data/plant.ts'
 import { chroma, hue, hueAt, hueWord, lch } from '../engine/color.ts'
 import { Plate } from '../press/Plate'
 import { Cite } from '../ui/Cite'
-import { num } from '../ui/num'
 import { reducedMotion, useSize } from '../ui/useSize'
 import './acid.css'
 
@@ -66,7 +65,6 @@ export default function Acid({ id, name, data }: { id: string; name: string; dat
         {data.agree && <p>{data.agree.text}<Cite of={data.agree.claims} /></p>}
         {data.light && <figure className="lamp"><figcaption><h3>Then light gets to it</h3><p>{data.light.text}<Cite of={data.light.claims} /></p></figcaption>
           <Vial left={data.light.covered} name="Kept covered" h={hueAt(data.points, data.light.pH).hue} /><Vial left={data.light.lit} name="Under a lamp" h={hueAt(data.points, data.light.pH).hue} /></figure>}
-        {data.life && <p className="life"><b>{num(data.life.lo)} to {num(data.life.hi)}</b> {data.life.text}<Cite of={data.life.claims} /></p>}
         <p className="acid-warn">{data.warning}</p>
         <details className="acid-table"><summary className="data">All {data.points.length} readings</summary>
           <div className="scroll" tabIndex={0} role="region" aria-label="Readings table"><table className="data"><thead><tr><th>pH</th><th>L*</th><th>a*</th><th>b*</th><th>Hue</th><th>Measured in</th></tr></thead>

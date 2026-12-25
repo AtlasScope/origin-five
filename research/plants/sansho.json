@@ -6,7 +6,7 @@
   "family": "Rutaceae",
   "foodPart": "Dried fruit peel (pericarp)",
   "hook": {
-    "text": "Sansho is known for its tingle. The extract FDA reviewed averages 1.7 mg of tingle compounds per liter. In one test, tasters needed 38 mg per liter to feel the main one.",
+    "text": "Sansho is known for its tingle. The extract FDA reviewed holds about 1.7 mg of likely tingle compounds per liter. In one test, tasters needed 38 mg to feel the main one.",
     "claims": [
       "t-feel",
       "n-sanshool",
@@ -641,11 +641,12 @@
         ]
       },
       {
-        "text": "Salt and MSG made the tingle stronger in one study. Sugar made it weaker.",
+        "text": "Salt cuts both ways. Salt and MSG strengthened the tingle in one study. In another, salt water at 43 g per liter or more dulled strong Sichuan pepper solutions. Sugar weakened the tingle.",
         "subject": "extract",
         "level": "sensory",
         "claims": [
-          "t-sugar"
+          "t-sugar",
+          "salt-dull"
         ]
       },
       {
@@ -656,15 +657,68 @@
           "a-ab",
           "a-taka"
         ]
+      },
+      {
+        "text": "The main compound is not the whole tingle. Five other sanshools in the peel add to it, and four of them can be felt at lower levels. By one paper's ratio of amount to threshold, the main one is under half of the total in dried peel.",
+        "subject": "whole food",
+        "level": "sensory",
+        "claims": [
+          "t-six",
+          "q-waka",
+          "q-field",
+          "q-ratio"
+        ]
+      },
+      {
+        "text": "Two panels landed close together. In sugar water, 14 women needed 38 mg of the main compound per liter on average. In alcohol and water, ten tasters recognized a mixed Sichuan pepper extract at 36 mg per liter.",
+        "subject": "extract",
+        "level": "sensory",
+        "claims": [
+          "t-mean",
+          "t-38",
+          "t-panel",
+          "t-36"
+        ]
+      },
+      {
+        "text": "A relative can make salt water taste saltier. With Sichuan pepper extract, two of three taster groups could cut the salt by up to 39%. The least sensitive group got little help. We found no such test with sansho.",
+        "subject": "extract",
+        "level": "sensory",
+        "claims": [
+          "salt-68",
+          "salt-39",
+          "salt-hypo"
+        ]
+      },
+      {
+        "text": "Liking is mild, even among people who accept spicy food. Sixty young adults rated 17 Sichuan pepper extracts in a savory gel. The best four averaged 6.0 to 6.7 out of 9. The other 13 averaged about 4.8 to 5.7, where 5 is neutral.",
+        "subject": "extract",
+        "level": "sensory",
+        "claims": [
+          "l-best",
+          "l-most",
+          "l-scale",
+          "l-who",
+          "l-gel"
+        ]
       }
     ],
     "solubility": [
       {
-        "text": "The tingle compounds do not dissolve in water. They do dissolve in alcohol and propylene glycol.",
+        "text": "The tingle compounds hardly dissolve in water. They do dissolve in alcohol and propylene glycol. A taste study got them into sugar water with 0.1% alcohol and 0.6% propylene glycol.",
         "subject": "extract",
         "level": "process",
         "claims": [
-          "t-insoluble"
+          "t-insoluble",
+          "t-carrier"
+        ]
+      },
+      {
+        "text": "Water draws little of it out of ground peel. In a five-minute test, the amount fell once the alcohol dropped below 50%, and plain water drew the least.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "s-water"
         ]
       },
       {
@@ -716,17 +770,26 @@
         ]
       },
       {
-        "text": "Plain water does not. At pH 7 and room temperature, half was gone in four weeks, says an older study. Acid also breaks it down, but one test ran at 70 °C and another used 6% hydrochloric acid. We found none at drink acidity and shelf temperature.",
+        "text": "Plain water does not. At pH 7 and room temperature half was gone in four weeks, by a 2008 study we know only second hand. The Wakayama team warns that diluting an extract into food or drinks leaves the tingle compounds extremely unstable.",
         "subject": "extract",
         "level": "process",
         "claims": [
           "water-half",
+          "e-dilute"
+        ]
+      },
+      {
+        "text": "Acid breaks it down too. One test ran at 70 °C, where extracts with more water also lost it faster. Another used 6% hydrochloric acid at 35 °C. We found no test of the bare compound at drink acidity and shelf temperature.",
+        "subject": "extract",
+        "level": "process",
+        "claims": [
           "s-acid",
+          "s-more-water",
           "acid-hcl"
         ]
       },
       {
-        "text": "Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Without vitamin E, almost none was left after one week. The Wakayama team has a patent application and thanks a company for support.",
+        "text": "Oil droplets with vitamin E, mixed half and half with buffer, held it from pH 3 to 7 for two weeks at 50 °C. Without vitamin E almost none was left after one week. The team has a patent application and thanks a company for support.",
         "subject": "extract",
         "level": "process",
         "claims": [
@@ -782,6 +845,14 @@
           "fda-six",
           "n-fresh",
           "n-week3"
+        ]
+      },
+      {
+        "text": "Capsules can protect it. Shells of cyclodextrin and soy protein worked best for a relative's tingle compound at room temperature, low pH and high salt. We could read only the abstract, which gives no figures.",
+        "subject": "extract",
+        "level": "process",
+        "claims": [
+          "caps-acid"
         ]
       }
     ],
@@ -839,7 +910,7 @@
     {
       "topic": "Allergy",
       "severity": "watch",
-      "text": "We found no reported allergy to sansho. Sichuan pepper, a relative, is different. In one Chinese study, 14 of 15 allergic patients had anaphylaxis within 30 minutes. A protein in it cross-reacts with cashew, pistachio and citrus seeds.",
+      "text": "We found no reported food allergy to sansho. Sichuan pepper, a relative, is different. In one Chinese study, 14 of 15 allergic patients had anaphylaxis within 30 minutes. A protein in its seeds cross-reacts with cashew, pistachio and citrus seeds.",
       "claims": [
         "fda-allergy",
         "z-shock",
@@ -849,10 +920,12 @@
     {
       "topic": "Metals and mold toxins",
       "severity": "watch",
-      "text": "A survey of 72 Chinese plantations of two relatives rated more than 60% of peel samples a high non-cancer risk on its index. In Taiwan, one Sichuan pepper sample had 23.5 parts per billion of aflatoxin, over the limit of 10. We found no survey of sansho. Test each lot.",
+      "text": "Metals in peel from 72 Chinese plantations of two relatives posed a high non-cancer risk in over 60% of samples and a considerable cancer risk in 43%. In Taiwan all five Sichuan pepper samples held aflatoxin, and one broke the limit. We found no sansho survey. Test each lot.",
       "claims": [
         "metal-n",
         "metal-risk",
+        "afla-all",
+        "afla-fifth",
         "afla-one"
       ]
     },
@@ -863,6 +936,17 @@
       "claims": [
         "k-mix",
         "n-mixup"
+      ]
+    },
+    {
+      "topic": "Reports from a drug",
+      "severity": "note",
+      "text": "A daily dose of daikenchuto, a Japanese drug, is made with 2 g of sansho peel, ginger and ginseng. A 2018 case report ties it to a rash. Liver or bile injury is reported in 0.3% of patients, yet in 33,137 stomach surgery patients it was 5.9% with or without the drug.",
+      "claims": [
+        "dk-dose",
+        "dk-skin",
+        "dk-liver",
+        "dk-same"
       ]
     },
     {
@@ -882,6 +966,16 @@
       "text": "After volunteers took daikenchuto, a drug that contains sansho, the tingle compound peaked in blood within 30 minutes. Half was gone in about 2 hours. The study did not test food amounts.",
       "claims": [
         "d-blood"
+      ]
+    },
+    {
+      "topic": "Longest intake on record",
+      "severity": "note",
+      "text": "The longest controlled trial we found used a relative. For 56 days, 82 adults took a Nepalese pepper extract with 7.8 mg of the main tingle compound a day, or a placebo. The paper reports no side-effect data.",
+      "claims": [
+        "np-who",
+        "np-days",
+        "np-dose"
       ]
     }
   ],
@@ -910,16 +1004,18 @@
       "form": "extract",
       "use": "Flavoring in nonalcoholic drinks and snack foods, 200 ppm usual and 400 ppm maximum",
       "status": "none-found",
-      "cite": "FEMA GRAS 4754, 2013 (industry list, not FDA)",
+      "cite": "FEMA GRAS 4754 (2013), 5047 and 5048 (2023). Industry list, not FDA",
       "briefs": [
         "sparkling"
       ],
-      "text": "FDA's Substances Added to Food inventory had no record under Zanthoxylum on December 25, 2026. The flavor industry's own panel lists \"Szechuan pepper extract\", with this plant as a source, at 200 ppm in soft drinks and snacks and 400 ppm at most. That is not an FDA decision, so we hold it.",
+      "text": "FDA's Substances Added to Food inventory had no record under Zanthoxylum on December 25, 2026. The flavor industry lists \"Szechuan pepper extract\", with this plant as one source, for soft drinks and snacks. Its 2023 entries for sansho alone cover only alcoholic drinks. Neither is an FDA decision.",
       "claims": [
         "inv-none",
         "fema-id",
         "fema-drink",
-        "fema-snack"
+        "fema-snack",
+        "fema-sansho",
+        "fema-spirits"
       ]
     },
     {
@@ -974,15 +1070,17 @@
       ]
     },
     {
-      "text": "Buyers feel it. In 2023 a Japanese spice processor said companies struggle to secure enough sansho. A trade newspaper wrote that year of a sharply falling harvest.",
+      "text": "Buyers feel it. A Japanese spice processor said in 2023 that companies struggle to secure enough sansho. It paid 2,500 yen a kilo for fresh berries, up from 1,000 about ten years before. A trade paper wrote of a sharply falling harvest.",
       "claims": [
         "b-secure",
+        "b-price",
         "b-plunge"
       ]
     },
     {
-      "text": "A farm ministry page ties the drop in Aridagawa to aging growers, an earlier glut and typhoon damage. A 2022 award entry puts the growers' average age near 80.",
+      "text": "Growers around Aridagawa halved from about 400 to 200 in ten years, a processor says. A farm ministry page blames age, a glut and typhoons. A 2022 award entry puts their average age near 80 and warns the area could vanish in five years.",
       "claims": [
+        "b-growers",
         "f-decline",
         "g-old"
       ]
@@ -1017,11 +1115,15 @@
       ]
     },
     {
-      "text": "USDA's general rule lets dried fruit in without a plant permit. Fresh fruit needs USDA approval first. We could not confirm whether an older heat step for Sichuan pepper still applies to its relatives.",
+      "text": "Dried fruit needs no USDA plant permit. Fresh fruit needs USDA approval first. An older heat step for Sichuan pepper was gone by 2017, a news article says. A 2011 USDA manual names this species and calls such peppercorns a negligible risk.",
       "claims": [
+        "aphis-dry",
         "dried-ok",
         "fresh-need",
-        "slate-heat"
+        "slate-heat",
+        "slate-noheat",
+        "mpp-name",
+        "mpp-risk"
       ]
     },
     {
@@ -1031,6 +1133,13 @@
         "ban-peel",
         "ban-gone",
         "slate-ban"
+      ]
+    },
+    {
+      "text": "US drink makers already use a relative. One sparkling drink lists Sichuan pepper extract on its label, and one kombucha lists ground Szechuan pepper.",
+      "claims": [
+        "drink-us",
+        "tea-us"
       ]
     }
   ],
@@ -1060,14 +1169,14 @@
       "use": {
         "amount": 0.07,
         "basis": "working assumption",
-        "text": "200 parts per million, or about 0.07 g in 360 mL. A flavor industry panel lists that as the usual level for soft drinks. Its maximum is 400 ppm, or 0.14 g.",
+        "text": "200 parts per million, or about 0.07 g in 360 mL. A flavor industry panel lists that as the usual level of Szechuan pepper extract in soft drinks. Its maximum is 400 ppm, or 0.14 g.",
         "claims": [
           "fema-drink",
           "fema-id"
         ]
       },
       "function": {
-        "text": "Mostly scent. At 200 ppm, an oil extract with 53.8 mg/g gives about 11 mg of the main tingle compound per liter. Tasters needed 38 mg. In a flavor company's soda water test, a far smaller trace raised freshness from 3 to 4.0 but not sting (2.8), and added no flavor.",
+        "text": "Mostly scent. At 200 ppm, a lab oil extract with 53.8 mg/g would give about 11 mg of the main tingle compound per liter. Tasters needed 38 mg. We found no published strength for the listed extract. In soda water, a far smaller trace raised freshness from 3 to 4.0 but not sting (2.8).",
         "grade": "C",
         "claims": [
           "fema-drink",
@@ -1077,42 +1186,45 @@
           "p-score",
           "p-base",
           "p-dose",
-          "p-noflavor",
           "p-panel"
         ]
       },
       "stability": {
-        "text": "Not tested in a soda or a clear bottle. In plain water at pH 7 and room temperature, half was gone in four weeks, an older study found. Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Bright light and ultraviolet light both break the bare compound down.",
-        "grade": "B",
+        "text": "Not tested in soda or a clear bottle. One team calls a plain extract diluted into a drink extremely unstable. Its vitamin E droplets held the tingle at pH 3 to 7 for two weeks at 50 °C. One scent compound in the FDA-reviewed extract fell from 5.2 to under 0.2 mg/L in three weeks at room temperature.",
+        "grade": "C",
         "claims": [
-          "water-half",
+          "e-dilute",
           "e-ph",
+          "n-fresh",
+          "n-week3"
+        ]
+      },
+      "handling": {
+        "text": "The tingle compound hardly dissolves in water. A taste study used a little alcohol and propylene glycol. The form that lasted in acid was a milky emulsion, so expect haze. The FDA-reviewed extract would add over 2% alcohol at a 10% dose. Light breaks the bare compound down, so plan on a can.",
+        "grade": "C",
+        "claims": [
+          "t-insoluble",
+          "t-carrier",
+          "e-milky",
+          "e-ph",
+          "fda-spec",
+          "fda-use",
           "light-hi",
           "light-hit"
         ]
       },
-      "handling": {
-        "text": "The tingle compounds do not dissolve in water, so they need an emulsion. The published one was milky, so a clear drink would turn cloudy. The FDA-reviewed extract is 21 to 25% alcohol, so 10% of it would add over 2% alcohol.",
-        "grade": "C",
-        "claims": [
-          "t-insoluble",
-          "e-milky",
-          "fda-spec",
-          "fda-use"
-        ]
-      },
       "objection": {
-        "text": "What FDA reviewed is not what you would buy. Its letters cover spirits and cocktails made from them, and the company says that extract is not for sale. At soft drink levels most people would feel no tingle.",
+        "text": "The tingle sets sansho apart, but a soda may hold too little to feel, and plain extract is unstable once diluted. What is left is citrus scent, which lemon oil also gives. FDA's letters cover only spirits and their cocktails, and that extract is not for sale.",
         "claims": [
-          "fda-use",
-          "n-inhouse",
           "e-amount",
           "t-mean",
-          "t-range"
+          "e-dilute",
+          "fda-use",
+          "n-inhouse"
         ]
       },
-      "alternative": "Ginger extract. In the same soda water test it raised both freshness and sting.",
-      "pilot": "After 8 weeks in a clear bottle under store light, can tasters tell a citrus soda with 400 ppm of sansho extract from the same soda without it?"
+      "alternative": "Ginger extract. In the same soda water test it raised both freshness and sting. Sichuan pepper extract, from a relative, is already in a US sparkling drink.",
+      "pilot": "After 8 weeks in a clear bottle under store light, can tasters tell a citrus soda with 400 ppm of sansho extract from the same soda without it, and do they like it more?"
     },
     "smoothie": {
       "form": "pericarp",
@@ -1120,26 +1232,27 @@
       "use": {
         "amount": 0.3,
         "basis": "working assumption",
-        "text": "We found no published smoothie recipe. Depending on the lot, 0.3 g in 240 mL gives 17 to 52 mg of the main tingle compound per liter. Tasters needed 38 mg on average.",
+        "text": "We found no published recipe. Depending on the lot, 0.3 g in 240 mL holds 17 to 125 mg of the main tingle compound per liter, if all of it leaves the peel. Tasters needed 38 mg on average.",
         "claims": [
           "q-gifu",
-          "q-field",
+          "s-hundred",
           "t-mean",
           "t-38"
         ]
       },
       "function": {
-        "text": "A weak lot would bring scent and little tingle. A strong lot would bring both. Sugar weakened the tingle in one study, and most smoothies are sweet. We found no taste test of sansho in a smoothie, juice or yogurt.",
+        "text": "The tingle depends on the lot and on release. Water drew far less of it from ground peel than alcohol did. Sugar weakened it in one study, and cold strengthened that of a lab-made cousin in another. We found no taste test of sansho in a smoothie, juice or yogurt.",
         "grade": "C",
         "claims": [
           "q-gifu",
-          "q-field",
-          "t-mean",
-          "t-sugar"
+          "s-hundred",
+          "s-water",
+          "t-sugar",
+          "cold-tingle"
         ]
       },
       "stability": {
-        "text": "Not tested in a cold smoothie or under high pressure. In plain water at pH 7 and room temperature, half was gone in four weeks. Acid broke it down in much hotter tests. Even dry at 5 °C, Sichuan pepper lost 61% in 60 days. Ground peel is reported to fade quickly.",
+        "text": "Not tested in a cold smoothie or under high pressure. In plain water at pH 7 and room temperature half was gone in four weeks, a second-hand report says. Acid broke it down at 70 °C. Even dry at 5 °C, Sichuan pepper lost 61% in 60 days. Ground peel is reported to fade quickly.",
         "grade": "C",
         "claims": [
           "water-half",
@@ -1149,7 +1262,7 @@
         ]
       },
       "handling": {
-        "text": "This is ground peel, so expect specks and mill it fine. Its tingle compounds do not dissolve in water. Grind it close to use, and buy on a sanshool test, because dried lots differ threefold. Grit and settling were not measured.",
+        "text": "This is ground peel, so expect specks and mill it fine. Its tingle compounds hardly dissolve in water. Grind it close to use, and buy on a sanshool test, because dried lots differ at least threefold. Grit and settling were not measured.",
         "grade": "C",
         "claims": [
           "t-insoluble",
@@ -1159,15 +1272,14 @@
         ]
       },
       "objection": {
-        "text": "Sweetness works against it, since sugar weakened the tingle in one study. A weak lot leaves only a citrus scent, and lemon zest does that job more simply.",
+        "text": "We found no sign that people want a numbing smoothie. In a 2026 pretest, most consumers did not accept Sichuan pepper extract in plain water. Sugar also weakened the tingle in another study, and lemon zest gives the scent more simply.",
         "claims": [
-          "t-sugar",
-          "q-gifu",
-          "t-mean"
+          "l-water",
+          "t-sugar"
         ]
       },
       "alternative": "Fresh ginger for bite or lemon zest for scent. Shoppers already expect both in a smoothie.",
-      "pilot": "After 30 days at 4 °C, can tasters still feel a tingle from 0.3 g of sansho in a 240 mL fruit smoothie?"
+      "pilot": "After 30 days at 4 °C, do tasters still feel the tingle of 0.3 g of sansho in a 240 mL fruit smoothie, and do they prefer it to the same smoothie without sansho?"
     },
     "snack": {
       "form": "pericarp",
@@ -1181,17 +1293,20 @@
         ]
       },
       "function": {
-        "text": "The best fit of the three. Salt and MSG strengthened the tingle in one study, and 0.15 g carries 2 to 6 mg of the main compound. One US granola snack lists sansho last, after baking soda and ginger. We found no taste test in a dry snack.",
+        "text": "The best fit of the three. Sichuan pepper extract made salt water taste saltier to some. Salt strengthened the tingle in one study, but very salty water dulled it in another. 0.15 g carries 2 to 15 mg of the main compound. One US granola snack lists sansho. We found no taste test in a dry snack.",
         "grade": "C",
         "claims": [
+          "salt-39",
+          "salt-hypo",
           "t-sugar",
+          "salt-dull",
           "q-gifu",
-          "q-field",
+          "s-hundred",
           "label-snack"
         ]
       },
       "stability": {
-        "text": "Not measured in a baked snack. Dried Sichuan pepper, a relative, lost 76% of its main tingle compound in 60 days in open trays at 25 °C, and 59% in nitrogen-filled pouches. In a wok at 120 °C it fell by about a third between minutes 5 and 10. Ground peel is reported to fade quickly.",
+        "text": "Not measured in a baked snack. Dried Sichuan pepper, a relative, lost 76% of its main tingle compound in 60 days in open trays at 25 °C, and 59% in nitrogen-filled pouches. In a wok at 120 °C it peaked at 5 minutes, then fell by about a third by minute 10. Ground peel is reported to fade quickly.",
         "grade": "C",
         "claims": [
           "store-76",
@@ -1215,7 +1330,7 @@
         ]
       },
       "objection": {
-        "text": "The tingle may not outlast the bag. A relative lost three quarters of it in 60 days. Shoppers who do not expect a buzzing mouth may think something is wrong. No FDA rule or letter we found names the ground peel as a food ingredient.",
+        "text": "The tingle may not outlast the bag. A relative lost three quarters of it in 60 days in open trays. Shoppers who do not expect a buzzing mouth may think something is wrong. No FDA rule or letter we found names the ground peel as a food ingredient.",
         "claims": [
           "store-76",
           "store-ck",
@@ -1233,11 +1348,11 @@
       "settle": "A GRAS review by qualified experts, or a written answer from FDA. Its spice guide invites that question."
     },
     {
-      "text": "Whether USDA still wants dried Zanthoxylum peel heat-treated. A 2017 article describes a 2005 rule of 140 °F for 10 minutes. The current rule text we read does not mention it.",
-      "settle": "A written answer from USDA's plant import office (APHIS) for the exact product."
+      "text": "How much tingle leaves ground peel in a drink. In a five-minute lab test, water drew far less than alcohol did. We found no test over days in a smoothie.",
+      "settle": "Hydroxy-α-sanshool in the liquid and in the strained peel after 1, 7 and 30 days at 4 °C."
     },
     {
-      "text": "How long the tingle lasts in an acidic drink on a shelf. The acid tests we found ran at 50 to 70 °C or used strong hydrochloric acid, and none used a clear bottle.",
+      "text": "How long the tingle lasts in an acidic drink on a shelf. The acid tests we could read ran at 50 to 70 °C or used strong hydrochloric acid, and none used a clear bottle.",
       "settle": "Hydroxy-α-sanshool by HPLC at pH 3 and pH 4 over 8 weeks, in clear and dark bottles."
     },
     {
@@ -1374,8 +1489,8 @@
     },
     "n-week3": {
       "source": "notice",
-      "quote": "3 | RT | 6.6 | 6.3 | <0.2 | 4.4 | 3.7",
-      "at": "Table 5, week 3 at room temperature",
+      "quote": "3 | RT | 6.6 | 6.3 | <0.2 | <0.2 | 4.4 | 3.7",
+      "at": "Table 5, week 3 at room temperature, two samples",
       "level": "process"
     },
     "epa-crop": {
@@ -1470,8 +1585,8 @@
     },
     "q-waka": {
       "source": "sugaiq",
-      "quote": "Wakayamaa | 14:4",
-      "at": "Table 1, dried pericarp, hydroxy-α-sanshool (14:4 is 14.4 mg/g)",
+      "quote": "Wakayamaa | 1:7 | 0:9 | 1:7 | 0:8 | 14:4 | 6:9",
+      "at": "Table 1, dried pericarp: α-, β-, γ-, δ-, hydroxy-α- and hydroxy-β-sanshool (14:4 is 14.4 mg/g)",
       "level": "composition"
     },
     "q-shiga": {
@@ -1482,8 +1597,8 @@
     },
     "q-field": {
       "source": "sugaiq",
-      "quote": "V (dried pericarp) | 41:5",
-      "at": "Table 2, 2003 crop, hydroxy-α-sanshool (41:5 is 41.5 mg/g)",
+      "quote": "V (dried pericarp) | 4:7 | 1:1 | 5:0 | 0:9 | 41:5 | 5:6",
+      "at": "Table 2, 2003 crop, same six columns, hydroxy-α-sanshool fifth (41:5 is 41.5 mg/g)",
       "level": "composition"
     },
     "q-may": {
@@ -1615,7 +1730,7 @@
     "s-hundred": {
       "source": "stab",
       "quote": "The amount of HαS in the segment membrane was approximately 5 mg/g dry weight, which was equivalent to approximately 1/20 of that in the pericarp.",
-      "at": "Section 3.4",
+      "at": "Section 3.4. If 5 mg/g is 1/20, the peel holds about 100 mg/g",
       "level": "composition"
     },
     "s-half": {
@@ -1632,8 +1747,8 @@
     },
     "e-ph": {
       "source": "emul",
-      "quote": "between pH values of 3 and 7, the amount of HαS showed little decrease, even after 2 weeks; at pH 2.2, the amount of HαS decreased but to a lesser extent",
-      "at": "Section 3.4, 50 °C, with vitamin E",
+      "quote": "Each emulsion was mixed with the same amount of water or buffer solutions of pH 2.2 to 7 and incubated at 50 °C. … between pH values of 3 and 7, the amount of HαS showed little decrease, even after 2 weeks; at pH 2.2, the amount of HαS decreased but to a lesser extent",
+      "at": "Section 3.4, emulsion with vitamin E",
       "level": "process"
     },
     "e-none": {
@@ -1758,7 +1873,7 @@
     },
     "z-cross": {
       "source": "allergen",
-      "quote": "Its cross-reactivity with cashew nuts, pistachios, and citrus seeds was demonstrated.",
+      "quote": "A novel allergen in Sichuan pepper seeds, Zan b 2, which belongs to the 11S globulin family, was isolated and identified. Its cross-reactivity with cashew nuts, pistachios, and citrus seeds was demonstrated.",
       "at": "Abstract",
       "level": "in vitro"
     },
@@ -1836,7 +1951,7 @@
     },
     "g-old": {
       "source": "award",
-      "quote": "生産者の平均年齢が８０歳に迫るなど産地の高齢化が激しく",
+      "quote": "生産者の平均年齢が８０歳に迫るなど産地の高齢化が激しく … ５年先に産地が消滅する可能性が高いと言われています",
       "at": "Summary of the entry",
       "level": "market"
     },
@@ -1926,7 +2041,7 @@
     },
     "metal-risk": {
       "source": "metals",
-      "quote": "More than 60% of pericarp samples posed a high non-cancer health risk based on the hazard index",
+      "quote": "More than 60% of pericarp samples posed a high non-cancer health risk based on the hazard index, while 43% of pericarp samples posed a considerable cancer risk based on the incremental lifetime cancer risk",
       "at": "Abstract",
       "level": "composition"
     },
@@ -2187,6 +2302,234 @@
       "quote": "Sichuan pepper | 20.2 | 3.3 | 23.5 | 10 | China",
       "at": "Table 4, B1, B2, total and limit, parts per billion",
       "level": "composition"
+    },
+    "fema-sansho": {
+      "source": "fema32",
+      "quote": "Sansho pepper extract … 5047 Fagara piperita L. extract … Sansho pepper distillate … 5048 Fagara piperita L. distillate",
+      "at": "Table 1, FEMA 5047 and 5048. Fagara piperita is an old name of this plant",
+      "level": "regulatory"
+    },
+    "fema-spirits": {
+      "source": "fema32",
+      "quote": "Beverages Type II, Alcoholic | 400/1000 | 0.3/3.2 | 80/400 | 120/620",
+      "at": "Table 2, usual and maximum ppm. The last two columns are 5047 and 5048. Every other row, soft drinks and snacks included, is blank",
+      "level": "regulatory"
+    },
+    "mpp-name": {
+      "source": "mpp",
+      "quote": "Szechuan peppercorn (also Japan pepper). dried fruit of the Rutaceous Zanthoxylum piperitum; used like black pepper in China and Japan",
+      "at": "Glossary, page 10",
+      "level": "regulatory"
+    },
+    "mpp-risk": {
+      "source": "mpp",
+      "quote": "Szechwan peppercorns, because they’re used in cooking or as medicine, and because they may be roasted prior to grinding, pose negligible risk.",
+      "at": "Table 3-48, note 4, page 3-44. The table covers Japan and Korea",
+      "level": "regulatory"
+    },
+    "aphis-dry": {
+      "source": "aphisdry",
+      "quote": "Dried, cured, cooked, or processed fruits and vegetables (except frozen fruits and vegetables), including cured figs and dates, raisins, nuts, and dried beans and peas, may be imported without permit, phytosanitary certificate, or other compliance from USDA APHIS.",
+      "at": "Fruits and vegetables entry, page last changed January 11, 2026",
+      "level": "regulatory"
+    },
+    "slate-noheat": {
+      "source": "slate",
+      "quote": "the inspection manual now says Sichuan pepper does not need to be heat-treated",
+      "at": "Article text, later paragraph, on the May 2017 edition",
+      "level": "history"
+    },
+    "e-dilute": {
+      "source": "emul",
+      "quote": "If the extracts of sansho pericarps (stock solution) are used to make food or drinks, it is necessary to dilute the stock solution with a powder or liquid. However, diluting the stock solution in this manner renders sanshools extremely unstable.",
+      "at": "Introduction. The authors state it without data",
+      "level": "process"
+    },
+    "s-water": {
+      "source": "stab",
+      "quote": "the amount of HαS extracted was constant when the ethanol concentration was up to 50%, but decreased with a decrease in ethanol concentration to 50% or less",
+      "at": "Section 3.3, ground peel shaken for 5 minutes. In Figure 3 plain water drew the least, roughly an eighth of what 50% alcohol drew (our reading of the chart)",
+      "level": "process"
+    },
+    "s-more-water": {
+      "source": "stab",
+      "quote": "when these extracts were incubated at 70 °C, the instability of HαS increased with the increasing proportion of water in the eluate",
+      "at": "Section 3.3",
+      "level": "process"
+    },
+    "t-six": {
+      "source": "sugaip",
+      "quote": "value | 1.3 | 1.4 | 0.9 | 0.9 | 3.8 | 7.8",
+      "at": "Mean detection thresholds, × 10⁻⁵ g/mL, for α-, β-, γ-, δ-, hydroxy-α- and hydroxy-β-sanshool",
+      "level": "sensory"
+    },
+    "t-carrier": {
+      "source": "sugaip",
+      "quote": "The final concentration of EtOH was set at 0.1% (v/v) … The final concentration of propylene glycol used for dissolving each sanshool in the 5% sucrose solution was 0.6%",
+      "at": "Methods, sample preparation",
+      "level": "process"
+    },
+    "q-ratio": {
+      "source": "sugaiq",
+      "quote": "The ratio of the amount of each sanshool compound/its threshold value was calculated, this ratio being defined as the degree of pungency",
+      "at": "Figure 2, caption",
+      "level": "sensory"
+    },
+    "t-36": {
+      "source": "recog",
+      "quote": "Ten selected assessors participated … the recognition threshold was 0.036 mg pungent extract per 1 mL ethanol–water solution",
+      "at": "Abstract. The extract was 63.6% hydroxy-α-sanshool. 0.036 mg per mL is 36 mg per liter",
+      "level": "sensory"
+    },
+    "l-best": {
+      "source": "liking",
+      "quote": "rated on a 9-point scale by 60 participants … had the highest liking scores, with mean liking scores ranging from 6.0 to 6.7",
+      "at": "Results, hedonic responses, best four of 17 samples",
+      "level": "sensory"
+    },
+    "l-most": {
+      "source": "liking",
+      "quote": "The other 13 samples were grouped into one cluster … The mean liking scores for these samples ranged from 5.4 to 5.7 … with mean liking scores for most samples between 4.8 and 5.3",
+      "at": "Results, hedonic responses, the other 13 samples in two subgroups",
+      "level": "sensory"
+    },
+    "b-price": {
+      "source": "press",
+      "quote": "買取価格も1kgあたり1,000円から2,500円と2.5倍の上昇を遂げました",
+      "at": "Press release, background: what this company pays for fresh berries, over about ten years",
+      "level": "market"
+    },
+    "b-growers": {
+      "source": "press",
+      "quote": "高齢化と後継ぎ不在により生産者軒数が同じくこの直近10年で約400軒から200軒と半減しました",
+      "at": "Press release, background, growers around Aridagawa",
+      "level": "market"
+    },
+    "l-scale": {
+      "source": "liking",
+      "quote": "1 = Dislike extremely, 5 = Neither like nor dislike, 9 = Like extremely",
+      "at": "Methods, hedonic test",
+      "level": "sensory"
+    },
+    "l-who": {
+      "source": "liking",
+      "quote": "a certain level of acceptance for spicy foods",
+      "at": "Methods, who could take part. All 60 were 18 to 28 years old",
+      "level": "sensory"
+    },
+    "l-gel": {
+      "source": "liking",
+      "quote": "Weigh 6.00 g of carboxymethyl cellulose (CMC) and add it to 250 mL of boiled water. … add 1.50 g of tomato ketchup and 0.30 g of chili sauce",
+      "at": "Methods, how the samples were made",
+      "level": "process"
+    },
+    "l-water": {
+      "source": "liking",
+      "quote": "most consumers do not accept the extract in the form of an aqueous solution as a test sample",
+      "at": "Methods, pretest. The paper gives no count",
+      "level": "sensory"
+    },
+    "salt-68": {
+      "source": "saltup",
+      "quote": "Sixty-eight participants were divided into the hyposensitive, semi-sensitive, and hypersensitive groups",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "salt-39": {
+      "source": "saltup",
+      "quote": "the maximum NaCl reduction percentages corresponded to the hypersensitive and semi-sensitive groups at 38.61% and 39.06%, respectively",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "salt-hypo": {
+      "source": "saltup",
+      "quote": "the additive effect was inadequate in the hypo-sensitive group",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "salt-dull": {
+      "source": "saltdown",
+      "quote": "of the Spo solutions ranging from 2.13 g/L to 4.69 g/L were significantly reduced at medium (42.95 g/L) and high NaCl concentrations",
+      "at": "Abstract. Spo is Sichuan pepper oleoresin. The sentence covers peak strength and how long it lasted",
+      "level": "sensory"
+    },
+    "cold-tingle": {
+      "source": "cold",
+      "quote": "the sensation evoked by lingual IBA was potentiated by simultaneous application of cold (0°C) and cool (21°C) thermal stimuli",
+      "at": "Abstract and experiment 4, 29 tasters. IBA is a synthetic compound that tingles like sanshool. The authors say the result may be specific to it",
+      "level": "sensory"
+    },
+    "caps-acid": {
+      "source": "capsule",
+      "quote": "microcapsules prepared with a combination of HPCD and SPI showed the greatest effect in maintaining the stability of the main numb-taste substance α-sanshool in ZBEO at room temperature, low pH and in high-salt conditions",
+      "at": "Abstract. HPCD is a cyclodextrin and SPI is soy protein. The abstract gives no figures",
+      "level": "process"
+    },
+    "afla-all": {
+      "source": "myco",
+      "quote": "Foods having a higher incidence of AF contamination included Sichuan pepper (100%)",
+      "at": "Section 3.2",
+      "level": "composition"
+    },
+    "afla-fifth": {
+      "source": "myco",
+      "quote": "one case (20%) of Sichuan pepper",
+      "at": "Section 3.2. One case is 20%, so 5 samples were tested",
+      "level": "composition"
+    },
+    "dk-dose": {
+      "source": "drugdose",
+      "quote": "received 5.0 g of Daikenchuto extract granules (TJ-100, Tsumura & Co., Tokyo, Japan) 3 times a day … Fifteen grams of TJ-100 (DKT) extract granules contains … Ginseng radix (Araliaceae … processed ginger root (Zingiberaceae … Zanthoxylum fruit (Rutaceae, Zanthoxylum piperitum De Candolle, pericarpium) (2.0 g)",
+      "at": "Section 2.5, trial methods",
+      "level": "composition"
+    },
+    "dk-skin": {
+      "source": "drugskin",
+      "quote": "Acute localized exanthematous pustulosis caused by a herbal medicine, dai-kenchu-to",
+      "at": "Title of the case report. It has no abstract and we could not open the paper",
+      "level": "human"
+    },
+    "dk-liver": {
+      "source": "drugliver",
+      "quote": "it has been reported to cause hepatobiliary injury in 0.3% of patients",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "dk-same": {
+      "source": "drugliver",
+      "quote": "33137 gastric cancer patients who underwent gastrectomy were included in the analysis. The incidences of hepatobiliary injury among patients in the dai-kenchu-to-exposed and non-exposed groups were both 5.9%",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "np-who": {
+      "source": "nepal",
+      "quote": "Double-blind, randomized, parallel groups study with N = 82 healthy males and females between the ages of 30 and 55 years",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "np-days": {
+      "source": "nepal",
+      "quote": "56-days supplementation with a lipid extract of ZA",
+      "at": "Abstract. ZA is Zanthoxylum armatum, Nepalese pepper",
+      "level": "human"
+    },
+    "np-dose": {
+      "source": "nepal",
+      "quote": "Each 2.8 g dose contained alkamides including 7.8 mg hydroxy α-sanshool",
+      "at": "Section 2.3, daily dose in four capsules",
+      "level": "composition"
+    },
+    "drink-us": {
+      "source": "drinklabel",
+      "quote": "SPARKLING DRINK … SICHUAN PEPPERCORN EXTRACT",
+      "at": "Product name and ingredient list",
+      "level": "market"
+    },
+    "tea-us": {
+      "source": "teadrink",
+      "quote": "KOMBUCHA … GROUND SZECHUAN PEPPER",
+      "at": "Product name and ingredient list",
+      "level": "market"
     }
   },
   "sources": {
@@ -2302,7 +2645,7 @@
       "read": "page",
       "title": "Why It's So Hard to Get Sichuan's World Famous Peppers in America",
       "year": 2017,
-      "why": "The only account we could open of the 1968 ban on Sichuan pepper and the 2005 heat step. We found no USDA page on either."
+      "why": "The only account we could open of the 1968 ban on Sichuan pepper, of the 2005 heat step and of its removal by 2017."
     },
     "sugaiq": {
       "type": "journal",
@@ -2573,28 +2916,144 @@
       "read": "full text",
       "title": "Elucidation of Japanese pepper (Zanthoxylum piperitum De Candolle) domestication using RAD-Seq",
       "year": 2021
+    },
+    "fema32": {
+      "type": "web",
+      "ref": "https://www.femaflavor.org/sites/default/files/2023-11/Interim%20GRAS%2032_November%202023.pdf",
+      "read": "full text",
+      "title": "Interim FEMA GRAS 32 List, November 2023",
+      "year": 2023,
+      "why": "The flavor industry keeps this list itself. It is the only place that shows which foods its panel considered for sansho alone."
+    },
+    "mpp": {
+      "type": "agency",
+      "ref": "https://assets.ippc.int/static/media/uploads/resources/miscellaneous_and_processed_products.pdf",
+      "read": "page",
+      "title": "USDA APHIS Miscellaneous and Processed Products Manual, August 2011",
+      "year": 2011
+    },
+    "aphisdry": {
+      "type": "agency",
+      "ref": "https://www.aphis.usda.gov/ace/generally-authorized-non-propagative-plant-products",
+      "read": "page",
+      "title": "USDA APHIS: Generally Authorized Non-Propagative Plant Products",
+      "year": 2026
+    },
+    "liking": {
+      "type": "journal",
+      "ref": "PMC13196537",
+      "read": "full text",
+      "title": "From pungency perception to consumer preference: The driving role of alkylamide compounds in Zanthoxylum bungeanum",
+      "year": 2026
+    },
+    "recog": {
+      "type": "journal",
+      "ref": "10.1080/10942912.2015.1054037",
+      "read": "abstract",
+      "title": "Determination of Recognition Threshold and Just Noticeable Difference in the Sensory Perception of Pungency of Zanthoxylum bangeanum",
+      "year": 2016
+    },
+    "saltup": {
+      "type": "journal",
+      "ref": "32846612",
+      "read": "abstract",
+      "title": "The enhancement of the perception of saltiness by Sichuan pepper oleoresin in a NaCl model solution",
+      "year": 2020
+    },
+    "saltdown": {
+      "type": "journal",
+      "ref": "34600662",
+      "read": "abstract",
+      "title": "The influence of NaCl on the dynamic perception of the pungency sensation elicited by Sichuan pepper oleoresins",
+      "year": 2021
+    },
+    "cold": {
+      "type": "journal",
+      "ref": "PMC2831077",
+      "read": "full text",
+      "title": "Psychophysical evaluation of a sanshool derivative (alkylamide) and the elucidation of mechanisms subserving tingle",
+      "year": 2010
+    },
+    "capsule": {
+      "type": "journal",
+      "ref": "33474726",
+      "read": "abstract",
+      "title": "Complex wall materials of polysaccharide and protein effectively protected numb-taste substance degradation of Zanthoxylum bungeanum",
+      "year": 2021
+    },
+    "nepal": {
+      "type": "journal",
+      "ref": "PMC6950039",
+      "read": "full text",
+      "title": "The Acute and Chronic Cognitive and Cerebral Blood-Flow Effects of Nepalese Pepper (Zanthoxylum armatum DC.) Extract-A Randomized, Double-Blind, Placebo-Controlled Study in Healthy Humans",
+      "year": 2019
+    },
+    "drugdose": {
+      "type": "journal",
+      "ref": "PMC4095989",
+      "read": "full text",
+      "title": "Traditional Japanese medicine daikenchuto improves functional constipation in poststroke patients",
+      "year": 2014
+    },
+    "drugskin": {
+      "type": "journal",
+      "ref": "30014493",
+      "read": "abstract",
+      "title": "Acute localized exanthematous pustulosis caused by a herbal medicine, dai-kenchu-to",
+      "year": 2018
+    },
+    "drugliver": {
+      "type": "journal",
+      "ref": "41320312",
+      "read": "abstract",
+      "title": "Incidence of Hepatobiliary Injury in Patients Undergoing Dai-kenchu-to Administration Following Gastrectomy: A Retrospective Cohort Study Using Japanese Diagnosis Procedure Combination Data",
+      "year": 2025
+    },
+    "drinklabel": {
+      "type": "dataset",
+      "ref": "https://fdc.nal.usda.gov/portal-data/external/2671052",
+      "read": "page",
+      "title": "USDA FoodData Central, Branded Foods: Pineapple Paradise prebiotic and probiotic sparkling drink (wildwonder)",
+      "year": 2023
+    },
+    "teadrink": {
+      "type": "dataset",
+      "ref": "https://fdc.nal.usda.gov/portal-data/external/2252952",
+      "read": "page",
+      "title": "USDA FoodData Central, Branded Foods: Pineapple Heat kombucha (Suja)",
+      "year": 2022
     }
   },
   "searches": [
     "PubMed: the human trial search given under human evidence. 4 records, none of sansho as a food.",
-    "PubMed: daikenchuto trials. 36 records. Left out, because the drug has four parts and sansho was not tested alone.",
+    "PubMed: daikenchuto AND (randomized controlled trial[pt] OR clinical trial[pt]) (36 records, left out because the drug has four parts and sansho was not tested alone)",
+    "Second reader. PubMed: (Zanthoxylum[tiab] OR sanshool[tiab] OR \"Sichuan pepper\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]) (12 records, one long trial of a relative's extract)",
     "ClinicalTrials.gov: Zanthoxylum piperitum, sansho, Japanese pepper, sanshool. 2 studies, both of daikenchuto (TU-100).",
-    "PubMed: \"Zanthoxylum piperitum\" (86 records) and sansho or sanshool (189 records), read by title.",
-    "PubMed: the plant names with beverage, drink, juice, soda, beer, smoothie, yogurt or milk. 21 records, none a sansho drink.",
-    "PubMed: the plant names with biscuit, cookie, cracker, bread, extruded, snack, chips, popcorn or nut. 6 records, none relevant.",
-    "Disconfirming, for stability. PubMed: sanshool stable in acid or heat. 4 records. None shows unprotected sanshool surviving.",
-    "PubMed: sanshool or the species with light or UV and stability. 9 records. Found the 4,500 lux and UVB tests on the bare compound.",
-    "PubMed: sanshool with acid or pH and degradation or stability. 12 records. Found the hydrochloric acid study. None at drink acidity and shelf temperature.",
-    "PubMed: Zanthoxylum species with storage and numbing or pungency. 13 records. Found the 60-day storage test of dried Sichuan pepper.",
-    "PubMed, widened to relatives: heat and cooking (23 records), dry snacks (4) and drinks with a taste test (2). One flatbread used a relative, but its abstract reports no test of what the pepper added.",
-    "Disconfirming, for taste. PubMed: Zanthoxylum with bitter or aversion. 8 records. Rats and voles avoided sanshool.",
-    "Disconfirming, for safety. PubMed: Zanthoxylum allergy. 13 records. Found two allergens in Sichuan pepper, none in sansho.",
-    "Disconfirming, for safety. PubMed: toxicity (28 records) and drug interaction (8 records). None is a human case with this species.",
-    "Disconfirming, for safety. PubMed: Zanthoxylum with lead, cadmium, arsenic or heavy metals. 7 records, one survey of two relatives.",
+    "PubMed: \"Zanthoxylum piperitum\" (86 records, read by title)",
+    "PubMed: sansho OR sanshool (211 records, read by title when it returned 189)",
+    "PubMed: (\"Zanthoxylum piperitum\" OR \"Xanthoxylum piperitum\" OR \"Japanese pepper\" OR sansho OR sanshool OR chopi) AND (beverage OR drink OR juice OR soda OR beer OR smoothie OR yogurt OR milk) (7 records, none a sansho drink)",
+    "PubMed: (\"Zanthoxylum piperitum\" OR \"Xanthoxylum piperitum\" OR \"Japanese pepper\" OR sansho OR sanshool OR chopi) AND (biscuit OR cookie OR cracker OR bread OR extruded OR snack OR chips OR popcorn OR nut) (1 records, an insect repellent)",
+    "Against stability. PubMed: sanshool AND stable AND (acid OR heat) (5 records, none shows unprotected sanshool surviving)",
+    "PubMed: (sanshool OR \"Zanthoxylum piperitum\" OR \"Zanthoxylum bungeanum\") AND (light OR UV) AND stability (9 records, the 4,500 lux and UVB tests on the bare compound)",
+    "PubMed: sanshool AND (acid OR pH) AND (degradation OR stability) (60 records, the hydrochloric acid study and a capsule study, none at drink acidity and shelf temperature with figures)",
+    "PubMed: Zanthoxylum AND storage AND (numbing OR pungency OR sanshool) (14 records, the 60-day storage test of dried Sichuan pepper)",
+    "Second reader. PubMed: (Zanthoxylum OR sanshool OR \"Sichuan pepper\") AND (cooking OR frying OR baking OR roasting) AND (sanshool OR pungency OR numbing) (7 records, no baked snack)",
+    "Second reader. PubMed: (Zanthoxylum OR \"Sichuan pepper\" OR sanshool) AND (biscuit OR cracker OR cookie OR bread OR extruded OR snack OR chips) (2 records, one flatbread made with a relative)",
+    "Second reader. PubMed: (Zanthoxylum OR \"Sichuan pepper\" OR sanshool) AND (beverage OR drink OR juice OR soda OR beer) AND (sensory OR taste) (4 records, no drink)",
+    "Against the salt claim. Second reader. PubMed: (Zanthoxylum OR sanshool OR \"Sichuan pepper\" OR sansho OR \"Japanese pepper\") AND (saltiness OR \"salt reduction\" OR \"salty taste\" OR \"sodium reduction\") (9 records, one where high salt dulled the tingle)",
+    "Against taste. PubMed: Zanthoxylum[tiab] AND (bitter[tiab] OR aversion[tiab]) (8 records, rats and voles avoided sanshool)",
+    "Against the threshold. Europe PMC: sanshool AND (\"detection threshold\" OR \"recognition threshold\" OR \"taste threshold\") (15 records)",
+    "Against safety. PubMed: Zanthoxylum AND (allergy OR anaphylaxis OR allergen) (18 records, allergens in Sichuan pepper, none in sansho)",
+    "Against safety. PubMed: (Zanthoxylum OR sansho OR \"Japanese pepper\" OR daikenchuto) AND (\"patch test\" OR dermatitis OR eruption OR hypersensitivity OR urticaria) AND human (6 records, one rash blamed on daikenchuto)",
+    "Against safety. PubMed: daikenchuto AND (\"adverse drug reaction\" OR \"adverse reaction\" OR safety) AND patients (18 records, the liver injury cohort)",
+    "Against safety. PubMed: (\"Zanthoxylum piperitum\" OR sansho OR sanshool) AND toxicity (20 records)",
+    "Against safety. PubMed: (\"Zanthoxylum piperitum\" OR \"Xanthoxylum piperitum\" OR \"Japanese pepper\" OR sansho OR sanshool OR chopi) AND (\"drug interaction\" OR \"drug interactions\" OR CYP3A4) (2 records, one mouse study of daikenchuto)",
+    "Against safety. PubMed: Zanthoxylum[tiab] AND (cadmium[tiab] OR arsenic[tiab] OR \"heavy metals\"[tiab] OR \"heavy metal\"[tiab]) (9 records, one survey of two relatives)",
     "FDA GRAS notice inventory: zanthoxylum, sansho, szechuan and pepper. Only GRN 1233 and GRN 1234 cover this plant.",
     "FDA Substances Added to Food inventory: zanthoxylum, szechuan, sansho and 97404-53-0. No record. Control searches for pepper and limonene worked.",
+    "Second reader. FEMA GRAS lists 26 and 32 and the FEMA flavor library: Szechuan pepper extract (4754), sansho pepper extract (5047) and distillate (5048). The public page gives no sanshool content for 4754.",
     "US rules read for sansho, Japanese pepper, Sichuan pepper and Zanthoxylum: 21 CFR 182.10, 182.20, 172.510 and 101.22, 40 CFR 180.41, and FDA spice guide 525.750.",
-    "USDA import rules, old and current: 7 CFR 319.19, 319.28, 319.56-4 and 319.56-11, and APHIS import pages. No current page we could open names Zanthoxylum.",
+    "USDA import rules, old and current: 7 CFR 319.19, 319.28, 319.56-4 and 319.56-11, the APHIS page on dried plant products, and the August 2011 inspection manual, which names Zanthoxylum piperitum.",
     "Patents and web, in English, Japanese and Chinese: sansho in soda, in snacks, and sanshool emulsions. One soda water taste test found.",
     "Supply: Japan's ministry survey for 2014 and 2023, Wakayama's 2022 figure, Korean forest statistics, and US growers. Only US plant nurseries turned up.",
     "Disconfirming, for scarcity. Web, in Japanese: harvest recovery, new planting and 2024 or 2025 crop figures. Found new farms in Miyazaki. No national figure after 2023.",

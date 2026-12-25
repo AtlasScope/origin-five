@@ -267,14 +267,6 @@
    ],
    "text": "A review reports two samples of one extract at pH 3.6, one in light and one covered, for the same length of time. It does not say how long. This is how much pigment was left."
   },
-  "life": {
-   "lo": 11,
-   "hi": 1945,
-   "text": "days. That is the 95% range one lab gave for the time it takes to lose half the color at pH 4, in light.",
-   "claims": [
-    "life-95"
-   ]
-  },
   "warning": "We found no test of the FDA-listed extract in a carbonated citrus drink. Nothing here predicts how long your drink would keep its color.",
   "sources": {
    "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627": {
@@ -286,12 +278,6 @@
    "https://journal.trunojoyo.ac.id/agrointek/article/download/13033/pdf": {
     "title": "Pemanfaatan ekstrak bunga telang (Clitoria ternatea Linn) sebagai pewarna alami pada minuman bersoda",
     "year": 2022,
-    "type": "journal",
-    "read": "full text"
-   },
-   "https://static1.squarespace.com/static/6a4f6517555a6432af412c10/t/6a5c83650a13915c9c719de3/1784447845917/%2811%29+FR-2024-087+Marpaung.pdf": {
-    "title": "Unpredictable half-life of color in butterfly pea (Clitoria ternatea L.) flower extract",
-    "year": 2026,
     "type": "journal",
     "read": "full text"
    },
@@ -463,12 +449,6 @@
     "ref": "PMC8718764",
     "quote": "at pH 3.6 had a 34.4% retention percentage when exposed to light whereas the covered anthocyanins had a 90.1% retention percentage after equal periods",
     "at": "Stability, light. The review cites Escher and others, 2020",
-    "level": "process"
-   },
-   "life-95": {
-    "ref": "https://static1.squarespace.com/static/6a4f6517555a6432af412c10/t/6a5c83650a13915c9c719de3/1784447845917/%2811%29+FR-2024-087+Marpaung.pdf",
-    "quote": "leading to a wide range of values for the 95% confidence … interval of half-life. For instance, at pH 4, the estimated … half-life of the extract ranged from 11 to 1945 days",
-    "at": "Results",
     "level": "process"
    },
    "drink-cola": {

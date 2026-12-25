@@ -1,0 +1,239 @@
+{
+  "id": "cacao-pulp",
+  "date": "2026-12-25",
+  "claimsChecked": 141,
+  "sourcesOpened": 86,
+  "changes": [
+    {
+      "field": "briefs.sparkling.function, behavior.taste",
+      "was": "We found no carbonated test",
+      "now": "At a Trinidad fair, visitors slightly liked two sodas made with freeze-dried pulp, cocoa liquor and vanilla. More pulp made no significant difference",
+      "why": "The first search missed a 2013 Caribbean conference paper and a 2021 Brazilian paper on carbonated pulp drinks.",
+      "severity": "wrong"
+    },
+    {
+      "field": "briefs.snack, unknowns",
+      "was": "We found no baked or extruded test",
+      "now": "Eleven semi-trained tasters in Ecuador liked bread best with cacao pulp honey in place of all its sugar. Still no test of a bar, chip or cracker",
+      "why": "The Ecuadorian paper is in Spanish and outside the indexes first searched.",
+      "severity": "wrong"
+    },
+    {
+      "field": "human[0].result",
+      "was": "Mixed",
+      "now": "Null",
+      "why": "The outcome that set the trial size did not improve, and the authors say the jump result may be chance.",
+      "severity": "wrong"
+    },
+    {
+      "field": "supply, unknowns",
+      "was": "Farmer income is often promised and not yet measured",
+      "now": "One survey of 290 suppliers found about $35 extra over two seasons. The pulp buyer arranged it",
+      "why": "The survey was online. It is weak evidence, but it is a measurement.",
+      "severity": "wrong"
+    },
+    {
+      "field": "behavior.processing[2], briefs.snack.handling",
+      "was": "The best dryer mix held 1% whey protein",
+      "now": "It held 10% whey protein, and the dryer still recovered only 46.5% of the powder",
+      "why": "The paper's own table prints 10%. The lost zero hid how much additive the powder needs.",
+      "severity": "wrong"
+    },
+    {
+      "field": "behavior.stability[0], behavior.color[2], briefs.smoothie.stability",
+      "was": "30 seconds at 80 °C kept the pulp stable for 24 weeks",
+      "now": "The 80 °C pulp was also kept hot for 20 minutes",
+      "why": "The methods say the hot pulp stood in its flask for 20 minutes before the ice bath.",
+      "severity": "wrong"
+    },
+    {
+      "field": "compounds.delta-decalactone",
+      "was": "A coconut note that showed up only after heating",
+      "now": "It was also smelled in fresh pulp from Cameroon and Nicaragua",
+      "why": "A second paper already in the record found it in fresh pulp.",
+      "severity": "wrong"
+    },
+    {
+      "field": "human[1].text",
+      "was": "Three authors work for Mars Wrigley",
+      "now": "Mars Wrigley sponsored the test, and five authors worked there at the time",
+      "why": "The trial registry names the sponsor, and the conflict statement lists two more people.",
+      "severity": "wrong"
+    },
+    {
+      "field": "briefs.sparkling.handling, behavior.solubility",
+      "was": "Filtered twice, so it should mix like a fruit syrup",
+      "now": "Expect haze unless you can buy a filtered grade. The sheet lists 5 to 10% pulp solids",
+      "why": "The maker's own data sheet calls the product cloudy and golden brown. Only FDA's letter describes a filtered one.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.smoothie.handling",
+      "was": "Grade B, with a frozen chain",
+      "now": "Grade C, with a cold chain. The letter says two months at 4 °C, the sheet 12 months chilled and sealed",
+      "why": "The notice only assumes that pulp keeps as well as juice. Nobody published a test of the pulp itself.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.sparkling.job, summary",
+      "was": "A tropical aroma that heating strengthens",
+      "now": "Tart, sweet fruit base. The smell runs from fruity to cheesy by origin",
+      "why": "The tropical smell was scored in heated whole pulp from one country, never in the concentrate or a drink.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.snack.job",
+      "was": "Tart syrup for sweetness and binding",
+      "now": "Tart fruit sweetener",
+      "why": "No source tested binding, and the limit allows only 4.5 g in a serving.",
+      "severity": "overstated"
+    },
+    {
+      "field": "safety[4], measurements",
+      "was": "Fermentation drippings held 0.12 to 0.91 mg of caffeine per 100 mL",
+      "now": "The numbers stay as a warning and no longer count as measurements",
+      "why": "The paper gives the same values as percent in one place and as milligrams in another.",
+      "severity": "overstated"
+    },
+    {
+      "field": "safety.cadmium",
+      "was": "The maker's pulp tested under 0.02 mg/kg",
+      "now": "Two outside labs read 0.143 in Bahia and 1.61 dry in Trinidad, seed coat included",
+      "why": "Neither reading is clean, but at 0.143 a full smoothie dose would pass California's daily warning level.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety[3], compounds.caffeine",
+      "was": "Caffeine was below detection in most of the maker's samples",
+      "now": "A Bahia state booklet also lists caffeine in juice of 2 of 4 varieties, with no amounts",
+      "why": "A caffeine-free label rests on this point, so the outside result belongs beside it.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.taste, briefs.smoothie.objection",
+      "was": "No US product review in the record",
+      "now": "One US reviewer was underwhelmed by a plain cacao soda and found two cacao smoothies slightly bitter and thick",
+      "why": "These are the closest products on the US market that we found.",
+      "severity": "missing"
+    },
+    {
+      "field": "supply",
+      "was": "No word on US brands or cost",
+      "now": "Repurposed Pod is off the market, Mondelez dropped CaPao, and Nestlé called the pulp a more expensive ingredient than sugar",
+      "why": "A buyer would want to know who tried this and stopped.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.sparkling.stability, behavior.stability",
+      "was": "No storage test of a drink",
+      "now": "A still drink from Ghana lasted 3 months, with 1,000 ppm of sulfite and two rounds of heat",
+      "why": "It is the only storage test of a finished cacao pulp drink we found, and only its abstract was open.",
+      "severity": "missing"
+    },
+    {
+      "field": "regulatory[0], regulatory[1], unknowns",
+      "was": "The letter covers the concentrate and the pulp",
+      "now": "It describes a filtered concentrate, and it does not endorse \"cacao pulp\" as a label name",
+      "why": "The maker also sells a cloudy grade, so a buyer must ask which one FDA reviewed.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.color, summary, briefs.sparkling.objection",
+      "was": "The concentrate changes color fast at room temperature",
+      "now": "It is also cloudy and golden brown from the start, and the heating study advises cold storage",
+      "why": "The color comes from the maker's data sheet, which the record had not used.",
+      "severity": "missing"
+    },
+    {
+      "field": "hook, compounds.theobromine",
+      "was": "The white pulp holds 0.65 mg of theobromine per 100 g",
+      "now": "One maker's pulp averaged 0.65 mg",
+      "why": "It is one maker's mean of five samples.",
+      "severity": "minor"
+    },
+    {
+      "field": "measurements",
+      "was": "Minerals pooled pulp with juice",
+      "now": "Pulp, juice and concentrate each have their own row, with magnesium added",
+      "why": "A brief uses one form, so each number has to say which form it describes.",
+      "severity": "minor"
+    },
+    {
+      "field": "searches",
+      "was": "18 entries, 6 of them far off when rerun",
+      "now": "Exact strings that rerun today, plus searches in Portuguese and Spanish",
+      "why": "Three of the new sources are not in English.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "Two sodas made with freeze-dried cacao pulp, cocoa liquor and vanilla were tasted at a chocolate fair in Trinidad in 2012. Visitors liked them slightly.",
+      "claims": [
+        "tt-soda",
+        "tt-liquor",
+        "tt-fair",
+        "tt-liked"
+      ]
+    },
+    {
+      "text": "A still drink from Ghana kept good quality for 3 months, with 1,000 ppm of sulfite and two rounds of heat.",
+      "claims": [
+        "gs-made",
+        "gs-three"
+      ]
+    },
+    {
+      "text": "An unpasteurized carbonated juice from Bahia tested positive for E. coli and failed the Brazilian standard.",
+      "claims": [
+        "bz-ecoli",
+        "bz-fail"
+      ]
+    },
+    {
+      "text": "Two outside labs found far more cadmium in pulp than the maker did. One could not measure well at that level, and the other dried the pulp with its seed coat.",
+      "claims": [
+        "br-cd",
+        "tt-cd",
+        "tt-seed"
+      ]
+    },
+    {
+      "text": "A Bahia state booklet lists caffeine in juice of 2 of 4 cocoa varieties.",
+      "claims": [
+        "bk-four",
+        "bk-ps",
+        "bk-ccn"
+      ]
+    },
+    {
+      "text": "A US trade site reviewed a cacao soda, two cacao smoothies and a pure cacao juice. The juice brand has since closed.",
+      "claims": [
+        "xo-plain",
+        "xo-heavy",
+        "sv-away",
+        "sv-thick",
+        "rp-lime",
+        "rp-gone"
+      ]
+    },
+    {
+      "text": "Tasters in Ecuador liked bread best when cacao pulp honey replaced all its sugar.",
+      "claims": [
+        "pa-panel",
+        "pa-best",
+        "pa-elastic"
+      ]
+    },
+    {
+      "text": "The one farmer income survey was arranged by the pulp buyer. Suppliers averaged about $35 extra over two seasons.",
+      "claims": [
+        "de-n",
+        "de-cash",
+        "de-koa"
+      ]
+    }
+  ],
+  "doubt": "The concentrate is brown and cloudy and changes color fast on a warm shelf, and the US soda and smoothies already made with cacao pulp drew lukewarm reviews. Two outside labs also read far more cadmium in the pulp than its maker did.",
+  "verdict": "weaker than claimed"
+}

@@ -1,0 +1,245 @@
+{
+ "id": "sansho",
+ "date": "2026-12-25",
+ "claimsChecked": 155,
+ "sourcesOpened": 69,
+ "changes": [
+  {
+   "field": "supply: USDA import, unknowns",
+   "was": "We could not confirm whether an older heat step for Sichuan pepper still applies to its relatives",
+   "now": "The heat step was gone by 2017, a news article says. A 2011 USDA manual names this species and calls such peppercorns a negligible risk",
+   "why": "The article cited for the old rule says further down that the 2017 manual dropped it. The record listed this as unknown.",
+   "severity": "wrong"
+  },
+  {
+   "field": "searches",
+   "was": "Shorthand strings. Only one database search could be rerun as written",
+   "now": "23 exact strings, each rerun with the same count",
+   "why": "The log paraphrased its queries, so nobody could repeat them. For acid it gave 12 records, and the plain string returns 60.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling.stability",
+   "was": "Grade B. Oil droplets with vitamin E held the tingle for two weeks at 50 °C",
+   "now": "Grade C. The droplets were tested in buffer, not in a drink. The same team calls a plain extract diluted into a drink extremely unstable",
+   "why": "The droplets were mixed half and half with buffer. A soda would hold far less, and we found no test of that.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.objection",
+   "was": "At soft drink levels most people would feel no tingle",
+   "now": "A soda may hold too little to feel. We found no published strength for the listed extract",
+   "why": "The sum borrowed the strength of a lab oil extract and counted only one of six tingle compounds.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.handling, behavior.solubility",
+   "was": "The tingle compounds do not dissolve in water, so they need an emulsion",
+   "now": "They hardly dissolve in water. A taste study got them into sugar water with 0.1% alcohol and 0.6% propylene glycol",
+   "why": "The paper cited for the first line also made that sugar water. An emulsion is one way, not the only one.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.smoothie.use, briefs.smoothie.function",
+   "was": "0.3 g gives 17 to 52 mg of the main tingle compound per liter. A strong lot would bring both scent and tingle",
+   "now": "It holds 17 to 125 mg, if all of it leaves the peel. In a five-minute test, water drew far less than alcohol did",
+   "why": "The sum assumed that all of the tingle leaves the peel, and it used 2005 values only. A 2023 paper puts the peel near 100 mg per gram.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.function, behavior.taste",
+   "was": "Salt and MSG strengthened the tingle in one study",
+   "now": "Salt strengthened it in one study. In another, water with 43 g of salt per liter or more dulled strong Sichuan pepper solutions",
+   "why": "The record had only the study that suited a salty snack.",
+   "severity": "overstated"
+  },
+  {
+   "field": "hook",
+   "was": "The extract averages 1.7 mg of tingle compounds per liter",
+   "now": "It holds about 1.7 mg of likely tingle compounds per liter",
+   "why": "The notice lists them as unidentified compounds that look like sanshool in lab tests.",
+   "severity": "overstated"
+  },
+  {
+   "field": "safety: Metals and mold toxins",
+   "was": "Over 60% of peel samples posed a high non-cancer risk. One Sichuan pepper sample broke the aflatoxin limit",
+   "now": "43% also posed a considerable cancer risk. All five Sichuan pepper samples in Taiwan held aflatoxin, and one broke the limit",
+   "why": "Both facts sit beside the lines the record quoted. The cancer figure is the second half of the same sentence.",
+   "severity": "missing"
+  },
+  {
+   "field": "supply: growers and price",
+   "was": "Companies struggle to secure enough sansho, and growers average near 80",
+   "now": "Growers around Aridagawa fell from about 400 to 200 in ten years. One processor's price rose from 1,000 to 2,500 yen a kilo. An award entry warns the area could vanish in five years",
+   "why": "All three facts are in pages the record already cited.",
+   "severity": "missing"
+  },
+  {
+   "field": "regulatory: flavor industry list",
+   "was": "The industry panel lists Szechuan pepper extract, with this plant as a source, for soft drinks and snacks",
+   "now": "Its 2023 entries for sansho extract and distillate alone cover only alcoholic drinks",
+   "why": "The 2013 entry covers several related plants. The newer ones name this plant alone and leave out soft drinks and snacks.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: Reports from a drug",
+   "was": "The search log said no human case with this species turned up",
+   "now": "A 2018 case report ties daikenchuto, a drug made with sansho peel, to a rash. In 33,137 patients liver or bile injury was 5.9% with or without the drug",
+   "why": "About half of the dried peel goes into medicine, so its drug reports count. This drug also holds ginger and ginseng.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: Longest intake on record",
+   "was": "No study of daily intake",
+   "now": "In a trial of 82 adults, a Nepalese relative's extract was taken for 56 days, with 7.8 mg of the main tingle compound a day. The paper reports no side-effect data",
+   "why": "It is the longest controlled intake of this compound we found, and it leaves safety open.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.taste, briefs.smoothie.objection",
+   "was": "No liking data",
+   "now": "Sixty young adults scored 17 Sichuan pepper extracts. The best four got 6.0 to 6.7 of 9, and the rest about 4.8 to 5.7. Most people in a pretest did not accept the extract in plain water",
+   "why": "Whether people want the tingle is the open question in all three briefs.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.taste: salt",
+   "was": "Nothing on cutting salt",
+   "now": "With Sichuan pepper extract, two of three taster groups could cut the salt in salt water by up to 39%",
+   "why": "This is the best reason to try the plant in a snack. It was tested with a relative in salt water, not in food.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.taste: threshold",
+   "was": "One panel's 38 mg per liter",
+   "now": "A second panel recognized a mixed Sichuan pepper extract at 36 mg per liter",
+   "why": "Two panels landing close together make the number in the hook firmer.",
+   "severity": "missing"
+  },
+  {
+   "field": "supply: US drinks",
+   "was": "No US drink named",
+   "now": "One US sparkling drink lists Sichuan pepper extract, and one kombucha lists ground Szechuan pepper",
+   "why": "The idea is already on US shelves, with a relative.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.snack.stability, briefs.snack.objection",
+   "was": "A relative lost three quarters of its tingle in 60 days. In a wok it fell by a third between minutes 5 and 10",
+   "now": "The 60 days were in open trays. In the wok the tingle rose for 5 minutes before it fell",
+   "why": "The package and the early rise change what the numbers mean.",
+   "severity": "minor"
+  },
+  {
+   "field": "safety: Allergy",
+   "was": "A protein in Sichuan pepper cross-reacts with cashew, pistachio and citrus seeds",
+   "now": "The protein is in its seeds",
+   "why": "Two of these briefs use the peel, not the seed.",
+   "severity": "minor"
+  },
+  {
+   "field": "briefs.sparkling.pilot, briefs.smoothie.pilot",
+   "was": "Can tasters still tell the difference?",
+   "now": "Can they tell, and do they like it more?",
+   "why": "A drink people can tell apart is not yet a drink people want.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "FEMA's 2023 list names sansho extract and distillate on their own, and fills in only alcoholic drinks.",
+   "claims": [
+    "fema-sansho",
+    "fema-spirits"
+   ]
+  },
+  {
+   "text": "The team behind the best emulsion says that diluting a plain extract into food or drinks leaves the tingle compounds extremely unstable.",
+   "claims": [
+    "e-dilute"
+   ]
+  },
+  {
+   "text": "Salt water at 43 g per liter or more dulled strong Sichuan pepper solutions, against the study that found salt strengthens the tingle.",
+   "claims": [
+    "salt-dull",
+    "t-sugar"
+   ]
+  },
+  {
+   "text": "With Sichuan pepper extract, two of three taster groups could cut the salt in salt water by up to 39%. The least sensitive group got little help.",
+   "claims": [
+    "salt-39",
+    "salt-hypo",
+    "salt-68"
+   ]
+  },
+  {
+   "text": "Sixty young adults scored 17 Sichuan pepper extracts. The best four averaged 6.0 to 6.7 of 9.",
+   "claims": [
+    "l-best",
+    "l-most",
+    "l-scale"
+   ]
+  },
+  {
+   "text": "Most people in a pretest did not accept the extract in plain water.",
+   "claims": [
+    "l-water"
+   ]
+  },
+  {
+   "text": "Growers around Aridagawa fell from about 400 to 200 in ten years, and an award entry warns the area could vanish in five years.",
+   "claims": [
+    "b-growers",
+    "g-old"
+   ]
+  },
+  {
+   "text": "One processor's price for fresh berries rose from 1,000 to 2,500 yen a kilo in about ten years.",
+   "claims": [
+    "b-price"
+   ]
+  },
+  {
+   "text": "In a survey of two Chinese relatives, 43% of peel samples posed a considerable cancer risk from metals.",
+   "claims": [
+    "metal-risk"
+   ]
+  },
+  {
+   "text": "A 2018 case report ties daikenchuto to a rash. A cohort of 33,137 patients found the same rate of liver or bile injury with and without the drug.",
+   "claims": [
+    "dk-skin",
+    "dk-dose",
+    "dk-liver",
+    "dk-same"
+   ]
+  },
+  {
+   "text": "In a trial of 82 adults, an extract of a Nepalese relative was taken for 56 days. The paper reports no side-effect data.",
+   "claims": [
+    "np-who",
+    "np-days",
+    "np-dose"
+   ]
+  },
+  {
+   "text": "USDA's 2011 manual names this species and calls such peppercorns a negligible risk, and a news article says the heat step was gone by 2017.",
+   "claims": [
+    "mpp-name",
+    "mpp-risk",
+    "slate-noheat"
+   ]
+  },
+  {
+   "text": "Two US drinks already list a relative on the label.",
+   "claims": [
+    "drink-us",
+    "tea-us"
+   ]
+  }
+ ],
+ "doubt": "Without its tingle, sansho is a citrus scent that lemon oil also gives, and we found no test that shows the tingle survives in, or is wanted in, any of these three products. Most of the storage, salt and liking data come from Sichuan pepper, a relative.",
+ "verdict": "stands after correction"
+}

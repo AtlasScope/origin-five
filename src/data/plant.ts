@@ -18,13 +18,18 @@ export type ColorSeries = {
   points: ColorPoint[]; drinks: { label: string; pH: number; claim: string }[]
   odd?: { pH: number; text: string }[]; agree?: Said
   light?: { pH: number; covered: number; lit: number; text: string; claims: string[] }
-  life?: { lo: number; hi: number; text: string; claims: string[] }
   warning: string
 }
 export type Mark = { grams: number; kind: 'rule' | 'panel' | 'trial' | 'process'; label: string; text: string; claims: string[] }
 /** How the finished product would look. `drawn` means nobody has measured or described it, so the color is ours. */
 export type Look = { hex: string; /** Set when the hue was read off published measurements at this acidity. */ pH?: number; word: string; basis: 'measured' | 'reported' | 'drawn'; text: string; claims: string[] }
 export type BenchItem = { ids: string[]; /** Only an average was published, so the weak lots are unknown. */ mean: boolean; nutrient: string; what: string; unit: string; low: number; high: number; lowDV: number; highDV: number }
+/**
+ * One storage test. half: the day half was gone. range: half was gone somewhere in this span of samples. between: half went between two readings.
+ * longer: more than half was left when the test ended. less: more than half was gone at the first reading.
+ */
+export type FadeMark = { kind: 'half' | 'range' | 'between' | 'longer' | 'less'; days: number[]; projected?: boolean }
+export type Fade = FadeMark & { say?: string; of: 'color' | 'pigment'; pH: string; temp: string; light: string; medium: string; note: string; claims: string[] }
 export type BenchData = { items: BenchItem[]; marks: Mark[]; look: Look | null }
 export type Exhibit = {
   id: string; common: string; scientific: string; family: string; foodPart: string
@@ -54,6 +59,8 @@ export type Exhibit = {
   redTeam?: { brief: BriefId; text: string; claims: string[]; answer: string }[]
   /** Measured pigment color, when a reviewed series exists. */
   color?: ColorSeries
+  /** Published storage tests in sour liquids, for the plants used as colors. */
+  fading?: { rows: Fade[]; left: Said[] }
   first?: { date: string; place: string; collector: string | null; herbarium: string; catalog: string; url: string; sure: boolean; note?: string } | null
 }
 

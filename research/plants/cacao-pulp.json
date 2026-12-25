@@ -206,11 +206,14 @@
     },
     {
       "name": "Caffeine",
-      "job": "Below detection in every juice sample and most pulp samples, but not in all of them.",
+      "job": "Below detection in all the maker's juice and most of its pulp. A Bahia booklet lists it in juice of 2 of 4 varieties.",
       "pubchemCid": 2519,
       "signature": false,
       "claims": [
-        "gn-caf"
+        "gn-caf",
+        "bk-four",
+        "bk-ps",
+        "bk-ccn"
       ]
     },
     {
@@ -812,7 +815,7 @@
     },
     {
       "id": "cadmium-brazil",
-      "what": "Cadmium, a far higher reading",
+      "what": "Cadmium, an outside lab",
       "form": "Raw pulp, Bahia, Brazil",
       "subject": "whole food",
       "min": null,
@@ -825,6 +828,24 @@
       "year": 2020,
       "claims": [
         "br-cd"
+      ]
+    },
+    {
+      "id": "cadmium-trinidad",
+      "what": "Cadmium, pulp with seed coat",
+      "form": "Freeze-dried pulp and seed coat, Trinidad",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 1.61,
+      "unit": "mg/kg",
+      "basis": "dry",
+      "n": "pods from three months of 2012",
+      "method": "Atomic absorption, printed as ppm",
+      "year": 2013,
+      "claims": [
+        "tt-cd",
+        "tt-seed"
       ]
     },
     {
@@ -896,7 +917,7 @@
         ]
       },
       {
-        "text": "Heated pulp browned strongly in storage at 23 °C. At 4 °C its color stayed close to fresh for 24 weeks. The authors suspect sugar and vitamin C reactions, but did not test the cause.",
+        "text": "Heated pulp browned strongly in storage at 23 °C. At 4 °C its color stayed close to fresh for 24 weeks. The authors suspect sugar and vitamin C reactions, but did not test the cause. They advise cold storage.",
         "subject": "whole food",
         "level": "process",
         "claims": [
@@ -904,7 +925,8 @@
           "ht-brown",
           "ht-keep",
           "ht-why",
-          "ht-cause"
+          "ht-cause",
+          "ht-advice"
         ]
       },
       {
@@ -953,10 +975,11 @@
         ]
       },
       {
-        "text": "Variety matters too. Pulp of the CCN51 variety gave weaker smell readings than two others, which were more floral and fruity. We read only the abstract.",
-        "subject": "extract",
+        "text": "Variety matters too. In Bahia, juice of the CCN51 and Parazinho varieties was greenish, sour and astringent. In a separate abstract, CCN51 pulp also smelled weaker than two others.",
+        "subject": "whole food",
         "level": "sensory",
         "claims": [
+          "bk-taste",
           "va-ccn"
         ]
       },
@@ -979,14 +1002,50 @@
         ]
       },
       {
-        "text": "A trade reviewer called a US soda with 50% cacao juice tart but sweet, with slight floral notes. A later version, with over 30% juice in all, was enjoyable but a bit too heavy on the cacao fruit.",
+        "text": "At a Trinidad chocolate fair, visitors slightly liked two sodas made with freeze-dried pulp, cocoa liquor and vanilla. Going from 10 to 15 g of pulp per liter made no significant difference.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "tt-fair",
+          "tt-liked",
+          "tt-soda",
+          "tt-dried",
+          "tt-liquor"
+        ]
+      },
+      {
+        "text": "More pulp did help in one still drink. Fifty tasters liked a lemongrass blend best at 60 to 65% pulp, three times what FDA's letter covers. We read only the abstract.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "lg-50",
+          "lg-best",
+          "fda-bev"
+        ]
+      },
+      {
+        "text": "A trade reviewer called a US soda with 50% cacao juice tart but sweet, with slight floral notes, and liked its ginger and mint versions better. A later version, with over 30% juice in all, was enjoyable but a bit too heavy on the cacao fruit.",
         "subject": "finished serving",
         "level": "sensory",
         "claims": [
           "xo-50",
           "xo-taste",
+          "xo-plain",
           "xo-30",
           "xo-heavy"
+        ]
+      },
+      {
+        "text": "The same trade site called a US cacao smoothie, first reviewed in 2012, slightly bitter and heavy. A later high-pressure version was better but extremely thick. It found a pure cacao juice bright and lime-like, and milder than apple.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "sv-when",
+          "sv-bitter",
+          "sv-hpp",
+          "sv-better",
+          "sv-thick",
+          "rp-lime"
         ]
       }
     ],
@@ -1064,6 +1123,25 @@
           "ul-days",
           "ul-micro"
         ]
+      },
+      {
+        "text": "A still drink from Ghana, made with pulp juice, sugar and water, kept good quality for 3 months with no microbial growth. It held 1,000 ppm of sulfite and was pasteurized twice. We read only the abstract.",
+        "subject": "finished serving",
+        "level": "process",
+        "claims": [
+          "gs-made",
+          "gs-three"
+        ]
+      },
+      {
+        "text": "US brands made their own claims and showed no data. A soda founder said his heat-reduced juice was stable, with a hint of molasses, and that the cans needed no refrigeration. A smoothie brand claimed 60 to 90 days after high pressure.",
+        "subject": "finished serving",
+        "level": "market",
+        "claims": [
+          "us-reduce",
+          "us-room",
+          "sv-days"
+        ]
       }
     ],
     "processing": [
@@ -1084,14 +1162,15 @@
         ]
       },
       {
-        "text": "Drying is hard. With 30% maltodextrin alone the dryer yield was practically zero. The best mix, 20% maltodextrin and 10% whey protein, gave 46.5%. The powders drew in moisture.",
+        "text": "Drying is hard. With 30% maltodextrin alone the dryer yield was practically zero. The best mix, 20% maltodextrin and 10% whey protein, gave 46.5%. A Nestlé patent freeze-dries the pulp instead. A later filing blames sugars such as fructose for the sticking.",
         "subject": "whole food",
         "level": "process",
         "claims": [
           "dr-malt",
           "dr-best",
           "dr-yield",
-          "dr-hygro"
+          "pt-freeze",
+          "pt-sticky"
         ]
       },
       {
@@ -1180,29 +1259,35 @@
     {
       "topic": "Cadmium in the pulp",
       "severity": "watch",
-      "text": "The maker's pulp tested under 0.02 mg/kg. One Bahia pulp read 0.143, which would put 6.9 µg in 48 g, over California's 4.1 µg a day. That lab could not measure reliably below 0.196, so it is a warning, not a finding. Test each lot.",
+      "text": "The maker's pulp tested under 0.02 mg/kg. Two other labs read far higher: 0.143 in Bahia, below what that lab can measure well, and 1.61 dry in Trinidad, seed coat included. At 0.143, 48 g would bring 6.9 µg, over California's 4.1 µg a day. Test each lot.",
       "claims": [
         "gn-cd-pulp",
         "br-cd",
+        "tt-cd",
+        "tt-seed",
         "p65-cd"
       ]
     },
     {
       "topic": "Cadmium by part of the fruit",
       "severity": "note",
-      "text": "In fruit from four places, cadmium was highest in the seed coat and lowest in the pulp. We read only the abstract. A 2026 study says metals still need testing before these products are used as food, above all in concentrates.",
+      "text": "In fruit from four places, cadmium was highest in the seed coat and lowest in the pulp. In pulp left on fermenting beans it rose up to 7.8-fold, dry weight. A 2026 study says metals still need testing before these products are used as food, above all in concentrates.",
       "claims": [
         "cd-least",
+        "cd-rise",
         "co-metals"
       ]
     },
     {
       "topic": "Caffeine-free claims",
       "severity": "watch",
-      "text": "Caffeine was below detection in every juice sample, in 3 of 5 pulp samples and in 4 of 5 concentrate samples. The notice prints no detection limit and no value for the rest. 24 g of concentrate holds about 0.4 mg of theobromine. A caffeine-free claim needs lot tests.",
+      "text": "Caffeine was below detection in all the maker's juice samples, 3 of 5 pulp and 4 of 5 concentrate samples, with no limit or value printed. A Bahia booklet lists it in juice of 2 of 4 varieties, with no amounts. 24 g of concentrate holds about 0.4 mg of theobromine. Test each lot.",
       "claims": [
         "gn-caf",
         "gn-caf-n",
+        "bk-four",
+        "bk-ps",
+        "bk-ccn",
         "gn-theo"
       ]
     },
@@ -1219,11 +1304,26 @@
       ]
     },
     {
+      "topic": "Energy claims",
+      "severity": "note",
+      "text": "US brands have sold pulp drinks on their theobromine. At the FDA notice's 0.55 mg per 100 g of juice, an 8-ounce soda that is half juice would hold under 1 mg. A gram of cocoa powder holds about 21 mg.",
+      "claims": [
+        "xo-theo",
+        "sv-theo",
+        "gn-theo",
+        "us-can",
+        "xo-50",
+        "gn-cocoa"
+      ]
+    },
+    {
       "topic": "Germs in raw pulp and juice",
       "severity": "limit",
-      "text": "Fresh juice ferments quickly. US juice rules require a 100,000-fold cut in the germ of most concern. In one abstract, 600 MPa for 3 minutes did that for E. coli O157:H7.",
+      "text": "Fresh juice ferments quickly. An unpasteurized carbonated juice made in Bahia tested positive for E. coli and failed the Brazilian standard. US juice rules require a 100,000-fold cut in the germ of most concern. In one abstract, 600 MPa for 3 minutes did that for E. coli O157:H7.",
       "claims": [
         "dr-ferment",
+        "bz-ecoli",
+        "bz-fail",
         "cfr-5log",
         "hp-5log"
       ]
@@ -1376,9 +1476,10 @@
   ],
   "supply": [
     {
-      "text": "The crop is huge and the pulp is not counted. The world grew 4.733 million tonnes of cocoa beans in 2024/25. We found no published tonnage for pulp.",
+      "text": "The crop is huge and the pulp is not counted. The world grew 4.733 million tonnes of cocoa beans in 2024/25. We found no agency figure for pulp. A soda founder said 600,000 tons is thrown away each year, and gave no source.",
       "claims": [
-        "ic-beans"
+        "ic-beans",
+        "us-600k"
       ]
     },
     {
@@ -1424,11 +1525,25 @@
       ]
     },
     {
-      "text": "US brands have tried all three products. Suavva sold smoothies and Xoca a soda. Mondelez launched CaPao snacks with concentrated pulp, then phased them out with its other in-house brands.",
+      "text": "US brands have tried all three products. Suavva sold smoothies and Xoca a soda. Repurposed Pod, a pure juice, is off the market. Mondelez dropped its CaPao snacks. Whole Foods lists a still cacao water from Blue Stripes.",
       "claims": [
         "us-try",
         "xo-50",
-        "cp-end"
+        "rp-gone",
+        "cp-end",
+        "bs-water"
+      ]
+    },
+    {
+      "text": "The name is a hurdle. A trade reviewer warned that the word cacao makes most shoppers think of chocolate.",
+      "claims": [
+        "sv-choc"
+      ]
+    },
+    {
+      "text": "It costs more than sugar. In 2019 Nestlé called cocoa pulp a more expensive ingredient than the refined sugar it replaced in a chocolate. We found no published price.",
+      "claims": [
+        "ne-cost"
       ]
     }
   ],
@@ -1464,26 +1579,28 @@
         ]
       },
       "function": {
-        "text": "24 g brings about 12.3 g of sugar and 0.84 g of citric acid. We found no panel test in a soda. A trade reviewer enjoyed a US cacao soda but found it a bit too heavy on the fruit. As a still drink, the juice scored 6.1 of 9 in Nigeria and 6.5 to 7.2 in Brazil.",
+        "text": "24 g brings about 12.3 g of sugar and 0.84 g of citric acid. Visitors to a Trinidad fair slightly liked two sodas made with freeze-dried pulp, cocoa liquor and vanilla. A US trade reviewer was slightly underwhelmed by a plain cacao soda and liked its ginger and mint versions better.",
         "grade": "C",
         "claims": [
           "gn-sugar",
           "gn-citric",
-          "xo-heavy",
-          "ng-score",
-          "bh-score"
+          "tt-fair",
+          "tt-liked",
+          "tt-dried",
+          "tt-liquor",
+          "xo-plain"
         ]
       },
       "stability": {
-        "text": "Undiluted concentrate changed color fast at 20 °C, with or without light and oxygen. Heated pulp showed no significant microbial growth in 24 weeks at 23 °C but browned strongly, and its authors advise cold storage. We found no storage test of a finished drink.",
+        "text": "Undiluted concentrate changed color fast at 20 °C, with or without light and oxygen. Heated pulp browned strongly in storage at 23 °C. A still drink from Ghana kept 3 months, with 1,000 ppm of sulfite and two rounds of heat. We found no storage test of a carbonated one.",
         "grade": "C",
         "claims": [
           "gn-warm",
           "gn-dark",
-          "ht-keep",
-          "ht-brown",
           "ht-strong",
-          "ht-advice"
+          "ht-brown",
+          "gs-made",
+          "gs-three"
         ]
       },
       "handling": {
@@ -1524,24 +1641,26 @@
         ]
       },
       "function": {
-        "text": "48 g brings about 7.9 g of sugar and 0.5 g of citric acid. In a still blend, half pulp juice and half pineapple scored 7.3 of 9, against 8.3 for pineapple alone, a gap the study did not find significant. That blend held far more pulp juice than the notice's 20% maximum.",
+        "text": "48 g brings about 7.9 g of sugar and 0.5 g of citric acid. A trade reviewer found the cacao base of two US smoothies slightly bitter. In a still blend, half pulp juice and half pineapple scored 7.3 of 9, between the 6.1 and 8.3 of each alone. That is far more cacao than the notice's 20% maximum.",
         "grade": "C",
         "claims": [
           "gn-sugar",
           "gn-citric",
+          "sv-bitter",
+          "sv-thick",
           "ng-score",
           "fda-bev"
         ]
       },
       "stability": {
-        "text": "At 4 °C, heated pulp in sterile lab tubes showed no significant microbial growth in 24 weeks, and its color stayed close to fresh. From abstracts only: juice treated at 600 MPa kept for 21 days cold, and pasteurized juice kept its quality for up to 14 days.",
+        "text": "At 4 °C, heated pulp in sterile lab tubes showed no significant microbial growth in 24 weeks, and its color stayed close to fresh. From an abstract, juice treated at 600 MPa kept for 21 days cold. A US smoothie brand gave up heat to save flavor and claimed 60 to 90 days with high pressure.",
         "grade": "B",
         "claims": [
           "ht-tubes",
           "ht-keep",
           "ht-brown",
           "hp-5log",
-          "ul-days"
+          "sv-days"
         ]
       },
       "handling": {
@@ -1556,14 +1675,12 @@
         ]
       },
       "objection": {
-        "text": "Judges liked pineapple juice better, 8.3 to 6.1 of 9. The pulp needs a cold chain. A serving brings only about 2% of the Daily Value for magnesium, copper or fiber. One Bahia pulp read 0.143 mg/kg of cadmium, so each lot needs a test.",
+        "text": "US cacao smoothies drew lukewarm trade reviews. One said the cacao took away from the drink. The next called it slightly bitter and very thick. Judges liked pineapple juice better, 8.3 to 6.1 of 9. A serving brings about 2% of the Daily Value for magnesium.",
         "claims": [
+          "sv-away",
+          "sv-thick",
           "ng-score",
-          "fda-ship",
-          "gn-mg",
-          "br-cu",
-          "sp-fiber",
-          "br-cd"
+          "gn-mg"
         ]
       },
       "alternative": "Pineapple juice, which beat it in the one side-by-side test. Soursop or mango puree gives a thicker tropical base.",
@@ -1582,19 +1699,23 @@
       },
       "function": {
         "grade": "C",
-        "text": "4.5 g brings about 2.3 g of sugar and 0.16 g of citric acid. The nearest test is chocolate. One version sweetened with a gel of such concentrate tasted only as sweet as chocolate with half as much powdered sugar. Tasters noted strong acidity.",
+        "text": "4.5 g brings about 2.3 g of sugar and 0.16 g of citric acid. In Ecuador, 11 semi-trained tasters liked bread best with cacao pulp honey in place of all its sugar, but rated it low for stretch. In chocolate, a gel of such concentrate tasted only as sweet as half as much sugar, and strongly acid.",
         "claims": [
           "gn-sugar",
           "gn-citric",
+          "pa-panel",
+          "pa-best",
+          "pa-elastic",
           "ch-half",
-          "ch-sour",
-          "ch-made"
+          "ch-made",
+          "ch-sour"
         ]
       },
       "stability": {
         "grade": null,
-        "text": "Not measured. We found no study of a baked or extruded snack with cacao pulp or its concentrate. Pulp heated to 80 or 135 °C already smelled of 5-(hydroxymethyl)furfural, which forms when sugar is heated in acid.",
+        "text": "Not measured in a bar, chip or cracker. Bread is the only baked food we found tested, and its storage was not reported. Pulp heated to 80 or 135 °C already smelled of 5-(hydroxymethyl)furfural, which forms when sugar is heated in acid.",
         "claims": [
+          "pa-panel",
           "ht-new",
           "ht-hmf",
           "ht-80",
@@ -1602,22 +1723,23 @@
         ]
       },
       "handling": {
-        "text": "4.5 g of concentrate adds about 1.7 g of water and sticky sugars to the dough. A dry powder is harder to make. With 30% maltodextrin alone the yield was practically zero, the best mix gave 46.5%, and the powders drew in moisture.",
+        "text": "4.5 g of concentrate adds about 1.7 g of water and sticky sugars to the dough. A dry powder is harder to make. With 30% maltodextrin alone the yield was practically zero, and the best mix gave 46.5%. Nestlé patented a freeze-dried pulp powder for chocolate.",
         "grade": "C",
         "claims": [
           "gn-water",
           "dr-malt",
           "dr-yield",
-          "dr-hygro"
+          "pt-freeze"
         ]
       },
       "objection": {
-        "text": "We found no baked or extruded test. EU acrylamide rules tell bakers to swap fructose syrups out where they can. The notice allows only 4.5 g per serving, and in chocolate its sugar tasted less sweet than the same weight of powdered sugar.",
+        "text": "It adds little and costs more. The notice allows 4.5 g per serving, and Nestlé called pulp a more expensive ingredient than sugar. EU acrylamide rules tell bakers to swap fructose syrups out where they can. Mondelez dropped its cacao fruit snacks.",
         "claims": [
-          "acr-fruc",
           "fda-chips",
-          "ch-half",
-          "ch-less"
+          "ne-cost",
+          "acr-fruc",
+          "us-try",
+          "cp-end"
         ]
       },
       "alternative": "Date paste or apple juice concentrate. Both are familiar sweet binders for bars.",
@@ -1643,7 +1765,7 @@
       "settle": "The maker's own taste data, or a repeat with blind tasters at 4 °C and 20 °C."
     },
     {
-      "text": "How much cadmium the pulp holds beyond one maker's lots. One Bahia pulp read seven times that maker's limit, in a range its lab could not measure well.",
+      "text": "How much cadmium the pulp holds beyond one maker's lots. A Bahia pulp read seven times that maker's limit. A Trinidad pulp dried with its seed coat read 1.61 mg/kg.",
       "settle": "Tests on pulp from several origins by a lab that can measure below 0.01 mg/kg."
     },
     {
@@ -1651,7 +1773,7 @@
       "settle": "A small bake test against a matched grape concentrate, with an acrylamide assay on both."
     },
     {
-      "text": "Why mineral reports differ so much. Potassium in the juice runs from about 16 to 241 mg per 100 g, and manganese in pulp and juice differs nearly tenfold.",
+      "text": "Why mineral reports differ so much. Potassium in the juice runs from about 15 to 241 mg per 100 g, and manganese in pulp and juice differs nearly tenfold.",
       "settle": "One lab testing pulp from several origins and seasons with the same method."
     },
     {
@@ -2234,12 +2356,6 @@
       "at": "Section 3.1",
       "level": "process"
     },
-    "dr-hygro": {
-      "source": "dry",
-      "quote": "The hygroscopicity of cocoa honey powders ranged from 29.29 to 29.87 g of water/100 g of cocoa honey.",
-      "at": "Abstract",
-      "level": "process"
-    },
     "dr-ferment": {
       "source": "dry",
       "quote": "Fresh cocoa honey is quickly fermented due to its high content of reducing sugars, such as fructose and glucose, which limits its shelf life.",
@@ -2250,12 +2366,6 @@
       "source": "choc",
       "quote": "No significant difference in sweetness between CM + 0.5 PS and F1 was observed. The samples CM + 1 PS and CM + 1.5 PS were perceived as significantly sweeter than F1.",
       "at": "Sweetness perception (PS is powdered sugar, F1 is the cocoa fruit version)",
-      "level": "sensory"
-    },
-    "ch-less": {
-      "source": "choc",
-      "quote": "Compared with CM + 1 PS and CM + 1.5 PS, F2 was perceived as significantly less sweet.",
-      "at": "Sweetness perception (F2 is the version with more fat)",
       "level": "sensory"
     },
     "ch-sour": {
@@ -2326,7 +2436,7 @@
     },
     "cd-least": {
       "source": "cdparts",
-      "quote": "Cd concentrations decreased with testa > nib ~ placenta ~ pod husk > mucilage",
+      "quote": "In cacao fruits from four locations, Cd concentrations decreased with testa > nib ~ placenta ~ pod husk > mucilage",
       "at": "Abstract",
       "level": "composition"
     },
@@ -2756,6 +2866,114 @@
       "at": "Article text",
       "level": "market"
     },
+    "us-reduce": {
+      "source": "foodnav",
+      "quote": "it’s a fruit juice reduction [via a heating process] that creates something similar to molasses or honey in terms of consistency and once we do that, it’s stable. Cacao fruit naturally has a kind of tropical fruit flavor, but the reduction process also adds additional flavor notes and a hint of molasses.",
+      "at": "Founder of Xoca, quoted",
+      "level": "market"
+    },
+    "us-room": {
+      "source": "foodnav",
+      "quote": "It doesn’t have to be refrigerated but we try and get it in the [more premium] cooler sections because it’s best enjoyed cold.",
+      "at": "Founder of Xoca, quoted",
+      "level": "market"
+    },
+    "us-can": {
+      "source": "foodnav",
+      "quote": "Each 8oz can of Xoca has 15g naturally occurring sugar",
+      "at": "Article text",
+      "level": "market"
+    },
+    "us-600k": {
+      "source": "foodnav",
+      "quote": "600,000 tons of cacao fruit pulp is discarded every year and I felt that was a huge waste",
+      "at": "Founder of Xoca, quoted",
+      "level": "market"
+    },
+    "xo-plain": {
+      "source": "soda20",
+      "quote": "While we were slightly underwhelmed by Original … Overall, we definitely gravitated towards the two flavored offerings.",
+      "at": "Review text. The two are ginger and mint",
+      "level": "sensory"
+    },
+    "xo-theo": {
+      "source": "soda20",
+      "quote": "the product is marketed as having functional benefits. This includes energy from theobromine",
+      "at": "Review text",
+      "level": "market"
+    },
+    "sv-bitter": {
+      "source": "smooth12",
+      "quote": "The base flavor, which is from the cacao puree, is slightly bitter and viscous. As a result, the product has a pretty heavy mouthfeel",
+      "at": "Review text",
+      "level": "sensory"
+    },
+    "sv-away": {
+      "source": "smooth12",
+      "quote": "Still, the base cacao seems to take away rather from than add to the experience.",
+      "at": "Review text",
+      "level": "sensory"
+    },
+    "sv-theo": {
+      "source": "smooth12",
+      "quote": "the nutritional claims (antioxidants and theobromine) aren’t enough to win consumers over",
+      "at": "Review text",
+      "level": "market"
+    },
+    "sv-when": {
+      "source": "smooth14",
+      "quote": "Suavva, which we first reviewed in 2012",
+      "at": "Review text",
+      "level": "market"
+    },
+    "sv-hpp": {
+      "source": "smooth14",
+      "quote": "now sports a 100 percent juice formulation that is high pressure processed (HPP)",
+      "at": "Review text",
+      "level": "market"
+    },
+    "sv-better": {
+      "source": "smooth14",
+      "quote": "The flavor of the product is definitely improved over what we recall of the first version.",
+      "at": "Review text",
+      "level": "sensory"
+    },
+    "sv-thick": {
+      "source": "smooth14",
+      "quote": "The body of the product is extremely thick, almost to the point of being closer to squeezable fruit than a beverage. The base flavor of the cacao is mellow and slightly bitter",
+      "at": "Review text",
+      "level": "sensory"
+    },
+    "sv-choc": {
+      "source": "smooth14",
+      "quote": "the word cacao is likely to conjure up thoughts of chocolate to most consumers",
+      "at": "Review text",
+      "level": "market"
+    },
+    "sv-days": {
+      "source": "hppnews",
+      "quote": "some of antioxidants and intrinsic flavors of the fruit were lost; so the manufacturer switched to high-pressure processing (HPP) … It also boasts a 60- to 90-day shelf life.",
+      "at": "Article text, on the brand Suavva",
+      "level": "market"
+    },
+    "rp-lime": {
+      "source": "purejuice",
+      "quote": "we’d describe it as having a bright flavor that’s reminiscent of lime, but without the sourness … it’s a much less invasive flavor than apple, which might make it work well in other juices",
+      "at": "Review text",
+      "level": "sensory"
+    },
+    "rp-gone": {
+      "source": "purejuice",
+      "quote": "This brand is no longer available",
+      "at": "Note under the brand name",
+      "level": "market"
+    },
+    "bs-water": {
+      "source": "shelf",
+      "quote": "Blue Stripes Cacao Fruit Water - Natural Hydration Drink (10floz, 6pk) | Cold Pressed Cacao Juice and Water with No Sugar Added",
+      "at": "Page title",
+      "level": "market"
+    },
     "cp-end": {
       "source": "capaoend",
       "quote": "would also incubate novel products in house (Dirt Kitchen, CaPao, Ruckus & Co, Millie Gram, and NoCoé, which were all quietly phased out)",
@@ -2785,6 +3003,150 @@
       "quote": "The Akrofuom plant produces around 300 tonnes of cocoa fruit juice annually.",
       "at": "Article text",
       "level": "market"
+    },
+    "tt-soda": {
+      "source": "trinidad",
+      "quote": "effects of adding varying amounts of mucilage (10 and 15 g per litre) with a standard quantity of liquor",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "tt-dried": {
+      "source": "trinidad",
+      "quote": "The cocoa pulp and seed coat mucilage were extracted and freeze dried.",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "tt-liquor": {
+      "source": "trinidad",
+      "quote": "Each carbonated cocoa beverage contained 4 g of cocoa liquor per litre and 1 g of vanilla per",
+      "at": "Methods, processing of the drinks",
+      "level": "process"
+    },
+    "tt-fair": {
+      "source": "trinidad",
+      "quote": "Spirit of Chocolate, 'Fête de la cocoa', November 2 -3, 2012",
+      "at": "Methods, sensory analysis",
+      "level": "sensory"
+    },
+    "tt-liked": {
+      "source": "trinidad",
+      "quote": "There was no significant difference in sensory qualities between the two cocoa carbonated beverages, which were both \"liked slightly\" in terms of acceptability.",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "tt-cd": {
+      "source": "trinidad",
+      "quote": "Cadmium (Cd) 1.50 (0.51) 1.61 (0.16)",
+      "at": "Table 5: liquor, then pulp, in ppm of dry weight",
+      "level": "composition"
+    },
+    "tt-seed": {
+      "source": "trinidad",
+      "quote": "the fact that pulp as well as the seed wall was used in this experiment",
+      "at": "Discussion",
+      "level": "composition"
+    },
+    "bz-ecoli": {
+      "source": "bahiasoda",
+      "quote": "realizou-se análise para confirmação de Escherichia coli e o resultado foi positivo para essa bactéria",
+      "at": "Results, microbiology",
+      "level": "process"
+    },
+    "bz-fail": {
+      "source": "bahiasoda",
+      "quote": "revelou que o mel de cacau gaseificado, sem o processo de pasteurização, não se encaixa no padrão federal vigente",
+      "at": "Conclusions",
+      "level": "process"
+    },
+    "gs-made": {
+      "source": "ghanasoda",
+      "quote": "A natural, shelf stable, ready-to-serve fruit drink was prepared using cocoa sweatings, sugar and water. 1000 ppm sulphite was added to the juice, pasteurized at 90EC, then transferred to presterilized bottles, corked and pasteurized again for 30 minutes",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "gs-three": {
+      "source": "ghanasoda",
+      "quote": "The quality was still good after 3 months with no microbial growth.",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "lg-best": {
+      "source": "lemongrass",
+      "quote": "In the sensory evaluation, combinations with 60 … 65% mucilage and 25 … 30% lemongrass achieved the highest acceptance, contrasting with those containing lower mucilage concentrations.",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "lg-50": {
+      "source": "lemongrass",
+      "quote": "sensory acceptance through an affective test with 50 panelists",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "pa-panel": {
+      "source": "bread",
+      "quote": "se efectuó con un panel de 11 catadores semi-entrenados",
+      "at": "Methods, sensory analysis",
+      "level": "sensory"
+    },
+    "pa-best": {
+      "source": "bread",
+      "quote": "El tratamiento de 100% de sustitución de azúcar por mucílago de cacao obtuvo mayor aceptación sensorial",
+      "at": "Conclusions",
+      "level": "sensory"
+    },
+    "pa-elastic": {
+      "source": "bread",
+      "quote": "obtuvo mayor aceptación general, aunque mostró baja valoración en elasticidad",
+      "at": "Abstract, on the bread with no other sugar",
+      "level": "sensory"
+    },
+    "bk-ps": {
+      "source": "booklet",
+      "quote": "Theobromina, cafeína, ácido",
+      "at": "Page on the variety PS1319, compounds found in the juice",
+      "level": "composition"
+    },
+    "bk-ccn": {
+      "source": "booklet",
+      "quote": "Cafeína, ácido gálico, ácido",
+      "at": "Page on the variety CCN51, compounds found in the juice",
+      "level": "composition"
+    },
+    "bk-taste": {
+      "source": "booklet",
+      "quote": "Enquanto que CCN51 e Parazinho apresentaram atributos similares, incluindo uma cor esverdeada e um sabor ácido e adstringente.",
+      "at": "Conclusions",
+      "level": "sensory"
+    },
+    "pt-freeze": {
+      "source": "patent",
+      "quote": "was removed from the trays and placed in rolled bags, which were then vacuum sealed, providing freeze-dried cocoa pulp powder.",
+      "at": "Example 1",
+      "level": "process"
+    },
+    "pt-sticky": {
+      "source": "patent2",
+      "quote": "low Tg being the main cause of \"stickiness\" for amorphous materials, typically the case for small sugars such as fructose being present in cocoa pulp",
+      "at": "Drying step",
+      "level": "process"
+    },
+    "bk-four": {
+      "source": "booklet",
+      "quote": "sensoriais e aromáticas do mel de cacau obtido das variedades de cacau CCN51, PS1319, SJ02 e Parazinho",
+      "at": "Introduction",
+      "level": "composition"
+    },
+    "ne-cost": {
+      "source": "nestle",
+      "quote": "The cocoa pulp is a more expensive ingredient that gives the chocolate a special fruity, acidic note and replaces refined sugar",
+      "at": "Head of Nestlé confectionery, quoted",
+      "level": "market"
+    },
+    "cd-rise": {
+      "source": "cdfull",
+      "quote": "concentrations in A increased with fermentation time (factor 2.1 in testa and 7.8 in mucilage)",
+      "at": "Section 3.5, batch A, dry weight",
+      "level": "composition"
     }
   },
   "sources": {
@@ -3085,7 +3447,7 @@
       "read": "page",
       "title": "Review: Xoca Cacao Fruit Soda (BevNET, 3 January 2020)",
       "year": 2020,
-      "why": "We found no panel test of a carbonated cacao pulp drink. This is one trade reviewer."
+      "why": "The only review of a US cacao soda we found. This is one trade reviewer."
     },
     "soda22": {
       "type": "web",
@@ -3093,7 +3455,7 @@
       "read": "page",
       "title": "Review: Xoca Rebrands (BevNET, 2 November 2022)",
       "year": 2022,
-      "why": "We found no panel test of a carbonated cacao pulp drink. This is one trade reviewer."
+      "why": "The only review of a US cacao soda we found. This is one trade reviewer."
     },
     "foodnav": {
       "type": "web",
@@ -3102,6 +3464,46 @@
       "title": "Xoca builds functional beverage brand around upcycled cacao fruit (FoodNavigator)",
       "year": 2019,
       "why": "Trade news. No agency tracks product launches."
+    },
+    "smooth12": {
+      "type": "web",
+      "ref": "https://www.bevnet.com/brands/suavva/White_Cacao",
+      "read": "page",
+      "title": "Suavva: White Cacao, product page with review (BevNET)",
+      "year": 2012,
+      "why": "We found no panel test of a smoothie with cacao pulp. This is one trade reviewer."
+    },
+    "smooth14": {
+      "type": "web",
+      "ref": "https://www.bevnet.com/brands/suavva/blissful-berry",
+      "read": "page",
+      "title": "Suavva: Blissful Berry, product page with review (BevNET, undated)",
+      "year": null,
+      "why": "We found no panel test of a smoothie with cacao pulp. This is one trade reviewer."
+    },
+    "hppnews": {
+      "type": "web",
+      "ref": "https://www.foodnavigator.com/Article/2014/08/21/Suavva-taps-unexploited-part-of-the-cacao-fruit-the-pulp/",
+      "read": "page",
+      "title": "Suavva taps \"unexploited\" part of the cacao fruit: the pulp (FoodNavigator)",
+      "year": 2014,
+      "why": "The smoothie maker's own shelf life claim. We found no published test."
+    },
+    "purejuice": {
+      "type": "web",
+      "ref": "https://www.bevnet.com/reviews/repurposed-pod",
+      "read": "page",
+      "title": "Review: Repurposed Pod Cacao Juice (BevNET, 16 November 2017)",
+      "year": 2017,
+      "why": "We found no US consumer test of cacao juice. This is one trade reviewer."
+    },
+    "shelf": {
+      "type": "web",
+      "ref": "https://www.wholefoodsmarket.com/grocery/product/just-cacao-b0fb7qbfvn",
+      "read": "page",
+      "title": "Blue Stripes Cacao Fruit Water, product page (Whole Foods Market)",
+      "year": 2026,
+      "why": "Shows a product on sale. No agency tracks product launches."
     },
     "capaoend": {
       "type": "web",
@@ -3126,6 +3528,79 @@
       "title": "Turning cocoa waste into a high-quality product for confectionery (Rural 21)",
       "year": 2023,
       "why": "No agency publishes pulp volumes for Ghana. This is a magazine report."
+    },
+    "trinidad": {
+      "type": "journal",
+      "ref": "https://ageconsearch.umn.edu/record/253460/files/Escalante-Badrie-Bekele.pdf",
+      "read": "full text",
+      "title": "Production and quality characterization of pulp from cocoa beans from Trinidad: effects of varying levels of pulp on value-added carbonated cocoa beverages (Caribbean Food Crops Society meeting, 2013)",
+      "year": 2013
+    },
+    "bahiasoda": {
+      "type": "journal",
+      "ref": "https://ojs.brazilianjournals.com.br/ojs/index.php/BRJD/article/download/34647/pdf",
+      "read": "full text",
+      "title": "Desenvolvimento de bebida gaseificada à base de \"mel de cacau\" (Theobroma cacao)",
+      "year": 2021
+    },
+    "ghanasoda": {
+      "type": "journal",
+      "ref": "https://api.crossref.org/works/10.4314/jgsa.v3i3.17767",
+      "read": "abstract",
+      "title": "Cocoa pulp juice (sweatings) as a potential raw material for the development of soft drink (abstract, Crossref record)",
+      "year": 2001
+    },
+    "lemongrass": {
+      "type": "journal",
+      "ref": "https://api.crossref.org/works/10.5377/elhigo.v16i1.22988",
+      "read": "abstract",
+      "title": "Efecto del mucílago de cacao y hierbaluisa en las propiedades funcionales, fisicoquímicas y sensoriales de una bebida (abstract, Crossref record)",
+      "year": 2026
+    },
+    "bread": {
+      "type": "journal",
+      "ref": "https://revistacodigocientifico.itslosandes.net/index.php/1/article/download/1416/2904",
+      "read": "full text",
+      "title": "Evaluación de la miel de mucílago de cacao (Theobroma cacao) como edulcorante natural en formulaciones de panificación",
+      "year": 2026
+    },
+    "booklet": {
+      "type": "agency",
+      "ref": "https://www.ba.gov.br/seagri/sites/site-seagri/files/2025-11/Cartilha%20Mel%20de%20Cacau.pdf",
+      "read": "full text",
+      "title": "Mel de cacau, o néctar dos deuses: características químicas, sensoriais e métodos de conservação (Bahia state agriculture department)",
+      "year": 2025
+    },
+    "nestle": {
+      "type": "web",
+      "ref": "https://just-food.com/?p=86756",
+      "read": "page",
+      "title": "Why Nestle's new chocolate innovation is more about waste than sugar (Just Food)",
+      "year": 2019,
+      "why": "The company's own words. We found no published price for the pulp."
+    },
+    "patent": {
+      "type": "web",
+      "ref": "https://patents.google.com/patent/US11369122B2/en",
+      "read": "page",
+      "title": "US patent 11369122 B2: Chocolate products, ingredients, processes and uses (Nestlé)",
+      "year": 2022,
+      "why": "A company patent. We found no journal paper on this powder."
+    },
+    "patent2": {
+      "type": "web",
+      "ref": "https://patents.google.com/patent/CA3135952A1/en",
+      "read": "page",
+      "title": "Canadian patent application 3135952 A1: Foodstuff and beverage products, ingredients, processes and uses (Nestlé)",
+      "year": 2020,
+      "why": "A company patent filing. We found no journal paper on this powder."
+    },
+    "cdfull": {
+      "type": "journal",
+      "ref": "https://lirias.kuleuven.be/retrieve/cefd50ae-72c2-431d-826c-7bd0e634fcff",
+      "read": "full text",
+      "title": "The impact of fermentation on the distribution of cadmium in cacao beans (accepted manuscript)",
+      "year": 2020
     }
   },
   "searches": [
@@ -3135,22 +3610,33 @@
     "Trials. ClinicalTrials.gov: cacao pulp (4 listed, 1 relevant, the glycemic index study)",
     "Against caffeine-free. PubMed: (cocoa OR cacao) AND (pulp OR mucilage OR \"cocoa honey\" OR \"cacao honey\") AND (caffeine OR theobromine OR methylxanthine*) (13 records, 1 with values for pulp juice)",
     "Against caffeine-free. Web: caffeine per serving in cacao fruit drinks (no lab figure found)",
+    "Against caffeine-free. Web, in Portuguese: caffeine and theobromine in mel de cacau by variety (1 state booklet, caffeine in 2 of 4 varieties, no amounts)",
     "Against use in soda. Europe PMC: TITLE:((cocoa OR cacao) AND (pulp OR mucilage OR honey)) AND (carbonated OR sparkling OR \"soft drink\") (0 records)",
     "Against use in soda. Europe PMC: TITLE:((\"cocoa pulp\" OR \"cacao pulp\" OR \"cocoa mucilage\" OR \"cacao mucilage\" OR \"cocoa honey\" OR \"cacao fruit\" OR \"cocoa fruit\") AND (beverage OR juice OR drink OR nectar OR soda OR carbonated OR wine OR beer)) (7 records, 2 on beer, none on soda)",
     "Against use in soda. Web: sparkling cacao fruit soda in the US, with reviews (1 brand, reviewed in 2020 and 2022)",
+    "Against use in soda. OpenAlex, titles: mel de cacau (21 records, 2 on carbonated drinks, no taste scores)",
+    "Against use in soda. OpenAlex, titles: cocoa pulp beverage (8 records, 1 on a carbonated drink, with a taste test)",
+    "Against use in soda. Web, in Spanish: carbonated drinks with mucílago de cacao (none found)",
     "Against use in smoothies. Europe PMC: TITLE:((cocoa OR cacao) AND (pulp OR mucilage OR honey OR fruit)) AND (smoothie OR \"high pressure\" OR nectar) (8 records, none tested a smoothie)",
+    "Against use in smoothies. Web: trade reviews of US cacao smoothies and cacao juice (4 reviews of 1 smoothie brand, 1 of a juice brand that has since closed)",
     "Against use in snacks. PubMed: (cocoa OR cacao) AND (pulp OR mucilage OR \"cocoa honey\") AND (snack OR cookie* OR biscuit* OR bread OR cracker* OR extrud* OR baked) (3 records, none on cacao pulp)",
+    "Against use in snacks. Web, in Spanish and Portuguese: bread, cookies or cereal bars with cacao mucilage (1 bread)",
+    "Against use in snacks. OpenAlex, titles: cocoa pulp with cookies, snack, extruded or bread (0, 0, 0 and 1 record, none on a finished food)",
     "Against use in snacks. Web: the end of the CaPao cacao fruit snack brand (2 trade reports)",
+    "Web: cacao fruit drinks on sale in the US (1 still cacao water)",
     "Against heat stability. Europe PMC: TITLE:((cocoa OR cacao) AND (pulp OR mucilage OR honey)) AND (acrylamide OR hydroxymethylfurfural) (0 records)",
     "Against color. Europe PMC: TITLE:((cocoa OR cacao) AND (pulp OR mucilage OR honey)) AND (browning OR \"color change\" OR \"colour change\") AND storage (3 records, 1 stored pulp)",
     "Against flavor. Europe PMC: TITLE:((cocoa OR cacao) AND (pulp OR mucilage OR honey)) AND (\"off-flavor\" OR \"off-flavour\" OR astringent OR astringency) (11 records)",
     "Against safety. PubMed: (cocoa OR cacao) AND (pulp OR mucilage OR \"cocoa honey\") AND (cadmium OR lead OR \"heavy metal*\" OR pesticide* OR mycotoxin* OR ochratoxin* OR patulin) (13 records, no survey of pulp)",
     "Against safety. Europe PMC: (cadmium) AND (\"cacao mucilage\" OR \"cocoa mucilage\" OR \"cacao pulp\" OR \"cocoa pulp\" OR \"cocoa honey\") AND (\"mg/kg\" OR \"mg kg\") (5 records, no survey of pulp)",
+    "Against safety. Web, in Spanish: cadmium in mucílago de cacao from Ecuador, Peru or Colombia (values for beans only)",
     "Against safety. PubMed: (cacao OR cocoa) AND (pulp OR mucilage OR \"cocoa honey\") AND (allergy OR allergen OR chitinase OR latex) (2 records, none on cacao pulp)",
     "Against safety. Web: FDA recalls and warnings for cacao pulp, juice or water (none found)",
     "Against the income story. Europe PMC: TITLE:((cocoa OR cacao) AND (pulp OR mucilage OR honey)) AND (income OR livelihood OR \"techno-economic\") (5 records, no income measurement)",
     "Against the income story. Web: farmer income from selling cocoa pulp (1 survey, arranged by the buyer)",
     "Against taking pulp from the beans. Europe PMC: TITLE:((cocoa OR cacao) AND (depulping OR \"pulp removal\" OR \"pulp content\" OR \"pulp contents\")) (4 records)",
-    "Web: tonnage of cocoa pulp or juice by country (no official figure found)"
+    "Web: tonnage of cocoa pulp or juice by country (no official figure found)",
+    "Web: price of cocoa pulp or cacao fruit concentrate per kg (no published price found)",
+    "Web: Nestlé patents on dried cocoa pulp (2 used here)"
   ]
 }

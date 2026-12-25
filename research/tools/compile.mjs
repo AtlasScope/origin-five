@@ -136,6 +136,7 @@ export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {},
   for (const k of Object.keys(rec.behavior)) rec.behavior[k].forEach((x) => see(x.claims))
   for (const k of ['human', 'safety', 'regulatory', 'places', 'supply', 'tradition']) rec[k].forEach((x) => see(x.claims))
   for (const b of Object.values(bench)) { b.marks.forEach((m) => see(m.claims)); see(b.look?.claims) }
+  extra.fading?.rows.forEach((r) => see(r.claims)); extra.fading?.left.forEach((r) => see(r.claims))
   // A paper opened two ways (its page and its XML, say) is one source, read as well as the better reading.
   const claims = {}, sources = {}, byUrl = {}, READ = ['abstract', 'page', 'full text']
   for (const c of used) {
@@ -155,15 +156,22 @@ function typeset(v, key = '') {
   return v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'claims' || k === 'sources' || k === 'cites' ? x : typeset(x, k)])) : v
 }
 
-/** Fold the pigment readings into an exhibit, so each one can show its own table row. */
-function addColor(x, { claims, sources, ...keep }, lib) {
+/** Fold claims kept outside a record (pigment readings, storage tests) into its exhibit, so each one can show its own sentence. */
+function fold(x, claims, sources, lib) {
   const at = Object.fromEntries(Object.entries(x.sources).map(([k, s]) => [s.ref, k]))
   for (const [id, q] of Object.entries(claims)) {
-    if (x.claims[id]) throw new Error(`color claim ${id} clashes with the record`)
-    if (!at[q.ref]) { at[q.ref] = `color-${Object.keys(at).length + 1}`; x.sources[at[q.ref]] = sourceFor({ ref: q.ref, ...sources[q.ref] }, lib) }
+    if (x.claims[id]) throw new Error(`${x.id}: claim ${id} clashes with the record`)
+    if (!at[q.ref]) { at[q.ref] = `more-${Object.keys(at).length + 1}`; x.sources[at[q.ref]] = sourceFor({ ref: q.ref, ...sources[q.ref] }, lib) }
     x.claims[id] = { source: at[q.ref], quote: q.quote, at: q.at, level: q.level }
   }
-  x.color = keep
+}
+const FADE = { half: 1, range: 2, between: 2, longer: 1, less: 1 }
+/** The storage tests drawn on one exhibit, checked. `math` stays in the research file, where it shows how a day count was worked out. */
+export function fadingFor(rec, data) {
+  const rows = data.rows.filter((r) => r.plant === rec.id), left = data.left_out.filter((r) => r.plant === rec.id), own = data.claims[rec.id] ?? {}
+  for (const r of [...rows, ...left]) for (const c of r.claims) if (!rec.claims[c] && !own[c]) throw new Error(`fading.json, ${rec.id}: unknown claim ${c}`)
+  for (const r of rows) if (!r.claims.length || FADE[r.kind] !== r.days.length || r.days.some((d, i) => !(d > (r.days[i - 1] ?? 0)))) throw new Error(`fading.json, ${rec.id}: ${r.medium} needs a kind, its days in order and a claim`)
+  return rows.length ? { rows: rows.map(({ plant, math, ...r }) => r), left: left.map(({ plant, ...r }) => r) } : null
 }
 function sourceFor(s, lib) {
   const l = lib[s.ref] ?? {}
@@ -181,7 +189,7 @@ function methodFor(reviews) {
 }
 
 export function compile() {
-  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), teases = read(join(R, 'teases.json'), {}), color = read(join(R, 'color.json'), {})
+  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), teases = read(join(R, 'teases.json'), {}), color = read(join(R, 'color.json'), {}), storage = read(join(R, 'fading.json'), { rows: [], left_out: [], claims: {}, sources: {} })
   const files = {}, plants = [], seen = new Set(), reviews = [], more = {}; let claims = 0
   for (const { id } of ROSTER) {
     const p = join(R, 'plants', `${id}.json`); if (!existsSync(p)) continue
@@ -192,8 +200,9 @@ export function compile() {
     }
     for (const t of team[id] ?? []) { const lost = t.claims.filter((k) => !rec.claims[k]); if (!t.claims.length || lost.length || !BRIEFS.includes(t.brief)) throw new Error(`redteam.json, ${id}: every objection needs a brief and claims from the record. Unknown: ${lost.join(', ') || 'none cited'}`) }
     rec.compounds = rec.compounds.map((c) => ({ ...c, ...(shapes[id]?.[c.name] && { shape: shapes[id][c.name] }) }))
-    const x = exhibitFor(rec, { review, lib, why, cites, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }) } })
-    if (color[id]) addColor(x, color[id], lib)
+    const fading = fadingFor(rec, storage), x = exhibitFor(rec, { review, lib, why, cites, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }), ...(fading && { fading }) } })
+    if (color[id]) { const { claims: said, sources, ...keep } = color[id]; fold(x, said, sources, lib); x.color = keep }
+    fold(x, storage.claims[id] ?? {}, storage.sources, lib)
     for (const b of Object.values(x.bench)) if (b.look?.pH !== undefined) b.look = { ...b.look, hex: lch(38, 52, hueAt(color[id].points, b.look.pH).hue) }
     more[id] = Object.fromEntries(BRIEFS.map((b) => [b, rec.briefs[b] && { objection: curl(rec.briefs[b].objection.text), pilot: curl(rec.briefs[b].pilot), look: x.bench[b]?.look ? { hex: x.bench[b].look.hex, word: x.bench[b].look.word, basis: x.bench[b].look.basis } : null }]))
     if (review) reviews.push(review)
@@ -204,6 +213,7 @@ export function compile() {
   }
   const entries = plants.map((p) => ({ id: p.id, name: p.id, benchmark: !!ROSTER.find((r) => r.id === p.id).benchmark, cells: p.cells, gate: p.gate }))
   files['index.json'] = { compiled: ratings.date ?? null, plants, five: originFive(entries, DEFAULTS, BRIEFS).map((f) => ({ ...f, ...more[f.id][f.brief] })), totals: { sources: seen.size, claims } }
+  files['fading.json'] = [...new Set(storage.rows.map((r) => r.plant))].map((id) => ({ id, marks: storage.rows.filter((r) => r.plant === id).map(({ kind, days, projected }) => ({ kind, days, ...(projected && { projected }) })) }))
   files['method.json'] = { ...methodFor(reviews), ...(ratings.agreement && { raters: ratings.agreement }) }
   return files
 }

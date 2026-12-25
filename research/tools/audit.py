@@ -27,6 +27,10 @@ def main():
     if '--all' in a or not a:  # the pigment readings behind the acidity exhibit carry their own quotes
         for k, v in json.load(open(os.path.join(root, 'color.json'), encoding='utf8')).items():
             recs.append({'id': 'color:' + k, 'claims': {c: {**q, 'source': q['ref']} for c, q in v['claims'].items()}, 'sources': {r: {'ref': r, 'title': s['title']} for r, s in v['sources'].items()}})
+    if '--all' in a or not a:  # storage tests drawn on the color exhibits, where the record did not already quote them
+        f = json.load(open(os.path.join(root, 'fading.json'), encoding='utf8'))
+        for k, v in f['claims'].items():
+            recs.append({'id': 'fading:' + k, 'claims': {c: {**q, 'source': q['ref']} for c, q in v.items()}, 'sources': {q['ref']: {'ref': q['ref'], 'title': f['sources'].get(q['ref'], {}).get('title', '')} for q in v.values()}})
     for rec in recs:
         with ThreadPoolExecutor(6) as ex: res = dict(ex.map(lambda c: one(rec, c), rec['claims']))
         good = [c for c in res if res[c]['ok']]; total += len(res); ok += len(good)

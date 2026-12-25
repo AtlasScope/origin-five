@@ -122,7 +122,7 @@
      "grams": 124.8,
      "kind": "trial",
      "label": "Highest stated dose in people",
-     "text": "Patients drank 120 mL a day for one month, about 124.8 g. No patients went untreated, and the abstract does not mention side effects.",
+     "text": "Patients drank 120 mL a day for one month. At 1.04 g per mL, our estimate, that is 124.8 g. No patients went untreated, and the abstract does not mention side effects.",
      "claims": [
       "s13-dose"
      ]
@@ -188,7 +188,7 @@
      "grams": 124.8,
      "kind": "trial",
      "label": "Highest stated dose in people",
-     "text": "Patients drank 120 mL a day for one month, about 124.8 g. No patients went untreated, and the abstract does not mention side effects.",
+     "text": "Patients drank 120 mL a day for one month. At 1.04 g per mL, our estimate, that is 124.8 g. No patients went untreated, and the abstract does not mention side effects.",
      "claims": [
       "s13-dose"
      ]

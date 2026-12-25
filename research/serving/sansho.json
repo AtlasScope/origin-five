@@ -1,0 +1,84 @@
+{
+ "id": "sansho",
+ "trials": [],
+ "measures": {
+  "calcium": "pericarp",
+  "iron": "pericarp",
+  "potassium": "pericarp",
+  "magnesium": "pericarp",
+  "vitc": "pericarp"
+ },
+ "supplyGrade": "B",
+ "supplyWhy": "Japan's farm ministry publishes the harvest by prefecture. The newest count is 2023, and it is less than half of 2014.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.07,
+     "kind": "rule",
+     "label": "Usual level on the industry list",
+     "text": "The flavor industry's list gives 200 ppm as the usual level of Szechuan pepper extract in soft drinks, or about 0.07 g in a can. Sansho is one of its source plants. This is not an FDA rule.",
+     "claims": [
+      "fema-drink",
+      "fema-id"
+     ]
+    },
+    {
+     "grams": 0.14,
+     "kind": "rule",
+     "label": "Maximum on the industry list",
+     "text": "The same list gives 400 ppm as the maximum in soft drinks, or 0.14 g in a can.",
+     "claims": [
+      "fema-drink",
+      "fema-id"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#f1eedb",
+    "word": "Nearly clear, faint haze",
+    "basis": "drawn",
+    "text": "We found no color reading for a sansho soda. FDA's letter calls one extract a pale yellow liquid. The emulsion that lasted in acid was milky, so we drew a faint haze.",
+    "claims": [
+     "fda-look",
+     "e-milky"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [],
+   "look": {
+    "hex": "#e3d3a4",
+    "word": "Fruit color with fine specks",
+    "basis": "drawn",
+    "text": "We found no color reading for sansho in a smoothie. The fruit would set the color, and 0.3 g of ground peel would show as fine specks. The shade here is ours."
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.15,
+     "kind": "process",
+     "label": "Fat went stale more slowly",
+     "text": "In a cooked, dried chicken sausage, 0.5% ground sansho left a marker of rancidity 44% lower than in plain sausage. The test was on meat, not a baked snack.",
+     "claims": [
+      "c-dose",
+      "c-control",
+      "c-half"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#c39a63",
+    "word": "Toasted tan, dark specks",
+    "basis": "drawn",
+    "text": "We found no color reading for a baked snack. In a dried chicken sausage, 0.5% ground sansho made the meat slightly darker. The shade here is ours.",
+    "claims": [
+     "c-dose",
+     "c-light0",
+     "c-light5"
+    ]
+   }
+  }
+ }
+}

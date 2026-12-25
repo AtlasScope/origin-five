@@ -8,6 +8,7 @@ import { robustness } from '../engine/robust.ts'
 import { CRITERIA, DEFAULTS, type BriefId } from '../engine/types.ts'
 import { DAILY_VALUE, type Nutrient } from '../engine/units.ts'
 import { Bench } from './Bench'
+import { Fading } from './Fading'
 import { Globe, loadGeo, type Pin } from '../globe/Globe'
 import { Knife } from '../press/Knife'
 import { Molecule, type Shape } from '../press/Molecule'
@@ -31,7 +32,7 @@ export function ExhibitPage({ id }: { id: string }) {
   const order = useMemo(() => rank(ENTRIES, brief, DEFAULTS), [brief])
   const seq = [...order.filter((r) => r.open), ...order.filter((r) => !r.open)].map((r) => r.id), rest = PLATES.map((r) => r.id).filter((r) => !seq.includes(r)), all = [...seq, ...rest], next = all[(all.indexOf(id) + 1) % all.length]
   if (!p) return <div className="wrap"><h1>No such plate</h1><p><a href="#/">Back to the atlas</a></p></div>
-  const stops = useMemo(() => (x ? [['inside', 'What is inside'], ['bench', 'One serving'], x.color && ['acid', 'Acid and color'], ['behaves', 'Behavior'], ['people', 'People'], ['safety', 'Safety'], ['rules', 'Rules'], ['places', 'Growing'], ['unknown', 'Unknowns'], ['sources', 'Sources']].filter((s): s is string[] => !!s).map(([id, name]) => ({ id, name })) : []), [x])
+  const stops = useMemo(() => (x ? [['inside', 'What is inside'], ['bench', 'One serving'], x.color && ['acid', 'Acid and color'], x.fading && ['fading', 'Fading'], ['behaves', 'Behavior'], ['people', 'People'], ['safety', 'Safety'], ['rules', 'Rules'], ['places', 'Growing'], ['unknown', 'Unknowns'], ['sources', 'Sources']].filter((s): s is string[] => !!s).map(([id, name]) => ({ id, name })) : []), [x])
   const words = LABELS[id] ?? { whole: `${p.name}, whole`, section: `${p.name}, cut open` }
   const head = (
     <div className="ex-first">
@@ -53,6 +54,7 @@ export function ExhibitPage({ id }: { id: string }) {
         <Inside x={x} />
         <Bench x={x} />
         {x.color && <Suspense fallback={<div className="acid-wait" />}><Acid id={p.id} name={p.name} data={x.color} /></Suspense>}
+        {x.fading && <Fading x={x} />}
         <div className="ex-rest wrap">
           <Behavior x={x} /><People x={x} brief={brief} /><Safety x={x} /><Rules x={x} brief={brief} /><Places x={x} /><div><Tradition x={x} /><Unknown x={x} /></div><Second x={x} /><Sources x={x} />
         </div>

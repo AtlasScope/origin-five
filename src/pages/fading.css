@@ -1,0 +1,24 @@
+/* How long the color lasted: published storage tests on one log scale of days. */
+.fading { margin-top: 72px }
+.fading header p { margin-top: 8px; max-width: 36em }
+.fade-axis { position: relative; height: 20px; margin-top: 26px; color: var(--ink-2) } .fade-axis span { position: absolute; transform: translateX(-50%); white-space: nowrap } .fade-axis span:last-child { transform: translateX(-78%) }
+.fade-track { position: relative; height: 30px } .fade-track::before { content: ''; position: absolute; inset: 14.5px 0 auto; height: 1px; background: var(--rule) }
+.fade-tick { position: absolute; top: 9px; bottom: 9px; width: 1px; background: var(--rule) }
+.fade-at { position: absolute; top: 0; height: 30px; display: block }
+.fade-pt { width: 18px; height: 18px; overflow: visible } .fade-pt path { fill: var(--tint, var(--rule)); stroke: var(--ink); stroke-width: 1.4; stroke-linejoin: round } .fade-pt.open path { fill: var(--paper) } .fade-at .fade-pt { position: absolute; left: -9px; top: 6px }
+.fade-bar { display: block; height: 12px; background: var(--tint, var(--rule)); border: 1.4px solid var(--ink) } .fade-bar.open { background: var(--paper) } .fade-at .fade-bar { margin-top: 9px }
+.fade-own { border-top: 1px solid var(--ink) } .fade-own li { padding: 8px 0 12px } .fade-own li + li { border-top: 1px solid var(--rule-2) }
+.fade-days b { font-weight: 600; font-size: 22px; font-variant-numeric: lining-nums tabular-nums } .fade-days > span { font-size: 16px; color: var(--ink-2) }
+.fading h3 { font-size: 21px; margin-top: 18px; padding-bottom: 8px } .fade-rest { border-block: 1px solid var(--ink) } .fade-rest li { padding: 6px 0 2px } .fade-rest li + li { border-top: 1px solid var(--rule-2) } .fade-rest .fade-bar { background: color-mix(in srgb, var(--tint) 46%, transparent) } .fade-rest .fade-bar.open { background: none }
+.fade-rest a { display: inline-flex; min-height: 44px; margin-block: -8px -10px; align-items: center; font-size: 19px; text-decoration-thickness: 1px; text-underline-offset: 0.16em }
+.fade-key { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px } .fade-key li { display: inline-flex; align-items: center; gap: 7px } .fade-key .fade-bar { width: 30px } .fade-key .fade-pt { width: 16px; height: 16px }
+.fade-out { margin-top: 14px; max-width: 62em }
+@media (min-width: 620px) {
+  .fade-axis { margin-left: 220px } .fade-own li { padding: 8px 0 12px 220px } .fade-rest li { display: grid; grid-template-columns: 220px 1fr; align-items: center; padding: 3px 0 } .fade-rest a { margin-block: -4px }
+}
+@media (min-width: 1000px) and (min-height: 521px) {
+  .fading { margin-top: 110px; max-width: 1480px } .fading header p { font-size: 22px; margin-top: 12px }
+  .fade-chart { --say: 470px } .fade-axis { margin: 34px 0 0 calc(var(--say) + 40px) } .fade-own li { display: grid; grid-template-columns: var(--say) 1fr; column-gap: 40px; align-items: center; padding: 11px 0 } .fade-own .fade-track { grid-column: 2; grid-row: 1 } .fade-own li > div:last-child { grid-column: 1; grid-row: 1 }
+  .fade-rest li { grid-template-columns: var(--say) 1fr; column-gap: 40px; padding: 4px 0 } .fading h3 { margin-top: 26px }
+}
+@media print { .fading { break-inside: avoid } }
