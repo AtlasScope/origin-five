@@ -70,13 +70,13 @@
 "tiles": 4
 },
 "finger-lime-section": {
-"w": 640,
-"h": 640,
+"w": 1000,
+"h": 1200,
 "tiles": 4
 },
 "finger-lime-whole": {
-"w": 640,
-"h": 640,
+"w": 1000,
+"h": 1200,
 "tiles": 4
 },
 "gac-section": {
