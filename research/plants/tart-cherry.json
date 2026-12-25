@@ -20,7 +20,7 @@
    "nass-mi",
    "nass-us",
    "it-processed",
-   "malic-juice",
+   "malic-range",
    "fdc-k",
    "juice-clear",
    "how12-res",
@@ -181,7 +181,7 @@
   {
    "name": "Cyanidin 3-glucosylrutinoside",
    "job": "The main red pigment: 62.8% of the total on average across 21 cultivars.",
-   "pubchemCid": null,
+   "pubchemCid": 56671053,
    "signature": true,
    "claims": [
     "pig-main"
@@ -190,7 +190,7 @@
   {
    "name": "Cyanidin 3-rutinoside",
    "job": "The second red pigment, 27.0% of the total on average.",
-   "pubchemCid": null,
+   "pubchemCid": 441674,
    "signature": false,
    "claims": [
     "pig-main"
@@ -202,14 +202,14 @@
    "pubchemCid": 525,
    "signature": false,
    "claims": [
-    "malic-juice",
-    "malic-range"
+    "malic-range",
+    "tsta"
    ]
   },
   {
    "name": "Benzaldehyde",
    "job": "The almond-like note that says cherry.",
-   "pubchemCid": null,
+   "pubchemCid": 240,
    "signature": false,
    "claims": [
     "aroma"
@@ -218,7 +218,7 @@
   {
    "name": "Sorbitol",
    "job": "A sugar alcohol. Foods that may bring 50 g a day must carry a laxative notice.",
-   "pubchemCid": null,
+   "pubchemCid": 5780,
    "signature": false,
    "claims": [
     "sorb-mont",
@@ -228,7 +228,7 @@
   {
    "name": "Melatonin",
    "job": "The reason it is sold for sleep. One lab found it in the fruit. Two later labs did not.",
-   "pubchemCid": null,
+   "pubchemCid": 896,
    "signature": false,
    "claims": [
     "mel-13",
@@ -244,18 +244,17 @@
    "nutrient": "potassium",
    "form": "Undiluted concentrate",
    "subject": "whole food",
-   "min": 382,
-   "max": 902,
+   "min": 508,
+   "max": 1200,
    "typical": null,
-   "unit": "mg/100 g",
+   "unit": "mg/100 mL",
    "basis": "as sold",
    "n": "5 US brands",
    "method": "Makers' label values in the USDA branded food file",
    "year": 2022,
-   "converted": "Labels give 508 to 1200 mg per 100 mL. Divided by 1.33 g/mL, the usual density near 68 °Brix.",
    "claims": [
-    "label-lo",
-    "label-hi"
+    "label-hi",
+    "label-lo"
    ]
   },
   {
@@ -313,22 +312,39 @@
    ]
   },
   {
-   "id": "antho-trials",
-   "what": "Anthocyanins credited to the same 60 mL daily dose",
-   "form": "One brand of concentrate in two trials",
+   "id": "antho-trial",
+   "what": "Anthocyanins in 30 mL, first credited, then tested",
+   "form": "One brand of concentrate used in many trials",
    "subject": "whole food",
-   "min": 15.4,
-   "max": 547,
+   "min": 7,
+   "max": 273,
    "typical": null,
    "unit": "other",
-   "unitText": "mg per 60 mL",
+   "unitText": "mg per 30 mL",
    "basis": "as sold",
-   "n": "2 trial reports",
-   "method": "pH differential for the low value, HPLC for the high one",
-   "year": 2021,
+   "as": "cyanidin 3-glucoside",
+   "n": "1 brand",
+   "method": "pH differential for the low value; the high one is quoted from older papers",
+   "year": 2019,
    "claims": [
-    "dose-15",
-    "dose-547"
+    "conc-273"
+   ]
+  },
+  {
+   "id": "half-concentrate",
+   "what": "Half-life of the main red pigment at 4 to 24 °C",
+   "form": "Concentrate, 55 °Brix",
+   "subject": "whole food",
+   "min": 77,
+   "max": 80,
+   "typical": null,
+   "unit": "days",
+   "basis": "as sold",
+   "method": "First-order fit over 5 months",
+   "year": 2015,
+   "claims": [
+    "conc-half",
+    "conc-55"
    ]
   },
   {
@@ -556,23 +572,6 @@
    ]
   },
   {
-   "id": "malic-juice",
-   "what": "Malic acid",
-   "form": "Sour cherry juice",
-   "subject": "finished serving",
-   "min": 1.2,
-   "max": 2.7,
-   "typical": null,
-   "unit": "other",
-   "unitText": "g/100 mL",
-   "basis": "solution",
-   "method": "Literature and Russian industry data",
-   "year": 2018,
-   "claims": [
-    "malic-juice"
-   ]
-  },
-  {
    "id": "antho-mont",
    "what": "Anthocyanins, Montmorency",
    "form": "Fresh fruit, grown in Poland",
@@ -766,6 +765,22 @@
    ]
   },
   {
+   "id": "water-frozen",
+   "what": "Water",
+   "form": "Frozen fruit, unsweetened",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 87.2,
+   "unit": "g/100 g",
+   "basis": "as sold",
+   "method": "USDA, method not listed",
+   "year": 2019,
+   "claims": [
+    "frozen-water"
+   ]
+  },
+  {
    "id": "fiber-frozen",
    "what": "Fiber",
    "nutrient": "fiber",
@@ -851,6 +866,135 @@
    ]
   },
   {
+   "id": "aw-dried",
+   "what": "Water activity",
+   "form": "Unsweetened fruit, vacuum dried at 40 to 80 °C",
+   "subject": "whole food",
+   "min": 0.232,
+   "max": 0.521,
+   "typical": null,
+   "unit": "other",
+   "unitText": "water activity",
+   "basis": "as sold",
+   "n": "10 dryings",
+   "method": "Water activity meter",
+   "year": 2023,
+   "claims": [
+    "vac-aw"
+   ]
+  },
+  {
+   "id": "moisture-dried",
+   "what": "Moisture",
+   "form": "Unsweetened fruit, vacuum dried at 40 to 80 °C",
+   "subject": "whole food",
+   "min": 10.4,
+   "max": 22.91,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "n": "10 dryings",
+   "method": "Lab moisture test, table value",
+   "year": 2023,
+   "claims": [
+    "vac-40",
+    "vac-80"
+   ]
+  },
+  {
+   "id": "antho-vacuum",
+   "what": "Anthocyanins",
+   "form": "Unsweetened fruit, vacuum dried at 40 to 80 °C",
+   "subject": "whole food",
+   "min": 693,
+   "max": 892,
+   "typical": null,
+   "unit": "mg/100 g",
+   "basis": "dry",
+   "as": "cyanidin 3-glucoside",
+   "n": "10 dryings",
+   "method": "pH differential",
+   "year": 2023,
+   "claims": [
+    "vac-pig-lo",
+    "vac-pig-hi"
+   ]
+  },
+  {
+   "id": "antho-extruded",
+   "what": "Anthocyanins after extrusion at 120 °C",
+   "form": "Rice flour with 10 or 20% sour cherry pomace",
+   "subject": "finished serving",
+   "min": 4.7,
+   "max": 5.3,
+   "typical": null,
+   "unit": "mg/100 g",
+   "basis": "dry",
+   "as": "cyanidin 3-glucoside",
+   "n": "2 mixes",
+   "method": "Spectrophotometer",
+   "year": 2020,
+   "claims": [
+    "ext-pig"
+   ]
+  },
+  {
+   "id": "haze-nectar",
+   "what": "Haze, new and after 168 days at 20 °C",
+   "form": "Still nectar, 35% juice, pH 3.21",
+   "subject": "finished serving",
+   "min": 2.95,
+   "max": 5.15,
+   "typical": null,
+   "unit": "other",
+   "unitText": "NTU",
+   "basis": "solution",
+   "n": "1 nectar, sweetened with sucrose",
+   "method": "Turbidimeter",
+   "year": 2018,
+   "claims": [
+    "nec-haze0",
+    "nec-haze168"
+   ]
+  },
+  {
+   "id": "ph-smoothie",
+   "what": "Acidity",
+   "form": "Smoothie, half sour cherry juice, half carrot puree",
+   "subject": "finished serving",
+   "min": 3.89,
+   "max": 4.06,
+   "typical": null,
+   "unit": "pH",
+   "basis": "solution",
+   "n": "4 carrot colors",
+   "method": "pH meter",
+   "year": 2023,
+   "claims": [
+    "smo-lo",
+    "smo-hi"
+   ]
+  },
+  {
+   "id": "half-yogurt",
+   "what": "Half-life of the red pigment at 5 °C in the dark",
+   "form": "Stirred yogurt, 20% sour cherry preparation, pH 4.01",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 6.7,
+   "unit": "other",
+   "unitText": "weeks",
+   "basis": "as sold",
+   "method": "First-order fit over 8 weeks",
+   "year": 2019,
+   "claims": [
+    "yog-half",
+    "yog-ph",
+    "yog-dark"
+   ]
+  },
+  {
    "id": "half-nectar",
    "what": "Half-life of the red pigment at 20 °C",
    "form": "Still nectar, 35% juice, pH 3.21",
@@ -933,13 +1077,32 @@
     ]
    },
    {
-    "text": "Montmorency fruit held 30 mg of pigment per 100 g in that study, against an average of 83 mg and a top value of 131 mg.",
+    "text": "Reports on Montmorency fruit differ about sixfold. Polish fruit held 30 mg of pigment per 100 g. Frozen Michigan fruit held 15,204 ppm dry, about 195 mg per 100 g at USDA's water content.",
     "subject": "whole food",
     "level": "composition",
     "claims": [
      "pig-mont",
-     "pig-avg",
-     "pig-range"
+     "ohio-forms",
+     "frozen-water"
+    ]
+   },
+   {
+    "text": "Four retail concentrates held 1.5 to 14.3 mg of anthocyanins per 30 mL, almost a tenfold spread. One was labeled 320 mg and measured 4.0.",
+    "subject": "whole food",
+    "level": "composition",
+    "claims": [
+     "serv-lo",
+     "serv-hi",
+     "serv-label"
+    ]
+   },
+   {
+    "text": "Trial papers often repeat a pigment figure instead of testing. A 2021 review found 17 that copied it from older studies, presumably of other batches. One brand was credited with 273 mg per 30 mL and tested at 7.",
+    "subject": "whole food",
+    "level": "composition",
+    "claims": [
+     "dose-reuse",
+     "conc-273"
     ]
    },
    {
@@ -952,11 +1115,14 @@
     ]
    },
    {
-    "text": "In cookie dough, an extract of cherry pomace turned the dough grey-blue.",
-    "subject": "extract",
+    "text": "Red goes wrong in dough. Protected cherry pomace extract turned cookie dough grey-blue. Cherry powder left a printed snack, dried at 60 °C, darker and less red than the plain one.",
+    "subject": "finished serving",
     "level": "process",
     "claims": [
-     "dough"
+     "dough",
+     "prt-red",
+     "prt-dark",
+     "prt-dry"
     ]
    }
   ],
@@ -995,11 +1161,22 @@
     "claims": [
      "brix-68"
     ]
+   },
+   {
+    "text": "A 35% juice nectar stayed fairly clear. Haze was 2.95 NTU when new and 5.15 after 168 days at 20 °C. A new strawberry nectar in the same study measured 27.6.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "nec-haze0",
+     "nec-haze168",
+     "nec-berry",
+     "nec-store"
+    ]
    }
   ],
   "stability": [
    {
-    "text": "In a still nectar with 35% juice at pH 3.21 and 20 °C, half the red pigment was gone in 104 to 131 days. Color density lasted longer, with a half-life of 247 to 433 days.",
+    "text": "In a still nectar with 35% juice at pH 3.21 and 20 °C, half the red pigment was gone in 104 to 131 days. Color density halved in 247 to 433 days. The paper does not mention light or the package.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -1007,26 +1184,54 @@
      "nec-ph",
      "nec-half",
      "nec-cd-lo",
-     "nec-cd-hi"
+     "nec-cd-hi",
+     "nec-store"
     ]
    },
    {
-    "text": "Cloudy juices from 25 cultivars lost half their pigment in 65 to 189 days at 4 °C and in 46 to 112 days at 30 °C. The authors still called the red color stable.",
+    "text": "Cloudy juices from 25 cultivars, pH 3.2 to 3.7 in glass jars, lost half their pigment in 65 to 189 days at 4 °C and in 46 to 112 at 30 °C. The authors still called the red stable.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "cloudy-half",
-     "cloudy-red"
+     "cloudy-red",
+     "cloudy-ph",
+     "cloudy-jar"
     ]
    },
    {
-    "text": "Pasteurized juice lost 58.4% of its pigment in 12 months at 20 °C in the dark. With added ascorbic acid the loss was 19.7%, and with acerola 2.6%.",
+    "text": "Juice heated to 86 °C and kept dark in bags at pH 3.33 lost 58.4% of its pigment in 12 months at 20 °C. With ascorbic acid it lost 19.7%, and with acerola 2.6%. Yet the acerola juice drifted most in color.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "asep-58",
      "asep-dark",
-     "asep-acerola"
+     "asep-heat",
+     "asep-bag",
+     "asep-ph",
+     "asep-acerola",
+     "asep-color"
+    ]
+   },
+   {
+    "text": "Concentrate fades too. At 55 °Brix the main pigment halved in 80 days at 4 °C and 77 at 24 °C. There, ascorbic acid did harm at 45 °C, the reverse of the juice result.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "conc-half",
+     "conc-55",
+     "conc-asc"
+    ]
+   },
+   {
+    "text": "In stirred yogurt at pH 4.0, kept dark at 5 °C, sour cherry pigment halved in 6.7 weeks. Blueberry took 19.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "yog-half",
+     "yog-ph",
+     "yog-dark",
+     "yog-20"
     ]
    },
    {
@@ -1072,11 +1277,47 @@
     ]
    },
    {
-    "text": "Processing costs pigment. On a dry basis one Michigan farm's sweetened dried cherries held 691 ppm of anthocyanins, its concentrate 2,852 and its frozen fruit 15,204.",
+    "text": "Soaking the fruit in sugar first makes dried cherries more acceptable to eat, but a 2016 study says it causes serious pigment losses.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "inf-loss"
+    ]
+   },
+   {
+    "text": "One Michigan grower's products, tested dry and not from one batch: frozen fruit 15,204 ppm of anthocyanins, concentrate 2,852, sweetened dried cherries 691.",
     "subject": "whole food",
     "level": "composition",
     "claims": [
-     "ohio-forms"
+     "ohio-forms",
+     "ohio-src"
+    ]
+   },
+   {
+    "text": "Vacuum drying at 80 °C kept as much pigment as at 40 °C, about 700 to 800 mg per 100 g dry. It left 10 to 12% moisture instead of 20 to 23%.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "vac-pig40",
+     "vac-pig80",
+     "vac-40",
+     "vac-80"
+    ]
+   },
+   {
+    "text": "Rice flour extruded at 120 °C with 10 or 20% cherry pomace held 4.7 and 5.3 mg of pigment per 100 g, more than at 80 °C. The paper gives no starting amount, so the loss is unknown.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ext-pig"
+    ]
+   },
+   {
+    "text": "Freeze-dried sour cherries kept good quality for 6 months at 4 and 20 °C in laminate packs.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "frz-6mo"
     ]
    },
    {
@@ -1100,7 +1341,7 @@
    "duration": "7 days",
    "outcome": "Sleep time and quality",
    "result": "favorable",
-   "text": "Sleep lasted longer and was better than with placebo. A later paper puts the gain at 34 minutes. Melatonin in urine rose. We could read only the abstract.",
+   "text": "Sleep lasted longer and was better than with placebo. A later paper puts the gain at 34 minutes. The body took in more melatonin.",
    "claims": [
     "how12-n",
     "how12-res",
@@ -1131,25 +1372,26 @@
    "design": "Randomized, double-blind, placebo, crossover",
    "n": 8,
    "population": "Adults over 50 with insomnia",
-   "dose": "100% juice, 240 mL twice a day",
+   "dose": "Tart cherry juice, 240 mL twice a day",
    "duration": "14 days",
    "outcome": "Sleep time in a sleep lab",
    "result": "mixed",
-   "text": "Lab-measured sleep rose by 84 minutes in the 8 people who finished. Most questionnaires showed no difference. The Cherry Marketing Institute supplied the juice.",
+   "text": "Lab-measured sleep rose by 84 minutes in the 8 people who finished. Other questionnaires showed no difference. The Cherry Marketing Institute funded the trial and supplied the juice.",
    "claims": [
     "los-res",
     "los-neg",
     "los-dose",
-    "los-paid"
+    "los-paid",
+    "los-fund"
    ]
   },
   {
    "subject": "finished serving",
    "controlled": true,
-   "design": "Randomized, placebo, four groups",
+   "design": "Placebo-controlled, four groups",
    "n": 44,
-   "population": "Healthy adults",
-   "dose": "100% juice, 240 mL twice a day, or two capsules a day",
+   "population": "Adults who kept a sleep record",
+   "dose": "Juice, 240 mL twice a day, or two powder capsules a day",
    "duration": "30 days",
    "outcome": "Sleep time, sleep quality, blood pressure",
    "result": "null",
@@ -1238,14 +1480,16 @@
    "design": "Randomized, placebo, six groups",
    "n": 48,
    "population": "Adults; the abstract gives no detail",
-   "dose": "100% juice, 240 mL, or 480 mg capsules, once or twice a day",
+   "dose": "Juice, 240 mL, or 480 mg powder capsules, once or twice a day",
    "duration": "48 hours",
    "outcome": "Blood urate, CRP",
    "result": "mixed",
-   "text": "Urate dipped by about 8% for hours, then the effect faded even as dosing went on. Inflammation markers did not change.",
+   "text": "Urate dipped for up to 24 hours after a capsule but only 2 hours after a single juice. The average dip was 8% and did not last as dosing went on. The inflammation marker CRP did not change.",
    "claims": [
     "hil-8",
+    "hil-1",
     "hil-res",
+    "hil-crp",
     "hil-dose"
    ]
   },
@@ -1256,7 +1500,7 @@
    "n": 12,
    "population": "Healthy adults",
    "dose": "Concentrate, 30 mL in 250 mL, once",
-   "duration": "24 hours",
+   "duration": "Single dose, followed 24 hours",
    "outcome": "Blood urate, blood pressure, CRP",
    "result": "null",
    "text": "Nothing differed from water. The authors say normal daily swings may explain earlier short-term benefits seen without a control drink.",
@@ -1264,6 +1508,21 @@
     "l26-res",
     "l26-dose",
     "l26-why"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": false,
+   "design": "Not stated in the review we could read",
+   "n": null,
+   "population": "Not stated in the review",
+   "dose": "Concentrate, 30 mL once or twice a day",
+   "duration": "2 days",
+   "outcome": "Blood and urine urate",
+   "result": "favorable",
+   "text": "The paper is closed. A 2021 review lists lower urate in blood and more in urine. We could not check the design, so it is marked uncontrolled.",
+   "claims": [
+    "rev-urate"
    ]
   },
   {
@@ -1284,20 +1543,21 @@
    ]
   },
   {
-   "subject": "extract",
+   "subject": "whole food",
    "controlled": true,
    "design": "Randomized, open-label, three groups",
    "n": 282,
    "population": "Men with gout starting urate-lowering medicine",
-   "dose": "Citrate mixture with tart cherry; the abstract gives no amount",
+   "dose": "Citrate mixture with 25% tart cherry powder, 3.5 g twice a day",
    "duration": "12 weeks",
    "outcome": "Blood urate, urine pH",
    "result": "null",
-   "text": "Urate fell just as much with plain citrate or baking soda. All groups also took the drug febuxostat.",
+   "text": "Urate fell just as much with plain citrate or baking soda. Everyone also took the urate drug febuxostat, so this says little about cherry alone.",
    "claims": [
     "cit-res",
     "cit-n",
-    "cit-cit"
+    "cit-cit",
+    "cit-dose"
    ]
   },
   {
@@ -1307,7 +1567,7 @@
    "n": 15,
    "population": "Men with early high blood pressure",
    "dose": "Concentrate, 60 mL once",
-   "duration": "8 hours",
+   "duration": "Single dose, followed 8 hours",
    "outcome": "Systolic blood pressure",
    "result": "favorable",
    "text": "Systolic pressure fell for a few hours after one drink. The Cherry Marketing Institute helped pay for it.",
@@ -1325,7 +1585,7 @@
    "n": 27,
    "population": "Adults aged 45 to 60",
    "dose": "Concentrate, 60 mL once",
-   "duration": "5 hours",
+   "duration": "Single dose, followed 5 hours",
    "outcome": "Blood pressure, thinking tests, mood",
    "result": "mixed",
    "text": "Systolic pressure was 6 mmHg lower than placebo at one hour. Thinking tests and mood did not change.",
@@ -1346,17 +1606,18 @@
    "duration": "3 months",
    "outcome": "Blood pressure, artery function, blood fats, glucose",
    "result": "null",
-   "text": "No difference from placebo on any heart or metabolic marker. The Cherry Marketing Institute supplied the concentrate.",
+   "text": "No difference from placebo on any heart or metabolic marker. The trade's Cherry Research Committee helped pay for it.",
    "claims": [
     "kim-dose",
     "kim-res",
-    "kim-paid"
+    "kim-paid",
+    "kim-fund"
    ]
   },
   {
    "subject": "finished serving",
    "controlled": true,
-   "design": "Randomized, double-blind, placebo",
+   "design": "Double-blind, placebo, two groups",
    "n": 50,
    "population": "Middle-aged adults",
    "dose": "Concentrate, 30 mL twice a day",
@@ -1379,10 +1640,11 @@
    "duration": "28 days",
    "outcome": "Blood pressure, artery stiffness",
    "result": "null",
-   "text": "Neither blood pressure nor artery stiffness changed.",
+   "text": "Neither blood pressure nor artery stiffness changed. The Cherry Marketing Institute helped pay for it.",
    "claims": [
     "kp-dose",
-    "kp-res"
+    "kp-res",
+    "kp-paid"
    ]
   },
   {
@@ -1390,7 +1652,7 @@
    "controlled": true,
    "design": "Randomized, placebo, three groups",
    "n": 45,
-   "population": "Healthy adults",
+   "population": "Adults",
    "dose": "Concentrate, 60 mL a day",
    "duration": "20 days",
    "outcome": "Systolic blood pressure",
@@ -1433,7 +1695,8 @@
    "text": "Average blood pressure over 24 hours was lower than with placebo, and so were fasting glucose and cholesterol.",
    "claims": [
     "des-res",
-    "des-n"
+    "des-n",
+    "des-glu"
    ]
   },
   {
@@ -1442,15 +1705,20 @@
    "design": "Randomized, matched drink",
    "n": 37,
    "population": "Adults aged 65 to 80",
-   "dose": "100% juice, 480 mL a day",
+   "dose": "Concentrate, 68 mL in 412 mL of water a day",
    "duration": "12 weeks",
-   "outcome": "Blood pressure, LDL, glucose",
+   "outcome": "Blood pressure, LDL, glucose, CRP",
    "result": "mixed",
-   "text": "Systolic pressure and LDL cholesterol were lower. Glucose, triglycerides and BMI ended higher than in the control group.",
+   "text": "Systolic pressure, LDL and CRP were lower. Glucose, triglycerides and BMI ended higher, though the control drink had as much sugar. Contentment with memory rose. The trade's Cherry Research Committee paid for it.",
    "claims": [
     "cha-dose",
+    "cha-conc",
     "cha-pos",
-    "cha-neg"
+    "cha-neg",
+    "cha-match",
+    "cha-crp",
+    "cha-mem",
+    "cha-paid"
    ]
   },
   {
@@ -1459,7 +1727,7 @@
    "design": "Randomized, single-blind, placebo",
    "n": 19,
    "population": "Adults with metabolic syndrome",
-   "dose": "100% juice, 240 mL twice a day",
+   "dose": "Tart cherry juice, 240 mL twice a day",
    "duration": "12 weeks",
    "outcome": "Blood pressure, artery stiffness, blood markers",
    "result": "mixed",
@@ -1480,11 +1748,169 @@
    "duration": "4 weeks",
    "outcome": "Gut bacteria, glucose control, inflammation",
    "result": "null",
-   "text": "Gut bacteria, glucose control and inflammation markers did not change.",
+   "text": "Gut bacteria, glucose control and inflammation markers did not change. The Cherry Marketing Institute paid for it.",
    "claims": [
     "lea-res",
     "lea-n",
-    "lea-dose"
+    "lea-dose",
+    "lea-paid"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized, placebo, four groups",
+   "n": 58,
+   "population": "Healthy adults",
+   "dose": "Concentrate, 1 oz in 7 oz of water twice a day, or two powder capsules a day",
+   "duration": "30 days",
+   "outcome": "Gut bacteria, inflammation, glucose control",
+   "result": "null",
+   "text": "No effect on gut bacteria, inflammation or glucose. Dose and length match the 44-person sleep study above, so it is probably the same trial. The Cherry Marketing Institute paid for it.",
+   "claims": [
+    "mic-res",
+    "mic-n",
+    "mic-arms",
+    "mic-dose",
+    "mic-two",
+    "mic-paid"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized, placebo, crossover",
+   "n": 11,
+   "population": "Healthy adults",
+   "dose": "Concentrate, 30 mL twice a day",
+   "duration": "20 days",
+   "outcome": "Fat burning, blood pressure, blood fats, glucose",
+   "result": "null",
+   "text": "Nothing differed from placebo at rest or in exercise. HDL cholesterol fell late in the cherry phase only.",
+   "claims": [
+    "fox-res",
+    "fox-n",
+    "fox-dose",
+    "fox-hdl"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": false,
+   "design": "Not stated in the review we could read",
+   "n": null,
+   "population": "Not stated in the review",
+   "dose": "Concentrate, 30 mL, or cherry capsules, once",
+   "duration": "Single dose",
+   "outcome": "Insulin, systolic blood pressure",
+   "result": "favorable",
+   "text": "The paper is closed. A 2021 review lists lower insulin and systolic pressure. We could not check the design, so it is marked uncontrolled.",
+   "claims": [
+    "rev-insulin"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo, crossover",
+   "n": 12,
+   "population": "Inactive, overweight middle-aged men",
+   "dose": "Cherry powder capsules, 235 mg of anthocyanins a day",
+   "duration": "4 weeks",
+   "outcome": "Artery widening after blood flow was cut off",
+   "result": "favorable",
+   "text": "Forty-five minutes after an arm cuff was released, artery function was back to normal with cherry but not with placebo.",
+   "claims": [
+    "fmd-n",
+    "fmd-dose",
+    "fmd-res"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Double-blind, placebo, crossover",
+   "n": 12,
+   "population": "Adults aged 61 to 75",
+   "dose": "Juice blend, 240 mL twice a day",
+   "duration": "14 days",
+   "outcome": "A blood marker of fat oxidation",
+   "result": "favorable",
+   "text": "After blood flow to the arm was cut off and restored, the oxidation marker rose less with the cherry drink. CherryPharm, the maker, gave a grant.",
+   "claims": [
+    "old-n",
+    "old-dose",
+    "old-rev",
+    "old-res",
+    "old-paid"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized, placebo, crossover",
+   "n": 10,
+   "population": "Adults with overweight or obesity",
+   "dose": "100% juice, 240 mL a day",
+   "duration": "4 weeks",
+   "outcome": "Inflammation markers",
+   "result": "mixed",
+   "text": "One marker, ESR, was lower than with the placebo drink. The usual marker, hsCRP, did not change.",
+   "claims": [
+    "esr-n",
+    "esr-dose",
+    "esr-pos",
+    "esr-neg"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized, placebo, crossover",
+   "n": 12,
+   "population": "Men of normal weight",
+   "dose": "Montmorency cherry with a 60 g fat meal; the abstract gives no amount",
+   "duration": "Single meals, followed 3 hours",
+   "outcome": "Blood fats and antioxidant capacity after a meal",
+   "result": "mixed",
+   "text": "Antioxidant capacity of the blood was higher with cherry. Blood fats were better only when cherry was paired with exercise the day before.",
+   "claims": [
+    "fat-n",
+    "fat-ox",
+    "fat-res"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized crossover against plain muffins",
+   "n": null,
+   "population": "Healthy adults; the abstract gives no number",
+   "dose": "Muffins with 20 or 30% cherry pomace in place of flour",
+   "duration": "Single test meals",
+   "outcome": "Blood sugar and fullness after eating",
+   "result": "favorable",
+   "text": "Peak blood sugar was 0.40 to 0.60 mmol/L lower than after plain muffins. Tasters accepted up to 30% pomace. Pomace is the pressed skin and pulp, not the juice.",
+   "claims": [
+    "muf-des",
+    "muf-glu",
+    "muf-30"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": false,
+   "design": "Before and after; no control group mentioned",
+   "n": null,
+   "population": "Adults; the abstract gives no number",
+   "dose": "Tart cherry juice, 8 oz a day",
+   "duration": "5 days",
+   "outcome": "Gut bacteria",
+   "result": "mixed",
+   "text": "Gut bacteria moved in opposite directions, depending on what people started with. The abstract mentions no placebo.",
+   "claims": [
+    "gut-des",
+    "gut-res"
    ]
   },
   {
@@ -1497,10 +1923,11 @@
    "duration": "8 days",
    "outcome": "Arm strength after hard exercise",
    "result": "favorable",
-   "text": "Strength loss over four days was 4% with the cherry drink and 22% with placebo. Each man was tested on both drinks.",
+   "text": "Strength loss over four days was 4% with the cherry drink and 22% with placebo. The authors each owned 2.5% of the company that made the drink.",
    "claims": [
     "con-dose",
-    "con-res"
+    "con-res",
+    "con-paid"
    ]
   },
   {
@@ -1552,7 +1979,7 @@
    "claims": [
     "bow-res",
     "bow-n",
-    "dose-547"
+    "bow-dose"
    ]
   },
   {
@@ -1659,14 +2086,15 @@
    "design": "Double-blind, placebo, crossover",
    "n": 10,
    "population": "Professional soccer players",
-   "dose": "Concentrate, 2 x 30 mL around a match and after it",
+   "dose": "Cherry gel, 2 x 30 mL before and after a match, then twice more",
    "duration": "Match day to 36 hours after",
    "outcome": "Jump height, soreness",
    "result": "null",
-   "text": "Recovery after a real match was no faster than with a cherry-flavored control drink.",
+   "text": "Recovery after a real match was no faster than with a cherry-flavored control.",
    "claims": [
     "abb-res",
-    "abb-n"
+    "abb-n",
+    "abb-gel"
    ]
   },
   {
@@ -1712,7 +2140,7 @@
    "duration": "9 days",
    "outcome": "Strength and soreness after hard exercise",
    "result": "null",
-   "text": "Neither tart cherry nor pomegranate juice sped up recovery.",
+   "text": "Neither tart cherry nor pomegranate juice sped up recovery. Two universities paid for it.",
    "claims": [
     "lam-res",
     "lam-dose",
@@ -1771,21 +2199,252 @@
    ]
   },
   {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo, crossover",
+   "n": 10,
+   "population": "Trained cyclists",
+   "dose": "Concentrate, 30 mL once; a later review lists 60 mL",
+   "duration": "Single dose",
+   "outcome": "Time to exhaustion, end sprint",
+   "result": "mixed",
+   "text": "Time to exhaustion did not differ. Power in the first 20 seconds of an all-out sprint was higher, and blood pressure was lower.",
+   "claims": [
+    "spr-n",
+    "spr-dose",
+    "spr-rev",
+    "spr-res",
+    "spr-bp"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized, placebo, two groups",
+   "n": 16,
+   "population": "Healthy older men",
+   "dose": "Concentrate, 60 mL a day",
+   "duration": "2 weeks",
+   "outcome": "Muscle protein building",
+   "result": "null",
+   "text": "Cherry did not change how muscle responded to protein and exercise.",
+   "claims": [
+    "pro-n",
+    "pro-res"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Placebo, crossover",
+   "n": 7,
+   "population": "Men who lift weights",
+   "dose": "Montmorency cherry juice; the abstract gives no volume",
+   "duration": "7 days",
+   "outcome": "Soreness, IL-6, immune cells",
+   "result": "null",
+   "text": "Cherry juice did not reduce soreness, the inflammation marker IL-6 or changes in immune cells.",
+   "claims": [
+    "mon-n",
+    "mon-res"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo",
+   "n": 23,
+   "population": "Men who lift weights",
+   "dose": "Powder of cherry skins left from juicing, 480 mg a day",
+   "duration": "10 days",
+   "outcome": "Soreness, strength, inflammation",
+   "result": "mixed",
+   "text": "Soreness was lower at one of the leg sites tested. Inflammation markers did not change. Shoreline Fruit, which makes the powder, helped pay for it.",
+   "claims": [
+    "lif-n",
+    "lif-dose",
+    "lif-skin",
+    "lif-pos",
+    "lif-neg",
+    "lif-paid"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo",
+   "n": 27,
+   "population": "Trained runners and triathletes",
+   "dose": "Powder of cherry skins left from juicing, 480 mg a day",
+   "duration": "10 days",
+   "outcome": "Half-marathon time, soreness, blood markers",
+   "result": "favorable",
+   "text": "The cherry group finished a half marathon 13% faster on average. The groups were different people, 11 against 16. Shoreline Fruit, which makes the powder, helped pay for it.",
+   "claims": [
+    "run-n",
+    "run-dose",
+    "run-skin",
+    "run-groups",
+    "run-res",
+    "run-paid"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Placebo, crossover",
+   "n": 8,
+   "population": "Trained male cyclists",
+   "dose": "Cherry powder, six pills a day, 257 mg of anthocyanins",
+   "duration": "7 days",
+   "outcome": "15 km time trial",
+   "result": "favorable",
+   "text": "The time trial was 4.6% faster than with placebo. Only eight men took part.",
+   "claims": [
+    "tt-n",
+    "tt-dose",
+    "tt-res"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized, placebo, crossover",
+   "n": 12,
+   "population": "Healthy men",
+   "dose": "Cherry powder, 500 mg a day",
+   "duration": "6 days",
+   "outcome": "Muscle oxygen, blood nitrate",
+   "result": "null",
+   "text": "Muscle oxygen during cycling did not change.",
+   "claims": [
+    "dav-n",
+    "dav-res",
+    "dav-dose"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo",
+   "n": 40,
+   "population": "Healthy, active adults",
+   "dose": "Cherry powder, 500 mg a day",
+   "duration": "10 days",
+   "outcome": "Jump, strength, soreness, muscle damage after sprints",
+   "result": "null",
+   "text": "No measure of recovery, soreness or performance differed from placebo. The company Increnovo paid for it.",
+   "claims": [
+    "s26-n",
+    "s26-dose",
+    "s26-res",
+    "s26-paid"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": false,
+   "design": "Not stated in the review we could read",
+   "n": null,
+   "population": "Not stated in the review",
+   "dose": "Cherry powder twice a day; the review prints 30 mg a dose",
+   "duration": "12 days",
+   "outcome": "Leg strength and soreness",
+   "result": "null",
+   "text": "The paper is closed. A 2021 review lists no gain in strength or soreness. We could not check the design, so it is marked uncontrolled.",
+   "claims": [
+    "rev-beals"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Placebo, crossover",
+   "n": 13,
+   "population": "Men who lift weights",
+   "dose": "Cherry extract, 500 mg a day",
+   "duration": "7 days",
+   "outcome": "Oxidation, muscle damage, grip strength",
+   "result": "favorable",
+   "text": "Markers of oxidation and muscle damage rose less than with placebo. Specnova, which makes the extract, paid for it.",
+   "claims": [
+    "sqt-n",
+    "sqt-dose",
+    "sqt-res",
+    "sqt-paid"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo, crossover",
+   "n": 13,
+   "population": "Healthy adults",
+   "dose": "Extract capsules, 200 mg of anthocyanins a day",
+   "duration": "5 days",
+   "outcome": "Cycling to exhaustion in low oxygen",
+   "result": "favorable",
+   "text": "People lasted 940 seconds with cherry and 912 with placebo while breathing 13% oxygen.",
+   "claims": [
+    "hyp-n",
+    "hyp-dose",
+    "hyp-res"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Placebo, crossover",
+   "n": 17,
+   "population": "Recreationally active women",
+   "dose": "Cherry extract capsules, 1000 mg a day",
+   "duration": "8 days",
+   "outcome": "Leg strength and soreness after hard exercise",
+   "result": "null",
+   "text": "Strength, power and soreness were no better than with placebo.",
+   "claims": [
+    "wom-n",
+    "wom-dose",
+    "wom-res"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized, placebo, two groups",
+   "n": 22,
+   "population": "Recreationally active adults",
+   "dose": "Spray-dried extract, 5.1 g with 132 mg of anthocyanins",
+   "duration": "4 days",
+   "outcome": "Arm strength and soreness after hard exercise",
+   "result": "null",
+   "text": "The cherry group recovered no faster. The extract maker, Iprona Lana, paid for it.",
+   "claims": [
+    "elb-n",
+    "elb-days",
+    "elb-dose",
+    "elb-res",
+    "elb-paid"
+   ]
+  },
+  {
    "subject": "extract",
    "controlled": true,
    "design": "Randomized, blinded, placebo",
    "n": 35,
    "population": "Marathon runners",
-   "dose": "Cherry extract capsules, twice a day",
+   "dose": "Extract capsules twice a day, 68 then 123 mg of anthocyanins",
    "duration": "7 days",
    "outcome": "Strength, jump, soreness, CRP",
    "result": "mixed",
-   "text": "Strength, jump and soreness did not differ. The inflammation marker CRP was lower, 7.9 against 12.5 mg/L.",
+   "text": "Strength, jump and soreness did not differ. The inflammation marker CRP was lower, 7.9 against 12.5 mg/L. The extract maker, Iprona Lana, paid for it.",
    "claims": [
     "vis-res",
     "vis-crp",
     "vis-n",
-    "vis-dose"
+    "vis-dose",
+    "vis-mg",
+    "vis-paid"
    ]
   },
   {
@@ -1810,7 +2469,7 @@
    "controlled": true,
    "design": "Randomized, double-blind, placebo",
    "n": 48,
-   "population": "Women with joint pain from breast cancer drugs",
+   "population": "Breast cancer patients with joint pain from their medicine",
    "dose": "Concentrate, 1 oz in 8 oz water a day",
    "duration": "6 weeks",
    "outcome": "Joint pain",
@@ -1820,6 +2479,24 @@
     "aia-res",
     "aia-dose",
     "aia-out"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": false,
+   "design": "Randomized to two doses, no placebo",
+   "n": 27,
+   "population": "Healthy women aged 65 to 80",
+   "dose": "Concentrate, 30 mL in 210 mL of water, once or twice a day",
+   "duration": "90 days",
+   "outcome": "Blood markers of bone loss",
+   "result": "mixed",
+   "text": "One marker of bone loss fell from the start at the higher dose only. There was no placebo. The trade's Cherry Research Committee paid for it.",
+   "claims": [
+    "bon-n",
+    "bon-dose",
+    "bon-res",
+    "bon-paid"
    ]
   },
   {
@@ -1842,9 +2519,9 @@
   {
    "subject": "finished serving",
    "controlled": true,
-   "design": "Randomized, added to usual care",
+   "design": "Randomized, added to usual care, no placebo",
    "n": 70,
-   "population": "Children aged 6 to 12 with ADHD",
+   "population": "Children with ADHD",
    "dose": "Concentrate, 75 mL twice a day",
    "duration": "2 weeks",
    "outcome": "ADHD symptom scale",
@@ -1856,40 +2533,60 @@
     "adh-n",
     "adh-pain"
    ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Randomized against potassium citrate, no placebo",
+   "n": 68,
+   "population": "Children with kidney stones",
+   "dose": "Concentrate, 1.25 mL per kg of body weight a day",
+   "duration": "2 months",
+   "outcome": "Number and size of stones on ultrasound",
+   "result": "mixed",
+   "text": "The number of stones fell in both groups. Nobody got a placebo, so the trial cannot show how much cherry did.",
+   "claims": [
+    "sto-n",
+    "sto-dose",
+    "sto-res"
+   ]
   }
  ],
  "noHumanEvidence": null,
  "safety": [
   {
    "topic": "Kidney disease",
-   "text": "One patient with chronic kidney disease had acute kidney injury and high blood potassium after daily cherry concentrate. Both improved after stopping. It is a single case, but the concentrate does carry a lot of potassium.",
+   "text": "One patient with chronic kidney disease had acute kidney injury and high blood potassium after daily cherry concentrate. Both improved after stopping. It is a single case. US labels list 508 to 1200 mg of potassium per 100 mL of concentrate.",
    "severity": "watch",
    "claims": [
     "kidney",
     "kidney-stop",
+    "label-lo",
     "label-hi"
    ]
   },
   {
    "topic": "Sugar",
-   "text": "A 240 mL glass of 100% juice holds about 23 g of carbohydrate. Older adults who drank 480 mL a day for 12 weeks ended with higher glucose, triglycerides and BMI than the control group.",
+   "text": "A 240 mL glass of 100% juice holds about 23 g of carbohydrate. Older adults who drank 480 mL a day for 12 weeks ended with higher glucose, triglycerides and BMI than a group whose drink had as much sugar.",
    "severity": "watch",
    "claims": [
     "juice-23g",
     "cha-neg",
-    "cha-dose"
+    "cha-dose",
+    "cha-match"
    ]
   },
   {
    "topic": "Stomach upset",
-   "text": "28.6% of children given 75 mL of concentrate twice a day had abdominal pain. At adult trial doses a few people quit with diarrhea or bloating. The fruit holds sorbitol, 2.75 g per 100 g in Montmorency.",
+   "text": "28.6% of children given 75 mL of concentrate twice a day had abdominal pain. In adult trials a few people quit with diarrhea or bloating. Montmorency fruit holds 2.75 g of sorbitol per 100 g, a sugar alcohol that is laxative in large amounts.",
    "severity": "watch",
    "claims": [
     "adh-pain",
     "adh-dose",
     "aia-out",
     "kim-gi",
-    "sorb-mont"
+    "sorb-mont",
+    "sorbitol-law"
    ]
   },
   {
@@ -1955,7 +2652,8 @@
    ],
    "claims": [
     "color-use",
-    "color-id"
+    "color-id",
+    "color-std"
    ]
   },
   {
@@ -2071,42 +2769,46 @@
     ]
    },
    "function": {
-    "text": "Real sourness and cherry taste, plus about 14 g of sugar. Color depends on the variety: juice of Montmorency, the main US cherry, is close to colorless. A red drink needs a darker variety. All of this comes from still juice and fruit.",
-    "grade": "B",
-    "claims": [
-     "malic-juice",
-     "juice-clear",
-     "it-variety",
-     "fdc-sugar"
-    ]
-   },
-   "stability": {
-    "text": "In a still nectar at pH 3.21 and 20 °C, half the pigment was gone in 104 to 131 days, though color density took 247 days or more to halve. Acerola or ascorbic acid slowed the loss in another juice. Light and bubbles were not tested.",
+    "text": "Real sourness and cherry taste, plus about 14 g of sugar. Color depends on the variety: juice of Montmorency, the main US cherry, is close to colorless, so a red drink needs a darker one. The tested nectar, at pH 3.21, was still and used a Turkish variety.",
     "grade": "B",
     "claims": [
      "nec-ph",
+     "nec-kut",
+     "juice-clear",
+     "it-variety",
+     "conc-carb"
+    ]
+   },
+   "stability": {
+    "text": "A still nectar at pH 3.21 and 20 °C lost half its pigment in 104 to 131 days. Color density took at least 247. The paper does not mention light or the package, and nobody has tested a lit or carbonated one. Concentrate itself halves its main pigment in 77 days at 24 °C.",
+    "grade": "B",
+    "claims": [
+     "nec-ph",
+     "nec-store",
      "nec-half",
      "nec-cd-lo",
-     "asep-acerola"
+     "conc-half"
     ]
    },
    "handling": {
-    "text": "Concentrate is a liquid that mixes straight into water. Its sugar does not count as added sugar when it counts toward the juice percentage. We found no published test of foaming or sediment in a carbonated drink.",
+    "text": "Concentrate mixes straight into water. The nectar stayed fairly clear, at 2.95 NTU new and 5.15 after 168 days. Its sugar is not labeled as added sugar when it counts toward the juice percentage. We found no published test of foaming.",
     "grade": "B",
     "claims": [
      "brix-68",
+     "nec-haze0",
+     "nec-haze168",
      "added-sugar"
     ]
    },
    "objection": {
-    "text": "The shelf is already full of cherry drinks. The main US variety gives pale juice, and the pigment story is shaky: one product labeled 320 mg of anthocyanins measured 4.0 mg.",
+    "text": "Hundreds of US foods already name tart cherry. The main US variety gives pale juice, and the pigment story is shaky: one product labeled 320 mg of anthocyanins measured 4.0 mg.",
     "claims": [
      "juice-clear",
      "it-variety",
      "serv-label"
     ]
    },
-   "alternative": "Cranberry juice is just as sharp, holds a place people know, and comes from a US crop about five times larger.",
+   "alternative": "Cranberry juice. It is sharp, red and already familiar to US drinkers.",
    "pilot": "Does a carbonated drink with 35% juice from a dark variety keep its red color for 12 weeks under store lighting at pH 3.0 to 3.3?"
   },
   "smoothie": {
@@ -2115,50 +2817,59 @@
    "use": {
     "amount": 40,
     "basis": "trial dose",
-    "text": "30 mL of concentrate, about 40 g, in 240 mL. Most trials of the concentrate used this serving twice a day.",
+    "text": "30 mL of concentrate in a 240 mL bottle, about 40 g at 1.33 g per mL. Most trials of the concentrate used this serving twice a day.",
     "claims": [
      "kim-serve",
      "kim-dose"
     ]
    },
    "function": {
-    "text": "One bottle can hold the serving used in trials. It brings sharp cherry taste, about 20 g of carbohydrate and at least 150 mg of potassium by label. It brings no vitamin C: all eight juice samples USDA tested had none.",
+    "text": "One bottle can hold a trial serving. It adds sharp cherry taste, about 20 g of carbohydrate, at least 150 mg of potassium by label and no vitamin C. Smoothies made half from sour cherry juice scored 6.1 to 8.2 out of 9 for looks.",
     "grade": "B",
     "claims": [
      "kim-serve",
      "conc-carb",
      "label-lo",
-     "fdc-vc"
+     "fdc-vc",
+     "smo-mix",
+     "smo-look-lo",
+     "smo-look-hi",
+     "smo-scale"
     ]
    },
    "stability": {
-    "text": "High pressure kept the pigment: 237 mg per liter against 221 untreated and 194 after heating. In cloudy juice at 4 °C, half was gone in 65 to 189 days. We found no chilled storage test after high pressure.",
+    "text": "High pressure spared the pigment: 237 mg per liter against 221 untreated and 194 after heating. In stirred yogurt at pH 4.0, dark at 5 °C, half was gone in 6.7 weeks, against 19 for blueberry. We found no storage test after high pressure.",
     "grade": "B",
     "claims": [
      "hpp-500",
      "hpp-none",
      "hpp-heat",
-     "cloudy-half"
+     "yog-half",
+     "yog-ph",
+     "yog-dark"
     ]
    },
    "handling": {
-    "text": "It is a liquid, so there is nothing to grind or hydrate. Juice made from it sits at pH 3.2 to 3.6, sharper than most smoothies, so the base fruit has to soften it. We found no test in dairy or plant milk.",
+    "text": "A liquid, so there is nothing to grind or hydrate. Smoothies of half cherry juice and half carrot puree sat at pH 3.9 to 4.1, inside the target range. It has also been stirred into yogurt. We found no test in plant milk, or of settling.",
     "grade": "B",
     "claims": [
-     "brix-68"
+     "smo-lo",
+     "smo-hi",
+     "smo-mix",
+     "yog-20"
     ]
    },
    "objection": {
-    "text": "Of the 28 concentrate trials listed here, 10 were favorable, 4 mixed and 14 found nothing. What the serving surely adds is about 20 g of carbohydrate, with no vitamin C.",
+    "text": "Of 28 controlled trials here that gave concentrate for days or weeks, 9 were favorable, 5 mixed and 14 found nothing. Pooled, 21 trials showed no effect on blood pressure. The sure thing is about 20 g of carbohydrate.",
     "claims": [
      "sta-res",
      "kim-res",
      "lam-res",
-     "conc-carb",
-     "fdc-vc"
+     "meta-bp",
+     "conc-carb"
     ]
    },
-   "alternative": "Blueberry gives deeper color and is what people already expect in a smoothie. Acerola is the better pick if vitamin C is the goal.",
+   "alternative": "Blueberry kept its pigment almost three times as long in the same yogurt test. Acerola is the better pick if vitamin C is the goal.",
    "pilot": "Does a 240 mL smoothie with 30 mL of concentrate keep its red color and fresh cherry taste for 45 days at 4 °C after high pressure?"
   },
   "snack": {
@@ -2167,47 +2878,53 @@
    "use": {
     "amount": 6,
     "basis": "working assumption",
-    "text": "About 20% of a 30 g bar, our guess. Dried cherries are sold for bars, cereals and nut mixes, but no published recipe gave an amount.",
+    "text": "About 20% of a 30 g bar, our guess. No recipe we found gives an amount for dried pieces. A printed snack used powder: 5 g with 63 g of corn starch and 30 g of pea protein.",
     "claims": [
-     "it-uses"
+     "it-uses",
+     "prt-amount",
+     "prt-starch",
+     "prt-pea"
     ]
    },
    "function": {
-    "text": "A proven ingredient in nut mixes, cereals and baked goods. It brings chew and tartness, not color or nutrients: 6 g holds about 4 g of sugar and 0.15 g of fiber, and drying with sugar left 691 ppm of pigment.",
-    "grade": "B",
+    "text": "Chew and tartness, not color or nutrients. 6 g holds about 4 g of sugar and 0.15 g of fiber. A trade report lists nut mixes, cereals and baked goods as uses. The only snack test we found used powder, and it came out darker and less red than the plain one.",
+    "grade": "C",
     "claims": [
      "it-uses",
      "dried-sugar",
      "dried-fiber",
-     "ohio-forms"
+     "prt-red",
+     "prt-dark"
     ]
    },
    "stability": {
-    "text": "Dried cherries keep for 16 months on their own. In cookies, protected cherry extract lost 36 to 68% of its pigment in four months. We found no test of dried pieces baked at 120 to 180 °C.",
+    "text": "A trade report gives dried cherries 16 months. Rice flour extruded at 120 °C with cherry pomace still held about 5 mg of pigment per 100 g. In cookies, protected pomace extract lost 36 to 68% in four months. Nobody has published a test of dried pieces baked in a bar.",
     "grade": "C",
     "claims": [
      "it-shelf",
+     "ext-pig",
      "cookies"
     ]
    },
    "handling": {
-    "text": "Pieces are soft and sticky, so makers coat them lightly with sunflower or safflower oil. Most are already soaked in syrup or juice, which adds sugar to the bar. Ask suppliers about stray pits.",
-    "grade": "B",
+    "text": "Plain fruit dried under vacuum had a water activity of 0.23 to 0.52. US makers soak theirs in syrup or juice first, which changes that, then coat the pieces lightly with sunflower or safflower oil so they do not stick. Ask suppliers about stray pits.",
+    "grade": "C",
     "claims": [
+     "vac-aw",
      "it-oil",
      "it-infuse"
     ]
    },
    "objection": {
-    "text": "Dried tart cherries are two thirds sugar and already sit in every trail mix. The red story does not survive: the pigment is mostly gone, and cherry extract turned one dough grey-blue.",
+    "text": "Dried tart cherries are about two thirds sugar and already go into nut mixes, cereals and baked goods. The red story does not survive: the pigment is mostly gone, and cherry powder made one dried snack less red.",
     "claims": [
      "dried-sugar",
      "it-uses",
      "ohio-forms",
-     "dough"
+     "prt-red"
     ]
    },
-   "alternative": "Dried cranberries do the same job, are familiar to everyone, and come from a US crop about five times larger.",
+   "alternative": "Dried cranberries do the same chewy, tart job and are already familiar in bars.",
    "pilot": "In a bar with 20% dried tart cherries baked at 150 °C, do the pieces stay red, soft and separate for 12 weeks at room temperature?"
   }
  },
@@ -2221,8 +2938,12 @@
    "settle": "The same lots of Montmorency fruit and concentrate tested in two labs with a labeled melatonin standard."
   },
   {
-   "text": "We do not know which compound, or how much of it, was in most trial drinks. The same 60 mL dose has been credited with 15 to 547 mg of anthocyanins.",
+   "text": "We do not know how much pigment most trial drinks held. One brand was credited with 273 mg of anthocyanins per 30 mL, and a lab found 7.",
    "settle": "Tests of the exact lot used, published with the trial."
+  },
+  {
+   "text": "Money, product or ownership from the cherry trade touched at least 22 of the 70 studies here. For 37 more we read only an abstract or a review, so we cannot say who paid.",
+   "settle": "The funding notes from the closed papers, and a large trial with no trade money."
   },
   {
    "text": "The minerals in the concentrate have not been published. We found lab values for juice and only label values for concentrate.",
@@ -2272,6 +2993,12 @@
    "source": "r-color",
    "quote": "The color additive fruit juice is prepared either by expressing the juice from mature varieties of fresh, edible fruits, or by the water infusion of the dried fruit.",
    "at": "(a)(1)",
+   "level": "regulatory"
+  },
+  "color-std": {
+   "source": "r-color",
+   "quote": "it may not be used to color foods for which standards of identity have been promulgated under section 401 of the act, unless the use of added color is authorized by such standards",
+   "at": "(b)",
    "level": "regulatory"
   },
   "canned": {
@@ -2480,7 +3207,7 @@
   },
   "fdc-fe": {
    "source": "d-juice",
-   "quote": "\"Iron, Fe\" … \"value\":0.2,\"dataPoints\":8,\"max\":0.67,\"min\":0.0",
+   "quote": "\"Iron, Fe\" … \"value\":0.20,\"dataPoints\":8,\"max\":0.67,\"min\":0.00",
    "at": "Nutrient table, per 100 g",
    "level": "composition"
   },
@@ -2529,6 +3256,12 @@
   "frozen-fiber": {
    "source": "d-frozen",
    "quote": "\"Fiber, total dietary\" … \"value\":1.6",
+   "at": "Nutrient table, per 100 g",
+   "level": "composition"
+  },
+  "frozen-water": {
+   "source": "d-frozen",
+   "quote": "\"Water\" … \"value\":87.2",
    "at": "Nutrient table, per 100 g",
    "level": "composition"
   },
@@ -2610,16 +3343,16 @@
    "at": "Section 2",
    "level": "composition"
   },
-  "malic-juice": {
-   "source": "p-russia",
-   "quote": "Organic acids of sour cherry juice are represented mainly by L-malic acid (1.2-2.7 g/100 ml)",
-   "at": "Abstract",
-   "level": "composition"
-  },
   "ohio-forms": {
    "source": "p-ohio",
    "quote": "Anthocyanins | 15,204 ± 36(18%) | 2852 ± 3(5%) | 2171 ± 8(4%) | 2060 ± 2(6%) | 691 ± 4(4%)",
    "at": "Totals table: frozen, concentrate, unsweetened dried, powder, sweet dried, ppm dry",
+   "level": "composition"
+  },
+  "ohio-src": {
+   "source": "p-ohio",
+   "quote": "were procured from King Orchards, Central Lake, MI, USA … The sweet dried cherries contained 5% added sugar based on dry weight",
+   "at": "Section 2.1",
    "level": "composition"
   },
   "serv-hi": {
@@ -2640,16 +3373,16 @@
    "at": "Table 3, maker's value then measured value, mg",
    "level": "composition"
   },
-  "dose-15": {
-   "source": "p-doses",
-   "quote": "Lamb et al. (56) | Tart cherry concentrate (CherryActive) | 30 mL | 2 | 15.4",
-   "at": "Table 2, anthocyanins per day, mg",
+  "conc-273": {
+   "source": "h-lamb",
+   "quote": "the brand of TC used in the current study has been reported to contain 273 mg of total anthocyanins per 30-mL serving of concentrate … we could only detect 7 mg of anthocyanins per 30-mL serving of concentrate",
+   "at": "Discussion",
    "level": "composition"
   },
-  "dose-547": {
+  "dose-reuse": {
    "source": "p-doses",
-   "quote": "Bowtell et al. (46) | Tart cherry concentrate (CherryActive) | 30 mL | 2 | 547",
-   "at": "Table 2, anthocyanins per day, mg",
+   "quote": "Seventeen studies reported the TC supplement polyphenol content but this was derived from previously published studies and presumably different supplement batches.",
+   "at": "Abstract",
    "level": "composition"
   },
   "juice-65": {
@@ -2712,6 +3445,30 @@
    "at": "Materials and methods",
    "level": "process"
   },
+  "nec-kut": {
+   "source": "p-nectar",
+   "quote": "produced from Kütahya variety of sour cherries",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "nec-haze0": {
+   "source": "p-nectar",
+   "quote": "Before storage | 3.21 ± 0.00 | 0.69 ± 0.00 | 2.95 ± 0.01",
+   "at": "Table 1, pH, acidity, turbidity in NTU, with sucrose",
+   "level": "process"
+  },
+  "nec-haze168": {
+   "source": "p-nectar",
+   "quote": "After storage | 3.25 ± 0.01 | 0.69 ± 0.00 | 5.15 ± 0.35",
+   "at": "Table 1, same nectar after storage",
+   "level": "process"
+  },
+  "nec-berry": {
+   "source": "p-nectar",
+   "quote": "this value was 27.60 NTU in SN",
+   "at": "Results, turbidity of the strawberry nectar",
+   "level": "process"
+  },
   "nec-ph": {
    "source": "p-nectar",
    "quote": "Titratable acidity and pH of SCN sweetened with sucrose … were 0.69 g/100 mL and 3.21, respectively",
@@ -2722,6 +3479,12 @@
    "source": "p-nectar",
    "quote": "However, SCN (t1/2 … values ranged from 103.8 to 130.8 days, Table 2)",
    "at": "Results, anthocyanins at 20 °C",
+   "level": "process"
+  },
+  "nec-store": {
+   "source": "p-nectar",
+   "quote": "SCN samples were stored at 20 ± 0.5 °C … for 168 days",
+   "at": "Materials and methods",
    "level": "process"
   },
   "nec-cd-hi": {
@@ -2740,6 +3503,18 @@
    "source": "p-cloudy",
    "quote": "Half-life values (t1/2) for stored ScCJs ranged from 64.7 to 188.5 days at 4 °C and from 45.9 to 112.40 days at 30 °C",
    "at": "Abstract",
+   "level": "process"
+  },
+  "cloudy-ph": {
+   "source": "p-cloudy",
+   "quote": "pH of the analyzed ScCJs was between 3.16 and 3.66",
+   "at": "Results",
+   "level": "process"
+  },
+  "cloudy-jar": {
+   "source": "p-cloudy",
+   "quote": "heated in the Thermomix from 20 up to 90 °C during 4 min, hot poured into 0.08 L glass jars",
+   "at": "Materials and methods",
    "level": "process"
   },
   "cloudy-red": {
@@ -2764,6 +3539,204 @@
    "source": "p-aseptic",
    "quote": "The decrease for the sample with ascorbic acid is 19.7% while the decrease for the sample with acerola is 2.6%.",
    "at": "Results, anthocyanins",
+   "level": "process"
+  },
+  "asep-heat": {
+   "source": "p-aseptic",
+   "quote": "tubular pasteurizer (Della Toffola Priamo) at 86 °C for 1 min",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "asep-bag": {
+   "source": "p-aseptic",
+   "quote": "The pasteurized juice was transferred to sterile 5 L polyethylene sample bags",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "asep-ph": {
+   "source": "p-aseptic",
+   "quote": "reduced the pH of the samples to 3.29 and 3.30, respectively, compared to the value of the control sample, which amounted to 3.33",
+   "at": "Results, pH",
+   "level": "process"
+  },
+  "asep-color": {
+   "source": "p-aseptic",
+   "quote": "the ΔE* values were 3.11 for the control sample, 3.46 for the ascorbic acid treated sample and 8.81 for the acerola treated sample",
+   "at": "Results, total color change over 12 months",
+   "level": "process"
+  },
+  "conc-half": {
+   "source": "p-conc",
+   "quote": "4 80.0 Cy-3-GRa 24 77.0 35.57 0.92",
+   "at": "Table 1, untreated concentrate: temperature, half-life in days",
+   "level": "process"
+  },
+  "conc-55": {
+   "source": "p-conc",
+   "quote": "using a vacuum evaporator at 40°C until a °Brix of 55 was obtained",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "conc-asc": {
+   "source": "p-conc",
+   "quote": "The use of ascorbic acid should be avoided at elevated temperatures of storage, as ascorbic acid led to a dramatic reduction of half-life of Cy-3-R during storage at 45°C.",
+   "at": "Conclusion",
+   "level": "process"
+  },
+  "yog-half": {
+   "source": "p-yogurt",
+   "quote": "The half-life of the pigments in stirred yogurt with the preparation of strawberry, sour cherry, and blueberry was found to be 5.5, 6.7, and 19.0 weeks, respectively.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "yog-dark": {
+   "source": "p-yogurt",
+   "quote": "The fruit yogurts were stored in the dark at 5 ± 1°C.",
+   "at": "Production of fruit yogurt",
+   "level": "process"
+  },
+  "yog-ph": {
+   "source": "p-yogurt",
+   "quote": "pH | Blending | 0 | 4.15 | 4.01 | 4.07",
+   "at": "Table 1, strawberry, sour cherry, blueberry",
+   "level": "process"
+  },
+  "yog-20": {
+   "source": "p-yogurt",
+   "quote": "yogurts were prepared with the addition of 20% of fruit preparation",
+   "at": "Production of fruit yogurt",
+   "level": "process"
+  },
+  "smo-mix": {
+   "source": "p-smoothie",
+   "quote": "were pasteurized at 95 °C in the Thermomix for 1 min and then mixed with fruit juices in a 1:1 ratio",
+   "at": "Section 2.1",
+   "level": "process"
+  },
+  "smo-lo": {
+   "source": "p-smoothie",
+   "quote": "SCJ-WC | 101.51 ± 1.72 | 6.45 ± 0.64 | 3.89 ± 0.01 | 0.83 ± 0.01",
+   "at": "Table 1, pH third, with white carrot",
+   "level": "process"
+  },
+  "smo-hi": {
+   "source": "p-smoothie",
+   "quote": "SCJ–PC | 104.67 ± 0.27 | 46.98 ± 1.01 | 4.06 ± 0.03 | 0.82 ± 0.04",
+   "at": "Table 1, pH third, with purple carrot",
+   "level": "process"
+  },
+  "smo-look-hi": {
+   "source": "p-smoothie",
+   "quote": "SCJ–WC | 8.22 ± 0.17",
+   "at": "Table 5, appearance, with white carrot",
+   "level": "sensory"
+  },
+  "smo-look-lo": {
+   "source": "p-smoothie",
+   "quote": "SCJ–OC | 6.11 ± 0.13",
+   "at": "Table 5, appearance, with orange carrot",
+   "level": "sensory"
+  },
+  "smo-scale": {
+   "source": "p-smoothie",
+   "quote": "using a 9-point hedonic scale",
+   "at": "Section 2.5",
+   "level": "sensory"
+  },
+  "prt-amount": {
+   "source": "p-printed",
+   "quote": "Sour-Cherry Addition | - | 5 | 5 | - | 5 | 5",
+   "at": "Table 1, grams",
+   "level": "process"
+  },
+  "prt-starch": {
+   "source": "p-printed",
+   "quote": "Corn Starch | 63 | 63 | 63 | 63",
+   "at": "Table 1, grams",
+   "level": "process"
+  },
+  "prt-pea": {
+   "source": "p-printed",
+   "quote": "Pea Protein | 30 | 30 | 30",
+   "at": "Table 1, grams",
+   "level": "process"
+  },
+  "prt-red": {
+   "source": "p-printed",
+   "quote": "a* | 5.6± 0.4 | 2.9 ± 0.1 | 13.6 ± 0.1",
+   "at": "Table 6, redness, tray dried: plain, powder, extract",
+   "level": "process"
+  },
+  "prt-dark": {
+   "source": "p-printed",
+   "quote": "L* | 79.2 ± 0.9 | 61.9 ± 0.4 | 68.1 ± 0.1",
+   "at": "Table 6, lightness, tray dried: plain, powder, extract",
+   "level": "process"
+  },
+  "prt-dry": {
+   "source": "p-printed",
+   "quote": "Drying was carried out at 60 °C for 60 min for both drying methods.",
+   "at": "Section 2.7.1",
+   "level": "process"
+  },
+  "ext-pig": {
+   "source": "p-extruded",
+   "quote": "The amount of anthocyanins in 10/80, 20/80, 10/120, and 20/120 preparations was 1.97, 2.57, 4.7, and 5.3 mg cyanidin-3-glucoside per 100 g d.m., respectively.",
+   "at": "Section 3.1, percent pomace / temperature in °C",
+   "level": "process"
+  },
+  "vac-aw": {
+   "source": "p-vacuum",
+   "quote": "in dried sour cherry, the aw values ranged from 0.250 to 0.521 with the vacuum pump and from 0.232 to 0.417 with the ejector system",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "vac-40": {
+   "source": "p-vacuum",
+   "quote": "SC1 | 19.78 ± 0.25 | 22.91 ± 0.52",
+   "at": "Table 3, moisture, %, dried at 40 °C",
+   "level": "process"
+  },
+  "vac-80": {
+   "source": "p-vacuum",
+   "quote": "SC5 | 11.61 ± 0.26 | 10.40 ± 0.32",
+   "at": "Table 3, moisture, %, dried at 80 °C",
+   "level": "process"
+  },
+  "vac-pig40": {
+   "source": "p-vacuum",
+   "quote": "SC1 | 2528 ± 0.01 | 2617 ± 0.04 | 2063 ± 10 | 2034 ± 21 | 697 ± 0.004 | 710 ± 0.003",
+   "at": "Table 4, anthocyanins last, mg per 100 g dry, 40 °C",
+   "level": "process"
+  },
+  "vac-pig80": {
+   "source": "p-vacuum",
+   "quote": "SC5 | 2495 ± 0.01 | 2552 ± 0.01 | 2020 ± 13 | 1903 ± 9 | 810 ± 0.008 | 791 ± 0.004",
+   "at": "Table 4, anthocyanins last, mg per 100 g dry, 80 °C",
+   "level": "process"
+  },
+  "vac-pig-hi": {
+   "source": "p-vacuum",
+   "quote": "SC3 | 2765 ± 0.03 | 2601 ± 0.03 | 2254 ± 27 | 2058 ± 16 | 834 ± 0.01 | 892 ± 0.005",
+   "at": "Table 4, anthocyanins last, mg per 100 g dry",
+   "level": "process"
+  },
+  "vac-pig-lo": {
+   "source": "p-vacuum",
+   "quote": "SC4 | 2322 ± 0.03 | 2327 ± 0.03 | 2254 ± 06 | 2014 ± 18 | 823 ± 0.007 | 693 ± 0.006",
+   "at": "Table 4, anthocyanins last, mg per 100 g dry",
+   "level": "process"
+  },
+  "frz-6mo": {
+   "source": "p-freeze",
+   "quote": "storage in both type of laminates at 4 and 20 °C up to 6 months ensured good product quality",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "inf-loss": {
+   "source": "p-infused",
+   "quote": "dried sour cherries have proven to be more acceptable to consumers when infused with sugar or other sweeteners to enhance their flavor, which, in turn, leads to serious anthocyanin losses",
+   "at": "Abstract",
    "level": "process"
   },
   "heat-4h": {
@@ -3058,6 +4031,12 @@
    "source": "h-citrate",
    "quote": "conducted among 282 men with gout and fasting urine pH ≤ 6, who were initiating ULT with febuxostat",
    "at": "Abstract",
+   "level": "human"
+  },
+  "cit-dose": {
+   "source": "h-citrate",
+   "quote": "TaCCi mixture: tart cherry powder 25%, citric acid 30%, sodium citrate 2%, potassium citrate 2%, sodium carbonate 30% and excipient 11%, 3.5 g, twice a day",
+   "at": "Methods",
    "level": "human"
   },
   "cit-cit": {
@@ -3355,7 +4334,7 @@
    "level": "human"
   },
   "b14-paid": {
-   "source": "h-bell14",
+   "source": "n-bell14",
    "quote": "The cherry marketing institute (a not for profit organisation) provided financial support for the analysis of inflammatory indices.",
    "at": "Conflicts of interest",
    "level": "human"
@@ -3486,6 +4465,624 @@
    "at": "Methods",
    "level": "human"
   },
+  "hil-1": {
+   "source": "h-hillman",
+   "quote": "which declined up to 24 h post ingestion for a single capsule dose, up to 8 h for a two capsule dose, and up to 2 h for a single juice dose",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "hil-crp": {
+   "source": "h-hillman",
+   "quote": "There was no significant change over time in hsCRP (p = 0.64)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "des-glu": {
+   "source": "h-desai",
+   "quote": "Glucose (P = 0.038), total cholesterol (P = 0.036), LDL (P = 0.023) concentrations",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cha-conc": {
+   "source": "h-chai19",
+   "quote": "68 mL of Montmorency tart cherry concentrate was diluted with 412 mL of water",
+   "at": "Methods, same trial",
+   "level": "human"
+  },
+  "cha-match": {
+   "source": "h-chai",
+   "quote": "Control beverages were matched for energy and sugar content.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cha-crp": {
+   "source": "h-chai19",
+   "quote": "There was a significant group effect observed for plasma CRP (p = 0.03) and malondialdehyde (MDA) (p = 0.03)",
+   "at": "Abstract, same trial",
+   "level": "human"
+  },
+  "cha-mem": {
+   "source": "h-chai19cog",
+   "quote": "higher contentment with memory scores (mean difference of 2.7; 95% CI: 1.2 to 4.2; p = 0.02)",
+   "at": "Abstract, same trial",
+   "level": "human"
+  },
+  "cha-paid": {
+   "source": "n-chai19",
+   "quote": "This research was funded by the Cherry Research Committee of the Cherry Marketing Institute",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "kim-fund": {
+   "source": "h-kimble",
+   "quote": "This study was supported by Northumbria University and the Cherry Research Committee, a not-for-profit organisation",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "kp-paid": {
+   "source": "n-pilot",
+   "quote": "We would like to thank the Cherry Marketing Institute for funding this research through a joint funded studentship",
+   "at": "Acknowledgments",
+   "level": "human"
+  },
+  "lea-paid": {
+   "source": "h-lear",
+   "quote": "This research was funded by The Cherry Marketing Institute.",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "los-fund": {
+   "source": "n-losso",
+   "quote": "This trial was supported by the Cherry Marketing Institute which had nothing to do with the design of the trial.",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "con-paid": {
+   "source": "n-connolly",
+   "quote": "the authors each have 2.5% equity in Cherrypharm Inc",
+   "at": "Competing interests",
+   "level": "human"
+  },
+  "vis-mg": {
+   "source": "h-vistula",
+   "quote": "a lower dose for the first four days, followed by a higher dose (68.4 and 123.1 mg of total anthocyanins",
+   "at": "Methods",
+   "level": "human"
+  },
+  "vis-paid": {
+   "source": "n-vistula",
+   "quote": "Iprona Lana SpA funded this research",
+   "at": "Conflict of interest note",
+   "level": "human"
+  },
+  "bow-dose": {
+   "source": "p-doses",
+   "quote": "Bowtell et al. (46) | Recovery from single-leg knee extensions | Tart cherry concentrate (CherryActive) | 30 mL | 2 | 10",
+   "at": "Table 2",
+   "level": "human"
+  },
+  "abb-gel": {
+   "source": "p-doses",
+   "quote": "Abbott et al. (57) | Recovery following a professional football match | Tart cherry gel (Healthspan) | 30 mL | 2 | 3",
+   "at": "Table 4",
+   "level": "human"
+  },
+  "mic-n": {
+   "source": "h-microbe",
+   "quote": "Healthy participants with no known disease (n = 58",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "mic-arms": {
+   "source": "h-microbe",
+   "quote": "were randomly allocated to four groups and consumed either concentrate or freeze-dried capsules or their corresponding placebos for 30 days",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "mic-dose": {
+   "source": "h-microbe",
+   "quote": "MTC juice was prepared by diluting 1 fluid ounce of concentrate (King Orchards, Traverse City, MI) with 7 fluid ounces of filtered water",
+   "at": "Methods",
+   "level": "human"
+  },
+  "mic-two": {
+   "source": "h-microbe",
+   "quote": "drink two bottles per day, ~8 h apart",
+   "at": "Methods",
+   "level": "human"
+  },
+  "mic-res": {
+   "source": "h-microbe",
+   "quote": "These data suggest that 30 days of MTC supplementation does not modulate the gut microbiome, inflammation, or improve glycemic control in a healthy, diverse group of adults.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "mic-paid": {
+   "source": "h-microbe",
+   "quote": "This study was funded by a grant from The Cherry Marketing Institute.",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "hyp-n": {
+   "source": "h-hypoxia",
+   "quote": "Thirteen healthy participants completed an incremental cycle exercise test to exhaustion",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "hyp-dose": {
+   "source": "h-hypoxia",
+   "quote": "200 mg anthocyanin per day for 4 days and 100 mg on day 5",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "hyp-res": {
+   "source": "h-hypoxia",
+   "quote": "The TTE after TC (940 ± 84 s, mean ± standard deviation) was longer than after PL (912 ± 63 s, p < 0.05).",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "mon-n": {
+   "source": "h-monocyte",
+   "quote": "Seven resistance-trained males",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "mon-res": {
+   "source": "h-monocyte",
+   "quote": "Our data suggests MCJ consumption does not decrease muscle soreness, IL-6, or monocyte subset responses following a high-intensity resistance exercise protocol in resistance-trained males.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "spr-n": {
+   "source": "h-sprint18",
+   "quote": "In a randomized, double-blind, placebo (PLA)-controlled, crossover study, 10 trained cyclists",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "spr-dose": {
+   "source": "h-sprint18",
+   "quote": "acutely ingested 30 mL of either MC or PLA",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "spr-rev": {
+   "source": "p-doses",
+   "quote": "Keane et al. (60) | Cycling performance | Tart cherry concentrate (CherryActive) | 60 mL | 1 | 1",
+   "at": "Table 4",
+   "level": "human"
+  },
+  "spr-bp": {
+   "source": "h-sprint18",
+   "quote": "acute supplementation with MC can lower blood pressure and improve some aspects of exercise performance",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "spr-res": {
+   "source": "h-sprint18",
+   "quote": "Time to exhaustion was not different between conditions (P > .05), but peak power over the first 20 seconds",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pro-n": {
+   "source": "h-protein",
+   "quote": "Sixteen healthy older men were randomized to receive MCC (60 mL·d-1) or placebo (PLA) for two weeks",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pro-res": {
+   "source": "h-protein",
+   "quote": "Short-term MCC ingestion does not affect the anabolic response to protein and exercise in healthy, relatively active, older men",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sto-n": {
+   "source": "h-stones",
+   "quote": "Sixty-eight children completed the study.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sto-dose": {
+   "source": "h-stones",
+   "quote": "Subjects in the intervention group received 1.25 mL/kg of cherry concentrate once daily for 2 months, while the control group received 1 mL/kg Polycitra-K",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sto-res": {
+   "source": "h-stones",
+   "quote": "the number of stones significantly decreased in both groups",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "bon-n": {
+   "source": "h-bone",
+   "quote": "Healthy women, aged 65–80 years (n = 27), were randomly assigned to consume ~240 mL (8 fl. oz.) of juice once (TC1X) or twice (TC2X) per day for 90 d.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "bon-dose": {
+   "source": "h-bone",
+   "quote": "30 mL concentrate to ~210 mL water",
+   "at": "Methods",
+   "level": "human"
+  },
+  "bon-res": {
+   "source": "h-bone",
+   "quote": "supplementation with the higher dose of tart cherry juice decreased bone resorption from baseline without altering bone formation and turnover biomarkers in this cohort",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "bon-paid": {
+   "source": "n-bone",
+   "quote": "This research was funded by the Cherry Research Committee of the Cherry Marketing Institute.",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "fat-n": {
+   "source": "h-fatmeal",
+   "quote": "Twelve normal-weight men (aged 22 ± 3 years), participated in a randomized crossover design comprising 4 trials",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fat-ox": {
+   "source": "h-fatmeal",
+   "quote": "These results indicate that MC consumption alone, and in combination with prior exercise, leads to greater antioxidant capacity following an HF meal compared with prior exercise with placebo.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fat-res": {
+   "source": "h-fatmeal",
+   "quote": "MC consumption with prior exercise led to more favorable postprandial TG levels compared with placebo",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "lif-n": {
+   "source": "h-levers15",
+   "quote": "Twenty-three healthy, resistance-trained men",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "lif-dose": {
+   "source": "h-levers15",
+   "quote": "Participants supplemented one time daily (480 mg/d) for 10-d",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "lif-skin": {
+   "source": "h-levers15",
+   "quote": "tart cherry skin powder derived from tart cherry skins obtained after juicing",
+   "at": "Methods",
+   "level": "human"
+  },
+  "lif-pos": {
+   "source": "h-levers15",
+   "quote": "the vastus lateralis (¼) (p = 0.024) was lower in TC over time compared to P",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "lif-neg": {
+   "source": "h-levers15",
+   "quote": "No significant supplementation effects were observed for serum inflammatory or anti-inflammatory markers.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "lif-paid": {
+   "source": "h-levers15",
+   "quote": "This study was funded by Anderson Global Group, LLC (Irvine, CA, USA) and Shoreline Fruit, LLC (Traverse City, MI, USA) through an unrestricted research grant",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "run-n": {
+   "source": "h-levers16",
+   "quote": "27 endurance-trained runners or triathlete",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "run-dose": {
+   "source": "h-levers16",
+   "quote": "Subjects supplemented one time daily (480 mg/day) for 10-d, including race day, up to 48-hr post-run.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "run-groups": {
+   "source": "h-levers16",
+   "quote": "480 mg of a rice flour placebo (P, n = 16) or powdered tart cherries [CherryPURE®] (TC, n = 11)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "run-skin": {
+   "source": "h-levers16",
+   "quote": "tart cherry skin powder derived from tart cherry skins obtained after juicing",
+   "at": "Methods",
+   "level": "human"
+  },
+  "run-res": {
+   "source": "h-levers16",
+   "quote": "Subjects in the TC group averaged 13 % faster half-marathon race finish times (p = 0.001)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "run-paid": {
+   "source": "n-levers16",
+   "quote": "This study was funded by Anderson Global Group, LLC (Irvine, CA, USA) and Shoreline Fruit, LLC (Traverse City, MI, USA)",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "sqt-n": {
+   "source": "h-squat",
+   "quote": "Thirteen men (mean age: 26.2 ± 5.3 years",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sqt-dose": {
+   "source": "h-squat",
+   "quote": "once following 7 days of 500 mg of tart cherry extract and once following placebo",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sqt-res": {
+   "source": "h-squat",
+   "quote": "This study demonstrated that tart cherry extract reduced oxidative stress and markers of muscle and cardiac damage following intense resistance exercise.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sqt-paid": {
+   "source": "h-squat",
+   "quote": "This study was funded by Specnova, Inc. (Gainesville, FL, USA).",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "s26-n": {
+   "source": "h-sprint26",
+   "quote": "40 (18 M, 22 F) healthy, active participants",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "s26-dose": {
+   "source": "h-sprint26",
+   "quote": "Placebo (PLA) or powdered TC supplementation (500 mg/day) occurred for ten days",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "s26-res": {
+   "source": "h-sprint26",
+   "quote": "Ten days of TC supplementation did not impact any change beyond what was observed in PLA for markers of recovery, readiness, soreness, exercise performance, and markers of muscle damage.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "s26-paid": {
+   "source": "h-sprint26",
+   "quote": "This research was funded by Increnovo, LLC, grant number LU-23-11.",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "elb-n": {
+   "source": "h-elbow",
+   "quote": "Twenty-two recreationally active participants",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "elb-days": {
+   "source": "h-elbow",
+   "quote": "either a spray-dried TC extract or a calorie-matched placebo (12 TC, 10 placebo) for 4 days in total",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "elb-dose": {
+   "source": "h-elbow",
+   "quote": "5.1 g of spray-dried extract contained 132.3 mg of anthocyanins",
+   "at": "Methods",
+   "level": "human"
+  },
+  "elb-res": {
+   "source": "h-elbow",
+   "quote": "The TC group did not recover at an accelerated rate compared to the placebo.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "elb-paid": {
+   "source": "n-elbow",
+   "quote": "This research was funded by Iprona Lana SpA (RST00494; awarded to G.H.)",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "wom-n": {
+   "source": "h-women",
+   "quote": "Seventeen recreationally active women",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "wom-dose": {
+   "source": "h-women",
+   "quote": "Each participant consumed two capsules containing a total of 1000 mg concentrated tart cherry extract for a total of eight days",
+   "at": "Methods",
+   "level": "human"
+  },
+  "wom-res": {
+   "source": "h-women",
+   "quote": "a tart cherry supplement did not attenuate losses in isokinetic muscle peak torque, peak power, total work, time-to-peak torque, muscle soreness, or quadriceps muscle activation",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "dav-n": {
+   "source": "h-davis",
+   "quote": "Twelve healthy male participants ingested a MC or placebo (PL) supplement in a randomized cross-over fashion over a six day period",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "dav-res": {
+   "source": "h-davis",
+   "quote": "Short-term MC ingestion does not increase muscle oxygenation during cycling exercise",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "dav-dose": {
+   "source": "p-doses",
+   "quote": "Davis and Bellar (96) | Cycling performance | Tart cherry powder (Anderson Global Group) | 500 mg | 1 | 7",
+   "at": "Table 4",
+   "level": "human"
+  },
+  "fmd-n": {
+   "source": "h-fmd",
+   "quote": "Twelve physically inactive overweight, middle-aged men",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fmd-dose": {
+   "source": "h-fmd",
+   "quote": "consumed MC (235 mg/day anthocyanins) or placebo capsules for 4 wk",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fmd-res": {
+   "source": "h-fmd",
+   "quote": "FMD was restored to baseline levels after MC",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "muf-des": {
+   "source": "h-muffin",
+   "quote": "in a randomized crossover trial was studied",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "muf-30": {
+   "source": "h-muffin",
+   "quote": "It is acceptable to incorporate up to 30% CP into muffin formulas.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "muf-glu": {
+   "source": "h-muffin",
+   "quote": "the incremental peak glucose was 0.40 and 0.60 mmol L(-1) lower than for plain muffins (PM)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "old-n": {
+   "source": "h-older09",
+   "quote": "12 volunteers [6 men and 6 women; age 69",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "old-dose": {
+   "source": "h-older09",
+   "quote": "consumed in random order either tart cherry juice or placebo (240 mL twice daily for 14 d)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "old-rev": {
+   "source": "p-doses",
+   "quote": "Traustadóttir et al. (6) | Oxidative Stress | Tart cherry juice blend (Cherry Pharm) | 236 mL | 2 | 14",
+   "at": "Table 2",
+   "level": "human"
+  },
+  "old-res": {
+   "source": "h-older09",
+   "quote": "The tart cherry juice intervention reduced the I/R-induced F(2)-isoprostane response (P < 0.05), whereas placebo had no significant effect.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "old-paid": {
+   "source": "n-older09",
+   "quote": "an unrestricted investigator-initiated grant from CherryPharm, Inc. (Geneva, NY)",
+   "at": "Funding note",
+   "level": "human"
+  },
+  "esr-n": {
+   "source": "h-esr",
+   "quote": "we recruited 10 at-risk participants",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "esr-dose": {
+   "source": "h-esr",
+   "quote": "240 mL (8 ounces) daily of either 100% tart cherry juice (TCJ) or an alternate placebo beverage, for 4 weeks",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "esr-pos": {
+   "source": "h-esr",
+   "quote": "The erythrocyte sedimentation rate (ESR), an indicator of chronic inflammation, was significantly (p < 0.05) lower with TCJ than with the placebo beverage",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "esr-neg": {
+   "source": "h-esr",
+   "quote": "consumption of TCJ did not affect hsCRP levels",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "gut-des": {
+   "source": "h-gut18",
+   "quote": "A short-term (5 days, 8 oz. daily) human dietary intervention study was also conducted for microbiota analyses.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "gut-res": {
+   "source": "h-gut18",
+   "quote": "two distinct and inverse responses to tart cherry consumption were associated with initial levels of Bacteroides",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "tt-n": {
+   "source": "h-timetrial",
+   "quote": "8 trained male cyclists",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "tt-dose": {
+   "source": "h-timetrial",
+   "quote": "Participants consumed 6 pills per day (Montmorency cherry powder, MC; anthocyanin 257 mg day−1 or dextrose powder, PL) for a 7-day period",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "tt-res": {
+   "source": "h-timetrial",
+   "quote": "TT completion time was 4.6 ± 2.9% faster following MC (1506 ± 86 s) supplementation compared to PL (1580 ± 102 s; P = 0.004).",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fox-n": {
+   "source": "h-fatox",
+   "quote": "Eleven, healthy participants consumed MTCJ or placebo (PLA) twice daily, in a randomised, counterbalanced order for 20 days.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fox-dose": {
+   "source": "p-doses",
+   "quote": "Desai et al. (92) | Tart cherry concentrate (CherryActive) | 30 mL | 2 | 20",
+   "at": "Table 3",
+   "level": "human"
+  },
+  "fox-res": {
+   "source": "h-fatox",
+   "quote": "No significant differences between conditions or interactions were observed for any functional and blood-based cardio-metabolic markers or fat oxidation during exercise or rest (P > 0.05).",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fox-hdl": {
+   "source": "h-fatox",
+   "quote": "HDL (P = 0.001) were significantly reduced from mid- to post-supplementation with MTCJ only",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "rev-urate": {
+   "source": "p-doses",
+   "quote": "Bell et al. (38) | Uric acid concentration | Tart cherry concentrate (CherryActive) | 30 mL | 1 or 2 | 2 | Decrease in serum urate and increase in urinary urate excretion",
+   "at": "Table 3",
+   "level": "human"
+  },
+  "rev-insulin": {
+   "source": "p-doses",
+   "quote": "Desai et al. (37) | Cardio-metabolic markers | Tart cherry concentrate and tart cherry capsules (CherryActive) | 1 | 1 | Reduced insulin concentration and systolic blood pressure",
+   "at": "Table 3",
+   "level": "human"
+  },
+  "rev-beals": {
+   "source": "p-doses",
+   "quote": "Beals et al. (55) | Tart cherry powder (TatVitaCherry) | 30 mg | 2 | 12 | No improvement in muscle strength recovery and other DOMS symptoms",
+   "at": "Table 2",
+   "level": "human"
+  },
   "pol-res": {
    "source": "h-polo",
    "quote": "No differences were found for any performance or recovery measures.",
@@ -3613,7 +5210,7 @@
    "level": "human"
   },
   "col-paid": {
-   "source": "h-colitis",
+   "source": "n-colitis",
    "quote": "This project and Montmorency tart cherry juice was funded by the Cherry Marketing Institute",
    "at": "Funding statement",
    "level": "human"
@@ -3640,6 +5237,12 @@
    "source": "h-adhd",
    "quote": "28.6% and 31.4% of children with ADHD consuming the concentrate presented abdominal pain, and asthenia, respectively",
    "at": "Abstract",
+   "level": "human"
+  },
+  "meta-bp": {
+   "source": "m-bp",
+   "quote": "Regarding the 21 included trials, Tart cherry didn't affect blood pressure, heart rate, high-sensitive C-reactive protein, and interleukin-6 (P > 0.05).",
+   "at": "Abstract, pooled analysis",
    "level": "human"
   },
   "kidney": {
@@ -3770,7 +5373,7 @@
    "type": "regulation",
    "ref": "https://www.legislation.gov.uk/eudr/2001/112/annex/IV",
    "read": "page",
-   "title": "Council Directive 2001/112/EC on fruit juices, Annex IV, minimum juice content of fruit nectars",
+   "title": "Council Directive 2001/112/EC on fruit juices, Annex IV, minimum juice content of fruit nectars (copy held by legislation.gov.uk)",
    "year": 2001
   },
   "s-nass": {
@@ -3843,13 +5446,6 @@
    "title": "Comparison of the polyphenol content and in vitro antioxidant capacity of fruit-based nutritional supplements commonly consumed by athletic and recreationally active populations",
    "year": 2022
   },
-  "p-russia": {
-   "type": "review",
-   "ref": "30570961",
-   "read": "abstract",
-   "title": "[Sour cherry juice nutritional profile]",
-   "year": 2018
-  },
   "p-doses": {
    "type": "review",
    "ref": "PMC8032894",
@@ -3906,6 +5502,13 @@
    "title": "Changes in colour parameters and anthocyanin content of aseptically filled sour cherry juice during storage",
    "year": 2022
   },
+  "p-conc": {
+   "type": "journal",
+   "ref": "https://agronomy.emu.ee/vol134/13_4_3_B5.pdf",
+   "read": "full text",
+   "title": "Effects of degradation preventive agents on storage stability of anthocyanins in sour cherry concentrate",
+   "year": 2015
+  },
   "p-heat": {
    "type": "journal",
    "ref": "PMC5068385",
@@ -3940,6 +5543,55 @@
    "read": "full text",
    "title": "Assessing Different Fruit Formulations for the Supplementation of Bakery Products with Bioactive Micro-Constituents from Sweet Cherry (Prunus avium L.) and Sour Cherry (Prunus cerasus L.): A Physicochemical and Rheological Approach",
    "year": 2024
+  },
+  "p-yogurt": {
+   "type": "journal",
+   "ref": "PMC6443685",
+   "read": "full text",
+   "title": "Color stability of fruit yogurt during storage",
+   "year": 2019
+  },
+  "p-smoothie": {
+   "type": "journal",
+   "ref": "PMC10135636",
+   "read": "full text",
+   "title": "Fruit-Carrot-Based Smoothies as Innovative Products with a Complex Matrix of Bioactive Compounds Effected on Activities of Selected Digestive Enzymes and Cholinesterases In Vitro",
+   "year": 2023
+  },
+  "p-printed": {
+   "type": "journal",
+   "ref": "PMC10451638",
+   "read": "full text",
+   "title": "The Effect of Enrichment with Sour-Cherry Extracts on Gluten-Free Snacks Developed by Novel 3D Technologies",
+   "year": 2023
+  },
+  "p-extruded": {
+   "type": "journal",
+   "ref": "PMC7352128",
+   "read": "full text",
+   "title": "Extruded Preparations with Sour Cherry Pomace Influence Quality and Increase the Level of Bioactive Components in Gluten-Free Breads",
+   "year": 2020
+  },
+  "p-vacuum": {
+   "type": "journal",
+   "ref": "PMC10487248",
+   "read": "full text",
+   "title": "Prototype of an Innovative Vacuum Dryer with an Ejector System: Comparative Drying Analysis with a Vacuum Dryer with a Vacuum Pump on Selected Fruits",
+   "year": 2023
+  },
+  "p-freeze": {
+   "type": "journal",
+   "ref": "27162405",
+   "read": "abstract",
+   "title": "Impact of packaging material and storage conditions on polyphenol stability, colour and sensory characteristics of freeze-dried sour cherry (prunus cerasus var. Marasca)",
+   "year": 2016
+  },
+  "p-infused": {
+   "type": "journal",
+   "ref": "27299365",
+   "read": "abstract",
+   "title": "Effects of Ultrasound Assistance on Dehydration Processes and Bioactive Component Retention of Osmo-Dried Sour Cherries",
+   "year": 2016
   },
   "h-howatson12": {
    "type": "journal",
@@ -4263,6 +5915,258 @@
    "title": "The Effect of Adding Sour Cherry Concentrate to The Usual Treatment of Attention Deficit Hyperactivity Disorder In 6 To 12 Years Old Children",
    "year": 2023
   },
+  "h-microbe": {
+   "type": "journal",
+   "ref": "PMC8481367",
+   "read": "full text",
+   "title": "Thirty Days of Montmorency Tart Cherry Supplementation Has No Effect on Gut Microbiome Composition, Inflammation, or Glycemic Control in Healthy Adults",
+   "year": 2021
+  },
+  "h-hypoxia": {
+   "type": "journal",
+   "ref": "PMC9864878",
+   "read": "full text",
+   "title": "Five Days of Tart Cherry Supplementation Improves Exercise Performance in Normobaric Hypoxia",
+   "year": 2023
+  },
+  "h-monocyte": {
+   "type": "journal",
+   "ref": "35991938",
+   "read": "abstract",
+   "title": "Montmorency Cherry Juice Consumption does not Improve Muscle Soreness or Inhibit Pro-inflammatory Monocyte Responses Following an Acute Bout of Whole-body Resistance Training",
+   "year": 2022
+  },
+  "h-sprint18": {
+   "type": "journal",
+   "ref": "29566443",
+   "read": "abstract",
+   "title": "Effects of montmorency tart cherry (L. Prunus Cerasus) consumption on nitric oxide biomarkers and exercise performance",
+   "year": 2018
+  },
+  "h-protein": {
+   "type": "journal",
+   "ref": "29890270",
+   "read": "abstract",
+   "title": "Tart cherry concentrate does not enhance muscle protein synthesis response to exercise and protein in healthy older men",
+   "year": 2018
+  },
+  "h-stones": {
+   "type": "journal",
+   "ref": "39128111",
+   "read": "abstract",
+   "title": "Effect of Prunus cerasus (Sour Cherry) on Nephrolithiasis in Children: The First Noninferiority Two-Arm Randomized Clinical Trial",
+   "year": 2024
+  },
+  "h-bone": {
+   "type": "journal",
+   "ref": "PMC7914470",
+   "read": "full text",
+   "title": "U.S. Montmorency Tart Cherry Juice Decreases Bone Resorption in Women Aged 65-80 Years",
+   "year": 2021
+  },
+  "h-fatmeal": {
+   "type": "journal",
+   "ref": "30917287",
+   "read": "abstract",
+   "title": "Tart cherry consumption with or without prior exercise increases antioxidant capacity and decreases triglyceride levels following a high-fat meal",
+   "year": 2019
+  },
+  "h-levers15": {
+   "type": "journal",
+   "ref": "PMC4647629",
+   "read": "full text",
+   "title": "Effects of powdered Montmorency tart cherry supplementation on an acute bout of intense lower body strength exercise in resistance trained males",
+   "year": 2015
+  },
+  "h-levers16": {
+   "type": "journal",
+   "ref": "PMC4880859",
+   "read": "full text",
+   "title": "Effects of powdered Montmorency tart cherry supplementation on acute endurance exercise performance in aerobically trained individuals",
+   "year": 2016
+  },
+  "h-squat": {
+   "type": "journal",
+   "ref": "PMC8204440",
+   "read": "full text",
+   "title": "Broad Spectrum Polyphenol Supplementation from Tart Cherry Extract on Markers of Recovery from Intense Resistance Exercise",
+   "year": 2021
+  },
+  "h-sprint26": {
+   "type": "journal",
+   "ref": "PMC12899304",
+   "read": "full text",
+   "title": "Impact of Powdered Tart Cherry Supplementation on Performance Recovery Following Repeated Sprint Exercise",
+   "year": 2026
+  },
+  "h-elbow": {
+   "type": "journal",
+   "ref": "PMC11357489",
+   "read": "full text",
+   "title": "Acute Dosing Strategy with Vistula Tart Cherries for Recovery of Strenuous Exercise-A Feasibility Study",
+   "year": 2024
+  },
+  "h-women": {
+   "type": "journal",
+   "ref": "PMC10443385",
+   "read": "full text",
+   "title": "Effects of a Tart Cherry Supplement on Recovery from Exhaustive Exercise",
+   "year": 2023
+  },
+  "h-davis": {
+   "type": "journal",
+   "ref": "30932750",
+   "read": "abstract",
+   "title": "Montmorency cherry supplement does not affect aerobic exercise performance in healthy men",
+   "year": 2020
+  },
+  "h-fmd": {
+   "type": "journal",
+   "ref": "30496705",
+   "read": "abstract",
+   "title": "Montmorency cherry supplementation attenuates vascular dysfunction induced by prolonged forearm occlusion in overweight, middle-aged men",
+   "year": 2019
+  },
+  "h-muffin": {
+   "type": "journal",
+   "ref": "26250501",
+   "read": "abstract",
+   "title": "The effects of muffins enriched with sour cherry pomace on acceptability, glycemic response, satiety and energy intake: a randomized crossover trial",
+   "year": 2016
+  },
+  "h-older09": {
+   "type": "journal",
+   "ref": "PMC3151016",
+   "read": "abstract",
+   "title": "Tart cherry juice decreases oxidative stress in healthy older men and women",
+   "year": 2009
+  },
+  "h-esr": {
+   "type": "journal",
+   "ref": "30255184",
+   "read": "abstract",
+   "title": "Authentic tart cherry juice reduces markers of inflammation in overweight and obese subjects: a randomized, crossover pilot study",
+   "year": 2018
+  },
+  "h-gut18": {
+   "type": "journal",
+   "ref": "30055451",
+   "read": "abstract",
+   "title": "Impact of tart cherries polyphenols on the human gut microbiota and phenolic metabolites in vitro and in vivo",
+   "year": 2018
+  },
+  "h-timetrial": {
+   "type": "journal",
+   "ref": "PMC6394654",
+   "read": "full text",
+   "title": "Montmorency cherry supplementation improves 15-km cycling time-trial performance",
+   "year": 2019
+  },
+  "h-fatox": {
+   "type": "journal",
+   "ref": "30173287",
+   "read": "abstract",
+   "title": "The effects of Montmorency tart cherry juice supplementation and FATMAX exercise on fat oxidation rates and cardio-metabolic markers in healthy humans",
+   "year": 2018
+  },
+  "h-chai19": {
+   "type": "journal",
+   "ref": "PMC6413159",
+   "read": "full text",
+   "title": "Effects of Tart Cherry Juice on Biomarkers of Inflammation and Oxidative Stress in Older Adults",
+   "year": 2019
+  },
+  "h-chai19cog": {
+   "type": "journal",
+   "ref": "31287117",
+   "read": "abstract",
+   "title": "Effect of Montmorency tart cherry juice on cognitive performance in older adults: a randomized controlled trial",
+   "year": 2019
+  },
+  "n-bell14": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2072-6643/6/2/829",
+   "read": "page",
+   "title": "Montmorency cherries reduce the oxidative stress and inflammatory responses to repeated days high-intensity stochastic cycling (publisher page, conflict of interest note)",
+   "year": 2014
+  },
+  "n-colitis": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2075-1729/15/2/306",
+   "read": "page",
+   "title": "Health Benefits of Montmorency Tart Cherry Juice Supplementation in Adults with Mild to Moderate Ulcerative Colitis; A Placebo Randomized Controlled Trial (publisher page, funding note)",
+   "year": 2025
+  },
+  "n-bone": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2072-6643/13/2/544",
+   "read": "page",
+   "title": "U.S. Montmorency Tart Cherry Juice Decreases Bone Resorption in Women Aged 65-80 Years (publisher page, funding note)",
+   "year": 2021
+  },
+  "n-elbow": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2072-6643/16/16/2709",
+   "read": "page",
+   "title": "Acute Dosing Strategy with Vistula Tart Cherries for Recovery of Strenuous Exercise-A Feasibility Study (publisher page, funding note)",
+   "year": 2024
+  },
+  "n-chai19": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2072-6643/11/2/228",
+   "read": "page",
+   "title": "Effects of Tart Cherry Juice on Biomarkers of Inflammation and Oxidative Stress in Older Adults (publisher page, funding note)",
+   "year": 2019
+  },
+  "n-levers16": {
+   "type": "journal",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=4880859",
+   "read": "page",
+   "title": "Effects of powdered Montmorency tart cherry supplementation on acute endurance exercise performance in aerobically trained individuals (PubMed Central file, funding note)",
+   "year": 2016
+  },
+  "n-older09": {
+   "type": "journal",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=3151016",
+   "read": "page",
+   "title": "Tart cherry juice decreases oxidative stress in healthy older men and women (PubMed Central file, funding note)",
+   "year": 2009
+  },
+  "n-connolly": {
+   "type": "journal",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=2579450",
+   "read": "page",
+   "title": "Efficacy of a tart cherry juice blend in preventing the symptoms of muscle damage (PubMed Central file, competing interests)",
+   "year": 2006
+  },
+  "n-losso": {
+   "type": "journal",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=5617749",
+   "read": "page",
+   "title": "Pilot Study of the Tart Cherry Juice for the Treatment of Insomnia and Investigation of Mechanisms (PubMed Central file, funding note)",
+   "year": 2018
+  },
+  "n-pilot": {
+   "type": "journal",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=8453453",
+   "read": "page",
+   "title": "The influence of tart cherries (Prunus Cerasus) on vascular function and the urinary metabolome: a randomised placebo-controlled pilot study (PubMed Central file, funding note)",
+   "year": 2021
+  },
+  "n-vistula": {
+   "type": "journal",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=12901211",
+   "read": "page",
+   "title": "Recovery with vistula tart cherries following a marathon (PubMed Central file, conflict of interest note)",
+   "year": 2026
+  },
+  "m-bp": {
+   "type": "review",
+   "ref": "PMC10559679",
+   "read": "abstract",
+   "title": "Dose-dependent effect of tart cherry on blood pressure and selected inflammation biomarkers: A GRADE-assessed systematic review and meta-analysis of randomized controlled trials",
+   "year": 2023
+  },
   "x-kidney": {
    "type": "journal",
    "ref": "24290246",
@@ -4304,8 +6208,8 @@
    "type": "web",
    "ref": "https://tastehungary.com/journal/cherry-soup-meggyleves/",
    "read": "page",
-   "title": "Cherry Soup (Meggyleves), Taste Hungary",
-   "year": 2026,
+   "title": "Cherry Soup (Meggyleves): Hungary's Sweet and Sour Summer Soup, With a Recipe, Taste Hungary",
+   "year": 2023,
    "why": "A food writer in Budapest. No open scholarly source on the dish was found."
   },
   "t-visne": {
@@ -4320,14 +6224,18 @@
  "searches": [
   "PubMed: tart cherry, sour cherry, Montmorency or cherry juice, with controlled trial filters (74 records)",
   "PubMed: same names with randomized, placebo or crossover in title or abstract, no filter (128 records). This found null rugby, marathon and gel trials that the filter missed.",
-  "Trials seen but not listed: powders and extracts tested mainly for exercise (PMC4647629, PMC4880859, PMC12899304, PMC11357489, 37606416, 30932750), a 7-person soreness trial (35991938), protein synthesis (29890270), cognition in older adults (31287117), kidney stones in children (39128111)",
+  "Trial list compared with every study in the tables of a 2021 review (PMC8032894), then new searches on powders, capsules, gut, bone and kidney stones. This added 25 studies to the first list.",
+  "Three trials in that review have closed papers. They are listed from its tables only: urate (10.1016/j.jff.2014.09.004), insulin (10.1016/j.jff.2019.03.029) and a powder trial by Beals. An uptake study (26163338) and a protocol without results (PMC13029778) are left out.",
   "PubMed: \"tart cherry\" AND sleep, 2024 to 2026 (13 records)",
   "PubMed: \"tart cherry\" AND (urate OR \"uric acid\" OR gout) (22 records)",
+  "Funding notes read in the open file of every trial that has one",
   "Against the melatonin story: PubMed, melatonin content in sour or tart cherry by mass spectrometry (12 records)",
   "Against the pigment story: measured anthocyanins against label claims in cherry supplements",
   "Against the health story: pooled analyses of blood pressure, urate and recovery; a 21-trial analysis found no effect on blood pressure",
   "PubMed: sour cherry AND anthocyanin AND (storage OR stability OR color) (64 records); with light or illumination (23 records, none on lit drinks); with carbonated or sparkling (3 records, none relevant)",
-  "PubMed and OpenAlex: sour cherry in bars, granola, cookies, bread or extruded snacks (no bar recipe found)",
+  "PubMed: sour cherry with smoothie (7 records), with yogurt, milk or dairy (10), with high pressure (26)",
+  "PubMed: dried sour cherry with moisture or water activity (3 records), with storage or quality (16); sour cherry with extruded, snack or muffin (5)",
+  "PubMed and OpenAlex: sour cherry in bars, granola, cookies or bread (no bar recipe found)",
   "PubMed: tart cherry AND (case report OR interaction OR warfarin) (56 records, one kidney case, no drug interaction report)",
   "FDA GRAS notice inventory, December 2026: no notice for tart or sour cherry. EFSA Journal: no food safety opinion on sour cherry fruit found.",
   "Kew: native only to the North Caucasus, introduced across Europe, Asia and the Americas",

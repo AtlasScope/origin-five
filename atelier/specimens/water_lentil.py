@@ -3,7 +3,7 @@ The fronds are thin and flat: a swollen frond would be another species, Lemna gi
 Section: the skin lifted from the two front fronds to show the air chambers, the three veins and the node; three grains of Wolffia halved."""
 from atelier import *
 from scipy.spatial import cKDTree
-FRAME = (0.030, -0.175, 1.02, 1.08)
+FRAME = (0.018, -0.186, 1.10, 1.05)
 C, S = math.cos(math.radians(42)), math.sin(math.radians(42))  # the water lies tilted 42 degrees from the plate
 EDGE, CROWN, BELLY = 0.0150, 0.0065, 0.010  # thickness of a frond at its margin, rise of its middle above that, and depth of its underside
 
@@ -46,15 +46,15 @@ def frond(name, knife=None):
         z = z + lift + 0.030 * (x + 0.1 * L) + 0.04 * math.sin(seed * 2.4) * y + 0.10 * math.cos(seed * 1.7) * (y * y - 0.3 * x * x) / W; X = x + 0.34 * L; return lay(cx + X * c - y * s, cy + X * s + y * c, z)
     def top(x, y, r):  # nearly level, a low swell, a slight midrib, and a rounded edge
         turn = clamp((r - 0.945) / 0.055); return EDGE * (0.5 + 0.5 * np.sqrt(1 - turn ** 2)) + CROWN * (1 - r ** 2.4) + 0.0011 * np.exp(-(y / (0.05 * W)) ** 2) * smooth(0.95, 0.5, r) + 0.0011 * fbm(np.stack([x, y, 0 * x + seed], -1), 7, 2)
-    curl = lambda g, r: 0.0050 * np.exp(-np.abs(g) / 0.010) * smooth(0.95, 0.88, r)  # the freed edge of the skin stands up a little
+    curl = lambda g, r: 0.0036 * np.exp(-np.abs(g) / 0.012) * smooth(0.95, 0.88, r)  # the freed edge of the skin stands up a little
     def upper(U, V):
         x, y = plan(U, V); r = rho(x, y); nv = veins(x, y, L, W); w = chambers(x, y, r, seed); v = np.exp(-(nv / 0.0022) ** 2) * smooth(1, 0.8, r); g = gap(x, y) if knife else 0 * x - 1
         mem.update(x=x, y=y, r=r, v=v, w=w, g=g); return place(x, y, top(x, y, r) - 0.0005 * v + 0.0002 * smooth(0.001, 0.008, w) + (curl(g, r) if knife else 0))
     def skin(U, V, P):
         m = mem; r = m['r']; n = fbm(P + seed, 7, 3); base = mix(mix('#4f8f1e', '#79b134', clamp(0.5 + 0.9 * n)), '#9cc746', young * 0.8); base = mix(base, '#3f7917', 0.42 * smooth(0.10 * L, -0.45 * L, m['x']) * (1 - young)); base = mix(base, '#a6cf5c', 0.17 * smooth(0.002, 0.009, m['w']) * smooth(0.98, 0.8, r)); base = mix(base, '#b9d873', 0.75 * smooth(0.930, 0.975, r)); base = mix(base, '#cfe292', 0.42 * m['v'])
-        a = math.radians(128) - math.radians(head); e, k = 2 * m['x'] / L, 2 * m['y'] / W; q = np.hypot(e, k) + 1e-9; side = (e * math.cos(a) + k * math.sin(a)) / q; wet = np.exp(-((r - 0.76 + 0.05 * n) / 0.085) ** 2) * smooth(0.62, 0.97, side + 0.10 * n); return mix(base, '#f4f8e0', 0.62 * wet)
+        a = math.radians(128) - math.radians(head); e, k = 2 * m['x'] / L, 2 * m['y'] / W; q = np.hypot(e, k) + 1e-9; side = (e * math.cos(a) + k * math.sin(a)) / q; wet = np.exp(-((r - 0.76 + 0.05 * n) / 0.085) ** 2) * smooth(0.62, 0.97, side + 0.10 * n) * (0.62 + 0.38 * smooth(0.001, 0.006, m['w'])) * (1 - 0.5 * m['v']); return mix(base, '#f4f8e0', 0.66 * wet)
     def under(U, V): x, y = plan(U, V); r = rho(x, y); return place(x, y, EDGE * 0.5 - (EDGE * 0.5 + BELLY * (1 - r ** 3)) * np.sqrt(clamp(1 - clamp((r - 0.93) / 0.07) ** 2)))
-    n = (760, 560) if knife else (300, 230); t = surface(upper, *n, skin, tag=name, gloss=0.55, sss=0.004); out = [surface(under, 160, 130, lambda U, V, P: mix('#9cc255', '#bcd785', V), tag=name, gloss=0.3)]
+    n = (640, 470) if knife else (300, 230); t = surface(upper, *n, skin, tag=name, gloss=0.55, sss=0.004); out = [surface(under, 160, 130, lambda U, V, P: mix('#9cc255', '#bcd785', V), tag=name, gloss=0.3)]
     if not knife: return out + [t]
     f = t['f']; G, R = mem['g'].reshape(-1)[f], mem['r'].reshape(-1)[f]; rim = (R > 0.948).all(1); out.append({**t, 'f': f[(G < 0).any(1) | rim]})
     def bed(U, V):  # the bared tissue: each chamber is a well between thin green walls
@@ -63,8 +63,8 @@ def frond(name, knife=None):
     def tissue(U, V, P): m = mem; q = np.where((m['o'] > 0.35)[..., None], mix('#c3dc92', '#f8f9ea', smooth(0.45, 1.0, m['o'])), mix('#62992a', '#e6edb6', clamp(m['v']))); return mix(q, '#4a861e', smooth(0.918, 0.934, m['r']))
     b = surface(bed, *n, tissue, tag=name + '-cut', gloss=0.25); out.append({**b, 'f': f[(G > -0.004).any(1) & ~rim]})
     q = np.linspace(-W / 2, W / 2, 4001); ok = rho(line(q), q) < 0.95; q0, q1 = q[ok][[0, -1]]
-    def lip(U, V): y = lerp(q0, q1, U); x = line(y); r = rho(x, y); return place(x, y, top(x, y, r) + curl(0 * x, r) - V * (0.0022 + 0 * r))
-    return out + [surface(lip, 420, 6, '#dcebae', tag=name + '-lip', gloss=0.2)]
+    def lip(U, V): y = lerp(q0, q1, U); x = line(y); r = rho(x, y); return place(x, y, top(x, y, r) + curl(0 * x, r) - V * 0.0042 * smooth(0.95, 0.90, r))
+    return out + [surface(lip, 420, 6, '#eef4cb', tag=name + '-lip', gloss=0.2)]
 
 
 def root(name):
@@ -82,7 +82,7 @@ def sheen(P):
 def grains(cut=()):
     """Wolffia: rootless, veinless grains 0.5 to 0.7 mm long, some still joined to a daughter. A halved grain is solid, with the next bud in its pouch."""
     out = []
-    for k, (x, y, a, r, bud) in enumerate([(0.395, -0.190, 24, 0.031, 1), (0.462, -0.105, -30, 0.026, 0), (0.345, -0.300, 74, 0.027, 0), (0.435, -0.325, 10, 0.032, 1), (0.385, -0.450, -15, 0.025, 0), (-0.375, -0.330, 30, 0.030, 1), (-0.415, -0.445, -20, 0.025, 0)]):
+    for k, (x, y, a, r, bud) in enumerate([(0.400, -0.235, 24, 0.031, 1), (0.478, -0.150, -30, 0.026, 0), (0.340, -0.335, 74, 0.027, 0), (0.440, -0.365, 10, 0.032, 1), (0.375, -0.480, -15, 0.025, 0), (-0.400, -0.415, 30, 0.030, 1), (-0.432, -0.530, -20, 0.025, 0)]):
         d, R = (math.cos(math.radians(a)), math.sin(math.radians(a))), rot(0, 0, a); tint = lambda U, V, P, k=k, y=y, r=r: mix(mix(mix('#7fae2c', '#a5c94a', clamp(0.5 + fbm(P + k, 32, 2))), '#d9e5a6', 0.55 * smooth(0.0, -0.95, (P[..., 1] - y) / r)), '#f3f8dd', 0.5 * sheen(P)); A, B = r * 1.16, r * 0.94
         g = ellipsoid((x, y, r), (A, B, r * 0.95), R, tint, None if k in cut else lambda D: 0.03 * noise(D * 3 + k, 1), 44, f'grain{k}', gloss=0.6, sss=0.006)
         if k in cut:
@@ -95,11 +95,11 @@ def grains(cut=()):
 
 
 def water():
-    """Ripples: hair-fine broken rings on the water around each colony."""
+    """Ripples: hair-fine broken rings on the water around each colony. Thinner than a pixel, so they print as a faint dotted line."""
     out = []
-    for j, (cx, cy, R, arcs) in enumerate([(-0.10, -0.03, 0.455, [(186, 214), (222, 246)]), (-0.10, -0.03, 0.520, [(196, 238), (288, 306)]), (0.20, 0.23, 0.345, [(282, 330)]), (0.20, 0.23, 0.410, [(268, 292), (300, 342)])]):
+    for j, (cx, cy, R, arcs) in enumerate([(-0.115, -0.05, 0.415, [(196, 238)]), (-0.115, -0.05, 0.470, [(204, 230)]), (0.19, 0.22, 0.330, [(282, 366)]), (0.19, 0.22, 0.385, [(296, 344)])]):
         for p, q in arcs:
-            t = np.radians(np.linspace(p, q, 14)); r = R * (1 + 0.012 * np.sin(t * 7 + j * 2.1)); x, y, _ = lay(cx + r * np.cos(t), cy + r * np.sin(t), 0); out.append(tube(np.stack([x, y, 0 * x + 0.0012], -1), lambda u: 0.0011 * np.sin(math.pi * clamp(u, 0.02, 0.98)) ** 0.5, 260, 6, '#c9d9cf', 'water', caps=False))
+            t = np.radians(np.linspace(p, q, 14)); r = R * (1 + 0.012 * np.sin(t * 7 + j * 2.1)); x, y, _ = lay(cx + r * np.cos(t), cy + r * np.sin(t), 0); out.append(tube(np.stack([x, y, 0 * x + 0.0010], -1), lambda u: 0.00022 * np.sin(math.pi * clamp(u, 0.02, 0.98)) ** 0.5, 300, 6, '#c9d9cf', 'water', caps=False))
     return out
 
 

@@ -1,0 +1,2423 @@
+{
+ "schema": 1,
+ "id": "jagua",
+ "common": "Jagua",
+ "scientific": "Genipa americana L.",
+ "family": "Rubiaceae",
+ "foodPart": "Unripe fruit, made into a blue color",
+ "hook": {
+  "text": "Its seller calls this blue heat, light and pH stable. In FDA's file it lost 3% of its color on potato chips in 85 days, and 47% in a fruit drink in 49.",
+  "claims": [
+   "ot-claim",
+   "ch-chip",
+   "ch-chip-t",
+   "ch-fruit",
+   "ch-fruit-t"
+  ]
+ },
+ "summary": {
+  "text": "A dark blue food color, made by warming juice from the unripe fruit with glycine, an amino acid. FDA listed it in 2023 for fruit-flavored drinks, smoothies and chips. It gives color and nothing else. The maker's top level for a 360 mL fruit drink is 0.072 g of powder.",
+  "claims": [
+   "cfr-id",
+   "cfr-drinks",
+   "cfr-snacks",
+   "ex-fruit"
+  ]
+ },
+ "otherNames": [
+  {
+   "name": "Huito",
+   "where": "Spanish-speaking Latin America",
+   "claims": [
+    "ef-names"
+   ]
+  },
+  {
+   "name": "Jenipapo",
+   "where": "Brazil",
+   "claims": [
+    "em-name"
+   ]
+  },
+  {
+   "name": "Genipap",
+   "where": "English",
+   "claims": [
+    "ef-names"
+   ]
+  },
+  {
+   "name": "Marmaladebox",
+   "where": "EPA's US crop list",
+   "claims": [
+    "epa-24c"
+   ]
+  }
+ ],
+ "forms": [
+  {
+   "id": "jagua-blue",
+   "label": "Jagua blue, the FDA-listed color from unripe fruit",
+   "claims": [
+    "cfr-id"
+   ]
+  },
+  {
+   "id": "huito-juice",
+   "label": "Huito juice concentrate, sold as a fruit juice color",
+   "claims": [
+    "lb-v8",
+    "fn-mix"
+   ]
+  },
+  {
+   "id": "ripe-pulp",
+   "label": "Ripe fruit pulp, for juice and sweets",
+   "claims": [
+    "em-uses"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "place": "Magdalena Medio, Antioquia, Colombia",
+   "iso3": "COL",
+   "lat": 6.0,
+   "lon": -74.8,
+   "kind": "mixed",
+   "text": "Colombia's Humboldt Institute counted 102 agreements with landowners and 49,990 planted trees here in its 2020 report.",
+   "claims": [
+    "hu-count",
+    "hu-where"
+   ]
+  },
+  {
+   "place": "Chocó, Colombia",
+   "iso3": "COL",
+   "lat": 5.7,
+   "lon": -76.7,
+   "kind": "wild harvest",
+   "text": "A 2013 case study describes the maker sourcing the fruit here, working with COCOMACIA, the body that runs the region's collective lands.",
+   "claims": [
+    "cb-choco",
+    "cb-coco"
+   ]
+  },
+  {
+   "place": "Peruvian Amazon",
+   "iso3": "PER",
+   "lat": -5.5,
+   "lon": -74.5,
+   "kind": "wild harvest",
+   "text": "Farmers in three areas pick the fruit by hand for a different blue, huito juice color, its maker ADM says.",
+   "claims": [
+    "ad-peru",
+    "ad-wild"
+   ]
+  },
+  {
+   "place": "Bahia and Sergipe, Brazil",
+   "iso3": "BRA",
+   "lat": -11.5,
+   "lon": -38.3,
+   "kind": "mixed",
+   "text": "Fruit is gathered mainly from wild trees, with some small plantings. It is eaten ripe, not made into blue.",
+   "claims": [
+    "em-wild",
+    "em-uses"
+   ]
+  }
+ ],
+ "tradition": [
+  {
+   "place": "Emberá and Afro-Colombian communities, Colombia",
+   "text": "They decorate the body with the dark blue fruit juice for rituals, ceremonies and fun, the maker's patent lawyers wrote in 2019. Colombia's Humboldt Institute also names the Emberá Katío of Antioquia.",
+   "claims": [
+    "wi-paint",
+    "hu-paint"
+   ]
+  },
+  {
+   "place": "Northeast Brazil",
+   "text": "Ripe fruit goes into sweets, preserves, juice, wine and spirits. Its liqueur is part of the June festivals, above all in Bahia and Sergipe.",
+   "claims": [
+    "em-uses",
+    "em-licor"
+   ]
+  },
+  {
+   "place": "Brazil",
+   "text": "Wine or lemon added to the fruit gives a syrup and a cooling drink called jenipapada.",
+   "claims": [
+    "ca-drink"
+   ]
+  },
+  {
+   "place": "Tropical America, a US Forest Service account",
+   "text": "The fruit is now eaten in a limited way, in rural areas. More often it becomes juice, jelly, sweets and liqueur.",
+   "claims": [
+    "fr-uses"
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "Genipin",
+   "job": "The fresh juice is clear. Warmed with glycine, its genipin turns into the blue. The finished color may hold no more than 20 mg/kg.",
+   "pubchemCid": 442424,
+   "signature": true,
+   "claims": [
+    "cfr-id",
+    "cfr-genipin",
+    "ot-claim"
+   ]
+  },
+  {
+   "name": "Genipin-glycine polymer",
+   "job": "The blue itself. It makes up 31 to 35% of the powder and absorbs light most strongly near 590 nm.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "ch-poly",
+    "ch-590"
+   ]
+  },
+  {
+   "name": "Geniposide",
+   "job": "Genipin bound to a sugar. It is more than 70% of the iridoids in the unripe fruit.",
+   "pubchemCid": 107848,
+   "signature": false,
+   "claims": [
+    "ir-gen"
+   ]
+  },
+  {
+   "name": "Glycine",
+   "job": "The amino acid added to the juice. A blue made with methionine instead lasted twice as long at pH 3 under a UV lamp.",
+   "pubchemCid": 750,
+   "signature": false,
+   "claims": [
+    "ch-make",
+    "pt-uv"
+   ]
+  }
+ ],
+ "measurements": [
+  {
+   "id": "polymer-powder",
+   "what": "Blue polymer in the powder",
+   "form": "jagua blue powder, five batches",
+   "subject": "extract",
+   "min": 31,
+   "max": 35,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "n": "5 batches",
+   "method": "HPLC with diode array detection, maker's analysis in FDA's file",
+   "year": 2023,
+   "claims": [
+    "ch-poly"
+   ]
+  },
+  {
+   "id": "protein-powder",
+   "what": "Protein",
+   "nutrient": "protein",
+   "form": "jagua blue powder, five batches",
+   "subject": "extract",
+   "min": 5,
+   "max": 10,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "n": "5 batches",
+   "method": "Maker's analysis in FDA's file, method not described there",
+   "year": 2023,
+   "claims": [
+    "ch-prot"
+   ]
+  },
+  {
+   "id": "genipin-left",
+   "what": "Genipin left in the color",
+   "form": "jagua blue powder, five batches",
+   "subject": "extract",
+   "min": null,
+   "max": 10,
+   "typical": null,
+   "unit": "ppm",
+   "basis": "as sold",
+   "n": "5 batches",
+   "method": "HPLC with diode array detection, maker's analysis in FDA's file",
+   "year": 2023,
+   "claims": [
+    "ch-gen"
+   ]
+  },
+  {
+   "id": "genipin-fruit",
+   "what": "Genipin in the seedy core",
+   "form": "unripe fruit core",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 48.6,
+   "unit": "mg/g",
+   "basis": "not stated",
+   "method": "Pressurized ethanol extraction",
+   "year": 2017,
+   "claims": [
+    "pr-gen"
+   ]
+  },
+  {
+   "id": "solubility",
+   "what": "Water solubility of the blue polymer",
+   "form": "jagua blue",
+   "subject": "extract",
+   "min": 6,
+   "max": null,
+   "typical": null,
+   "unit": "g/L",
+   "basis": "solution",
+   "method": "OECD flask method with ultrafiltration, reported by EFSA",
+   "year": 2025,
+   "claims": [
+    "ef-sol"
+   ]
+  },
+  {
+   "id": "halflife-ph3-20",
+   "what": "Color half-life at pH 3.0 and 20 °C",
+   "form": "three versions of the maker's blue in buffer",
+   "subject": "extract",
+   "min": 64,
+   "max": 96,
+   "typical": null,
+   "unit": "days",
+   "basis": "solution",
+   "method": "Color meter for 19 days, then a first-order fit. Light not stated",
+   "year": 2016,
+   "converted": "Rounded from 63.5767 and 95.8833 days. The high end is the version dried with starch.",
+   "claims": [
+    "pt-20",
+    "pt-test"
+   ]
+  },
+  {
+   "id": "halflife-ph3-6",
+   "what": "Color half-life at pH 3.0 and 6 °C",
+   "form": "three versions of the maker's blue in buffer",
+   "subject": "extract",
+   "min": 122,
+   "max": 169,
+   "typical": null,
+   "unit": "days",
+   "basis": "solution",
+   "method": "Color meter for 19 days, then a first-order fit. Light not stated",
+   "year": 2016,
+   "converted": "Rounded from 121.697 and 169.267 days.",
+   "claims": [
+    "pt-6",
+    "pt-test"
+   ]
+  },
+  {
+   "id": "halflife-ph36",
+   "what": "Color half-life at pH 3.6 and 20 °C, dark",
+   "form": "jagua blue in water",
+   "subject": "extract",
+   "min": 86,
+   "max": 105,
+   "typical": null,
+   "unit": "days",
+   "basis": "solution",
+   "method": "50-day dark storage test, then a projection",
+   "year": 2022,
+   "claims": [
+    "jf-half",
+    "br-half"
+   ]
+  },
+  {
+   "id": "halflife-light",
+   "what": "Color half-life in light",
+   "form": "gelatin gel colored with jagua blue",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 15,
+   "unit": "days",
+   "basis": "not stated",
+   "method": "Color meter. The abstract gives no light level",
+   "year": 2016,
+   "claims": [
+    "br-light"
+   ]
+  },
+  {
+   "id": "loss-soda",
+   "what": "Color lost in a soft drink, 42 days",
+   "form": "soft drink with jagua blue, 4 to 25 °C",
+   "subject": "finished serving",
+   "min": 17,
+   "max": 18,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-soft",
+    "ch-soft-t"
+   ]
+  },
+  {
+   "id": "loss-water",
+   "what": "Color lost in flavored water, 28 days",
+   "form": "flavored water with jagua blue, 4 to 25 °C",
+   "subject": "finished serving",
+   "min": 20,
+   "max": 22,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-water",
+    "ch-water-t"
+   ]
+  },
+  {
+   "id": "loss-vitamin-water",
+   "what": "Color lost in vitamin water, 42 days",
+   "form": "vitamin water with jagua blue, 4 to 25 °C",
+   "subject": "finished serving",
+   "min": 28,
+   "max": 33,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-vit",
+    "ch-vit-t"
+   ]
+  },
+  {
+   "id": "loss-fruit",
+   "what": "Color lost in a fruit drink, 49 days",
+   "form": "fruit-based drink with jagua blue, 4 to 25 °C",
+   "subject": "finished serving",
+   "min": 44,
+   "max": 47,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-fruit",
+    "ch-fruit-t"
+   ]
+  },
+  {
+   "id": "loss-yogurt",
+   "what": "Color lost in yogurt, 22 days at 4 °C",
+   "form": "yogurt with jagua blue",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 9,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-yog",
+    "ch-yog-t"
+   ]
+  },
+  {
+   "id": "loss-chips",
+   "what": "Color lost on potato chips, 85 days",
+   "form": "seasoned potato chips, 25 to 45 °C",
+   "subject": "finished serving",
+   "min": 3,
+   "max": 7,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-chip",
+    "ch-chip-t"
+   ]
+  },
+  {
+   "id": "loss-crackers",
+   "what": "Color lost in crackers, 84 days",
+   "form": "crackers baked at 176 °C, held at 25 to 45 °C",
+   "subject": "finished serving",
+   "min": 8,
+   "max": 16,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-crack",
+    "ch-crack-t",
+    "ch-bake"
+   ]
+  },
+  {
+   "id": "loss-cereal",
+   "what": "Color lost in cereal, 82 days",
+   "form": "ready-to-eat cereal, 25 to 45 °C",
+   "subject": "finished serving",
+   "min": 1,
+   "max": 12,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-cer",
+    "ch-cer-t"
+   ]
+  },
+  {
+   "id": "loss-lemonade",
+   "what": "Color lost in lemonade at pH 2.8 to 3.2",
+   "form": "lemonade with huito and watermelon color",
+   "subject": "finished serving",
+   "min": 30,
+   "max": 35,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "Color meter after 8 weeks at 90 °F, set against a cold sample",
+   "year": 2013,
+   "claims": [
+    "wi-lem",
+    "wi-cond"
+   ]
+  }
+ ],
+ "behavior": {
+  "color": [
+   {
+    "text": "It stays blue in acid. Between pH 3.6 and 5.0 its hue was close to that of synthetic Blue No. 2.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "br-hue"
+    ]
+   },
+   {
+    "text": "FDA's file has photos of each food at rising doses. As we read them, 0.02% makes a clear soft drink slate blue, and 0.1% barely shows on potato chips. Yellow cereal and crackers turn gray-green before they look navy.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "ch-fig"
+    ]
+   },
+   {
+    "text": "A lab sample of the glycine blue read L* 56.5, a* -9.5 and b* -22.1. That is a muted blue that leans green. The patent does not give the pH.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "pt-lab"
+    ]
+   },
+   {
+    "text": "The supplier of a related color, huito juice, calls it more grayish than spirulina, “kind of a navy shade.”",
+    "subject": "extract",
+    "level": "market",
+    "claims": [
+     "no-shade"
+    ]
+   }
+  ],
+  "taste": [
+   {
+    "text": "The FAO specification calls the color odorless. We found no published taste test of it in any food or drink.",
+    "subject": "extract",
+    "level": "sensory",
+    "claims": [
+     "spec-odor"
+    ]
+   },
+   {
+    "text": "The maker of huito juice color says it has a “clean taste and smell.” That is a seller's claim about a related color.",
+    "subject": "extract",
+    "level": "market",
+    "claims": [
+     "fn-clean"
+    ]
+   },
+   {
+    "text": "Ripe fruit tastes slightly acid, like pears or dried apples, with an aftertaste that is somewhat soapy or rotten. That is one US Forest Service author's own note.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "fr-taste"
+    ]
+   }
+  ],
+  "solubility": [
+   {
+    "text": "FDA's chemists call it highly soluble in water. EFSA would label it slightly soluble, at 6 g per liter or more for the blue polymer. A fruit drink at the top level needs only 0.2 g of powder per liter.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "ch-590",
+     "ef-sol",
+     "ex-fruit"
+    ]
+   }
+  ],
+  "stability": [
+   {
+    "text": "At pH 3.0 the time to lose half the color was 64 to 96 days at 20 °C, and 122 to 169 days at 6 °C. The maker projected this from a 19-day test. The patent does not say if the samples were kept dark.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "pt-test",
+     "pt-20",
+     "pt-6"
+    ]
+   },
+   {
+    "text": "At pH 3.6 it took 86 days to lose half its color, against 70 for spirulina. In gelatin gels under light it took 15 days, against 4 for spirulina. We could read only the abstract.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "br-half",
+     "br-light"
+    ]
+   },
+   {
+    "text": "In FDA's file, drinks at 25 °C lost 18% (soft drink, 42 days), 22% (flavored water, 28 days), 33% (vitamin water, 42 days) and 47% (fruit drink, 49 days). At 4 °C each lost almost as much. No pH or light level is given.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ch-soft",
+     "ch-soft-t",
+     "ch-water",
+     "ch-water-t",
+     "ch-vit",
+     "ch-vit-t",
+     "ch-fruit",
+     "ch-fruit-t",
+     "ch-cond",
+     "ch-hplc"
+    ]
+   },
+   {
+    "text": "Dry foods held it better. At 25 °C cereal lost 1% in 82 days, potato chips 3% in 85 and crackers 8% in 84.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ch-cer",
+     "ch-cer-t",
+     "ch-chip",
+     "ch-chip-t",
+     "ch-crack",
+     "ch-crack-t"
+    ]
+   },
+   {
+    "text": "The only drink tests we found at pH 2.8 to 3.2 used a related blue, huito with watermelon juice. After eight weeks at 90 °F a lemonade had faded 30 to 35% and turned green. Six hours of simulated daylight cost less than 30%.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "wi-cond",
+     "wi-lem",
+     "wi-sun",
+     "wi-mel"
+    ]
+   },
+   {
+    "text": "Vitamin C sped the fading of that related blue. Fortified water lost 30 to 35% with vitamin C and 20 to 25% without it in eight weeks. In plain sugar and acid, one batch lost about 5% and a scaled-up batch about 20%.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "wi-vitc",
+     "wi-best",
+     "wi-scale"
+    ]
+   },
+   {
+    "text": "Labs disagree about acid. A 2018 abstract found the color steadier at pH 3 to 4. A 2021 paper found neutral pH best, more loss in light, and a green shift at 45 °C. Both used fruit extracts, not the listed color.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "ne-ph",
+     "dy-ph",
+     "dy-light",
+     "dy-45"
+    ]
+   },
+   {
+    "text": "EFSA judged it stable in the foods it reviewed, from yogurt to potato chips. None of them was a soft drink or a fruit drink.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ef-stable",
+     "ef-coat"
+    ]
+   },
+   {
+    "text": "Dry powder lost 12% of its color after 20 minutes at 176 °C.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "ef-heat"
+    ]
+   }
+  ],
+  "processing": [
+   {
+    "text": "Only unripe fruit is used. The iridoids, the group that includes genipin, fell by more than 90% during ripening.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "ch-only",
+     "ir-ripe"
+    ]
+   },
+   {
+    "text": "The juice is mixed with an equal amount of glycine and held at 70 °C for at least two hours. It is then concentrated, or spray-dried with a carrier such as starch.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "ch-make",
+     "ch-carrier"
+    ]
+   },
+   {
+    "text": "Picked fruit can wait up to five days below 10 °C. Once it is cut, the seedy core changes color markedly within two hours in air.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "ch-store",
+     "be-air"
+    ]
+   },
+   {
+    "text": "The maker recommends a shelf life of 3 years for the powder and 4 months for the liquid, stored away from direct sun and moisture.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "ch-3yr",
+     "ch-4mo",
+     "ch-sun"
+    ]
+   },
+   {
+    "text": "FDA's file says too much of it darkens the food, so the dose limits itself.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ch-dark"
+    ]
+   }
+  ]
+ },
+ "human": [
+  {
+   "subject": "extract",
+   "controlled": false,
+   "design": "Repeated patch test on skin, filed with FDA by the maker",
+   "n": 55,
+   "population": "Adults aged 18 to 79 who said they had sensitive skin",
+   "dose": "none by mouth, only a skin patch with about 0.05 mL per square cm",
+   "duration": "About 5 weeks, May 1 to June 7, 2013",
+   "outcome": "Skin reactions",
+   "result": "null",
+   "text": "No skin reaction was seen. This says nothing about eating it. FDA noted that the genipin content was not given. EFSA counted 52 people and set the study aside, because its link to food allergy is unclear.",
+   "claims": [
+    "tx-patch",
+    "tx-dates",
+    "tx-noconc",
+    "ef-52",
+    "ef-unclear"
+   ]
+  }
+ ],
+ "noHumanEvidence": {
+  "text": "We found no trial of eating this blue. Two Brazilian studies gave 16 men juice from ripe fruit and tracked markers in urine, not health effects.",
+  "search": "(\"Genipa americana\" OR jagua OR genipap OR jenipapo OR huito OR \"genipin-glycine\") AND (volunteers OR randomized OR participants OR subjects OR \"clinical trial\" OR patients)",
+  "hits": 24,
+  "date": "2026-12-25"
+ },
+ "safety": [
+  {
+   "topic": "Daily limit",
+   "severity": "limit",
+   "text": "FDA's daily limit is 2.3 mg of blue polymer per kg of body weight, or 138 mg for a 60 kg adult. A 360 mL drink with 0.072 g of powder carries 22 to 25 mg. The heaviest users, children and teens, were put at 37 mg a day. JECFA allows up to 11 mg per kg and EFSA 12 mg.",
+   "claims": [
+    "fr-adi",
+    "ch-poly",
+    "ex-fruit",
+    "fr-eat",
+    "jf-adi",
+    "ef-poly"
+   ]
+  },
+  {
+   "topic": "Skin allergy from tattoo dye",
+   "severity": "watch",
+   "text": "A 39-year-old woman became allergic to a jagua tattoo dye bought online. Genipin was the cause. FDA caps genipin in the food color at 20 mg/kg and saw no significant allergy risk from eating it. JECFA found no reports of food allergy.",
+   "claims": [
+    "de-tattoo",
+    "cfr-genipin",
+    "tx-oral",
+    "jf-allergy"
+   ]
+  },
+  {
+   "topic": "Arsenic",
+   "severity": "watch",
+   "text": "EFSA wants the arsenic limit lowered. At the proposed limit the safety margin was close to the point where risk cannot be ruled out. FDA allows up to 1 mg/kg. The powder batches FDA saw held under 0.05 mg/kg of arsenic and 0.05 to 0.24 of lead.",
+   "claims": [
+    "ef-as",
+    "ef-moe",
+    "cfr-metals",
+    "ch-as",
+    "ch-lead"
+   ]
+  },
+  {
+   "topic": "DNA damage in a cell test",
+   "severity": "note",
+   "text": "An extract of the unripe fruit damaged DNA in hamster cells at 25 µg/mL. The finished color is a different material, and EFSA judged it not genotoxic.",
+   "claims": [
+    "ge-dna",
+    "ef-nogen"
+   ]
+  },
+  {
+   "topic": "Pregnancy",
+   "severity": "note",
+   "text": "A fruit extract slowed the growth of placenta-type cells in a dish. In a 12-month rat study that began before birth, JECFA saw no harm to reproduction or development from the blue. No study in pregnant women was found.",
+   "claims": [
+    "tx-placenta",
+    "jf-repro"
+   ]
+  },
+  {
+   "topic": "Some of the color is absorbed",
+   "severity": "note",
+   "text": "In animals fed the color, urine turned green and some organs were tinted. EFSA judged the tint in rats not harmful. How much people absorb has not been measured.",
+   "claims": [
+    "ef-absorb",
+    "ef-notadv",
+    "fr-gap"
+   ]
+  },
+  {
+   "topic": "Ripe juice in people",
+   "severity": "note",
+   "text": "Men drank ripe genipap juice in amounts up to 250 mL twice a day for three weeks. The studies looked for markers in urine. They did not test safety, and the juice was not the blue color.",
+   "claims": [
+    "ju-dose",
+    "j3-dose",
+    "j3-aim"
+   ]
+  }
+ ],
+ "regulatory": [
+  {
+   "market": "US",
+   "form": "jagua-blue",
+   "use": "Coloring non-alcoholic fruit-based or fruit-flavored drinks, at good manufacturing practice levels",
+   "status": "listed",
+   "cite": "21 CFR 73.225(c); 88 FR 75490, Nov 3, 2023",
+   "text": "The rule names fruit-based and fruit-flavored drinks. It does not name soda. FDA's intake estimate counted carbonated citrus juice drinks. The maker dropped soft drinks from its JECFA request. We read the listing as open for a sparkling drink made with juice.",
+   "briefs": [
+    "sparkling"
+   ],
+   "claims": [
+    "cfr-drinks",
+    "cfr-gmp",
+    "ex-carb",
+    "jf-withdrew"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "jagua-blue",
+   "use": "Coloring smoothies, at good manufacturing practice levels",
+   "status": "listed",
+   "cite": "21 CFR 73.225(c); 88 FR 75490, Nov 3, 2023",
+   "text": "The rule names smoothies. The maker's stated top level is for green and purple shades, and FDA's table marks blue as not intended. The color is barred from foods with a federal standard of identity unless that standard allows added color.",
+   "briefs": [
+    "smoothie"
+   ],
+   "claims": [
+    "cfr-drinks",
+    "cfr-gmp",
+    "ex-smooth",
+    "ex-na"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "jagua-blue",
+   "use": "Coloring flavored potato chips, tortilla, corn and other chips, and multicolored cereals, at good manufacturing practice levels",
+   "status": "listed",
+   "cite": "21 CFR 73.225(c); 88 FR 75490, Nov 3, 2023",
+   "text": "Chips and multicolored cereals are named. Crackers and pretzels are not, although FDA's file includes a cracker test. FDA received no objections, and the rule took effect on December 4, 2023.",
+   "briefs": [
+    "snack"
+   ],
+   "claims": [
+    "cfr-snacks",
+    "cfr-gmp",
+    "ch-crack",
+    "fr-none",
+    "fr-eff"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "huito-juice",
+   "use": "Huito juice sold as a fruit juice color, for example in vegetable juice and crackers",
+   "status": "crop-only",
+   "cite": "21 CFR 73.250; 40 CFR 180.41, crop subgroup 24C",
+   "text": "Sold in the US since 2009. Its maker says it meets the fruit juice color rule, which covers juice from mature, edible fruit. We found no FDA statement on huito. FDA has said that being edible is not enough. EPA's crop list names the fruit only to set pesticide limits.",
+   "briefs": [],
+   "claims": [
+    "fn-2009",
+    "fn-basis",
+    "nu-basis",
+    "fj-mature",
+    "fj-guid",
+    "epa-24c",
+    "epa-what",
+    "lb-v8",
+    "lb-gold"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "ripe-pulp",
+   "use": "Ripe fruit pulp or juice as a food ingredient",
+   "status": "crop-only",
+   "cite": "40 CFR 180.41, crop subgroup 24C",
+   "text": "EPA lists the fruit, as marmaladebox, in a crop table for pesticide limits. That does not clear the pulp as an ingredient. We found no FDA notice or food standard that names it.",
+   "briefs": [],
+   "claims": [
+    "epa-24c",
+    "epa-what"
+   ]
+  },
+  {
+   "market": "EU",
+   "form": "jagua-blue",
+   "use": "Color in dairy foods, cereals, snacks and sweets, as proposed to EFSA",
+   "status": "none-found",
+   "cite": "EFSA Journal, November 2025 (PMC12666595)",
+   "text": "EFSA saw no safety concern at the proposed uses and levels. We found no EU authorization as of December 25, 2026. Health Canada also said in 2026 that the European Commission had not yet authorized it.",
+   "briefs": [],
+   "claims": [
+    "ef-ok",
+    "ca-prop"
+   ]
+  },
+  {
+   "market": "other",
+   "form": "jagua-blue",
+   "use": "Color in fruit-flavored drinks and smoothies in Canada, up to 80 ppm counted as blue polymer",
+   "status": "none-found",
+   "cite": "Health Canada proposal PFAA-2603, May 14, 2026",
+   "text": "A proposal, not yet a permission. Comments closed on July 28, 2026, and we found no final notice. The 80 ppm limit equals 0.023 to 0.026% of powder, close to the maker's top US level of 0.020%.",
+   "briefs": [],
+   "claims": [
+    "ca-80",
+    "ca-date",
+    "ch-poly",
+    "ex-fruit"
+   ]
+  }
+ ],
+ "supply": [
+  {
+   "text": "One Colombian company, Ecoflora, petitioned FDA for the listed color. Oterra has an exclusive arrangement with it for the US market. We found no second maker.",
+   "claims": [
+    "fr-pet",
+    "po-excl"
+   ]
+  },
+  {
+   "text": "The maker told EFSA that the fruit is picked mainly from wild trees in the Colombian rainforest. It said planting programs were set up in recent years.",
+   "claims": [
+    "ef-wild",
+    "ef-farm"
+   ]
+  },
+  {
+   "text": "Planting is under way. The Humboldt Institute counted 49,990 trees in 2020, and the maker claimed 100,000 in 2023. A tree gives its first harvest at about year five.",
+   "claims": [
+    "hu-count",
+    "us-trees",
+    "hu-5yr"
+   ]
+  },
+  {
+   "text": "The maker's 2024 impact report counts 125 supplier families, according to the Colombian magazine Semana.",
+   "claims": [
+    "se-fam"
+   ]
+  },
+  {
+   "text": "Emberá groups signed agreements to supply the fruit and share in the benefits, the maker's patent lawyers wrote in 2019. We found no account from the Emberá themselves.",
+   "claims": [
+    "wi-embera",
+    "wi-share"
+   ]
+  },
+  {
+   "text": "Huito juice color is a separate chain. Farmers in three areas of the Peruvian jungle pick the fruit by hand. ADM says its supply deal is exclusive.",
+   "claims": [
+    "ad-peru",
+    "ad-excl"
+   ]
+  }
+ ],
+ "supplyFacts": {
+  "harvest": "mixed",
+  "countries": 1,
+  "tonnes": null,
+  "tonnesYear": null,
+  "usGrown": null,
+  "commercial": true,
+  "scarcity": false,
+  "basis": "The one FDA-listed color comes from Colombia, from wild and planted trees. Peru supplies a different color, and Brazil eats the ripe fruit. We found no published tonnage for any of them.",
+  "claims": [
+   "ef-wild",
+   "ef-farm",
+   "hu-count",
+   "ad-peru",
+   "em-wild"
+  ]
+ },
+ "briefs": {
+  "sparkling": {
+   "form": "jagua-blue",
+   "job": "Color, slate to navy blue",
+   "use": {
+    "amount": 0.072,
+    "basis": "notified use",
+    "text": "0.072 g of powder in 360 mL. That is the maker's top level for blue in fruit-based drinks, 0.020%, from FDA's file. The rule itself sets no number.",
+    "claims": [
+     "ex-fruit",
+     "cfr-gmp"
+    ]
+   },
+   "function": {
+    "text": "It stays blue in acid. In FDA's photos, 0.02% turns a clear soft drink slate blue, a pale yellow fruit drink grayer and a yellow energy drink green, so the base should be nearly colorless. A Sunkist lemonade concentrate already lists it, beside a vegetable juice color. It is there for color alone.",
+    "grade": "B",
+    "claims": [
+     "ch-fig",
+     "br-hue",
+     "lb-sunkist"
+    ]
+   },
+   "stability": {
+    "text": "The maker projects half the color lost in 64 to 96 days at pH 3.0 and 20 °C. At 25 °C a soft drink lost 18% in 42 days and a fruit drink 47% in 49, pH and light not given. A related huito blue turned green in lemonade at pH 2.8 to 3.2. We found no usable test of this blue in acid under light.",
+    "grade": "B",
+    "claims": [
+     "pt-20",
+     "pt-test",
+     "ch-soft",
+     "ch-soft-t",
+     "ch-fruit",
+     "ch-fruit-t",
+     "wi-lem",
+     "wi-cond"
+    ]
+   },
+   "handling": {
+    "text": "It should dissolve at this level. EFSA puts the blue polymer's solubility at 6 g per liter or more, and this drink needs 0.2 g of powder per liter. The powder keeps for 3 years and the liquid for 4 months. We found no test with carbonation, preservatives or citrus oil emulsions.",
+    "grade": "B",
+    "claims": [
+     "ef-sol",
+     "ex-fruit",
+     "ch-3yr",
+     "ch-4mo"
+    ]
+   },
+   "objection": {
+    "text": "A soft drink has 6 to 9 months of shelf life. FDA's file followed the color in one for 42 days and saw 18% gone. If that pace held, more than half would be gone by month six. The rule never names soda, and one company controls US supply.",
+    "claims": [
+     "ch-soft",
+     "ch-soft-t",
+     "cfr-drinks",
+     "po-excl"
+    ]
+   },
+   "alternative": "Galdieria extract blue (21 CFR 73.167), listed for non-alcoholic beverages in general. Butterfly pea extract (21 CFR 73.69) names soft drinks, if purple will do.",
+   "pilot": "In a pH 3.2 sparkling lemonade with 0.02% color and added vitamin C, is at least 80% of the blue left after 12 weeks at 25 °C under store light?"
+  },
+  "smoothie": {
+   "form": "jagua-blue",
+   "job": "Color, for green or purple shades",
+   "use": {
+    "amount": 0.038,
+    "basis": "notified use",
+    "text": "0.038 g of powder in 240 mL. That is the maker's top level for smoothies, 0.016%, and it is for green or purple. FDA's table marks blue as not intended.",
+    "claims": [
+     "ex-smooth",
+     "ex-na"
+    ]
+   },
+   "function": {
+    "text": "Its job here is to turn yellow fruit green or push berries toward purple. FDA's file shows no smoothie. In its photos a yellow-green drink goes pale green and white yogurt goes pale gray-blue. It is there for color alone.",
+    "grade": "C",
+    "claims": [
+     "ch-fig",
+     "ex-smooth",
+     "ex-na"
+    ]
+   },
+   "stability": {
+    "text": "FDA's file uses a fruit drink to stand in for smoothies. It lost 44% of its color in 49 days at 4 °C, almost as much as at 25 °C. Yogurt lost 9% in 22 days at 4 °C. We found no test of high-pressure treatment.",
+    "grade": "B",
+    "claims": [
+     "ch-fruit",
+     "ch-fruit-t",
+     "ch-cond",
+     "ch-yog",
+     "ch-yog-t"
+    ]
+   },
+   "handling": {
+    "text": "The powder dissolves in water, so an ordinary blend step should do. The maker's dairy tests used gums such as carrageenan as stabilizers. No smoothie recipe has been published.",
+    "grade": "C",
+    "claims": [
+     "ch-590",
+     "ch-gum"
+    ]
+   },
+   "objection": {
+    "text": "Cold storage does not rescue it: the fruit drink that stands in for smoothies lost 44% of its color in 49 days at 4 °C. Spinach already makes a smoothie green and blueberries make it purple, and they count as food rather than added color.",
+    "claims": [
+     "ch-fruit",
+     "ch-fruit-t"
+    ]
+   },
+   "alternative": "Spinach or blueberries for the shade itself. Galdieria extract blue (21 CFR 73.167) names fruit smoothies, if the brand wants a true blue.",
+   "pilot": "In a pH 3.8 mango smoothie with 0.016% color, does the green look the same to a panel after high-pressure treatment and 45 days at 4 °C?"
+  },
+  "snack": {
+   "form": "jagua-blue",
+   "job": "Color, navy on pale corn",
+   "use": {
+    "amount": 0.09,
+    "basis": "notified use",
+    "text": "0.09 g of powder on 30 g of chips. That is the maker's top level for blue in tortilla, corn and other chips, 0.300%, from FDA's file.",
+    "claims": [
+     "ex-chips"
+    ]
+   },
+   "function": {
+    "text": "In FDA's photos, 0.1% barely shows on yellow potato chips. Crackers and yellow cereal turn gray-green at low doses and a dark blue-gray at 0.5%. A pale base matters: a Tyson blue tortilla chip that names this color starts from white corn. It is there for color alone.",
+    "grade": "B",
+    "claims": [
+     "ch-fig",
+     "lb-tyson"
+    ]
+   },
+   "stability": {
+    "text": "At 25 °C crackers baked at 176 °C lost 8% in 84 days, potato chips 3% in 85 and cereal 1% in 82. At 45 °C the losses were 16%, 7% and 12%. How much is lost during baking is not given. Dry powder lost 12% in 20 minutes at 176 °C.",
+    "grade": "A",
+    "claims": [
+     "ch-crack",
+     "ch-crack-t",
+     "ch-bake",
+     "ch-chip",
+     "ch-chip-t",
+     "ch-cer",
+     "ch-cer-t",
+     "ef-heat"
+    ]
+   },
+   "handling": {
+    "text": "The maker's test foods were made the usual ways: crackers baked at 176 °C, cereal extruded at 177 °C for 3 minutes, and chips coated on the surface. Keep the powder dry and out of direct sun.",
+    "grade": "B",
+    "claims": [
+     "ch-bake",
+     "ef-ext",
+     "ef-coat",
+     "ch-sun"
+    ]
+   },
+   "objection": {
+    "text": "Blue corn already makes a blue chip with no added color. This one needs a pale base and 15 times the drink level, or it reads gray-green. The rule names chips and cereals but not crackers or pretzels.",
+    "claims": [
+     "ch-fig",
+     "ex-chips",
+     "ex-fruit",
+     "cfr-snacks"
+    ]
+   },
+   "alternative": "Blue corn, which brings its own color and is a familiar US chip. Butterfly pea extract (21 CFR 73.69) also names crackers and pretzels.",
+   "pilot": "At 0.3% on white corn chips, does a panel call the color blue rather than gray or green, both fresh and after 12 weeks at 25 °C?"
+  },
+  "notes": {}
+ },
+ "unknowns": [
+  {
+   "text": "How fast it fades at pH 2.8 to 3.5 in store light. The maker ran a UV lamp test at pH 3.0, but shows the glycine result only in a chart.",
+   "settle": "A 12-week test in clear bottles under store light, with foil-wrapped twins and color-meter readings."
+  },
+  {
+   "text": "Why a fruit drink lost 47% of its color and a soft drink only 18%. FDA's memo gives no recipe, pH or vitamin C level.",
+   "settle": "Appendix III of the maker's January 31, 2019 filing, or a test that adds juice and vitamin C one at a time."
+  },
+  {
+   "text": "Whether FDA would accept this color in a sparkling drink with no juice.",
+   "settle": "A written question to FDA's color additive staff."
+  },
+  {
+   "text": "Whether FDA accepts huito juice as a fruit juice color. We found the maker's view and no FDA statement.",
+   "settle": "A written answer from FDA to a supplier or a brand."
+  },
+  {
+   "text": "What it tastes like at use level. We found no panel test of the blue.",
+   "settle": "A three-glass difference test at 0.02% in the drink base."
+  },
+  {
+   "text": "How much fruit is harvested. We found no tonnage for Colombia, Peru or Brazil.",
+   "settle": "Purchase volumes from the maker, or a count by Colombia's agriculture ministry."
+  },
+  {
+   "text": "What eating it for years does. FDA widened its safety margin fivefold because long-term and absorption data were missing.",
+   "settle": "A two-year feeding study and a small absorption study in people."
+  }
+ ],
+ "claims": {
+  "cfr-id": {
+   "source": "cfr",
+   "quote": "is a dark blue powder or liquid prepared from the juice of the unripe fruit of Genipa americana by reacting the genipin in the juice with glycine using mild heat",
+   "at": "(a)(1)",
+   "level": "regulatory"
+  },
+  "cfr-drinks": {
+   "source": "cfr",
+   "quote": "may be safely used for coloring flavored milk … non-alcoholic fruit based/flavored drinks, nutritional beverages and smoothies",
+   "at": "(c)",
+   "level": "regulatory"
+  },
+  "cfr-snacks": {
+   "source": "cfr",
+   "quote": "ready-to-eat multicolored cereals; flavored potato chips, tortilla, corn, and other chips",
+   "at": "(c)",
+   "level": "regulatory"
+  },
+  "cfr-gmp": {
+   "source": "cfr",
+   "quote": "at levels consistent with good manufacturing practice, except that it may not be used for coloring foods for which standards of identity have been issued … unless the use of added color is authorized by such standards",
+   "at": "(c)",
+   "level": "regulatory"
+  },
+  "cfr-genipin": {
+   "source": "cfr",
+   "quote": "Genipin, not more than 20 mg/kg (20 ppm)",
+   "at": "(b)(5)",
+   "level": "regulatory"
+  },
+  "cfr-metals": {
+   "source": "cfr",
+   "quote": "Arsenic, not more than 1 milligram/kilogram (mg/kg) (1 part per million (ppm)) … Lead, not more than 1 mg/kg (1 ppm)",
+   "at": "(b)",
+   "level": "regulatory"
+  },
+  "fr-adi": {
+   "source": "fr23",
+   "quote": "1,127 mg/kg bw/d (NOAEL)/500 = 2.3 mg/kg bw/d or 138 mg/p/d (based upon 60 kg bw/p)",
+   "at": "Section III",
+   "level": "regulatory"
+  },
+  "fr-eat": {
+   "source": "fr23",
+   "quote": "The petitioner estimated the highest dietary exposure (37 mg/p/d at 90th percentile based on the polymer) for children aged 6-12 years as well as adolescents aged 13-18 years",
+   "at": "Section III",
+   "level": "regulatory"
+  },
+  "fr-none": {
+   "source": "fr24",
+   "quote": "We received no objections or requests for a hearing on the final rule",
+   "at": "Section I",
+   "level": "regulatory"
+  },
+  "ex-fruit": {
+   "source": "expo",
+   "quote": "Fruit based drinks | 0.020 | 0.011",
+   "at": "Table 1",
+   "level": "regulatory"
+  },
+  "ex-smooth": {
+   "source": "expo",
+   "quote": "Smoothies | N/A | 0.016",
+   "at": "Table 1",
+   "level": "regulatory"
+  },
+  "ex-na": {
+   "source": "expo",
+   "quote": "N/A = Not applicable; color not intended",
+   "at": "Table 1 note",
+   "level": "regulatory"
+  },
+  "ex-chips": {
+   "source": "expo",
+   "quote": "Tortilla, corn, other chips | 0.300 | 0.154",
+   "at": "Table 1",
+   "level": "regulatory"
+  },
+  "ex-carb": {
+   "source": "expo",
+   "quote": "92432000 … Fruit juice drink, citrus, … Fruit based drinks … 0.020 … carbonated",
+   "at": "Appendix, food code 92432000",
+   "level": "regulatory"
+  },
+  "ch-soft": {
+   "source": "chem",
+   "quote": "Soft drinks | Soft drink | 17% | 18% (25)",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-soft-t": {
+   "source": "chem",
+   "quote": "Soft drink | 6-9 months | 42 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-water": {
+   "source": "chem",
+   "quote": "Flavored waters (carbonated | Flavored water | 20% | 22% (25)",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-water-t": {
+   "source": "chem",
+   "quote": "Flavored water | 2 months | 28 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-fruit": {
+   "source": "chem",
+   "quote": "Fruit based drinks (including fruit Fruit-based drink … 44% … 47% (25) … flavored drinks), smoothies … (4)",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-fruit-t": {
+   "source": "chem",
+   "quote": "Fruit-based drink | 6-12 months | 49 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-yog": {
+   "source": "chem",
+   "quote": "Yogurt | Yogurt, regular and Greek | 9%",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-yog-t": {
+   "source": "chem",
+   "quote": "Yogurt | 1-2 weeks | 4 °C | 22 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-chip": {
+   "source": "chem",
+   "quote": "Potato chips, favored tortilla, | Potato chips | 3% | 5% | 7%",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-chip-t": {
+   "source": "chem",
+   "quote": "Seasoned potato | 2 months (60 days) | 85 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-crack": {
+   "source": "chem",
+   "quote": "Savory snacks | Crackers, flavored | Cracker | 8% | 12% | 16%",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-crack-t": {
+   "source": "chem",
+   "quote": "Crackers | 8 months (240 days) | 84 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-cer": {
+   "source": "chem",
+   "quote": "RTE cereal, multi-colored | RTE cereal | 1% | 2% | 12%",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-cer-t": {
+   "source": "chem",
+   "quote": "Cereal | 12 months (365 days) | 82 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-bake": {
+   "source": "chem",
+   "quote": "Cookies and crackers were baked at 176 °C",
+   "at": "Section 5, Stability",
+   "level": "process"
+  },
+  "ch-hplc": {
+   "source": "chem",
+   "quote": "An HPLC-DAD method was used to quantify the principal coloring component in these food matrices",
+   "at": "Section 5, Stability",
+   "level": "process"
+  },
+  "ch-fig": {
+   "source": "chem",
+   "quote": "Figure 3 shows the final color shades obtained when different levels of the color additive are used in representative foods",
+   "at": "Section 6 and Figure 3",
+   "level": "sensory"
+  },
+  "ch-dark": {
+   "source": "chem",
+   "quote": "the food products were shown to darken when excess color is used",
+   "at": "Section 6",
+   "level": "process"
+  },
+  "ch-3yr": {
+   "source": "chem",
+   "quote": "the petitioner recommends a 3-year shelf life for the powder form of the color additive",
+   "at": "Section 5, Stability",
+   "level": "process"
+  },
+  "ch-4mo": {
+   "source": "chem",
+   "quote": "the petitioner recommends a 4-month shelf life for the liquid form of the color additive",
+   "at": "Section 5, Stability",
+   "level": "process"
+  },
+  "ch-poly": {
+   "source": "chem",
+   "quote": "Polymer (%) | 31-35 | 25-32",
+   "at": "Table 2",
+   "level": "composition"
+  },
+  "ch-prot": {
+   "source": "chem",
+   "quote": "Protein (%) | 5-10 | 5-5.35",
+   "at": "Table 2",
+   "level": "composition"
+  },
+  "ch-gen": {
+   "source": "chem",
+   "quote": "Genipin (ppm) | <10",
+   "at": "Table 2",
+   "level": "composition"
+  },
+  "ch-lead": {
+   "source": "chem",
+   "quote": "Lead (ppm) | 0.05-0.24 | <0.02",
+   "at": "Table 2",
+   "level": "composition"
+  },
+  "ch-590": {
+   "source": "chem",
+   "quote": "highly soluble in water, and aqueous solutions have a wavelength of maximum absorbance near 590 nm",
+   "at": "Section 3",
+   "level": "composition"
+  },
+  "ch-make": {
+   "source": "chem",
+   "quote": "which is mixed with an equivalent amount of glycine, an amino acid, at 70 °C for at least two hours",
+   "at": "Section 1",
+   "level": "process"
+  },
+  "ch-store": {
+   "source": "chem",
+   "quote": "stored under refrigeration (less than 10 °C) for up to five days",
+   "at": "Section 1",
+   "level": "process"
+  },
+  "ch-carrier": {
+   "source": "chem",
+   "quote": "spray dried after mixing with a food-grade carrier (e.g., modified starch) to produce the powder form",
+   "at": "Section 1",
+   "level": "process"
+  },
+  "tx-patch": {
+   "source": "tox",
+   "quote": "occlusive patch test conditions to the skin of 55 human subjects … There was no skin reactivity observed at any time during the study",
+   "at": "Section VI",
+   "level": "human"
+  },
+  "tx-dates": {
+   "source": "tox",
+   "quote": "Study start date: May 1 , 2013; Final evaluation: June 7, 2013",
+   "at": "Section VI",
+   "level": "human"
+  },
+  "tx-oral": {
+   "source": "tox",
+   "quote": "there is reasonable certainty that the polymer does not pose significant allergenic risk when consumed orally at the level(s) specified in the petition",
+   "at": "Section XI",
+   "level": "regulatory"
+  },
+  "tx-placenta": {
+   "source": "tox",
+   "quote": "G. americana fruit extract significantly inhibited BeWo cell growth under physiologic doses",
+   "at": "Section XI",
+   "level": "in vitro"
+  },
+  "fj-mature": {
+   "source": "cfr250",
+   "quote": "expressing the juice from mature varieties of fresh, edible fruits, or by the water infusion of the dried fruit",
+   "at": "(a)(1)",
+   "level": "regulatory"
+  },
+  "fj-guid": {
+   "source": "guid",
+   "quote": "The fact that a plant material can be eaten does not necessarily mean that juice from such plant material meets the specifications of these regulations",
+   "at": "page text",
+   "level": "regulatory"
+  },
+  "jf-half": {
+   "source": "fas80",
+   "quote": "in solution at pH 3.6 in the dark for 50 days at 20 ºC, the solution was predicted to have a half-life of 86–105 days",
+   "at": "Jagua blue, Section 1",
+   "level": "process"
+  },
+  "jf-withdrew": {
+   "source": "fas80",
+   "quote": "The sponsor withdrew use in soft drinks, energy drinks, sports drinks",
+   "at": "Jagua blue, dietary exposure",
+   "level": "regulatory"
+  },
+  "jf-allergy": {
+   "source": "fas80",
+   "quote": "No reports were found on food allergies or food intolerance to Jagua blue",
+   "at": "Jagua blue, Section 2.3",
+   "level": "human"
+  },
+  "spec-odor": {
+   "source": "spec",
+   "quote": "Blue to black, liquid or in powder; odourless",
+   "at": "Description",
+   "level": "sensory"
+  },
+  "ef-ok": {
+   "source": "efsa",
+   "quote": "no safety concern for jagua (genipin‐glycine) blue as a food additive at the proposed use and use levels",
+   "at": "Conclusions",
+   "level": "regulatory"
+  },
+  "ef-heat": {
+   "source": "efsa",
+   "quote": "After the 176°C/20 min treatment, the colour intensity diminished by 12%",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "ef-ext": {
+   "source": "efsa",
+   "quote": "extruded cereal product (maize/rice, 82 days at 25, 35 and 45°C, and including a 177°C/3 min extrusion)",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "ef-sol": {
+   "source": "efsa",
+   "quote": "the water solubility of the blue polymer is at least 6 g/L and that it should be described as ‘slightly soluble’ in the proposed specifications",
+   "at": "Summary",
+   "level": "process"
+  },
+  "ef-as": {
+   "source": "efsa",
+   "quote": "particularly for inorganic arsenic (iAs), whose margin of exposure was close to 1",
+   "at": "Abstract",
+   "level": "regulatory"
+  },
+  "ca-prop": {
+   "source": "canada",
+   "quote": "At this time, the European Commission has not yet authorized the use of jagua (genipin-glycine) blue as a food additive in Europe",
+   "at": "International context",
+   "level": "regulatory"
+  },
+  "br-half": {
+   "source": "brauch",
+   "quote": "Jagua blue revealed markedly higher storage stabilities (t1/2=86-105days) than Blue no. 2 (t1/2≤9days) and was less susceptible to acidic pH of 3.6 (t1/2=86days) than Spirulina (t1/2=70days)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "br-light": {
+   "source": "brauch",
+   "quote": "the former exhibited higher light stabilities (t1/2=15days) than Spirulina gels (t1/2=4days)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "br-hue": {
+   "source": "brauch",
+   "quote": "Between pH 3.6 and 5.0, the color hue of Jagua blue solutions was similar to that of Blue no. 2",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "dy-light": {
+   "source": "dye21",
+   "quote": "While evaluating the exposure of the dye to the light, a decrease of its stability when compared to samples not exposed to luminosity was noticed",
+   "at": "Stability of the dye",
+   "level": "process"
+  },
+  "dy-ph": {
+   "source": "dye21",
+   "quote": "when compared to each other, neutral pH kept the dye stable for longer time",
+   "at": "Stability of the dye",
+   "level": "process"
+  },
+  "dy-45": {
+   "source": "dye21",
+   "quote": "At 45 °C, the solutions turned greenish",
+   "at": "Stability of the dye",
+   "level": "process"
+  },
+  "ne-ph": {
+   "source": "neri18",
+   "quote": "the color of extract was more stable at 12-20 °C and low pH (3.0-4.0)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "be-air": {
+   "source": "bentes",
+   "quote": "A significant color change … 26.45 … was observed in endocarp during its exposure to the air for 2 h",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "ir-ripe": {
+   "source": "irid",
+   "quote": "During ripening, the total iridoid content decreased by >90%",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "pr-gen": {
+   "source": "press",
+   "quote": "The endocarp presented with the highest recovery of genipin (48.6±0.6mg/g raw material)",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "ge-dna": {
+   "source": "geno",
+   "quote": "IBBP extract, at 25 µg/mL, was able to promote DNA damage in CHO-K1 cells",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "de-tattoo": {
+   "source": "derm",
+   "quote": "A 39-year-old female who repeatedly applied … tattoo, obtained via the internet, to her left hand developed allergic contact dermatitis within 6 weeks … The allergen identified is genipin",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "ju-dose": {
+   "source": "juice1",
+   "quote": "participants consumed a single 500-mL dose of genipap juice after at least 12 h of fasting",
+   "at": "Section 2.3",
+   "level": "human"
+  },
+  "j3-dose": {
+   "source": "juice3w",
+   "quote": "Sixteen healthy adult men were administered jenipap juice (250 mL) twice a day for three weeks",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "j3-aim": {
+   "source": "juice3w",
+   "quote": "to determine biomarkers of food intake after short-term consumption of genipap juice",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pt-test": {
+   "source": "pat",
+   "quote": "The stability of PF, FC, and PC was evaluated in a buffer solution at pH 3.0 under three storage conditions: refrigerator (6° C.), temperature (20° C.), and chamber (45° C.) for 19 days",
+   "at": "Example 10",
+   "level": "process"
+  },
+  "pt-20": {
+   "source": "pat",
+   "quote": "Ambient … FC … 63.5767 X … (20° C.) … PF … 66.6967 X … PC … 95.8833 X",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "pt-6": {
+   "source": "pat",
+   "quote": "Refrigerator … FC … 121.697 X … (6° C.) … PF … 146.747 X … PC … 169.267 X",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "wi-lem": {
+   "source": "wild",
+   "quote": "After 8 weeks … The lemonade formula showed an approximate color fade of 30-35% with browning of 20-25% and a change from a grayish blue to green",
+   "at": "Example 4",
+   "level": "process"
+  },
+  "fn-mix": {
+   "source": "fn13",
+   "quote": "consists of a blend of fruit juices, namely watermelon and huito",
+   "at": "page text",
+   "level": "market"
+  },
+  "fn-basis": {
+   "source": "fn13",
+   "quote": "WILD has taken the appropriate steps to ensure the blue color is safe and indeed meets 21 CFR 73.250, including the consultation of third party industry experts",
+   "at": "page text",
+   "level": "market"
+  },
+  "ad-excl": {
+   "source": "adm",
+   "quote": "we have an exclusive agreement for the supply of the unique raw material needed to develop this blue color",
+   "at": "page text",
+   "level": "market"
+  },
+  "ad-peru": {
+   "source": "adm",
+   "quote": "Farmers in three areas of the Peruvian jungle who manually harvest the Genipa Americana L. have long used the fruit for its coloring properties",
+   "at": "page text",
+   "level": "market"
+  },
+  "ad-wild": {
+   "source": "adm",
+   "quote": "the fruit, which grows wild in tropical regions of Central and South America",
+   "at": "page text",
+   "level": "market"
+  },
+  "ot-claim": {
+   "source": "oterra",
+   "quote": "The juice of the jagua fruit is transparent, but when exposed to amino acids, it turns a unique blue shade. It’s heat, light, and pH stable",
+   "at": "Jungle Blue facts",
+   "level": "market"
+  },
+  "us-trees": {
+   "source": "fnusa",
+   "quote": "Ecoflora has worked with small farmers, cattle ranchers, and indigenous communities to plant 100,000 jagua trees",
+   "at": "page text",
+   "level": "market"
+  },
+  "po-excl": {
+   "source": "porta",
+   "quote": "una colaboración exclusiva con Ecoflora Cares, para introducir y hacer crecer este aditivo colorante recientemente aprobado en el mercado estadounidense",
+   "at": "page text",
+   "level": "market"
+  },
+  "no-shade": {
+   "source": "nutout",
+   "quote": "huito tends to be more grayish, kind of a navy shade",
+   "at": "page text",
+   "level": "market"
+  },
+  "se-fam": {
+   "source": "semana",
+   "quote": "beneficiando a 125 familias proveedoras y a 388 personas vinculadas al proceso, según el informe de impacto 2024 de Ecoflora",
+   "at": "page text",
+   "level": "market"
+  },
+  "hu-count": {
+   "source": "hum",
+   "quote": "102 … 49 990 … acuerdos suscritos … árboles sembrados",
+   "at": "Infographic",
+   "level": "market"
+  },
+  "hu-5yr": {
+   "source": "hum",
+   "quote": "El aprovechamien- … to del fruto se da a partir del … quinto año y representa otros",
+   "at": "Main text",
+   "level": "market"
+  },
+  "wi-embera": {
+   "source": "wipo",
+   "quote": "They entered into agreements with several Emberá community groups to produce the jagua fruit for commercial partners",
+   "at": "page text",
+   "level": "market"
+  },
+  "wi-share": {
+   "source": "wipo",
+   "quote": "these Emberá suppliers share in benefits (both monetary and non-monetary) of any commercialization of the jagua-derived blue powder",
+   "at": "page text",
+   "level": "market"
+  },
+  "wi-paint": {
+   "source": "wipo",
+   "quote": "they, and the Afro-colombian communities with whom they co-exist, have used the dark blue juice of the fruit from the jagua tree (Genipa americana) to decorate themselves for rituals, ceremonies, or just for fun",
+   "at": "page text",
+   "level": "history"
+  },
+  "fr-taste": {
+   "source": "francis",
+   "quote": "describir como ligeramente (más fuerte en algunas áreas) … ácido, parecido a las peras o manzanas secas, con un resabio … algo jabonoso o podrido",
+   "at": "Usos",
+   "level": "sensory"
+  },
+  "fr-uses": {
+   "source": "francis",
+   "quote": "limitada en áreas rurales … fruta se usa más a menudo en la preparación de jugos, jalea, … confites y licores",
+   "at": "Usos",
+   "level": "history"
+  },
+  "em-wild": {
+   "source": "embrapa",
+   "quote": "A exploração dessa espécie é principalmente pelo sistema extrativista, mas o seu cultivo, ainda que em pequena escala, tem sido realizado por agricultores",
+   "at": "Introdução",
+   "level": "market"
+  },
+  "em-licor": {
+   "source": "embrapa",
+   "quote": "O licor (Figura 2) é um importante elemento das Festas Juninas no Nordeste, sobretudo na Bahia e em Sergipe",
+   "at": "Introdução",
+   "level": "history"
+  },
+  "ca-drink": {
+   "source": "carv",
+   "quote": "Adicionando-se vinho ou limão … aos frutos, obtém-se xarope e uma bebida … refrescante chamada jenipapada",
+   "at": "Alimentação humana",
+   "level": "history"
+  },
+  "lb-tyson": {
+   "source": "tyson",
+   "quote": "BLUE CHIPS: Ground white corn … color [jagua (genipin-glycine) blue, maltodextrin]",
+   "at": "ingredients",
+   "level": "market"
+  },
+  "lb-sunkist": {
+   "source": "sunkist",
+   "quote": "LEMON JUICE CONCENTRATE … VEGETABLE JUICE (COLOR), JAGUA BLUE (COLOR)",
+   "at": "ingredients",
+   "level": "market"
+  },
+  "lb-v8": {
+   "source": "v8",
+   "quote": "HUITO JUICE CONCENTRATE (FOR COLOR), WATERMELON JUICE CONCENTRATE (FOR COLOR)",
+   "at": "ingredients",
+   "level": "market"
+  },
+  "lb-gold": {
+   "source": "goldfish",
+   "quote": "COLORS (BEET, HUITO, AND WATERMELON JUICE CONCENTRATES; PAPRIKA AND TURMERIC EXTRACTS)",
+   "at": "ingredients",
+   "level": "market"
+  },
+  "epa-24c": {
+   "source": "epa",
+   "quote": "Marmaladebox … ( Genipa americana L.) … 24C",
+   "at": "Table, crop subgroup 24C",
+   "level": "regulatory"
+  },
+  "epa-what": {
+   "source": "epa",
+   "quote": "to establish crop group tolerances",
+   "at": "(a)",
+   "level": "regulatory"
+  },
+  "ef-names": {
+   "source": "efsa",
+   "quote": "Common names: Jagua, jagua blue, juito, huito, huito blue and genipa (Spanish areas of Latin America), genipap and genipa (English), bois de fer (French) and genipapo (Portuguese)",
+   "at": "Section 3.1.1",
+   "level": "history"
+  },
+  "ef-nogen": {
+   "source": "efsa",
+   "quote": "Jagua (genipin‐glycine) blue was not genotoxic",
+   "at": "Abstract",
+   "level": "regulatory"
+  },
+  "ef-absorb": {
+   "source": "efsa",
+   "quote": "repeated dose toxicity studies showed organs discoloration and green‐coloured urine, demonstrating some absorption",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "ef-poly": {
+   "source": "efsa",
+   "quote": "12 mg/kg bw per day expressed as blue polymer",
+   "at": "Abstract",
+   "level": "regulatory"
+  },
+  "ef-52": {
+   "source": "efsa",
+   "quote": "to the skin of 52 human volunteers with self‐perceived sensitive skin",
+   "at": "Section 3.4.7",
+   "level": "human"
+  },
+  "ef-unclear": {
+   "source": "efsa",
+   "quote": "its relevance to oral allergenicity of jagua (genipin‐glycine) blue remains unclear",
+   "at": "Section 3.4.7",
+   "level": "human"
+  },
+  "ef-wild": {
+   "source": "efsa",
+   "quote": "jagua fruits are mainly harvested from wild trees of G. americana found in the Colombian rainforest",
+   "at": "Section 3.1, Proposed specifications",
+   "level": "market"
+  },
+  "ef-farm": {
+   "source": "efsa",
+   "quote": "cultivation programs with jagua trees have been established in the last years",
+   "at": "Section 3.1, Proposed specifications",
+   "level": "market"
+  },
+  "ef-coat": {
+   "source": "efsa",
+   "quote": "potato chips (surface coated, 85 days at 25, 35 and 45°C)",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "ch-as": {
+   "source": "chem",
+   "quote": "Arsenic (ppm) | <0.05 | <0.02",
+   "at": "Table 2",
+   "level": "composition"
+  },
+  "ch-gum": {
+   "source": "chem",
+   "quote": "Stabilizers such as carboxymethyl cellulose or carrageenan were used in the dairy products",
+   "at": "Section 5, Stability",
+   "level": "process"
+  },
+  "ch-sun": {
+   "source": "chem",
+   "quote": "The proposed label also recommends storing the color additive protected from direct sunlight and moisture",
+   "at": "Section 9, Labeling",
+   "level": "process"
+  },
+  "ch-cond": {
+   "source": "chem",
+   "quote": "Normal conditions at 4 °C and 25 °C",
+   "at": "Table 4, note 2",
+   "level": "process"
+  },
+  "fr-pet": {
+   "source": "fr23",
+   "quote": "submitted by Exponent, Inc. on behalf of Ecoflora SAS (Ecoflora)",
+   "at": "Summary",
+   "level": "regulatory"
+  },
+  "fr-gap": {
+   "source": "fr23",
+   "quote": "5 for the lack of metabolism and pharmacokinetics and long-term chronic study",
+   "at": "Section III",
+   "level": "regulatory"
+  },
+  "jf-adi": {
+   "source": "fas80",
+   "quote": "An ADI of 0–11 mg/kg bw was established by the Committee for Jagua … blue, on a blue polymer basis",
+   "at": "Jagua blue, Section 5",
+   "level": "regulatory"
+  },
+  "jf-repro": {
+   "source": "fas80",
+   "quote": "This ADI was based on the absence of … long-term toxicity and of reproductive and developmental toxicity in the … 12-month dietary study in rats with an in-utero exposure phase",
+   "at": "Jagua blue, Section 5",
+   "level": "animal"
+  },
+  "ca-80": {
+   "source": "canada",
+   "quote": "Fruit-based or dairy-based smoothie beverages; Fruit-flavoured drinks; Unstandardized beverages containing fruit juice … 80 ppm, calculated on a blue polymer basis",
+   "at": "Table 1",
+   "level": "regulatory"
+  },
+  "ca-date": {
+   "source": "canada",
+   "quote": "You can submit comments on this proposal until July 28, 2026",
+   "at": "page text",
+   "level": "regulatory"
+  },
+  "pt-lab": {
+   "source": "pat",
+   "quote": "GLY … 56.5 … −9.5 … −22.1 … 594",
+   "at": "Table 6",
+   "level": "process"
+  },
+  "pt-uv": {
+   "source": "pat",
+   "quote": "The product formed from the reaction of methionine (MET) with Genipa americana juice was twice as pH stable as a product derived from glycine (GLY) and Genipa americana juice, when tested in buffer solution at pH 3.0 with UV irradiation at 254 nm for 7.46 hours",
+   "at": "Example 12",
+   "level": "process"
+  },
+  "wi-cond": {
+   "source": "wild",
+   "quote": "a lemonade beverage containing approximately 10% juice. The pH of the formulations was between 2.8 and 3.2, and the use rate of the color preparation of Example 3 was 0.05%. The accelerated condition was a 90° F. hot box",
+   "at": "Example 4",
+   "level": "process"
+  },
+  "wi-sun": {
+   "source": "wild",
+   "quote": "6 hr accelerated light exposure using simulated daylight showed less than 30% fading in all three beverage formulations",
+   "at": "Example 4",
+   "level": "process"
+  },
+  "wi-vitc": {
+   "source": "wild",
+   "quote": "a fade of approximately 30-35% was observed in the sample with Vitamin C. This also had a color shift towards a teal blue-green. The sample without Vitamin C showed fading of approximately 20-25%",
+   "at": "Example 4",
+   "level": "process"
+  },
+  "wi-best": {
+   "source": "wild",
+   "quote": "This beverage only experienced a slight fade of approximately 5% after 8 weeks",
+   "at": "Example 4",
+   "level": "process"
+  },
+  "wi-mel": {
+   "source": "wild",
+   "quote": "peeled Huito fruits with fresh watermelon",
+   "at": "Example 3",
+   "level": "process"
+  },
+  "nu-basis": {
+   "source": "nutout",
+   "quote": "As a color, huito is used more as a fruit juice than an extract and thus does not require an FDA color additive petition, companies say",
+   "at": "page text",
+   "level": "market"
+  },
+  "fn-clean": {
+   "source": "fn13",
+   "quote": "clean taste and smell",
+   "at": "page text",
+   "level": "market"
+  },
+  "em-uses": {
+   "source": "embrapa",
+   "quote": "são utilizados na alimentação humana, na fabricação de doces, compota, suco, refresco, vinho e aguardente",
+   "at": "Introdução",
+   "level": "history"
+  },
+  "cb-choco": {
+   "source": "cbd",
+   "quote": "is a blue dye, extracted … from the jagua fruit (Genipa americana) in the Colombian … Chocó",
+   "at": "Page 1",
+   "level": "market"
+  },
+  "hu-paint": {
+   "source": "hum",
+   "quote": "rituales y tatuajes temporales … emberas katios de Antioquia",
+   "at": "Infographic",
+   "level": "history"
+  },
+  "fr-eff": {
+   "source": "fr23",
+   "quote": "This rule is effective December 4, 2023",
+   "at": "Dates",
+   "level": "regulatory"
+  },
+  "ef-moe": {
+   "source": "efsa",
+   "quote": "the MOE for iAs is close to the MOE of 1 at which risk cannot be excluded",
+   "at": "Section 3.3",
+   "level": "regulatory"
+  },
+  "ef-notadv": {
+   "source": "efsa",
+   "quote": "the blue discoloration observed in kidneys of F0 animals and in the GI segments of F1 animals are not adverse",
+   "at": "Section 3.4",
+   "level": "animal"
+  },
+  "tx-noconc": {
+   "source": "tox",
+   "quote": "they did not provide the actual concentration of geniposide and genipin in the test solution",
+   "at": "Section VI",
+   "level": "human"
+  },
+  "fn-2009": {
+   "source": "fn13",
+   "quote": "which has been on the US market since 2009",
+   "at": "page text",
+   "level": "market"
+  },
+  "ir-gen": {
+   "source": "irid",
+   "quote": "Geniposide was the major compound in both parts of the unripe genipap fruits, representing >70% of the total iridoids",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "em-name": {
+   "source": "embrapa",
+   "quote": "1. Jenipapo. 2. Fruta tropical. 3. Fruteira. 4. Descritores",
+   "at": "Catalog card",
+   "level": "history"
+  },
+  "ch-vit": {
+   "source": "chem",
+   "quote": "Enhanced or fortified waters | Vitamin water | 28% | 33% (25)",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-vit-t": {
+   "source": "chem",
+   "quote": "Vitamin water | 3 months | 42 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "wi-scale": {
+   "source": "wild",
+   "quote": "set up in a simple sugar-acid tasting solution. After 8 weeks, a fade of approximately 20% was observed",
+   "at": "Example 4",
+   "level": "process"
+  },
+  "ef-stable": {
+   "source": "efsa",
+   "quote": "The Panel considered jagua (genipin‐glycine) blue to be stable as a powder and in food matrices under the evaluated conditions",
+   "at": "Discussion",
+   "level": "process"
+  },
+  "cb-coco": {
+   "source": "cbd",
+   "quote": "COCOMACIA, the authority … charged with administering collective … territories in the region",
+   "at": "Page 1",
+   "level": "market"
+  },
+  "hu-where": {
+   "source": "hum",
+   "quote": "del territorio en el Magdalena … Medio antioqueño",
+   "at": "Subtitle",
+   "level": "market"
+  },
+  "ch-only": {
+   "source": "chem",
+   "quote": "The petition states that only the unripe fruit is used to produce",
+   "at": "Section 1",
+   "level": "process"
+  }
+ },
+ "sources": {
+  "cfr": {
+   "type": "regulation",
+   "ref": "cfr:21/73.225",
+   "read": "full text",
+   "title": "21 CFR 73.225, Jagua (genipin-glycine) blue",
+   "year": 2023
+  },
+  "fr23": {
+   "type": "regulation",
+   "ref": "https://www.govinfo.gov/content/pkg/FR-2023-11-03/html/2023-24352.htm",
+   "read": "full text",
+   "title": "Listing of Color Additives Exempt From Certification; Jagua (Genipin-Glycine) Blue. 88 FR 75490",
+   "year": 2023
+  },
+  "fr24": {
+   "type": "regulation",
+   "ref": "https://www.govinfo.gov/content/pkg/FR-2024-01-23/html/2024-01106.htm",
+   "read": "full text",
+   "title": "Listing of Color Additives Exempt From Certification; Jagua (Genipin-Glycine) Blue; Confirmation of Effective Date. 89 FR 4196",
+   "year": 2024
+  },
+  "chem": {
+   "type": "agency",
+   "ref": "https://downloads.regulations.gov/FDA-2020-C-2131-0004/content.pdf",
+   "read": "full text",
+   "title": "FDA chemistry review memorandum, Color Additive Petition 0C0317, jagua (genipin-glycine) blue, August 16, 2023",
+   "year": 2023
+  },
+  "expo": {
+   "type": "agency",
+   "ref": "https://downloads.regulations.gov/FDA-2020-C-2131-0005/content.pdf",
+   "read": "full text",
+   "title": "FDA dietary exposure memorandum, Color Additive Petition 0C0317, jagua (genipin-glycine) blue, August 7, 2023",
+   "year": 2023
+  },
+  "tox": {
+   "type": "agency",
+   "ref": "https://downloads.regulations.gov/FDA-2020-C-2131-0003/content.pdf",
+   "read": "full text",
+   "title": "FDA toxicology review memorandum, Color Additive Petition 0C0317, jagua (genipin-glycine) blue, 2023",
+   "year": 2023
+  },
+  "cfr250": {
+   "type": "regulation",
+   "ref": "cfr:21/73.250",
+   "read": "full text",
+   "title": "21 CFR 73.250, Fruit juice",
+   "year": 1995
+  },
+  "epa": {
+   "type": "regulation",
+   "ref": "cfr:40/180.41",
+   "read": "page",
+   "title": "40 CFR 180.41, Crop group tables",
+   "year": 2022
+  },
+  "cbd": {
+   "type": "agency",
+   "ref": "https://www.cbd.int/financial/bensharing/colombia-ecoflora.pdf",
+   "read": "full text",
+   "title": "Benefit Sharing in Practice: Ecoflora. Innovation and ethical sourcing in Colombia",
+   "year": 2013
+  },
+  "guid": {
+   "type": "agency",
+   "ref": "https://www.fda.gov/food/constituent-updates/fda-withdraws-draft-guidance-applicability-color-additive-regulations-authorizing-use-certain-fruit",
+   "read": "page",
+   "title": "FDA Withdraws Draft Guidance on the Applicability of Color Additive Regulations Authorizing the Use of Certain Fruit Juice and Vegetable Juice",
+   "year": 2017
+  },
+  "fas80": {
+   "type": "agency",
+   "ref": "https://inchem.org/documents/jecfa/jecmono/v80je01.pdf",
+   "read": "full text",
+   "title": "Safety evaluation of certain food additives, WHO Food Additives Series 80 (JECFA, 89th meeting): Jagua (genipin-glycine) blue",
+   "year": 2022
+  },
+  "spec": {
+   "type": "agency",
+   "ref": "https://www.fao.org/3/BU607en/bu607en.pdf",
+   "read": "full text",
+   "title": "Jagua (genipin-glycine) blue, FAO JECFA specification prepared at the 84th meeting",
+   "year": 2017
+  },
+  "efsa": {
+   "type": "agency",
+   "ref": "PMC12666595",
+   "read": "full text",
+   "title": "Safety evaluation of jagua (genipin-glycine) blue as a food additive",
+   "year": 2025
+  },
+  "canada": {
+   "type": "agency",
+   "ref": "https://www.canada.ca/en/health-canada/services/food-nutrition/legislation-guidelines/acts-regulations/notices-proposal-notices-modification/list-permitted-food-colours-jagua-genipin-glycine-blue.html",
+   "read": "page",
+   "title": "Proposal to modify the List of Permitted Food Colours (Jagua (genipin-glycine) blue), PFAA-2603",
+   "year": 2026
+  },
+  "brauch": {
+   "type": "journal",
+   "ref": "28460930",
+   "read": "abstract",
+   "title": "Jagua blue derived from Genipa americana L. fruit: A natural alternative to commonly used blue food colorants?",
+   "year": 2016
+  },
+  "dye21": {
+   "type": "journal",
+   "ref": "PMC8157086",
+   "read": "full text",
+   "title": "Physicochemical Characterization, Stability and Cytotoxicity of a Blue Dye Obtained from Genipap Fruit (Genipa americana L.)",
+   "year": 2021
+  },
+  "neri18": {
+   "type": "journal",
+   "ref": "29784321",
+   "read": "abstract",
+   "title": "Iridoid blue-based pigments of Genipa americana L. (Rubiaceae) extract: Influence of pH and temperature on color stability and antioxidant capacity during in vitro simulated digestion",
+   "year": 2018
+  },
+  "bentes": {
+   "type": "journal",
+   "ref": "PMC4445333",
+   "read": "full text",
+   "title": "Influence of the composition of unripe genipap (Genipa americana L.) fruit on the formation of blue pigment",
+   "year": 2015
+  },
+  "irid": {
+   "type": "journal",
+   "ref": "25323434",
+   "read": "abstract",
+   "title": "Influence of the stage of ripeness on the composition of iridoids and phenolic compounds in genipap (Genipa americana L.)",
+   "year": 2014
+  },
+  "press": {
+   "type": "journal",
+   "ref": "29195990",
+   "read": "abstract",
+   "title": "Extraction of bioactive compounds from genipap (Genipa americana L.) by pressurized ethanol: Iridoids, phenolic content and antioxidant activity",
+   "year": 2017
+  },
+  "geno": {
+   "type": "journal",
+   "ref": "31882083",
+   "read": "abstract",
+   "title": "In vitro bioactivity approach of unripe genipap (Genipa americana L., Rubiaceae) fruit extract and its solid lipid microparticle",
+   "year": 2020
+  },
+  "derm": {
+   "type": "journal",
+   "ref": "28675523",
+   "read": "abstract",
+   "title": "Allergic contact dermatitis caused by a new temporary blue-black tattoo dye - sensitization to genipin from jagua (Genipa americana L.) fruit extract",
+   "year": 2017
+  },
+  "juice1": {
+   "type": "journal",
+   "ref": "PMC6165415",
+   "read": "full text",
+   "title": "Main Human Urinary Metabolites after Genipap (Genipa americana L.) Juice Intake",
+   "year": 2018
+  },
+  "juice3w": {
+   "type": "journal",
+   "ref": "33233077",
+   "read": "abstract",
+   "title": "Genipap (Genipa americana L.) juice intake biomarkers after medium-term consumption",
+   "year": 2020
+  },
+  "pat": {
+   "type": "web",
+   "ref": "https://patents.google.com/patent/US9376569B2/en",
+   "read": "full text",
+   "title": "US 9,376,569 B2, Colorant compounds derived from genipin or genipin containing materials (Ecoflora SAS)",
+   "year": 2016,
+   "why": "The maker's own patent holds the only public half-life test of this blue at pH 3. No journal has one."
+  },
+  "wild": {
+   "type": "web",
+   "ref": "https://patents.google.com/patent/US8557319B2/en",
+   "read": "full text",
+   "title": "US 8,557,319 B2, Stable natural color process, products and use thereof (Wild Flavors)",
+   "year": 2013,
+   "why": "The maker's patent holds the only published tests of a jagua-based blue in drinks at pH 2.8 to 3.2. No journal has any."
+  },
+  "fn13": {
+   "type": "web",
+   "ref": "https://www.foodnavigator.com/Article/2013/08/26/WILD-Our-natural-blue-color-was-in-the-US-well-before-spirulina/",
+   "read": "page",
+   "title": "WILD: Our natural blue color was in the US well before spirulina",
+   "year": 2013,
+   "why": "The only public statement we found on the legal basis of huito juice color. FDA has published none."
+  },
+  "adm": {
+   "type": "web",
+   "ref": "https://www.adm.com/en-us/news/adm-stories/how-adm-naturally-sources-blue-coloring-from-a-little-known-south-american-fruit/",
+   "read": "page",
+   "title": "How ADM Naturally-Sources Huito Blue Coloring from a Little-Known South American Fruit",
+   "year": 2026,
+   "why": "The page carries no date, so the year is the year we read it. Supplier's own statement on sourcing. No official figures were found."
+  },
+  "oterra": {
+   "type": "web",
+   "ref": "https://news.cision.com/oterra/r/oterra-launches-liquid-natural-blue-colors-to-give-food-and-beverage-brands-a-broader--brighter-choi,c4370649",
+   "read": "page",
+   "title": "Oterra launches liquid natural blue colors to give food and beverage brands a broader, brighter choice",
+   "year": 2026,
+   "why": "Seller's announcement. Cited for what is claimed and which formats are sold."
+  },
+  "fnusa": {
+   "type": "web",
+   "ref": "https://www.foodnavigator-usa.com/Article/2023/12/05/Oterra-Ecoflora-complete-the-full-spectrum-of-natural-colors-with-FDA-approval-of-Jagua-Blue",
+   "read": "page",
+   "title": "Oterra, Ecoflora 'complete the full spectrum of natural colors' with FDA approval of Jagua Blue",
+   "year": 2023,
+   "why": "Trade press interview with the maker. No official planting figures were found after 2020."
+  },
+  "porta": {
+   "type": "web",
+   "ref": "https://www.portafolio.co/negocios/empresas/azul-de-jagua-para-alimentos-es-registrado-por-la-fda-594197",
+   "read": "page",
+   "title": "Azul de jagua para alimentos es registrado por la FDA",
+   "year": 2023,
+   "why": "Colombian business press on the exclusive US arrangement. No filing or contract is public."
+  },
+  "nutout": {
+   "type": "web",
+   "ref": "https://nutritionaloutlook.com/why-it-so-hard-color-natural-drink-blue",
+   "read": "page",
+   "title": "Why is it so hard to color a natural drink blue?",
+   "year": 2018,
+   "why": "Trade press quoting the supplier on shade. No published color readings of huito juice color were found."
+  },
+  "semana": {
+   "type": "web",
+   "ref": "https://www.semana.com/economia/capsulas/articulo/mujeres-colombianas-impulsan-el-azul-de-jagua-hacia-mercados-globales-la-ciencia-es-un-gran-jalonador-de-los-territorios/202639/",
+   "read": "page",
+   "title": "Mujeres colombianas impulsan el azul de jagua hacia mercados globales: La ciencia es un gran jalonador de los territorios",
+   "year": 2026,
+   "why": "News report of the maker's 2024 impact report, which we could not open."
+  },
+  "hum": {
+   "type": "agency",
+   "ref": "https://reporte.humboldt.org.co/assets/docs/2020/4/409/reporte-bio-2020-20-09-2021-409.pdf",
+   "read": "full text",
+   "title": "Colorante natural azul de jagua. Biodiversidad 2020, ficha 409, Instituto Humboldt, Colombia",
+   "year": 2021
+  },
+  "wipo": {
+   "type": "web",
+   "ref": "https://www.wipo.int/web/wipo-magazine/articles/protecting-rainforest-derived-technology-equitably-40660",
+   "read": "page",
+   "title": "Protecting rainforest-derived technology equitably",
+   "year": 2019,
+   "why": "Written by the maker's patent lawyers for a UN agency magazine. It is the fullest public account of the Embera agreements."
+  },
+  "francis": {
+   "type": "agency",
+   "ref": "https://npn.rngr.net/publications/arboles-de-puerto-rico/genipa-americana/at_download/file",
+   "read": "full text",
+   "title": "Genipa americana L. Jagua, genipa. John K. Francis, US Forest Service, International Institute of Tropical Forestry (Spanish edition)",
+   "year": 2000
+  },
+  "embrapa": {
+   "type": "agency",
+   "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1128759/1/livro-descritores-jenipapeiro-tabuleiros-costeiros.pdf",
+   "read": "full text",
+   "title": "Descritores para jenipapeiro, Embrapa Tabuleiros Costeiros",
+   "year": 2020
+  },
+  "carv": {
+   "type": "agency",
+   "ref": "https://www.alice.cnptia.embrapa.br/alice/bitstream/doc/1140091/1/Especies-Arboreas-Brasileiras-vol-1-Jenipapeiro.pdf",
+   "read": "full text",
+   "title": "Jenipapeiro, Genipa americana. Especies Arboreas Brasileiras, vol. 1, Embrapa Florestas",
+   "year": 2003
+  },
+  "tyson": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2754938",
+   "read": "full text",
+   "title": "USDA FoodData Central, Branded Foods: Mexican Original Red/White/Blue Tortilla Chips, FDC ID 2754938",
+   "year": 2026
+  },
+  "sunkist": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2772657",
+   "read": "full text",
+   "title": "USDA FoodData Central, Branded Foods: SUNKIST 10% Pomegranate Lemonade 3X3L 5+1, FDC ID 2772657",
+   "year": 2026
+  },
+  "v8": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2771597",
+   "read": "full text",
+   "title": "USDA FoodData Central, Branded Foods: V8 Deliciously Green 100% Fruit and Vegetable Juice, 46 fl oz Bottle, FDC ID 2771597",
+   "year": 2026
+  },
+  "goldfish": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2698139",
+   "read": "full text",
+   "title": "USDA FoodData Central, Branded Foods: Goldfish Colors Cheddar Crackers, Snack Crackers, 10 oz box, FDC ID 2698139",
+   "year": 2024
+  }
+ },
+ "searches": [
+  "PubMed: jagua blue OR genipin-glycine (48 hits); Genipa americana (76 hits)",
+  "PubMed: genipin colorant AND (stability OR light OR beverage) (72 hits); genipap OR genipin in foods (45 hits)",
+  "PubMed, to disprove acid stability: genipin blue AND (acid OR pH 3 OR ascorbic acid OR fading)",
+  "PubMed, to disprove safety: Genipa americana AND (genotoxic OR allergy OR dermatitis OR pregnancy)",
+  "PubMed: Genipa americana AND (aroma OR sensory OR taste) (5 hits, none on the blue)",
+  "PubMed human trials: the broad string in noHumanEvidence (24 hits: 2 ripe-juice studies, 1 allergy case, 21 off topic, mostly the place name Jagua in Cuba)",
+  "PubMed human trials: \"jagua blue\" OR \"genipin-glycine\" OR \"gardenia blue\" AND (volunteers OR randomized OR participants) (1 hit, a rat study)",
+  "Europe PMC: jagua blue OR huito blue (11 hits); sensory AND genipap (59 hits)",
+  "Federal Register API: jagua (6 documents); fruit juice color guidance (2 documents)",
+  "Regulations.gov docket FDA-2020-C-2131 (7 documents, three FDA review memos read)",
+  "eCFR: 21 CFR 73.225, 73.250, 73.167, 73.168, 73.69 and 73.530; 40 CFR 180.41 for Genipa",
+  "USDA FoodData Central labels: jagua, huito, genipa, genipin (98 barcodes; 4 name jagua blue, 92 name huito; no carbonated drink)",
+  "Google Patents: Ecoflora and Wild Flavors blue colors (US7927637B2, US8557319B2, US9376569B2)",
+  "Web: huito blue FDA opinion 73.250 (none found); jagua blue taste test (none found); jagua blue sparkling drink launch (none found)",
+  "Web: jagua blue EU regulation 2026 (no authorization found); Health Canada jagua final notice (none found)",
+  "Web: jagua or huito harvest tonnes Colombia, Peru, Brazil (none found)"
+ ]
+}

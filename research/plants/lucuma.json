@@ -2281,7 +2281,7 @@
   }
  },
  "searches": [
-  "Kew WCVP: Lucuma bifera is the accepted name. Pouteria lucuma and Lucuma obovata are synonyms. Pouteria obovata is a different Asia-Pacific tree, so papers that use that name for lucuma have the wrong species.",
+  "Kew WCVP: Lucuma bifera is the accepted name. Pouteria lucuma and Lucuma obovata are synonyms. Pouteria obovata is a synonym of Planchonella obovata, a different tree of Asia and the Pacific, so papers that use that name for lucuma have the wrong species.",
   "PubMed trials: (lucuma[tiab] OR \"Pouteria lucuma\"[tiab] OR \"Lucuma bifera\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]) (0 records, 25 Dec 2026)",
   "PubMed: lucuma AND (glycemic OR \"glycaemic\" OR glucose) (0 records). Thesis repositories: lucuma índice glicémico (1 human test)",
   "Against \"low glycemic\". Web and thesis repositories in Spanish and English: lucuma glycemic index human subjects. The one human test found gave 68.",

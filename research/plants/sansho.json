@@ -6,7 +6,7 @@
   "family": "Rutaceae",
   "foodPart": "Dried fruit peel (pericarp)",
   "hook": {
-    "text": "Sansho is known for its tingle. The extract FDA reviewed averages about 1.7 mg of tingle compounds per liter. In one test, tasters needed 38 mg of the main one.",
+    "text": "Sansho is known for its tingle. The extract FDA reviewed averages about 1.7 mg of tingle compounds per liter. In one test, tasters needed 38 mg per liter to feel the main one.",
     "claims": [
       "t-feel",
       "n-sanshool",
@@ -16,7 +16,7 @@
     ]
   },
   "summary": {
-    "text": "The dried fruit peel of a small tree in the citrus family, ground and dusted on food in Japan. It smells of citrus and makes the mouth tingle. The tingle fades once the peel is ground and breaks down in acid, unless it sits in oil droplets with vitamin E. FDA has reviewed only an extract and a distillate, for spirits and spirit-based cocktails.",
+    "text": "The dried fruit peel of a small tree in the citrus family, ground and dusted on food in Japan. It smells of citrus and makes the mouth tingle. The tingle fades once the peel is ground, and acid can break it down. Oil droplets with vitamin E protected it in lab tests. FDA has reviewed only an extract and a distillate, for spirits and spirit-based cocktails.",
     "claims": [
       "n-tree",
       "a-family",
@@ -24,7 +24,7 @@
       "n-aroma",
       "t-feel",
       "s-grind",
-      "e-acid",
+      "s-acid",
       "e-ph",
       "inv-two",
       "fda-use",
@@ -87,11 +87,22 @@
       "lat": 34.06,
       "lon": 135.22,
       "kind": "cultivated",
-      "text": "Heart of the Budo type, whose fruit hangs in grape-like clusters. Wakayama picked 308 of Japan's 462 t in 2023.",
+      "text": "Long known for the Budo type, whose fruit hangs in clusters like grapes. Growers here are aging and output has dropped.",
       "claims": [
         "w-where",
         "r-budou",
-        "w-2023"
+        "f-decline"
+      ]
+    },
+    {
+      "place": "Takachiho, Miyazaki",
+      "iso3": "JPN",
+      "lat": 32.71,
+      "lon": 131.31,
+      "kind": "cultivated",
+      "text": "A new area. Planting began in 2021. About 50 growers now take part, and they picked a first crop in July 2025.",
+      "claims": [
+        "m-new"
       ]
     },
     {
@@ -103,7 +114,8 @@
       "text": "Second in Japan with 63 t in 2023. The same survey listed 312 t for 2014.",
       "claims": [
         "w-others",
-        "w-2014k"
+        "w-2014k",
+        "w-2014y"
       ]
     },
     {
@@ -176,7 +188,7 @@
     },
     {
       "place": "Arima, Kobe",
-      "text": "Cooks in Arima use the flowers.",
+      "text": "The flowers of the local type go into Arima cooking.",
       "claims": [
         "r-arima"
       ]
@@ -223,41 +235,43 @@
     },
     {
       "name": "Limonene",
-      "job": "Citrus smell. The largest part of the aroma in most types.",
+      "job": "Citrus smell. The largest part of the aroma in every farm type tested except Takahara.",
       "pubchemCid": 440917,
       "signature": false,
       "claims": [
-        "a-major",
         "a-ab",
-        "d-lim"
+        "a-little",
+        "a-d"
       ]
     },
     {
       "name": "β-Phellandrene",
-      "job": "Leads the aroma of the Takahara type.",
+      "job": "Leads the aroma of the Takahara type and comes second in the others.",
       "pubchemCid": 11142,
       "signature": false,
       "claims": [
-        "a-taka"
+        "a-taka",
+        "a-little",
+        "a-d"
       ]
     },
     {
       "name": "Geranyl acetate",
-      "job": "About 10% of the aroma in Budou and Takahara peel, and about 20% in shop products.",
+      "job": "About 10% of the aroma in one group of Takahara and Budou peel, and about 20% in shop products.",
       "pubchemCid": 1549026,
       "signature": false,
       "claims": [
-        "a-budou",
+        "a-d",
         "a-shop"
       ]
     },
     {
       "name": "Citronellal",
-      "job": "High in Budou-type peel. Scarce in the Asakura and Arima types.",
+      "job": "High in that same Takahara and Budou group. Scarce in the Asakura type.",
       "pubchemCid": 7794,
       "signature": false,
       "claims": [
-        "a-high",
+        "a-d",
         "a-little"
       ]
     }
@@ -336,7 +350,7 @@
       "unit": "mg/L",
       "basis": "solution",
       "n": "14 tasters",
-      "method": "Taste test in twofold steps, women aged 22 to 26",
+      "method": "Taste test in twofold steps, women in their twenties",
       "year": 2005,
       "converted": "3.8 × 10⁻⁵ g/mL is 38 mg/L. Single tasters ran from 1.25 to 10.0 × 10⁻⁵ g/mL, or 12.5 to 100 mg/L.",
       "claims": [
@@ -467,7 +481,7 @@
       "method": "GC and GC/MS, relative peak area",
       "year": 2022,
       "claims": [
-        "a-budou",
+        "a-d",
         "a-shop"
       ]
     },
@@ -595,6 +609,19 @@
         ]
       },
       {
+        "text": "A flavor company put a trace of extract, 0.01 ppm, in soda water. Freshness scored 4.0 and sting 2.8, where plain soda was 3. Ginger scored 4.0 and 4.5. Neither added flavor. The later storage test left sansho out.",
+        "subject": "extract",
+        "level": "sensory",
+        "claims": [
+          "p-score",
+          "p-ginger",
+          "p-dose",
+          "p-base",
+          "p-noflavor",
+          "p-store"
+        ]
+      },
+      {
         "text": "The buzz can be measured. In a lab test with Szechuan pepper, a relative, people matched the feeling on their lips to a vibration of about 50 times a second.",
         "subject": "whole food",
         "level": "sensory",
@@ -638,10 +665,11 @@
         ]
       },
       {
-        "text": "One team turned an oil extract into an oil-in-water emulsion. The droplets measured 200 to 300 µm.",
+        "text": "One team turned an oil extract into an oil-in-water emulsion. It was milky, and the paper gives a droplet size of 200 to 300 µm.",
         "subject": "extract",
         "level": "process",
         "claims": [
+          "e-milky",
           "e-size"
         ]
       }
@@ -656,16 +684,24 @@
         ]
       },
       {
-        "text": "Acid breaks the main tingle compound down in a plain extract. Two papers from the same team report it.",
+        "text": "Alcohol and oil protect the main tingle compound. After a week at 70 °C, an alcohol extract of the peel kept over 90% of it. An oil extract kept 85% with vitamin E and under 20% without.",
         "subject": "extract",
         "level": "process",
         "claims": [
-          "s-acid",
-          "e-acid"
+          "s-ethanol",
+          "e-oil"
         ]
       },
       {
-        "text": "In oil droplets with vitamin E it barely changed from pH 3 to 7 in two weeks at 50 °C. Without vitamin E, almost none was left after one week. The team has a patent application and support from a Wakayama company.",
+        "text": "Acid broke it down in an alcohol extract of the fruit's inner membranes held at 70 °C. The paper does not say in words at which pH the loss starts, and nobody has published the loss in a cold drink.",
+        "subject": "extract",
+        "level": "process",
+        "claims": [
+          "s-acid"
+        ]
+      },
+      {
+        "text": "Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Without vitamin E, almost none was left after one week. The same team has a patent application and thanks a company for support.",
         "subject": "extract",
         "level": "process",
         "claims": [
@@ -673,6 +709,16 @@
           "e-none",
           "e-patent",
           "e-money"
+        ]
+      },
+      {
+        "text": "Dry powders differ. An oil extract mixed with lactose lost it within 7 days at 50 °C, or by day 14 with vitamin E. An emulsion with vitamin E, mixed with lactose, held for two weeks.",
+        "subject": "extract",
+        "level": "process",
+        "claims": [
+          "e-powder",
+          "e-powder-e",
+          "e-empowder"
         ]
       },
       {
@@ -684,7 +730,7 @@
         ]
       },
       {
-        "text": "Heat costs some. Sichuan pepper peel lost about a third between minutes 5 and 10 in a wok at 120 °C. A maker of Sichuan pepper oil reports a loss of about 30% after an hour at 100 or 120 °C.",
+        "text": "In a wok at 120 °C, the tingle compounds in Sichuan pepper peel rose for 5 minutes, then fell by about a third by minute 10. A maker of Sichuan pepper oil reports a loss of about 30% after an hour at 100 or 120 °C.",
         "subject": "whole food",
         "level": "process",
         "claims": [
@@ -813,7 +859,7 @@
       "briefs": [
         "sparkling"
       ],
-      "text": "FDA had no questions about an extract and a distillate from Suntory. These are the only two sansho notices. Both cover only distilled spirits and spirit-based cocktails, with or without their alcohol. A citrus soda is neither. The company says its extract is not for sale.",
+      "text": "FDA had no questions about an extract and a distillate from Suntory. These are the only two sansho notices. Both cover only distilled spirits and cocktails made from them, including cocktails with the alcohol taken out. A citrus soda is neither. The company says its extract is not for sale.",
       "claims": [
         "inv-two",
         "fda-use",
@@ -861,30 +907,40 @@
     {
       "market": "EU",
       "form": "pericarp",
-      "use": "Pesticide limits, listed with the fruit spices beside Sichuan pepper",
+      "use": "Pesticide limits, grouped with Sichuan pepper among the fruit spices",
       "status": "crop-only",
       "cite": "Regulation (EU) 2018/62, Annex I, code 0820020-001",
       "briefs": [],
       "text": "The EU names Japanese pepper among the fruit spices, to set pesticide limits. We found no EFSA opinion on the plant.",
       "claims": [
-        "eu-code"
+        "eu-code",
+        "eu-group"
       ]
     }
   ],
   "supply": [
     {
-      "text": "Japan picked 462 t in 2023. Two-thirds, 308 t, came from Wakayama.",
+      "text": "Japan picked 462 t in 2023, the newest official count. Two-thirds, 308 t, came from Wakayama.",
       "claims": [
+        "w-2023m",
         "w-2023"
       ]
     },
     {
-      "text": "The harvest is shrinking. The same ministry survey listed 1,012 t for 2014. Wakayama alone went from 605.5 t in 2014 to 276.6 t in 2022 and 308 t in 2023.",
+      "text": "The harvest has halved. The same ministry survey listed 1,012 t for 2014. Wakayama alone went from 605.5 t in 2014 to 276.6 t in 2022 and 308 t in 2023.",
       "claims": [
         "w-2014",
         "w-2014w",
+        "w-2014y",
         "w-2022",
         "w-2023"
+      ]
+    },
+    {
+      "text": "Buyers feel it. In 2023 a Japanese spice processor said companies struggle to secure enough sansho. A trade newspaper wrote that year of a sharply falling harvest.",
+      "claims": [
+        "b-secure",
+        "b-plunge"
       ]
     },
     {
@@ -892,6 +948,13 @@
       "claims": [
         "f-decline",
         "g-old"
+      ]
+    },
+    {
+      "text": "New farms are starting. About 50 growers around Takachiho in Miyazaki picked a first crop in July 2025, in a project that includes House Foods.",
+      "claims": [
+        "m-new",
+        "m-house"
       ]
     },
     {
@@ -917,10 +980,11 @@
       ]
     },
     {
-      "text": "Dried peel can enter the US without a USDA plant permit. Fresh fruit still needs USDA approval first.",
+      "text": "USDA's general rule lets dried fruit in without a plant permit. Fresh fruit needs USDA approval first. We could not confirm whether an older heat step for Sichuan pepper still applies to its relatives.",
       "claims": [
         "dried-ok",
-        "fresh-need"
+        "fresh-need",
+        "slate-heat"
       ]
     },
     {
@@ -940,19 +1004,22 @@
     "tonnesYear": 2023,
     "usGrown": null,
     "commercial": true,
-    "scarcity": false,
-    "basis": "Japan, 2023 ministry survey, plus farming in South Korea. Output is down by half since 2014, but it is still sold, so we did not mark it scarce. A stricter reader could.",
+    "scarcity": true,
+    "basis": "Japan's 2023 survey, plus farms in South Korea. Marked scarce because Japan's harvest halved from 2014 to 2023 and a spice processor says companies struggle to secure enough. New farms in Miyazaki may ease this.",
     "claims": [
-      "w-2023",
+      "w-2023m",
       "w-2014",
+      "w-2014y",
+      "b-secure",
       "k-south",
-      "kr-tons"
+      "kr-tons",
+      "m-new"
     ]
   },
   "briefs": {
     "sparkling": {
       "form": "extract",
-      "job": "Citrus scent with a faint buzz",
+      "job": "Citrus and floral scent, little tingle",
       "use": {
         "amount": 0.07,
         "basis": "working assumption",
@@ -963,48 +1030,51 @@
         ]
       },
       "function": {
-        "text": "Mostly scent. At 200 ppm, an oil extract with 53.8 mg/g gives about 11 mg of tingle compound per liter. Tasters needed 38 mg. In a flavor company test, six tasters gave soda water with 0.01 ppm of extract 4.0 for freshness, against 3 for plain, but 2.8 for sting.",
-        "grade": "B",
+        "text": "Mostly scent. At 200 ppm, an oil extract with 53.8 mg/g gives about 11 mg of the main tingle compound per liter. Tasters needed 38 mg. In a flavor company's soda water test, a far smaller trace raised freshness from 3 to 4.0 but not sting (2.8), and added no flavor.",
+        "grade": "C",
         "claims": [
           "fema-drink",
           "e-amount",
           "t-mean",
           "t-38",
           "p-score",
+          "p-base",
           "p-dose",
+          "p-noflavor",
           "p-panel"
         ]
       },
       "stability": {
-        "text": "Plain extract breaks down in acid. In oil droplets with vitamin E, the tingle compound barely changed from pH 3 to 7 in two weeks at 50 °C, and fell somewhat at pH 2.2. Ultraviolet light destroyed 85% of it in 48 hours in Sichuan pepper oil. Nobody has tested a soda or store light.",
+        "text": "Not tested in a soda or under store light. Acid broke the main tingle compound down in a plain extract at 70 °C. Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Ultraviolet light destroyed 85% of it in 48 hours in Sichuan pepper oil.",
         "grade": "B",
         "claims": [
-          "e-acid",
+          "s-acid",
           "e-ph",
           "uv-85"
         ]
       },
       "handling": {
-        "text": "The tingle compounds do not dissolve in water, so a soda needs an emulsion. One published emulsion had droplets of 200 to 300 µm, which is coarse for a clear drink. The FDA-reviewed extract is 21 to 25% alcohol, so 10% of it would add over 2% alcohol.",
+        "text": "The tingle compounds do not dissolve in water, so they need an emulsion. The published one was milky, so a clear drink would turn cloudy. The FDA-reviewed extract is 21 to 25% alcohol, so 10% of it would add over 2% alcohol.",
         "grade": "C",
         "claims": [
           "t-insoluble",
-          "e-size",
+          "e-milky",
           "fda-spec",
           "fda-use"
         ]
       },
       "objection": {
-        "text": "What FDA reviewed is not what you would buy. Its letters cover spirits and spirit-based cocktails, and the company says that extract is not for sale. At soft drink levels most people would smell citrus and feel no tingle.",
+        "text": "What FDA reviewed is not what you would buy. Its letters cover spirits and cocktails made from them, and the company says that extract is not for sale. At soft drink levels most people would feel no tingle.",
         "claims": [
           "fda-use",
           "n-inhouse",
           "e-amount",
-          "t-mean"
+          "t-mean",
+          "t-range"
         ]
       },
       "alternative": "Ginger extract. In the same soda water test it raised both freshness and sting.",
-      "pilot": "Does a soda with 40 mg of hydroxy-α-sanshool per liter, in a vitamin E emulsion at pH 3, still tingle after 8 weeks at room temperature under store light?"
+      "pilot": "After 8 weeks in a clear bottle under store light, can tasters tell a citrus soda with 400 ppm of sansho extract from the same soda without it?"
     },
     "smoothie": {
       "form": "pericarp",
@@ -1012,7 +1082,7 @@
       "use": {
         "amount": 0.3,
         "basis": "working assumption",
-        "text": "We found no published smoothie recipe. Depending on the lot, 0.3 g in 240 mL gives 17 to 52 mg of the tingle compound per liter. Tasters needed 38 mg on average.",
+        "text": "We found no published smoothie recipe. Depending on the lot, 0.3 g in 240 mL gives 17 to 52 mg of the main tingle compound per liter. Tasters needed 38 mg on average.",
         "claims": [
           "q-gifu",
           "q-field",
@@ -1021,7 +1091,7 @@
         ]
       },
       "function": {
-        "text": "A weak lot would bring scent and little tingle. A strong lot would bring both. A smoothie is sweet, and sugar weakened the tingle in one study, while salt and MSG strengthened it. We found no taste test of sansho in a smoothie, juice or yogurt.",
+        "text": "A weak lot would bring scent and little tingle. A strong lot would bring both. Sugar weakened the tingle in one study, and most smoothies are sweet. We found no taste test of sansho in a smoothie, juice or yogurt.",
         "grade": "C",
         "claims": [
           "q-gifu",
@@ -1031,18 +1101,15 @@
         ]
       },
       "stability": {
-        "text": "Not tested in a cold smoothie. Acid breaks the tingle compound down in plain extract, and ground peel is reported to lose taste and smell quickly. The good result from pH 3 to 7 held only inside oil droplets with vitamin E. High pressure was not tested.",
+        "text": "Not tested in a cold smoothie or under high pressure. Acid broke the tingle compound down in a plain extract at 70 °C, but nobody has published the loss at 4 °C. Ground peel is reported to lose taste and smell quickly, with no rate given.",
         "grade": "C",
         "claims": [
           "s-acid",
-          "e-acid",
-          "s-grind",
-          "e-ph",
-          "e-none"
+          "s-grind"
         ]
       },
       "handling": {
-        "text": "This is a ground peel, so expect specks and mill it fine. Its tingle compounds do not dissolve in water. Grind it close to use, and buy on a sanshool test, because dried lots differ threefold. Grit and settling were not measured.",
+        "text": "This is ground peel, so expect specks and mill it fine. Its tingle compounds do not dissolve in water. Grind it close to use, and buy on a sanshool test, because dried lots differ threefold. Grit and settling were not measured.",
         "grade": "C",
         "claims": [
           "t-insoluble",
@@ -1052,10 +1119,11 @@
         ]
       },
       "objection": {
-        "text": "A cold, sweet, acidic drink works against this spice. Sugar weakens the tingle and acid breaks it down. If only the citrus scent is left, lemon zest does that job more simply.",
+        "text": "Sweetness works against it, since sugar weakened the tingle in one study. A weak lot leaves only a citrus scent, and lemon zest does that job more simply.",
         "claims": [
           "t-sugar",
-          "s-acid"
+          "q-gifu",
+          "t-mean"
         ]
       },
       "alternative": "Fresh ginger for bite or lemon zest for scent. Shoppers already expect both in a smoothie.",
@@ -1083,17 +1151,17 @@
         ]
       },
       "stability": {
-        "text": "Not measured in a baked snack. Sichuan pepper peel lost about a third of its tingle compound between minutes 5 and 10 in a wok at 120 °C. In a lactose powder at 50 °C, sansho's was gone within 7 days. With vitamin E it held for 7 days and was nearly gone by day 14.",
+        "text": "Not measured in a baked snack. In a wok at 120 °C, Sichuan pepper peel lost about a third of its tingle compounds between minutes 5 and 10. At 50 °C, a sansho oil extract on lactose lost all of its tingle in 7 days. An emulsion with vitamin E on lactose held for two weeks.",
         "grade": "C",
         "claims": [
           "wok-120",
           "wok-temp",
           "e-powder",
-          "e-powder-e"
+          "e-empowder"
         ]
       },
       "handling": {
-        "text": "Dust it on in oil after baking, so it skips the oven. Buy whole dried peel and grind it close to use, because ground peel is reported to fade quickly. At 0.5% it made a chicken sausage slightly darker, so check color on pale snacks.",
+        "text": "Dust it on after baking, so it skips the oven. Buy whole dried peel and grind it close to use, because ground peel is reported to fade quickly. At 0.5% it made a chicken sausage slightly darker, so check color on pale snacks.",
         "grade": "C",
         "claims": [
           "s-grind",
@@ -1109,7 +1177,7 @@
         ]
       },
       "alternative": "Black pepper for bite, which FDA lists by name, with lemon oil for scent. Sichuan pepper gives a similar tingle.",
-      "pilot": "After 12 weeks sealed at room temperature, do tasters still notice the tingle of 0.15 g of sansho dusted in oil onto a baked, salted cracker?"
+      "pilot": "After 12 weeks sealed at room temperature, do tasters still notice the tingle of 0.15 g of sansho dusted onto a baked, salted cracker?"
     },
     "notes": {}
   },
@@ -1123,8 +1191,12 @@
       "settle": "A written answer from USDA's plant import office (APHIS) for the exact product."
     },
     {
+      "text": "How long the tingle lasts in an acidic drink on a shelf. The published acid test ran at 70 °C, and the only light tests we found used ultraviolet on a relative.",
+      "settle": "Hydroxy-α-sanshool by HPLC at pH 3 and pH 4 over 8 weeks, in clear and dark bottles."
+    },
+    {
       "text": "How much tingle survives baking at 150 to 180 °C, or months in a sealed snack bag. We found neither test.",
-      "settle": "Hydroxy-α-sanshool by HPLC before baking, after baking, and at 4, 8 and 12 weeks."
+      "settle": "The same HPLC test before baking, after baking, and at 4, 8 and 12 weeks."
     },
     {
       "text": "How strong the extract on the flavor industry's list is. At its 400 ppm maximum, reaching 38 mg per liter would take an extract of nearly 10% hydroxy-α-sanshool.",
@@ -1136,11 +1208,7 @@
     },
     {
       "text": "Whether sansho carries the proteins behind Sichuan pepper allergy.",
-      "settle": "A test for the Zan b 1 and Zan b 2 proteins on seed-free peel and on extract."
-    },
-    {
-      "text": "How store light affects the tingle in a clear bottle. The only light tests we found used ultraviolet on a relative's oil.",
-      "settle": "Eight weeks under store lighting, clear bottles against dark ones."
+      "settle": "A test for the Sichuan pepper protein Zan b 2 and related proteins on seed-free peel and on extract."
     }
   ],
   "claims": {
@@ -1324,12 +1392,6 @@
       "at": "Ingredient list",
       "level": "market"
     },
-    "ban-text": {
-      "source": "oldban",
-      "quote": "the importation of all fruits and peel of all genera, species, and varieties of the subfamilies Aurantioideae, Rutoideae, and Toddalioideae of the botanical family Rutaceae from … Japan and adjacent islands; the Republic of Korea",
-      "at": "Paragraph (a)(1)",
-      "level": "regulatory"
-    },
     "ban-peel": {
       "source": "oldban",
       "quote": "Seeds and processed peel of fruits designated in this section are excluded from this prohibition.",
@@ -1346,12 +1408,6 @@
       "source": "rule2018",
       "quote": "No fruit or vegetable is authorized importation into the United States unless the Administrator has determined",
       "at": "Section 319.56-4(a)",
-      "level": "regulatory"
-    },
-    "dried-ok": {
-      "source": "dried",
-      "quote": "Dried, cured, or processed fruits and vegetables (except frozen fruits and vegetables) … may be imported without permit, phytosanitary certificate, or other compliance with this subpart, except as specifically provided otherwise",
-      "at": "Paragraph (a)",
       "level": "regulatory"
     },
     "slate-ban": {
@@ -1480,28 +1536,10 @@
       "at": "Abstract",
       "level": "sensory"
     },
-    "a-major": {
-      "source": "aroma",
-      "quote": "Limonene, β-phellandrene, citronellal, and geranyl acetate were detected as the major volatile compounds of Japanese peppers.",
-      "at": "Section 2.1",
-      "level": "composition"
-    },
     "a-ab": {
       "source": "aroma",
       "quote": "limonene; group A: 52.6 ± 0.8 and 55.1 ± 1.1%; group B: 68.4 ± 2.7 and 64.7 ± 2.4%, β-phellandrene; group A: 31.5 ± 0.3 and 28.0 ± 0.4%; group B: 12.0 ± 0.6 and 17.6 ± 0.1%",
       "at": "Section 2.1, share of peak area",
-      "level": "composition"
-    },
-    "a-taka": {
-      "source": "aroma",
-      "quote": "limonene; 22.4 ± 0.2 and 29.0 ± 0.5%, β-phellandrene; 54.2 ± 0.6 and 46.6 ± 0.8%",
-      "at": "Section 2.1, group C, Takahara type",
-      "level": "composition"
-    },
-    "a-budou": {
-      "source": "aroma",
-      "quote": "geranyl acetate; 11.2 ± 0.2 and 10.2 ± 0.1%",
-      "at": "Section 2.1, group D",
       "level": "composition"
     },
     "a-shop": {
@@ -1528,12 +1566,6 @@
       "at": "Introduction",
       "level": "process"
     },
-    "s-acid": {
-      "source": "stab",
-      "quote": "A significant decrease in the HαS content was observed with sanshools degrading under acidic conditions",
-      "at": "Section 3.7",
-      "level": "process"
-    },
     "s-hundred": {
       "source": "stab",
       "quote": "The amount of HαS in the segment membrane was approximately 5 mg/g dry weight, which was equivalent to approximately 1/20 of that in the pericarp.",
@@ -1551,12 +1583,6 @@
       "quote": "the whole fruit is used for Tsukudani (a preservable food, boiled in soy sauce)",
       "at": "Introduction",
       "level": "history"
-    },
-    "e-acid": {
-      "source": "emul",
-      "quote": "HαS was found to be extremely unstable in the acidic buffer",
-      "at": "Section 3.4",
-      "level": "process"
     },
     "e-ph": {
       "source": "emul",
@@ -1628,6 +1654,12 @@
       "source": "patent",
       "quote": "山椒| 4.0| 2.8| △",
       "at": "Table 3, sansho: freshness 4.0, sting 2.8, slightly effective",
+      "level": "sensory"
+    },
+    "p-ginger": {
+      "source": "patent",
+      "quote": "试样1(实施例)| 姜| 4.0| 4.5| ◎",
+      "at": "Table 3, ginger: freshness 4.0, sting 4.5, very effective",
       "level": "sensory"
     },
     "p-dose": {
@@ -1708,12 +1740,6 @@
       "at": "Abstract",
       "level": "human"
     },
-    "w-2023": {
-      "source": "rank",
-      "quote": "さんしょう収穫量 全国 462 トン 1位 和歌山県 308 トン",
-      "at": "Sansho harvest, 2023 crop",
-      "level": "market"
-    },
     "w-others": {
       "source": "rank",
       "quote": "2位 高知県 63 トン 3位 兵庫県 46トン 4位 岐阜県 14トン",
@@ -1750,12 +1776,6 @@
       "at": "Growing Budo sansho",
       "level": "process"
     },
-    "w-code": {
-      "source": "brochure",
-      "quote": "government regulations completed in 927 during the Heian period, sansho pepper naturally grown … was used as medicine or spice.",
-      "at": "History of sansho",
-      "level": "history"
-    },
     "f-seasons": {
       "source": "maff",
       "quote": "収穫期は5月下旬～6月上旬と7月～8月の2回",
@@ -1768,22 +1788,10 @@
       "at": "Harvest section, photo caption",
       "level": "market"
     },
-    "f-decline": {
-      "source": "maff",
-      "quote": "高齢化が 進むとともに、生産過剰で価格が暴落し、台風の被害等もあって、生産意欲も減退し",
-      "at": "How the grower started",
-      "level": "market"
-    },
     "g-old": {
       "source": "award",
       "quote": "生産者の平均年齢が８０歳に迫るなど産地の高齢化が激しく",
       "at": "Summary of the entry",
-      "level": "market"
-    },
-    "kr-tons": {
-      "source": "korea",
-      "quote": "초피(제피) kg 41,492",
-      "at": "Output by product, 2009",
       "level": "market"
     },
     "r-asakura": {
@@ -1798,12 +1806,6 @@
       "at": "Introduction",
       "level": "market"
     },
-    "r-arima": {
-      "source": "rad",
-      "quote": "The flowers of these plants are typically used as ingredients in Arima cuisine.",
-      "at": "Introduction",
-      "level": "history"
-    },
     "r-budou": {
       "source": "rad",
       "quote": "It bears clusters of fruits that resemble grapes. According to oral tradition, it appeared as a chance seedling in a garden about 200 years ago and has been cultivated ever since.",
@@ -1815,12 +1817,6 @@
       "quote": "Records Found: 2 … Sansho (Zanthoxylum piperitum) pepper extract … Sansho (Zanthoxylum piperitum) pepper distillate",
       "at": "Search result, December 25, 2026",
       "level": "regulatory"
-    },
-    "fda-geno": {
-      "source": "grn1234",
-      "quote": "Suntory reports from these studies that sansho pepper extract is not mutagenic (negative in Ames test)",
-      "at": "FDA letter, page 2",
-      "level": "in vitro"
     },
     "fda-rodent": {
       "source": "grn1234",
@@ -1834,29 +1830,11 @@
       "at": "Part 2, raw materials",
       "level": "history"
     },
-    "d-lim": {
-      "source": "notice2",
-      "quote": "D-Limonene | 0.00080",
-      "at": "Table 2, w/v% of the distillate",
-      "level": "composition"
-    },
     "a-family": {
       "source": "aroma",
       "quote": "belongs to the Rutaceae family (so-called citrus family)",
       "at": "Introduction",
       "level": "history"
-    },
-    "a-little": {
-      "source": "aroma",
-      "quote": "Little citronellal or geranyl acetate was detected.",
-      "at": "Section 2.1, Asakura and Arima types",
-      "level": "composition"
-    },
-    "a-high": {
-      "source": "aroma",
-      "quote": "High proportions of citronellal and geranyl acetate were detected",
-      "at": "Section 2.1, group D, Budou and Takahara types",
-      "level": "composition"
     },
     "t-alpha": {
       "source": "sugaipa",
@@ -1929,6 +1907,168 @@
       "quote": "乾燥させて粉末の香辛料や漢方薬等の原材料として使われます",
       "at": "Harvest section",
       "level": "market"
+    },
+    "s-acid": {
+      "source": "stab",
+      "quote": "Ethanolic extracts of segmented membranes were mixed with the same volume of Britton–Robinson buffer (pH 2.2–12) … incubated at 70 °C. … A significant decrease in the HαS content was observed with sanshools degrading under acidic conditions",
+      "at": "Section 3.7",
+      "level": "process"
+    },
+    "s-ethanol": {
+      "source": "stab",
+      "quote": "The two ethanolic extracts were incubated at 60, 70, and 80 °C for 1 week … the amount of HαS in the ethanolic extract of pericarps was maintained above 90% at 70 °C",
+      "at": "Section 3.4",
+      "level": "process"
+    },
+    "a-taka": {
+      "source": "aroma",
+      "quote": "In group C (Takahara lineage group), β-phellandrene was the dominant component, followed by limonene. … limonene; 22.4 ± 0.2 and 29.0 ± 0.5%, β-phellandrene; 54.2 ± 0.6 and 46.6 ± 0.8%",
+      "at": "Section 2.1, share of peak area",
+      "level": "composition"
+    },
+    "a-d": {
+      "source": "aroma",
+      "quote": "In group D (Takahara/Budou lineage groups), limonene was the dominant component, followed by β-phellandrene. High proportions of citronellal and geranyl acetate were detected (geranyl acetate; 11.2 ± 0.2 and 10.2 ± 0.1%)",
+      "at": "Section 2.1, share of peak area",
+      "level": "composition"
+    },
+    "a-little": {
+      "source": "aroma",
+      "quote": "In group A (Asakura lineage group), limonene was the dominant component, followed by β-phellandrene. Little citronellal or geranyl acetate was detected. In group B (Arima lineage group), limonene was the dominant component",
+      "at": "Section 2.1",
+      "level": "composition"
+    },
+    "w-code": {
+      "source": "brochure",
+      "quote": "completed in 927 during the Heian period, sansho pepper naturally grown in fields and mountains and planted in gardens, was used as medicine or spice.",
+      "at": "History of sansho",
+      "level": "history"
+    },
+    "r-arima": {
+      "source": "rad",
+      "quote": "The Arima lineage, also known as the Rokko lineage, is another Japanese pepper lineage found in Kobe City in southern Hyōgo Prefecture. The flowers of these plants are typically used as ingredients in Arima cuisine.",
+      "at": "Introduction",
+      "level": "history"
+    },
+    "ban-text": {
+      "source": "oldban",
+      "quote": "To prevent the introduction into the United States of citrus canker disease … the importation of all fruits and peel of all genera, species, and varieties of the subfamilies Aurantioideae, Rutoideae, and Toddalioideae of the botanical family Rutaceae from … Japan and adjacent islands; the Republic of Korea",
+      "at": "Paragraph (a)(1)",
+      "level": "regulatory"
+    },
+    "dried-ok": {
+      "source": "dried",
+      "quote": "Dried, cured, or processed fruits and vegetables … may be imported without permit, phytosanitary certificate, or other compliance with this subpart, except as specifically provided otherwise in this section or elsewhere in this part",
+      "at": "Paragraph (a)",
+      "level": "regulatory"
+    },
+    "fda-geno": {
+      "source": "grn1234",
+      "quote": "Suntory discusses published in vitro and in vivo genotoxicity studies evaluating sansho pepper extract and sansho pepper essential oil.",
+      "at": "FDA letter, page 2",
+      "level": "in vitro"
+    },
+    "f-decline": {
+      "source": "maff",
+      "quote": "有田川町（旧清水町）は、かつて、ぶどう山椒の生産が盛んな地域でした。しかし、高齢化が 進むとともに、生産過剰で価格が暴落し、台風の被害等もあって、生産意欲も減退し、徐々に山村が疲弊し、ぶどう山椒 の生産も減少していきました",
+      "at": "How the grower started",
+      "level": "market"
+    },
+    "w-2023": {
+      "source": "rank",
+      "quote": "さんしょう収穫量 全国 462 トン 1位 和歌山県 308 トン … 出典 令和5年産特産果樹生産動態等調査",
+      "at": "Sansho harvest, 2023 crop, ministry survey",
+      "level": "market"
+    },
+    "kr-tons": {
+      "source": "korea",
+      "quote": "2009년 기준 임산물생산통계 품목별 생산량과 생산액 … 초피(제피) kg 41,492",
+      "at": "Forest product output by item, 2009",
+      "level": "market"
+    },
+    "w-2023m": {
+      "source": "maff26",
+      "quote": "サンショウ | 収穫量 | R5 | 308 | 462",
+      "at": "Ranking table: harvest, 2023 (R5), Wakayama and national, t",
+      "level": "market"
+    },
+    "w-2014y": {
+      "source": "brochure",
+      "quote": "The Survey for the Trend of Special Fruits Production in 2014",
+      "at": "Harvest table, source line",
+      "level": "market"
+    },
+    "b-secure": {
+      "source": "press",
+      "quote": "近年では山椒原料を必要とする各社の数量の確保が困難な状況になるなどの問題が表面化しています",
+      "at": "Press release, background",
+      "level": "market"
+    },
+    "b-plunge": {
+      "source": "nissyoku",
+      "quote": "収穫量が激減する山椒の持続可能な栽培環境の整備に力を注ぐ",
+      "at": "Article text",
+      "level": "market"
+    },
+    "m-new": {
+      "source": "miyazaki",
+      "quote": "2021年に山椒 の栽培を開始しました … 現在は、高千穂町などの約50戸が栽培し、本年7月に初収穫が行われました",
+      "at": "Newsletter, October 2025",
+      "level": "market"
+    },
+    "m-house": {
+      "source": "miyazaki",
+      "quote": "生産者、(株)杉本商店、ハウス食品グループ本社(株)、(株)ヴォークス・トレーディング、南九州大学が共同で生産者拡大とブランド化に取り組み",
+      "at": "Newsletter, October 2025",
+      "level": "market"
+    },
+    "eu-group": {
+      "source": "eu",
+      "quote": "0820020| Sichuan pepper",
+      "at": "Annex I, parent entry",
+      "level": "regulatory"
+    },
+    "p-base": {
+      "source": "patent",
+      "quote": "将无添加的碳酸水(对照)的爽快感和刺激性的强度设为3",
+      "at": "Example 3, plain soda water set at 3",
+      "level": "sensory"
+    },
+    "p-noflavor": {
+      "source": "patent",
+      "quote": "关于全部香辛料提取物，在本次的添加浓度下未对风味产生影响",
+      "at": "Example 3, no effect on flavor at this level",
+      "level": "sensory"
+    },
+    "p-store": {
+      "source": "patent",
+      "quote": "紫菜提取物×姜| ◎| 紫菜提取物×墨角兰| ○| 紫菜提取物×杜松子| ○",
+      "at": "Table 6, storage test at pH 3.1: ginger, marjoram and juniper only",
+      "level": "process"
+    },
+    "e-oil": {
+      "source": "emul",
+      "quote": "at 70 °C, the HαS content in MCT extracts with α-Toc was 85% of the original amount by day 7. On the other hand, the HαS content in MCT extracts without α-Toc became more unstable and significantly decreased to less than 20% after 7 days.",
+      "at": "Section 3.2",
+      "level": "process"
+    },
+    "e-empowder": {
+      "source": "emul",
+      "quote": "in all powders of the AT emulsions containing α-Toc, the HαS content was maintained, even in the second week",
+      "at": "Section 3.3, emulsion mixed with lactose, 50 °C",
+      "level": "process"
+    },
+    "e-milky": {
+      "source": "emul",
+      "quote": "Thus, a milky suspension was obtained.",
+      "at": "Section 2.5",
+      "level": "process"
+    },
+    "slate-heat": {
+      "source": "slate",
+      "quote": "with the caveat that it must be heated to “140 degrees Fahrenheit or above for 10 minutes or longer” before importation",
+      "at": "Article text",
+      "level": "history"
     }
   },
   "sources": {
@@ -1951,13 +2091,6 @@
       "ref": "https://downloads.regulations.gov/FDA-2025-N-1927-0076/attachment_1.pdf",
       "read": "full text",
       "title": "GRAS Notice for the Use of Sansho Pepper (Zanthoxylum piperitum) Extract (GRN 1234, as filed for Suntory Global Spirits)",
-      "year": 2024
-    },
-    "notice2": {
-      "type": "agency",
-      "ref": "https://downloads.regulations.gov/FDA-2025-N-1927-0075/attachment_1.pdf",
-      "read": "full text",
-      "title": "GRAS Notice for the Use of Sansho Pepper (Zanthoxylum piperitum) Distillate (GRN 1233, as filed for Suntory Global Spirits)",
       "year": 2024
     },
     "grasinv": {
@@ -2209,6 +2342,36 @@
       "title": "Wakayama Prefecture rankings page, sansho harvest by prefecture (ministry survey of 2023 crops)",
       "year": 2025
     },
+    "maff26": {
+      "type": "agency",
+      "ref": "https://www.maff.go.jp/j/kanbo/tiho/15sonota/2026PDF/todouhuken_gaiyou2026-30.pdf",
+      "read": "page",
+      "title": "Ministry of Agriculture, Forestry and Fisheries, Japan: farm overview by prefecture 2026, Wakayama",
+      "year": 2026
+    },
+    "miyazaki": {
+      "type": "agency",
+      "ref": "https://www.maff.go.jp/kyusyu/miyazaki/attach/pdf/index-103.pdf",
+      "read": "full text",
+      "title": "Ministry of Agriculture, Forestry and Fisheries, Miyazaki office newsletter No. 52: a new sansho growing area",
+      "year": 2025
+    },
+    "press": {
+      "type": "web",
+      "ref": "https://www.atpress.ne.jp/news/347222",
+      "read": "page",
+      "title": "Zensho Co. press release on sansho growers in Aridagawa, @Press",
+      "year": 2023,
+      "why": "A spice processor describing its own supply problem. No official source reports how hard sansho is to buy."
+    },
+    "nissyoku": {
+      "type": "web",
+      "ref": "https://news.nissyoku.co.jp/news/fukase20230412010510345",
+      "read": "page",
+      "title": "Kaneka Sun Spice starts supporting sansho growers, Japan Food Newspaper",
+      "year": 2023,
+      "why": "A trade newspaper. It backs up the drop in harvest from the buying side."
+    },
     "brochure": {
       "type": "agency",
       "ref": "https://www.pref.wakayama.lg.jp/prefg/071700/an_nai/d00213509_d/fil/BudoSansho.pdf",
@@ -2260,6 +2423,7 @@
     "PubMed: the plant names with beverage, drink, juice, soda, beer, smoothie, yogurt or milk. 21 records, none a sansho drink.",
     "PubMed: the plant names with biscuit, cookie, cracker, bread, extruded, snack, chips, popcorn or nut. 6 records, none relevant.",
     "Disconfirming, for stability. PubMed: sanshool stable in acid or heat. 4 records. None shows unprotected sanshool surviving.",
+    "Disconfirming, for the light finding. The same stability searches turned up only ultraviolet tests, on a relative.",
     "Disconfirming, for taste. PubMed: Zanthoxylum with bitter or aversion. 8 records. Rats and voles avoided sanshool.",
     "Disconfirming, for safety. PubMed: Zanthoxylum allergy. 13 records. Found two allergens in Sichuan pepper, none in sansho.",
     "Disconfirming, for safety. PubMed: toxicity (28 records) and drug interaction (8 records). None is a human case with this species.",
@@ -2269,7 +2433,8 @@
     "US rules read for sansho, Japanese pepper, Sichuan pepper and Zanthoxylum: 21 CFR 182.10, 182.20, 172.510 and 101.22, 40 CFR 180.41, and FDA spice guide 525.750.",
     "USDA import rules, old and current: 7 CFR 319.19, 319.28, 319.56-4 and 319.56-11, and APHIS import pages. No current page we could open names Zanthoxylum.",
     "Patents and web, in English, Japanese and Chinese: sansho in soda, in snacks, and sanshool emulsions. One soda water taste test found.",
-    "Supply: Japan's ministry survey figures for 2014, 2022 and 2023, Korean forest statistics, and US growers. Only US plant nurseries turned up.",
+    "Supply: Japan's ministry survey for 2014 and 2023, Wakayama's 2022 figure, Korean forest statistics, and US growers. Only US plant nurseries turned up.",
+    "Disconfirming, for scarcity. Web, in Japanese: harvest recovery, new planting and 2024 or 2025 crop figures. Found new farms in Miyazaki. No national figure after 2023.",
     "EU: Regulation 2018/62 and EFSA. No EFSA opinion on Zanthoxylum piperitum found.",
     "USDA FoodData Central branded labels, release 2026-10-29. 36 of 466,727 barcodes match our word list. One is a false hit, 29 are sushi and only two say \"sansho\"."
   ]

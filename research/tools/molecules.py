@@ -7,7 +7,7 @@ broadest face looks at the reader. A real molecule bends and turns: the app says
 Miraculin is a protein, so it is drawn as its backbone: one bead per amino acid from
 the AlphaFold model of UniProt P13087 (CC BY 4.0), without the signal peptide.
 
-Usage: molecules.py            needs rdkit, numpy
+Usage: molecules.py [--fresh]    needs rdkit, numpy. Shapes already built are kept unless --fresh.
 """
 import json, os, re, sys, urllib.parse, urllib.request
 from concurrent.futures import ProcessPoolExecutor
@@ -23,7 +23,12 @@ LIST = [('ternatin-a1',       80436, 'Ternatin A1'), ('delphinidin-3-glucoside',
         ('genipin', 5298, 'Genipin'), ('6-paradol', 10137, '6-Paradol'), ('6-shogaol', 10138, '6-Shogaol'),
         ('homoeriodictyol', 74960, 'Homoeriodictyol'), ('eriodictyol', 28412, 'Eriodictyol'), ('garcinol', 5276, 'Garcinol'), ('lycopene', 15948, 'Lycopene'), ('beta-carotene', 17579, 'Beta-carotene'),
         ('loganic-acid', 30632, 'Loganic acid'), ('ellagic-acid', 4775, 'Ellagic acid'), ('hydroxy-alpha-sanshool', 172306, 'Hydroxy-alpha-sanshool'), ('violaxanthin', 35288, 'Violaxanthin'),
-        ('theobromine', 28946, 'Theobromine'), ('melatonin', 16796, 'Melatonin')]
+        ('theobromine', 28946, 'Theobromine'), ('melatonin', 16796, 'Melatonin'),
+        ('cyanidin-3-glucosylrutinoside', 169588, 'Cyanidin 3-glucosylrutinoside'), ('peonidin-caffeoyl-hydroxybenzoyl', 178047, 'Peonidin 3-caffeoyl-p-hydroxybenzoyl sophoroside-5-glucoside'),
+        ('corilagin', 3884, 'Corilagin'), ('procyanidin-b2', 75632, 'Procyanidin B2'), ('malic-acid', 30797, 'Malic acid'), ('globulol', 167415, 'Globulol'), ('2-phenylethanol', 49000, '2-Phenylethanol'), ('chlorogenic-acid', 16112, 'Chlorogenic acid'),
+        # ChEBI has the black carrot pigment without its acid. Ferulic acid joins the free CH2OH of the glucose, which gives the published ion at m/z 919.
+        ('cyanidin-3-feruloyl', 27898, 'Cyanidin 3-xylosyl(feruloylglucosyl)galactoside')]
+JOIN = {'cyanidin-3-feruloyl': ('[CH2:1][OX2H:2]', 'OC(=O)/C=C/c1ccc(O)c(OC)c1', 'C42H47O23', 'CHEBI:27898 with ferulic acid joined to its glucose')}
 
 
 def get(url):
@@ -53,13 +58,18 @@ def small(row):
     # The search index drops the hydrogen on some ring nitrogens, so the InChI is the fallback.
     m = Chem.MolFromSmiles(s['smiles']) or Chem.MolFromInchi(s['inchi'])
     assert rdMolDescriptors.CalcMolFormula(m).split('+')[0] == s['formula'], (key, rdMolDescriptors.CalcMolFormula(m), s['formula'])
+    where = f'CHEBI:{chebi}'
+    if key in JOIN:
+        site, acid, formula, where = JOIN[key]; hits = m.GetSubstructMatches(Chem.MolFromSmarts(site)); assert len(hits) == 1, (key, 'expected one free CH2OH', hits)
+        a = Chem.MolFromSmiles(acid); both = Chem.RWMol(Chem.CombineMols(m, a)); at = m.GetNumAtoms(); c = next(x.GetIdx() for x in a.GetAtomWithIdx(0).GetNeighbors())
+        both.AddBond(hits[0][1], at + c, Chem.BondType.SINGLE); both.RemoveAtom(at); m = both.GetMol(); Chem.SanitizeMol(m); m = Chem.MolFromSmiles(Chem.MolToSmiles(m)); assert rdMolDescriptors.CalcMolFormula(m).split('+')[0] == formula, rdMolDescriptors.CalcMolFormula(m)
     h = Chem.AddHs(m); p = AllChem.ETKDGv3(); p.randomSeed = 7; p.useRandomCoords = m.GetNumAtoms() > 60
     ids = list(AllChem.EmbedMultipleConfs(h, 1 if m.GetNumAtoms() > 60 else 12, p)); assert ids, key
     if AllChem.MMFFHasAllMoleculeParams(h): res = AllChem.MMFFOptimizeMoleculeConfs(h, maxIters=1500)
     else: res = AllChem.UFFOptimizeMoleculeConfs(h, maxIters=1500)
     best = ids[int(np.argmin([e for _, e in res]))]; k = Chem.RemoveHs(h); Chem.Kekulize(k)
     P = face(k.GetConformer(best).GetPositions())
-    return pack(key, label, f'CHEBI:{chebi}', rdMolDescriptors.CalcMolFormula(m), round(Descriptors.MolWt(m), 1), [a.GetSymbol() for a in k.GetAtoms()], P,
+    return pack(key, label, where, rdMolDescriptors.CalcMolFormula(m), round(Descriptors.MolWt(m), 1), [a.GetSymbol() for a in k.GetAtoms()], P,
                 [(b.GetBeginAtomIdx(), b.GetEndAtomIdx(), int(b.GetBondTypeAsDouble())) for b in k.GetBonds()])
 
 
@@ -75,7 +85,9 @@ def protein():
 
 
 if __name__ == '__main__':
-    with ProcessPoolExecutor(3) as ex: out = dict(ex.map(small, LIST))
-    k, v = protein(); out[k] = v
-    dst = os.path.join(ROOT, 'src/data/molecules.json'); json.dump(out, open(dst, 'w'), separators=(',', ':'))
+    dst = os.path.join(ROOT, 'src/data/molecules.json'); have = {} if '--fresh' in sys.argv or not os.path.exists(dst) else json.load(open(dst))
+    with ProcessPoolExecutor(3) as ex: new = dict(ex.map(small, [r for r in LIST if r[0] not in have]))
+    if 'miraculin' not in have: k, v = protein(); new[k] = v
+    out = {k: new.get(k) or have[k] for k in [r[0] for r in LIST] + ['miraculin']}
+    json.dump(out, open(dst, 'w'), separators=(',', ':'))
     print(len(out), 'molecules', os.path.getsize(dst), 'bytes'); print({k: v['formula'] for k, v in out.items()})

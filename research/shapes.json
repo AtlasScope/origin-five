@@ -1,0 +1,14 @@
+{
+ "baobab": { "Vitamin C": "vitamin-c", "Citric acid": "citric-acid", "Malic acid": "malic-acid", "Procyanidin B2": "procyanidin-b2" },
+ "black-carrot": { "Cyanidin 3-xylosyl(feruloylglucosyl)galactoside": "cyanidin-3-feruloyl", "Chlorogenic acid": "chlorogenic-acid", "Beta-carotene": "beta-carotene" },
+ "butterfly-pea": { "Ternatin A1": "ternatin-a1" },
+ "cacao-pulp": { "Linalool": "linalool", "2-Phenylethanol": "2-phenylethanol", "Theobromine": "theobromine", "Citric acid": "citric-acid" },
+ "finger-lime": { "Citric acid": "citric-acid", "Citronellal": "citronellal", "Isomenthone": "isomenthone", "Vitamin C": "vitamin-c" },
+ "kakadu-plum": { "Vitamin C (ascorbic acid)": "vitamin-c", "Oxalic acid": "oxalic-acid", "Ellagic acid": "ellagic-acid", "Corilagin": "corilagin" },
+ "lucuma": { "Violaxanthin": "violaxanthin" },
+ "purple-sweet-potato": { "Peonidin 3-caffeoyl-p-hydroxybenzoyl-sophoroside-5-glucoside": "peonidin-caffeoyl-hydroxybenzoyl" },
+ "sansho": { "Hydroxy-α-sanshool": "hydroxy-alpha-sanshool", "Citronellal": "citronellal" },
+ "sea-buckthorn": { "Malic acid": "malic-acid", "Palmitoleic acid": "palmitoleic-acid", "Isorhamnetin, bound to sugars": "isorhamnetin", "Vitamin C (ascorbic acid)": "vitamin-c" },
+ "tart-cherry": { "Cyanidin 3-glucosylrutinoside": "cyanidin-3-glucosylrutinoside", "Cyanidin 3-rutinoside": "cyanidin-3-rutinoside", "Malic acid": "malic-acid", "Melatonin": "melatonin" },
+ "waxflower": { "Globulol": "globulol", "Citronellal": "citronellal", "alpha-Pinene": "alpha-pinene" }
+}

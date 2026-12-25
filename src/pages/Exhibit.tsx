@@ -109,16 +109,21 @@ function Verdict({ x, brief }: { x: Exhibit; brief: BriefId }) {
   )
 }
 
+/** Lets a long chemical name break at its brackets instead of pushing the page sideways. */
+const chem = (n: string) => (n.length > 26 ? n.replace(/([)(])(?=[a-z])/g, (b) => (b === ')' ? ')\u200b' : '\u200b(')) : n)
+/** Which color is which atom, naming only the atoms this molecule has. */
+const atoms = (s: Shape) => (s.kind === 'protein' ? 'One bead per amino acid; gold marks sulfur.' : ['Gray carbon', s.el.includes('O') && 'red oxygen', s.el.includes('N') && 'blue nitrogen', s.el.includes('S') && 'gold sulfur'].filter(Boolean).join(', ') + '.')
+
 function Inside({ x }: { x: Exhibit }) {
   const drawn = x.compounds.filter((c) => c.shape && SHAPES[c.shape]), others = x.compounds.filter((c) => !drawn.includes(c))
   return (
     <section className="inside" aria-labelledby="inside">
       <div className="wrap"><h2 id="inside">What is inside</h2></div>
-      {drawn.length > 0 && <ul className={`molecules n${Math.min(drawn.length, 3)}`} tabIndex={0} aria-label="Molecules, turn them by dragging">{drawn.map((c) => { const s = SHAPES[c.shape!]; return (
-        <li key={c.name}><Molecule shape={s} /><h3>{c.name}<Cite of={c.claims} /></h3><p>{c.job}</p><p className="small">{s.formula}{s.mass ? `, ${num(s.mass)} g/mol` : ''}. {s.kind === 'protein' ? 'One bead per amino acid; gold marks sulfur.' : 'Gray carbon, red oxygen' + (s.el.includes('N') ? ', blue nitrogen' : '') + '.'} {s.source}</p></li>) })}</ul>}
+      {drawn.length > 0 && <ul className={`molecules n${Math.min(drawn.length, 4)}`} tabIndex={0} aria-label="Molecules, turn them by dragging">{drawn.map((c) => { const s = SHAPES[c.shape!]; return (
+        <li key={c.name}><Molecule shape={s} /><h3>{chem(c.name)}<Cite of={c.claims} /></h3><p>{c.job}</p><p className="small">{s.formula}{s.mass ? `, ${num(s.mass)} g/mol` : ''}. {atoms(s)} {s.source}</p></li>) })}</ul>}
       <div className="wrap">
         {drawn.length > 0 && <p className="small">Each shape is one computed pose. Real molecules bend and turn.</p>}
-        {others.length > 0 && <ul className="others">{others.map((c) => <li key={c.name}><b>{c.name}.</b> {c.job}<Cite of={c.claims} /></li>)}</ul>}
+        {others.length > 0 && <ul className="others">{others.map((c) => <li key={c.name}><b>{chem(c.name)}.</b> {c.job}<Cite of={c.claims} /></li>)}</ul>}
         <Ranges all={x.measurements} />
       </div>
     </section>

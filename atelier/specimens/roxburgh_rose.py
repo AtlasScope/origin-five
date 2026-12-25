@@ -136,9 +136,9 @@ def leaflet(L, W, seed, tag):
 def leaf():
     from scipy.interpolate import CubicSpline
     pts = np.array([tuple(NL + (0, 0.08, 0.05)), (-2.42, -4.0, 0.62), (-3.20, -2.0, 0.60), (-3.58, 0.3, 0.50), (-3.46, 2.5, 0.38), (-3.02, 4.30, 0.30)]); d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(pts, axis=0), axis=1))]); cs = CubicSpline(d / d[-1], pts); out = [tube(pts, lambda t: 0.098 - 0.050 * t, 260, 16, lambda U, V, P: mix('#9aa552', '#b3c169', U), 'rachis', gloss=0.3)]; rng = np.random.default_rng(8)
-    for k, t in enumerate([0.235, 0.385, 0.530, 0.670, 0.800, 0.915]):
-        p, u = cs(t), cs(t, 1); a = math.degrees(math.atan2(u[1], u[0])); L = [1.45, 1.80, 1.95, 1.90, 1.68, 1.40][k]
-        for sg in (-1, 1): ang = a + sg * (66 - 5 * k + rng.uniform(-4, 4)); e = np.array([math.cos(math.radians(ang)), math.sin(math.radians(ang)), 0]); out.append(move(leaflet(L * (0.96 + 0.08 * rng.random()), L * 0.54, k * 2 + (sg > 0), f'leaflet{k}{sg}'), rot(0, 0, ang) @ rot(rng.uniform(-9, 9), rng.uniform(-3, 5), 0), p + e * 0.05 + (0, 0, 0.0)))
+    for k, t in enumerate([0.235, 0.385, 0.530, 0.670, 0.800, 0.922]):
+        p, u = cs(t), cs(t, 1); a = math.degrees(math.atan2(u[1], u[0])); L = [1.45, 1.80, 1.95, 1.88, 1.62, 1.34][k]
+        for sg in (-1, 1): ang = a + sg * (66 - 5 * k + (9 if sg < 0 and k > 2 else 0) + rng.uniform(-4, 4)); e = np.array([math.cos(math.radians(ang)), math.sin(math.radians(ang)), 0]); out.append(move(leaflet(L * (0.96 + 0.08 * rng.random()), L * 0.54, k * 2 + (sg > 0), f'leaflet{k}{sg}'), rot(0, 0, ang) @ rot(rng.uniform(-9, 9), rng.uniform(-3, 5), 0), p + e * 0.05 + (0, 0, 0.0)))
     u = cs(1.0, 1); a = math.degrees(math.atan2(u[1], u[0])); out.append(move(leaflet(1.72, 0.96, 5, 'leafletT'), rot(0, 0, a - 4), cs(1.0) + (0, 0, -0.02)))
     t = rng.uniform(0.10, 0.9, 13); P = cs(t); u = cs(t, 1); u /= np.linalg.norm(u, axis=1, keepdims=True); N = np.stack([-u[:, 1], u[:, 0], 0 * t], 1) * np.where(rng.random(13) > 0.5, 1, -1)[:, None]; out.append(cones(P + N * 0.05, N + (0, 0, 0.3), 0.13, 0.028, 0.1, '#c0a552', '#94602a', n=(8, 7), tag='rachisprickle'))
     for sg in (-1, 1):  # stipule: a narrow wing fused to the leaf stalk, free at its tip
@@ -147,13 +147,13 @@ def leaf():
     return out
 
 
-def flower(at=(1.95, 3.55, 0.62), tilt=(-10, 14, 0), spin=20, size=0.98):
+def flower(at=(1.95, 3.60, 0.62), tilt=(-10, 14, 0), spin=20, size=0.92):
     out = []; R = rot(*tilt)
     for k in range(5):
         def fn(U, V, k=k):
-            u, v = U ** 0.8, V * 2 - 1; ed = 2.42 * (1 - 0.115 * np.exp(-(v / 0.17) ** 2) - 0.20 * np.abs(v) ** 2.8 + 0.020 * np.sin(v * 9 + k * 2) + 0.012 * np.sin(v * 21 + k)); w = 1.36 * np.sin(clamp(u * 1.04) ** 0.85 * math.pi / 2) ** 1.12 * (1 - 0.06 * u ** 6) + 0.05; r = u * ed; y = v * w; q = np.stack([r, y, 0 * r + k * 5], -1); a = np.arctan2(y, r + 0.6); f1 = a * 17 + 0.5 * noise(q, 0.9, 3); fn.v = np.exp(-((f1 - np.round(f1)) / 0.13) ** 2) * smooth(0.12, 0.3, u); fn.u, fn.w, fn.q = u, v, q
+            u, v = U ** 0.8, V * 2 - 1; ed = 2.42 * (1 - 0.105 * np.exp(-(np.abs(v + 0.05 * math.sin(k * 2.1)) / 0.25) ** 1.5) - 0.22 * np.abs(v) ** 3.0 + 0.010 * np.sin(v * 5.5 + k * 2) + 0.004 * np.sin(v * 17 + k)); w = 1.36 * np.sin(clamp(u * 1.04) ** 0.85 * math.pi / 2) ** 1.12 * (1 - 0.06 * u ** 6) + 0.05; r = u * ed; y = v * w; q = np.stack([r, y, 0 * r + k * 5], -1); a = np.arctan2(y, r + 0.6); f1 = a * 17 + 0.5 * noise(q, 0.9, 3); fn.v = np.exp(-((f1 - np.round(f1)) / 0.13) ** 2) * smooth(0.12, 0.3, u); fn.u, fn.w, fn.q = u, v, q
             z = 0.72 * smooth(0, 0.62, u) - 0.34 * smooth(0.60, 1, u) + 0.16 * v * u + 0.16 * np.abs(v) ** 1.6 * u * (1 - 0.8 * u) + 0.085 * np.sin(v * 5.2 + k * 1.9) * u ** 3 + 0.10 * noise(q, 0.75, 7) * u - 0.012 * fn.v; return r + 0.10, y, z
-        def col(U, V, P, k=k): n = fbm(fn.q, 0.9, 4, 3); c = ramp(clamp(fn.u + 0.10 * n), [(0, '#f7ecc4'), (0.14, '#f9e9da'), (0.34, '#f6cfd7'), (0.72, '#eda9bf'), (1, '#e285a6')]); c = mix(c, '#d9698f', 0.30 * smooth(0.55, 1.0, fn.u) * smooth(0.0, 0.5, n)); return mix(c, '#c9587f', 0.22 * fn.v * smooth(0.2, 0.6, fn.u))
+        def col(U, V, P, k=k): n = fbm(fn.q, 0.9, 4, 3); c = ramp(clamp(fn.u + 0.10 * n), [(0, '#f7ecc4'), (0.14, '#fbf2e6'), (0.36, '#fae3e6'), (0.72, '#f4c4d2'), (1, '#eba6bd')]); c = mix(c, '#dd84a3', 0.28 * smooth(0.55, 1.0, fn.u) * smooth(0.0, 0.5, n)); return mix(c, '#cf6f92', 0.24 * fn.v * smooth(0.2, 0.6, fn.u))
         out.append(move(surface(fn, 150, 150, col, tag=f'petal{k}', gloss=0.15, sss=0.05), R @ rot(0, 0, spin + 72 * k)))
     rng = np.random.default_rng(12); n = 74; a = np.arange(n) * 2.39996 + rng.uniform(-0.1, 0.1, n); rr = 0.42 + 0.60 * np.sqrt((np.arange(n) + 0.5) / n) + rng.uniform(-0.05, 0.05, n); h = 0.98 - 0.42 * ((rr - 0.4) / 0.6) + rng.uniform(-0.06, 0.06, n); E = np.stack([rr * np.cos(a), rr * np.sin(a), h], 1); S = np.stack([0.24 * np.cos(a), 0.24 * np.sin(a), 0.28 + 0 * a], 1); D = E - S; out.append(move(cones(S, D, np.linalg.norm(D, axis=1), 0.022, 0.05, '#f2dfa0', '#efc75c', n=(8, 6), power=0.3, blunt=0.7, tag='filament'), R))
     A0 = [ellipsoid(E[i], (0.092, 0.060, 0.052), rot(0, 0, math.degrees(a[i]) + 90 + rng.uniform(-40, 40)), '#e3a62c' if i % 3 else '#c98a24', lambda D: -0.22 * np.exp(-(D[..., 1] / 0.22) ** 2) * (D[..., 2] > 0), 14, 'anther', gloss=0.2) for i in range(n)]; off = np.cumsum([0] + [len(m['v']) for m in A0]); out.append(move(dict(v=np.concatenate([m['v'] for m in A0]), f=np.concatenate([m['f'] + o for m, o in zip(A0, off)]), c=np.concatenate([m['c'] for m in A0]), tag='anther', gloss=0.2), R))

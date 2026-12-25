@@ -32,6 +32,16 @@
   "sparkling": {
    "marks": [
     {
+     "grams": 0.467,
+     "kind": "rule",
+     "label": "A heavy user's whole day",
+     "text": "FDA's 2025 rule expected heavy users to take in 467 mg of extract a day from every listed food together. One can at the producer's maximum is about twice that.",
+     "claims": [
+      "fr25-dose",
+      "fas-soda"
+     ]
+    },
+    {
      "grams": 0.9,
      "kind": "rule",
      "label": "The producer's own maximum",
@@ -55,6 +65,15 @@
   "smoothie": {
    "marks": [
     {
+     "grams": 0.467,
+     "kind": "rule",
+     "label": "A heavy user's whole day",
+     "text": "FDA's 2025 rule expected heavy users to take in 467 mg of extract a day from every listed food together.",
+     "claims": [
+      "fr25-dose"
+     ]
+    },
+    {
      "grams": 0.6,
      "kind": "rule",
      "label": "The producer's own maximum",
@@ -69,7 +88,7 @@
     "hex": "#c9c6dc",
     "word": "Faint violet blue",
     "basis": "reported",
-    "text": "The closest test is fermented goat milk near pH 3.9, where the extract gave a faint blue. Orange or red fruit would hide it.",
+    "text": "The closest test is fermented goat milk near pH 3.9, where a lab extract gave a faint blue. Orange or red fruit would hide it.",
     "claims": [
      "goa-b",
      "goa-ph"
@@ -86,6 +105,16 @@
      "claims": [
       "fas-snack",
       "fas-sponsor"
+     ]
+    },
+    {
+     "grams": 0.467,
+     "kind": "rule",
+     "label": "A heavy user's whole day",
+     "text": "FDA's 2025 rule expected heavy users to take in 467 mg of extract a day from every listed food together. One bag at the producer's maximum comes close.",
+     "claims": [
+      "fr25-dose",
+      "fas-snack"
      ]
     }
    ],

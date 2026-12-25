@@ -480,7 +480,7 @@
   {
    "topic": "Florist stems are not food",
    "severity": "limit",
-   "text": "Cut waxflower can be dipped in insecticide after harvest. A 1996 study tried 13 on this flower and reported plant damage and vase life. Buy only leaf grown and tested for food. We read the abstract only.",
+   "text": "Cut waxflower can be dipped in insecticide after harvest. A 1996 study tried 13 on this flower to see if they harmed the stems or shortened vase life. Buy only leaf grown and tested for food. We read the abstract only.",
    "claims": [
     "dipped"
    ]
@@ -574,7 +574,7 @@
  ],
  "supply": [
   {
-   "text": "No one publishes how much leaf is sold as food. For the FDA notice, one outside supplier cut it by hand between January and July. That powder is for the gin maker’s own use, so it is not for sale.",
+   "text": "No one publishes how much leaf is sold as food. For the FDA notice, one outside supplier cut it by hand between January and July. The notice says that powder is only for the gin maker’s own use.",
    "claims": [
     "harvest",
     "own-use"
@@ -1105,7 +1105,7 @@
   },
   "residue-law": {
    "source": "usc346a",
-   "quote": "any pesticide chemical residue in or on a food shall be deemed unsafe … unless … a tolerance for such pesticide chemical residue in or on such food is in effect",
+   "quote": "any pesticide chemical residue in or on a food shall be deemed unsafe … unless … a tolerance for such pesticide chemical residue in or on such food is in effect … an exemption from the requirement of a tolerance is in effect",
    "at": "subsection (a)(1)",
    "level": "regulatory"
   },
@@ -1291,7 +1291,7 @@
   },
   "new-compounds": {
    "source": "mrsa",
-   "quote": "nine undescribed dimeric acylphloroglucinol derivatives, were isolated from the aerial parts of Chamelaucium uncinatum … exhibited potent inhibitory effects against methicillin-resistant Staphylococcus aureus",
+   "quote": "nine undescribed dimeric acylphloroglucinol derivatives, were isolated from the aerial parts of Chamelaucium uncinatum … Compounds 3 and 4 exhibited potent inhibitory effects against methicillin-resistant Staphylococcus aureus",
    "at": "abstract",
    "level": "in vitro"
   }
