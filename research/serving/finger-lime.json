@@ -1,0 +1,69 @@
+{
+ "id": "finger-lime",
+ "trials": [],
+ "measures": {
+  "vitc-pulp": "vesicles",
+  "vitc-dried": {
+   "form": "freeze-dried",
+   "moisture": 4
+  },
+  "vitc-whole": "other"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "The tonnage is a count by AgriFutures, a government research body, quoted in a grower's 2025 report. No statistics office publishes one.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.029,
+     "kind": "panel",
+     "label": "Lemon oil level in a drink test",
+     "text": "A patent dosed its taste-test drink with lemon oil at 80 parts per million, about 0.029 g in 360 mL. No level for finger lime oil has been published.",
+     "claims": [
+      "oil-ppm",
+      "oil-scale"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#eef0e4",
+    "word": "Nearly clear",
+    "basis": "drawn",
+    "text": "Drawn almost clear because the dose is so small. Nobody has published how a drink with this oil looks, and an emulsified oil can add haze.",
+    "claims": []
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 12,
+     "kind": "process",
+     "label": "Level in a published guacamole",
+     "text": "A University of Florida recipe puts 45 to 50 g of pearls in about 945 mL of guacamole. That is 11 to 13 g in 240 mL. It is a recipe, not a taste test.",
+     "claims": [
+      "guac"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e6dcae",
+    "word": "Fruit base with pearls",
+    "basis": "drawn",
+    "text": "Drawn as a pale fruit base. The pearls run from green to yellow, red or pink, so the variety you order decides what shows.",
+    "claims": [
+     "pulp-colors"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [],
+   "look": {
+    "hex": "#dcc696",
+    "word": "Baked, with pale flecks",
+    "basis": "drawn",
+    "text": "Drawn as a plain baked cracker with dried pearls on top. We found no photograph or color reading of a snack made this way.",
+    "claims": []
+   }
+  }
+ }
+}
