@@ -1,217 +1,172 @@
 {
  "butterfly-pea": {
   "title": "What acid does to the blue",
-  "lead": "The flower is blue. A citrus drink is not a place blue survives. Slide the acidity and watch.",
+  "lead": "The flower is blue, and so is a drink made from it. Make that drink as sour as citrus and the blue goes. Slide the acidity and watch.",
   "from": 2,
-  "to": 6,
-  "start": 5.69,
+  "to": 4,
+  "start": 3.98,
   "land": 3.27,
-  "media": {
-   "lime": {
-    "label": "a lime and stevia drink",
-    "detail": "Peradeniya, Sri Lanka, 2019. Fourteen acidity levels, five samples each"
-   },
-   "soda": {
-    "label": "a clear soda with 5 mL of extract in 250 mL",
-    "detail": "Madura, Indonesia, 2022"
-   },
-   "brew": {
-    "label": "a flower brew sweetened with apple juice concentrate",
-    "detail": "Turkey, 2025. Four brews with different steeping"
-   }
-  },
   "points": [
    {
     "pH": 2.06,
+    "hex": "#b875a4",
+    "at": 0.0569,
     "lab": [
      4.02,
      8.04,
      3.19
     ],
-    "in": "lime",
     "claim": "hue-206"
    },
    {
     "pH": 2.14,
+    "hex": "#bc79a9",
+    "at": 0.1228,
     "lab": [
      4.59,
      7.62,
      2.89
     ],
-    "in": "lime",
     "claim": "hue-214"
    },
    {
     "pH": 2.27,
+    "hex": "#be82b2",
+    "at": 0.1904,
     "lab": [
      4.36,
      6.97,
      2.47
     ],
-    "in": "lime",
     "claim": "hue-227"
    },
    {
     "pH": 2.33,
+    "hex": "#bc80b4",
+    "at": 0.258,
     "lab": [
      4.5,
      6.92,
      2.01
     ],
-    "in": "lime",
     "claim": "hue-233"
    },
    {
     "pH": 2.53,
+    "hex": "#ac77b0",
+    "at": 0.3274,
     "lab": [
      4.21,
      5.81,
      1.75
     ],
-    "in": "lime",
     "claim": "hue-253"
    },
    {
     "pH": 2.65,
+    "hex": "#a375ae",
+    "at": 0.4004,
     "lab": [
      4.18,
      5.43,
      1.55
     ],
-    "in": "lime",
     "claim": "hue-265"
    },
    {
     "pH": 2.77,
+    "hex": "#a67bb3",
+    "at": 0.4662,
     "lab": [
      3.31,
      5.36,
      1.04
     ],
-    "in": "lime",
     "claim": "hue-277"
    },
    {
     "pH": 2.86,
+    "hex": "#9d7bb4",
+    "at": 0.5338,
     "lab": [
      4.06,
      5.01,
      0.86
     ],
-    "in": "lime",
     "claim": "hue-286"
    },
    {
     "pH": 3.08,
+    "hex": "#8e67ac",
+    "at": 0.5979,
     "lab": [
      3.9,
      4.11,
      1.56
     ],
-    "in": "lime",
     "claim": "hue-308"
    },
    {
     "pH": 3.12,
+    "hex": "#8b74b0",
+    "at": 0.6673,
     "lab": [
      3.72,
      4.78,
      0.27
     ],
-    "in": "lime",
     "claim": "hue-312"
    },
    {
     "pH": 3.24,
+    "hex": "#887bb9",
+    "at": 0.7367,
     "lab": [
      1.95,
      4.58,
      0.06
     ],
-    "in": "lime",
     "claim": "hue-324"
    },
    {
     "pH": 3.54,
+    "hex": "#6c6bb5",
+    "at": 0.8025,
     "lab": [
      1.66,
      4.33,
      -0.41
     ],
-    "in": "lime",
     "claim": "hue-354"
    },
    {
     "pH": 3.75,
+    "hex": "#626ebb",
+    "at": 0.8683,
     "lab": [
      1.84,
      4.39,
      -0.93
     ],
-    "in": "lime",
     "claim": "hue-375"
    },
    {
     "pH": 3.98,
+    "hex": "#5d77c0",
+    "at": 0.9377,
     "lab": [
      1.92,
      4.47,
      -1.2
     ],
-    "in": "lime",
     "claim": "hue-398"
-   },
-   {
-    "pH": 4.8,
-    "lab": [
-     16.42,
-     25.77,
-     -41.59
-    ],
-    "in": "soda",
-    "claim": "hue-soda"
-   },
-   {
-    "pH": 5.36,
-    "lab": [
-     56.54,
-     -11.17,
-     -40.51
-    ],
-    "in": "brew",
-    "claim": "hue-b7uae"
-   },
-   {
-    "pH": 5.48,
-    "lab": [
-     66.51,
-     -15.46,
-     -32.7
-    ],
-    "in": "brew",
-    "claim": "hue-b3uae"
-   },
-   {
-    "pH": 5.62,
-    "lab": [
-     68.1,
-     -18.49,
-     -28.97
-    ],
-    "in": "brew",
-    "claim": "hue-b3im"
-   },
-   {
-    "pH": 5.69,
-    "lab": [
-     51.33,
-     -11.75,
-     -41.58
-    ],
-    "in": "brew",
-    "claim": "hue-b7im"
    }
   ],
+  "window": {
+   "from": 2.8,
+   "to": 3.5,
+   "label": "our citrus drink"
+  },
   "drinks": [
    {
     "label": "Cola",
@@ -232,30 +187,100 @@
     "label": "Mango smoothie",
     "pH": 3.75,
     "claim": "drink-mango"
-   },
-   {
-    "label": "Protein smoothie",
-    "pH": 4.69,
-    "claim": "drink-protein"
-   },
-   {
-    "label": "Club soda",
-    "pH": 5.24,
-    "claim": "drink-club"
    }
   ],
   "odd": [
    {
     "pH": 3.08,
-    "text": "This reading breaks the pattern. We left it in."
+    "text": "It is darker than the tubes beside it. We left it in."
    }
   ],
-  "agree": {
-   "text": "Three more labs watched plain extracts and named what they saw. The order is the same: red or pink, then purple, then blue. They disagree on where blue starts. One says pH 5, two say pH 6.",
+  "photo": {
+   "src": "photos/butterfly-pea-tubes.webp",
+   "w": 562,
+   "h": 274,
+   "title": "The drink itself",
+   "alt": "Fourteen test tubes of one butterfly pea drink in a rack, from pink on the left through purple and violet to blue on the right",
+   "text": "One lime and stevia drink, set to 14 levels of acidity and photographed by the people who made it. The paper mentions no color calibration, so trust the order more than the exact shade.",
    "claims": [
+    "photo-chart",
+    "ph-chart"
+   ],
+   "by": "Lakshan and others, 2019",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545798/#fig7",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0/"
+  },
+  "meter": {
+   "text": "The authors also put the drink under a color meter. It saw a liquid that was nearly black, 1.7 to 4.6 on a lightness scale of 100, and its numbers call every tube red to magenta, even the blue ones. So the colors on this page come from the photo.",
+   "claims": [
+    "hue-206",
+    "hue-354",
+    "hue-398",
+    "meter-how"
+   ]
+  },
+  "agree": {
+   "text": "Other labs saw the same order: red or pink, then purple, then blue. In a chemistry lesson, bottled lemon juice at pH 2.32 turned the tea pink and a lemon-lime soda at pH 3.00 turned it purple. Where does blue begin? At pH 3.2 in a patent, about 3.5 in this photo, 5 or 6 in three papers.",
+   "claims": [
+    "lesson-words",
+    "lesson-ph",
+    "ph-patent",
     "ph-words",
     "ph-words-2",
-    "ph-words-3"
+    "ph-words-4"
+   ]
+  },
+  "others": {
+   "title": "Less sour, still blue",
+   "text": "Two more labs put a color meter on less sour drinks. Each used its own strength and glass, so these stand apart from the strip.",
+   "items": [
+    {
+     "label": "Clear soda, pH 4.8",
+     "word": "Blue purple",
+     "labs": [
+      [
+       16.42,
+       25.77,
+       -41.59
+      ]
+     ],
+     "claims": [
+      "hue-soda"
+     ]
+    },
+    {
+     "label": "Four flower brews, pH 5.4 to 5.7",
+     "word": "Blue",
+     "labs": [
+      [
+       56.54,
+       -11.17,
+       -40.51
+      ],
+      [
+       66.51,
+       -15.46,
+       -32.7
+      ],
+      [
+       68.1,
+       -18.49,
+       -28.97
+      ],
+      [
+       51.33,
+       -11.75,
+       -41.58
+      ]
+     ],
+     "claims": [
+      "hue-b7uae",
+      "hue-b3uae",
+      "hue-b3im",
+      "hue-b7im"
+     ]
+    }
    ]
   },
   "light": {
@@ -268,6 +293,7 @@
    "text": "A review reports two samples of one extract at pH 3.6, one in light and one covered, for the same length of time. It does not say how long. This is how much pigment was left."
   },
   "warning": "We found no test of the FDA-listed extract in a carbonated citrus drink. Nothing here predicts how long your drink would keep its color.",
+  "table": "We read each color off the photo twice, with two separate scripts, and the hues agree within 2 degrees. The paper does not say what was used to change the acidity. Depth in the big wash of color above is ours.",
   "sources": {
    "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627": {
     "title": "Investigation of the Bioactive Properties and In vitro Bioaccessibility of Functional Butterfly Pea Flower (Clitoria ternatea L.) Beverages Produced by Ultrasound-Assisted Extraction and Infusion Methods",
@@ -282,7 +308,7 @@
     "read": "full text"
    },
    "PMC6545798": {
-    "title": "",
+    "title": "A Commercial Potential Blue Pea (Clitoria ternatea L.) Flower Extract Incorporated Beverage Having Functional Properties",
     "year": 2019,
     "type": "journal",
     "read": "full text"
@@ -311,11 +337,23 @@
     "type": "journal",
     "read": "full text"
    },
-   "PMC13030622": {
+   "PMC11154199": {
     "title": "",
-    "year": 2026,
+    "year": 2024,
     "type": "journal",
     "read": "full text"
+   },
+   "PMC10956649": {
+    "title": "Teaching Acid-Base Fundamentals and Introducing pH using Butterfly Pea Flower Tea",
+    "year": 2024,
+    "type": "journal",
+    "read": "full text"
+   },
+   "https://patents.google.com/patent/US11219229B2/en": {
+    "title": "US 11,219,229 B2: Sweetened consumer goods comprising exogenous flavor sources and color",
+    "year": 2022,
+    "type": "patent",
+    "read": "page"
    }
   },
   "claims": {
@@ -475,28 +513,46 @@
     "at": "Table 2, mean of three readings",
     "level": "composition"
    },
-   "drink-protein": {
-    "ref": "PMC4808596",
-    "quote": "Naked® Protein Zone | 4.69 ± 0.01",
-    "at": "Table 2, mean of three readings",
-    "level": "composition"
-   },
-   "drink-club": {
-    "ref": "PMC4808596",
-    "quote": "Canada Dry® Club Soda | 5.24 ± 0.03",
-    "at": "Table 3, mean of three readings",
-    "level": "composition"
-   },
    "ph-words-2": {
     "ref": "PMC13762604",
     "quote": "At pH 3–5, the BPF solutions appeared purple to violet in color, while increasing the pH from 6 to 7 resulted in a gradual transition from dark blue to light blue",
     "at": "Section 3.1",
     "level": "process"
    },
-   "ph-words-3": {
-    "ref": "PMC13030622",
-    "quote": "5 | 320 | 2.553 ± 0.017 c | Indigo",
-    "at": "Table 3. The rows give pink at pH 3, violet at 4, indigo at 5 and dark blue at 6",
+   "photo-chart": {
+    "ref": "PMC6545798",
+    "quote": "the developed colour chart with a corresponding colour number is given in Figure 7",
+    "at": "Section 3.6 and Figure 7. We read the colors off the photo",
+    "level": "process"
+   },
+   "meter-how": {
+    "ref": "PMC6545798",
+    "quote": "Surface colour of the beverage was determined using a chroma meter (Konica Minolta INC-brand, CR-400, Japan) using 50 mL of the beverage",
+    "at": "Section 2.7",
+    "level": "process"
+   },
+   "lesson-words": {
+    "ref": "PMC10956649",
+    "quote": "vinegar, lemon-lime soda, baking soda, and citric acid exhibit color changes to pink, purple, green, and pink, respectively",
+    "at": "Results, part 1. The citric acid sample was bottled lemon juice",
+    "level": "process"
+   },
+   "lesson-ph": {
+    "ref": "PMC10956649",
+    "quote": "These values were 2.27 for vinegar, 3.00 for lemon-lime soda, 8.05 for baking soda, and 2.32 for lemon juice",
+    "at": "Results, part 1",
+    "level": "process"
+   },
+   "ph-words-4": {
+    "ref": "PMC11154199",
+    "quote": "At pH 6, the λmax was 625 nm, signifying absorption of orange light and a blue color",
+    "at": "Section 3.7. It gives pink at pH 2 and purple at pH 4",
+    "level": "process"
+   },
+   "ph-patent": {
+    "ref": "https://patents.google.com/patent/US11219229B2/en",
+    "quote": "pH 2.72, purple pink; pH 3.2, blue; pH 4.25, darker blue",
+    "at": "Example 5, in a citric acid and citrate buffer",
     "level": "process"
    }
   }

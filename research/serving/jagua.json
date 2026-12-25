@@ -42,8 +42,8 @@
    "look": {
     "hex": "#65798d",
     "word": "Slate blue",
-    "basis": "reported",
-    "text": "Sampled by us from FDA's photo of a clear soft drink at 0.02%. In the same photos a yellow base turns it gray or green.",
+    "basis": "photo",
+    "text": "From FDA's photo of a clear soft drink at 0.02%. In the same photos a yellow base turns it gray or green.",
     "claims": ["ch-fig"]
    }
   },
@@ -67,8 +67,8 @@
    "look": {
     "hex": "#84988d",
     "word": "Pale gray-green",
-    "basis": "reported",
-    "text": "FDA's file shows no smoothie. This is its photo of a yellow-green nutritional drink at 0.02%, sampled by us.",
+    "basis": "photo",
+    "text": "FDA's file shows no smoothie. This is from its photo of a yellow-green nutritional drink at 0.02%.",
     "claims": ["ch-fig"]
    }
   },
@@ -92,8 +92,8 @@
    "look": {
     "hex": "#56686d",
     "word": "Slate gray",
-    "basis": "reported",
-    "text": "No corn chip is shown in FDA's file. This is its photo of a cracker at 0.3%, sampled by us.",
+    "basis": "photo",
+    "text": "No corn chip is shown in FDA's file. This is from its photo of a cracker at 0.3%.",
     "claims": ["ch-fig"]
    }
   }

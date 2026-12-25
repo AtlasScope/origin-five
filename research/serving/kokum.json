@@ -20,7 +20,7 @@
   "fibre-powder": "rind-powder"
  },
  "supplyGrade": "D",
- "supplyWhy": "A foundation resource book quoting a 2010 baseline survey. The book itself says precise area and production figures are not available.",
+ "supplyWhy": "A foundation's resource book quoting a 2010 survey. The book itself says precise area and production figures are not available.",
  "briefs": {
   "sparkling": {
    "marks": [
@@ -28,7 +28,7 @@
      "grams": 0.45,
      "kind": "panel",
      "label": "Best of three drink tablets",
-     "text": "The optimised kokum effervescent tablet held 0.45 g of rind powder in an 8 g premix. Thirty semi-trained panellists scored it 8.02 of 9, the highest of the three formulations.",
+     "text": "The best kokum drink tablet held 0.45 g of rind powder in an 8 g mix. Thirty semi-trained tasters scored it 8.02 of 9, the highest of three recipes.",
      "claims": [
       "tablet-formula",
       "tablet-panel",
@@ -38,8 +38,8 @@
     {
      "grams": 0.93,
      "kind": "rule",
-     "label": "A whole day of HCA, strong lot",
-     "text": "At the 23 percent top of the published range, 0.93 g of rind carries about 214 mg of hydroxycitric acid. That is the whole day EFSA's 3.06 mg/kg bw figure allows a 70 kg adult, and EFSA set no dose for this rind.",
+     "label": "Draft daily limit, strong lot",
+     "text": "At 23%, the top of the published range, 0.93 g of rind carries about 214 mg of hydroxycitric acid. Europe's draft opinion would allow a 70 kg adult that much in a whole day, at 3.06 mg per kg. It set no dose for this rind.",
      "claims": [
       "efsa-safe-dose",
       "lwt-hca",
@@ -50,7 +50,7 @@
      "grams": 3.6,
      "kind": "process",
      "label": "Rind in the only test drink",
-     "text": "The guava drink that held its colour for four months was 3 percent kokum extract, made by soaking 1 part dried rind in 3 parts water, so 360 mL carries at least 3.6 g of rind. The paper's other juice figure gives 2.4 g.",
+     "text": "The guava drink that kept its color for four months was 3% kokum extract. That extract was 1 part dried rind soaked in 3 parts water, so 360 mL carries at least 3.6 g of rind. The paper's other juice figure gives 2.4 g.",
      "claims": [
       "guava-extract",
       "guava-set2",
@@ -62,7 +62,7 @@
     "hex": "#e6bcc4",
     "word": "Pale pink, barely tinted",
     "basis": "drawn",
-    "text": "At 0.45 g of rind in 360 mL the drink carries under 1 mg of anthocyanin per 100 mL, against 6.8 in the test drink. Nobody has poured that drink, so the colour is ours."
+    "text": "With 0.45 g of rind in 360 mL, the drink holds under 1 mg of red pigment per 100 mL. The test drink held 6.8. Nobody has poured ours, so the color is our guess."
    }
   },
   "smoothie": {
@@ -70,8 +70,8 @@
     {
      "grams": 0.93,
      "kind": "rule",
-     "label": "A whole day of HCA, strong lot",
-     "text": "At the 23 percent top of the published range, 0.93 g of rind carries about 214 mg of hydroxycitric acid, the whole day EFSA's 3.06 mg/kg bw figure allows a 70 kg adult. The working level here is 1 g.",
+     "label": "Draft daily limit, strong lot",
+     "text": "At 23%, the top of the published range, 0.93 g of rind carries about 214 mg of hydroxycitric acid. Europe's draft opinion would allow a 70 kg adult that much in a whole day, at 3.06 mg per kg. Our starting level here is 1 g.",
      "claims": [
       "efsa-safe-dose",
       "lwt-hca",
@@ -82,7 +82,7 @@
      "grams": 2.4,
      "kind": "process",
      "label": "Rind in the only test drink",
-     "text": "The guava drink was 3 percent kokum extract, soaked 1 part dried rind to 3 parts water, so a 240 mL serving carries at least 2.4 g of rind. That is the level at which the colour was measured, not a level anyone tasted here.",
+     "text": "The guava drink was 3% kokum extract, made with 1 part dried rind to 3 parts water. At that strength 240 mL carries at least 2.4 g of rind. That is the level where the color was measured. Nobody tasted it in a smoothie.",
      "claims": [
       "guava-extract",
       "guava-set2",
@@ -94,7 +94,7 @@
     "hex": "#c98f99",
     "word": "Muted rose",
     "basis": "drawn",
-    "text": "1 g of rind in 240 mL gives about 2 to 3 mg of anthocyanin per 100 mL, a third of the test drink, in an opaque coconut base. No one has measured it, so the colour is ours."
+    "text": "1 g of rind in 240 mL gives about 2 to 3 mg of red pigment per 100 mL. That is a third of what the test drink held. The coconut base is opaque. No one has measured it, so the color is our guess."
    }
   },
   "snack": {
@@ -102,8 +102,8 @@
     {
      "grams": 0.93,
      "kind": "rule",
-     "label": "A whole day of HCA, strong lot",
-     "text": "At the 23 percent top of the published range, 0.93 g of rind carries about 214 mg of hydroxycitric acid, a 70 kg adult's whole day under EFSA's 3.06 mg/kg bw figure.",
+     "label": "Draft daily limit, strong lot",
+     "text": "At 23%, the top of the published range, 0.93 g of rind carries about 214 mg of hydroxycitric acid. Europe's draft opinion would allow a 70 kg adult that much in a whole day, at 3.06 mg per kg.",
      "claims": [
       "efsa-safe-dose",
       "lwt-hca"
@@ -112,8 +112,8 @@
     {
      "grams": 0.27,
      "kind": "rule",
-     "label": "A 20 kg child's whole day",
-     "text": "3.06 mg/kg bw per day is about 61 mg for a 20 kg child. At 23 percent, 0.27 g of rind reaches it, and a sour coating is the format where a child eats several grams.",
+     "label": "Draft daily limit, 20 kg child",
+     "text": "For a 20 kg child, 3.06 mg per kg of body weight a day is about 61 mg. At 23% acid, just 0.27 g of rind reaches that. With a sour coating, a child can eat several grams.",
      "claims": [
       "efsa-safe-dose",
       "lwt-hca"
@@ -124,7 +124,7 @@
     "hex": "#9b4f44",
     "word": "Dull red",
     "basis": "reported",
-    "text": "Rice extruded with 3 to 5 percent encapsulated kokum powder showed an excellent red up to 150 C and less above. The shade is drawn from that description, not from a colour reading.",
+    "text": "Rice extruded with 3 to 5% of a coated kokum powder showed an excellent red up to 150 °C, and less red above that. We drew the shade from that description, not from a color reading.",
     "claims": [
      "atre-extrude",
      "atre-vars"

@@ -54,11 +54,11 @@
    ],
    "look": {
     "pH": 3.3,
-    "word": "Raspberry",
-    "basis": "measured",
-    "text": "The hue comes from the lime drink readings around pH 3.3, on the acidity chart below.",
+    "word": "Violet",
+    "basis": "photo",
+    "text": "The hue comes from the authors' photo of a lime drink near pH 3.3, on the acidity chart below.",
     "claims": [
-     "lak-312"
+     "lak-photo"
     ]
    }
   },

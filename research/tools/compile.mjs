@@ -74,7 +74,7 @@ export function mapFaults(rec, map) {
     if (!Array.isArray(x.marks) || x.marks.length > 5) out.push(`briefs.${b}.marks: a list of up to five`)
     for (const [i, m] of (x.marks ?? []).entries()) { const p = `briefs.${b}.marks[${i}]`; if (!(m.grams > 0 && m.grams <= SERVE[b])) out.push(`${p}: grams per serving`); if (!['rule', 'panel', 'trial', 'process'].includes(m.kind)) out.push(`${p}: kind`); text(`${p}.label`, m.label, 36); text(`${p}.text`, m.text, 240); cited(p, m.claims) }
     const l = x.look; if (!l) { out.push(`briefs.${b}.look: missing`); continue } if (!/^#[0-9a-f]{6}$/i.test(l.hex ?? '') && typeof l.pH !== 'number') out.push(`briefs.${b}.look: hex color needed`)
-    if (!['measured', 'reported', 'drawn'].includes(l.basis)) out.push(`briefs.${b}.look.basis`); text(`briefs.${b}.look.word`, l.word, 28); text(`briefs.${b}.look.text`, l.text, 220); cited(`briefs.${b}.look`, l.claims, l.basis !== 'drawn')
+    if (!['measured', 'photo', 'reported', 'drawn'].includes(l.basis)) out.push(`briefs.${b}.look.basis`); text(`briefs.${b}.look.word`, l.word, 28); text(`briefs.${b}.look.text`, l.text, 220); cited(`briefs.${b}.look`, l.claims, l.basis !== 'drawn')
   }
   return out
 }

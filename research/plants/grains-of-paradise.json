@@ -15,7 +15,7 @@
   ]
  },
  "summary": {
-  "text": "A West African seed in the ginger family, pungent and aromatic. The heat comes from 6-paradol, 6-gingerol and 6-shogaol, which open TRPV1, the receptor capsaicin uses. The FDA spice list covers the ground seed. Every trial behind it used concentrated extract, and the one US trial mixed 40 mg with another supplement and found no change in body fat.",
+  "text": "A pungent, aromatic seed from West Africa, in the ginger family. Its heat comes from 6-paradol, 6-gingerol and 6-shogaol, which act on the same nerve sensor as chili. FDA's spice list covers the ground seed. Every trial used a concentrated extract. The one US trial mixed 40 mg with another supplement and found no change in body fat.",
   "claims": [
    "tox-plant",
    "shim-trpv1",
@@ -95,7 +95,7 @@
    "lat": 4.6,
    "lon": 11.5,
    "kind": "wild harvest",
-   "text": "A 2019 survey took 30 samples of the grains from smallholder farmers and local markets in three agroecological zones, as a non-timber forest product.",
+   "text": "A 2019 survey took 30 samples of the grains from small farmers and local markets in three growing zones. It classes them as an edible forest product.",
    "claims": [
     "myco-sample"
    ]
@@ -106,7 +106,7 @@
    "lat": 5.35,
    "lon": -4.02,
    "kind": "processing",
-   "text": "A US toxicology team bought its seed batch from a commercial supplier here and had it identified at a herbarium.",
+   "text": "A US toxicology team bought its seeds from a commercial supplier here. It had them identified at a herbarium.",
    "claims": [
     "tox-abidjan"
    ]
@@ -117,7 +117,7 @@
    "lat": 10.4,
    "lon": -11.3,
    "kind": "mixed",
-   "text": "A 2025 study of nine peppers lists Guinea as the stated origin of the melegueta pepper it bought from a spice store.",
+   "text": "A 2025 study of nine peppers bought its melegueta pepper at a spice store. The stated origin was Guinea.",
    "claims": [
     "pep-guinea"
    ]
@@ -128,7 +128,7 @@
    "lat": 6.52,
    "lon": 3.38,
    "kind": "processing",
-   "text": "Spices for a milk candy study, alligator pepper among them, were bought in Lagos and carried to the laboratory in Okitipupa.",
+   "text": "A milk candy study bought its spices in Lagos, alligator pepper among them. They were carried to the laboratory in Okitipupa.",
    "claims": [
     "candy-src"
    ]
@@ -144,7 +144,7 @@
   },
   {
    "place": "Ghana, Nigeria, Senegal and Cameroon",
-   "text": "A 2026 paper describes centuries of use in the traditional medicine of these four countries, as a warming digestive tonic and a body-strengthening remedy.",
+   "text": "A 2026 paper describes centuries of use in the traditional medicine of these four countries. The seed served as a warming tonic for digestion and a remedy to strengthen the body.",
    "claims": [
     "shim-tradition"
    ]
@@ -160,7 +160,7 @@
  "compounds": [
   {
    "name": "6-Paradol",
-   "job": "The pungent ketone both commercial extracts are standardized to. It opens TRPV1, and in mice it was the only one of the three to cut body fat.",
+   "job": "The pungent compound both commercial extracts are standardized to. Opens the same nerve sensor as chili. Of the three, only it cut body fat in mice.",
    "pubchemCid": null,
    "signature": true,
    "claims": [
@@ -182,7 +182,7 @@
   },
   {
    "name": "6-Shogaol",
-   "job": "Pungent, and what gingerol becomes under heat and acid. It matched aspirin in a rat paw swelling test.",
+   "job": "Pungent, and what 6-gingerol becomes under heat and acid. It matched aspirin in a test of swelling in rat paws.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
@@ -192,7 +192,7 @@
   },
   {
    "name": "α-Humulene",
-   "job": "Half of the seed essential oil in a 2025 analysis. Woody, hop-like aroma.",
+   "job": "Half of the seed's essential oil in a 2025 analysis. It smells woody and hop-like.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
@@ -201,7 +201,7 @@
   },
   {
    "name": "β-Caryophyllene",
-   "job": "A quarter of the same essential oil. Peppery and woody.",
+   "job": "A quarter of the same essential oil. It smells peppery and woody.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
@@ -579,7 +579,7 @@
  "behavior": {
   "color": [
    {
-    "text": "The seeds are small and reddish brown, so ground seed reads as dark specks. In the one published food test, the alligator pepper candy scored 7.70 of 9 for color against 8.00 for the candy with no spice.",
+    "text": "The seeds are small and reddish brown, so ground seed shows as dark specks. In the one published food test, a milk candy with this seed scored 7.70 of 9 for color. The plain candy scored 8.00.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
@@ -591,7 +591,7 @@
   ],
   "taste": [
    {
-    "text": "Pungent. A 2010 paper calls the seeds aromatic and pungent, and the pungent compounds open TRPV1, the receptor capsaicin uses. One maker reports its vanilloid content as capsaicin equivalents.",
+    "text": "A 2010 paper calls the seeds aromatic and pungent. The pungent compounds open TRPV1, the nerve sensor that capsaicin in chili also opens. One maker rates its extract by how much capsaicin it equals.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
@@ -601,7 +601,7 @@
     ]
    },
    {
-    "text": "In a Nigerian milk candy, tasters gave the alligator pepper version 6.70 of 9 for taste, 8.00 for flavour and 7.60 for general acceptability, against 6.20, 6.10 and 6.70 for the plain candy. By the table's own letters the taste gap is not significant.",
+    "text": "Tasters in Nigeria tried a milk candy with and without this seed. With it, flavor scored 8.00 of 9 against 6.10, and overall liking 7.60 against 6.70. Taste scored 6.70 against 6.20, a gap the paper does not count as significant.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
@@ -613,7 +613,7 @@
   ],
   "solubility": [
    {
-    "text": "The actives are lipophilic. Ultrasound with 70% ethanol took 4.8% out of the ground seed, while 2 h of steam distillation gave 0.27% oil. Binding [6]-gingerol to a protein raised its water solubility 1.50 times, which shows how little dissolves alone.",
+    "text": "The pungent compounds dissolve in fat far better than in water. Alcohol at 70%, with ultrasound, drew 4.8% out of the ground seed. Two hours of steam distilling gave 0.27% oil. Bound to a protein, 6-gingerol dissolved 1.50 times better in water.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -623,7 +623,7 @@
     ]
    },
    {
-    "text": "The trial extract was made water-dispersible on purpose. The hydroalcoholic extract was coacervated with gum arabic, pea protein and citrus pectin, then spray-dried to a powder.",
+    "text": "One trial extract was made to mix with water on purpose. The maker wrapped the alcohol extract in gum arabic, pea protein and citrus pectin, then spray-dried it to a powder.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -634,7 +634,7 @@
   ],
   "stability": [
    {
-    "text": "Acid and heat turn gingerol into shogaol. In water from 37 to 100 °C at pH 1, 4 and 7, [6]-gingerol was most stable at pH 4, and at pH 1 and 100 °C the reaction reached equilibrium within 2 h. This was measured on ginger, not on this seed.",
+    "text": "Acid and heat turn gingerol into shogaol. A lab held 6-gingerol in water at 37 to 100 °C and at pH 1, 4 and 7. It lasted best at pH 4. At pH 1 and 100 °C the change leveled off within 2 hours. This was measured on ginger, not on this seed.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -644,7 +644,7 @@
     ]
    },
    {
-    "text": "The aroma sits in an essential oil fraction that is 0.27% of the seed, so it is volatile by definition. We found no measurement of aroma or pungency loss in baking, pasteurizing or storage for this seed.",
+    "text": "The aroma sits in an essential oil that makes up 0.27% of the seed. Such oils evaporate easily. We found no measurement of how much aroma or pungency this seed loses in baking, pasteurizing or storage.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -652,7 +652,7 @@
     ]
    },
    {
-    "text": "One maker held its extract capsules at 15 to 35 °C, protected from light and moisture, through a 12 week trial.",
+    "text": "One maker kept its extract capsules at 15 to 35 °C through a 12-week trial, away from light and moisture.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -662,7 +662,7 @@
   ],
   "processing": [
    {
-    "text": "Seeds are sun-dried where they are bought and kept at ambient temperature. Grains sampled in Cameroon held 12.09% moisture on average, which is wet for a dry snack.",
+    "text": "The seeds are sun-dried where they are bought and kept at room temperature. Grains sampled in Cameroon averaged 12.09% moisture, which is wet for a dry snack.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -671,7 +671,7 @@
     ]
    },
    {
-    "text": "Distilling the oil takes a lot of seed. The same study used 100 g of melegueta pepper per run against 30 g of black pepper, because the oil yield is low.",
+    "text": "Distilling the oil takes a lot of seed, because the yield is low. One study used 100 g of this seed per run, against 30 g of black pepper.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -680,7 +680,7 @@
     ]
    },
    {
-    "text": "In the candy study the spice went in after the sugar syrup had cooled to 50 °C, with citric acid, which keeps the aroma out of the hot step. The plain candy ended up the wettest at 10.90% moisture, the spiced ones lower.",
+    "text": "In the candy study the spice went in late, with citric acid, once the sugar syrup had cooled to 50 °C. That keeps the aroma out of the hot step. The plain candy ended up the wettest, at 10.90% moisture. The spiced ones were drier.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -701,7 +701,7 @@
    "duration": "2 hours per visit",
    "outcome": "Whole-body energy expenditure at 27 °C",
    "result": "mixed",
-   "text": "Twelve men had detectable brown fat and seven did not. Energy expenditure rose within 2 h only in the brown fat positive group, significantly more than in the negative group. Placebo did nothing. The split means the effect depends on the person.",
+   "text": "Twelve men had brown fat that showed on a scan, and seven did not. This fat burns energy to make heat. Within 2 hours, energy use rose only in the men who had it, and significantly more than in the others. Placebo did nothing. So the effect depends on the person.",
    "claims": [
     "sug13-n",
     "sug13-dose",
@@ -718,7 +718,7 @@
    "duration": "4 weeks",
    "outcome": "Visceral fat area at the navel and whole-body energy expenditure",
    "result": "favorable",
-   "text": "Visceral fat area fell slightly on the extract and rose slightly on placebo, and the difference was significant. Subcutaneous and total fat did not change. The change tracked how much visceral fat a woman started with.",
+   "text": "Fat around the organs fell slightly on the extract and rose slightly on placebo. The difference was significant. Fat under the skin and total fat did not change. The change tracked how much organ fat a woman started with.",
    "claims": [
     "sug14-design",
     "sug14-result"
@@ -734,7 +734,7 @@
    "duration": "5 weeks",
    "outcome": "Cold-induced thermogenesis and body composition",
    "result": "mixed",
-   "text": "Resting energy expenditure at a comfortable temperature did not change. Cold-induced thermogenesis was higher after the extract than after placebo, and body fat percentage fell slightly. Nine people is a very small trial.",
+   "text": "At a comfortable temperature, resting energy use did not change. In the cold, the men burned more energy to keep warm after the extract than after placebo. Their body fat percentage fell slightly. Nine people is a very small trial.",
    "claims": [
     "yone-design",
     "yone-result",
@@ -744,14 +744,14 @@
   {
    "subject": "extract",
    "controlled": true,
-   "design": "Randomized double-blind placebo-controlled, two arms, 12 weeks",
+   "design": "Randomized double-blind placebo-controlled, two groups, 12 weeks",
    "n": 70,
    "population": "Overweight adults aged 20 to 50 in Gujarat, India",
    "dose": "250 mg of AfperFit extract twice a day, 5 mg of 6-paradol per capsule",
    "duration": "12 weeks",
    "outcome": "Energy expenditure, body composition by DEXA, fat distribution by CT",
    "result": "mixed",
-   "text": "Energy expenditure rose 18.55% from baseline, 209 kcal a day, against no change on placebo. Visceral fat area fell 16.59 cm2 while placebo rose. Lean mass fell 1.14 kg on the extract. Two authors work for the maker, and dropouts were considerable.",
+   "text": "Energy use rose 18.55%, or 209 kcal a day. On placebo it did not change. The area of fat around the organs fell 16.59 square cm, and rose on placebo. Lean mass fell 1.14 kg on the extract. Two authors work for the maker, and many people dropped out.",
    "claims": [
     "afp-design",
     "afp-ee",
@@ -773,7 +773,7 @@
    "duration": "12 weeks",
    "outcome": "Body fat percentage and visceral fat area by DEXA",
    "result": "favorable",
-   "text": "Body fat fell 4.2 points against 0.8 on placebo, visceral fat area 18.3 cm2 against 2.1. Lean mass was better kept than on placebo, the opposite of the 2022 trial of the same extract and dose. The authors say a mixture cannot be credited to 6-paradol. Abstract only.",
+   "text": "Body fat fell 4.2 points, against 0.8 on placebo. Fat around the organs fell 18.3 square cm, against 2.1. Lean mass held up better than on placebo, the opposite of the 2022 trial of the same extract and dose. The authors do not credit 6-paradol alone. We read only the abstract.",
    "claims": [
     "shim-design",
     "shim-result",
@@ -785,14 +785,14 @@
   {
    "subject": "extract",
    "controlled": true,
-   "design": "Randomized double-blind placebo-controlled, three arms, 56 days",
+   "design": "Randomized double-blind placebo-controlled, three groups, 56 days",
    "n": 37,
    "population": "Overweight and obese US adults on a calorie-restricted diet and exercise program",
    "dose": "40 mg of grains of paradise extract with 500 mg of L-BAIBA",
    "duration": "56 days",
    "outcome": "Resting metabolic rate, body composition by DXA, hunger ratings",
    "result": "null",
-   "text": "Nothing moved: no group by time effect on body mass, resting metabolic rate, fat mass, fat-free mass or percent fat. Hunger ratings fell at day 28. Both products come from one supplement company. The authors blame the short run, the diet, and possibly the pairing with BAIBA.",
+   "text": "Nothing moved. Weight, resting energy use, fat mass, fat-free mass and body fat percentage changed no more than on placebo. Hunger ratings fell at day 28. Both products come from one supplement company. The authors blame the short run, the diet and maybe the pairing with BAIBA.",
    "claims": [
     "allen-n",
     "allen-null",
@@ -811,7 +811,7 @@
    "duration": "3 days per dose, 7 day washout",
    "outcome": "Anxiety score, mood, sleep questionnaires and blood pressure",
    "result": "favorable",
-   "text": "Anxiety scores fell 10.27%, 25.01% and 37.09% at 50, 100 and 150 mg after three days. Systolic pressure fell at the two higher doses and rose at 50 mg. Three days is short, and the company that sells the extract made and tested it.",
+   "text": "After three days, anxiety scores were down 10.27% at 50 mg, 25.01% at 100 mg and 37.09% at 150 mg. Systolic blood pressure, the upper number, fell at the two higher doses and rose at 50 mg. Three days is short. The company that sells the extract also made and tested it.",
    "claims": [
     "van-trial",
     "van-n",
@@ -830,7 +830,7 @@
    "duration": "8 weeks",
    "outcome": "Quality of life on the Cervantes Scale",
    "result": "mixed",
-   "text": "Global quality of life improved more than on placebo. The capsule also held soy isoflavones and pomegranate skin extract, so nothing can be credited to this seed. Psychic, sexuality and couple domains did not change.",
+   "text": "Overall quality of life improved more than on placebo. The parts on mental health, sexuality and life as a couple did not change. The capsule also held soy isoflavones and pomegranate skin extract, so nothing can be credited to this seed.",
    "claims": [
     "meno-combo",
     "meno-design",
@@ -843,7 +843,7 @@
   {
    "topic": "Rat liver at high doses",
    "severity": "watch",
-   "text": "In a 28-day gavage study at 120, 450 and 1500 mg/kg a day, liver weights rose with dose and alkaline phosphatase reached 207% of control in males and 186% in females at the top dose. No cirrhosis or fatty change was seen, and body weight and food intake were normal.",
+   "text": "Rats were tube-fed for 28 days, at 120, 450 or 1,500 mg per kg of body weight a day. Liver weight rose with dose. At the top dose a liver enzyme reached 207% of control in males and 186% in females. No scarring or fatty liver was seen. Weight and food intake were normal.",
    "claims": [
     "tox-liver",
     "tox-alp",
@@ -853,16 +853,16 @@
   {
    "topic": "Findings that disagree",
    "severity": "note",
-   "text": "We looked for the opposite result twice. A 2025 chronic toxicity study reports no adverse effects and clean liver histology, at doses its abstract does not give. A 2018 rat study found the extract and 6-gingerol lowered nerve traffic to brown fat.",
+   "text": "We looked for the opposite result twice. A 2025 long-term toxicity study reports no harm and healthy liver tissue, at doses its abstract does not give. A 2018 rat study found that the extract and 6-gingerol lowered nerve signals to brown fat, which burns energy.",
    "claims": [
     "chronic-safe",
     "sna-down"
    ]
   },
   {
-   "topic": "Blood glucose",
+   "topic": "Blood sugar",
    "severity": "watch",
-   "text": "Glucose fell in male rats at 450 and 1500 mg/kg a day, and the authors treat it as treatment related. Anyone on glucose-lowering medicine should be careful with concentrated extracts.",
+   "text": "Blood sugar fell in male rats at 450 and 1,500 mg per kg of body weight a day. The authors put it down to the treatment. Anyone on medicine that lowers blood sugar should be careful with concentrated extracts.",
    "claims": [
     "tox-glucose"
    ]
@@ -870,7 +870,7 @@
   {
    "topic": "Drug metabolism",
    "severity": "watch",
-   "text": "A tea and an ethanol extract of the seed inhibited CYP3A4, CYP3A5 and CYP3A7 by more than 90% in vitro. That enzyme family clears many medicines. This is a cell-free test, not a human one.",
+   "text": "In a test tube, a tea and an alcohol extract of the seed blocked three enzymes by more than 90%. The enzymes, CYP3A4, CYP3A5 and CYP3A7, clear many medicines from the body. This was not a test in people.",
    "claims": [
     "cyp-inhibit"
    ]
@@ -878,7 +878,7 @@
   {
    "topic": "Pregnancy",
    "severity": "watch",
-   "text": "A small rat study fed 50 mg of alligator pepper in chow on one day of early pregnancy. The controls averaged 7 litters each; the treated rats had none. The report is thin, but no better reproductive study was found.",
+   "text": "In a small study, rats ate 50 mg of this seed in their chow on one day of early pregnancy. The untreated rats averaged 7 litters each. The treated rats had none. The report is thin, but we found no better study of pregnancy.",
    "claims": [
     "preg-dose",
     "preg-litter"
@@ -887,7 +887,7 @@
   {
    "topic": "Acute toxicity by injection",
    "severity": "note",
-   "text": "Seed oil injected into the abdomen of rats gave an LD50 of 273.86 mg/kg, and hemoglobin and red cells fell at the top dose. Injection is not eating, so this says little about food use.",
+   "text": "Seed oil was injected into the abdomen of rats. The dose expected to kill half of them was 273.86 mg per kg of body weight. At the highest dose tested, hemoglobin and red blood cells fell. Injection is not eating, so this says little about food use.",
    "claims": [
     "ld50",
     "ld50-route",
@@ -897,7 +897,7 @@
   {
    "topic": "Heart and hormone markers in rats",
    "severity": "watch",
-   "text": "Thirty days of oral extract at 40 and 80 mg/kg changed inflammatory markers and, the authors report, had arrhythmogenic effects on the electrocardiogram. The journal is a specialist one and the finding has not been repeated.",
+   "text": "Rats were given an extract by mouth for thirty days, at 40 or 80 mg per kg of body weight. Markers of inflammation changed. The authors also report signs of irregular heartbeat on heart tracings. The journal is a specialist one, and nobody has repeated the finding.",
    "claims": [
     "day30"
    ]
@@ -905,7 +905,7 @@
   {
    "topic": "Mold toxins on traded seed",
    "severity": "limit",
-   "text": "In 30 Cameroon samples, average aflatoxin was 0.32 ppb, the lowest of seven forest foods, but zearalenone averaged 20.24 ppb and only 44% of samples were under 15 ppb. Ask a supplier for mycotoxin results.",
+   "text": "Mold toxins were measured in 30 samples from Cameroon. Aflatoxin averaged 0.32 parts per billion, the lowest of seven forest foods. Zearalenone averaged 20.24, and only 44% of samples were under 15. Ask a supplier for mold toxin results.",
    "claims": [
     "myco-afla",
     "myco-zea",
@@ -915,7 +915,7 @@
   {
    "topic": "Manganese",
    "severity": "note",
-   "text": "The seed held 136.61 mg/kg of manganese, the highest of nine peppers tested. The authors note this is above the 2 mg/kg the FAO and WHO set for edible plants, as it was for all nine. At spice doses the amount eaten is small.",
+   "text": "The seed held 136.61 mg of manganese per kg, the most of nine peppers tested. The authors note that all nine were above the 2 mg per kg that the FAO and WHO set for edible plants. At spice doses the amount eaten is small.",
    "claims": [
     "pep-mn",
     "pep-mn-tab",
@@ -925,7 +925,7 @@
   {
    "topic": "Human tolerance so far",
    "severity": "note",
-   "text": "No serious adverse events were recorded in a 12 week trial of 500 mg a day of extract, or in a 3 day trial of up to 150 mg. Each product was made by a company with authors on the paper.",
+   "text": "Two trials recorded no serious side effects. One gave 500 mg of extract a day for 12 weeks, the other up to 150 mg for 3 days. In both, the company that makes the product had authors on the paper.",
    "claims": [
     "afp-safety",
     "van-ae",
@@ -936,16 +936,16 @@
   {
    "topic": "Identity",
    "severity": "watch",
-   "text": "Ghanaian researchers report that the plant is often confused with a look-alike in trade. One extract maker ran DNA barcoding on its seed lot to prove the species. Ask for the same.",
+   "text": "Researchers in Ghana report that the plant is often confused with a look-alike in trade. One extract maker proved the species of its seed lot with a DNA test. Ask for the same.",
    "claims": [
     "ghana-misid",
     "van-dna"
    ]
   },
   {
-   "topic": "Lean mass in the 12 week trials",
+   "topic": "Lean mass in the 12-week trials",
    "severity": "watch",
-   "text": "In the Indian trial of 500 mg a day, lean mass fell 1.14 kg on the extract and rose 0.81 kg on placebo, and the difference was significant. A 2026 report on the same extract at the same dose says the opposite, that lean mass was better kept than on placebo. Both cannot be right.",
+   "text": "In the Indian trial of 500 mg a day, lean mass fell 1.14 kg on the extract. It rose 0.81 kg on placebo, and the difference was significant. A 2026 report on the same extract and dose says the opposite: lean mass held up better than on placebo. Both cannot be right.",
    "claims": [
     "afp-lean",
     "afp-lean-tab",
@@ -955,7 +955,7 @@
   {
    "topic": "Metals in market material",
    "severity": "watch",
-   "text": "Ten herbal plants from a Nigerian market were tested for metals. This seed was one of five whose lead risk index for children came out above 1, though the paper puts lead within its reference for most plants. Herbal doses dwarf a seasoning dose. Ask for a metals report.",
+   "text": "Ten herbal plants from a Nigerian market were tested for metals. This seed was one of five with a lead risk index above 1 for children. Yet the paper puts lead within its reference level for most of the plants. Herbal doses dwarf a seasoning dose. Ask for a metals report.",
    "claims": [
     "pb-what",
     "pb-hri",
@@ -975,7 +975,7 @@
     "smoothie",
     "snack"
    ],
-   "text": "The FDA spice table names grains of paradise, under the old name Amomum melegueta Rosc., which Kew lists as a synonym of the accepted name. Part 182 ties the use to the amount reasonably required for its technical effect, so the open door is for seasoning.",
+   "text": "FDA's spice list names grains of paradise under an old botanical name, Amomum melegueta Rosc. Kew, the botanical garden in London, lists that as a synonym of the accepted name. The rule limits a spice to the amount a food reasonably needs for its effect, so the open door is for seasoning.",
    "claims": [
     "cfr-list",
     "cfr-gras",
@@ -994,7 +994,7 @@
     "smoothie",
     "snack"
    ],
-   "text": "The spice listing covers an aromatic substance whose function is seasoning. We searched the FDA list of essential oils, oleoresins and natural extractives, and sections 172.510 and 172.515, for this plant and found no entry, and found no GRAS notice for it.",
+   "text": "The spice listing covers an aromatic plant material whose job is seasoning. We searched FDA's list of essential oils, oleoresins (thick spice extracts) and natural extracts, and sections 172.510 and 172.515, for this plant. We found no entry, and no GRAS notice for it either.",
    "claims": [
     "cfr-spice-def",
     "cfr-oils",
@@ -1008,7 +1008,7 @@
    "status": "other-use",
    "cite": "21 CFR 182.20 searched",
    "briefs": [],
-   "text": "Our search of the FDA list of essential oils, oleoresins and natural extractives returned no entry for this plant under any of its names. A distilled oil would need its own basis, even though the seed it comes from is listed.",
+   "text": "We searched FDA's list of essential oils, oleoresins and natural extracts for this plant under all its names, and found no entry. A distilled oil would need its own basis, even though the seed it comes from is listed.",
    "claims": [
     "cfr-oils",
     "cfr-list"
@@ -1021,7 +1021,7 @@
    "status": "listed",
    "cite": "21 CFR 101.22(h)(1)",
    "briefs": [],
-   "text": "A spice can be hidden inside the word spice on a label, or named. Naming it is a choice, not a requirement, which is one reason label counts understate how often spices are used.",
+   "text": "On a US label, a spice can be named or hidden inside the word spice. Naming it is a choice, not a requirement. That is one reason label counts understate how often spices are used.",
    "claims": [
     "cfr-spice-label"
    ]
@@ -1029,7 +1029,7 @@
  ],
  "supply": [
   {
-   "text": "Ghana grows it in at least four regions. A field study characterized plants in five farming communities in the Eastern and Ashanti regions, and an extract maker buys in markets in those same regions.",
+   "text": "Ghana grows it in at least four regions. A field study described plants in five farming communities in two of them, Eastern and Ashanti. An extract maker buys in markets in the same two.",
    "claims": [
     "ghana-regions",
     "ghana-cult",
@@ -1037,13 +1037,13 @@
    ]
   },
   {
-   "text": "In Cameroon it is handled as an edible non-timber forest product. A 2019 survey drew 30 samples of the grains from smallholder farmers and local markets across three agroecological zones.",
+   "text": "In Cameroon it is handled as a forest food. A 2019 survey drew 30 samples from small farmers and local markets in three growing zones.",
    "claims": [
     "myco-sample"
    ]
   },
   {
-   "text": "Research batches come off the ordinary trade: a commercial supplier in Abidjan, a spice store sample labelled as from Guinea, and Lagos markets.",
+   "text": "Researchers bought their seeds in ordinary trade. One batch came from a commercial supplier in Abidjan. One came from a spice store that gave the origin as Guinea, and one from markets in Lagos.",
    "claims": [
     "tox-abidjan",
     "pep-guinea",
@@ -1051,7 +1051,7 @@
    ]
   },
   {
-   "text": "The wild stands are the worry, not the market. Kew puts the native range in west tropical Africa to Angola. A Ghanaian team, citing a 1977 paper, places it from Senegal to Cameroon and warns that forest loss threatens it in the wild.",
+   "text": "The wild plants are the worry, not the market. Kew puts the native range from west tropical Africa to Angola. A Ghanaian team, citing a 1977 paper, says Senegal to Cameroon. It warns that forest loss threatens the plant in the wild.",
    "claims": [
     "kew-range",
     "ghana-zone",
@@ -1060,7 +1060,7 @@
    ]
   },
   {
-   "text": "No tonnage, export figure or yield was found. Even seeds per fruit is unsettled: one author reports 60 to 100, another 1200 to 2000.",
+   "text": "We found no tonnage, export figure or yield. Even the number of seeds in a fruit is unsettled. One author reports 60 to 100, another 1,200 to 2,000.",
    "claims": [
     "ghana-seeds"
    ]
@@ -1090,14 +1090,14 @@
    "use": {
     "amount": 0.2,
     "basis": "working assumption",
-    "text": "Our figure: 0.2 g of ground seed per 360 mL, about 0.6 g/L for an infusion. No published drink formulation was found. The one food paper gives a spice to milk ratio, not a weight per serving.",
+    "text": "Our own starting point: 0.2 g of ground seed infused in 360 mL, about 0.6 g per liter. We found no published drink recipe. The one food paper gives a ratio of spice to milk, not a weight per serving.",
     "claims": [
      "candy-form"
     ]
    },
    "function": {
     "grade": "C",
-    "text": "Heat without capsaicin. The pungent compounds open TRPV1, and a 2025 extract drove that channel in cells to 41 to 120% of the response to 1 µM capsaicin. Aroma comes from an oil that is half α-humulene and a quarter β-caryophyllene, woody and hop-like. No drink has been tested.",
+    "text": "Heat without capsaicin, the hot compound in chili. This seed's compounds open the same nerve sensor, TRPV1. In cells, one extract drove it 41 to 120% as hard as capsaicin. The aroma is woody and hop-like, from an oil that is half α-humulene and a quarter β-caryophyllene. No drink has been tested.",
     "claims": [
      "shim-trpv1",
      "van-trpv1",
@@ -1107,7 +1107,7 @@
    },
    "stability": {
     "grade": "C",
-    "text": "The brief is the worst case for gingerol. In water at pH 1 and 100 °C it swaps to shogaol and reaches equilibrium within 2 h, and pH 4 was the most stable point tested. A citrus soda sits at pH 2.8 to 3.5 and is heat treated. All of this was measured on ginger.",
+    "text": "This drink is the worst case for gingerol. Acid and heat turn it into shogaol. A citrus soda sits at pH 2.8 to 3.5 and is heat treated. In a lab test in water, gingerol lasted best at pH 4. At pH 1 and 100 °C the change leveled off within 2 hours. That test used ginger, not this seed.",
     "claims": [
      "gstab-range",
      "gstab-ph",
@@ -1117,7 +1117,7 @@
    },
    "handling": {
     "grade": "C",
-    "text": "Seeds must be ground or infused and then filtered, because the actives are lipophilic: 70% ethanol took out 4.8% of the seed, water-soluble gingerol needed a protein to gain 1.50 times solubility. A clear sparkling drink will need an emulsion or a coacervate powder.",
+    "text": "Grind or infuse the seed, then filter it out. The pungent compounds dissolve in fat far better than in water. Alcohol at 70% drew out 4.8% of the seed, and a protein raised gingerol's solubility in water 1.50 times. A clear drink will need an emulsion or a coated powder that mixes with water.",
     "claims": [
      "pep-yields",
      "gsol-bsa",
@@ -1125,7 +1125,7 @@
     ]
    },
    "objection": {
-    "text": "You cannot connect the spice to the science. The fat loss trial gave two 250 mg capsules a day, 5 mg of 6-paradol each. The one weight measurement of a seed extract is 1.2 mg per gram, and the extract is 2% of the seed, so 0.2 g of seed falls far short.",
+    "text": "The trials do not speak for the spice. The fat loss trial gave two 250 mg capsules a day, each with 5 mg of 6-paradol. The one extract measured by weight held 1.2 mg per gram, and the extract is 2% of the seed. So 0.2 g of seed falls far short.",
     "claims": [
      "afp-design",
      "afp-cap",
@@ -1133,8 +1133,8 @@
      "tox-yield"
     ]
    },
-   "alternative": "Ginger carries the same gingerol and shogaol chemistry, sits in the same FDA spice table, and already has a long record in carbonated drinks. Black pepper or capsicum oleoresin give heat more cheaply.",
-   "pilot": "In a clear citrus soda at pH 3.0, how much pungency and aroma survives pasteurization and eight weeks under store light, against a refrigerated dark control?"
+   "alternative": "Ginger has the same gingerol and shogaol, is on the same FDA spice list and has a long record in sodas. Black pepper or chili extract gives heat for less money.",
+   "pilot": "Pasteurize a clear citrus soda at pH 3.0 and keep it eight weeks in store light. How much pungency and aroma is left, next to a bottle kept cold and dark?"
   },
   "smoothie": {
    "form": "seed",
@@ -1142,12 +1142,12 @@
    "use": {
     "amount": 0.15,
     "basis": "working assumption",
-    "text": "Our figure: 0.15 g of ground seed per 240 mL, a little lower than the soda rate because there is no carbonation to carry heat. No published smoothie or dairy formulation was found.",
+    "text": "Our own starting point: 0.15 g of ground seed in 240 mL. That is a little less than in the soda, because there are no bubbles to carry the heat. We found no published smoothie or dairy recipe.",
     "claims": []
    },
    "function": {
     "grade": "C",
-    "text": "A pungent note that fruit does not supply. In the nearest published food, a milk candy, the alligator pepper version scored 8.00 of 9 for flavour against 6.10 for plain, but the taste gap, 6.70 against 6.20, is not significant. Ginger in the same panel scored 7.00 for taste and 8.00 for flavour.",
+    "text": "It brings a heat that fruit does not. The nearest published food is a milk candy. With this seed it scored 8.00 of 9 for flavor, against 6.10 plain. The taste gap, 6.70 against 6.20, was not significant. Ginger candy in the same test scored 7.00 for taste and 8.00 for flavor.",
     "claims": [
      "candy-sensory",
      "candy-control",
@@ -1158,7 +1158,7 @@
    },
    "stability": {
     "grade": "C",
-    "text": "This is the gentlest of the three briefs. pH 3.6 to 4.4 is near pH 4, the most stable point in the only published kinetics, and the cold chain helps. No high-pressure or mild-heat test of this seed was found, and the kinetics come from ginger.",
+    "text": "This is the gentlest of the three products. A smoothie sits at pH 3.6 to 4.4, near the pH 4 where gingerol lasted best in the only published test. Cold storage helps too. That test used ginger, not this seed. We found no high-pressure or mild-heat test of the seed.",
     "claims": [
      "gstab-ph",
      "gstab-range"
@@ -1166,7 +1166,7 @@
    },
    "handling": {
     "grade": "C",
-    "text": "Fat and protein in a dairy or nut smoothie should carry lipophilic actives, and protein binding raised gingerol solubility 1.50 times in one study. Grind fine, since whole seed is hard and would be felt. Pulp hides the dark specks.",
+    "text": "Fat and protein in a dairy or nut smoothie should carry the pungent compounds. In one study, binding to a protein raised gingerol's solubility 1.50 times. Grind the seed fine, because it is hard and would be felt. Fruit pulp hides the dark specks.",
     "claims": [
      "gsol-bsa",
      "gsol-hydrophobic",
@@ -1174,14 +1174,14 @@
     ]
    },
    "objection": {
-    "text": "Heat in a cold fruit drink is a narrow taste, and the only sensory evidence is a sweet candy in Nigeria whose spice weight was never reported. A US panel may read the same note as a defect.",
+    "text": "Heat in a cold fruit drink is a narrow taste. The only taste evidence is a sweet candy from Nigeria, and the paper never gives the weight of spice. A US panel may read the same note as a flaw.",
     "claims": [
      "candy-form",
      "candy-sensory"
     ]
    },
-   "alternative": "Ginger again, which smoothie drinkers expect and which matched this seed in the one published panel, or cinnamon for warmth without pungency.",
-   "pilot": "At 0.15 g per 240 mL, where does a US consumer panel place the pungency: pleasant warmth, or too hot for a fruit smoothie?"
+   "alternative": "Ginger again. Smoothie drinkers expect it, and it matched this seed in the one published taste test. Or cinnamon, for warmth without the bite.",
+   "pilot": "At 0.15 g in 240 mL, do US consumers find the heat pleasantly warm, or too hot for a fruit smoothie?"
   },
   "snack": {
    "form": "seed",
@@ -1189,14 +1189,14 @@
    "use": {
     "amount": 0.3,
     "basis": "working assumption",
-    "text": "Our figure: 0.3 g per 30 g, 1% of the snack, the order a pepper runs at in a rub. The one published formulation sets spice against milk at 1 to 2 by weight, with no total, so it cannot be converted.",
+    "text": "Our own starting point: 0.3 g in a 30 g serving. That is 1%, about what pepper runs at in a rub. The one published recipe gives 1 part spice to 2 parts milk but no total, so it cannot be converted.",
     "claims": [
      "candy-form"
     ]
    },
    "function": {
     "grade": "C",
-    "text": "This is the use the FDA list was written for: an aromatic seasoning. West African cooks use the seed this way, and the one published confection with it was accepted by its panel. No savory snack test was found.",
+    "text": "This is what FDA's list was written for, an aromatic seasoning. West African cooks use the seed this way. The one published candy with it was accepted by its tasters. We found no test in a savory snack.",
     "claims": [
      "cfr-spice-def",
      "tox-westafrica",
@@ -1205,7 +1205,7 @@
    },
    "stability": {
     "grade": "C",
-    "text": "Baking or extrusion at 120 to 180 °C goes past anything measured. The published kinetics stop at 100 °C in water, where gingerol swaps to shogaol, and the aroma fraction is a 0.27% volatile oil. Both pungent products are still pungent, which softens the loss.",
+    "text": "Baking or extruding at 120 to 180 °C goes past anything measured. The published test stops at 100 °C in water, where gingerol turns into shogaol. Shogaol is pungent too, which softens the loss. The aroma sits in an oil that evaporates easily, just 0.27% of the seed.",
     "claims": [
      "gstab-range",
      "gstab-labile",
@@ -1214,14 +1214,14 @@
    },
    "handling": {
     "grade": "C",
-    "text": "Ground seed blends dry with no special step, and 12.09% average moisture in traded grains means it should be dried or kept to a low rate in a low-moisture snack. On the label it can be declared as spice or by name.",
+    "text": "Ground seed blends in dry with no special step. Traded grains averaged 12.09% moisture. For a dry snack, dry the seed first or keep the dose low. The label can say spice or give its name.",
     "claims": [
      "myco-moist",
      "cfr-spice-label"
     ]
    },
    "objection": {
-    "text": "At 0.3 g in 30 g you get a seasoning, and nothing else. The FDA basis is seasoning, so none of the fat loss work can be printed on the pack, and no trial has ever tested an amount this small.",
+    "text": "At 0.3 g in 30 g you get a seasoning and nothing else. FDA's listing is for seasoning, so none of the fat loss work can go on the pack. No trial has ever tested an amount this small.",
     "claims": [
      "cfr-gras",
      "cfr-gmp",
@@ -1229,43 +1229,43 @@
      "allen-null"
     ]
    },
-   "alternative": "Black pepper, ginger or chili, all listed in the same spice table, all cheaper, all understood by buyers. A suya-style rub already sells in the US with grains of paradise as a minor part.",
-   "pilot": "After baking at 180 °C for 12 minutes, how much of the pungency and aroma of 0.3 g of ground seed remains against an unbaked control?"
+   "alternative": "Black pepper, ginger or chili. All three are on the same FDA spice list, cost less and need no explaining. A suya-style rub with a little grains of paradise already sells in the US.",
+   "pilot": "Bake a snack with 0.3 g of ground seed at 180 °C for 12 minutes. How much of the pungency and aroma is left, compared with the same snack unbaked?"
   },
   "notes": {}
  },
  "unknowns": [
   {
-   "text": "How much 6-paradol a gram of seed holds. One paper gives 30.5% of the extract peak area at 254 nm, another from the same laboratory 1.2 mg/g. A peak area share is not a weight.",
-   "settle": "A quantitative assay of ground seed against a certified 6-paradol standard, reported per gram of seed, on several lots."
+   "text": "How much 6-paradol a gram of seed holds. In one paper it is 30.5% of an extract's signal under UV light. Another by the same lab gives 1.2 mg per gram of extract. A share of a signal is not a weight.",
+   "settle": "A test of several lots of ground seed against a certified 6-paradol standard, reported per gram of seed."
   },
   {
-   "text": "Whether pungency or aroma survives pasteurizing, baking or extrusion. We found no process test on this seed at all.",
-   "settle": "Measure the three vanilloids and the aroma profile before and after each process, in the real base."
+   "text": "Whether the pungency or the aroma survives pasteurizing, baking or extrusion. We found no such test on this seed at all.",
+   "settle": "The three pungent compounds and the aroma, measured before and after each process in the real product."
   },
   {
-   "text": "What amount tastes right in a drink. No beverage formulation, use level or pungency threshold was found in the literature.",
-   "settle": "A dose ladder from 0.05 to 0.5 g per 360 mL with a trained panel, in a citrus base at pH 3.0."
+   "text": "What amount tastes right in a drink. We found no published drink recipe, use level or lowest amount that people can taste.",
+   "settle": "A trained panel tasting steps from 0.05 to 0.5 g per 360 mL, in a citrus base at pH 3.0."
   },
   {
-   "text": "Whether a FEMA GRAS number covers grains of paradise. The FEMA flavor library search page would not return results without JavaScript.",
+   "text": "Whether a flavor industry safety number (FEMA GRAS) covers grains of paradise. The search page of FEMA's flavor library would not show us results.",
    "settle": "The FEMA GRAS list itself, or the Food Technology article that first published the number."
   },
   {
-   "text": "Whether any EU or EFSA document covers the seed. A search of the EFSA Journal and Europe PMC for this species returned nothing about it.",
-   "settle": "An EFSA opinion, a novel food catalogue entry, or a Union list record naming Aframomum melegueta."
+   "text": "Whether any EU document covers the seed. We searched the EFSA Journal and Europe PMC for this species and found nothing about it.",
+   "settle": "An EFSA opinion, or an entry for Aframomum melegueta in the EU's novel food catalog or on its list of approved novel foods."
   },
   {
-   "text": "Whether the rat liver findings matter at food amounts. A 28-day study found dose-dependent liver enlargement; a 2025 study reports no liver damage at unstated doses.",
-   "settle": "A 90-day oral study with liver histology at amounts a seasoning would deliver."
+   "text": "Whether the rat liver findings matter at food amounts. In a 28-day study, livers grew with the dose. A 2025 study reports no liver damage, but its abstract does not give the doses.",
+   "settle": "A 90-day feeding study at seasoning amounts, with the liver checked under a microscope."
   },
   {
-   "text": "Whether the single rat pregnancy finding is real. One small study reported no litters after one 50 mg feed dose in early pregnancy.",
-   "settle": "A reproductive toxicity study to a standard guideline, with defined doses and litter counts."
+   "text": "Whether the single rat pregnancy finding is real. One small study reported no litters after one 50 mg dose in feed, early in pregnancy.",
+   "settle": "A reproductive toxicity study run to a standard guideline, with set doses and litter counts."
   },
   {
-   "text": "Whether the two trials of the AfperFit extract are independent. Both ran 12 weeks at 500 mg a day with 70 people randomized, one in India, one in Korea, and they disagree on lean mass.",
-   "settle": "The 2026 full text and its trial registration, set against the Indian trial's registration, to see whether one dataset was published twice."
+   "text": "Whether the two trials of the AfperFit extract are independent. Both put 70 people on 500 mg a day or placebo for 12 weeks, one in India and one in Korea. They disagree on lean mass.",
+   "settle": "The full 2026 paper and both trial registrations, side by side, to see whether one dataset was published twice."
   }
  ],
  "searches": [

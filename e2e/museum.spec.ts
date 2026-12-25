@@ -61,7 +61,7 @@ test('acidity: the slider separates measured colors from drawn ones', async ({ p
   await open(page, 'plant/butterfly-pea')
   const acid = page.locator('.acid'); await acid.scrollIntoViewIfNeeded(); const s = acid.getByRole('slider').first(); await s.focus(); await page.keyboard.press('Home')
   const low = await acid.innerText(); await page.keyboard.press('End'); await expect.poll(() => acid.innerText()).not.toBe(low)
-  await expect(acid).toContainText(/Measured, \d+ readings/); await expect(acid).toContainText('Drawn by us'); await expect(acid).toContainText('Nothing here predicts how long')
+  await expect(acid).toContainText('Photographed, 14 tubes'); await expect(acid).toContainText('Drawn by us'); await expect(acid).toContainText('Nothing here predicts how long')
 })
 
 test('ranking: priorities change by keyboard, reach zero, and survive a shared link', async ({ page, context }) => {

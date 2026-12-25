@@ -6,8 +6,8 @@
   "family": "Fabaceae",
   "foodPart": "Dried flower petals",
   "hook": {
-    "text": "This flower is famous for blue. At the acidity of a citrus drink it turns magenta to purple instead, and blue starts only at about pH 5 to 6.",
-    "claims": ["fu-color", "kra-color"]
+    "text": "This flower is famous for blue. At the acidity of a citrus drink it turns violet to pink instead, and labs disagree on where the blue begins.",
+    "claims": ["lak-photo", "fu-color", "kra-color"]
   },
   "summary": {
     "text": "A perennial vine with blue flowers. FDA lists a filtered water extract of the dried flowers as a food color. Color is the reason to use it: the extract is mostly water and carbohydrate. The shade follows acidity, and light fades it.",
@@ -770,10 +770,10 @@
         "claims": ["fu-color", "kra-color"]
       },
       {
-        "text": "In a lime drink set to different acidities, the blue-yellow reading b* fell from 1.75 at pH 2.53 to -1.2 at pH 3.98. It crossed to the blue side between pH 3.12 and 3.54, yet red still outweighed blue. The meter read every sample as nearly black.",
+        "text": "A lime drink was set to 14 acidities and photographed. It is pink up to pH 2.33, purple to violet from 2.53 to 3.24, and blue from 3.54. The authors' color meter called every tube red to magenta, but it was reading a nearly black liquid.",
         "subject": "finished serving",
         "level": "process",
-        "claims": ["lak-253", "lak-312", "lak-354", "lak-398"]
+        "claims": ["lak-photo", "lak-253", "lak-312", "lak-354", "lak-398"]
       },
       {
         "text": "A clear soda colored with the extract came out blue-purple, but at pH 4.8. Our citrus brief runs from pH 2.8 to 3.5.",
@@ -1073,7 +1073,7 @@
   "briefs": {
     "sparkling": {
       "form": "liquid-extract",
-      "job": "Color, magenta to purple",
+      "job": "Color, purple to violet",
       "use": {
         "amount": 0.9,
         "basis": "notified use",
@@ -1082,12 +1082,12 @@
       },
       "function": {
         "grade": "A",
-        "text": "FDA lists it for fruit-flavored soft drinks. In a lime drink at pH 3.12 the meter read red, not blue. It brings color and nothing else: 0.9 g holds about 13.5 to 17 mg of pigment.",
-        "claims": ["cfr-drinks", "lak-312", "jec-comp"]
+        "text": "FDA lists it for fruit-flavored soft drinks. In the authors' photo, a lime drink at pH 3.12 is violet, not blue. It brings color and nothing else: 0.9 g holds about 13.5 to 17 mg of pigment.",
+        "claims": ["cfr-drinks", "lak-photo", "lak-312", "jec-comp"]
       },
       "stability": {
         "grade": "C",
-        "text": "A lime drink that read as nearly black held its lightness and redness for 28 days, light not stated. A soda at pH 4.8 lost color in nine days at about 27 °C. A review reports 34.4% of pigment left under a lamp at pH 3.6, and 90.1% when covered. No test of the listed extract was found.",
+        "text": "A lime drink held its lightness and redness for 28 days, but the meter read nearly black and the light is not stated. A soda at pH 4.8 lost color in nine days near 27 °C. A review reports 34.4% of pigment left under a lamp at pH 3.6, and 90.1% when covered. No test of the listed extract was found.",
         "claims": ["lak-store", "lak-312", "soda-nine", "soda-store", "soda-color", "rev-light36"]
       },
       "handling": {
@@ -1096,10 +1096,10 @@
         "claims": ["cfr-id", "cfr-ph"]
       },
       "objection": {
-        "text": "You pay for blue and get magenta or purple, and light takes that too: a review reports 34.4% of pigment left under a lamp at pH 3.6. The only soda test we found, at a gentler pH 4.8, still lost color in nine days at about 27 °C.",
-        "claims": ["fu-color", "rev-light36", "soda-color", "soda-nine", "soda-store"]
+        "text": "You pay for blue and get purple or violet, and light takes that too: a review reports 34.4% of pigment left under a lamp at pH 3.6. The only soda test we found, at a gentler pH 4.8, still lost color in nine days at about 27 °C.",
+        "claims": ["lak-photo", "fu-color", "rev-light36", "soda-color", "soda-nine", "soda-store"]
       },
-      "alternative": "Black carrot or purple sweet potato color, sold under the vegetable juice rule (21 CFR 73.260), for pink to violet. Galdieria extract blue (21 CFR 73.167) is a listed blue for soft drinks.",
+      "alternative": "Black carrot or purple sweet potato color, sold under the vegetable juice rule (21 CFR 73.260), for red to pink. Galdieria extract blue (21 CFR 73.167) is a listed blue for soft drinks.",
       "pilot": "After eight weeks under store lights at pH 3.0, do all 12 clear bottles keep at least 80% of the color of their foil-wrapped twins?"
     },
     "smoothie": {
@@ -1317,6 +1317,7 @@
       "level": "composition"
     },
     "kun-name": {"source": "s-kun", "quote": "common names including un-chan, uang-chan and dang-chan", "at": "Introduction", "level": "history"},
+    "lak-photo": {"source": "s-lak", "quote": "the developed colour chart with a corresponding colour number is given in Figure 7", "at": "Section 3.6 and Figure 7, a photo of 14 tubes. We read the colors off it", "level": "process"},
     "lak-253": {"source": "s-lak", "quote": "2.53 | 4.21 | 5.81 | 1.75", "at": "Table 8", "level": "process"},
     "lak-354": {"source": "s-lak", "quote": "3.54 | 1.66 | 4.33 | -0.41", "at": "Table 8", "level": "process"},
     "lak-312": {"source": "s-lak", "quote": "3.12 | 3.72 | 4.78 | 0.27", "at": "Table 8", "level": "process"},

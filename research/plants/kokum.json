@@ -6,14 +6,14 @@
  "family": "Clusiaceae",
  "foodPart": "Dried fruit rind",
  "hook": {
-  "text": "Europe's 2026 draft opinion retrieved no toxicological studies it could build on for kokum rind, so it set no safe dose.",
+  "text": "Europe's food safety agency found no toxicity studies of kokum rind it could build on. So its 2026 draft opinion sets no safe dose.",
   "claims": [
    "efsa-no-tox",
    "cot-no-dose"
   ]
  },
  "summary": {
-  "text": "The sun-dried purple rind of a Western Ghats fruit, used along the Konkan coast as a souring agent and as the base of solkadhi and kokum sherbet. It carries 5 to 23 percent hydroxycitric acid and a red anthocyanin. In the US it is named only as a pesticide-tolerance crop, so the food gate is held.",
+  "text": "The sun-dried purple rind of a fruit from India's Western Ghats. Cooks on the Konkan coast use it to sour food. It is also the base of a soup, solkadhi, and a drink, kokum sherbet. It holds 5 to 23% hydroxycitric acid and a red pigment. US rules name it only as a crop, to set pesticide limits. That does not clear it as a food ingredient, so it is held.",
   "claims": [
    "efsa-edible",
    "cfr-kokam",
@@ -110,7 +110,7 @@
    "lat": 14.6,
    "lon": 74.6,
    "kind": "wild harvest",
-   "text": "Most of what reaches the market is gathered from forest land. In the Honnavar and Karwar divisions the forest department auctions the crop as amsol or bhirand.",
+   "text": "Most of what reaches the market is gathered from forest land. In the Honnavar and Karwar divisions the forest department auctions the crop as \"amsol\" or \"bhirand\".",
    "claims": [
     "book-forest",
     "book-auction"
@@ -122,7 +122,7 @@
    "lat": 15.4,
    "lon": 74.0,
    "kind": "processing",
-   "text": "Rind becomes syrup, squash, salted juice, cartons of juice and carbonated kokum soda. One aseptic carton drink reached Singapore, Dubai and a US test market.",
+   "text": "Rind becomes syrup, squash (a drink concentrate), salted juice, boxed juice and kokum soda. One shelf-stable carton drink reached Singapore, Dubai and a US test market.",
    "claims": [
     "book-products",
     "book-soda",
@@ -133,7 +133,7 @@
  "tradition": [
   {
    "place": "Konkan coast, India",
-   "text": "Dried rind strained in water is boiled into solkadi; a version with fresh coconut milk is the common one. Kokum sherbet is the summer drink of the coast.",
+   "text": "Dried rind is strained in water and boiled into a soup called solkadhi. The common version has fresh coconut milk. Kokum sherbet is the summer drink of the coast.",
    "claims": [
     "book-solkadi",
     "book-solkadi-coconut",
@@ -142,7 +142,7 @@
   },
   {
    "place": "Goa and Maharashtra kitchens",
-   "text": "The rind is the souring agent of coconut curries and fish curry, in the same job as tamarind. Three or four rinds season an average dish.",
+   "text": "Cooks use the rind to sour coconut curries and fish curry, the same job tamarind does. Three or four rinds season an average dish.",
    "claims": [
     "book-tamarind",
     "book-three-rinds"
@@ -150,7 +150,7 @@
   },
   {
    "place": "Konkan households",
-   "text": "Ripe fruit is picked in April and May, the rind removed, soaked in the pulp juice and sun dried. Salt is sometimes rubbed on to speed the drying.",
+   "text": "Ripe fruit is picked in April and May. The rind is taken off, soaked in the juice of the pulp and dried in the sun. Sometimes salt is rubbed on to speed the drying.",
    "claims": [
     "book-sundry",
     "book-harvest",
@@ -161,7 +161,7 @@
  "compounds": [
   {
    "name": "(-)-Hydroxycitric acid",
-   "job": "The main acid of the rind, and the compound European regulators are assessing",
+   "job": "The main acid of the rind, and the compound European regulators are assessing.",
    "pubchemCid": null,
    "signature": true,
    "claims": [
@@ -171,7 +171,7 @@
   },
   {
    "name": "Garcinol",
-   "job": "A benzophenone of the rind; tested in people only inside a three-compound tablet",
+   "job": "A plant compound of the rind, from the benzophenone family. Tested in people only inside a tablet with two others.",
    "pubchemCid": null,
    "signature": true,
    "claims": [
@@ -181,7 +181,7 @@
   },
   {
    "name": "Cyanidin 3-sambubioside",
-   "job": "The main red anthocyanin, and the reason kokum drinks are red",
+   "job": "The main red pigment, an anthocyanin, and the reason kokum drinks are red.",
    "pubchemCid": null,
    "signature": true,
    "claims": [
@@ -191,7 +191,7 @@
   },
   {
    "name": "Isogarcinol",
-   "job": "A companion benzophenone listed with garcinol in the European dossier",
+   "job": "Another benzophenone. The European draft opinion lists it next to garcinol.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
@@ -443,7 +443,7 @@
  "behavior": {
   "color": [
    {
-    "text": "Kokum syrup and concentrate make a bright red drink. The red comes from the rind, not an added colour: one carton product reported that good dried rind alone carried the colour.",
+    "text": "Kokum syrup and concentrate make a bright red drink. The red comes from the rind, not from added color. The makers of one carton drink reported that good dried rind carried the color alone.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
@@ -452,7 +452,7 @@
     ]
    },
    {
-    "text": "The pigment is a cyanidin anthocyanin, so it reads red at drink pH. Cyanidin 3-sambubioside, peonidin 3-arabinoside and pelargonidin 3-glucoside were the main ones of 38 found.",
+    "text": "The pigments are anthocyanins, so they read red at the acidity of a drink. One study found 38 of them. Cyanidin 3-sambubioside, peonidin 3-arabinoside and pelargonidin 3-glucoside were the main ones.",
     "subject": "whole food",
     "level": "composition",
     "claims": [
@@ -462,7 +462,7 @@
   ],
   "taste": [
    {
-    "text": "A sour agent of the same kind as tamarind. The extract measured pH 2.62 and 5.67 percent titratable acidity, so small amounts move a drink a long way.",
+    "text": "It sours food the way tamarind does. One extract of the rind measured pH 2.62 and held 5.67% acid, so a little goes a long way in a drink.",
     "subject": "extract",
     "level": "sensory",
     "claims": [
@@ -472,7 +472,7 @@
     ]
    },
    {
-    "text": "In a guava drink, the blend with 20 percent kokum extract scored highest for taste, 8.27 of 9 at filling and 7.40 after four months. A 30 percent blend scored 8.25, inside the 0.29 critical difference, and 30 and 40 percent in the same set scored lower.",
+    "text": "In a guava drink, the blend with 20% kokum extract scored highest for taste: 8.27 of 9 at bottling and 7.40 after four months. A 30% blend from another set got 8.25, a tie within the test's 0.29 margin. In the winner's own set, 30 and 40% blends scored lower.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
@@ -487,7 +487,7 @@
   ],
   "solubility": [
    {
-    "text": "Rind is extracted cold: 100 g of ground dried rind soaked overnight in 500 mL of water gives the working extract. A pressed tablet of the powder dissolved 92.47 percent.",
+    "text": "The rind is steeped cold. One study soaked 100 g of ground dried rind overnight in 500 mL of water. In another, 92.47% of a pressed tablet made with the powder dissolved.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -498,7 +498,7 @@
   ],
   "stability": [
    {
-    "text": "Anthocyanin fell about 13 percent over four months in a drink bottled in 200 mL glass and held at ambient temperature, from 6.80 to 5.92 mg/100 mL. Light exposure was not stated.",
+    "text": "A bottled guava and kokum drink lost about 13% of its red pigment in four months at room temperature. It went from 6.80 to 5.92 mg per 100 mL, in 200 mL glass bottles. The paper does not say how much light it got.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -509,7 +509,7 @@
     ]
    },
    {
-    "text": "Sugar plus heat browns the syrup. A home-made syrup held 316 mg/kg of 5-HMF and a shop-bought one 148, both above the 20 mg/kg EU tolerance the authors cite, against 19 mg/kg in unsweetened salted juice. All three were six months old.",
+    "text": "Sugar and heat brown the syrup. A marker of that browning, 5-HMF, read 316 mg/kg in a homemade syrup and 148 in a store-bought one. Both were above the EU limit of 20 that the authors cite. Unsweetened salted juice held 19. All three were six months old.",
     "subject": "finished serving",
     "level": "composition",
     "claims": [
@@ -520,7 +520,7 @@
     ]
    },
    {
-    "text": "Rice extruded with 3 to 5 percent spray-dried encapsulated kokum powder held an excellent red up to 150 C, and above that the anthocyanins degraded and the red faded. Phenolics fell 33 to 61 percent across the 120 to 180 C window.",
+    "text": "Rice was extruded with 3 to 5% of a coated, spray-dried kokum powder. It kept an excellent red up to 150 °C. Above that the pigments broke down and the red faded. Phenolics, the wider family they belong to, fell 33 to 61% between 120 and 180 °C.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -533,7 +533,7 @@
   ],
   "processing": [
    {
-    "text": "Syrup is made without heat: rind halves and sugar in alternating layers for 7 days, then strained. The osmotic route is why traditional syrup is dark red rather than cooked.",
+    "text": "Syrup is made without heat. Rind halves and sugar are layered for 7 days, then the syrup is strained off. The sugar draws the juice out with no cooking. That is why traditional syrup is dark red.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -541,7 +541,7 @@
     ]
    },
    {
-    "text": "Salted rind (amsul) is dipped in brine leached from the salted pulp and dried again, four to five rounds. Salted juice (agal) carries 160 g of salt per kg of pulp.",
+    "text": "Salted rind, called amsul, is dipped in brine that drains from the salted pulp, then dried again. This is done four to five times. Salted juice, called agal, takes 160 g of salt per kg of pulp.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -562,7 +562,7 @@
    "outcome": "Symptom score and electrogastrogram",
    "duration": "3 weeks",
    "result": "favorable",
-   "text": "The kokum group improved on symptoms and on the electrogastrogram (p<0.0001); the control group, given warm water, did not. The abstract reports only within-group tests, so the arms were never compared, the honey was unmatched and how the extract was made is not stated.",
+   "text": "Symptoms and a recording of stomach activity improved in the kokum group. They did not in the control group, which drank warm water. The abstract never compares the two groups with each other. The control group got no honey. How the extract was made is not stated.",
    "claims": [
     "gastritis-n",
     "gastritis-dose",
@@ -581,7 +581,7 @@
    "outcome": "AST, ALT, liver stiffness and CAP",
    "duration": "90 days",
    "result": "favorable",
-   "text": "63 of 72 finished. Mean AST fell 9.53 U/L on the tablet against 3.16 on placebo. This tests a three-compound tablet, not kokum rind: garcinol is one of its molecules, at 100 mg a day. Read as abstract only.",
+   "text": "Of 72 people, 63 finished. AST, a liver enzyme in the blood, fell by 9.53 units per liter on the tablet and 3.16 on placebo. The tablet holds three compounds. It is not kokum rind. Garcinol, one of the three, came to 100 mg a day. We read only the abstract.",
    "claims": [
     "nash-dose",
     "nash-result",
@@ -593,7 +593,7 @@
  "safety": [
   {
    "topic": "No safe dose for the rind",
-   "text": "EFSA's 2026 draft retrieved no toxicological studies for G. indica preparations, apart from two in vivo genotoxicity assays on one uncharacterised methanolic extract. Reading that draft, the UK committee wrote that no safe dose can be derived and no safe intake set.",
+   "text": "For its 2026 draft, Europe's food safety agency (EFSA) found no toxicity studies of kokum beyond two DNA damage tests in animals. Both used one methanol extract whose makeup was not described. A UK committee read the draft and wrote that no safe dose or safe intake can be set.",
    "severity": "limit",
    "claims": [
     "efsa-no-tox",
@@ -604,7 +604,7 @@
   },
   {
    "topic": "Hydroxycitric acid and the testes",
-   "text": "The draft reports consistent testicular toxicity of (-)-HCA in male rats, lowest NOAEL 306 mg/kg bw/day, and proposes 3.06 mg/kg bw per day as a safe dose if genotoxicity is ruled out, for everyone except pregnant and lactating women. For a 70 kg adult that is about 214 mg a day.",
+   "text": "Hydroxycitric acid consistently harmed the testes of rats. The highest dose with no harm was 306 mg per kg of body weight a day. If DNA damage is ruled out, Europe's draft safe dose is 3.06 mg per kg a day, except in pregnancy and nursing. That is about 214 mg for a 70 kg adult.",
    "severity": "limit",
    "claims": [
     "efsa-testes",
@@ -614,7 +614,7 @@
   },
   {
    "topic": "Liver injury, and which species it belongs to",
-   "text": "NIH's LiverTox says weight loss products labelled Garcinia cambogia have been linked to acute liver injury that can be fatal. A US network adjudicated 22 such cases, one death and one transplant. The UK review says it is unclear whether G. indica preparations share the risk.",
+   "text": "NIH's LiverTox database links weight loss products labeled Garcinia cambogia, a relative, to sudden liver injury that can be fatal. A US network confirmed 22 such cases, with one death and one liver transplant. A UK review says it is unclear whether kokum shares the risk.",
    "severity": "watch",
    "claims": [
     "livertox-warning",
@@ -624,8 +624,8 @@
    ]
   },
   {
-   "topic": "Genotoxicity not ruled out",
-   "text": "In vivo genotoxicity was seen for one methanolic extract of G. indica dried rind. The regulators note the extract was not characterised, so the result cannot be read across to other extracts, and it cannot be dismissed either.",
+   "topic": "DNA damage not ruled out",
+   "text": "In live animals, one methanol extract of the dried rind damaged DNA. The regulators note that the makeup of that extract was not described. So the result cannot be applied to other extracts, and it cannot be dismissed either.",
    "severity": "watch",
    "claims": [
     "efsa-genotox",
@@ -634,7 +634,7 @@
   },
   {
    "topic": "Sold mixed with its cousin",
-   "text": "The kokum resource book says the rind of G. gummi-gutta, which it also gives the trade name Kokam, is mixed with G. indica and sold as kokum. DNA barcoding of Indian market samples found both traded, with no adulteration in that set. Species has to be confirmed lot by lot.",
+   "text": "The kokum resource book says rind of a cousin, Garcinia gummi-gutta (once G. cambogia), is mixed in and sold as kokum. It gives both the trade name Kokam. DNA tests of Indian market samples found both on sale, but no adulteration in that set. Confirm the species lot by lot.",
    "severity": "watch",
    "claims": [
     "book-mix",
@@ -649,7 +649,7 @@
    "use": "Rind powder as a drink or snack ingredient. No US clearance found for this use.",
    "status": "crop-only",
    "cite": "40 CFR 180.41(c)(26), crop group 26",
-   "text": "EPA lists Kokam, Garcinia indica, in the spice crop group for pesticide tolerances. That is not a food-additive or GRAS basis, so the gate is held. A search of the GRAS inventory, Substances Added to Food and 21 CFR parts 73, 172, 182 and 184 on 25 Dec 2026 found no entry for this species.",
+   "text": "EPA lists kokum, as Kokam, among the spice crops it sets pesticide limits for. That does not clear it as a food ingredient, so the use is held. On December 25, 2026 we searched FDA's GRAS notices, its Substances Added to Food list and 21 CFR parts 73, 172, 182 and 184. None names this species.",
    "briefs": [
     "sparkling",
     "smoothie",
@@ -665,7 +665,7 @@
    "use": "Whole dried rind as a spice or souring ingredient",
    "status": "crop-only",
    "cite": "40 CFR 180.41(c)(26), crop group 26",
-   "text": "Same basis as the powder. Kokum does appear on US labels, but as seed fat: a McVitie's biscuit coating lists kokum among the cocoa butter alternatives. The rind and its juice were not found on any US label.",
+   "text": "As with the powder, US rules name it only as a crop. Kokum does appear on US labels, but as a fat from the seed. A McVitie's cookie coating lists it among the fats used in place of cocoa butter. We found no US label with the rind or its juice.",
    "briefs": [],
    "claims": [
     "cfr-kokam",
@@ -678,7 +678,7 @@
    "use": "Rind preparations in food and supplements, under review",
    "status": "none-found",
    "cite": "EFSA draft opinion, consultation closed 4 May 2026",
-   "text": "EFSA consulted in spring 2026 on hydroxycitric acid and the plants that carry it, and the consultation closed on 4 May 2026. The draft could set no safe dose for G. indica rind. The panel found no supplements on the EU market containing the species and no data at all on culinary use of the rind.",
+   "text": "In spring 2026 EFSA, Europe's food safety agency, asked for comments on hydroxycitric acid and the plants that hold it. Comments closed on May 4, 2026. The draft could set no safe dose for kokum rind. The panel found no kokum supplements on the EU market and no data at all on cooking with the rind.",
    "briefs": [],
    "claims": [
     "efsa-no-tox",
@@ -690,13 +690,13 @@
  ],
  "supply": [
   {
-   "text": "A 2010 baseline survey put kokum at about 1,000 ha in the Konkan region with roughly 4,500 tonnes of fruit. These are the most recent published figures found, and they are now fifteen years old.",
+   "text": "A 2010 survey put kokum at about 1,000 hectares in the Konkan region, with roughly 4,500 tonnes of fruit. These are the most recent published figures we found.",
    "claims": [
     "book-area"
    ]
   },
   {
-   "text": "Most marketable fruit is gathered, not farmed. Collectors interviewed in a 2018 study brought in up to 15 to 20 kg of Garcinia fruit a day, and the forest department auctions the crop in two Uttara Kannada divisions.",
+   "text": "Most of the fruit that reaches the market is gathered, not farmed. Collectors interviewed in a 2018 study brought in up to 15 to 20 kg of Garcinia fruit a day. The forest department auctions the crop in two divisions of Uttara Kannada.",
    "claims": [
     "book-forest",
     "nmr-collect",
@@ -704,13 +704,13 @@
    ]
   },
   {
-   "text": "The season is short. One processor wrote that the fruit is effectively available for just over a month, in a limited area, which is why the trade runs on dried rind and syrup rather than fresh fruit.",
+   "text": "The season is short. One processor wrote that the fruit can be had for just over a month, in a limited area. That is why the trade runs on dried rind and syrup, not fresh fruit.",
    "claims": [
     "book-month"
    ]
   },
   {
-   "text": "Export of the rind is small next to its cousin: 2.56 tonnes of kokum dried pericarp in 2001-02, against 54.58 tonnes of G. gummi-gutta rind in the same year, a different species sold under its own name.",
+   "text": "Exports of the rind are small next to its cousin's. In 2001-02 they came to 2.56 tonnes, dried. Rind of the cousin, Garcinia gummi-gutta, came to 54.58 tonnes that year. It is a different species, sold under its own name.",
    "claims": [
     "book-export"
    ]
@@ -739,14 +739,14 @@
    "use": {
     "amount": 0.45,
     "basis": "published formulation",
-    "text": "The optimised kokum drink tablet of a 2026 study carried 0.45 g of rind powder in an 8 g premix with 0.70 g citric acid, 0.85 g bicarbonate and 5 g sugar, and scored 8.02 of 9.",
+    "text": "0.45 g of rind powder, from the best kokum drink tablet of a 2026 study. The 8 g mix also held 0.70 g of citric acid, 0.85 g of baking soda and 5 g of sugar. It scored 8.02 of 9.",
     "claims": [
      "tablet-formula",
      "tablet-score"
     ]
    },
    "function": {
-    "text": "Thin colour at this level. Rind holds 4.47 to 7.08 mg anthocyanin per gram, so 0.45 g carries about 2 to 3 mg; in the brief's 360 mL serving that is 0.6 to 0.9 mg/100 mL, eight to twelve times less than the 6.80 mg/100 mL measured in a drink built on kokum extract.",
+    "text": "Thin color at this level. A gram of rind holds 4.47 to 7.08 mg of red pigment, so 0.45 g brings about 2 to 3 mg. In a 360 mL drink that is 0.6 to 0.9 mg per 100 mL. A drink made with kokum extract held 6.80 mg, eight to twelve times as much.",
     "grade": "C",
     "claims": [
      "lwt-antho",
@@ -754,7 +754,7 @@
     ]
    },
    "stability": {
-    "text": "In 200 mL glass at ambient temperature, anthocyanin fell 13 percent in four months, from 6.80 to 5.92 mg/100 mL, while pH fell and acidity rose. No carbonated or light-exposed test of kokum colour was found in 3 Europe PMC records.",
+    "text": "In 200 mL glass bottles at room temperature, a guava and kokum drink lost 13% of its red pigment in four months. It fell from 6.80 to 5.92 mg per 100 mL, and the drink grew more acidic. We found no test of kokum color in a carbonated drink or under light. Our search of Europe PMC returned 3 papers.",
     "grade": "C",
     "claims": [
      "guava-antho-row",
@@ -764,7 +764,7 @@
     ]
    },
    "handling": {
-    "text": "Dissolves well: a pressed tablet of the powder released 92.47 percent. The acid load is the thing to plan for, since the extract measures pH 2.62 and 5.67 percent titratable acidity, so kokum sets the pH of the pack rather than riding on it.",
+    "text": "It dissolves well. In one test, 92.47% of a pressed tablet made with the powder dissolved. Plan for the acid. One kokum extract measured pH 2.62 and held 5.67% acid, so kokum sets the pH of the drink instead of following it.",
     "grade": "C",
     "claims": [
      "tablet-dissolution",
@@ -773,7 +773,7 @@
     ]
    },
    "objection": {
-    "text": "Europe could set no safe dose for this rind at all, and proposed 3.06 mg/kg bw per day for its main acid: about 214 mg a day for a 70 kg adult. At 5 to 23 percent, 0.45 g of rind carries 22 to 104 mg, so one bottle takes a tenth to a half of that figure.",
+    "text": "Europe could not set a safe dose for this rind. For its main acid it proposed 3.06 mg per kg of body weight a day, about 214 mg for a 70 kg adult. At 5 to 23% acid, 0.45 g of rind carries 22 to 104 mg. So one bottle uses a tenth to a half of the daily figure.",
     "claims": [
      "efsa-no-tox",
      "efsa-safe-dose",
@@ -781,8 +781,8 @@
      "lwt-hca"
     ]
    },
-   "alternative": "Hibiscus calyx gives the same red at low pH, but the same draft opinion could not set a safe intake for it either. Tamarind for sourness plus a listed colour avoids both questions.",
-   "pilot": "In clear PET at pH 3.0 with 3 volumes of carbonation, how much kokum red survives eight weeks at 25 C under store lighting, against the same drink in brown glass?"
+   "alternative": "Hibiscus gives the same red in an acidic drink, but the same draft could not set a safe intake for it either. Tamarind for sourness plus a listed color avoids both questions.",
+   "pilot": "Bottle a kokum soda at pH 3.0 with 3 volumes of carbonation. After eight weeks at 25 °C under store light, how much red is left in clear plastic, and how much in brown glass?"
   },
   "smoothie": {
    "form": "rind-powder",
@@ -790,7 +790,7 @@
    "use": {
     "amount": 1,
     "basis": "working assumption",
-    "text": "1 g a serving carries 50 to 230 mg of hydroxycitric acid. EFSA's 3.06 mg/kg bw per day gives a 70 kg adult about 214 mg, but it set that for the isolated acid and derived no dose for this rind.",
+    "text": "1 g carries 50 to 230 mg of hydroxycitric acid. Europe's draft opinion would allow a 70 kg adult about 214 mg a day, at 3.06 mg per kg. That is for the pure acid. It set no dose for this rind.",
     "claims": [
      "efsa-safe-dose",
      "efsa-hca-range",
@@ -799,7 +799,7 @@
     ]
    },
    "function": {
-    "text": "Sourness is the job it does well, in the same role as tamarind. In a guava drink the blend with 20 percent kokum extract scored highest for taste and overall acceptability, 8.27 and 8.30 of 9, though a 30 percent blend tied within the critical difference. No test in a dairy or banana base was found.",
+    "text": "It sours well, the way tamarind does. In a guava drink, the blend with 20% kokum extract scored highest for taste, 8.27 of 9, and for overall liking, 8.30. A blend with 30% tied with it on taste. We found no test in a dairy or banana base.",
     "grade": "C",
     "claims": [
      "book-tamarind",
@@ -810,7 +810,7 @@
     ]
    },
    "stability": {
-    "text": "Not measured in a smoothie. The nearest number is a fruit drink at ambient temperature, where the pigment lost 13 percent in four months and acidity rose over the same period.",
+    "text": "Not measured in a smoothie. The nearest test is a fruit drink kept at room temperature. It lost 13% of its red pigment in four months, and it grew more acidic.",
     "grade": "C",
     "claims": [
      "guava-antho-row",
@@ -818,7 +818,7 @@
     ]
    },
    "handling": {
-    "text": "Acid enough to split dairy: the extract measures pH 2.62. The traditional drink that pairs kokum with fat is solkadhi, which uses coconut milk, so a coconut or oat base is the safer starting point.",
+    "text": "It is acidic enough to split dairy. One kokum extract measured pH 2.62. Solkadhi, the traditional way to pair kokum with fat, uses coconut milk. So a coconut or oat base is the safer place to start.",
     "grade": "C",
     "claims": [
      "pom-ph",
@@ -826,7 +826,7 @@
     ]
    },
    "objection": {
-    "text": "It is not only shoppers who confuse the two. The kokum resource book says G. gummi-gutta rind is mixed with G. indica and sold as kokum, and a US network tied 22 liver injury cases to products labelled with that cousin, one death and one transplant.",
+    "text": "Two species get mixed up in the trade. The kokum resource book says rind of a cousin, Garcinia gummi-gutta, is mixed in and sold as kokum. A US network tied 22 liver injuries to products labeled with that cousin. One person died and one needed a transplant.",
     "claims": [
      "book-mix",
      "dilin-22",
@@ -834,8 +834,8 @@
      "cot-uncertain"
     ]
    },
-   "alternative": "Tamarind paste gives the same sour note, with a long food history and no open toxicology question.",
-   "pilot": "Does 1 g of kokum rind powder split a dairy smoothie at pH 4.2, and does a coconut base hold the same sourness without separating?"
+   "alternative": "Tamarind paste gives the same sour note. It has a long history as a food and no open toxicity question.",
+   "pilot": "Does 1 g of rind powder split a dairy smoothie at pH 4.2, and does a coconut base hold the same sourness without separating?"
   },
   "snack": {
    "form": "rind-powder",
@@ -843,7 +843,7 @@
    "use": {
     "amount": 1,
     "basis": "working assumption",
-    "text": "1 g per serving on a coating, the same read-across as the smoothie: 50 to 230 mg of hydroxycitric acid against 214 mg a day. The one extrusion study used 3 to 5 percent of an encapsulated powder.",
+    "text": "1 g in a coating carries 50 to 230 mg of hydroxycitric acid. Europe's draft opinion would allow an adult about 214 mg of the pure acid a day. The one extrusion study used 3 to 5% of a coated powder.",
     "claims": [
      "efsa-safe-dose",
      "efsa-hca-range",
@@ -853,7 +853,7 @@
     ]
    },
    "function": {
-    "text": "It behaves as a dry acid powder: 5.45 percent moisture and 7.56 percent fibre in one characterisation of the rind powder. Sourness and colour are what it brings, and the colour survives extrusion below 150 C. There is no nutrition case at 1 g.",
+    "text": "A dry, sour powder. One lab found 5.45% moisture and 7.56% fiber in it. It brings sourness and color, and the color survives extrusion below 150 °C. At 1 g it adds no nutrition to speak of.",
     "grade": "C",
     "claims": [
      "ijfs-proximate",
@@ -861,7 +861,7 @@
     ]
    },
    "stability": {
-    "text": "Measured once, in the right process. Rice extruded with 3 to 5 percent spray-dried encapsulated kokum powder kept an excellent red up to 150 C and lost it above, inside the brief's 120 to 180 C window. Phenolics fell 33 to 61 percent. No shelf life study of a finished kokum snack was found.",
+    "text": "Measured once, in the right process. Rice extruded with 3 to 5% of a coated kokum powder kept an excellent red up to 150 °C and lost it above. Our snack would run at 120 to 180 °C. Phenolics, a wide family of plant compounds, fell 33 to 61%. We found no shelf-life study of a finished kokum snack.",
     "grade": "C",
     "claims": [
      "atre-vars",
@@ -870,7 +870,7 @@
     ]
    },
    "handling": {
-    "text": "Salt travels with the traditional grades. Salted juice carries 160 g of salt per kg of pulp and amsul is dipped in brine, so an unsalted, plain-dried grade has to be specified or the sodium of the snack moves with it.",
+    "text": "The traditional grades carry salt. Salted juice takes 160 g of salt per kg of pulp, and salted rind (amsul) is dipped in brine. Ask for an unsalted, plain-dried grade, or the sodium in the snack goes up too.",
     "grade": "C",
     "claims": [
      "book-agal-salt",
@@ -878,38 +878,38 @@
     ]
    },
    "objection": {
-    "text": "A sour coating is the format where someone eats several grams at once. The proposed 3.06 mg/kg bw per day works out near 61 mg for a 20 kg child, which 0.3 to 1.2 g of rind already reaches, and the proposal excludes pregnant and lactating women.",
+    "text": "With a sour coating, someone may eat several grams at once. The proposed 3.06 mg per kg of body weight a day is about 61 mg for a 20 kg child. Just 0.3 to 1.2 g of rind reaches that. The proposal also leaves out pregnant and nursing women.",
     "claims": [
      "efsa-safe-dose",
      "efsa-hca-range",
      "lwt-hca"
     ]
    },
-   "alternative": "Amchur, dried green mango powder, gives the same sour hit on a coating with no open toxicology question.",
-   "pilot": "At 1 g of rind powder per 30 g serving, how do panellists rate sourness against a citric acid control, and does the red survive four weeks at 30 C?"
+   "alternative": "Amchur, a powder of dried green mango, gives a coating the same sour hit. It has no open toxicity question.",
+   "pilot": "Put 1 g of rind powder on a 30 g snack. Do tasters find it as sour as one with citric acid, and does the red last four weeks at 30 °C?"
   },
   "notes": {}
  },
  "unknowns": [
   {
-   "text": "No toxicological study of kokum rind itself exists, so the safe dose is set by read-across from its acid and from another species.",
-   "settle": "The final EFSA opinion, expected after the 2026 consultation, or a toxicity study on a characterised rind preparation."
+   "text": "No toxicity study of kokum rind itself exists. So any safe dose is borrowed from its acid and from another species.",
+   "settle": "EFSA's final opinion, expected after the 2026 consultation, or a toxicity study of a rind preparation whose makeup is known."
   },
   {
-   "text": "Published hydroxycitric acid content spans 5 to 23 percent, and the methods disagree: NMR gave the low end, LC-MS the high end, on different samples.",
-   "settle": "One laboratory running NMR and LC-MS on the same DNA-confirmed rind lots."
+   "text": "How much hydroxycitric acid the rind holds. Published figures run from 5 to 23%. Two lab methods disagree: NMR gave the low end and LC-MS the high end, on different samples.",
+   "settle": "One lab running both methods on the same rind lots, with the species confirmed by DNA."
   },
   {
-   "text": "No measurement of kokum colour in a carbonated or light-exposed pack was found, and the storage data come from pasteurised glass with no light reported.",
-   "settle": "A storage trial at pH 3 in clear PET and brown glass, with and without light, reading anthocyanin and CIELAB."
+   "text": "How the color holds up in a carbonated drink or in light. We found no test. The storage figures we have come from pasteurized drinks in glass, with no light reported.",
+   "settle": "A storage trial at pH 3 in clear plastic and brown glass, with and without light, measuring pigment and color."
   },
   {
-   "text": "No US food-use basis exists for the rind, and no US label was found that uses it, so no notified use level exists to build on.",
-   "settle": "A GRAS notice with a response letter, or a published self-affirmed GRAS dossier naming food categories and levels."
+   "text": "Whether the rind can be used in US food. No US document clears it, and we found no US label that lists it. So there is no use level on file to build on.",
+   "settle": "A GRAS notice with FDA's reply, or a company's published safety file that names the foods and the levels."
   },
   {
-   "text": "Nobody has published how much kokum rind a person eats in a day, so every safety figure here is read across from a dose of the isolated acid.",
-   "settle": "A Konkan dietary survey, or the content and consumption data EFSA asked for in its 2026 call."
+   "text": "How much kokum rind a person eats in a day. Nobody has published it, so every safety figure here starts from a dose of the pure acid.",
+   "settle": "A survey of what people eat on the Konkan coast, or the content and intake data EFSA asked for in its 2026 call."
   }
  ],
  "claims": {

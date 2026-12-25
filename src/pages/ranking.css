@@ -45,7 +45,7 @@
 .pr-group { padding: 6px 0 4px; border-top: 1px solid var(--rule) }
 .slider { display: grid; grid-template-columns: 124px 1fr 26px; align-items: center; column-gap: 12px }
 .slider-name { display: flex; align-items: center; gap: 8px; font: 600 14.5px/1.1 var(--data); font-stretch: 84%; order: 1 }
-.slider output { order: 3; text-align: right; font-weight: 640; font-size: 17px }
+.slider b { order: 3; text-align: right; font-weight: 640; font-size: 17px }
 .slider-track { order: 2; position: relative; display: block }
 .slider-track::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 9px; margin-top: -4.5px; background: linear-gradient(90deg, var(--ink) 1px, transparent 1px) 0 0 / 10% 100%; border-right: 1px solid var(--ink); opacity: 0.4 }
 .slider-track::after { content: ''; position: absolute; left: calc(var(--was) * 100%); top: calc(50% + 8px); width: 7px; height: 5px; margin-left: -3px; background: var(--ink); clip-path: polygon(50% 0, 100% 100%, 0 100%); opacity: 0.55 }

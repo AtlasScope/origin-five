@@ -10,19 +10,23 @@ export type Note = Said & { subject: string; level: string }
 export type Trial = { subject: string; controlled: boolean; design: string; n: number | null; population: string; dose: string; duration: string; outcome: string; result: 'favorable' | 'null' | 'mixed' | 'adverse'; text: string; claims: string[] }
 export type Judged = Said & { grade: Grade | null }
 export type BriefNote = { form: string; job: string; use: Said & { amount: number | null; basis: string }; function: Judged; stability: Judged; handling: Judged; objection: Said; alternative: string; pilot: string }
-export type ColorPoint = { pH: number; lab: Lab; in: string; claim: string }
-/** Published CIELAB readings of one pigment against acidity. The page may draw between them, but must say when it does. */
+/** One tube in the authors' photograph. `hex` is its color there, `at` its place across the picture, `lab` what their color meter printed. */
+export type ColorPoint = { pH: number; hex: string; at: number; lab: Lab; claim: string }
+/** One drink at many acidities. The page may draw between two tubes, but must say when it does. */
 export type ColorSeries = {
   title: string; lead: string; from: number; to: number; start: number; land: number
-  media: Record<string, { label: string; detail: string }>
-  points: ColorPoint[]; drinks: { label: string; pH: number; claim: string }[]
-  odd?: { pH: number; text: string }[]; agree?: Said
+  points: ColorPoint[]; window: { from: number; to: number; label: string }
+  drinks: { label: string; pH: number; claim: string }[]; odd?: { pH: number; text: string }[]
+  photo: Said & { src: string; w: number; h: number; title: string; alt: string; by: string; url: string; license: string; licenseUrl: string }
+  meter: Said; agree: Said
+  /** Drinks measured in other labs, at other strengths. They never join the line. */
+  others: { title: string; text: string; items: { label: string; word: string; labs: Lab[]; claims: string[] }[] }
   light?: { pH: number; covered: number; lit: number; text: string; claims: string[] }
-  warning: string
+  warning: string; table: string
 }
 export type Mark = { grams: number; kind: 'rule' | 'panel' | 'trial' | 'process'; label: string; text: string; claims: string[] }
-/** How the finished product would look. `drawn` means nobody has measured or described it, so the color is ours. */
-export type Look = { hex: string; /** Set when the hue was read off published measurements at this acidity. */ pH?: number; word: string; basis: 'measured' | 'reported' | 'drawn'; text: string; claims: string[] }
+/** How the finished product would look. `photo` was read off a published photograph. `drawn` means nobody has measured or described it, so the color is ours. */
+export type Look = { hex: string; /** Set when the hue comes from the acidity series at this pH. */ pH?: number; word: string; basis: 'measured' | 'photo' | 'reported' | 'drawn'; text: string; claims: string[] }
 export type BenchItem = { ids: string[]; /** Only an average was published, so the weak lots are unknown. */ mean: boolean; nutrient: string; what: string; unit: string; low: number; high: number; lowDV: number; highDV: number }
 /**
  * One storage test. half: the day half was gone. range: half was gone somewhere in this span of samples. between: half went between two readings.

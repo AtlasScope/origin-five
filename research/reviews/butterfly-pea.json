@@ -143,6 +143,13 @@
       "now": "Flower extract. The review does not name the liquid",
       "why": "The review that reports these four figures never says what the extract was in.",
       "severity": "minor"
+    },
+    {
+      "field": "behavior.color, hook and the acidity exhibit",
+      "was": "Color taken from the color meter: the lime drink at pH 3.12 read red, and the slider ran from red to magenta",
+      "now": "Color taken from the authors' photo of the same 14 tubes: pink, then purple and violet, then blue from pH 3.54",
+      "why": "The meter read a nearly black liquid, with a lightness of 1.7 to 4.6 out of 100. The same paper prints a photo that shows other colors, and photos from four more labs agree with the photo.",
+      "severity": "wrong"
     }
   ],
   "missed": [
