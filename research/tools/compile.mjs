@@ -136,7 +136,6 @@ export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {},
   for (const k of Object.keys(rec.behavior)) rec.behavior[k].forEach((x) => see(x.claims))
   for (const k of ['human', 'safety', 'regulatory', 'places', 'supply', 'tradition']) rec[k].forEach((x) => see(x.claims))
   for (const b of Object.values(bench)) { b.marks.forEach((m) => see(m.claims)); see(b.look?.claims) }
-  review?.missed?.forEach((x) => see(x.claims))
   // A paper opened two ways (its page and its XML, say) is one source, read as well as the better reading.
   const claims = {}, sources = {}, byUrl = {}, READ = ['abstract', 'page', 'full text']
   for (const c of used) {
@@ -145,7 +144,7 @@ export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {},
     claims[c] = id === rec.claims[c].source ? rec.claims[c] : { ...rec.claims[c], source: id }
   }
   const { schema, searches, supplyFacts, claims: _c, sources: _s, ...keep } = rec
-  return { ...keep, places: rec.places.map(({ iso3, ...p }) => p), claims, sources, why, cites, bench, review, ...extra }
+  return { ...keep, places: rec.places.map(({ iso3, ...p }) => p), claims, sources, why, cites, bench, review: review && { ...review, missed: review.missed.length }, ...extra }
 }
 
 /** Typographer's quotes for everything we wrote. Verbatim source quotes are never touched. */

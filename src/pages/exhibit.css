@@ -126,7 +126,7 @@
   .inside { margin-top: 96px } .inside > .wrap, .molecules { max-width: 1480px; margin-inline: auto }
   .molecules { justify-content: flex-start; gap: 56px; padding: 0 var(--pad) } .molecules li { flex: 1 1 0; min-width: 0 } .molecules .molecule { height: 400px } .molecules.n4 { gap: 40px } .molecules.n4 .molecule { height: 320px } .molecules.n4 h3 { font-size: 23px } .molecules.n1 li { flex: 0 1 860px } .molecules.n1 .molecule { height: 520px }
   .range-grid { columns: 3; column-gap: 56px }
-  .ex-rest { max-width: 1480px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 88px; align-items: start } .part { margin-top: 64px } .part:has(#sources) { grid-column: 1 / 3 } .sources { columns: 2; column-gap: 88px } .sources li { break-inside: avoid }
+  .ex-rest { max-width: 1480px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 88px; align-items: start } .part { margin-top: 64px } .part:has(#sources), .part:has(.doubt) { grid-column: 1 / 3 } .doubt { max-width: 860px } .changes { columns: 2; column-gap: 88px } .changes li { break-inside: avoid } .sources { columns: 2; column-gap: 88px } .sources li { break-inside: avoid }
   .sheet { margin: auto 0 auto auto; height: 100%; max-height: 100%; width: 520px; border: 0; border-left: 2px solid var(--ink) } .sheet-in { padding: 20px 36px }
   .ex-next { max-width: 1200px; margin-inline: auto }
 }

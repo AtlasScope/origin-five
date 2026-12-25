@@ -237,12 +237,13 @@ function Places({ x }: { x: Exhibit }) {
 const Tradition = ({ x }: { x: Exhibit }) => (x.tradition.length ? <Part title="Long-standing food use">{x.tradition.map((t) => <p key={t.text}><strong>{t.place}.</strong> {t.text}<Cite of={t.claims} /></p>)}</Part> : null)
 const Unknown = ({ x }: { x: Exhibit }) => <Part title="What nobody knows yet" id="unknown"><ul className="unknowns">{x.unknowns.map((u) => <li key={u.text}><p>{u.text}</p><p className="small">What would settle it: {lower(u.settle)}</p></li>)}</ul></Part>
 
+const WORST = ['wrong', 'overstated', 'missing']
 function Second({ x }: { x: Exhibit }) {
-  const r = x.review, real = r?.changes.filter((c) => c.severity !== 'minor') ?? [], [shown, more] = useFirst(real, 3, 'corrections'); if (!r) return null
+  const r = x.review, real = WORST.flatMap((s) => r?.changes.filter((c) => c.severity === s) ?? []), [shown, more] = useFirst(real, 3, 'corrections'); if (!r) return null
   const minor = r.changes.length - real.length
   return (
-    <Part title="What the second reader changed">
-      <p>A second agent tried to break this record. It opened {r.sourcesOpened} sources and checked {r.claimsChecked} statements. Verdict: {r.verdict}.</p>
+    <Part title="What a skeptic changed">
+      <p>A second agent tried to break this record. It opened {r.sourcesOpened} sources, checked {r.claimsChecked} statements{r.missed ? ` and turned up ${r.missed} ${r.missed === 1 ? 'thing' : 'things'} the first had missed` : ''}. Verdict: {r.verdict}. Its lasting doubt:</p>
       <blockquote className="doubt">{r.doubt}</blockquote>
       {real.length > 0 && <ul className="changes">{shown.map((c) => <li key={c.field + c.why}><p><s>{c.was}</s> <span>{c.now}</span></p><p className="small">{c.why}</p></li>)}</ul>}{more}
       {minor > 0 && <p className="small">{minor} smaller {minor === 1 ? 'correction' : 'corrections'} are in the repository.</p>}
