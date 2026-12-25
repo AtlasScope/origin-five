@@ -52,6 +52,7 @@ export function Atlas() {
             <li key={p.id} className={p.id === focus ? 'on' : ''}>
               <button onClick={() => { by.current = 'key'; setFocus(p.id) }} onDoubleClick={() => go(href(`plant/${p.id}`))} aria-pressed={p.id === focus}>
                 <span className="data">{p.tag}</span><b>{p.name}</b><span className="small">{BY_ID[p.id].part}</span>
+                <span className="five-job">{SUMMARY[p.id].use[brief]?.job}</span>
               </button>
             </li>
           ))}

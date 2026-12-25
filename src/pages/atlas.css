@@ -80,6 +80,7 @@
   .five b { font-size: 25px; line-height: 1.05; font-weight: 600; letter-spacing: -0.01em }
   .five .data { font-size: 17px; font-weight: 640 }
   .five .on button { padding-left: 8px; background: linear-gradient(90deg, var(--ink) 3px, transparent 3px) }
+  .five-job { display: none; grid-column: 2 / 4; margin-top: 3px; font-size: 17.5px; line-height: 1.25; color: var(--ink-2) }
   .five button:hover b { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em }
   .strip { inset: auto 40px 34px auto; width: 380px }
   .card { height: 132px; grid-template-columns: 104px 1fr }
@@ -88,3 +89,5 @@
   .cab-name h3 { font-size: 25px }
 }
 @media (min-width: 1500px) { .shelf { grid-template-columns: repeat(6, 1fr) } }
+/* On a tall screen there is room to say what each of the five would do in this product. */
+@media (min-width: 1000px) and (min-height: 820px) { .five-job { display: block } .five button { padding: 11px 4px 13px 0 } }

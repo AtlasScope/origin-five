@@ -74,7 +74,8 @@ main:focus, main:focus-visible { outline: 0 }
   .top { padding-top: 24px }
   .mark { font-size: 27px }
   .nav { position: absolute; inset: 18px 40px auto auto; height: 40px; padding: 0; border: 0; background: none; gap: 6px }
-  .nav a { flex: none; padding: 0 12px; font-size: 15px }
+  /* The globe can reach up behind these words, so each one carries a little blank paper with it. */
+  .nav a { flex: none; padding: 0 12px; font-size: 15px; text-shadow: 0 0 2px var(--paper), 0 0 3px var(--paper), 0 0 5px var(--paper), 0 0 8px var(--paper), 0 0 12px var(--paper) }
   .nav a[aria-current]::before { top: auto; bottom: 3px; height: 3px; left: 12px; right: 12px; width: auto; margin: 0 }
 }
 /* A phone on its side is wide and very short, so the main links move up beside the name. */
