@@ -73,7 +73,7 @@ function Label({ x }: { x: Exhibit }) {
         <div><dt>Part used</dt><dd>{x.foodPart}</dd></div>
         <div><dt>Family</dt><dd>{x.family}</dd></div>
         {x.otherNames.length > 0 && <div><dt>Also called</dt><dd>{x.otherNames.slice(0, 4).map((n, i) => <span key={n.name}>{i > 0 && ', '}<i>{n.name}</i> ({n.where})<Cite of={n.claims} /></span>)}</dd></div>}
-        {x.first && <div><dt>Oldest sheet found</dt><dd>{x.first.year}, {x.first.place}. Collected by {x.first.collector}. <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a></dd></div>}
+        {x.first && <div><dt>Oldest pressed specimen we found</dt><dd>{x.first.date}, {x.first.place}.{x.first.collector ? ` ${x.first.collector}.` : ''}{x.first.sure ? '' : ' Probably.'} <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a>{x.first.note && <span className="small"> {x.first.note}</span>}</dd></div>}
         <div><dt>US foods naming it</dt><dd>{SUMMARY[x.id].labels === 0 ? 'None of 466,727' : `${SUMMARY[x.id].labels.toLocaleString('en-US')} of 466,727`}</dd></div>
       </dl>
       <p className="label-no data">Plate {p.no}</p>

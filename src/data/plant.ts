@@ -24,7 +24,7 @@ export type ColorSeries = {
 export type Mark = { grams: number; kind: 'rule' | 'panel' | 'trial' | 'process'; label: string; text: string; claims: string[] }
 /** How the finished product would look. `drawn` means nobody has measured or described it, so the color is ours. */
 export type Look = { hex?: string; pH?: number; word: string; basis: 'measured' | 'reported' | 'drawn'; text: string; claims: string[] }
-export type BenchItem = { id: string; nutrient: string; what: string; unit: string; low: number; high: number; lowDV: number; highDV: number }
+export type BenchItem = { ids: string[]; /** Only an average was published, so the weak lots are unknown. */ mean: boolean; nutrient: string; what: string; unit: string; low: number; high: number; lowDV: number; highDV: number }
 export type BenchData = { items: BenchItem[]; marks: Mark[]; look: Look | null }
 export type Exhibit = {
   id: string; common: string; scientific: string; family: string; foodPart: string
@@ -51,7 +51,7 @@ export type Exhibit = {
   redTeam?: { brief: BriefId; text: string; answer: string }[]
   /** Measured pigment color, when a reviewed series exists. */
   color?: ColorSeries
-  first?: { year: number; place: string; collector: string; herbarium: string; url: string; note?: string } | null
+  first?: { date: string; place: string; collector: string | null; herbarium: string; catalog: string; url: string; sure: boolean; note?: string } | null
 }
 
 const files = import.meta.glob<{ default: Exhibit }>('./plants/*.json'), held = new Map<string, Promise<Exhibit>>()

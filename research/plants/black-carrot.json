@@ -1148,7 +1148,7 @@
   {
    "subject": "finished serving",
    "controlled": true,
-   "design": "Single smoothies of purple, orange or white carrot",
+   "design": "Single smoothies of purple or orange carrot, with white carrot as the control",
    "n": 5,
    "population": "Women aged 21 to 26",
    "dose": "One smoothie. Purple and orange were matched at 10.3 mg of beta-carotene",
@@ -1157,6 +1157,7 @@
    "result": "mixed",
    "text": "Over six days, purple carrot gave 76% of the blood beta-carotene that orange carrot gave. The first 24 hours did not differ. The group was tiny, and this is an absorption test, not a test of benefit.",
    "claims": [
+    "ar-ctl",
     "ar-who",
     "ar-dose",
     "ar-auc"
@@ -1924,7 +1925,7 @@
   },
   "ber": {
    "source": "s-beren",
-   "quote": "surprisingly the two non-acylated anthocyanins, showed higher stability than the three acylated ones",
+   "quote": "showed a clear effect of acylation when stored in light, but surprisingly the two non-acylated anthocyanins, showed higher stability than the three acylated ones",
    "at": "Abstract",
    "level": "process"
   },
@@ -2495,6 +2496,12 @@
   "ar-dose": {
    "source": "s-arscott",
    "quote": "OC and PC smoothies were equalized to 10.3 mg of all-trans beta-carotene. Plasma beta-carotene was measured for 144 h following treatments.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "ar-ctl": {
+   "source": "s-arscott",
+   "quote": "assessed from an acute feeding of orange (OC) and purple (PC) carrots with white (WC) as a control",
    "at": "Abstract",
    "level": "human"
   },

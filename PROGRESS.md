@@ -6,7 +6,7 @@ Last updated 2026-12-25, 01:55 UTC. Branch `claude/practical-faraday-lm1cjh`.
 
 ## Done
 - Protocol, scoring rules and food-use gates written and committed before the first plant record (`research/PROTOCOL.md`).
-- 22 plants chosen. Eight records written so far, each statement tied to a verbatim quote and its source.
+- 24 plants chosen, two of them ordinary fruits scored as benchmarks. Eight records written so far, each statement tied to a verbatim quote and its source.
 - Tools that read papers, rules and FDA notices, check every quote against its source, and compile records for the app (`research/tools`).
 - Ranking engine with unit conversion, missing-data rules, evidence floor, robustness test, and challenge links (`src/engine`).
 - The app: atlas with a globe, exhibits with original engraved specimens and molecules, the acidity experiment, the formulation bench, ranking, blind draft, one-page pilot brief, and method page.

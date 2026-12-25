@@ -10,8 +10,8 @@
     "claims": ["fu-color", "kra-color"]
   },
   "summary": {
-    "text": "A perennial vine with blue flowers. FDA lists a filtered water extract of the dried flowers as a food color. Color is the reason to use it: the extract is mostly water and carbohydrate. The shade follows acidity, and light does more damage than heat.",
-    "claims": ["t2d-home", "cfr-id", "fr21-comp", "fu-color", "rev-light"]
+    "text": "A perennial vine with blue flowers. FDA lists a filtered water extract of the dried flowers as a food color. Color is the reason to use it: the extract is mostly water and carbohydrate. The shade follows acidity, and light fades it.",
+    "claims": ["t2d-home", "cfr-id", "fr21-comp", "fu-color", "rev-light36"]
   },
   "otherNames": [
     {"name": "Un-chan", "where": "Thailand", "claims": ["kun-name"]},
@@ -67,7 +67,7 @@
       "claims": ["name-ternate", "origin-maluku", "kew-range"]
     },
     {"place": "Thailand", "text": "Cooks color desserts with the petals. Khanom chan and khanom ralai are two of them.", "claims": ["kun-dessert"]},
-    {"place": "Malaysia", "text": "The petals color nasi kerabu, a rice dish, and rice cakes.", "claims": ["jaa-nasi"]},
+    {"place": "Malaysia", "text": "The petals color nasi kerabu, a rice dish, and rice cakes.", "claims": ["kra-nasi", "jaa-nasi"]},
     {
       "place": "Konaseema, Andhra Pradesh, India",
       "text": "The vine grows in home gardens and hedges. People drink the flower and also offer it in worship.",
@@ -426,7 +426,7 @@
     {
       "id": "light-ph36-lit",
       "what": "Pigment left at pH 3.6 under a lamp",
-      "form": "Flower extract in water",
+      "form": "Flower extract. The review does not name the liquid",
       "subject": "extract",
       "min": null,
       "max": null,
@@ -440,7 +440,7 @@
     {
       "id": "light-ph36-dark",
       "what": "Pigment left at pH 3.6, covered",
-      "form": "Flower extract in water",
+      "form": "Flower extract. The review does not name the liquid",
       "subject": "extract",
       "min": null,
       "max": null,
@@ -454,7 +454,7 @@
     {
       "id": "light-ph54-lit",
       "what": "Pigment left at pH 5.4 under a lamp",
-      "form": "Flower extract in water",
+      "form": "Flower extract. The review does not name the liquid",
       "subject": "extract",
       "min": null,
       "max": null,
@@ -468,7 +468,7 @@
     {
       "id": "light-ph54-dark",
       "what": "Pigment left at pH 5.4, covered",
-      "form": "Flower extract in water",
+      "form": "Flower extract. The review does not name the liquid",
       "subject": "extract",
       "min": null,
       "max": null,
@@ -510,30 +510,30 @@
     {
       "id": "half-dark-ph05",
       "what": "Color half-life at pH 0.5 in the dark",
-      "form": "Acid methanol petal extract in buffer",
+      "form": "Acid methanol extract of whole flowers, pH set with NaOH",
       "subject": "extract",
       "min": 5.6,
       "max": 50.9,
       "typical": null,
       "unit": "days",
       "basis": "solution",
-      "method": "Absorbance at 548 nm. Longest at 4 °C, shortest at 50 °C",
+      "method": "548 nm, read for 27 days, so longer figures are projected. Longest at 4 °C, shortest at 50 °C",
       "year": 2021,
-      "claims": ["fu-half"]
+      "claims": ["fu-half", "fu-test"]
     },
     {
       "id": "half-dark-ph7",
       "what": "Color half-life at pH 7 in the dark",
-      "form": "Acid methanol petal extract in buffer",
+      "form": "Acid methanol extract of whole flowers, pH set with NaOH",
       "subject": "extract",
       "min": 18.5,
       "max": 334.2,
       "typical": null,
       "unit": "days",
       "basis": "solution",
-      "method": "Absorbance at 576 nm. Longest at 4 °C, shortest at 50 °C",
+      "method": "576 nm, read for 27 days, so longer figures are projected. Longest at 4 °C, shortest at 50 °C",
       "year": 2021,
-      "claims": ["fu-half"]
+      "claims": ["fu-half", "fu-test"]
     },
     {
       "id": "heat-ph25",
@@ -545,9 +545,9 @@
       "typical": null,
       "unit": "hours",
       "basis": "solution",
-      "method": "Water bath, pH differential assay. Longest at 60 °C, shortest at 90 °C",
+      "method": "Projected from 5 h of heating, pH differential assay. Longest at 60 °C, shortest at 90 °C",
       "year": 2024,
-      "claims": ["yu-25-60", "yu-25-90"]
+      "claims": ["yu-25-60", "yu-25-90", "yu-test"]
     },
     {
       "id": "heat-ph35",
@@ -559,9 +559,9 @@
       "typical": null,
       "unit": "hours",
       "basis": "solution",
-      "method": "Water bath, pH differential assay. Longest at 60 °C, shortest at 90 °C",
+      "method": "Projected from 5 h of heating, pH differential assay. Longest at 60 °C, shortest at 90 °C",
       "year": 2024,
-      "claims": ["yu-35-60", "yu-35-90"]
+      "claims": ["yu-35-60", "yu-35-90", "yu-test"]
     },
     {
       "id": "heat-ph45",
@@ -573,9 +573,9 @@
       "typical": null,
       "unit": "hours",
       "basis": "solution",
-      "method": "Water bath, pH differential assay. Longest at 60 °C, shortest at 90 °C",
+      "method": "Projected from 5 h of heating, pH differential assay. Longest at 60 °C, shortest at 90 °C",
       "year": 2024,
-      "claims": ["yu-45-60", "yu-45-90"]
+      "claims": ["yu-45-60", "yu-45-90", "yu-test"]
     },
     {
       "id": "heat-ph25-80",
@@ -587,9 +587,9 @@
       "typical": 28.64,
       "unit": "hours",
       "basis": "solution",
-      "method": "Water bath, pH differential assay",
+      "method": "Projected from 5 h of heating, pH differential assay",
       "year": 2024,
-      "claims": ["yu-25-80"]
+      "claims": ["yu-25-80", "yu-test"]
     },
     {
       "id": "heat-drink",
@@ -601,9 +601,9 @@
       "typical": null,
       "unit": "min",
       "basis": "solution",
-      "method": "Water bath, pH differential assay. Longest at 60 °C, shortest at 80 °C",
+      "method": "Projected from 3 h of heating, pH differential assay. Longest at 60 °C, shortest at 80 °C",
       "year": 2022,
-      "claims": ["san-mix", "san-iso"]
+      "claims": ["san-mix", "san-iso", "san-test"]
     },
     {
       "id": "yogurt-b",
@@ -624,7 +624,7 @@
     {
       "id": "goat-milk-b",
       "what": "Blue-yellow b*, fermented goat milk",
-      "form": "Goat milk with 15% flower extract, pH 3.81 to 3.95",
+      "form": "Fermented goat milk, 15% flower extract made with 70% ethanol, no honey",
       "subject": "finished serving",
       "min": null,
       "max": null,
@@ -632,10 +632,10 @@
       "unit": "other",
       "unitText": "CIELAB units",
       "basis": "as sold",
-      "method": "Color meter, no honey added. Without the extract it read 5.30",
+      "method": "Color meter. Without the extract it read 5.30. With 15% extract and 4% honey, 0.60",
       "year": 2024,
       "converted": "The source prints this value with a minus sign.",
-      "claims": ["goa-b", "goa-ph"]
+      "claims": ["goa-b", "goa-eth", "goa-h4"]
     },
     {
       "id": "puff-130-l",
@@ -756,15 +756,15 @@
       "unit": "other",
       "unitText": "CIELAB units",
       "basis": "as sold",
-      "method": "Color meter on the cookie surface",
+      "method": "Color meter on the cookie surface. The plain cookie read 32.08",
       "year": 2024,
-      "claims": ["coo-8"]
+      "claims": ["coo-8", "coo-0"]
     }
   ],
   "behavior": {
     "color": [
       {
-        "text": "A petal extract was magenta from pH 0.5 to 3, turned purple between pH 3 and 4, and was bright blue from pH 5 to 8. A second lab saw purple to violet from pH 3 to 5 and dark blue at pH 6.",
+        "text": "A flower extract was magenta from pH 0.5 to 3, turned purple between pH 3 and 4, and was bright blue from pH 5 to 8. A second lab saw purple to violet from pH 3 to 5 and dark blue at pH 6.",
         "subject": "extract",
         "level": "process",
         "claims": ["fu-color", "kra-color"]
@@ -830,22 +830,40 @@
         "claims": ["mar-half", "mar-light", "mar-warn"]
       },
       {
-        "text": "At pH 7 two studies differ fivefold: a half-life of 47.1 days in the dark at 25 °C, and an average of 9.22 days in light at room temperature.",
+        "text": "Samples treated the same way can fade at very different speeds. After nine days in light at pH 7, four replicate samples kept from 40.42% to 89.28% of their color.",
         "subject": "extract",
         "level": "process",
-        "claims": ["fu-half", "mar-ph7", "mar-light"]
+        "claims": ["mar-reps"]
       },
       {
-        "text": "A short heat step costs little. At pH 2.5 and 80 °C, half the pigment was gone after 28.64 hours in one study, and after 261.6 minutes in another that used a drink base with sugar and vitamin C. That is more than a sixfold gap.",
+        "text": "A short heat step costs little. At pH 2.5 and 80 °C the projected half-life was 28.64 hours in one study, and 261.6 minutes in another that used a drink base with sugar and vitamin C. That is more than a sixfold gap.",
         "subject": "extract",
         "level": "process",
-        "claims": ["yu-25-80", "san-mix", "san-iso"]
+        "claims": ["yu-25-80", "yu-test", "san-mix", "san-iso", "san-test"]
+      },
+      {
+        "text": "In a 2024 comparison it outlasted two other natural colors. At pH 3 and 100 °C it lost half its pigment in 14 hours, red cabbage in 7 and hibiscus in 2. We could read only the abstract.",
+        "subject": "extract",
+        "level": "process",
+        "claims": ["per-heat"]
       },
       {
         "text": "The lime drink, at pH 3.12, held its lightness and redness for 28 days at room temperature. Its blue-yellow reading changed. The paper does not say how much light it got.",
         "subject": "finished serving",
         "level": "process",
         "claims": ["lak-store", "lak-312"]
+      },
+      {
+        "text": "A clear soda at pH 4.8 lost color over nine days at about 27 °C. At 4 to 5 °C the change was small. The paper does not say how much light the bottles got.",
+        "subject": "finished serving",
+        "level": "process",
+        "claims": ["soda-nine", "soda-store", "soda-cold", "soda-color"]
+      },
+      {
+        "text": "A 2025 study kept butterfly pea drinks for five weeks at 4, 27 and 45 °C. Pigment fell, most at the higher temperatures. We could read only the abstract, which gives no numbers.",
+        "subject": "finished serving",
+        "level": "process",
+        "claims": ["pus-five"]
       },
       {
         "text": "Five of seven Thai producers in one study pack in opaque containers to protect the color.",
@@ -862,22 +880,22 @@
         "claims": ["ext-130", "ext-150"]
       },
       {
-        "text": "Cookies baked at 140 °C for 25 minutes turned darker. With flower powder at 8% of the flour mix the meter still read on the yellow side, at b* 8.87. The authors describe a darker shade of blue at 6%.",
+        "text": "Cookies baked at 140 °C for 25 minutes turned darker. Flower powder at 8% of the flour mix took b* from 32.08 to 8.87, still on the yellow side. The authors describe a darker shade of blue at 6%.",
         "subject": "finished serving",
         "level": "process",
-        "claims": ["coo-bake", "coo-8", "coo-shift"]
+        "claims": ["coo-bake", "coo-0", "coo-8", "coo-shift"]
       },
       {
-        "text": "A water infusion held up without an oven. Air-dried wheat noodles made with it read b* -11.00 at the highest level, and the authors say they stayed blue through drying and cooking.",
+        "text": "A water infusion held up without an oven. Air-dried wheat noodles made with it read b* -11.00 at the highest level, with only 9.48 µg of pigment per gram. The authors say they stayed blue through drying and cooking.",
         "subject": "finished serving",
         "level": "process",
-        "claims": ["noo-30", "noo-blue"]
+        "claims": ["noo-30", "noo-pig", "noo-blue"]
       },
       {
-        "text": "The lime drink team thought potassium metabisulfite, a sulfite preservative, may have bleached part of the color.",
-        "subject": "finished serving",
+        "text": "Sulfite seems to do little harm. A 2024 study, read as an abstract, found a minor effect of bisulfite on this extract. The lime drink team had suspected some bleaching.",
+        "subject": "extract",
         "level": "process",
-        "claims": ["lak-kms"]
+        "claims": ["per-sulf", "lak-kms"]
       }
     ]
   },
@@ -885,7 +903,7 @@
     {
       "subject": "extract",
       "controlled": true,
-      "design": "Randomized crossover, single doses, five drinks",
+      "design": "Randomized crossover, single doses, five drinks. Registered after it ended",
       "n": 15,
       "population": "Healthy men, average age 22.5",
       "dose": "1 g or 2 g of spray-dried hot-water extract in 400 mL of water, with or without 50 g of sugar",
@@ -893,7 +911,7 @@
       "outcome": "Blood glucose and insulin after a sugar drink",
       "result": "favorable",
       "text": "Taken with 50 g of sugar, both doses lowered blood glucose at 30 and 60 minutes. Taken alone, the extract did not change fasting glucose or insulin. The powder held about 0.1% pigment, against 1.5% to 1.9% in the FDA-listed extract.",
-      "claims": ["chu-n", "chu-glu", "chu-comp", "jec-comp"]
+      "claims": ["chu-n", "chu-glu", "chu-comp", "jec-comp", "chu-reg"]
     },
     {
       "subject": "extract",
@@ -916,10 +934,10 @@
       "population": "Adults with type 2 diabetes in Andhra Pradesh, India",
       "dose": "Tea boiled from 5 g or 10 g of flowers, with metformin",
       "duration": "12 weeks",
-      "outcome": "Diabetes distress score (DDS-17)",
+      "outcome": "Protein carbonyls and urinary 5-HIAA. Distress score also reported",
       "result": "favorable",
-      "text": "After 12 weeks the two tea groups averaged 1.65 and 1.8 for distress, against 2.7 on metformin alone. There was no placebo drink. The paper gives no starting values by group, and its patient counts conflict.",
-      "claims": ["t2d-dose", "t2d-rand", "t2d-tab"]
+      "text": "The stated aim was two lab markers. Protein carbonyls were lower and urinary 5-HIAA higher on the tea. Distress averaged 1.65 and 1.8, against 2.7 on metformin alone. No placebo, no blinding described, no starting values by group, and patient counts that conflict.",
+      "claims": ["t2d-dose", "t2d-rand", "t2d-aim", "t2d-tab"]
     }
   ],
   "noHumanEvidence": null,
@@ -927,20 +945,26 @@
     {
       "topic": "Cyclotides",
       "severity": "watch",
-      "text": "These peptides occur in all tissues of the plant, and EFSA objected to the dried flower mainly because of them. The petitioner showed FDA that none were detected in the filtered extract. The form you buy matters.",
+      "text": "These peptides occur in all tissues of the plant. They were the main reason EFSA objected to selling the dried flower as a herbal tea in the EU. It accepted that cooks in Asia use the flower as a color. FDA was shown that none were detected in the filtered extract.",
       "claims": ["cyc-all", "efsa-obj", "fr21-cyc"]
     },
     {
       "topic": "Unfinished international review",
       "severity": "watch",
-      "text": "JECFA, the UN food additive panel, could not complete its safety assessment of the extract. It cited limited toxicology data.",
+      "text": "JECFA, the UN food additive panel, could not complete its safety assessment of the extract. It cited limited toxicology data, and doubt over whether the batches tested match what is sold.",
       "claims": ["jec-incomplete"]
     },
     {
       "topic": "Pregnancy and hormones",
       "severity": "watch",
-      "text": "JECFA asked for reproductive and developmental studies. It cited signs that the polyphenols enter the body, and possible estrogenic activity.",
-      "claims": ["jec-repro"]
+      "text": "JECFA asked for reproductive and developmental studies. It cited signs that the polyphenols enter the body, and possible estrogenic activity. FDA said in 2021 that it had found no data suggesting such harm.",
+      "claims": ["jec-repro", "fr21-repro"]
+    },
+    {
+      "topic": "Amount in one can",
+      "severity": "note",
+      "text": "FDA's 2025 rule puts heavy users at 467 mg of extract a day, from all listed foods together. One can at 0.9 g holds 900 mg, about twice that. In a 90-day rat study, 3,500 mg per kg of body weight a day caused no adverse effect.",
+      "claims": ["fr25-dose", "fas-soda", "fr25-rat"]
     },
     {
       "topic": "Short-term human data",
@@ -971,7 +995,7 @@
     {
       "market": "US",
       "form": "liquid-extract",
-      "use": "Coloring flavored or carbonated water and carbonated soft drinks, at good manufacturing practice levels",
+      "use": "Coloring flavored or carbonated water and fruit-flavored soft drinks, at good manufacturing practice levels",
       "status": "listed",
       "cite": "21 CFR 73.69(c); 86 FR 49230, Sep 2, 2021",
       "text": "FDA lists only the ultrafiltered liquid extract, and only as a color. It must meet the identity and purity limits in the rule. FDA concluded that it achieves its technical effect.",
@@ -1014,9 +1038,9 @@
       "use": "Dried flowers as a novel food",
       "status": "not-permitted",
       "cite": "Commission decision C(2026) 776 final, 12 Feb 2026",
-      "text": "The Commission closed the application without adding the flower to the EU list. EFSA had raised safety objections, mainly over cyclotides. An application for the extract ended the same way in 2019.",
+      "text": "The Commission closed a 2023 application without adding the flower to the EU list. EFSA had objected in 2022 to an earlier notice for herbal tea, mainly over cyclotides. An application for the extract ended the same way in 2019.",
       "briefs": [],
-      "claims": ["ec-2026", "efsa-obj", "ec-2019"]
+      "claims": ["ec-2026", "efsa-2022", "efsa-obj", "ec-2019"]
     }
   ],
   "supply": [
@@ -1049,34 +1073,34 @@
   "briefs": {
     "sparkling": {
       "form": "liquid-extract",
-      "job": "Color, magenta to violet",
+      "job": "Color, magenta to purple",
       "use": {
         "amount": 0.9,
         "basis": "notified use",
-        "text": "0.9 g of liquid extract in 360 mL. The producer told JECFA it would use at most 2,500 mg/kg in carbonated flavored drinks. FDA sets no number.",
+        "text": "0.9 g of liquid extract in 360 mL. That is the producer's top level for carbonated flavored drinks, 2,500 mg/kg, as told to JECFA. The US rule sets no number.",
         "claims": ["fas-soda", "fas-sponsor"]
       },
       "function": {
         "grade": "A",
-        "text": "FDA lists it for carbonated soft drinks. In a lime drink at pH 3.12 the meter read red, not blue. It brings color and nothing else: 0.9 g holds about 13.5 to 17 mg of pigment.",
+        "text": "FDA lists it for fruit-flavored soft drinks. In a lime drink at pH 3.12 the meter read red, not blue. It brings color and nothing else: 0.9 g holds about 13.5 to 17 mg of pigment.",
         "claims": ["cfr-drinks", "lak-312", "jec-comp"]
       },
       "stability": {
         "grade": "C",
-        "text": "A lime drink held its lightness and redness for 28 days, light not stated. Under a lamp at pH 3.6, 34.4% of the pigment was left, against 90.1% when covered. At pH 4 in light, the 95% range for half-life ran from 11 to 1,945 days. No test of the listed extract was found.",
-        "claims": ["lak-store", "rev-light36", "mar-half"]
+        "text": "A lime drink that read as nearly black held its lightness and redness for 28 days, light not stated. A soda at pH 4.8 lost color in nine days at about 27 °C. A review reports 34.4% of pigment left under a lamp at pH 3.6, and 90.1% when covered. No test of the listed extract was found.",
+        "claims": ["lak-store", "lak-312", "soda-nine", "soda-store", "soda-color", "rev-light36"]
       },
       "handling": {
         "grade": "B",
-        "text": "It arrives as a pasteurized water-based liquid, so there is nothing to dissolve or filter. Its own pH limit, 3.0 to 4.5, is close to the drink. Keep sulfite preservatives out: one drink study suspected them of bleaching the color.",
-        "claims": ["cfr-id", "cfr-ph", "lak-kms"]
+        "text": "It arrives as a pasteurized water-based liquid, so there is nothing to dissolve or filter. Its own pH limit, 3.0 to 4.5, is close to the drink.",
+        "claims": ["cfr-id", "cfr-ph"]
       },
       "objection": {
-        "text": "You pay for blue and get violet, and light takes that too. At pH 3.6 a lit extract kept 34.4% of its pigment. The only soda test we found ran nine days at pH 4.8, gentler than a citrus soda.",
-        "claims": ["fu-color", "rev-light36", "soda-color", "soda-nine"]
+        "text": "You pay for blue and get magenta or purple, and light takes that too: a review reports 34.4% of pigment left under a lamp at pH 3.6. The only soda test we found, at a gentler pH 4.8, still lost color in nine days at about 27 °C.",
+        "claims": ["fu-color", "rev-light36", "soda-color", "soda-nine", "soda-store"]
       },
       "alternative": "Black carrot or purple sweet potato color, sold under the vegetable juice rule (21 CFR 73.260), for pink to violet. Galdieria extract blue (21 CFR 73.167) is a listed blue for soft drinks.",
-      "pilot": "After eight weeks under store lighting at pH 3.0, does a clear bottle keep at least 80% of the color that a foil-wrapped bottle keeps?"
+      "pilot": "After eight weeks under store lights at pH 3.0, do all 12 clear bottles keep at least 80% of the color of their foil-wrapped twins?"
     },
     "smoothie": {
       "form": "liquid-extract",
@@ -1084,18 +1108,18 @@
       "use": {
         "amount": 0.6,
         "basis": "notified use",
-        "text": "0.6 g of liquid extract in 240 mL. The producer told JECFA it would use at most 2,500 mg/kg in still flavored drinks. FDA sets no number.",
+        "text": "0.6 g of liquid extract in 240 mL. That is the producer's top level for still flavored drinks, 2,500 mg/kg, as told to JECFA. The US rule sets no number.",
         "claims": ["fas-still", "fas-sponsor"]
       },
       "function": {
-        "grade": "B",
-        "text": "The FDA rule names smoothies. The closest tested food is fermented goat milk at pH 3.81 to 3.95: 15% flower extract moved b* from 5.30 to -2.90, a faint blue. Set yogurt at pH 4.6 gave much the same tint. Orange or red fruit would likely hide it.",
-        "claims": ["cfr-drinks", "goa-ph", "goa-b", "yog-cold", "yog-b", "yog-b0"]
+        "grade": "C",
+        "text": "The FDA rule names smoothies. The closest tests are in dairy. In fermented goat milk near pH 3.9, 15% of an ethanol flower extract moved b* from 5.30 to -2.90, a faint blue. With 4% honey it read 0.60. Set yogurt at pH 4.6 gave a similar tint. Orange or red fruit would likely hide it.",
+        "claims": ["cfr-drinks", "goa-ph", "goa-eth", "goa-b", "goa-h4", "yog-cold", "yog-b", "yog-b0"]
       },
       "stability": {
         "grade": "C",
-        "text": "In set yogurt at pH 4.6 the tint held for 21 days at 4 °C: b* stayed between -2.83 and -2.03 and lightness did not change. We found no test in a fruit smoothie or after high-pressure treatment.",
-        "claims": ["yog-b", "yog-cold", "yog-light"]
+        "text": "In set yogurt at pH 4.6 the tint weakened a little over 21 days at 4 °C: b* went from -2.83 to -2.26. We found no test in a fruit smoothie or after high-pressure treatment.",
+        "claims": ["yog-b", "yog-cold"]
       },
       "handling": {
         "grade": "B",
@@ -1107,7 +1131,7 @@
         "claims": ["fr21-comp"]
       },
       "alternative": "Blueberry puree, which colors the smoothie and also brings flavor and fiber. Galdieria extract blue (21 CFR 73.167) is listed for fruit smoothies that must look blue.",
-      "pilot": "Does a pH 4.0 fruit smoothie with 0.6 g of the listed extract hold its shade, to the eye, after high-pressure treatment and 30 days at 4 °C?"
+      "pilot": "Can people tell a pH 4.0 fruit smoothie with 0.6 g of the listed extract from a plain one, after high-pressure treatment and 30 days at 4 °C?"
     },
     "snack": {
       "form": "liquid-extract",
@@ -1115,13 +1139,13 @@
       "use": {
         "amount": 0.45,
         "basis": "notified use",
-        "text": "0.45 g of liquid extract in 30 g. The producer told JECFA it would use at most 15,000 mg/kg in starch-based snacks. FDA sets no number.",
-        "claims": ["fas-snack", "fas-sponsor"]
+        "text": "0.45 g of liquid extract in 30 g. That is the producer's top level for starch-based snacks, 15,000 mg/kg, as told to JECFA. It brings about 6.8 to 8.6 mg of pigment. The US rule sets no number.",
+        "claims": ["fas-snack", "fas-sponsor", "jec-comp"]
       },
       "function": {
         "grade": "C",
-        "text": "FDA listed it for crackers, pretzels and chips in 2025. We found no snack test of the listed extract. Flower powder at 10% made puffed cereal blue (b* -11.32), but 8% left cookies on the yellow side (8.87). A water infusion made air-dried noodles blue (-11.00).",
-        "claims": ["cfr-snacks", "ext-130", "coo-8", "noo-30"]
+        "text": "FDA listed it for crackers, pretzels and chips in 2025. We found no snack test of the listed extract. Flower powder at 10% made puffed cereal blue (b* -11.32), but 8% only took cookies from 32.08 to 8.87, still yellow. A water infusion made air-dried noodles blue (-11.00).",
+        "claims": ["cfr-snacks", "ext-130", "coo-0", "coo-8", "noo-30"]
       },
       "stability": {
         "grade": "C",
@@ -1134,8 +1158,8 @@
         "claims": ["fr21-comp", "cfr-id"]
       },
       "objection": {
-        "text": "The bluest snack test we found used 10% flower powder, a form the US rule does not cover. The listed extract tops out near 1.5%. After baking at 140 °C, cookies with 8% powder still read on the yellow side of the meter.",
-        "claims": ["ext-130", "cfr-id", "fas-snack", "coo-bake", "coo-8"]
+        "text": "We found no published test of the listed extract in a cracker, chip or puffed snack. Heat works against blue: with 8% flower powder, baked cookies still read yellow (b* 8.87), and a hotter die cut the blue in puffed cereal from -11.32 to -6.74.",
+        "claims": ["cfr-id", "coo-bake", "coo-8", "ext-130", "ext-150"]
       },
       "alternative": "Blue corn flour, which makes a blue-gray chip with no added color.",
       "pilot": "At 1.5% of the dough, does the listed extract still read as blue after a 150 °C extruder die and 12 weeks in a clear bag?"
@@ -1146,6 +1170,10 @@
     {
       "text": "How the listed extract looks and fades in a clear citrus drink. Every drink color we found comes from a lab-made or home-made infusion.",
       "settle": "An eight-week light test at pH 3.0 with color-meter readings, in clear and foil-wrapped bottles."
+    },
+    {
+      "text": "What top levels FDA's petitioner gave for soft drinks, smoothies and snacks. The rule says it received them but does not print them.",
+      "settle": "FDA's chemistry memos on exposure: June 7, 2021 (Reference 4 of the first rule) and April 21, 2025 (Reference 2 of the second). Both are in the dockets."
     },
     {
       "text": "Why matched bottles fade at such different speeds.",
@@ -1205,12 +1233,6 @@
       "at": "II. Identity",
       "level": "composition"
     },
-    "rev-light": {
-      "source": "s-vid",
-      "quote": "Anthocyanins from blue pea flowers are less stable to photo stress compared to thermal stress",
-      "at": "Section on light",
-      "level": "process"
-    },
     "jec-comp": {
       "source": "s-jecfa",
       "quote": "42–62% water, 22–43% carbohydrates, 8–12% proteins, 4–7% ash, 4–6% total polyphenols (1.5–1.9% anthocyanins and 2.0–3.6% flavonols)",
@@ -1263,6 +1285,12 @@
       "at": "Introduction",
       "level": "history"
     },
+    "kra-nasi": {
+      "source": "s-kra",
+      "quote": "BPF is traditionally used as a natural blue colorant for rice in the Malaysian dish nasi kerabu",
+      "at": "Introduction",
+      "level": "history"
+    },
     "cyc-all": {
       "source": "s-oguis",
       "quote": "cyclotides, ultra-stable macrocyclic peptides that are present in all tissues of this plant",
@@ -1272,7 +1300,7 @@
     "soda-name": {"source": "s-soda", "quote": "Pemanfaatan ekstrak bunga telang (Clitoria ternatea Linn)", "at": "Title", "level": "history"},
     "efsa-obj": {
       "source": "s-ph26",
-      "quote": "raised safety objections to the proposed marketing of dried C. ternatea flowers as a traditional food in the European Union, primarily due to uncertainties surrounding the toxicological profile of cyclotides",
+      "quote": "raised safety objections to the proposed marketing of dried C. ternatea flowers as a traditional food in the European Union, primarily due to uncertainties surrounding the toxicological profile of cyclotides and their potential exposure through herbal infusions … Although the traditional use of the flowers as a food colourant in Asian countries was acknowledged",
       "at": "Toxicology",
       "level": "regulatory"
     },
@@ -1306,6 +1334,12 @@
       "at": "Sections 2.4 and 3.3",
       "level": "process"
     },
+    "fu-test": {
+      "source": "s-fu",
+      "quote": "About 40 g flowers of C. ternatea were extracted with 400 mL 1% HCl-methanol … NaOH was used to titrate the solutions to higher pHs … Data of three independent repeats were collected until the 27th day",
+      "at": "Section 3.3",
+      "level": "process"
+    },
     "yu-25-60": {"source": "s-yu", "quote": "2.5 | 60 | 1.31 ± 0.05 h | 52.94 ± 2.41 a", "at": "Table 2", "level": "process"},
     "mar-a1": {"source": "s-mar", "quote": "ternatin A3, B4, A2, B3, A1, B2, B1, D2, and D1", "at": "Results", "level": "composition"},
     "yu-25-90": {"source": "s-yu", "quote": "2.5 | 90 | 5.00 ± 0.46 ab | 13.87 ± 1.18 i", "at": "Table 2", "level": "process"},
@@ -1313,13 +1347,19 @@
     "yu-35-90": {"source": "s-yu", "quote": "3.5 | 90 | 5.41 ± 0.59 a | 12.87 ± 1.34 i", "at": "Table 2", "level": "process"},
     "jec-incomplete": {
       "source": "s-jecfa",
-      "quote": "Because of the limited nature of the toxicological data … the Committee was unable to complete the safety assessment of butterfly pea flower extract",
+      "quote": "Because of the limited nature of the toxicological data, and the … uncertainties concerning the specifications for the commercial product and … the characterization of the test materials in the submitted toxicity studies, the … Committee was unable to complete the safety assessment of butterfly pea flower",
       "at": "Section on butterfly pea flower extract",
       "level": "regulatory"
     },
     "yu-45-60": {"source": "s-yu", "quote": "4.5 | 60 | 2.32 ± 0.24 fg | 29.88 ± 3.12 d", "at": "Table 2", "level": "process"},
     "yu-45-90": {"source": "s-yu", "quote": "4.5 | 90 | 4.66 ± 0.35 b | 14.91 ± 1.12 hi", "at": "Table 2", "level": "process"},
     "yu-25-80": {"source": "s-yu", "quote": "2.5 | 80 | 2.42 ± 0.21 fg | 28.64 ± 2.47 d", "at": "Table 2", "level": "process"},
+    "yu-test": {
+      "source": "s-yu",
+      "quote": "varying temperatures (60–90 °C), heating durations (0–5 h), and pH levels (2.5–5.5) in the water bath oscillator",
+      "at": "Section 3.6",
+      "level": "process"
+    },
     "fas-sponsor": {
       "source": "s-fas",
       "quote": "The sponsor submitted proposed maximum use levels of butterfly pea flower extract in 18 food categories that reflect possible uses in the global market",
@@ -1336,6 +1376,12 @@
       "source": "s-san",
       "quote": "kobs ×10−4 (min−1) … t1/2 (min) … Isotonic … MA … 60 … 21.70 … 319.4 … 70 … 25.70 … 269.7 … 80 … 26.50 … 261.6",
       "at": "Table 1",
+      "level": "process"
+    },
+    "san-test": {
+      "source": "s-san",
+      "quote": "incubated, in a thermostated bath, at three different temperatures (60, 70, and 80 °C) for 180 min",
+      "at": "Methods, degradation kinetics",
       "level": "process"
     },
     "yog-b": {"source": "s-yog", "quote": "BY | −2.83 | −2.54 | −2.03 | −2.26", "at": "Color table", "level": "process"},
@@ -1361,11 +1407,19 @@
       "level": "process"
     },
     "goa-ph": {"source": "s-goa", "quote": "pH decreased from 3.95 to 3.81", "at": "Results, acidity and pH", "level": "process"},
+    "goa-eth": {
+      "source": "s-goa",
+      "quote": "The resulting powder was macerated three times using 70% ethanol",
+      "at": "Methods, flower extract",
+      "level": "process"
+    },
+    "goa-h4": {"source": "s-goa", "quote": "b* | 4 | 6.80 | 5.40 | 3.00 | 0.60", "at": "Table 2, 4% honey, 0 to 15% extract", "level": "process"},
     "ext-130": {"source": "s-ext", "quote": "10% BP | 130 | 43.39 | −2.80 | −11.32", "at": "Table 3", "level": "process"},
     "ext-150": {"source": "s-ext", "quote": "150 | 41.84 | −3.35 | −6.74", "at": "Table 3", "level": "process"},
     "kun-dessert": {"source": "s-kun", "quote": "usually used in Thai dessert such as Khanom Chan and Khanom Ralai", "at": "Introduction", "level": "history"},
     "noo-30": {"source": "s-noo", "quote": "30 | Dried noodle | 46.73 | −3.95 | −11.00", "at": "Table 1", "level": "process"},
     "coo-8": {"source": "s-coo", "quote": "8% | 30.43 | 0.94 | 8.87", "at": "Table 2", "level": "process"},
+    "coo-0": {"source": "s-coo", "quote": "Control | 46.12 | 15.35 | 32.08", "at": "Table 2", "level": "process"},
     "moc-vivid": {
       "source": "s-moc",
       "quote": "Color vibrancy was assessed on a 0–100 line scale … Green 3 (61.3 ± 2.1) in the teal set … butterfly pea: 24.9 ± 1.8",
@@ -1414,11 +1468,23 @@
       "at": "Sections 2.4 and 3",
       "level": "sensory"
     },
+    "mar-reps": {
+      "source": "s-mar",
+      "quote": "the color stability of four replicate … samples at pH 7 was evaluated by storing them at room … temperature with light exposure for 9 days … color intensity (hypochromic shift) among the 4 … replicates, ranging from 40.42% to 89.28%",
+      "at": "Sections 2.2 and 3.4",
+      "level": "process"
+    },
     "cfr-ph": {
       "source": "s-cfr",
       "quote": "followed by concentration and pasteurization … pH, not less than 3.0 and not more than 4.5 at 25 °C",
       "at": "(a)(1) and (b)",
       "level": "regulatory"
+    },
+    "soda-store": {
+      "source": "s-soda",
+      "quote": "terjadi penurunan nilai pada setiap parameter … warna yang cukup besar pada penyimpanan suhu … ruang dibandingkan pada penyimpanan suhu",
+      "at": "Results, color stability of the soda",
+      "level": "process"
     },
     "lak-store": {
       "source": "s-lak",
@@ -1445,6 +1511,12 @@
       "at": "Section 3.3",
       "level": "process"
     },
+    "noo-pig": {
+      "source": "s-noo",
+      "quote": "Dried noodles with 30% CTFE had the highest total anthocyanins (9.48 μg/g)",
+      "at": "Abstract",
+      "level": "composition"
+    },
     "thai-opaque": {
       "source": "s-thai",
       "quote": "opaque packaging (5/7 cases) were consistently observed, indicating convergent operational responses to photolability constraints",
@@ -1452,6 +1524,24 @@
       "level": "market"
     },
     "lak-kms": {"source": "s-lak", "quote": "This may be due to the bleaching of anthocyanins by added KMS", "at": "Section 3.5", "level": "process"},
+    "per-heat": {
+      "source": "s-per",
+      "quote": "At pH 3 and 100 °C, the BPF was more stable, losing half of its anthocyanin concentration after 14 h, while RC and HC lost half of their color after 7 and 2 h, respectively",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "per-sulf": {
+      "source": "s-per",
+      "quote": "a first-order reaction for BPF, suggesting a minor effect of the bisulfite on this extract",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "pus-five": {
+      "source": "s-pus",
+      "quote": "stored at temperatures of 4 … 27 … and 45 … for five weeks … The level of anthocyanin is reduced, particularly when stored at higher temperatures",
+      "at": "Abstract",
+      "level": "process"
+    },
     "chu-n": {
       "source": "s-chu",
       "quote": "15 healthy men (ages 22.53 ± 0.30 years … (1) 50 g sucrose in 400 mL water; (2) 1 g CTE in 400 mL of water; (3) 2 g CTE in 400 mL of water … were measured during 3 h of administration … consumption of CTE alone did not alter plasma glucose and insulin concentration in the fasting state",
@@ -1464,6 +1554,7 @@
       "at": "Abstract",
       "level": "human"
     },
+    "chu-reg": {"source": "s-chu", "quote": "retrospectively registered", "at": "Abstract, trial registration", "level": "human"},
     "soda-nine": {"source": "s-soda", "quote": "suhu ruang (± 27 °C) dan suhu refrigerator (± 4-5 °C) selama 9 hari", "at": "Methods", "level": "process"},
     "thi-main": {
       "source": "s-thi",
@@ -1496,12 +1587,24 @@
       "at": "Sample size",
       "level": "human"
     },
+    "t2d-aim": {
+      "source": "s-t2d",
+      "quote": "assess the impact of supplementing with shankhpushpi tea or Clitoria ternatea flower extract (CTE) on changes in serum protein carbonyls and urine 5-Hydroxyindoleacetic acid (5-HIAA) levels … a significant reduction in serum protein carbonyls and an increase in urinary 5-HIAA",
+      "at": "Abstract",
+      "level": "human"
+    },
     "t2d-tab": {"source": "s-t2d", "quote": "TOTAL DDS-17 score | 2.7±0.077 | 1.65±0.08 | 1.8±0.07", "at": "Table 2", "level": "human"},
     "fr21-cyc": {
       "source": "s-fr21",
       "quote": "cyclotides identified in butterfly pea flower petals were not detected in the butterfly pea flower extract",
       "at": "III. Safety",
       "level": "regulatory"
+    },
+    "soda-cold": {
+      "source": "s-soda",
+      "quote": "At refrigerator temperature storage (4-5 °C), … the optimal beverage storage technique indicates a color change that was … close to stable",
+      "at": "Abstract",
+      "level": "process"
     },
     "jec-human": {
       "source": "s-jecfa",
@@ -1513,6 +1616,12 @@
       "source": "s-fr21",
       "quote": "extremely unlikely that the proteins in butterfly pea flower extract could act as allergens",
       "at": "III. Safety",
+      "level": "regulatory"
+    },
+    "fr21-repro": {
+      "source": "s-fr21",
+      "quote": "We also did not find any scientific data suggesting reproductive or developmental toxicity",
+      "at": "IV. Safety",
       "level": "regulatory"
     },
     "cfr-metals": {
@@ -1564,6 +1673,18 @@
       "at": "Summary",
       "level": "regulatory"
     },
+    "fr25-dose": {
+      "source": "s-fr25",
+      "quote": "the eaters-only cumulative dietary exposure to butterfly pea flower extract to be 215 milligrams/person/day (mg/p/d) at the mean and 467 mg/p/d at the 90th percentile",
+      "at": "Exposure estimate",
+      "level": "regulatory"
+    },
+    "fr25-rat": {
+      "source": "s-fr25",
+      "quote": "no observed adverse effect level (NOAEL) in the submitted 90-day study was the highest dose tested (3,500 mg/kg/d of butterfly pea flower extract)",
+      "at": "Toxicology",
+      "level": "animal"
+    },
     "ec-2026": {
       "source": "s-ec",
       "quote": "Commission Implementing Decision of 12 February 2026 terminating the procedure for authorising the placing on the market of dried flowers of Clitoria ternatea L. (NF/2023/20953) as novel food without updating the Union list of novel foods (C(2026) 776 final)",
@@ -1574,6 +1695,12 @@
       "source": "s-ec",
       "quote": "Commission Implementing Decision of 10 January 2019, terminating the application procedure with regard to the authorisation of butterfly pea flower extract as a novel food without updating the Union list of novel foods",
       "at": "List of decisions",
+      "level": "regulatory"
+    },
+    "efsa-2022": {
+      "source": "s-fp26",
+      "quote": "In its 2022 supporting publication on the notification of dried C. ternatea flowers as a traditional food from a third country, EFSA recorded safety objections",
+      "at": "Section 10",
       "level": "regulatory"
     },
     "mar-ph7": {"source": "s-mar", "quote": "which means that its half-life on … average is 9.22 days", "at": "Results", "level": "process"},
@@ -1602,7 +1729,6 @@
       "at": "Section 2",
       "level": "market"
     },
-    "yog-light": {"source": "s-yog", "quote": "the lightness of CY, GY, and BY did not change significantly during storage", "at": "Results", "level": "process"},
     "yog-taste": {
       "source": "s-yog",
       "quote": "None of the treatments showed a significant difference in evaluated sensory parameters compared with the CY",
@@ -1842,6 +1968,27 @@
       "read": "page",
       "title": "Safety evaluation of certain food additives: prepared by the ninety-ninth meeting of JECFA (WHO Food Additives Series 90)",
       "year": 2024
+    },
+    "s-per": {
+      "type": "journal",
+      "ref": "39216453",
+      "read": "abstract",
+      "title": "Exploring acylated anthocyanin-based extracts as a natural alternative to synthetic food dyes: Stability and application insights",
+      "year": 2024
+    },
+    "s-pus": {
+      "type": "journal",
+      "ref": "https://doaj.org/api/articles/115189fbc84a4460aeb4351332e7602d",
+      "read": "abstract",
+      "title": "Comparative analysis of phytochemical properties in preserved and non-preserved butterfly pea flower beverages during storage",
+      "year": 2025
+    },
+    "s-fp26": {
+      "type": "review",
+      "ref": "PMC13719572",
+      "read": "page",
+      "title": "Clitoria ternatea as a phytopharmacological resource: plant metabolites, mechanistic evidence, translational prospects, and safety considerations",
+      "year": 2026
     }
   },
   "searches": [
@@ -1857,6 +2004,10 @@
     "Against safety. Europe PMC: Clitoria ternatea AND (EFSA OR \"novel food\" OR cyclotide) (39 records); JECFA reports 99 and 102",
     "FDA GRAS notice inventory: Clitoria, butterfly pea (none, file dated 12/17/2026)",
     "Federal Register API: butterfly pea flower extract (2 final rules)",
-    "Web, Thai and English: planted area, output and tonnage of butterfly pea in Thailand and India (no official figure)"
+    "Web, Thai and English: planted area, output and tonnage of butterfly pea in Thailand and India (no official figure)",
+    "Second reader, against shelf life. Europe PMC: (Clitoria OR \"butterfly pea\") AND (light OR photostability OR photodegradation) AND (beverage OR drink) AND (storage OR \"shelf life\") AND anthocyanin (58 records)",
+    "Second reader, against use in soda. Europe PMC: (Clitoria OR \"butterfly pea\") AND (\"carbonated\" OR soda OR \"soft drink\" OR \"sports drink\" OR \"isotonic\") AND stability (29 records)",
+    "Second reader. Europe PMC: TITLE:(\"butterfly pea\" OR Clitoria) AND (beverage OR drink OR juice OR kombucha OR lemonade) (43 records, one five-week storage test added)",
+    "Second reader, against safety. JECFA 102nd meeting summary, June 2026 (butterfly pea not taken up)"
   ]
 }

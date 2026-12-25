@@ -98,6 +98,19 @@ Fixed on 2026-12-25, before the first plant record was finished.
 
 **What would change our mind.** A red team attacks each of the five after the ranking is computed. Its objections are published. If an objection shows that a fact is wrong, the record changes and the ranking is recomputed. The weights and rules above do not change to rescue a favorite.
 
+## Clarifications
+
+Added on 2026-12-25, after eight records were drafted and before anything was scored. The researchers found wording that two readers could take two ways. These settle it. No weight, anchor or threshold changed.
+
+1. **A rule shows permission, not performance.** Grade A from a regulation or an FDA letter applies to the food-use gate and to the amount per serving. Function, Stability and Handling need a test to earn A or B.
+2. **A genus is not a species.** A rule that lists a whole genus opens the gate only if the plant already sat in that genus when the rule was written, or an agency says it is covered. Otherwise the use is held as `other-use`.
+3. **FDA's letter decides, not its summary row.** FDA's inventory entry can differ from the letter behind it. For cacao pulp it still lists a use the letter says was dropped. A use that appears only in the entry, or in later correspondence we could not open, is held as `other-use` until someone reads the letter.
+4. **A pesticide limit is not a food-use basis.** A crop listed in 40 CFR 180 stays `crop-only`.
+5. **Pool the studies.** When several studies measured one nutrient in the same form, Delivery uses the lowest value of all of them. If only an average was published, it is used and graded no better than C.
+6. **Convert out loud.** A value per 100 mL needs a density and a dry-weight value needs a moisture. The conversion is written in `serving.json`, or the build stops.
+7. **What counts as a trial.** Single-dose studies, sugar-response tests, studies without a control and studies too small to show an effect count as acute or uncontrolled, whatever they found.
+8. **Conditions travel with the number.** A stability result keeps its pH, light, temperature, time and package. A result from much gentler conditions than the brief cannot earn 4.
+
 ## Record format
 
 See `tools/validate.mjs` for the enforced schema and `plants/butterfly-pea.json` for a worked example.

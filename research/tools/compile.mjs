@@ -7,13 +7,15 @@ import { fileURLToPath, pathToFileURL } from 'node:url'
 import { delivery, gate, human, openField, supply } from '../../src/engine/criteria.ts'
 import { originFive } from '../../src/engine/robust.ts'
 import { BRIEFS, DEFAULTS } from '../../src/engine/types.ts'
-import { DAILY_VALUE, percentDV } from '../../src/engine/units.ts'
+import { DAILY_VALUE, mass, per100g, percentDV } from '../../src/engine/units.ts'
 import { ROSTER } from '../../src/data/roster.ts'
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..'), R = join(ROOT, 'research'), OUT = join(ROOT, 'src/data')
 const read = (p, or) => (existsSync(p) ? JSON.parse(readFileSync(p, 'utf8')) : or)
 const fmt = (n) => (n >= 100 ? Math.round(n).toLocaleString('en-US') : String(+n.toPrecision(3)))
+const lower = (s) => (/^[A-Z][a-z]/.test(s) ? s[0].toLowerCase() + s.slice(1) : s)
 const people = (n) => (n === 1 ? 'One' : n === 2 ? 'Two' : n === 3 ? 'Three' : n === 4 ? 'Four' : n === 5 ? 'Five' : String(n))
+const VOLUME = { 'g/L': 0.1, 'mg/L': 1e-4, 'mg/100 mL': 1e-3 }
 const MASS = new Set(['g/100 g', 'mg/100 g', 'µg/100 g', 'mg/g', 'µg/g', 'mg/kg', 'g/kg', '%', 'ppm'])
 
 /** The US document that decides whether this form may be used in this product. An open one wins, then the closest miss. */
@@ -25,20 +27,60 @@ export function gateFor(rec, brief) {
   return best ? gate(best.status, best.cite) : gate('none-found', 'No US document found for this form')
 }
 
-/** Best nutrient in one serving at the low end of what was measured in the same form. */
+/** What one mapped row says per 100 g as used. Values per volume need a density, and dry-weight values need the moisture; without them the build stops. */
+function asUsed(rec, m, how) {
+  let k = 1, unit = m.unit
+  if (VOLUME[unit]) { if (!(how.density > 0.7 && how.density < 1.6)) throw new Error(`${rec.id}: ${m.id} is per volume and needs a density in serving/${rec.id}.json`); k = VOLUME[unit] / how.density; unit = 'g/100 g' }
+  else if (!MASS.has(unit)) throw new Error(`${rec.id}: ${m.id} is in ${unit}, which is not a nutrient concentration`)
+  if (m.basis === 'dry') { if (typeof how.moisture !== 'number') throw new Error(`${rec.id}: ${m.id} is on dry weight and needs the moisture in serving/${rec.id}.json`); k *= 1 - how.moisture / 100 }
+  const g = (v) => per100g(v * k, unit), low = m.min ?? m.typical ?? m.max, high = m.max ?? m.typical ?? m.min
+  return { low: g(low), high: g(high), mean: m.min == null }
+}
+/**
+ * Nutrients in one serving of the form this product uses. Every mapped study of a nutrient is pooled:
+ * the weakest lot sets the low end and the strongest sets the high end, so mapping a flattering study can never raise a score.
+ */
 export function best(rec, brief, map) {
-  const b = rec.briefs[brief], grams = b?.use.amount, items = []
-  for (const id of map?.same ?? []) {
-    const m = rec.measurements.find((x) => x.id === id); if (!m?.nutrient || !MASS.has(m.unit) || grams == null) continue
-    const low = m.min ?? m.typical ?? m.max, high = m.max ?? m.typical ?? m.min
-    items.push({ id, nutrient: m.nutrient, what: DAILY_VALUE[m.nutrient].label, unit: m.unit, low, high, lowDV: percentDV(m.nutrient, low, m.unit, grams), highDV: percentDV(m.nutrient, high, m.unit, grams) })
+  const grams = rec.briefs[brief]?.use.amount, by = {}
+  if (grams == null) return []
+  for (const [id, how] of map?.same ?? []) {
+    const m = rec.measurements.find((x) => x.id === id); if (!m?.nutrient) throw new Error(`${rec.id}: ${id} in serving/${rec.id}.json is not a nutrient measurement`)
+    const v = asUsed(rec, m, how), n = (by[m.nutrient] ??= { ids: [], low: Infinity, high: 0, mean: false })
+    if (v.low < n.low) { n.low = v.low; n.mean = v.mean } n.high = Math.max(n.high, v.high); n.ids.push(id)
   }
-  return items.sort((x, y) => y.lowDV - x.lowDV)
+  return Object.entries(by).map(([nutrient, n]) => {
+    const { label, unit } = DAILY_VALUE[nutrient], k = mass(1, 'g', unit)
+    return { ids: n.ids, nutrient, what: label, unit: `${unit}/100 g`, low: tidy(n.low * k), high: tidy(n.high * k), mean: n.mean, lowDV: tidy(percentDV(nutrient, n.low, 'g/100 g', grams)), highDV: tidy(percentDV(nutrient, n.high, 'g/100 g', grams)) }
+  }).sort((x, y) => y.lowDV - x.lowDV)
+}
+const tidy = (n) => +n.toPrecision(6)
+const SERVE = { sparkling: 360, smoothie: 240, snack: 30 }
+/** Every fault in an evidence map, in words. */
+export function mapFaults(rec, map) {
+  const out = [], forms = [...rec.forms.map((f) => f.id), 'other'], cited = (p, list, need = true) => { if (need && !list?.length) out.push(`${p}: needs a claim`); for (const c of list ?? []) if (!rec.claims[c]) out.push(`${p}: unknown claim ${c}`) }
+  const text = (p, v, max) => { if (typeof v !== 'string' || !v.trim()) out.push(`${p}: text required`); else if (v.length > max) out.push(`${p}: ${v.length} characters, limit ${max}`); else if (/\u2014/.test(v)) out.push(`${p}: no em dashes`) }
+  if (map.id !== rec.id) out.push('id does not match')
+  for (const h of rec.human) if (!map.trials?.some((t) => h.claims.includes(t.claim))) out.push(`human study not mapped: ${h.claims[0]} (${h.text.slice(0, 60)}...)`)
+  for (const t of map.trials ?? []) {
+    const p = `trials ${t.claim}`; if (!rec.human.some((h) => h.claims.includes(t.claim))) out.push(`${p}: no human study cites this claim`)
+    if (!forms.includes(t.form)) out.push(`${p}: form "${t.form}" is not one of ${forms.join(', ')}`); if (!['repeated', 'acute', 'uncontrolled', 'tiny'].includes(t.kind)) out.push(`${p}: kind`); if (t.grams !== null && !(t.grams > 0)) out.push(`${p}: grams of this form per day, or null`); text(`${p} why`, t.why, 160)
+  }
+  for (const m of rec.measurements) if (m.nutrient && !(m.id in (map.measures ?? {}))) out.push(`nutrient row not mapped: ${m.id} (${m.form})`)
+  for (const [id, f] of Object.entries(map.measures ?? {})) { const m = rec.measurements.find((x) => x.id === id), how = typeof f === 'string' ? { form: f } : f; if (!m?.nutrient) { out.push(`measures ${id}: not a nutrient measurement`); continue } if (!forms.includes(how.form)) out.push(`measures ${id}: form "${how.form}"`); if (how.form !== 'other') try { asUsed(rec, m, how) } catch (e) { out.push(e.message) } }
+  if (!['B', 'C', 'D'].includes(map.supplyGrade)) out.push('supplyGrade: B statistics, C journal or agency statement, D trade source'); text('supplyWhy', map.supplyWhy, 160)
+  for (const b of BRIEFS) {
+    const x = map.briefs?.[b]; if (!rec.briefs[b]) { if (x) out.push(`briefs.${b}: the record has no such brief`); continue } if (!x) { out.push(`briefs.${b}: missing`); continue }
+    if (!Array.isArray(x.marks) || x.marks.length > 5) out.push(`briefs.${b}.marks: a list of up to five`)
+    for (const [i, m] of (x.marks ?? []).entries()) { const p = `briefs.${b}.marks[${i}]`; if (!(m.grams > 0 && m.grams <= SERVE[b])) out.push(`${p}: grams per serving`); if (!['rule', 'panel', 'trial', 'process'].includes(m.kind)) out.push(`${p}: kind`); text(`${p}.label`, m.label, 36); text(`${p}.text`, m.text, 240); cited(p, m.claims) }
+    const l = x.look; if (!l) { out.push(`briefs.${b}.look: missing`); continue } if (!/^#[0-9a-f]{6}$/i.test(l.hex ?? '') && typeof l.pH !== 'number') out.push(`briefs.${b}.look: hex color needed`)
+    if (!['measured', 'reported', 'drawn'].includes(l.basis)) out.push(`briefs.${b}.look.basis`); text(`briefs.${b}.look.word`, l.word, 28); text(`briefs.${b}.look.text`, l.text, 220); cited(`briefs.${b}.look`, l.claims, l.basis !== 'drawn')
+  }
+  return out
 }
 /** Turn one plant's evidence map into what the computed criteria need for one brief. The rules are in PROTOCOL.md; the map only says which study used which form. */
 export function mapFor(rec, brief, map) {
   const b = rec.briefs?.[brief]; if (!b || !map) return null
-  const missing = rec.human.filter((h) => !map.trials.some((t) => h.claims.includes(t.claim))); if (missing.length) throw new Error(`${rec.id}: ${missing.length} human studies are not mapped (${missing.map((h) => h.claims[0]).join(', ')})`)
+  const faults = mapFaults(rec, map); if (faults.length) throw new Error(`${rec.id}: ${faults.join('; ')}`)
   const use = b.use.amount, form = b.form, s = { sameForm: 0, sameFavorable: 0, relatedForm: 0, relatedFavorable: 0, other: 0, fits: null, searched: true }
   for (const h of rec.human) {
     const t = map.trials.find((q) => h.claims.includes(q.claim))
@@ -47,7 +89,8 @@ export function mapFor(rec, brief, map) {
     if (t.form !== form) { s.relatedForm++; s.relatedFavorable += good } else { s.sameForm++; s.sameFavorable += good; if (good && t.grams != null && use != null) s.fits = s.fits === true || t.grams <= 2 * use }
   }
   const here = map.briefs?.[brief] ?? {}
-  return { same: Object.entries(map.measures).filter(([, f]) => f === form).map(([m]) => m), human: s, supplyGrade: map.supplyGrade, marks: here.marks ?? [], look: here.look ?? null }
+  const same = Object.entries(map.measures).map(([m, f]) => [m, typeof f === 'string' ? { form: f } : f]).filter(([, f]) => f.form === form)
+  return { same, human: s, supplyGrade: map.supplyGrade, marks: here.marks ?? [], look: here.look ?? null }
 }
 const readGrade = (rec, claims) => (claims.every((c) => rec.sources[rec.claims[c].source].read !== 'abstract') ? 'B' : 'C')
 
@@ -55,10 +98,11 @@ export function cellsFor(rec, brief, rated, map, labels) {
   const b = rec.briefs?.[brief]; if (!b || !rated) return { cells: null, why: {} }
   const why = {}, cell = (k) => { why[k] = rated[k].why; return { points: rated[k].points, grade: rated[k].points === null ? null : rated[k].grade } }
   const cells = { function: cell('function'), stability: cell('stability'), handling: cell('handling') }
-  const top = best(rec, brief, map)[0], m = top && rec.measurements.find((x) => x.id === top.id)
-  cells.delivery = delivery(top ? top.lowDV : null, m ? readGrade(rec, m.claims) : null, b.use.basis)
+  const top = best(rec, brief, map)[0], rows = top ? rec.measurements.filter((x) => top.ids.includes(x.id)) : []
+  // A single published average hides the weak lots, so it cannot earn better than C.
+  cells.delivery = delivery(top ? top.lowDV : null, top ? (top.mean ? 'C' : readGrade(rec, rows.flatMap((m) => m.claims))) : null, b.use.basis)
   why.delivery = !top ? (b.use.amount == null ? 'Nobody has published a workable amount, so nutrients per serving cannot be worked out.' : 'No nutrient has been measured in the form this product would use.')
-    : `${fmt(b.use.amount)} g brings at least ${top.lowDV < 1 ? 'under 1%' : `${fmt(top.lowDV)}%`} of a Daily Value of ${top.what.toLowerCase()}, using the lowest lot measured.`
+    : `${fmt(b.use.amount)} g brings ${top.lowDV < 1 ? 'under 1%' : `${top.mean ? 'about' : 'at least'} ${fmt(top.lowDV)}%`} of a Daily Value of ${lower(top.what)}, using ${top.mean ? 'the only average published' : 'the lowest value measured'}.`
   const h = map?.human; cells.human = h ? human(h) : { points: null, grade: null }
   why.human = h ? humanWhy(h) : 'Not searched.'
   const f = rec.supplyFacts; cells.supply = supply(f, map?.supplyGrade ?? 'D'); why.supply = supplyWhy(f)
@@ -116,6 +160,8 @@ function sourceFor(s, lib) {
   return { type: s.type, ref: s.ref, read: s.read, title: l.title ?? s.title, year: l.year ?? s.year ?? null, url: l.url ?? '', ...(l.by && { by: l.by }), ...(l.where && { where: l.where.replace(/\s*\(.*\)$/, '').replace(/\.$/, '') }), ...(l.doi && { doi: l.doi }), ...(l.retracted && { retracted: true }) }
 }
 
+const sheet = (s) => s ? { date: s.date, place: s.place, collector: s.collector, herbarium: s.herbarium, catalog: s.catalog, url: s.url, sure: s.sure, ...(s.note && { note: s.note }) } : null
+
 /** What the second readers did, for the method page. The most serious corrections come first. */
 function methodFor(reviews) {
   const rank = ['wrong', 'overstated', 'missing', 'minor'], all = reviews.flatMap((r) => r.changes.map((c) => ({ id: r.id, severity: c.severity, field: c.field, why: curl(c.why) })))
@@ -125,17 +171,17 @@ function methodFor(reviews) {
 }
 
 export function compile() {
-  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), serving = read(join(R, 'serving.json'), {}), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), {}), team = read(join(R, 'redteam.json'), {}), color = read(join(R, 'color.json'), {})
+  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), color = read(join(R, 'color.json'), {})
   const files = {}, plants = [], seen = new Set(), reviews = []; let claims = 0
   for (const { id } of ROSTER) {
     const p = join(R, 'plants', `${id}.json`); if (!existsSync(p)) continue
-    const rec = JSON.parse(readFileSync(p, 'utf8')), review = read(join(R, 'reviews', `${id}.json`), null), labels = market[id].labels, by = {}, why = {}, bench = {}
+    const rec = JSON.parse(readFileSync(p, 'utf8')), review = read(join(R, 'reviews', `${id}.json`), null), map = read(join(R, 'serving', `${id}.json`), null), labels = market[id].labels, by = {}, why = {}, bench = {}
     for (const b of BRIEFS) {
-      const map = mapFor(rec, b, serving[id]), c = cellsFor(rec, b, ratings.cells[id]?.[b], map, labels); by[b] = c.cells; why[b] = c.why
-      if (rec.briefs[b] && map) bench[b] = { items: best(rec, b, map).slice(0, 3), marks: map.marks.map((m) => ({ ...m, grams: +m.grams })).sort((p, q) => p.grams - q.grams), look: map.look }
+      const m = mapFor(rec, b, map), c = cellsFor(rec, b, ratings.cells[id]?.[b], m, labels); by[b] = c.cells; why[b] = c.why
+      if (rec.briefs[b] && m) bench[b] = { items: best(rec, b, m).slice(0, 3), marks: m.marks.map((k) => ({ ...k, grams: +k.grams })).sort((p, q) => p.grams - q.grams), look: m.look }
     }
     rec.compounds = rec.compounds.map((c) => ({ ...c, ...(shapes[id]?.[c.name] && { shape: shapes[id][c.name] }) }))
-    const x = exhibitFor(rec, { review, lib, why, bench, extra: { first: first[id] ?? null, ...(team[id] && { redTeam: team[id] }) } })
+    const x = exhibitFor(rec, { review, lib, why, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }) } })
     if (color[id]) addColor(x, color[id], lib)
     if (review) reviews.push(review)
     files[`plants/${id}.json`] = typeset(x); claims += Object.keys(x.claims).length; Object.values(x.sources).forEach((s) => seen.add(s.ref))
@@ -149,6 +195,23 @@ export function compile() {
   return files
 }
 
+/** One plant on its own: faults in its map, then what the published rules make of it. Writes nothing. */
+function showOne(id) {
+  const rec = JSON.parse(readFileSync(join(R, 'plants', `${id}.json`), 'utf8')), map = read(join(R, 'serving', `${id}.json`), null), labels = read(join(R, 'market.json')).plants[id].labels
+  if (!map) return console.log(`No research/serving/${id}.json yet`), 1
+  const faults = mapFaults(rec, map); if (faults.length) return faults.forEach((f) => console.log('ERROR', f)), 1
+  const blank = { points: null, grade: null, why: '' }
+  for (const b of BRIEFS) {
+    if (!rec.briefs[b]) { console.log(`${b}: not used`); continue }
+    const m = mapFor(rec, b, map), { cells, why } = cellsFor(rec, b, { function: blank, stability: blank, handling: blank }, m, labels), g = gateFor(rec, b)
+    console.log(`\n${b} (${rec.briefs[b].form}, ${rec.briefs[b].use.amount ?? 'no amount'} g)\n  food use: ${g.state}, ${g.status}, ${g.cite}`)
+    for (const k of ['delivery', 'human', 'supply', 'open']) console.log(`  ${k}: ${cells[k].points === null ? 'unknown' : +cells[k].points.toFixed(2)} ${cells[k].grade ?? ''}  ${why[k]}`)
+    for (const i of best(rec, b, m)) console.log(`    ${i.what}: ${fmt(i.low)} to ${fmt(i.high)} ${i.unit}, ${fmt(i.lowDV)}% to ${fmt(i.highDV)}% of a Daily Value${i.mean ? ' (average only)' : ''}`)
+  }
+  return 0
+}
+
+if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href && process.argv.includes('--plant')) process.exit(showOne(process.argv[process.argv.indexOf('--plant') + 1]))
 if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const files = compile(), check = process.argv.includes('--check'); let stale = 0
   mkdirSync(join(OUT, 'plants'), { recursive: true })
