@@ -1,0 +1,641 @@
+{
+ "source": "USDA FoodData Central Branded Foods",
+ "release": "2026-10-29",
+ "barcodes": 466727,
+ "plants": {
+  "butterfly-pea": {
+   "pattern": "butterfly[ -]?pea|blue pea flower|clitoria",
+   "labels": 15,
+   "owners": 10,
+   "categories": [
+    [
+     "Iced & Bottle Tea",
+     5
+    ],
+    [
+     "Sweet Spreads",
+     4
+    ],
+    [
+     "Other Drinks",
+     3
+    ],
+    [
+     "Biscuits/Cookies",
+     1
+    ],
+    [
+     "Energy, Protein & Muscle Recovery Drinks",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "butterfly pea",
+     15
+    ]
+   ]
+  },
+  "baobab": {
+   "pattern": "baobab|adansonia",
+   "labels": 168,
+   "owners": 79,
+   "categories": [
+    [
+     "Energy, Protein & Muscle Recovery Drinks",
+     30
+    ],
+    [
+     "Snack, Energy & Granola Bars",
+     27
+    ],
+    [
+     "Chocolate",
+     15
+    ],
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     14
+    ],
+    [
+     "Meal Replacement Supplements",
+     13
+    ]
+   ],
+   "matched": [
+    [
+     "baobab",
+     168
+    ]
+   ]
+  },
+  "finger-lime": {
+   "pattern": "finger ?lime|citrus australasica|caviar lime",
+   "labels": 0,
+   "owners": 0,
+   "categories": [],
+   "matched": []
+  },
+  "black-carrot": {
+   "pattern": "(black|purple) carrot",
+   "labels": 1695,
+   "owners": 543,
+   "categories": [
+    [
+     "Candy",
+     431
+    ],
+    [
+     "Yogurt",
+     209
+    ],
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     141
+    ],
+    [
+     "Soda",
+     79
+    ],
+    [
+     "not stated",
+     69
+    ]
+   ],
+   "matched": [
+    [
+     "black carrot",
+     1203
+    ],
+    [
+     "purple carrot",
+     497
+    ]
+   ]
+  },
+  "sea-buckthorn": {
+   "pattern": "sea ?-?buck ?thorn|hippophae",
+   "labels": 27,
+   "owners": 17,
+   "categories": [
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     8
+    ],
+    [
+     "Wholesome Snacks",
+     4
+    ],
+    [
+     "Chocolate",
+     3
+    ],
+    [
+     "Powdered Drinks",
+     3
+    ],
+    [
+     "Other Drinks",
+     2
+    ]
+   ],
+   "matched": [
+    [
+     "sea buckthorn",
+     24
+    ],
+    [
+     "seabuckthorn",
+     3
+    ]
+   ]
+  },
+  "cacao-pulp": {
+   "pattern": "(cacao|cocoa) ?(fruit)? ?(pulp|juice)|(cacao|cocoa) ?fruit",
+   "labels": 25,
+   "owners": 9,
+   "categories": [
+    [
+     "Chocolate",
+     6
+    ],
+    [
+     "Cereal",
+     5
+    ],
+    [
+     "Other Drinks",
+     5
+    ],
+    [
+     "Popcorn, Peanuts, Seeds & Related Snacks",
+     4
+    ],
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     2
+    ]
+   ],
+   "matched": [
+    [
+     "cacao fruit",
+     13
+    ],
+    [
+     "cacao juice",
+     8
+    ],
+    [
+     "cocoa pulp",
+     2
+    ],
+    [
+     "cacao fruit juice",
+     1
+    ],
+    [
+     "cacao pulp",
+     1
+    ]
+   ]
+  },
+  "purple-sweet-potato": {
+   "pattern": "purple sweet ?potato|okinawan? sweet ?potato|sweet ?potato \\(purple",
+   "labels": 221,
+   "owners": 126,
+   "categories": [
+    [
+     "Candy",
+     69
+    ],
+    [
+     "Chips, Pretzels & Snacks",
+     51
+    ],
+    [
+     "not stated",
+     12
+    ],
+    [
+     "Non Alcoholic Beverages  Ready to Drink",
+     8
+    ],
+    [
+     "Non Alcoholic Beverages – Ready to Drink",
+     8
+    ]
+   ],
+   "matched": [
+    [
+     "purple sweet potato",
+     220
+    ],
+    [
+     "sweet potato (purple",
+     1
+    ]
+   ]
+  },
+  "tart-cherry": {
+   "pattern": "(tart|sour|montmorency|red tart) (pitted )?(red )?cherr|cherr(y|ies) \\((tart|sour|montmorency)",
+   "labels": 1010,
+   "owners": 530,
+   "categories": [
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     166
+    ],
+    [
+     "Popcorn, Peanuts, Seeds & Related Snacks",
+     144
+    ],
+    [
+     "Wholesome Snacks",
+     99
+    ],
+    [
+     "Snack, Energy & Granola Bars",
+     64
+    ],
+    [
+     "Jam, Jelly & Fruit Spreads",
+     57
+    ]
+   ],
+   "matched": [
+    [
+     "tart cherr",
+     489
+    ],
+    [
+     "sour cherr",
+     175
+    ],
+    [
+     "red tart cherr",
+     147
+    ],
+    [
+     "red tart pitted cherr",
+     97
+    ],
+    [
+     "montmorency cherr",
+     47
+    ],
+    [
+     "cherries (tart",
+     40
+    ]
+   ]
+  },
+  "jagua": {
+   "pattern": "jagua|genipa|genipin|huito",
+   "labels": 98,
+   "owners": 38,
+   "categories": [
+    [
+     "Biscuits/Cookies",
+     24
+    ],
+    [
+     "not stated",
+     20
+    ],
+    [
+     "Breads & Buns",
+     11
+    ],
+    [
+     "Non Alcoholic Beverages  Ready to Drink",
+     11
+    ],
+    [
+     "Pasta by Shape & Type",
+     10
+    ]
+   ],
+   "matched": [
+    [
+     "huito",
+     92
+    ],
+    [
+     "jagua",
+     5
+    ],
+    [
+     "genipa",
+     1
+    ]
+   ]
+  },
+  "grains-of-paradise": {
+   "pattern": "grains? of paradise|aframomum|guinea pepper|melegueta",
+   "labels": 5,
+   "owners": 6,
+   "categories": [
+    [
+     "Herbs & Spices",
+     2
+    ],
+    [
+     "Jam, Jelly & Fruit Spreads",
+     1
+    ],
+    [
+     "Other Drinks",
+     1
+    ],
+    [
+     "Soda",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "grains of paradise",
+     5
+    ]
+   ]
+  },
+  "yerba-santa": {
+   "pattern": "yerba santa|eriodictyon",
+   "labels": 0,
+   "owners": 0,
+   "categories": [],
+   "matched": []
+  },
+  "miracle-fruit": {
+   "pattern": "miracle (fruit|berr)|miraculin|synsepalum",
+   "labels": 0,
+   "owners": 0,
+   "categories": [],
+   "matched": []
+  },
+  "water-lentil": {
+   "pattern": "water lentil|duckweed|lemna|wolffia|lentein|mankai",
+   "labels": 0,
+   "owners": 0,
+   "categories": [],
+   "matched": []
+  },
+  "breadfruit": {
+   "pattern": "bread ?fruit|artocarpus altilis|\\bulu flour",
+   "labels": 4,
+   "owners": 4,
+   "categories": [
+    [
+     "Chocolate",
+     1
+    ],
+    [
+     "Crackers & Biscotti",
+     1
+    ],
+    [
+     "Frozen Fruit & Fruit Juice Concentrates",
+     1
+    ],
+    [
+     "Pickles, Olives, Peppers & Relishes",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "breadfruit",
+     4
+    ]
+   ]
+  },
+  "canary-seed": {
+   "pattern": "canary ?seed|phalaris canariensis",
+   "labels": 1,
+   "owners": 1,
+   "categories": [
+    [
+     "Energy, Protein & Muscle Recovery Drinks",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "canary seed",
+     1
+    ]
+   ]
+  },
+  "kokum": {
+   "pattern": "kokum|garcinia indica",
+   "labels": 14,
+   "owners": 11,
+   "categories": [
+    [
+     "Cookies & Biscuits",
+     7
+    ],
+    [
+     "Chocolate",
+     4
+    ],
+    [
+     "Candy",
+     2
+    ],
+    [
+     "Canned Tuna",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "kokum",
+     14
+    ]
+   ]
+  },
+  "gac": {
+   "pattern": "\\bgac\\b|momordica cochinchinensis|baby jackfruit",
+   "labels": 1,
+   "owners": 2,
+   "categories": [
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "gac",
+     1
+    ]
+   ]
+  },
+  "haskap": {
+   "pattern": "haskap|honey ?berr(y|ies)|lonicera caerulea|blue honeysuckle",
+   "labels": 1,
+   "owners": 2,
+   "categories": [
+    [
+     "Yogurt",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "honeyberries",
+     1
+    ]
+   ]
+  },
+  "roxburgh-rose": {
+   "pattern": "roxburgh|\\bcili\\b|chestnut rose|rosa roxb",
+   "labels": 6,
+   "owners": 1,
+   "categories": [
+    [
+     "Snack, Energy & Granola Bars",
+     6
+    ]
+   ],
+   "matched": [
+    [
+     "rosa roxb",
+     6
+    ]
+   ]
+  },
+  "kakadu-plum": {
+   "pattern": "kakadu plum|terminalia ferdinandiana|gubinge",
+   "labels": 2,
+   "owners": 2,
+   "categories": [
+    [
+     "Other Drinks",
+     2
+    ]
+   ],
+   "matched": [
+    [
+     "kakadu plum",
+     2
+    ]
+   ]
+  },
+  "sansho": {
+   "pattern": "sansho|japanese pepper|zanthoxylum piperitum|kinome",
+   "labels": 36,
+   "owners": 18,
+   "categories": [
+    [
+     "Sushi",
+     29
+    ],
+    [
+     "Other Deli",
+     2
+    ],
+    [
+     "Cereal",
+     1
+    ],
+    [
+     "Frozen Prepared Sides",
+     1
+    ],
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     1
+    ]
+   ],
+   "matched": [
+    [
+     "japanese pepper",
+     34
+    ],
+    [
+     "sansho",
+     2
+    ]
+   ]
+  },
+  "waxflower": {
+   "pattern": "geraldton wax|wax ?flower|chamelaucium",
+   "labels": 0,
+   "owners": 0,
+   "categories": [],
+   "matched": []
+  },
+  "lucuma": {
+   "pattern": "lu[cú]c?uma|pouteria lucuma",
+   "labels": 125,
+   "owners": 83,
+   "categories": [
+    [
+     "Powdered Drinks",
+     21
+    ],
+    [
+     "Nut & Seed Butters",
+     15
+    ],
+    [
+     "Cereal",
+     12
+    ],
+    [
+     "Chocolate",
+     12
+    ],
+    [
+     "Energy, Protein & Muscle Recovery Drinks",
+     11
+    ]
+   ],
+   "matched": [
+    [
+     "lucuma",
+     125
+    ]
+   ]
+  },
+  "acerola": {
+   "pattern": "acerola|barbados cherry|malpighia",
+   "labels": 579,
+   "owners": 188,
+   "categories": [
+    [
+     "Fruit & Vegetable Juice, Nectars & Fruit Drinks",
+     133
+    ],
+    [
+     "Energy, Protein & Muscle Recovery Drinks",
+     60
+    ],
+    [
+     "Powdered Drinks",
+     60
+    ],
+    [
+     "Breads & Buns",
+     59
+    ],
+    [
+     "Other Drinks",
+     59
+    ]
+   ],
+   "matched": [
+    [
+     "acerola",
+     578
+    ],
+    [
+     "barbados cherry",
+     1
+    ]
+   ]
+  }
+ }
+}

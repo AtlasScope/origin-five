@@ -79,6 +79,11 @@ Fixed on 2026-12-25, before the first plant record was finished.
 
 **Weak evidence.** Every cell carries a grade. A reader can switch off cells below a chosen grade. A switched-off cell becomes an unknown.
 
+**How the computed criteria read a record**
+- Delivery uses the low end of the verified range for the form this product would use, never the best sample.
+- A controlled trial that tested only a related form (an extract instead of the juice, for example) earns 1 point for human evidence, however good it was.
+- Supply counts countries and tonnes only where the record cites them.
+
 **Grades for the computed criteria**
 - Delivery takes the weaker of two grades: the composition value (B if full text and the same form, C if only an abstract or a related form) and the amount per serving (A for a regulatory or notified level, B for a published formulation or trial dose, C for a working assumption).
 - Human evidence is B if at least one controlled trial used this form, C if trials used a related form, B if a search found none.
