@@ -968,18 +968,42 @@
     ]
    },
    {
-    "text": "In kvass, a rye bread soft drink at about pH 4.15, 5% juice cut the taste score from 3.4 to 1.8 of 5. On that scale 2 means too sour, too sweet or out of balance. A second batch fell from 4.3 to 2.2. With black chokeberry juice it scored 4.8.",
+    "text": "Eleven expert tasters found wheat beer with 5% defatted juice balanced and fruity, with no significant gain in score. At 10% the authors judged it too sour for consumers.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "panel11",
+     "fruity5",
+     "beerscore",
+     "beer10"
+    ]
+   },
+   {
+    "text": "In kvass, a rye bread soft drink near pH 4.15, 5% juice cut the score of ten trained tasters from 3.4 to 1.8 of 5. On that scale 2 means too sour, too sweet or out of balance. A second batch fell from 4.3 to 2.2. With black chokeberry juice it scored 4.8.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
      "kvplain",
      "kvjuice",
+     "kvpanel",
      "kvscale",
      "kvscale5",
      "kvplain2",
      "kvjuice2",
      "kvchoke",
      "kvph"
+    ]
+   },
+   {
+    "text": "Ten tasters scored a kombucha with about a quarter juice highest of four, slightly ahead of plain tea kombucha for smell and taste. The juice had first been brought to pH 5.0 with baking soda.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "kbbest",
+     "kbslight",
+     "kbten",
+     "kbph",
+     "kbdil"
     ]
    },
    {
@@ -1015,11 +1039,12 @@
   ],
   "solubility": [
    {
-    "text": "Fresh juice left overnight in a refrigerator splits into cream on top, juice in the middle and sediment below.",
+    "text": "Fresh juice left overnight in a refrigerator splits into cream on top, juice in the middle and sediment below. Enzyme treatment gave an opalescent juice, not a clear one.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "three"
+     "three",
+     "opal"
     ]
    },
    {
@@ -1031,13 +1056,14 @@
     ]
    },
    {
-    "text": "Juice clouded the rye drink. At 5%, the clarity score fell from 3.8 to 2.2 of 5. The paper does not say whether that juice had its oil removed.",
+    "text": "In a rye drink with 5% juice, the clarity score fell from 3.8 to 2.2 of 5. The paper does not say if that juice had its oil removed. In a kombucha, a large amount of berry sediment settled out.",
     "subject": "finished serving",
-    "level": "sensory",
+    "level": "process",
     "claims": [
      "kvplain",
      "kvjuice",
-     "kvmaker"
+     "kvmaker",
+     "kbsed"
     ]
    }
   ],
@@ -1563,26 +1589,26 @@
    "use": {
     "amount": 18,
     "basis": "published formulation",
-    "text": "18 g in 360 mL is 5% by volume, the level that scored highest in a wheat beer, though not significantly above plain. It adds about 0.6 g of acid by our arithmetic. We found no soda recipe.",
+    "text": "18 g is 5% of 360 mL, the level that scored highest in a wheat beer, though not significantly above plain. A Russian patent for a fizzy soft drink uses about 2 to 3%, by our arithmetic.",
     "claims": [
      "beer5",
      "beerscore",
-     "dejuice"
+     "fizzpat"
     ]
    },
    "function": {
-    "text": "Tests clash at 5%. In wheat beer, 11 experts found defatted juice balanced and fruity, with no significant gain over plain. In a rye soft drink, ten tasters cut the taste score from 3.4 to 1.8 of 5 once a commercial juice went in. At 10%, the authors judged the beer too sour for consumers.",
+    "text": "Tests clash. At 5%, defatted juice gave wheat beer a balanced, fruity taste but no significant gain in score. The same share of a commercial juice cut a rye soft drink from 3.4 to 1.8 of 5. Ten tasters liked a kombucha with juice best of four, but baking soda had cut its acid first.",
     "grade": "C",
     "claims": [
-     "beerscore",
-     "panel11",
      "fruity5",
-     "beer10",
+     "beerscore",
      "kvplain",
      "kvjuice",
      "kvscale5",
      "kvworse",
-     "kvpanel"
+     "kbbest",
+     "kbten",
+     "kbph"
     ]
    },
    "stability": {
@@ -1599,7 +1625,7 @@
     ]
    },
    "handling": {
-    "text": "Buy it with the oil removed. A Polish maker supplied it that way, with 0.04 g of fat per 100 g, so that oil would not hurt the beer foam. Haze is the open risk. Enzyme-treated juice came out opalescent, and juice cut the clarity of a rye soft drink from 3.8 to 2.2 of 5.",
+    "text": "Buy it with the oil removed. A Polish maker supplied it that way, with 0.04 g of fat per 100 g, so that oil would not hurt the beer foam. Haze and sediment are the open risks. Juice cut the clarity of a rye soft drink from 3.8 to 2.2 of 5 and left a lot of sediment in a kombucha.",
     "grade": "C",
     "claims": [
      "beersep",
@@ -1607,9 +1633,10 @@
      "maker",
      "dejuice",
      "beerfoam",
-     "opal",
      "kvplain",
-     "kvjuice"
+     "kvjuice",
+     "kvscale5",
+     "kbsed"
     ]
    },
    "objection": {
@@ -2575,6 +2602,48 @@
    "at": "Methods 2.1",
    "level": "market"
   },
+  "kbph": {
+   "source": "kombucha",
+   "quote": "The pH of the sea buckthorn juice was initially adjusted to 5.0 by the addition of sodium bicarbonate, following which the juice was combined with kombucha tea in a 1:1 ratio",
+   "at": "Methods 2.3",
+   "level": "process"
+  },
+  "kbdil": {
+   "source": "kombucha",
+   "quote": "sea buckthorn juice (diluted 1:1 with deionized water for use)",
+   "at": "Methods 2.1",
+   "level": "process"
+  },
+  "kbbest": {
+   "source": "kombucha",
+   "quote": "among the four kombucha beverages in this study, SBK fermented at 28 °C scored the highest on all indicators",
+   "at": "Results 3.5, 9-point scale. One of the four was plain green tea kombucha",
+   "level": "sensory"
+  },
+  "kbslight": {
+   "source": "kombucha",
+   "quote": "in terms of odor and taste, GKT was higher than the other two groups, but slightly lower than K28, which had a moderate acidity",
+   "at": "Results 3.5. GKT is plain green tea kombucha, K28 the best sea buckthorn batch",
+   "level": "sensory"
+  },
+  "kbten": {
+   "source": "kombucha",
+   "quote": "a panel of ten subjects (aged 22–30 years; five females and five males)",
+   "at": "Methods 2.10",
+   "level": "sensory"
+  },
+  "kbsed": {
+   "source": "kombucha",
+   "quote": "a large amount of precipitate at the bottom, which was detected as sea buckthorn precipitate",
+   "at": "Results 3.2, best of the three batches",
+   "level": "process"
+  },
+  "fizzpat": {
+   "source": "fizz",
+   "quote": "contains 11.0-14.2% of blended juices of agrestic fruits and berries, 88.1-84.9% of mineral water with mineral content 1-5 grams per litre, 0.5% of stevia, 0.4% of carbon dioxide … raspberry, chokeberry and bilberry or snowball, sea-buckthorn and currant respectively in ratio 2:1:2",
+   "at": "Abstract, shares of the finished drink",
+   "level": "process"
+  },
   "opal": {
    "source": "bev",
    "quote": "provided an opalescent juice",
@@ -3329,6 +3398,21 @@
    "title": "Comparison of the Antioxidant and Sensorial Properties of Kvass Produced from Mountain Rye Bread with the Addition of Selected Plant Raw Materials",
    "year": 2024
   },
+  "kombucha": {
+   "type": "journal",
+   "ref": "PMC12027415",
+   "read": "full text",
+   "title": "Preparation, Quality Analysis and Antioxidant Activity of Sea Buckthorn (Hippophae rhamnoides L.) Kombucha Beverage at Different Fermentation Temperatures",
+   "year": 2025
+  },
+  "fizz": {
+   "type": "web",
+   "ref": "https://patents.google.com/patent/RU2356361C2/en",
+   "read": "page",
+   "title": "Soft drink \"Lesnoy Aromat\", Russian patent RU2356361C2",
+   "year": 2009,
+   "why": "Patent. Used only for its recipe, not for its taste claim."
+  },
   "cookie22": {
    "type": "journal",
    "ref": "PMC9458165",
@@ -3443,7 +3527,9 @@
   "Against vitamin C loss. PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (\"ascorbic acid\" OR \"vitamin C\") AND (storage OR stability OR degradation OR pasteurization OR shelf) (36 records)",
   "Against the trial results that favor it. PubMed: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (\"does not\" OR \"did not\" OR \"no effect\" OR unstable OR \"no significant\") (154 records)",
   "Against acrylamide risk. Europe PMC: (TITLE:\"sea buckthorn\" OR TITLE:seabuckthorn OR ABSTRACT:\"sea buckthorn\") AND acrylamide (7 records, one found that the berry lowers it)",
-  "Europe PMC: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (carbonated OR sparkling OR kombucha OR \"soft drink\" OR lemonade OR tonic) AND (juice OR beverage) (134 records, none tests a soda)",
+  "Europe PMC: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND (carbonated OR sparkling OR kombucha OR \"soft drink\" OR lemonade OR tonic) AND (juice OR beverage) (134 records)",
+  "Europe PMC: (TITLE:\"sea buckthorn\" OR TITLE:seabuckthorn OR TITLE:hippophae) AND (kvass OR beer OR soda OR lemonade OR \"soft drink\" OR carbonated) (13 records)",
+  "Patents. Europe PMC: (SRC:PAT) AND (\"sea buckthorn\" OR seabuckthorn OR \"sea-buckthorn\" OR hippophae) AND (carbonated OR sparkling OR \"carbon dioxide\" OR \"soft drink\" OR aerated) AND (juice) AND (beverage OR drink) (1 record, a Russian soft drink)",
   "Europe PMC: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND TITLE:(juice OR puree OR beverage OR smoothie OR drink OR nectar) AND (stability OR storage OR \"shelf life\" OR separation OR sediment OR creaming) (84 records)",
   "Europe PMC: (\"sea buckthorn\" OR seabuckthorn OR hippophae) AND TITLE:(snack OR extruded OR extrudate OR cracker OR cookie OR cookies OR biscuit OR bread OR bar OR muffin OR cereal) (44 records)",
   "Europe PMC: (TITLE:\"sea buckthorn\" OR TITLE:seabuckthorn OR TITLE:hippophae) AND (\"annual production\" OR \"annual output\" OR \"annual yield\" OR \"tons annually\" OR \"tonnes per year\" OR \"tons per year\") (7 records)",

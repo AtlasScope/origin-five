@@ -2,7 +2,7 @@
  "id": "sea-buckthorn",
  "date": "2026-12-25",
  "claimsChecked": 118,
- "sourcesOpened": 92,
+ "sourcesOpened": 93,
  "changes": [
   {
    "field": "safety: Metals from polluted ground",
@@ -26,24 +26,31 @@
    "severity": "wrong"
   },
   {
+   "field": "briefs.sparkling.use",
+   "was": "We found no soda recipe",
+   "now": "A Russian patent describes a fizzy soft drink with about 2 to 3% of this juice",
+   "why": "The record said it found no soda recipe. A 2009 Russian patent gives one, at about half the dose in this brief.",
+   "severity": "wrong"
+  },
+  {
    "field": "searches",
    "was": "Shorthand strings. Six of seven counts did not match when rerun",
-   "now": "15 exact strings, each rerun with the same count",
+   "now": "17 exact strings, each rerun with the same count",
    "why": "The search log paraphrased its queries, so nobody could repeat them.",
    "severity": "wrong"
   },
   {
    "field": "briefs.sparkling.function",
    "was": "Grade B. Beer tasters found 5% juice balanced and fruity",
-   "now": "Grade C. Tests clash. At the same 5%, juice cut the taste score of a rye soft drink from 3.4 to 1.8 of 5",
-   "why": "A 2024 study of a rye bread soft drink found the opposite of the beer study at the same dose, in two batches. The record had only the beer.",
+   "now": "Grade C. Tests clash. At 5%, juice cut the taste of a rye soft drink from 3.4 to 1.8 of 5. A kombucha with juice scored best of four",
+   "why": "The record had one drink test, in beer. Two more exist. The juice spoiled a rye bread soft drink at the same dose, and did well in a kombucha after baking soda cut its acid.",
    "severity": "overstated"
   },
   {
    "field": "briefs.sparkling.handling",
    "was": "Grade B. With the oil out, beer foam was unhurt. Haze was not reported",
-   "now": "Grade C. Haze is the open risk. Juice cut the clarity of a rye drink from 3.8 to 2.2 of 5",
-   "why": "Nobody has measured how clear a soda with this juice stays. In the closest tests, a rye drink lost clarity and an enzyme-treated juice came out opalescent.",
+   "now": "Grade C. Haze and sediment are the open risks. Juice cut the clarity of a rye drink from 3.8 to 2.2 of 5",
+   "why": "Nobody has measured how clear a soda with this juice stays. In the closest tests, a rye drink lost clarity and a kombucha dropped a large amount of berry sediment.",
    "severity": "overstated"
   },
   {
@@ -176,6 +183,22 @@
     "kvjuice2",
     "kvchoke",
     "kvworse"
+   ]
+  },
+  {
+   "text": "A 2025 study made a kombucha with about a quarter juice. Ten tasters scored it best of four, but the juice was first neutralized to pH 5.0, and a large amount of berry sediment settled out.",
+   "claims": [
+    "kbbest",
+    "kbten",
+    "kbph",
+    "kbdil",
+    "kbsed"
+   ]
+  },
+  {
+   "text": "A 2009 Russian patent gives a recipe for a fizzy soft drink in which this juice makes up one fifth of an 11.0 to 14.2% juice blend.",
+   "claims": [
+    "fizzpat"
    ]
   },
   {
