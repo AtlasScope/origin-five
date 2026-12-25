@@ -1202,7 +1202,7 @@
    },
    "function": {
     "grade": "B",
-    "text": "The best of 11 extruded corn puffs held 10% lucuma and scored 4.63 of 5 for flavor. With maca and spirulina held equal, going from 8.3 to 15% lucuma cut flavor from 4.17 to 3.50. The panel scored liking, not caramel. No puff was made without lucuma, so its own share of the flavor is unknown.",
+    "text": "The best-flavored of 11 extruded corn puffs held 10% lucuma and scored 4.63 of 5. With maca and spirulina held equal, going from 8.3 to 15% cut flavor from 4.17 to 3.50. Overall liking did not differ between puffs (p = 0.06). Nobody rated caramel, and no puff was made without lucuma.",
     "claims": [
      "sn-heat",
      "sn-recipe",
@@ -1211,7 +1211,8 @@
      "sn-t2",
      "sn-t3",
      "sn-t11",
-     "sn-panel"
+     "sn-panel",
+     "sn-pall"
     ]
    },
    "stability": {
@@ -1241,14 +1242,14 @@
     ]
    },
    "objection": {
-    "text": "The useful range is narrow. Going from 8.3 to 15% lucuma cut the smell score from 3.97 to 2.60 of 5 and the color score from 3.93 to 2.93. And 3 g brings under 1 g of fiber, so flavor is all it adds.",
+    "text": "We found no proof that it improves a snack. The one study made no puff without lucuma, and overall liking did not differ across its 11 recipes (p = 0.06). Too much hurts: from 8.3 to 15%, the smell score fell from 3.97 to 2.60 of 5.",
     "claims": [
      "sn-recipe",
      "sn-maca",
      "sn-spir",
      "sn-t3",
      "sn-t11",
-     "in-fiber"
+     "sn-pall"
     ]
    },
    "alternative": "Sweet potato flour for a yellow-orange, lightly sweet puff. Brown sugar or caramel seasoning for the flavor.",
@@ -2369,6 +2370,12 @@
    "source": "snack",
    "quote": "Textura | 6.75 | 6.97 | 6.97 | 5.85 | 5.42 | 5.83 | 5.80 | 5.42 | 5.37 | 5.43 | 6.20 | 1.31 | 0.2234",
    "at": "Table 4, last value is p",
+   "level": "sensory"
+  },
+  "sn-pall": {
+   "source": "snack",
+   "quote": "Apariencia general | 7.13 | 7.02 | 7.02 | 5.75 | 5.32 | 5.78 | 5.82 | 5.32 | 5.33 | 5.32 | 6.20 | 1.79 | 0.0626",
+   "at": "Table 4, last value is p. The ranks follow overall acceptance in Table 3",
    "level": "sensory"
   },
   "ga-lowbeta": {

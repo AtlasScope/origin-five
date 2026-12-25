@@ -13,15 +13,16 @@
     ]
   },
   "summary": {
-    "text": "The dried pulp of a wild African fruit, sold as a tart, cream-colored powder. Supplier tests and a study of Angolan samples put dietary fiber at 40 to 57 g per 100 g, so a smoothie serving can carry about 4 g. It sinks in thin drinks, browns when stored warm and loses vitamin C over time.",
+    "text": "The dried pulp of a wild African fruit, sold as a tart, cream-colored powder. Supplier tests put dietary fiber at 40 to 57 g per 100 g, so a smoothie serving can carry about 4 g. It sinks in thin drinks unless they are homogenized or thickened, and it loses vitamin C in storage. FDA's 2009 letter covers fruit drinks and fruit bars, not soft drinks.",
     "claims": [
       "letter-look",
       "wild",
       "usda-fiber",
-      "angola-fiber",
       "sink",
-      "t-brown",
-      "t-flash"
+      "nec-14",
+      "xanthan",
+      "t-flash",
+      "letter-two"
     ]
   },
   "otherNames": [
@@ -57,7 +58,7 @@
       "lat": -14.48,
       "lon": 35.26,
       "kind": "wild harvest",
-      "text": "The main harvest is April to June. Fruit picked early, in February, had the least vitamin C.",
+      "text": "The main harvest is April to June. Vitamin C was lowest in fruit and pulp picked early, in February, though not every comparison was significant.",
       "claims": [
         "mw-season",
         "mw-early"
@@ -132,12 +133,13 @@
   "compounds": [
     {
       "name": "Dietary fiber, including pectin",
-      "job": "Adds fiber and some body. FDA's letter says the carbohydrate is mostly pectin and glucose.",
+      "job": "Adds fiber and some body. In fruit from Mozambique, 80% was soluble. An extract was mostly pectin, with about 20% starch-like material.",
       "pubchemCid": null,
       "signature": false,
       "claims": [
         "usda-fiber",
-        "letter-carb"
+        "moz-sol",
+        "pec-mix"
       ]
     },
     {
@@ -168,7 +170,8 @@
       "claims": [
         "tembo-vitc",
         "mw-old",
-        "t-flash"
+        "t-flash",
+        "sen-dry"
       ]
     },
     {
@@ -186,21 +189,23 @@
       "id": "vitc-all",
       "what": "Vitamin C",
       "nutrient": "vitaminC",
-      "form": "dried pulp and powder, lowest to highest of four studies",
+      "form": "dried pulp and powder, lowest to highest of five studies",
       "subject": "whole food",
       "min": 13.0,
       "max": 465.8,
       "typical": 173,
       "unit": "mg/100 g",
       "basis": "as sold",
-      "n": "4 studies",
-      "converted": "Low: shop powder, Malawi. High: one lab batch, Malawi. Typical: mean of 12 supplier samples. All are weights of the pulp as it is.",
+      "n": "5 studies",
+      "converted": "Low: shop powder, Malawi. High: one lab batch, Malawi. Typical: mean of 12 supplier results. All are weights of the pulp as it is.",
       "method": "HPLC at both ends of the range",
       "year": 2022,
       "claims": [
         "mw-old",
         "tembo-vitc",
-        "usda-vitc"
+        "usda-vitc",
+        "angola-vitc",
+        "sen-abs"
       ]
     },
     {
@@ -214,7 +219,7 @@
       "typical": 44.5,
       "unit": "g/100 g",
       "basis": "as sold",
-      "n": "12 samples",
+      "n": "12 data points",
       "method": "Not named. Trade-supplied lab results listed by USDA",
       "year": 2019,
       "claims": [
@@ -227,19 +232,22 @@
       "nutrient": "potassium",
       "form": "dried pulp and powder, lowest to highest of three studies",
       "subject": "whole food",
-      "min": 1410,
-      "max": 4237,
+      "min": 1330,
+      "max": 3300,
       "typical": 2190,
       "unit": "mg/100 g",
       "basis": "not stated",
       "n": "3 studies",
-      "converted": "14.1 mg/g is 1,410 mg/100 g. 42 368 ppm is 4,237 mg/100 g. USDA prints the typical value as 2.19E+3 mg.",
-      "method": "ICP-AES at the low end, X-ray analyzer at the high end",
+      "converted": "13.3 mg/g is 1,330 mg/100 g. USDA prints 2.19E+3 and 3.30E+3. An Angolan study is left out: its potassium and phosphorus weigh more than its ash.",
+      "method": "ICP-AES at the low end, trade-supplied lab results at the high end",
       "year": 2022,
       "claims": [
-        "muthai-k",
+        "muthai-low",
+        "usda-k",
+        "moz-k",
         "angola-k",
-        "usda-k"
+        "angola-p",
+        "angola-ash"
       ]
     },
     {
@@ -269,11 +277,29 @@
       "typical": null,
       "unit": "mg/100 g",
       "basis": "not stated",
-      "n": "20 samples, 4 towns",
+      "n": "20 samples, 4 municipalities",
       "method": "HPLC (EN 14130)",
       "year": 2022,
       "claims": [
         "angola-vitc"
+      ]
+    },
+    {
+      "id": "vitc-senegal",
+      "what": "Vitamin C, study by study",
+      "form": "dried pulp from Senegal, 2004 to 2006",
+      "subject": "whole food",
+      "min": 125,
+      "max": 312,
+      "typical": null,
+      "unit": "mg/100 g",
+      "basis": "fresh",
+      "n": "11 samples",
+      "method": "Dye titration",
+      "year": 2009,
+      "claims": [
+        "sen-abs",
+        "sen-fresh"
       ]
     },
     {
@@ -286,7 +312,7 @@
       "typical": 173,
       "unit": "mg/100 g",
       "basis": "as sold",
-      "n": "12 samples",
+      "n": "12 data points",
       "method": "Not named. Trade-supplied lab results listed by USDA",
       "year": 2019,
       "claims": [
@@ -313,9 +339,68 @@
       ]
     },
     {
+      "id": "vitc-left-dry",
+      "what": "Vitamin C left in the dry pulp after 35 days",
+      "form": "pulp in plastic bags that were not airtight, in the dark at 30 °C",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 75,
+      "unit": "%",
+      "basis": "fresh",
+      "n": "1 sample",
+      "converted": "94 divided by 126 mg/100 g is 75%.",
+      "method": "Dye titration",
+      "year": 2009,
+      "claims": [
+        "sen-dry"
+      ]
+    },
+    {
+      "id": "vitc-juice",
+      "what": "Vitamin C in a finished drink",
+      "form": "pasteurized juices and nectars on day 0, lowest to highest of four studies",
+      "subject": "finished serving",
+      "min": 47,
+      "max": 1250,
+      "typical": null,
+      "unit": "ppm",
+      "basis": "solution",
+      "n": "4 studies",
+      "converted": "4.7 and 125.00 mg/100 mL are 47 and 1,250 ppm. The drinks were made at different strengths.",
+      "method": "Dye titration in three studies, HPLC in one",
+      "year": 2013,
+      "claims": [
+        "sen-after",
+        "t-day0",
+        "mas-room",
+        "a-cold"
+      ]
+    },
+    {
+      "id": "vitc-left-chill",
+      "what": "Vitamin C left after 28 days",
+      "form": "juice heated to 70 °C for 3 to 5 min, no preservative, kept at -1.2 °C",
+      "subject": "finished serving",
+      "min": null,
+      "max": null,
+      "typical": 57,
+      "unit": "%",
+      "basis": "solution",
+      "converted": "42.5 mg/100 mL in week 4 divided by 74.4 on day 0 is 57%.",
+      "method": "Dye titration",
+      "year": 2013,
+      "claims": [
+        "mas-chill",
+        "mas-temp",
+        "mas-heat",
+        "mas-dye"
+      ]
+    },
+    {
       "id": "vitc-left-5c",
       "what": "Vitamin C left after 28 days",
-      "form": "pasteurized drink kept at 5 °C",
+      "form": "drink, 200 g pulp per liter, 80 °C for 15 min, kept at 5 °C",
       "subject": "finished serving",
       "min": null,
       "max": null,
@@ -327,7 +412,9 @@
       "method": "Dye titration",
       "year": 2013,
       "claims": [
-        "a-cold"
+        "a-cold",
+        "a-make",
+        "a-dye"
       ]
     },
     {
@@ -350,9 +437,29 @@
       ]
     },
     {
+      "id": "vitc-left-22c",
+      "what": "Vitamin C left after 28 days",
+      "form": "juice heated to 70 °C for 3 to 5 min, no preservative, kept at 22.4 °C",
+      "subject": "finished serving",
+      "min": null,
+      "max": null,
+      "typical": 29,
+      "unit": "%",
+      "basis": "solution",
+      "converted": "21.7 mg/100 mL in week 4 divided by 74.4 on day 0 is 29%.",
+      "method": "Dye titration",
+      "year": 2013,
+      "claims": [
+        "mas-room",
+        "mas-temp",
+        "mas-heat",
+        "mas-dye"
+      ]
+    },
+    {
       "id": "vitc-left-25c",
       "what": "Vitamin C left after 28 days",
-      "form": "pasteurized drink kept at 25 °C",
+      "form": "drink, 200 g pulp per liter, 80 °C for 15 min, kept at 25 °C",
       "subject": "finished serving",
       "min": null,
       "max": null,
@@ -364,7 +471,9 @@
       "method": "Dye titration",
       "year": 2013,
       "claims": [
-        "a-warm"
+        "a-warm",
+        "a-make",
+        "a-dye"
       ]
     },
     {
@@ -395,12 +504,53 @@
       "max": 56.62,
       "typical": null,
       "unit": "g/100 g",
-      "basis": "not stated",
-      "n": "20 samples, 4 towns",
+      "basis": "dry",
+      "n": "20 samples, 4 municipalities",
       "method": "Enzymatic-gravimetric (AOAC 985.29)",
       "year": 2022,
       "claims": [
-        "angola-fiber"
+        "angola-fiber",
+        "angola-dry"
+      ],
+      "converted": "Weighed on pulp dried at 105 °C. With 12.5 to 13.8% moisture, that is about 44 to 50 g per 100 g as sold."
+    },
+    {
+      "id": "fiber-mozambique",
+      "what": "Dietary fiber, independent check",
+      "form": "ripe fruit pulp from Mozambique",
+      "subject": "whole food",
+      "min": 73.4,
+      "max": 80.3,
+      "typical": null,
+      "unit": "g/100 g",
+      "basis": "dry",
+      "n": "3 samples",
+      "converted": "Insoluble plus soluble: 16.1 + 57.3 and 14.7 + 65.6. With about 14% moisture, that is roughly 63 to 69 g per 100 g as sold.",
+      "method": "Enzymatic-gravimetric",
+      "year": 2013,
+      "claims": [
+        "moz-low",
+        "moz-high"
+      ]
+    },
+    {
+      "id": "starch",
+      "what": "Starch, which does not fit the fiber tests",
+      "form": "dried pulp from Senegal",
+      "subject": "whole food",
+      "min": 41,
+      "max": 47,
+      "typical": null,
+      "unit": "g/100 g",
+      "basis": "fresh",
+      "n": "4 samples",
+      "converted": "With its sugar, that leaves no room for the 40 to 57 g of fiber that other labs find.",
+      "method": "AOAC fruit methods. The starch test is not named",
+      "year": 2009,
+      "claims": [
+        "sen-abs",
+        "sen-fresh",
+        "usda-fiber"
       ]
     },
     {
@@ -423,19 +573,20 @@
     {
       "id": "potassium-africa",
       "what": "Potassium, study by study",
-      "form": "dried pulp from five countries",
+      "form": "dried pulp, lowest and highest of 15 sites",
       "subject": "whole food",
-      "min": 1410,
-      "max": 2220,
+      "min": 1330,
+      "max": 2530,
       "typical": null,
       "unit": "mg/100 g",
-      "basis": "dry",
-      "n": "5 countries",
-      "converted": "Printed as 14.1 to 22.2 mg/g. Multiply by 100 for mg per 100 g.",
+      "basis": "not stated",
+      "n": "15 sites, 5 countries",
+      "converted": "Printed as 13.3 mg/g (Sikasso, Mali) and 25.3 mg/g (Malindi, Kenya). Multiply by 100 for mg per 100 g.",
       "method": "ICP-AES",
       "year": 2017,
       "claims": [
-        "muthai-k"
+        "muthai-low",
+        "muthai-high"
       ]
     },
     {
@@ -448,30 +599,12 @@
       "typical": 2190,
       "unit": "mg/100 g",
       "basis": "as sold",
-      "n": "12 samples",
+      "n": "12 data points",
       "converted": "USDA prints 2.19E+3, with a range of 1.66E+3 to 3.30E+3 mg.",
       "method": "Not named. Trade-supplied lab results listed by USDA",
       "year": 2019,
       "claims": [
         "usda-k"
-      ]
-    },
-    {
-      "id": "potassium-angola",
-      "what": "Potassium, study by study",
-      "form": "dried pulp from Angolan markets",
-      "subject": "whole food",
-      "min": 3753,
-      "max": 4237,
-      "typical": null,
-      "unit": "mg/100 g",
-      "basis": "not stated",
-      "n": "20 samples, 4 towns",
-      "converted": "Printed as 37 528 to 42 368 ppm. Divide by 10 for mg per 100 g. About twice the other two, by a different method.",
-      "method": "X-ray analyzer (XRF)",
-      "year": 2022,
-      "claims": [
-        "angola-k"
       ]
     },
     {
@@ -563,16 +696,43 @@
     ],
     "taste": [
       {
-        "text": "Tart and acidic. In Tanzania, plain baobab juice scored lowest of ten juices for everything but color. The authors point to its sourness and astringency.",
-        "subject": "finished serving",
+        "text": "Tart and acidic. Of 117 adults who tried the plain pulp in Portugal, 42% liked the taste and 48% disliked it.",
+        "subject": "whole food",
         "level": "sensory",
         "claims": [
           "letter-look",
-          "tanz-sour"
+          "pt-n",
+          "pt-taste"
         ]
       },
       {
-        "text": "Fifteen grams in an orange and mango smoothie did not change taste scores by a significant amount: 64 of 100 with baobab, 71 without.",
+        "text": "Plain in water, it scores low. At 2.5% in Nigeria it got 5.5 of 9 for taste, the lowest of five drinks. The authors say 3% or more did far worse, but show no data. In Tanzania, one part powder to ten parts water got 4.0 from 15 tasters.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "tiger-plain",
+          "tiger-low",
+          "tiger-cap",
+          "tanz-plain",
+          "tanz-make"
+        ]
+      },
+      {
+        "text": "In richer mixes it does better. A Tanzanian blend with half pineapple juice scored 7.5 of 9 overall, but pineapple juice alone got 8.3. Fresh tiger nut milk scored 8.2 with 2.5% baobab and 7.6 without. Roasted milk gained nothing significant.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "tanz-blend",
+          "tanz-mix",
+          "tanz-pine",
+          "tiger-milk",
+          "tiger-fresh",
+          "tiger-roast",
+          "tiger-roast2"
+        ]
+      },
+      {
+        "text": "Fifteen grams in an orange and mango smoothie lowered scores, but not by a significant amount in 20 people: taste 64 of 100 against 71 without it, pleasantness 62 against 73.",
         "subject": "finished serving",
         "level": "sensory",
         "claims": [
@@ -582,31 +742,65 @@
         ]
       },
       {
-        "text": "Low levels usually win in dry foods. Cakes scored 86 of 100 without baobab, 83 with 5% in the flour and 73 with 15%. Kenyan bars were also liked best at low levels. Rice cookies are the exception, best at 20%.",
+        "text": "In Montana, 125 people rated banana yogurts made with sorghum and baobab. Average scores ran from 4.7 to 5.5 of 9. A tart flavor and a gritty feel lowered them.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "yog-n",
+          "yog-like",
+          "yog-tart"
+        ]
+      },
+      {
+        "text": "Bars and baked foods mostly favor low levels. Cakes scored 86 of 100 without baobab, 83 with 5% in the flour and 73 with 15%. Two Kenyan sorghum bars and a wheat biscuit also did best with little or none. Two kinds of cookie did best at up to 20%.",
         "subject": "finished serving",
         "level": "sensory",
         "claims": [
           "cake",
           "kbars",
-          "cookie-20"
+          "sor-plain",
+          "bis-5",
+          "cookie-20",
+          "gf-20"
         ]
       }
     ],
     "solubility": [
       {
-        "text": "It does not dissolve fully. A 2025 study of still drinks points to its \"intrinsic rapid sedimentation\".",
+        "text": "It does not dissolve fully. A 2025 study of still drinks points to its \"intrinsic rapid sedimentation\". A Senegal nectar had split into a watery layer and a sediment layer after 1 day at 4 °C.",
         "subject": "finished serving",
         "level": "process",
         "claims": [
-          "sink"
+          "sink",
+          "nec-split"
         ]
       },
       {
-        "text": "In that study, a drink with 5% xanthan gum by solids did not change over two weeks at 4 °C. Drinks with cellulose gum split into a pale and a dark band.",
+        "text": "Homogenizing fixed that in the same nectar. After treatment at 14 MPa, no watery layer had formed by day 54 at 4 °C. Lower pressures only made the layer smaller. The check was by eye.",
         "subject": "finished serving",
         "level": "process",
         "claims": [
-          "xanthan"
+          "nec-14",
+          "nec-low",
+          "nec-eye"
+        ]
+      },
+      {
+        "text": "Filtering a Senegal nectar through 0.2 µm pores gave a perfectly clear drink. It flowed too slowly for factory use, the authors found.",
+        "subject": "finished serving",
+        "level": "process",
+        "claims": [
+          "sen-clear",
+          "sen-flow"
+        ]
+      },
+      {
+        "text": "Gum helped in the 2025 study. A 2.5% drink with 5% of its solids as xanthan gum did not change over two weeks at 4 °C. Drinks with cellulose gum split into a pale and a dark band.",
+        "subject": "finished serving",
+        "level": "process",
+        "claims": [
+          "xanthan",
+          "gum-mix"
         ]
       },
       {
@@ -620,40 +814,74 @@
     ],
     "stability": [
       {
-        "text": "Flash pasteurization at 72 °C for 15 seconds kept the vitamin C in one study. Storage is what destroyed it.",
-        "subject": "finished serving",
+        "text": "Even the dry pulp fades. In plastic bags that were not airtight, it lost 25% of its vitamin C in 35 days at 30 °C in the dark. It also took up water and darkened.",
+        "subject": "whole food",
         "level": "process",
         "claims": [
-          "t-flash"
+          "sen-dry",
+          "sen-dark"
         ]
       },
       {
-        "text": "Cold storage results disagree. After 28 days near 5 °C, pasteurized drinks kept 31% of their vitamin C in one study and 65% in another.",
+        "text": "Flash pasteurization at 72 °C for 15 seconds kept the vitamin C at first. In storage at 6 °C it then faded faster than in raw juice. Half was gone in 15 days, against 27.",
+        "subject": "finished serving",
+        "level": "process",
+        "claims": [
+          "t-flash",
+          "t-half"
+        ]
+      },
+      {
+        "text": "Cold slows the loss but does not stop it. After 28 days, pasteurized drinks in three studies kept 31% of their vitamin C at 6 °C, 65% at 5 °C and 57% at -1 °C. The two higher figures come from a dye test that can read high or low.",
         "subject": "finished serving",
         "level": "process",
         "claims": [
           "t-day0",
           "t-cold",
-          "a-cold"
+          "a-cold",
+          "mas-chill",
+          "mas-temp",
+          "a-dye",
+          "mas-dye",
+          "t-dye"
         ]
       },
       {
-        "text": "Warm storage is worse, and the gap is wider: 4% left after 28 days at 30 °C in one study, 56% left at 25 °C in the other.",
+        "text": "Warm storage is worse. Three studies found 4% left after 28 days at 30 °C, 56% at 25 °C and 29% at 22 °C. Benzoate with metabisulfite raised that last figure to 59%.",
         "subject": "finished serving",
         "level": "process",
         "claims": [
           "t-day0",
           "t-warm",
-          "a-warm"
+          "a-warm",
+          "mas-room",
+          "mas-temp",
+          "mas-both"
         ]
       },
       {
-        "text": "Pasteurizing slowed fermentation in one study. Researchers in Senegal still warn that juice can ferment quickly afterward.",
+        "text": "Finished drinks differ widely. On day 0, pasteurized juices and nectars in four studies held 4.7 to 125 mg of vitamin C per 100 mL. In one, strained juice held about a fifth of what its pulp should supply.",
+        "subject": "finished serving",
+        "level": "process",
+        "claims": [
+          "sen-after",
+          "t-day0",
+          "mas-room",
+          "a-cold",
+          "t-make",
+          "tembo-vitc"
+        ]
+      },
+      {
+        "text": "Pasteurizing slows fermentation but may not stop it. A Senegal nectar heated at 70 °C for 10 minutes still lost sugar and reached 1.4% alcohol. One heated at 95 °C for 2 minutes kept 190 days at 4 °C, but grew yeast and mold within 34 days at 25 °C.",
         "subject": "finished serving",
         "level": "process",
         "claims": [
           "t-ethanol",
-          "ferment"
+          "sen-ferment",
+          "nec-heat",
+          "nec-190",
+          "nec-34"
         ]
       }
     ],
@@ -667,20 +895,23 @@
         ]
       },
       {
-        "text": "A maize and baobab snack was baked at 200 °C for 6 minutes. More maize meal and baobab made it harder, crunchier and thicker.",
+        "text": "A maize and baobab snack was baked at 200 °C for 6 minutes. More maize meal and baobab made it harder, crunchier and thicker. The final version was still hard, and its authors call for softening ingredients.",
         "subject": "finished serving",
         "level": "process",
         "claims": [
           "maize-bake",
-          "maize-hard"
+          "maize-hard",
+          "maize-tender"
         ]
       },
       {
-        "text": "Long heating does cost vitamin C. A drink held at 90 °C lost 36% in 30 minutes.",
+        "text": "Heat costs vitamin C, and studies differ on how much. One drink lost 36% in 30 minutes at 90 °C. A Senegal nectar lost 50 to 60% in 10 minutes or less at 80 to 90 °C, and 10% at 70 °C.",
         "subject": "finished serving",
         "level": "process",
         "claims": [
-          "a-hot"
+          "a-hot",
+          "sen-heat",
+          "sen-ten"
         ]
       }
     ]
@@ -714,10 +945,12 @@
       "duration": "Single servings, three test days",
       "outcome": "Blood sugar, appetite and energy use after eating",
       "result": "mixed",
-      "text": "The two-hour blood sugar area was 19% lower with 18.5 g and 23% lower with 37 g than with bread and water (p<0.05). Appetite and energy use did not differ. Only nine people took part.",
+      "text": "The two-hour blood sugar area was 19% lower with 18.5 g and 23% lower with 37 g (p<0.05). Over three hours, only the low dose differed. To match carbohydrates, the baobab meals held less bread: 123 g and 114 g, against 132 g. Appetite and energy use did not differ.",
       "claims": [
         "coe-n",
         "coe-auc",
+        "coe-180",
+        "coe-bread",
         "coe-powder"
       ]
     },
@@ -730,27 +963,30 @@
       "dose": "White bread with 1.88% baobab, about 2 g per serving",
       "duration": "Single servings",
       "outcome": "Blood sugar, insulin and hunger",
-      "result": "mixed",
-      "text": "At this small dose, baked into bread, baobab did not lower blood sugar or hunger. The insulin area over three hours was lower (p<0.05).",
+      "result": "null",
+      "text": "The trial was sized on blood sugar. At this small dose, baked into bread, baobab did not lower it, or hunger. The insulin area over three hours was lower (p<0.05).",
       "claims": [
         "coe16-n",
         "coe16-dose",
-        "coe16-null"
+        "coe16-null",
+        "coe16-size"
       ]
     },
     {
       "subject": "extract",
       "controlled": true,
-      "design": "Randomized, two groups",
+      "design": "Two groups. Called randomized, but people were assigned in turn",
       "n": 31,
       "population": "Healthy adults in Portugal",
-      "dose": "250 mL of a watery baobab fruit extract after a glucose drink",
+      "dose": "250 mL of water boiled with pulp, seeds and red fibers, after a glucose drink",
       "duration": "Single serving",
       "outcome": "Blood sugar over two hours",
       "result": "mixed",
       "text": "Blood sugar area was 172 with the extract and 254 without it (p = 0.012). A test of whether the two curves differed over time was not significant (p = 0.092). The control group got no matching drink, so the extra water may explain part of the gap.",
       "claims": [
         "porto-n",
+        "porto-seq",
+        "porto-make",
         "porto-auc",
         "porto-int"
       ]
@@ -765,10 +1001,12 @@
       "duration": "12 weeks",
       "outcome": "Hemoglobin and iron status",
       "result": "null",
-      "text": "Hemoglobin and two iron markers did not differ between the groups after 12 weeks.",
+      "text": "Hemoglobin and two iron markers did not differ between the groups after 12 weeks. The authors say the trial ended up too small to show an effect on iron or anemia. They saw no side effects.",
       "claims": [
         "ken-null",
-        "ken-dose"
+        "ken-dose",
+        "ken-small",
+        "ken-adv"
       ]
     },
     {
@@ -778,10 +1016,10 @@
       "n": 161,
       "population": "Children with acute diarrhea in Senegal",
       "dose": "A local baobab drink, compared with the WHO rehydration solution",
-      "duration": "One illness",
+      "duration": "4 to 48 hours",
       "outcome": "Length of diarrhea and weight gain",
       "result": "null",
-      "text": "The WHO solution did slightly better, but the difference was not significant. This was care for sick children, not a test of a retail drink.",
+      "text": "The authors rated the WHO solution better, but the difference was not significant. The abstract does not say how children were assigned. This was care for sick children, not a test of a retail drink.",
       "claims": [
         "dakar"
       ]
@@ -801,11 +1039,13 @@
     {
       "topic": "Aflatoxin and mold",
       "severity": "limit",
-      "text": "A Kenyan survey found aflatoxin in some processed pulp and candy. Every positive sample was above the East African limit. In Malawi, 2 of 77 samples held mold toxins. Test every lot.",
+      "text": "A Kenyan survey found aflatoxin in some pulp and candy, and every positive sample was above the East African limit. In Malawi, 2 of 77 samples held mold toxins. Nine market samples in Zambia averaged 4 µg/kg, within its limit of 10. Test every lot.",
       "claims": [
         "afla-ke",
         "afla-mw",
-        "hygro"
+        "hygro",
+        "zam",
+        "zam-lim"
       ]
     },
     {
@@ -843,10 +1083,12 @@
       "briefs": [
         "smoothie"
       ],
-      "text": "FDA had no questions about this use. Ten percent is about 24 g in a 240 mL smoothie.",
+      "text": "FDA had no questions about this use, but made no GRAS finding of its own. Ten percent is about 24 g in a 240 mL smoothie. The company estimated 8.6 g a day for heavy users across both uses, so one 9 g smoothie already passes that.",
       "claims": [
         "grn-use",
-        "letter-two"
+        "letter-two",
+        "letter-own",
+        "letter-edi"
       ]
     },
     {
@@ -858,7 +1100,7 @@
       "briefs": [
         "snack"
       ],
-      "text": "This covers a fruit and cereal bar, up to 4.5 g in 30 g. Crackers and puffs would fall under grain based products, which FDA lists at 0.5 to 3.8 percent. That is at most 1.1 g in 30 g.",
+      "text": "This covers a fruit and cereal bar, up to 4.5 g in 30 g. The letter names no crackers, puffs or candy. FDA's inventory row lists grain based products and sugar candies at 0.5 to 3.8 percent, but we could not open any letter behind that line.",
       "claims": [
         "grn-use",
         "letter-two",
@@ -869,12 +1111,12 @@
       "market": "US",
       "form": "powder",
       "use": "Beverages, juices, grain based products, milk products and sugar candies, 0.5 to 3.8 percent",
-      "status": "no-questions",
+      "status": "other-use",
       "cite": "GRN 273 inventory entry, with 5 Sep 2013 correspondence",
       "briefs": [
         "sparkling"
       ],
-      "text": "FDA's listing names beverages under \"no questions\". The 2009 letter does not. The use appears to come from 2013 correspondence that we could not open, and the exact beverage level is not listed. Read that letter before you buy.",
+      "text": "Held. FDA's inventory row lists beverages in a group at 0.5 to 3.8 percent. The 2009 letter does not name them. The use seems to come from 2013 correspondence that we could not open. Get that letter before you formulate.",
       "claims": [
         "grn-bev",
         "grn-add",
@@ -886,12 +1128,12 @@
       "form": "powder",
       "use": "Novel food ingredient, no limit by food type",
       "status": "listed",
-      "cite": "Commission Decision 2008/575/EC",
+      "cite": "Decision 2008/575/EC; Regulation (EU) 2017/2470",
       "briefs": [],
-      "text": "Authorized in 2008. Ireland's food authority reads the decision as setting no limit by food category.",
+      "text": "Authorized in 2008. The EU list of novel foods names no maximum level. The label must call it \"Baobab fruit pulp\".",
       "claims": [
         "eu-ok",
-        "fsai-cat"
+        "eu-list"
       ]
     }
   ],
@@ -923,9 +1165,21 @@
       ]
     },
     {
-      "text": "A 2024 study mapped nearly 2.8 million baobabs in the Sahel. It warns that rising global demand is putting pressure on sustainable use.",
+      "text": "Rising demand has brought more powder cut with look-alikes such as sifted cereal flour, one lab team reports. Its test detects added flour from 10 to 30%, so a smaller share could slip through. Ask suppliers for proof of identity.",
+      "claims": [
+        "adult"
+      ]
+    },
+    {
+      "text": "A 2024 study mapped nearly 2.8 million baobabs in the Sahel. It warns that climate change and rising global demand together strain sustainable use.",
       "claims": [
         "sahel-n"
+      ]
+    },
+    {
+      "text": "Authors who studied rural West Africa urge caution on fruit exports. They warn that exports could reduce what people eat and change local power and access rights.",
+      "claims": [
+        "export"
       ]
     },
     {
@@ -962,51 +1216,58 @@
       "job": "Light tartness and haze",
       "use": {
         "amount": 1.8,
-        "basis": "notified use",
-        "text": "0.5% of 360 mL. FDA lists 0.5 to 3.8 percent for a group of foods that includes beverages, so this fits whatever the exact beverage level is.",
+        "basis": "working assumption",
+        "text": "0.5% of 360 mL, our own low starting point. FDA's letter does not cover soft drinks. Its inventory row lists beverages in a group at 0.5 to 3.8 percent, with no level of their own.",
         "claims": [
+          "letter-two",
           "grn-bev"
         ]
       },
       "function": {
-        "text": "Weak at this level. The 1.8 g holds about 0.1 g of citric and malic acid, so the drink still needs its usual acid. Stronger plain juice was marked down as sour and astringent. We found no test in a carbonated drink.",
+        "text": "Weak at this level. The 1.8 g holds about 0.1 g of citric and malic acid, so the drink still needs its usual acid. At 2.5% in plain water, baobab scored 5.5 of 9 for taste, the lowest of five drinks in a Nigerian test. We found no test in a carbonated drink.",
         "grade": "C",
         "claims": [
           "tembo-comp",
-          "tanz-sour"
+          "tiger-plain",
+          "tiger-low"
         ]
       },
       "stability": {
-        "text": "The haze sinks, and juice kept at 30 °C turned brown. In 28 days, vitamin C fell to 4% of its starting level at 30 °C in one study and to 56% at 25 °C in another. Light was not tested.",
+        "text": "The haze sinks, and juice kept at 30 °C turned brown. In 28 days, vitamin C fell to between 4% and 56% of its starting level at 22 to 30 °C, in three studies. Light was not tested.",
         "grade": "B",
         "claims": [
           "sink",
           "t-brown",
           "t-day0",
           "t-warm",
-          "a-warm"
+          "a-warm",
+          "mas-room",
+          "mas-temp"
         ]
       },
       "handling": {
-        "text": "It settles fast in thin drinks, and juice can ferment even after pasteurization. Plan on fine filtration or a gum such as xanthan, plus a reliable kill step. Foaming and gushing were not measured.",
+        "text": "It settles in thin drinks. A still nectar homogenized at 14 MPa showed no watery layer for 54 days at 4 °C. Nectar heated at 70 °C for 10 minutes still fermented. One heated at 95 °C for 2 minutes grew yeast and mold within 34 days at 25 °C. Validate the heat step. Foaming was not measured.",
         "grade": "B",
         "claims": [
           "sink",
-          "xanthan",
-          "ferment"
+          "nec-14",
+          "sen-ferment",
+          "nec-heat",
+          "nec-34"
         ]
       },
       "objection": {
-        "text": "It sinks, browns and can ferment in the bottle. At the lowest level FDA lists, it adds little that citric acid and lemon juice do not already give.",
+        "text": "FDA's letter does not cover soft drinks. The powder also sinks, browns when stored warm and can ferment after mild heating. It adds little that citric acid and lemon juice do not already give.",
         "claims": [
+          "letter-two",
           "sink",
           "t-brown",
-          "ferment",
+          "sen-ferment",
           "tembo-comp"
         ]
       },
       "alternative": "Lemon juice with citric acid gives a similar sourness in a clear drink that people already know.",
-      "pilot": "Does a filtered or gum-stabilized drink with 0.5% baobab stay even in color, free of sediment and free of fermentation for 8 weeks at room temperature in light?"
+      "pilot": "Does a homogenized, carbonated drink with 0.5% baobab stay even in color, free of sediment and free of fermentation for 8 weeks at room temperature in light?"
     },
     "smoothie": {
       "form": "powder",
@@ -1022,31 +1283,36 @@
         ]
       },
       "function": {
-        "text": "Nine grams carries about 4 g of dietary fiber, 14% of the Daily Value (3.6 to 5.2 g across lots). At this strength, a trial smoothie did not score significantly lower for taste than one without baobab.",
+        "text": "Nine grams carries about 4 g of dietary fiber, 14% of the Daily Value (3.6 to 5.2 g across lots). In a 20-person trial at this strength, taste and pleasantness scored lower with baobab, but not by a significant amount.",
         "grade": "B",
         "claims": [
           "usda-fiber",
-          "angola-fiber",
           "fiber-def",
+          "fiber-dv",
           "gar-taste",
-          "gar-recipe"
+          "gar-recipe",
+          "gar-n"
         ]
       },
       "stability": {
-        "text": "Vitamin C fades even when cold. After 28 days near 5 °C, thin pasteurized drinks kept 31% in one study and 65% in another. Fiber, texture and high-pressure treatment were not tested in storage.",
+        "text": "Vitamin C fades even when cold. After 28 days, pasteurized drinks in three studies kept 31% at 6 °C, 65% at 5 °C and 57% at -1 °C. Unheated nectar held its color and flavor for only 4 days at 4 °C. High-pressure treatment was not tested.",
         "grade": "B",
         "claims": [
           "t-day0",
           "t-cold",
-          "a-cold"
+          "a-cold",
+          "mas-chill",
+          "mas-temp",
+          "sen-four"
         ]
       },
       "handling": {
-        "text": "A dry powder that blends into a thick fruit base. It settles in thin ones. Ask for the fine grade, since particles can reach 600 µm, or add xanthan gum. Keep it sealed, because it takes up moisture.",
+        "text": "A dry powder that blends into a thick fruit base. It settles in thin ones. Homogenizing at 14 MPa kept a nectar from separating for 54 days at 4 °C, and xanthan gum held another drink for two weeks. Particles can reach 600 µm, so ask for the fine grade. Keep it sealed, because it takes up moisture.",
         "grade": "B",
         "claims": [
           "gar-recipe",
           "sink",
+          "nec-14",
           "xanthan",
           "eu-size",
           "hygro"
@@ -1057,6 +1323,7 @@
         "claims": [
           "tembo-vitc",
           "mw-old",
+          "c-dv",
           "t-cold",
           "mw-fall"
         ]
@@ -1077,48 +1344,56 @@
         ]
       },
       "function": {
-        "text": "Three grams adds tang and about 1.3 g of fiber, 5% of the Daily Value. Low levels win most tests: a maize snack did best at 5.25 g per 100 g of dry mix, and cake scores fell once baobab passed 5% of the flour.",
+        "text": "Three grams adds tang and about 1.3 g of fiber, 5% of the Daily Value. That may be more than people like. Two Kenyan sorghum bars, a cake and a wheat biscuit did best with little or none. Two kinds of cookie did best at up to 20% of the flour. None was a fruit bar.",
         "grade": "B",
         "claims": [
           "usda-fiber",
+          "fiber-dv",
           "kbars",
-          "maize-opt",
-          "cake"
+          "sor-plain",
+          "cake",
+          "bis-5",
+          "cookie-20",
+          "gf-20"
         ]
       },
       "stability": {
-        "text": "Loss in baking or extrusion was not measured. In a drink held at 90 °C, 36% of the vitamin C was gone in 30 minutes. We found no shelf-life test of a baobab snack.",
+        "text": "Loss in baking or extrusion was not measured. The dry pulp lost 25% of its vitamin C in 35 days at 30 °C, in bags that were not airtight. We found no shelf-life test of a baobab snack.",
         "grade": "C",
         "claims": [
-          "a-hot"
+          "sen-dry"
         ]
       },
       "handling": {
-        "text": "Goes into the dry mix. A maize and baobab snack was baked at 200 °C for 6 minutes, and more maize meal and baobab made it harder. The powder takes up moisture, so keep it sealed.",
-        "grade": "A",
+        "text": "Goes into the dry mix. More baobab made Senegal peanut bars harder and less cohesive. A maize and baobab snack was still hard in its final version, and its authors call for softening ingredients. The powder takes up moisture, so keep it sealed.",
+        "grade": "B",
         "claims": [
-          "maize-bake",
-          "maize-hard",
-          "hygro"
+          "bar-hard",
+          "maize-tender",
+          "hygro",
+          "sen-dark"
         ]
       },
       "objection": {
-        "text": "At the level people like, a serving gets little more than 1 g of fiber. The one published baobab allergy case followed a snack that contained it.",
+        "text": "Taste tests of bars and wheat bakes favor low levels, yet even 10% of a bar gives little more than 1 g of fiber. The one published baobab allergy case followed a snack that contained it.",
         "claims": [
+          "kbars",
+          "sor-plain",
+          "cake",
+          "bis-5",
           "usda-fiber",
-          "maize-opt",
           "ana-case",
           "ana-skin"
         ]
       },
       "alternative": "Freeze-dried raspberry or tart cherry powder gives a tang that shoppers already know.",
-      "pilot": "How much sourness and vitamin C is left after a bar with 10% baobab is baked at 150 °C and stored for 12 weeks at room temperature?"
+      "pilot": "Does a fruit and cereal bar with 10% baobab stay as soft, and score as well for taste, as the same bar without it after 12 weeks at room temperature?"
     },
     "notes": {}
   },
   "unknowns": [
     {
-      "text": "The exact level FDA accepted for beverages, and what its 2013 correspondence says. The public archive would not open it.",
+      "text": "Whether FDA accepted baobab in beverages at all, and at what level. The 2009 letter does not name them, and the public archive would not open the 2013 correspondence.",
       "settle": "Read FDA's correspondence of 5 Sep 2013 on GRN 273, or ask the supplier for a copy."
     },
     {
@@ -1132,6 +1407,18 @@
     {
       "text": "What high-pressure processing does to baobab in a smoothie. No study was found.",
       "settle": "A small high-pressure run with and without baobab, stored at 4 °C for 45 days."
+    },
+    {
+      "text": "How much of the powder is fiber and how much is starch. Labs find 40 to 57% fiber, but a 2009 study found 41 to 47% starch. The two do not fit in one powder.",
+      "settle": "Test one lot for fiber and for starch, with enzyme-based methods."
+    },
+    {
+      "text": "How long sealed powder keeps its vitamin C. The one storage test we could read used bags that were not airtight.",
+      "settle": "Test one lot on arrival and each month after, in the pack and at the temperature you plan to use."
+    },
+    {
+      "text": "What daily baobab powder does over weeks in adults with obesity. A South African trial published its plan in 2025. We found no result.",
+      "settle": "Read the trial registry entry, or write to the authors of the plan."
     },
     {
       "text": "How much lead, cadmium and copper is in powder sold in the US. No independent survey was found.",
@@ -1162,12 +1449,6 @@
       "quote": "BDFP is GRAS, through scientific procedures, for use as an ingredient in blended fruit drinks and fruit cereal bars at levels up to 10 percent and 15 percent, respectively",
       "at": "Second paragraph",
       "level": "regulatory"
-    },
-    "maize-opt": {
-      "source": "maize",
-      "quote": "The formulation with 84.75 g of IMM, 5.25 g BFP and 10 g CS was identified as the optimum formulation.",
-      "at": "Consumer acceptance",
-      "level": "sensory"
     },
     "coe-n": {
       "source": "coe13",
@@ -1217,12 +1498,6 @@
       "at": "Table 1, 5 °C, days 0 to 35",
       "level": "process"
     },
-    "ferment": {
-      "source": "dakarjuice",
-      "quote": "rapid fermentation can happen even after pasteurization that can",
-      "at": "Abstract",
-      "level": "process"
-    },
     "porto-n": {
       "source": "porto",
       "quote": "randomly allocated in the control group (oral glucose tolerance test (OGTT); n = 16) and in the intervention group (OGTT, followed by administration of 250 mL baobab aqueous extract (BAE); n = 15)",
@@ -1234,12 +1509,6 @@
       "quote": "outlets featured significantly lower Vitamin C levels (13.0 ± … the particle size indicated that such powder probably equaled … remaining stock from the defunct export market",
       "at": "Vitamin C Content of Baobab Samples",
       "level": "composition"
-    },
-    "fsai-cat": {
-      "source": "fsai",
-      "quote": "Commission Decision 2008/575/EC does not limit the use of Baobab dried fruit pulp … to any specific food categories.",
-      "at": "Intended uses",
-      "level": "regulatory"
     },
     "muthai-crude": {
       "source": "muthai",
@@ -1297,7 +1566,7 @@
     },
     "mw-early": {
       "source": "meinhold",
-      "quote": "both fruit and pulp were obtained from fruit harvested early in … the season in February (17.3 and 51.3 mg/100 g, respectively), … all in Mangochi district",
+      "quote": "Lowest Vitamin C values for … both fruit and pulp were obtained from fruit harvested early in … the season in February (17.3 and 51.3 mg/100 g, respectively) … the difference was not significant for all samples",
       "at": "Vitamin C Content of Baobab Samples",
       "level": "composition"
     },
@@ -1373,12 +1642,6 @@
       "at": "Table 4.1, 6 °C, day 28",
       "level": "process"
     },
-    "tanz-sour": {
-      "source": "tanz",
-      "quote": "Sample F8 was rated lowest for all the evaluated parameters except for the color that was rated high. This may be due to the high acidity of the juice resulting in its astringency and sourness.",
-      "at": "Sensory properties. F8 is 100% baobab juice",
-      "level": "sensory"
-    },
     "a-warm": {
       "source": "abioye",
       "quote": "25 | 125.00 | 104.92 | 88.46 | 77.33 | 69.54 | 59.17",
@@ -1405,7 +1668,7 @@
     },
     "cookie-20": {
       "source": "cookies",
-      "quote": "Twenty percent fortification cookies produced the most acceptable cookies",
+      "quote": "functional cookies fortified with baobab pulp flour at partial substitution rates of 10, 20 and 30% … Twenty percent fortification cookies produced the most acceptable cookies",
       "at": "Abstract",
       "level": "sensory"
     },
@@ -1424,18 +1687,18 @@
     "porto-auc": {
       "source": "porto",
       "quote": "AUCi (0–120 min) | 253.68 (±101.14) | 172.44 (±61.92) | 0.012",
-      "at": "Table 2",
+      "at": "Table 3",
       "level": "human"
     },
     "dakar": {
       "source": "dakar97",
-      "quote": "a local solution based on \"pain de singe\", fruit of baobab … 79 received the WHO solution and 82 the local solution … WHO solution was found to be superior, but not statistically significant",
+      "quote": "a local solution based on \"pain de singe\", fruit of baobab … 79 received the WHO solution and 82 the local solution, and were followed for a period ranging from 4 to 48 hours … WHO solution was found to be superior, but not statistically significant",
       "at": "Abstract",
       "level": "human"
     },
     "sahel-n": {
       "source": "sahel",
-      "quote": "increasing global demand for baobab products are currently exerting pressure on the sustainable utilization of these resources … nearly 2.8 million (underestimation bias 27.1%) baobab trees in the Sahel",
+      "quote": "the combined effects of climate change and increasing global demand for baobab products are currently exerting pressure on the sustainable utilization of these resources … nearly 2.8 million (underestimation bias 27.1%) baobab trees in the Sahel",
       "at": "Abstract",
       "level": "market"
     },
@@ -1504,12 +1767,6 @@
       "quote": "Analysis for heavy metals (arsenic, cadmium, mercury and lead) and … aflatoxins also do not identify any cause for concern.",
       "at": "Undesirable substances",
       "level": "regulatory"
-    },
-    "muthai-k": {
-      "source": "muthai",
-      "quote": "Pulp potassium, magnesium, sodium, and phosphorus levels in this study ranged between 14.1–22.2 mg g−1, 1,300–2,300 mg kg−1",
-      "at": "Discussion, pulp minerals",
-      "level": "composition"
     },
     "xanthan": {
       "source": "gums",
@@ -1627,7 +1884,7 @@
     },
     "gar-taste": {
       "source": "garvey",
-      "quote": "There was no significant differences in scores relating to the palatability and pleasantness … (tastiness: baobab: 63.9±23.0mm; control: 70.5±18.2mm;",
+      "quote": "There was no significant differences in scores relating to the palatability and pleasantness … (tastiness: baobab: 63.9±23.0mm; control: 70.5±18.2mm; … pleasantness: baobab: 62.0±29.0mm; control: 72.7±19.0mm)",
       "at": "Results, palatability",
       "level": "sensory"
     },
@@ -1642,6 +1899,474 @@
       "quote": "more rapid production of ethanol in UT juice is a clear indication that pasteurisation of … juice alone or in combination with the addition of citric acid can minimise fermentation",
       "at": "Abstract",
       "level": "process"
+    },
+    "letter-own": {
+      "source": "letter",
+      "quote": "The agency has not, however, made its own determination regarding the GRAS status of the subject use of BDFP.",
+      "at": "Conclusion",
+      "level": "regulatory"
+    },
+    "letter-edi": {
+      "source": "letter",
+      "quote": "PhytoTrade reports EDIs at the 50th and 90th percentile for these intended uses as 4.3 grams/person/day (g/p/d) and 8.6 g/p/d, respectively.",
+      "at": "Estimated daily intake",
+      "level": "regulatory"
+    },
+    "eu-list": {
+      "source": "eulist",
+      "quote": "Adansonia digitata (Baobab) dried fruit pulp | Not specified | The designation of the novel food on the labelling of the foodstuffs containing it shall be ‘Baobab fruit pulp’",
+      "at": "Annex, Table 1",
+      "level": "regulatory"
+    },
+    "c-dv": {
+      "source": "cfr101",
+      "quote": "Vitamin C … Milligrams (mg) … 90",
+      "at": "101.9(c)(8)(iv)",
+      "level": "regulatory"
+    },
+    "fiber-dv": {
+      "source": "cfr101",
+      "quote": "Dietary Fiber … Grams (g) … 28",
+      "at": "101.9(c)(9)",
+      "level": "regulatory"
+    },
+    "moz-high": {
+      "source": "mozam",
+      "quote": "Tete_2009 | 86.5±0.1 | 14.7±0.0 | 65.6±0.6",
+      "at": "Table 1. Dry matter, insoluble fiber, soluble fiber",
+      "level": "composition"
+    },
+    "moz-low": {
+      "source": "mozam",
+      "quote": "Vilankulos_2009 | 85.6±0.5 | 16.1±0.8 | 57.3±0.3",
+      "at": "Table 1. Dry matter, insoluble fiber, soluble fiber",
+      "level": "composition"
+    },
+    "moz-sol": {
+      "source": "mozam",
+      "quote": "The high content of dietary fiber in the present study, of which 80% was soluble dietary fiber",
+      "at": "Discussion",
+      "level": "composition"
+    },
+    "moz-k": {
+      "source": "mozam",
+      "quote": "Tete_2009 | 86.4 | 308 | 2392",
+      "at": "Table 3. Dry matter, calcium, potassium",
+      "level": "composition"
+    },
+    "muthai-low": {
+      "source": "muthai",
+      "quote": "Sikasso | 2,400 ± 80f | 13.3 ± 0.40j",
+      "at": "Table 7. Calcium, potassium in mg/g",
+      "level": "composition"
+    },
+    "muthai-high": {
+      "source": "muthai",
+      "quote": "Malindi | 2,900 ± 100de | 25.3 ± 0.89a",
+      "at": "Table 7. Calcium, potassium in mg/g",
+      "level": "composition"
+    },
+    "angola-p": {
+      "source": "angola",
+      "quote": "P (ppm) | 10 805 (768) | 10 010 (766) | 9 279 (1 791) | 11 355 (140)",
+      "at": "Table 1",
+      "level": "composition"
+    },
+    "angola-ash": {
+      "source": "angola",
+      "quote": "Ash (%) | 4.75 (0.23) | 5.01 (0.27) | 4.71 (0.09) | 5.18 (0.63)",
+      "at": "Table 1",
+      "level": "composition"
+    },
+    "angola-dry": {
+      "source": "angola",
+      "quote": "the samples were dried in an oven at 105 °C overnight and cooled in the desiccator. To a 400 mL precipitation beaker, about 1.0 g of dried sample was weighed",
+      "at": "Methods, dietary fiber",
+      "level": "composition"
+    },
+    "t-half": {
+      "source": "tembo",
+      "quote": "the half-life of vitamin C at 6 and 15 °C was 27 and 22 days for UT, 15 and 12 days … for HTST",
+      "at": "Section 4.3.4.1.2",
+      "level": "process"
+    },
+    "t-make": {
+      "source": "tembo",
+      "quote": "baobab pulp powder (100 g) was added to the cooled, boiled water (1 L, 15 … centrifuged at 4000 rpm for 20 min at 4 °C … filtered through a muslin cloth",
+      "at": "Section 2.5.3",
+      "level": "process"
+    },
+    "t-dye": {
+      "source": "tembo",
+      "quote": "DCIP titrimetric method is simple and cheap it is … challenging to determine the titration end point and this may lead to overestimation or … underestimation of ascorbic acid",
+      "at": "Section 2.3",
+      "level": "process"
+    },
+    "a-make": {
+      "source": "abioye",
+      "quote": "Baobab drink was prepared by mixing 200 g pulp with 1000 ml distill water … pasteurized at 80oC for 15 min",
+      "at": "Section 2.2",
+      "level": "process"
+    },
+    "a-dye": {
+      "source": "abioye",
+      "quote": "Determination of ascorbic acid was done using 2 -6- Dicholoro-phenol Indophenol dye reagent",
+      "at": "Section 2.4",
+      "level": "process"
+    },
+    "nec-heat": {
+      "source": "nectar",
+      "quote": "T-BFN was pasteurized at 95°C for 2 min",
+      "at": "Methods",
+      "level": "process"
+    },
+    "nec-190": {
+      "source": "nectar",
+      "quote": "Pasteurized traditional baobab fruit nectar could be … stored up to 190 days (6 months) at 4°C without microbial … spoilage",
+      "at": "Conclusion",
+      "level": "process"
+    },
+    "nec-34": {
+      "source": "nectar",
+      "quote": "Yeast and molds … 5.3a (0.012) … storage at 25°C, only TAB and YM were detected among … life that was less than 34 days when it is stored at",
+      "at": "Table 1, and Results",
+      "level": "process"
+    },
+    "nec-split": {
+      "source": "nectar",
+      "quote": "the non-homogenized traditional baobab fruit … nectar showed a serum phase and a sediment phase that … are more or less of the same height after 1 and 54 days … of storage at 4°C",
+      "at": "Results, visual appearance",
+      "level": "process"
+    },
+    "nec-14": {
+      "source": "nectar",
+      "quote": "At 14 MPa no difference was found after 1 and 54 days of … no serum phase occurred after 1 and 54 days of storage",
+      "at": "Results, visual appearance",
+      "level": "process"
+    },
+    "nec-low": {
+      "source": "nectar",
+      "quote": "height of the serum phase decreased with the … progressive increase of pressure (5, 8, 12 and 13 MPa)",
+      "at": "Results, visual appearance",
+      "level": "process"
+    },
+    "nec-eye": {
+      "source": "nectar",
+      "quote": "by visual observation of the presence of the serum phase and pulp … sedimentation",
+      "at": "Methods",
+      "level": "process"
+    },
+    "mas-room": {
+      "source": "preserv",
+      "quote": "Control | 74.4±0.20 | 33.6±0.62 | 21.7±0.26 | 19.7±0.53 | 10.9±0.17",
+      "at": "Table 3. Room temperature, no preservative, weeks 0 to 8, mg/100 mL",
+      "level": "process"
+    },
+    "mas-chill": {
+      "source": "preserv",
+      "quote": "Control | 74.4±0.20 | 58.8±0.26 | 42.5±0.72 | 37.2±0.46 | 28.4±0.70",
+      "at": "Table 3. Chilled, no preservative, weeks 0 to 8, mg/100 mL",
+      "level": "process"
+    },
+    "mas-both": {
+      "source": "preserv",
+      "quote": "0.04%SB+0.005%SMB | 74.4±0.20 | 56.7±0.26 | 44.0±0.30 | 33.2±0.36 | 19.5±0.20",
+      "at": "Table 3. Room temperature, both preservatives, weeks 0 to 8, mg/100 mL",
+      "level": "process"
+    },
+    "mas-temp": {
+      "source": "preserv",
+      "quote": "Stability of vitamin C in baobab, guava and pineapple juices stored at room … (22.4°C±1.3), chilling (-1.2°C±0.1) and freezing (-17.3°C±0.2) temperatures",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "mas-heat": {
+      "source": "preserv",
+      "quote": "after the juice was heated at 70°C for … 3 to 5 min … The same procedure as in guava juice was followed in … making the juices and the four treatments",
+      "at": "Methods",
+      "level": "process"
+    },
+    "mas-dye": {
+      "source": "preserv",
+      "quote": "titration using the indophenol dye solution until a light rose pink … persisted for 5 s",
+      "at": "Methods",
+      "level": "process"
+    },
+    "sen-abs": {
+      "source": "senegal09",
+      "quote": "high contents of sugars (20–32%), ascorbic acid (125–312 mg·100 g–1), minerals (6%) … and starch (41–47%)",
+      "at": "English abstract",
+      "level": "composition"
+    },
+    "sen-fresh": {
+      "source": "senegal09",
+      "quote": "Les teneurs sont exprimées par rapport à la matière fraîche",
+      "at": "Table 1 caption",
+      "level": "composition"
+    },
+    "sen-dry": {
+      "source": "senegal09",
+      "quote": "a été suivie au cours d’un stockage de 35 j … à température ambiante (30 °C) et à l’abri de … la lumière (conditionnement en poches … plastique non-étanches) … sèche, est passée de (126 à 94) mg·100 g–1 … Cette diminution de 25 %",
+      "at": "Section 3.2.2",
+      "level": "process"
+    },
+    "sen-dark": {
+      "source": "senegal09",
+      "quote": "augmentait fortement de plus de 80 % … fonçait pendant le stockage",
+      "at": "Section 3.2.2",
+      "level": "process"
+    },
+    "sen-ferment": {
+      "source": "senegal09",
+      "quote": "En utilisant un barème à 70 °C pendant … 10 min … en sucre totaux de (11 à 7) g·100 g–1 … éthanol de (0,9 à 1,4) %vol (+ 50 %)",
+      "at": "Section 3.5.1",
+      "level": "process"
+    },
+    "sen-heat": {
+      "source": "senegal09",
+      "quote": "80 °C pendant 10 min et 90 °C pendant … 5 min … vitamine C. En effet les teneurs mesurées sur … les nectars pasteurisés ont été de (50 à 60) %",
+      "at": "Sections 3.5.1 and 3.5.2",
+      "level": "process"
+    },
+    "sen-ten": {
+      "source": "senegal09",
+      "quote": "que, pour le traitement à 70 °C, la compo … pasteurisation malgré une perte de 10 % … notée pour le taux de vitamine C",
+      "at": "Section 3.5.2",
+      "level": "process"
+    },
+    "sen-after": {
+      "source": "senegal09",
+      "quote": "Pasteurisé | – | 4,0 | 5,2 | 3,36 | 0,18 | 0,10 | 4,7",
+      "at": "Table 4. Nectar after 80 °C for 10 min. Last number is vitamin C, mg/100 mL",
+      "level": "process"
+    },
+    "sen-four": {
+      "source": "senegal09",
+      "quote": "ne se sont conservées que 4 j à 4 °C … couleur et de flaveur y ont été détectées",
+      "at": "Section 3.4.2, nectar before any heating",
+      "level": "process"
+    },
+    "sen-clear": {
+      "source": "senegal09",
+      "quote": "de pores de 0,2 µm … Dans tous les cas, les perméats ont été lim … pides et parfaitement clarifiés",
+      "at": "Sections 2.4 and 3.6.2",
+      "level": "process"
+    },
+    "sen-flow": {
+      "source": "senegal09",
+      "quote": "Elles se révèlent insuffisantes pour envisa … ger une application industrielle",
+      "at": "Section 3.6.1",
+      "level": "process"
+    },
+    "pec-mix": {
+      "source": "pectin",
+      "quote": "presence of mostly (~ 62 %) xylogalacturonan … extracted starch-like glucan (~ 20 %)",
+      "at": "Section 3.1.1, fruit polysaccharides",
+      "level": "composition"
+    },
+    "sor-plain": {
+      "source": "sesamebar",
+      "quote": "and RSF4 with 0% sesame and baobab were most … preferred with MSF1 and MSF3 least preferred … snacks with lower baobab were preferred",
+      "at": "Discussion of Table 5. Sesame changed along with baobab",
+      "level": "sensory"
+    },
+    "bis-5": {
+      "source": "wheatbiscuit",
+      "quote": "incorporating baobab pulp flour (BPF) into wheat flour at 0, 5, 10, 15, 20, 25, and 30% … the most organoleptically accepted biscuits were those produced using 5% BPF",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "gum-mix": {
+      "source": "gums",
+      "quote": "A cumulative measure of 50 g of the fine-powdered BFP … into 1.5 L of pre-boiled and cooled drinking water … diluted with 500 mL of pre-boiled and cooled water",
+      "at": "Section 2.2",
+      "level": "process"
+    },
+    "tanz-plain": {
+      "source": "tanz",
+      "quote": "100%Ba | 4.00 ± 1.89d | 4.33 ± 2.19d | 5.02 ± 2.04d | 6.80 ± 1.86c | 4.80 ± 0.19d",
+      "at": "Table 4. Plain baobab juice: taste, mouthfeel, flavor, color, overall",
+      "level": "sensory"
+    },
+    "tanz-make": {
+      "source": "tanz",
+      "quote": "Baobab fruit pulp was minimally processed by adding the powder to potable water (1:10) … Sensory evaluation of the juice blends was conducted using 15 semi-trained panelists",
+      "at": "Sections 2.2 and 2.6",
+      "level": "process"
+    },
+    "tanz-pine": {
+      "source": "tanz",
+      "quote": "P | 8.13 ± 0.99a | 8.13 ± 0.74a | 8.33 ± 0.82a | 7.60 ± 0.91a | 8.27 ± 0.46a",
+      "at": "Table 4. Plain pineapple juice: taste, mouthfeel, flavor, color, overall",
+      "level": "sensory"
+    },
+    "tiger-cap": {
+      "source": "tiger",
+      "quote": "a control sample containing ≥3 g of soluble powdery pulp created a solution with pH <2.5 and was scored extremely low by the panelists during sensory evaluation (data not shown)",
+      "at": "Methods, preparing the drinks. No data shown",
+      "level": "sensory"
+    },
+    "tanz-blend": {
+      "source": "tanz",
+      "quote": "F3 | 7.47 ± 0.99b | 7.53 ± 0.99ab | 7.47 ± 0.92b | 7.53 ± 0.99a | 7.47 ± 0.95b",
+      "at": "Table 4. Blend F3: taste, mouthfeel, flavor, color, overall",
+      "level": "sensory"
+    },
+    "tanz-mix": {
+      "source": "tanz",
+      "quote": "F3 = 25%Ba: 50%P: 25%Bp",
+      "at": "Note to Table 4",
+      "level": "process"
+    },
+    "pt-n": {
+      "source": "portugal",
+      "quote": "The study population consisted of 117 untrained consumers",
+      "at": "Results",
+      "level": "sensory"
+    },
+    "pt-taste": {
+      "source": "portugal",
+      "quote": "Taste | 5 (3–7) | 47.9 | 10.3 | 41.9",
+      "at": "Table of liking scores. Median, % disliked, % neutral, % liked",
+      "level": "sensory"
+    },
+    "tiger-plain": {
+      "source": "tiger",
+      "quote": "BAO | 6.20±0.47c | 6.40±0.68c | 5.52±0.68c | 5.88±0.36c",
+      "at": "Table 5. 2.5% baobab in water",
+      "level": "sensory"
+    },
+    "tiger-low": {
+      "source": "tiger",
+      "quote": "Sample BAO was rated the lowest out of all the beverages. This may be due to its sour taste since the beverage had a very low pH.",
+      "at": "Sensory results",
+      "level": "sensory"
+    },
+    "tiger-fresh": {
+      "source": "tiger",
+      "quote": "FRS | 7.61±0.44b | 7.85±0.37b | 7.42±0.98b | 7.62±0.24b",
+      "at": "Table 5. Fresh milk without baobab",
+      "level": "sensory"
+    },
+    "tiger-milk": {
+      "source": "tiger",
+      "quote": "FSS | 8.12±0.82a | 7.73±0.08b | 7.46±0.06b | 8.19±0.30a",
+      "at": "Table 5. Fresh milk with 2.5% baobab",
+      "level": "sensory"
+    },
+    "tiger-roast": {
+      "source": "tiger",
+      "quote": "ROA | 8.52±0.50a | 8.88±0.21a | 8.84±0.40a | 8.20±0.26a",
+      "at": "Table 5. Roasted milk without baobab",
+      "level": "sensory"
+    },
+    "tiger-roast2": {
+      "source": "tiger",
+      "quote": "RSS | 8.52±0.34a | 8.70±0.28a | 8.68±0.37a | 8.40±0.47a",
+      "at": "Table 5. Roasted milk with 2.5% baobab",
+      "level": "sensory"
+    },
+    "yog-n": {
+      "source": "yogurt",
+      "quote": "were carried out in the Hannon Culinary Arts Classroom on the MSU‐Bozeman campus with 125 participants aged 18 or older",
+      "at": "Methods, sensory",
+      "level": "sensory"
+    },
+    "yog-like": {
+      "source": "yogurt",
+      "quote": "The overall liking scores ranged from 4.7 ± 2.1 to 5.5 ± 1.9 on a nine‐point hedonic scale",
+      "at": "Results, sensory",
+      "level": "sensory"
+    },
+    "yog-tart": {
+      "source": "yogurt",
+      "quote": "tart flavor and gritty mouthfeel decreased liking",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "bar-hard": {
+      "source": "peanutbar",
+      "quote": "Increasing the percentage of baobab pulp powder increased the hardness, fiber, and vitamin C levels, and decreased cohesiveness and water activity of the bars.",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "gf-20": {
+      "source": "buckwheat",
+      "quote": "up to 20% BF, the texture, flavor, and overall acceptability of the cookies were significantly improved. Taste, on the other hand, was not significantly improved",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "maize-tender": {
+      "source": "maize",
+      "quote": "the snacks were still hard. Therefore, there is a need for use of tenderising ingredients",
+      "at": "Discussion",
+      "level": "process"
+    },
+    "coe-180": {
+      "source": "coe13",
+      "quote": "GR AUC 180 | 237.4±104.9 | 188.1±114.4* | 193.1±104.3",
+      "at": "Baobab trial, glucose table",
+      "level": "human"
+    },
+    "coe-bread": {
+      "source": "coe13",
+      "quote": "Each meal provided a total of 50g available carbohydrate … The control consisted of 132g of white bread … The LD consisted of 123g of white bread … the HD consisted of 114g of white bread",
+      "at": "Section 10.3.2, test meals",
+      "level": "human"
+    },
+    "coe16-size": {
+      "source": "coe13",
+      "quote": "A minimum sample size of twelve was required based on a difference in mean GR-AUC",
+      "at": "Section 11.3.9, bread trial",
+      "level": "human"
+    },
+    "porto-seq": {
+      "source": "porto",
+      "quote": "Participants were sequentially assigned to the intervention or control group as they were recruited",
+      "at": "Methods",
+      "level": "human"
+    },
+    "porto-make": {
+      "source": "porto",
+      "quote": "40 ± 1 g of pulp, seeds and red filaments were weighed, and the fruit was boiled in 300 mL of water for 5 min",
+      "at": "Methods",
+      "level": "human"
+    },
+    "ken-small": {
+      "source": "kenyatrial",
+      "quote": "the actual sample size was too small to show significant effects on anemia and iron status",
+      "at": "Discussion",
+      "level": "human"
+    },
+    "ken-adv": {
+      "source": "kenyatrial",
+      "quote": "Adverse effects of BFP consumption have not been observed.",
+      "at": "Discussion",
+      "level": "human"
+    },
+    "zam": {
+      "source": "zambia",
+      "quote": "Adansonia digitata | 9 | 4BC | ND-7.5",
+      "at": "Table of aflatoxin by fruit. Samples, mean, range in µg/kg",
+      "level": "composition"
+    },
+    "zam-lim": {
+      "source": "zambia",
+      "quote": "regulatory limit for food in Zambia (10 μg/kg)",
+      "at": "Results",
+      "level": "composition"
+    },
+    "adult": {
+      "source": "authentic",
+      "quote": "increasing demand for baobab fruit pulp powder (Adansonia digitata) has led to more adulteration incidence with physically similar products, e.g. sifted cereal flours … detection from 10-30% flour addition onwards",
+      "at": "Abstract",
+      "level": "market"
+    },
+    "export": {
+      "source": "westafrica",
+      "quote": "In rural West Africa the multipurpose baobab is used extensively for subsistence … The export of baobab fruits could negatively influence livelihoods, including reduced nutritional intake, change of power relations, and access rights.",
+      "at": "Abstract",
+      "level": "market"
     }
   },
   "sources": {
@@ -1708,7 +2433,7 @@
       "read": "full text",
       "title": "Optimisation of Baobab (Adansonia digitata) fruit processing and handling techniques for increased human nutrition and commercialisation in Malawi",
       "year": 2016,
-      "why": "University of Leeds PhD thesis. It holds the primary data behind a paywalled 2017 paper (10.1016/j.jfca.2017.01.016)."
+      "why": "University of Leeds PhD thesis. It holds the primary data behind a paywalled 2017 paper (10.1016/j.jfca.2017.01.002)."
     },
     "meinhold": {
       "type": "journal",
@@ -1754,7 +2479,7 @@
     },
     "kenyabars": {
       "type": "journal",
-      "ref": "https://doaj.org/api/search/articles/doi:10.1016/j.sciaf.2019.e00215",
+      "ref": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.sciaf.2019.e00215?fields=title,year,abstract",
       "read": "abstract",
       "title": "Formulation, nutritional and sensory evaluation of baobab based ready-to-eat sorghum and cowpea blend snack bars",
       "year": 2020
@@ -1768,7 +2493,7 @@
     },
     "cookies": {
       "type": "journal",
-      "ref": "https://doaj.org/api/search/articles/doi:10.1016/j.sciaf.2018.e00002",
+      "ref": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.sciaf.2018.e00002?fields=title,year,abstract",
       "read": "abstract",
       "title": "Effect of fortification with baobab (Adansonia digitata L.) pulp flour on sensorial acceptability and nutrient composition of rice cookies",
       "year": 2018
@@ -1865,21 +2590,143 @@
       "read": "full text",
       "title": "A value chain analysis of baobab (Adansonia digitata L.) products in Eastern and Coastal Kenya",
       "year": 2019
+    },
+    "eulist": {
+      "type": "regulation",
+      "ref": "https://www.legislation.gov.uk/eur/2017/2470/annex/adopted",
+      "read": "full text",
+      "title": "Commission Implementing Regulation (EU) 2017/2470 establishing the Union list of novel foods, Annex",
+      "year": 2017
+    },
+    "mozam": {
+      "type": "journal",
+      "ref": "PMC3604579",
+      "read": "full text",
+      "title": "Dietary fiber, organic acids and minerals in selected wild edible fruits of Mozambique",
+      "year": 2013
+    },
+    "nectar": {
+      "type": "journal",
+      "ref": "https://academicjournals.org/journal/AJFS/article-full-text-pdf/1937F0D69847.pdf",
+      "read": "full text",
+      "title": "Microbial quality and visual appearance of traditional baobab fruit nectar during storage",
+      "year": 2022
+    },
+    "tiger": {
+      "type": "journal",
+      "ref": "PMC7813594",
+      "read": "full text",
+      "title": "Inclusion of Baobab (Adansonia digitata L.) Fruit Powder Enhances the Mineral Composition and Antioxidative Potential of Processed Tigernut (Cyperus esculentus) Beverages",
+      "year": 2020
+    },
+    "portugal": {
+      "type": "journal",
+      "ref": "PMC13465228",
+      "read": "full text",
+      "title": "Sensory Drivers of Consumer Acceptance and Behavioural Responses to Baobab Fruit Pulp (Adansonia digitata L.): Evidence from a Portuguese Convenience Sample",
+      "year": 2026
+    },
+    "yogurt": {
+      "type": "journal",
+      "ref": "PMC12988478",
+      "read": "full text",
+      "title": "Developing Indigenous Plant-Enriched Yogurt to Enhance Iron Solubility: A Collaboration With Senegalese Women Farmers",
+      "year": 2026
+    },
+    "peanutbar": {
+      "type": "journal",
+      "ref": "36579466",
+      "read": "abstract",
+      "title": "Developing a culturally acceptable peanut nutrition bar with smallholder women farmers in Kaffrine, Senegal using response surface methodology",
+      "year": 2023
+    },
+    "buckwheat": {
+      "type": "journal",
+      "ref": "https://api.crossref.org/works/10.3390/app132312908",
+      "read": "abstract",
+      "title": "Gluten-Free Cookies Enriched with Baobab Flour (Adansonia digitata L.) and Buckwheat Flour (Fagopyrum esculentum)",
+      "year": 2023
+    },
+    "preserv": {
+      "type": "journal",
+      "ref": "https://academicjournals.org/journal/AJB/article-full-text-pdf/55327C722832.pdf",
+      "read": "full text",
+      "title": "Vitamin C stability in pineapple, guava and baobab juices under different storage conditions using different levels of sodium benzoate and metabisulphite",
+      "year": 2013
+    },
+    "senegal09": {
+      "type": "journal",
+      "ref": "https://agritrop.cirad.fr/547962/1/ID547962.pdf",
+      "read": "full text",
+      "title": "Caractérisation du fruit du baobab et étude de sa transformation en nectar",
+      "year": 2009,
+      "why": "In French, with an English abstract. It is the original source for much later work on baobab nectar."
+    },
+    "pectin": {
+      "type": "journal",
+      "ref": "https://research.tees.ac.uk/ws/files/52078216/Structure_and_rheology_of_pectic_polysaccharides_from_baobab_fruit_and_leaves.pdf",
+      "read": "full text",
+      "title": "Structure and rheology of pectic polysaccharides from baobab fruit and leaves",
+      "year": 2021
+    },
+    "sesamebar": {
+      "type": "journal",
+      "ref": "https://academicjournals.org/journal/AJFS/article-full-text-pdf/67AFF9C68846.pdf",
+      "read": "full text",
+      "title": "Nutritional and sensory quality of a sorghum snack supplemented with sesame and baobab fruit powder",
+      "year": 2022
+    },
+    "wheatbiscuit": {
+      "type": "journal",
+      "ref": "https://api.crossref.org/works/10.11648/j.jfns.20231104.11",
+      "read": "abstract",
+      "title": "Nutritional and Sensory Evaluation of Wheat Biscuits Fortified with Baobab (Adansonia Digitata L.) Fruit Pulp",
+      "year": 2023
+    },
+    "zambia": {
+      "type": "journal",
+      "ref": "PMC6696894",
+      "read": "full text",
+      "title": "Aflatoxin Contamination of Non-cultivated Fruits in Zambia",
+      "year": 2019
+    },
+    "authentic": {
+      "type": "journal",
+      "ref": "35567968",
+      "read": "abstract",
+      "title": "Baobab pulp authenticity and quality control by multi-imaging high-performance thin-layer chromatography",
+      "year": 2022
+    },
+    "westafrica": {
+      "type": "journal",
+      "ref": "21883078",
+      "read": "abstract",
+      "title": "The importance of baobab (Adansonia digitata L.) in rural West African subsistence: suggestion of a cautionary approach to international market export of baobab fruits",
+      "year": 2010
     }
   },
   "searches": [
-    "PubMed: (baobab[tiab] OR \"Adansonia digitata\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]). Six records, all read.",
-    "PubMed: baobab vitamin C stability storage temperature",
-    "PubMed and OpenAlex: baobab juice pasteurization sediment stability hydrocolloid",
-    "OpenAlex: carbonated baobab drink. Disconfirming, for the sparkling brief. No carbonated test found.",
-    "OpenAlex: baobab juice clarification pectinase turbidity. Nothing on point.",
-    "OpenAlex: baobab baking vitamin C loss; baobab extrusion vitamin C retention. No before-and-after data.",
-    "PubMed: baobab allergy OR anaphylaxis. Disconfirming, for safety.",
-    "PubMed: baobab AND (drug interaction OR CYP3A4 OR cytochrome OR adverse effect). Five records, no interaction study of the pulp.",
-    "OpenAlex: baobab pulp aflatoxin contamination; baobab heavy metals. Disconfirming, for safety.",
-    "OpenAlex: baobab trade, export tonnes, harvest, livelihoods in Malawi, Senegal, Zimbabwe and South Africa",
-    "OpenAlex: young baobabs, recruitment, harvest pressure. Disconfirming, for supply.",
+    "PubMed: (baobab[tiab] OR \"Adansonia digitata\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]) (6 records, all read)",
+    "PubMed: baobab vitamin C stability storage temperature (1 record)",
+    "OpenAlex: baobab juice pasteurization sediment stability hydrocolloid (5 works, one a Senegal nectar study; PubMed 0)",
+    "Against the sparkling brief. OpenAlex: carbonated baobab drink (81 works, none a carbonated test)",
+    "OpenAlex: baobab juice clarification pectinase turbidity (3 works, none on baobab)",
+    "OpenAlex: baobab baking vitamin C loss (327 works); baobab extrusion vitamin C retention (123 works). No before-and-after data.",
+    "Against safety. PubMed: baobab AND (allergy OR anaphylaxis) (12 records, 1 case report)",
+    "Against safety. PubMed: (baobab[tiab] OR \"Adansonia digitata\"[tiab]) AND (drug interaction OR CYP3A4 OR cytochrome OR adverse effect) (17 records, no interaction study of the pulp)",
+    "Against safety. OpenAlex: baobab pulp aflatoxin contamination (77 works, surveys from Kenya and Zambia); baobab heavy metals (1,689 works, none on powder sold in the US on the first page)",
+    "OpenAlex: baobab trade export tonnes harvest livelihoods (144 works)",
+    "Against supply. OpenAlex: young baobabs recruitment harvest pressure (466 works)",
     "Web: FDA GRN 273 2013 additional correspondence baobab beverages. No public copy found.",
-    "USDA FoodData Central branded labels, release 2026-10-29. 168 barcodes name baobab."
+    "USDA FoodData Central branded labels, release 2026-10-29. 168 barcodes name baobab.",
+    "Second reader, against the sparkling brief. PubMed: (baobab[tiab] OR \"Adansonia digitata\"[tiab]) AND (sediment* OR hydrocolloid* OR homogeni* OR viscosity) (10 records)",
+    "Second reader, against liking. PubMed: (baobab[tiab] OR \"Adansonia digitata\"[tiab]) AND (sensory OR hedonic OR liking OR acceptability) (33 records, 4 taste tests added)",
+    "Second reader, against shelf life. OpenAlex: baobab juice vitamin C storage degradation kinetics (144 works); baobab powder storage ascorbic acid packaging months (113 works). One preservative study added.",
+    "Second reader, against the heat step. OpenAlex: baobab juice yeast spoilage pasteurization (61 works); baobab nectar pasteurisation vitamine C conservation (10 works). One 2009 Senegal study added. A 2025 one was left out, because it shows no data for its 40-day claim.",
+    "Second reader, against the snack brief. OpenAlex: baobab snack bar shelf life storage (111 works); baobab cookies storage shelf life moisture (142 works). No shelf-life test of a baobab snack, two taste tests added.",
+    "Second reader, against the fiber claim. OpenAlex: baobab pulp starch granules pectin dietary fibre composition (22 works); baobab pulp polysaccharide xylogalacturonan starch (10 works). One structure study added.",
+    "OpenAlex: baobab high hydrostatic pressure (143 works, no pressure test of the pulp in the first 25)",
+    "Second reader, against purity. PubMed: (baobab[tiab] OR \"Adansonia digitata\"[tiab]) AND (adulterat* OR authentic*) (3 records)",
+    "Second reader, against safety. OpenAlex: baobab pulp cadmium lead arsenic concentration (53 works, no survey of the pulp)"
   ]
 }

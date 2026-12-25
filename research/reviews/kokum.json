@@ -1,0 +1,129 @@
+{
+ "id": "kokum",
+ "date": "2026-12-25",
+ "claimsChecked": 57,
+ "sourcesOpened": 18,
+ "changes": [
+  {
+   "field": "human[0].subject",
+   "was": "whole food",
+   "now": "extract",
+   "why": "The gastritis trial fed 10 g of a kokum rind extract twice a day, and the abstract never says how that extract was made, so it cannot stand for the rind powder these briefs would use.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling.function",
+   "was": "in a 250 mL bottle that is 0.8 to 1.3 mg/100 mL, roughly five to eight times less",
+   "now": "in the brief's 360 mL serving that is 0.6 to 0.9 mg/100 mL, eight to twelve times less",
+   "why": "The sparkling brief pours 360 mL, not 250, so the colour shortfall against the test drink was understated by about half.",
+   "severity": "overstated"
+  },
+  {
+   "field": "regulatory[2].cite",
+   "was": "consultation closed 11 May 2026",
+   "now": "consultation closed 4 May 2026",
+   "why": "The UK committee paper behind this row says the consultation period closes on 04/05/2026.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.smoothie.use, briefs.snack.use",
+   "was": "near the ceiling the European figures allow",
+   "now": "a read-across from the isolated acid, which EFSA set no dose for in this rind",
+   "why": "EFSA derived 3.06 mg/kg bw per day for (-)-HCA and aqueous G. gummi-gutta only, and wrote that no safe dose can be derived for G. indica pericarp. The old wording made the ceiling sound like permission.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.taste[1], briefs.smoothie.function",
+   "was": "scored highest of eleven treatments for taste",
+   "now": "scored highest, with a 30 percent blend at 8.25 inside the 0.29 critical difference, and 30 and 40 percent in the same set scoring lower",
+   "why": "The win over the next blend is 0.02 of a point against a critical difference of 0.29, and more kokum made the drink worse, which the single best number hid.",
+   "severity": "overstated"
+  },
+  {
+   "field": "safety[4]",
+   "was": "DNA barcoding found no adulteration in that sample set, severity note",
+   "now": "the resource book's own statement that G. gummi-gutta rind, trade name Kokam, is mixed with G. indica and sold as kokum, severity watch",
+   "why": "The record's one species note read reassuringly. The kokum foundation's own book says the cousin that carries the liver injury cases is mixed into kokum and sold under the same trade name.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie.objection",
+   "was": "Shoppers do not tell kokum from Garcinia cambogia",
+   "now": "the trade itself mixes the two, then the 22 liver injury cases",
+   "why": "Consumer confusion is answerable with a label. Substitution in the supply chain is not, so it is the stronger objection.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability, briefs.snack.stability, briefs.snack.function, briefs.snack.use",
+   "was": "No shelf life study of a kokum-coated snack was found",
+   "now": "a 2011 Rutgers thesis extruded rice with 3 to 5 percent spray-dried encapsulated kokum powder at 120 to 180 C: red held to 150 C, phenolics fell 33 to 61 percent",
+   "why": "The snack brief's only stability evidence was that dried rind keeps well. An extrusion test inside the brief's own temperature window existed and was not cited.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability[1]",
+   "was": "A home-made syrup held 316 mg/kg of 5-HMF against 19 mg/kg in unsweetened salted juice",
+   "now": "both sugar syrups, 316 and 148 mg/kg, were above the 20 mg/kg EU tolerance the authors cite, and all three samples were six months old",
+   "why": "The number was right but the reader could not see that the traditional syrup route lands an order of magnitude above a published limit.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.antho-drink-store",
+   "was": "guava drink with 20 percent kokum extract in the juice part",
+   "now": "15 percent juice of which a fifth was kokum extract, the extract made by soaking 1 part dried rind in 3 parts water",
+   "why": "Without the extract strength the 6.80 mg/100 mL cannot be tied to any weight of rind, so it could not be compared with a dose per serving.",
+   "severity": "minor"
+  },
+  {
+   "field": "safety[0]",
+   "was": "no toxicological studies beyond one uncharacterised genotoxicity test",
+   "now": "two in vivo genotoxicity assays on one uncharacterised methanolic extract, plus the committee's own sentence that no safe dose can be derived",
+   "why": "The draft lists two assays, and the plainest statement of the conclusion was in the UK paper, not the slides.",
+   "severity": "minor"
+  },
+  {
+   "field": "measurements.fibre-powder",
+   "was": "crude fibre mapped to the fiber Daily Value with no note",
+   "now": "a note that crude fibre is not the dietary fibre of the Daily Value and that even tripled it stays under 1 percent",
+   "why": "Two different analytes carried the same name. The score is unchanged at zero either way.",
+   "severity": "minor"
+  },
+  {
+   "field": "otherNames[2].where",
+   "was": "Karnataka, cited to a quote that gives punarpuli as Malayalam",
+   "now": "Kannada, Karnataka, with the book's own Kannada list cited",
+   "why": "The sentence contradicted the quote under it. The book gives both attributions in different chapters.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "The kokum resource book says of Garcinia gummi-gutta that its trade name is Kokam and its rind is mixed with Garcinia indica and sold as kokum. That is the species behind the liver injury case series, sharing kokum's trade name in its home market.",
+   "claims": [
+    "book-mix"
+   ]
+  },
+  {
+   "text": "A 2011 Rutgers master's thesis extruded rice flour with 3 to 5 percent spray-dried encapsulated kokum powder at 120 to 180 C. The red held up to 150 C and faded above it, while phenolics fell 33 to 61 percent and ORAC 12 to 75 percent.",
+   "claims": [
+    "atre-extrude",
+    "atre-vars",
+    "atre-loss"
+   ]
+  },
+  {
+   "text": "EFSA retrieved no data at all on culinary use of G. indica pericarp, so it could not estimate dietary exposure from food. Every intake figure in this record is therefore a calculation, not an observation.",
+   "claims": [
+    "efsa-no-culinary"
+   ]
+  },
+  {
+   "text": "In the HMF study both sugar-containing kokum syrups, at 316 and 148 mg/kg, were above the 20 mg/kg EU tolerance the authors cite for 5-HMF.",
+   "claims": [
+    "hmf-limit"
+   ]
+  }
+ ],
+ "doubt": "Every number that carries this plant comes from its neighbours: the colour from an extract whose strength is given only as a soaking ratio, the safe dose from the isolated acid in rats, the liver injury from a cousin that is mixed into kokum and sold under the same trade name. Nobody has measured the rind itself in anything a US company could sell.",
+ "verdict": "stands after correction"
+}

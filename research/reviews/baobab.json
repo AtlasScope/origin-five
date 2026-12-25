@@ -1,0 +1,218 @@
+{
+  "id": "baobab",
+  "date": "2026-12-25",
+  "claimsChecked": 84,
+  "sourcesOpened": 59,
+  "changes": [
+    {
+      "field": "briefs.snack.function, behavior.taste",
+      "was": "A maize snack did best at 5.25 g of baobab per 100 g of dry mix",
+      "now": "Removed",
+      "why": "Software was set to maximize every ingredient, and tasters tried only the final recipe. Nobody compared baobab levels.",
+      "severity": "wrong"
+    },
+    {
+      "field": "measurements.potassium-all",
+      "was": "1,410 to 4,237 mg per 100 g",
+      "now": "1,330 to 3,300 mg per 100 g",
+      "why": "The top value came from Angolan samples whose potassium and phosphorus alone weigh more than their ash, which cannot be. The bottom value was a country average, not the lowest site.",
+      "severity": "wrong"
+    },
+    {
+      "field": "regulatory[2], briefs.sparkling.use",
+      "was": "Beverages at 0.5 to 3.8 percent: no questions, gate open",
+      "now": "Other-use, gate held",
+      "why": "FDA's 2009 letter names only blended fruit drinks and fruit cereal bars. Beverages appear only in FDA's inventory row, beside 2013 correspondence we could not open.",
+      "severity": "overstated"
+    },
+    {
+      "field": "regulatory[0], regulatory[1]",
+      "was": "Crackers and puffs fall under FDA's 0.5 to 3.8 percent row",
+      "now": "The letter names no crackers, puffs or candy, and FDA made no finding of its own",
+      "why": "One 9 g smoothie already passes the 8.6 g a day that the company estimated for heavy users across both uses.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.snack.function, briefs.snack.handling",
+      "was": "Handling graded A, and 3 g described as the level people like",
+      "now": "Graded B, and 3 g may be more than people like",
+      "why": "Two Kenyan sorghum bars, a cake and a wheat biscuit did best with little or no baobab. Two cookies did best at up to 20% of the flour. None was a fruit cereal bar, the only bar in FDA's letter.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human[2], bread trial",
+      "was": "Result: mixed",
+      "now": "Result: null",
+      "why": "The trial was sized on blood sugar, which did not change. The lower insulin was not the outcome it was sized on.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human[3], Portuguese trial",
+      "was": "Randomized, two groups",
+      "now": "Called randomized, but people were assigned in turn",
+      "why": "The methods say people went to one group or the other in sequence as they were recruited.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human[5], Dakar trial",
+      "was": "One illness. The WHO solution did slightly better",
+      "now": "4 to 48 hours. Rated better, but not by a significant amount",
+      "why": "The abstract gives no size for the difference and does not say how the children were assigned.",
+      "severity": "overstated"
+    },
+    {
+      "field": "measurements.fiber-angola, summary",
+      "was": "51 to 57 g of fiber, basis not stated, used beside tests of powder as sold",
+      "now": "Dry weight, so about 44 to 50 g as sold",
+      "why": "The methods say the pulp was dried at 105 °C before it was weighed.",
+      "severity": "overstated"
+    },
+    {
+      "field": "places[0], supply",
+      "was": "February fruit had the least vitamin C. Demand is straining the Sahel's trees",
+      "now": "Lowest, but not every comparison was significant. Climate change and demand strain them together",
+      "why": "Each source states the limit in the same passage that was quoted.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.stability, behavior.processing",
+      "was": "Flash heating kept vitamin C, and 90 °C took 36% in 30 minutes",
+      "now": "Flash-heated juice then faded faster than raw juice. A Senegal nectar lost 50 to 60% in 10 minutes or less at 80 to 90 °C",
+      "why": "At 6 °C, half the vitamin C was gone in 15 days in the heated juice and in 27 days in the raw juice. That was in a source the record already cited.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.stability, briefs.sparkling.handling",
+      "was": "Juice can ferment after pasteurization, with no numbers",
+      "now": "A nectar heated at 70 °C for 10 minutes still lost sugar and reached 1.4% alcohol",
+      "why": "The warning was right, and now it is measured. A nectar heated at 95 °C for 2 minutes kept 190 days at 4 °C but grew yeast and mold within 34 days at 25 °C.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.stability, measurements.vitc-left-dry",
+      "was": "Two studies of stored juice, nothing on the dry pulp",
+      "now": "Three juice studies, and a dry pulp that lost 25% of its vitamin C in 35 days at 30 °C",
+      "why": "A buyer stores the powder first. That test used bags that were not airtight, so sealed packs stay untested.",
+      "severity": "missing"
+    },
+    {
+      "field": "measurements.starch, unknowns",
+      "was": "No word on starch",
+      "now": "41 to 47% starch in one study, listed as an open question",
+      "why": "That does not fit in one powder with 40 to 57% fiber. If the starch figure holds for the powder you buy, a serving carries less fiber than the brief says.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.solubility, briefs.*.handling",
+      "was": "Xanthan gum as the only fix for sinking",
+      "now": "Homogenizing at 14 MPa kept a nectar from separating for 54 days at 4 °C, judged by eye",
+      "why": "This speaks to the cloud problem directly. Filtering at 0.2 µm gave a clear drink but ran too slowly for a factory.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.taste, briefs.smoothie.function",
+      "was": "A juice test and a smoothie test. The smoothie's taste gap was not significant",
+      "now": "Three more tests, and the smoothie's pleasantness gap, 62 of 100 against 73",
+      "why": "Most of it runs against baobab. In Portugal 42% liked the plain pulp and 48% disliked it. At 2.5% in water it came last of five drinks. Fresh tiger nut milk did score better with it.",
+      "severity": "missing"
+    },
+    {
+      "field": "human[1], bread and drink trial",
+      "was": "Blood sugar was 19% and 23% lower over two hours",
+      "now": "Over three hours only the low dose differed, and the baobab meals held less bread",
+      "why": "Bread was cut from 132 g to 123 g and 114 g to match carbohydrates, so part of the gap may come from the bread.",
+      "severity": "missing"
+    },
+    {
+      "field": "human[4], Kenyan school trial",
+      "was": "No difference after 12 weeks",
+      "now": "Adds that the authors call it too small to show an effect, and that they saw no side effects",
+      "why": "Without that, the null result reads as proof that baobab does nothing.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.taste",
+      "was": "Tanzanian baobab juice scored lowest of ten for everything but color",
+      "now": "Lowest for taste, 4.0 of 9",
+      "why": "The paper's text says so, but its own table gives baobab the lowest color score too, and black plum the lowest for flavor.",
+      "severity": "minor"
+    },
+    {
+      "field": "regulatory[3], sources.tembo, searches",
+      "was": "Ireland's reading of the EU decision, a DOI that led to a mushroom paper, and five hits for the interaction search",
+      "now": "The EU list itself, the right DOI, and 17 hits",
+      "why": "The EU list says it first-hand. The DOI and the count were wrong.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "A 2009 study in Senegal, in French, that measured the dry pulp in storage, vitamin C after heating, fermentation after heating, and a clear filtered drink.",
+      "claims": [
+        "sen-dry",
+        "sen-heat",
+        "sen-ferment",
+        "sen-clear",
+        "sen-flow",
+        "sen-abs"
+      ]
+    },
+    {
+      "text": "A preservative study. With no preservative, juice kept 57% of its vitamin C after 28 days at -1 °C and 29% at 22 °C. Two preservatives together raised the second figure to 59%.",
+      "claims": [
+        "mas-chill",
+        "mas-room",
+        "mas-both"
+      ]
+    },
+    {
+      "text": "A nectar study that compared homogenizing pressures and followed spoilage at 4 and 25 °C.",
+      "claims": [
+        "nec-14",
+        "nec-190",
+        "nec-34"
+      ]
+    },
+    {
+      "text": "Taste tests from Portugal, Nigeria and Montana. The Nigerian team also says 3% or more in water did far worse, but shows no data.",
+      "claims": [
+        "pt-taste",
+        "tiger-plain",
+        "tiger-cap",
+        "tiger-milk",
+        "yog-like"
+      ]
+    },
+    {
+      "text": "Four more snack tests: a peanut bar, a second sorghum bar, a wheat biscuit and a gluten-free cookie.",
+      "claims": [
+        "bar-hard",
+        "sor-plain",
+        "bis-5",
+        "gf-20"
+      ]
+    },
+    {
+      "text": "A study of the pulp's structure. Its extract was mostly pectin, with about 20% starch-like material.",
+      "claims": [
+        "pec-mix"
+      ]
+    },
+    {
+      "text": "A lab report of powder cut with cereal flour, and a caution that exports could reduce what people eat in rural West Africa.",
+      "claims": [
+        "adult",
+        "export"
+      ]
+    },
+    {
+      "text": "Aflatoxin in nine market samples in Zambia. They averaged 4 µg/kg, within the national limit of 10.",
+      "claims": [
+        "zam",
+        "zam-lim"
+      ]
+    }
+  ],
+  "doubt": "Vitamin C ran from 13 to 466 mg per 100 g across studies and fades in storage, so a lot can arrive with very little. Both open US uses rest on a baobab seller's copy of FDA's letter plus FDA's one-line entry, because FDA's own copy would not open.",
+  "verdict": "stands after correction"
+}
