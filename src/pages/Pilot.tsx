@@ -55,7 +55,7 @@ export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
         <p className="pi-stand data">{row.open ? `Ranked ${row.rank} of ${open.length}` : 'Held at the food-use gate'}. Score {row.score.toFixed(0)} of 100{Object.keys(q).length ? ' with your priorities' : ' with the default priorities'}. {STATUS[SUMMARY[id].gate[brief].status]}, {SUMMARY[id].gate[brief].cite}.</p>
         <section className="pi-ask"><h2>The one question</h2><p>{b.pilot}</p></section>
         <div className="pi-cols">
-          <section><h2>Make</h2><p>{SUMMARY[id].use[brief]?.form}, for {lower(b.job)}. {b.use.amount === null ? 'The pilot has to find the amount. ' : b.use.text.includes(num(b.use.amount)) ? '' : `Start at ${num(b.use.amount)} g per ${BRIEF[brief].serving}. `}{b.use.text}<Cite of={b.use.claims} /></p></section>
+          <section><h2>Make</h2><p>{b.job}, from {lower(SUMMARY[id].use[brief]?.form ?? 'an unnamed form')}. {b.use.amount === null ? 'The pilot has to find the amount. ' : b.use.text.includes(num(b.use.amount)) ? '' : `Start at ${num(b.use.amount)} g per ${BRIEF[brief].serving}. `}{b.use.text}<Cite of={b.use.claims} /></p></section>
           <section><h2>Why it might work</h2><p>{b.function.text}<Cite of={b.function.claims} /></p><p>{b.stability.text}<Cite of={b.stability.claims} /></p></section>
           <section><h2>Why it might not</h2><p>{b.objection.text}<Cite of={b.objection.claims} /></p>{red.map((t) => <p key={t.text}>{t.text}<Cite of={t.claims} /> {t.answer}</p>)}</section>
           <section><h2>In the factory</h2><p>{b.handling.text}<Cite of={b.handling.claims} /></p></section>

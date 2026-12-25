@@ -185,9 +185,11 @@ export function sideFor(id, data) {
   }
   return tests.length ? { tests, claims: Object.fromEntries([...new Set(tests.flatMap((t) => [...t.claims, ...t.note.claims, ...(t.also?.claims ?? []), ...t.panels.flatMap((p) => p.claims)]))].map((c) => [c, data.claims[c]])) } : null
 }
+/** A journal's own name, without the translations and subtitles that library catalogs add to it. */
+export const journal = (t) => t.replace(/\s*\(.*\)$/, '').replace(/ = (Journal .*)$/, ' [$1]').replace(/ [=:] .*$/, '').replace(' + [i.e. und] ', ' und ').replace(/\. (?:Food science \+|Internationale ).*$/, '').replace(/(Part [A-Z]),.*$/, '$1').replace(/\.$/, '')
 function sourceFor(s, lib) {
   const l = lib[s.ref] ?? {}
-  return { type: s.type, ref: s.ref, read: s.read, title: l.title ?? s.title, year: l.year ?? s.year ?? null, url: l.url ?? '', ...(l.by && { by: l.by }), ...(l.where && { where: l.where.replace(/\s*\(.*\)$/, '').replace(/ : .*$/, '').replace(/\.$/, '') }), ...(l.doi && { doi: l.doi }), ...(l.retracted && { retracted: true }) }
+  return { type: s.type, ref: s.ref, read: s.read, title: l.title ?? s.title, year: l.year ?? s.year ?? null, url: l.url ?? '', ...(l.by && { by: l.by }), ...(l.where && { where: journal(l.where) }), ...(l.doi && { doi: l.doi }), ...(l.retracted && { retracted: true }) }
 }
 
 const sheet = (s) => s ? { date: s.date, place: s.place, collector: s.collector, herbarium: s.herbarium, catalog: s.catalog, url: s.url, sure: s.sure, ...(s.note && { note: s.note }) } : null

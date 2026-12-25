@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { bare, lower, num, span } from '../src/ui/num.ts'
-import { curl, measured } from '../research/tools/compile.mjs'
+import { curl, journal, measured } from '../research/tools/compile.mjs'
 import { ROSTER } from '../src/data/roster.ts'
 
 const plants = ROSTER.map((r) => JSON.parse(readFileSync(new URL(`../src/data/plants/${r.id}.json`, import.meta.url), 'utf8')))
@@ -27,4 +27,24 @@ test('every measurement in the museum has a unit a reader knows and a value that
     for (const k of ['min', 'max', 'typical']) assert.ok(m[k] === null || Number.isFinite(m[k]), `${at}: ${k} is ${m[k]}`)
     assert.match(span(m.min, m.max, m.typical), /\d/, at)
   }
+})
+
+test('a journal goes by its own name, not by every name a library catalog gives it', () => {
+  assert.deepEqual([
+    'Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire',
+    'International journal for vitamin and nutrition research. Internationale Zeitschrift fur Vitamin- und Ernahrungsforschung. Journal international de vitaminologie et de nutrition',
+    'Food science and technology international = Ciencia y tecnologia de los alimentos internacional',
+    'Food additives & contaminants. Part A, Chemistry, analysis, control, exposure & risk assessment',
+    'Wei sheng yan jiu = Journal of hygiene research',
+    'Drug metabolism and disposition: the biological fate of chemicals',
+    'Foods (Basel, Switzerland)', 'Food chemistry: X', 'Comparative biochemistry and physiology. Toxicology & pharmacology',
+  ].map(journal), [
+    'Lebensmittel-Wissenschaft und Technologie',
+    'International journal for vitamin and nutrition research',
+    'Food science and technology international',
+    'Food additives & contaminants. Part A',
+    'Wei sheng yan jiu [Journal of hygiene research]',
+    'Drug metabolism and disposition: the biological fate of chemicals',
+    'Foods', 'Food chemistry: X', 'Comparative biochemistry and physiology. Toxicology & pharmacology',
+  ])
 })
