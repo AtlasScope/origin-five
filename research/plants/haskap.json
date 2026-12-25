@@ -21,7 +21,6 @@
    "ca-tonnes",
    "cn-area",
    "pl-area",
-   "jp-tonnes",
    "pure-acid",
    "mix-red",
    "mix-10",
@@ -29,7 +28,8 @@
    "mix-scale",
    "mix-taste",
    "mix-plain",
-   "mix-kept"
+   "mix-kept",
+   "jf-2003"
   ]
  },
  "otherNames": [
@@ -190,10 +190,11 @@
   },
   {
    "place": "Tomakomai, Hokkaido, Japan",
-   "text": "The first commercial use is said to be in 1933, when a sweets maker used wild berries from Numanohata in Tomakomai. Farms followed in Bibai in 1977 and Chitose in 1978.",
+   "text": "The first commercial use is said to be in 1933, when a sweets maker used wild berries from Numanohata in Tomakomai. Farms followed in the 1970s in Chitose and Bibai. Sources differ on the first year.",
    "claims": [
     "jp-1933",
-    "jp-farm"
+    "jp-farm",
+    "iburi-1970"
    ]
   },
   {
@@ -215,23 +216,28 @@
  "compounds": [
   {
    "name": "Cyanidin 3-glucoside",
-   "job": "The red to purple pigment. It made up 83% to 93% of the red pigment in 30 varieties and breeding lines.",
+   "job": "The red to purple pigment, 83% to 93% of the total in 30 varieties and breeding lines. Two labs differ more than tenfold on one, Wojtek.",
    "pubchemCid": 441667,
    "signature": true,
    "claims": [
     "bsb",
-    "klon38"
+    "klon38",
+    "wojtek-pl",
+    "wojtek-lt",
+    "dm-low",
+    "dm-high"
    ]
   },
   {
    "name": "Loganic acid",
-   "job": "An iridoid, at 35 to 182 mg per 100 g fresh. It is not one of the three named as bitter.",
+   "job": "An iridoid, at 35 to 182 mg per 100 g fresh. One team did not name it as bitter. Another study is cited as blaming it.",
    "pubchemCid": 89640,
    "signature": false,
    "claims": [
     "la-low",
     "la-high",
-    "bit-key"
+    "bit-key",
+    "bit-other"
    ]
   },
   {
@@ -310,23 +316,6 @@
    "claims": [
     "karina",
     "amur"
-   ]
-  },
-  {
-   "id": "c3g-dry",
-   "what": "Cyanidin 3-glucoside, the main pigment",
-   "form": "dried berries, grown in Lithuania",
-   "subject": "whole food",
-   "min": 394.55,
-   "max": 41162.46,
-   "typical": null,
-   "unit": "µg/g",
-   "basis": "dry",
-   "n": "8 varieties",
-   "method": "Ultra-high-performance LC with photodiode array",
-   "year": 2021,
-   "claims": [
-    "lith"
    ]
   },
   {
@@ -829,7 +818,7 @@
  "behavior": {
   "color": [
    {
-    "text": "In apple juice with 10% haskap, pH 3.0 to 3.4, the red reading (a*) slipped from 57.98 to 55.16 in four months at 20 °C in the dark. The yellow reading (b*) rose from 10.04 to 33.77, so the red turned toward orange.",
+    "text": "In apple juice with 10% haskap, pH 3.0 to 3.4, the red reading (a*) slipped from 57.98 to 55.16 in four months at 20 °C in the dark, read through a 2 mm layer. The yellow reading (b*) rose from 10.04 to 33.77, so the red turned toward orange.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -837,6 +826,17 @@
      "mix-red",
      "mix-orange",
      "mix-heat",
+     "mix-months",
+     "mix-cell"
+    ]
+   },
+   {
+    "text": "The overall color change (ΔE) of that blend was 2.12 after one month, 5.07 after two and 24.21 after four. Above 5, the authors say, people see a completely different color.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "mix-de",
+     "mix-de-means",
      "mix-months"
     ]
    },
@@ -902,20 +902,54 @@
     ]
    },
    {
-    "text": "A sorbet with 45% haskap scored 6.42 of 9 with 117 people. Raspberry, strawberry and blackcurrant scored 7.25 to 7.78, but had two to four times the sweetener. The authors suspect the acidity, aroma and very dark color of haskap.",
+    "text": "A sorbet with 45% haskap scored 6.42 of 9 with 117 people and had the lowest share of likely buyers in its test. Raspberry, strawberry and two blackcurrant sorbets scored 7.25 to 7.78. The authors suspect haskap's acidity, aroma and very dark color.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
-     "sorbet-sugar3",
-     "sorbet-why",
+     "sorbet-sugar",
      "sorbet-hask",
+     "sorbet-nine",
+     "sorbet-who",
+     "sorbet-low",
      "sorbet-rasp",
      "sorbet-straw",
      "sorbet-black",
      "sorbet-scale",
-     "sorbet-who",
-     "sorbet-sugar",
-     "sorbet-sugar2"
+     "sorbet-why"
+    ]
+   },
+   {
+    "text": "Four flavored waters were tasted for a 2023 thesis. The two that mixed haskap with sorrel (hibiscus) were liked best.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "water-set",
+     "water-mix"
+    ]
+   },
+   {
+    "text": "In a cold 250 mL lemon drink, extract with 200 or 400 mg of anthocyanins tasted more sour than plain. Only the 400 mg drink was more bitter and less pleasant.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "mem-250",
+     "mem-doses",
+     "mem-squash",
+     "mem-sour",
+     "mem-bitter",
+     "mem-pleasant"
+    ]
+   },
+   {
+    "text": "Twenty tasters scored hot-air dried berries of the mild variety Lanjingling 2.75 to 8.10 of 15 for flavor. None reached 10, the line for enjoyable.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "dried-flavor",
+     "dried-enjoy",
+     "dried-panel",
+     "bit-3",
+     "bit-names"
     ]
    },
    {
@@ -949,6 +983,24 @@
     ]
    },
    {
+    "text": "Pressed and steamed juice came out less cloudy than juice from a centrifugal juicer. The authors say nobody has settled how cloudy haskap juice should be.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "cloud-less",
+     "cloud-goal"
+    ]
+   },
+   {
+    "text": "A powder that was 98% berry, dried in a thin layer, was 75.63% soluble in water. We could read only the abstract.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "thin-soluble",
+     "thin-kept"
+    ]
+   },
+   {
     "text": "In a trial, runners took 6 g of freeze-dried powder stirred into 100 g of fat-free yogurt. We found no published test of how the powder settles in a drink.",
     "subject": "whole food",
     "level": "human",
@@ -972,7 +1024,30 @@
     ]
    },
    {
-    "text": "In a light cabinet at 40 °C and pH 3.42, the main pigment in thinned juice fell from 727 to 160 mg per 100 g dry in 24 days. With the best additive, 39% of all anthocyanins were left.",
+    "text": "The 10% blend faded fastest at the start. It fell from 49.86 to 27.00 mg per 100 mL in the first month and to 16.94 by the fourth.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "mix-antho",
+     "mix-months"
+    ]
+   },
+   {
+    "text": "Undiluted haskap held up better. Purees at pH 2.6 to 2.9 kept 59% to 70% of their red pigment after four months in the dark at 20 °C. Jam at pH 3.0 kept 60% to 74% after 180 days at 6 °C.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "puree-low",
+     "puree-high",
+     "puree-how",
+     "puree-ph",
+     "jam-kept",
+     "jam-ph",
+     "jam-store"
+    ]
+   },
+   {
+    "text": "In a light cabinet at 40 °C and pH 3.42, thinned juice lost more than three quarters of its main pigment in 24 days. With the best additive, 39% of all anthocyanins were left.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -992,21 +1067,24 @@
     ]
    },
    {
-    "text": "Drying whole berries to 25% moisture cost at least 74% of each main pigment at 60 °C over 16 hours, and at least 91% at 140 °C over 2.5 hours.",
+    "text": "Berries first pressed for juice and soaked in sugar were dried to 25% moisture. At 60 °C over 16 hours they lost at least 74% of each main pigment, and at 140 °C over 2.5 hours at least 91%.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "dry-loss",
-     "dry-hours"
+     "dry-hours",
+     "dry-pressed"
     ]
    },
    {
-    "text": "Six months in a freezer cost the berries 16% to 24.5% of each main pigment.",
+    "text": "Six months at -18 °C cost one variety 16% to 24.5% of each main pigment. In an earlier study by the same lab, several varieties lost 39% to 59% of the total. Thawing at room temperature cost another 19% to 27%.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "freeze-loss",
-     "freeze-how"
+     "freeze-how",
+     "freeze-three",
+     "thaw-loss"
     ]
    },
    {
@@ -1020,6 +1098,22 @@
    }
   ],
   "processing": [
+   {
+    "text": "Pressing leaves much of the pigment behind. Thawed berries held 4.07 mg per g and the juice from them 1.61.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "press-loss"
+    ]
+   },
+   {
+    "text": "Gentle drying keeps the red. A powder dried in a thin layer kept about 93.8% of the pigment in the frozen fruit. We could read only the abstract.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "thin-kept"
+    ]
+   },
    {
     "text": "It sours dough. Sourdough with 10% whole dried berries had a pH of 3.62, against 4.36 for plain dough. Two of the haskap breads were the sourest of ten.",
     "subject": "finished serving",
@@ -1060,6 +1154,16 @@
      "leath-60",
      "leath-dark"
     ]
+   },
+   {
+    "text": "One team freeze-dried haskap pulp with fructose and yogurt into a crisp and called its taste acceptable. Another puffed haskap in a microwave. We could read only the abstracts, and neither gives taste scores.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "crisp-mix",
+     "crisp-ok",
+     "puffed"
+    ]
    }
   ]
  },
@@ -1071,22 +1175,25 @@
    "n": 30,
    "population": "Male recreational runners aged 18 to 45",
    "dose": "6 g of freeze-dried powder a day in 100 g of fat-free yogurt, about 150 mg of anthocyanins",
-   "duration": "6 days, plus doses on test day",
+   "duration": "6 days, then two 6 g doses on test day",
    "outcome": "5 km run time and time to exhaustion on a treadmill",
    "result": "favorable",
-   "text": "Compared with placebo, the haskap group cut 20.9 seconds from its 5 km time and ran 20 seconds longer in a test to exhaustion (both p < 0.05). No stomach trouble was reported. Haskapa, which sells this powder, helped fund the study.",
+   "text": "Against placebo, the haskap group cut 20.9 seconds from its 5 km time (27 of 30 runners counted) and lasted 20 seconds longer in a test to exhaustion. But two tables print the groups' starting times the opposite way round. Haskapa, which sells the powder, helped fund it.",
    "claims": [
     "run-n",
     "run-design",
     "run-random",
     "run-powder",
     "run-days",
+    "run-testday",
     "run-dose",
     "run-antho",
     "run-mix",
     "run-time",
+    "run-27",
     "run-tte",
-    "run-gut",
+    "run-table1",
+    "run-table5",
     "run-pay"
    ]
   },
@@ -1100,9 +1207,10 @@
    "duration": "Single doses, tested 1.5 hours later",
    "outcome": "Memory, attention, mood, blood pressure and heart rate",
    "result": "mixed",
-   "text": "Word recall was higher after 200 and 400 mg. Diastolic blood pressure and heart rate were lower after 400 mg. That dose also brought more errors in a subtraction test and lower alertness. Haskapa and its farm paid for the study.",
+   "text": "Word recall was higher after 200 and 400 mg. Diastolic blood pressure and heart rate were lower after 400 mg. That dose also brought more errors in a subtraction test and lower alertness. Data came from 19 of the 20 people. Haskapa and its farm paid for the study.",
    "claims": [
     "mem-n",
+    "mem-19",
     "mem-design",
     "mem-doses",
     "mem-squash",
@@ -1122,11 +1230,12 @@
    "duration": "1 week",
    "outcome": "Blood safety tests and markers of oxidation",
    "result": "mixed",
-   "text": "Routine blood safety tests did not change. One marker of fat oxidation rose, from 522 to 612 in red cells and from 33 to 38 in plasma. The antioxidant status of plasma did not change. We could read only the abstract.",
+   "text": "Routine blood safety tests did not change. One marker of fat oxidation rose, from 522 to 612 in red cells and from 33 to 38 in plasma. Two protective enzymes in red cells rose too. The antioxidant status of plasma did not change. We could read only the abstract.",
    "claims": [
     "week-n",
     "week-safe",
-    "week-ox"
+    "week-ox",
+    "week-enz"
    ]
   }
  ],
@@ -1154,11 +1263,11 @@
   {
    "topic": "High doses of extract",
    "severity": "watch",
-   "text": "After 400 mg of anthocyanins from extract, 20 older adults made more errors in one test and felt less alert than on placebo. The powder in the running trial gave about 150 mg a dose.",
+   "text": "After 400 mg of anthocyanins from extract, older adults made more errors in one test and felt less alert than on placebo. The authors suggest, without proof, that its poor taste played a part. The powder in the running trial gave about 150 mg a dose.",
    "claims": [
-    "mem-n",
     "mem-bad",
     "mem-alert",
+    "mem-poor",
     "run-antho"
    ]
   },
@@ -1192,9 +1301,10 @@
    "briefs": [
     "sparkling"
    ],
-   "text": "EPA names edible honeysuckle as a food crop when it sets pesticide limits. That does not clear its juice as a drink ingredient. We found no FDA food rule, GRAS notice or juice standard that names it.",
+   "text": "EPA names edible honeysuckle as a food crop when it sets pesticide limits. That does not clear its juice as a drink ingredient. FDA's list of food substances holds only another species, Japanese honeysuckle. We found no FDA food rule, GRAS notice or juice standard for haskap.",
    "claims": [
-    "epa-crop"
+    "epa-crop",
+    "fda-japonica"
    ]
   },
   {
@@ -1221,14 +1331,17 @@
    "form": "powder",
    "use": "Dried berry powder in a smoothie or a baked snack",
    "status": "crop-only",
-   "cite": "40 CFR 180.41, Crop Subgroup 13-07B",
+   "cite": "40 CFR 180.41, Crop Subgroup 13-07B; 7 CFR 9.201",
    "briefs": [
     "smoothie",
     "snack"
    ],
-   "text": "The same crop listing is the only US rule we found that names the plant. It says nothing about the dried berry as an ingredient. A supplier would need its own GRAS conclusion.",
+   "text": "Two US rules name the plant as a crop: EPA's pesticide limits and a USDA farm-aid list. Neither covers dried berry as an ingredient, so a supplier needs a GRAS conclusion. Folk medicine is weak support: in 1999 FDA told a tea maker that medicinal use of another honeysuckle does not show food use.",
    "claims": [
-    "epa-crop"
+    "epa-crop",
+    "usda-fruit",
+    "fda-1999",
+    "fda-medicinal"
    ]
   },
   {
@@ -1256,7 +1369,7 @@
    ]
   },
   {
-   "text": "China has the largest area we found. Experts put it near 5,000 hectares by 2022, and over 90% of the fruit is frozen or processed. We found no official harvest figure.",
+   "text": "China has the largest area we found. Experts put it near 5,000 hectares by 2022. We found no official harvest figure. One paper says over 90% of all blue honeysuckle fruit is frozen or processed.",
    "claims": [
     "cn-area",
     "cn-frozen"
@@ -1270,10 +1383,10 @@
    ]
   },
   {
-   "text": "Japan has been through this before. Its farms reached 167 hectares by 1990, then supply outran demand. The 2012 harvest was 90.2 tonnes.",
+   "text": "Japan has been through this before. Its farms reached 167 hectares by 1990, then supply outran demand. By 2003 they were down to 60 hectares and 97 tonnes.",
    "claims": [
     "jp-bust",
-    "jp-tonnes"
+    "jf-2003"
    ]
   },
   {
@@ -1311,11 +1424,11 @@
   "basis": "Canada's official 2025 figure. Farming in Canada, Japan, China, Poland and the US is cited here. One paper gives China up to 40,000 tons with no method, so we left it out.",
   "claims": [
    "ca-tonnes",
-   "jp-tonnes",
    "cn-area",
    "pl-area",
    "us-farm",
-   "cn-40k"
+   "cn-40k",
+   "jf-2003"
   ]
  },
  "briefs": {
@@ -1332,7 +1445,7 @@
     ]
    },
    "function": {
-    "text": "At 10% of apple juice it scored 4.5 of 5 for taste, against 4.7 for plain apple. Its color scored 4.3, the lowest in the test. At 20% taste fell to 3.4, yet at 30% it was 4.4, so the result is uneven. Four berry beers scored 3.81 to 4.14, against 3.56 for plain beer. We found no soda test.",
+    "text": "At 10% of apple juice it scored 4.5 of 5 for taste, against 4.7 for plain apple, and 4.3 for color, the lowest in the test. At 20% taste fell to 3.4, yet at 30% it was 4.4. In a test of four flavored waters, people preferred haskap mixed with hibiscus. We found no soda test.",
     "grade": "B",
     "claims": [
      "mix-taste",
@@ -1340,36 +1453,39 @@
      "mix-colorscore",
      "mix-20",
      "mix-scale",
-     "beer-score"
+     "water-set",
+     "water-mix"
     ]
    },
    "stability": {
-    "text": "In apple juice in glass, at pH 3.0 to 3.4 and 20 °C in the dark, 34% of the red pigment was left after four months. The drink turned toward orange. In a light cabinet at pH 3.42 and 40 °C, the main pigment in thinned juice fell by 78% in 24 days. We found no test in a clear soda bottle.",
+    "text": "In apple juice in glass, at pH 3.0 to 3.4 and 20 °C in the dark, nearly half the red pigment went in one month and 34% was left after four. In a light cabinet at pH 3.42 and 40 °C, thinned juice lost over three quarters of its main pigment in 24 days. We found no test in a clear soda bottle.",
     "grade": "B",
     "claims": [
+     "mix-antho",
      "mix-kept",
      "mix-heat",
      "mix-months",
      "mix-ph",
-     "mix-orange",
      "light-how",
      "light-weak",
      "light-cut"
     ]
    },
    "handling": {
-    "text": "It is a pourable juice at pH 2.6 to 2.7 with 3.64 g of acid per 100 mL. So 36 g brings about 1.3 g of acid, and other acids must come down. Pigment varies: a lab juice held 5,954 mg per liter and the best shop juice 1,664. The studies do not mention haze.",
+    "text": "It is a pourable juice at pH 2.6 to 2.7 with 3.64 g of acid per 100 mL. So 36 g brings about 1.3 g of acid, and other acids must come down. Pigment varies: a lab juice held 5,954 mg per liter and the best shop juice 1,664. Nobody has settled how clear haskap juice should be.",
     "grade": "B",
     "claims": [
      "pure-ph",
      "pure-acid",
      "pure-antho",
-     "shop-juice"
+     "shop-juice",
+     "cloud-goal"
     ]
    },
    "objection": {
-    "text": "A red that loses two thirds of its pigment in four dark months will not hold on a warm, lit shelf. We found no FDA answer on haskap juice as a color, and FDA turned down acai and kokum.",
+    "text": "Nearly half the red pigment went in the first month and two thirds in four, and that was in the dark. A clear soda bottle sits in light. We found no FDA answer on haskap juice as a color, and FDA turned down acai and kokum.",
     "claims": [
+     "mix-antho",
      "mix-kept",
      "mix-months",
      "mix-heat",
@@ -1378,7 +1494,7 @@
     ]
    },
    "alternative": "Black carrot juice for the red and citric acid for the sourness. Both already have a US rule behind them.",
-   "pilot": "In a clear bottle at pH 3.0, 25 °C and store light, does a soda with 36 g of haskap juice keep half its pigment for eight weeks?"
+   "pilot": "At pH 3.0 and 25 °C, does a soda with 36 g of haskap juice keep its color change (ΔE) under 5 for eight weeks in a clear bottle, only in a can, or in neither?"
   },
   "smoothie": {
    "form": "powder",
@@ -1395,31 +1511,36 @@
     ]
    },
    "function": {
-    "text": "We found no taste score for this dose. In a berry smoothie, 0.5% haskap extract cut the final score from 4.19 to 3.17 of 5. The authors point to tartness and bitterness. In fermented goat milk, 4% juice raised liking from 3.93 to 4.60 of 5, and 6% cut it to 3.28.",
+    "text": "We found no taste score for this dose. In a berry smoothie with 18% chokeberry, 0.25% haskap extract made no clear difference and 0.5% cut the final score from 4.19 to 3.17 of 5. In fermented goat milk, 4% juice raised liking from 3.93 to 4.60 of 5 by masking the goat flavor. At 6% it fell to 3.28.",
     "grade": "C",
     "claims": [
-     "smooth-score",
-     "smooth-why",
-     "smooth-who",
      "smooth-dose",
+     "smooth-quarter",
+     "smooth-score",
+     "smooth-who",
      "kefir-like",
+     "kefir-mask",
      "kefir-who"
     ]
    },
    "stability": {
-    "text": "In fermented goat milk with haskap juice, the red reading did not move in 21 days at 4 °C. That is one lab. It read color, not pigment, and shows the pH only in a chart. We found no test of dried powder in a cold fruit drink, and none of high-pressure treatment.",
+    "text": "Two haskap foods kept most of their red in the cold. Jam at pH 3.0 kept 60% to 74% of its red pigment after 180 days at 6 °C. The red reading of fermented goat milk held for 21 days at 4 °C. We found no test of the powder in a cold fruit drink at smoothie pH, and none of high-pressure treatment.",
     "grade": "C",
     "claims": [
+     "jam-ph",
+     "jam-store",
+     "jam-kept",
      "kefir-red0",
      "kefir-red21"
     ]
    },
    "handling": {
-    "text": "In the trial it was stirred into yogurt, and nobody reported stomach trouble. Ask for the pigment content: three powders held 7.7, 17.4 and 24.9 mg per g. Juice powder made with maltodextrin held about a fifth as much as pure juice powder. How fast it settles was not reported.",
+    "text": "In the trial it was stirred into yogurt, and nobody reported stomach trouble. One berry powder was 75.63% soluble in water, so expect some pulp. Ask for the pigment content. Three powders held 7.7, 17.4 and 24.9 mg per g, and maltodextrin cut a juice powder to about a fifth of the pure one.",
     "grade": "C",
     "claims": [
      "run-mix",
      "run-gut",
+     "thin-soluble",
      "run-antho",
      "pow-1",
      "pow-2",
@@ -1428,21 +1549,17 @@
     ]
    },
    "objection": {
-    "text": "We found no taste score for this dose in a smoothie, and bitterness ran from 3.1 to 7.8 of 9 between varieties. With 117 people, haskap sorbet lost to raspberry, strawberry and blackcurrant, though it had less sweetener.",
+    "text": "We found no taste score for this dose in a smoothie, and bitterness ran from 3.1 to 7.8 of 9 between varieties. With 117 people, haskap sorbet scored 6.42 of 9 and had the lowest share of likely buyers in its test.",
     "claims": [
      "bit-3",
      "bit-scale",
      "sorbet-who",
      "sorbet-hask",
-     "sorbet-rasp",
-     "sorbet-straw",
-     "sorbet-black",
-     "sorbet-sugar",
-     "sorbet-sugar2",
-     "sorbet-sugar3"
+     "sorbet-nine",
+     "sorbet-low"
     ]
    },
-   "alternative": "Blackcurrant powder. It is also dark and tart, and blackcurrant sorbets outscored haskap in the same test, with more sweetener.",
+   "alternative": "Blackcurrant powder. It is also dark and tart, and both blackcurrant sorbets outscored haskap in the same test.",
    "pilot": "With 6 g of a low-bitter variety in 240 mL, do 60 adults score the smoothie within half a point of the same recipe with blackcurrant powder?"
   },
   "snack": {
@@ -1451,52 +1568,58 @@
    "use": {
     "amount": 3,
     "basis": "working assumption",
-    "text": "10% of 30 g, our guess. The closest recipe is sourdough bread with 10% whole dried berries. We found no haskap cracker, bar or puff.",
+    "text": "10% of 30 g, our guess. The closest baked recipe we found is a sourdough bread with 10% dried berries, left whole and not milled.",
     "claims": [
-     "bread-level"
+     "bread-level",
+     "bread-whole"
     ]
    },
    "function": {
-    "text": "Color is the weak point. Of cookies made with nine plant extracts, haskap scored lowest for color, 5.0 of 9 with 75 people. Bread with 10% whole dried berries was among the sourest of ten and the least sweet. We found no taste test of haskap powder in a dry snack.",
+    "text": "The sourness comes through. Bread with 10% whole dried berries was among the sourest of ten. Color and flavor are weak points. Of cookies made with nine plant extracts, haskap scored lowest for color, 5.0 of 9. Twenty tasters gave plain dried berries at most 8.10 of 15 for flavor.",
     "grade": "C",
     "claims": [
+     "bread-sour",
+     "bread-level",
      "cook-color",
      "cook-nine",
      "cook-scale",
-     "cook-who",
-     "bread-sour",
-     "bread-level"
+     "dried-flavor",
+     "dried-panel"
     ]
    },
    "stability": {
-    "text": "Drying whole berries at 140 °C for 2.5 hours cost at least 91% of each main pigment. At 60 °C over 16 hours it cost at least 74%. A bake is shorter, so losses may be smaller. Cookies made with extract held 65.6 mg of pigment per 100 g dry, but the starting amount was not given.",
+    "text": "Pressed, sugar-soaked berries lost at least 91% of each main pigment at 140 °C over 2.5 hours, and at least 74% at 60 °C over 16 hours. A bake is shorter, so losses may be smaller. Cookies made with extract held 65.6 mg of pigment per 100 g dry, but the starting amount was not given.",
     "grade": "C",
     "claims": [
+     "dry-pressed",
      "dry-loss",
      "dry-hours",
      "cook-antho"
     ]
    },
    "handling": {
-    "text": "It sours dough. With 10% whole dried berries, sourdough had a pH of 3.62 against 4.36 for plain. Another team says dried pomace should not pass 2% of the flour, because more made the bread firmer and less liked. We found no extruded haskap snack.",
+    "text": "It sours dough. With 10% whole dried berries, sourdough had a pH of 3.62 against 4.36 for plain. Another team says dried pomace should not pass 2% of the flour, because more made the bread firmer and less liked. Haskap has been freeze-dried and puffed into snacks. We found none that was extruded.",
     "grade": "C",
     "claims": [
      "bread-ph",
      "bread-ph0",
      "bread-level",
      "pomace-2",
-     "pomace-why"
+     "pomace-why",
+     "crisp-mix",
+     "puffed"
     ]
    },
    "objection": {
-    "text": "In drying tests heat took most of the red, which is the main reason to buy it. What stays is sourness, and citric acid gives that more simply.",
+    "text": "In a drying test heat took most of the red. In another study tasters rated no batch of plain dried berries enjoyable. What stays is sourness, and citric acid gives that more simply.",
     "claims": [
      "dry-loss",
      "dry-hours",
+     "dried-enjoy",
      "bread-sour"
     ]
    },
-   "alternative": "Freeze-dried raspberry or sour cherry powder for a tart fruit flavor. Haskap itself suits a fruit leather dried at 60 °C better than a baked snack.",
+   "alternative": "Freeze-dried raspberry or sour cherry powder for a tart fruit flavor. Haskap itself suits a freeze-dried crisp or a fruit leather better than a baked snack.",
    "pilot": "Does haskap powder dusted on after baking keep at least half its pigment for 12 weeks and score 6 of 9 or better with 60 adults?"
   },
   "notes": {}
@@ -1515,12 +1638,12 @@
    "settle": "One juice lot set to five pH steps, then photographed and measured on the same day."
   },
   {
-   "text": "How much vitamin C a powder holds. Labs report 1.09 to 28.55 mg per g dry. The best fresh fruit would give about 13 mg by our arithmetic, so the top figures look high.",
+   "text": "How much pigment and vitamin C a lot holds. Two labs differ more than tenfold on one variety's pigment. For vitamin C, labs report 1.09 to 28.55 mg per g dry.",
    "settle": "An HPLC test and a moisture reading on each sample lot."
   },
   {
-   "text": "What makes some varieties bitter. One team names three iridoids. Another names flavonoids and amino acids.",
-   "settle": "Taste named varieties and measure both groups of compounds in the same fruit."
+   "text": "What makes some varieties bitter. One team names three iridoids. Another names flavonoids and amino acids, and cites work that blames loganic acid.",
+   "settle": "Taste named varieties and measure all these compounds in the same fruit."
   },
   {
    "text": "Whether people with birch pollen allergy react to haskap. We found no study in people.",
@@ -1539,8 +1662,8 @@
    "settle": "Pigment measured in the dough and in the baked piece from one batch."
   },
   {
-   "text": "Whether daily haskap juice changes inflammation in people. A trial with 120 adults at Montana State is registered, and we found no result yet.",
-   "settle": "The published result of trial NCT06546020."
+   "text": "What new trials show. Montana State is testing juice from about 136 g of berries a day on inflammation in 120 adults. A Scottish study of blood sugar and memory ended in 2024. We found no paper.",
+   "settle": "The published results of trials NCT06546020 and NCT05513404."
   }
  ],
  "claims": {
@@ -1590,12 +1713,6 @@
    "source": "poland",
    "quote": "W 2021 r. uprawy zajmowały ponad 2,1 tys. ha, podczas gdy w 2024 r. powierzchnia ta spadła do ok. 1,8 tys. ha.",
    "at": "Section on the Kamchatka berry",
-   "level": "market"
-  },
-  "jp-tonnes": {
-   "source": "japanrev",
-   "quote": "Lonicera caerulea | 60.0 | 90.2 | Hokkaidō, Aomori",
-   "at": "Table 3, tonnes in 2003 and 2012",
    "level": "market"
   },
   "pure-acid": {
@@ -1830,12 +1947,6 @@
    "source": "thirty",
    "quote": "‘Amur’ | Cy 3-glc | 577.19 ± 20.46a | Total A | 655.21a",
    "at": "Table 3",
-   "level": "composition"
-  },
-  "lith": {
-   "source": "lith",
-   "quote": "Cyanidin-3-glucoside | ‘Amphora’ | 41162.46 ± 6694.48 a | ‘Tola’ | 394.55 ± 1.91 c",
-   "at": "Table 5, µg/g dry weight",
    "level": "composition"
   },
   "ir-low": {
@@ -2144,12 +2255,6 @@
    "at": "Abstract",
    "level": "sensory"
   },
-  "sorbet-sugar3": {
-   "source": "sorbet",
-   "quote": "Strawberry (Rumba) | 55.0 | 32.0 | 10.0",
-   "at": "Table 18, fruit, water and sucrose in g/100 g",
-   "level": "process"
-  },
   "sorbet-why": {
    "source": "sorbet",
    "quote": "it had the highest bioactive density but lower liking and purchase intention, probably because of its acidity, characteristic aroma, and very dark appearance",
@@ -2198,12 +2303,6 @@
    "at": "Table 18, fruit, water and sucrose in g/100 g",
    "level": "process"
   },
-  "sorbet-sugar2": {
-   "source": "sorbet",
-   "quote": "Raspberry (Glen) | 45.0 | 32.0 | 20.0",
-   "at": "Table 18, fruit, water and sucrose in g/100 g",
-   "level": "process"
-  },
   "beer-score": {
    "source": "beer",
    "quote": "Overall impression | CB | 3.56 a ± 0.12 | 3.97 b ± 0.34 | 3.94 b ± 0.50 | 3.81 ab ± 0.27 | 4.14 b ± 0.52",
@@ -2243,7 +2342,7 @@
   "light-cut": {
    "source": "light",
    "quote": "after 24 d of storage, most anthocyanin contents in BHJ significantly decreased … The cyanidin-3-glucoside content decreased from 727.03 ± 10.07 to 160.08 ± 6.39 mg/100 g DW",
-   "at": "Results, pigments in storage",
+   "at": "Results, pigments in storage. Table 1 prints 169.32 at day 24 for the plain juice, not 160.08",
    "level": "process"
   },
   "light-best": {
@@ -2573,7 +2672,7 @@
   "jp-bust": {
    "source": "jf",
    "quote": "平成2年には栽培面積が167haに達した。栽培面積の拡大に伴い生産量も急増し、需要と供給のバランスが崩れてしまい、販売面での問題が顕在化してきた",
-   "at": "Section 1.2",
+   "at": "Section 1.2. Heisei 2 is 1990",
    "level": "history"
   },
   "us-came": {
@@ -2630,12 +2729,6 @@
    "at": "Table 9",
    "level": "sensory"
   },
-  "smooth-why": {
-   "source": "smooth",
-   "quote": "Smoothie 3 with 0.5% w/w honeysuckle berry extract added resulted in a low acceptance by consumers, particularly in terms of taste, which could be associated with the tartness and bitterness of honeysuckle berries.",
-   "at": "Section 3.4",
-   "level": "sensory"
-  },
   "smooth-who": {
    "source": "smooth",
    "quote": "using a 5-point hedonic scale, where 5 corresponded to excellent, 4 to very good, 3 to good, 2 to bad, and 1 to very bad. Sixteen assessors",
@@ -2678,12 +2771,6 @@
    "at": "Section 3.4",
    "level": "sensory"
   },
-  "cook-who": {
-   "source": "cookie",
-   "quote": "A sample group of 75 consumers was recruited at UMH (Spain), between 18 and 60 years old.",
-   "at": "Section 2.7",
-   "level": "sensory"
-  },
   "pomace-2": {
    "source": "pomace",
    "quote": "its proportion in wheat flour should not exceed 2%",
@@ -2695,6 +2782,312 @@
    "quote": "With increasing pomace levels in the formulation, reductions in bread volume and crumb porosity, as well as an increase in crumb firmness, were observed, which consequently lowered consumer acceptability.",
    "at": "Abstract",
    "level": "sensory"
+  },
+  "run-table1": {
+   "source": "runners",
+   "quote": "Haskap (n = 15) | 30 ± 8 | 176.5 ± 5.3 | 75.0 ± 10.9 | 1377 ± 192 | Control (n =15) | 1299 ± 141",
+   "at": "Table 1, starting 5 km time in seconds",
+   "level": "human"
+  },
+  "run-table5": {
+   "source": "runners",
+   "quote": "Control | Haskap | 1377 ± 192 | 1299 ± 141 | 20.9 (4.2–37.7) | 6.662",
+   "at": "Table 5, starting 5 km time in seconds, control first",
+   "level": "human"
+  },
+  "run-27": {
+   "source": "runners",
+   "quote": "n = 27 (13 in the placebo control and 14 in the Haskap group)",
+   "at": "Table 5, note",
+   "level": "human"
+  },
+  "run-testday": {
+   "source": "runners",
+   "quote": "During Trial 2 participants were given their freeze-dried powder 1 h prior to commencing the submaximal test and an additional dose ~1 h before the commencement of the 5 km TT",
+   "at": "Section 2.5",
+   "level": "human"
+  },
+  "mem-19": {
+   "source": "memory",
+   "quote": "Data were successfully collected for 19 participants.",
+   "at": "Results",
+   "level": "human"
+  },
+  "mem-250": {
+   "source": "memory",
+   "quote": "The intervention was administered in the form of a 250 ml beverage, served chilled (5 °C)",
+   "at": "Methods, procedure",
+   "level": "human"
+  },
+  "mem-sour": {
+   "source": "memory",
+   "quote": "compared to control, the 200 mg and 400 mg doses were rated significantly more sour",
+   "at": "Results, palatability",
+   "level": "sensory"
+  },
+  "mem-bitter": {
+   "source": "memory",
+   "quote": "The 400 mg was rated significantly more bitter than the control (p = 0.001)",
+   "at": "Results, palatability",
+   "level": "sensory"
+  },
+  "mem-pleasant": {
+   "source": "memory",
+   "quote": "only the 400 mg dose was rated significantly less pleasant than the control (p = 0.002)",
+   "at": "Results, palatability",
+   "level": "sensory"
+  },
+  "mem-poor": {
+   "source": "memory",
+   "quote": "the poor taste of this dose may have impacted subjective perceptions of mood, or even cognitive performance",
+   "at": "Discussion. The authors call the link speculative",
+   "level": "human"
+  },
+  "week-enz": {
+   "source": "week",
+   "quote": "erythrocyte glutathione peroxidase (0.73 vs 0.88 U/g Hb) and catalase (2.5 vs 2.8 μkat/g Hb) activities",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "mix-de": {
+   "source": "apple",
+   "quote": "ΔE | - | 2.12 | 5.07 | 10.48 | 24.21",
+   "at": "Table 5, 10% blend, new and after 1 to 4 months",
+   "level": "process"
+  },
+  "mix-cell": {
+   "source": "apple",
+   "quote": "Optical cuvettes with an optical path length of 2 mm",
+   "at": "Section 2.4.6",
+   "level": "process"
+  },
+  "mix-de-means": {
+   "source": "apple",
+   "quote": "when ΔE is above 5, the consumer has the impression of a completely distinct color",
+   "at": "Section 3.5",
+   "level": "process"
+  },
+  "smooth-quarter": {
+   "source": "smooth",
+   "quote": "The statistical analysis indicated no significant difference between the individual quality descriptors of the smoothie with no extract added (Smoothie 1) and 0.25% w/w extract (Smoothie 2).",
+   "at": "Section 3.4",
+   "level": "sensory"
+  },
+  "kefir-mask": {
+   "source": "goat",
+   "quote": "the formulation effectively masked and improved the goaty flavor of FGM",
+   "at": "Section 3.4, on the 4% recipe",
+   "level": "sensory"
+  },
+  "sorbet-low": {
+   "source": "sorbet",
+   "quote": "Haskap berry was also rated relatively poorly for overall acceptance (6.42) and had the lowest positive purchase intention (50.89%).",
+   "at": "Section 3",
+   "level": "sensory"
+  },
+  "sorbet-nine": {
+   "source": "sorbet",
+   "quote": "were assessed using a 9-point hedonic scale, with 1 indicating",
+   "at": "Section 4.6",
+   "level": "sensory"
+  },
+  "bit-other": {
+   "source": "bitter3",
+   "quote": "Zhang et al. (6) found that loganic acid, arbutin, and coumarin were the main components responsible for the differences in bitter flavor among different varieties of blue honeysuckle fruits",
+   "at": "Introduction",
+   "level": "sensory"
+  },
+  "wojtek-pl": {
+   "source": "thirty",
+   "quote": "‘Wojtek’ | 251.00 ± 4.83",
+   "at": "Table 3, mg per 100 g fresh weight",
+   "level": "composition"
+  },
+  "wojtek-lt": {
+   "source": "lith",
+   "quote": "‘Wojtek’ | Cyanidin-3-glucoside | 1372.44 ± 93.75",
+   "at": "Table 5, µg per g dry weight",
+   "level": "composition"
+  },
+  "jf-2003": {
+   "source": "jf",
+   "quote": "平成15年の栽培面積は60ha、生産量は97t",
+   "at": "Section 1.2. Heisei 15 is 2003",
+   "level": "market"
+  },
+  "iburi-1970": {
+   "source": "iburi",
+   "quote": "農業としてのハスカップ栽培は、１９７０年頃、千歳市から始まったようです",
+   "at": "First page. It puts the start at about 1970, in Chitose",
+   "level": "history"
+  },
+  "dry-pressed": {
+   "source": "dryloss",
+   "quote": "The pressed … berries were osmotically treated by mixing with sucrose (20 % of their weight), and left to infuse for 24 h … The leftover berries were analyzed and dried.",
+   "at": "Section 2.3",
+   "level": "process"
+  },
+  "freeze-three": {
+   "source": "dryloss",
+   "quote": "The total anthocyanin content (TAC) was reduced in different varieties by 39.31– … 59.24 and 36.87–56.57 % upon frozen storage for 6 months at-18 ºC",
+   "at": "Introduction, on the same lab's 2015 study",
+   "level": "process"
+  },
+  "thaw-loss": {
+   "source": "dryloss",
+   "quote": "the reductions in individual ANCs were 19.05-26.94, 0.00-16.73 and 0.00-12.04 % after … thawing at room, and using the refrigerator and microwave oven, respectively",
+   "at": "Section 3.3",
+   "level": "process"
+  },
+  "press-loss": {
+   "source": "dryloss",
+   "quote": "both juice and syrup showed significantly lower ANC … content (1.61 and 1.00 mg/g FW, respectively) than that of the thawed berries (4.07 mg/g FW)",
+   "at": "Section 3.4",
+   "level": "process"
+  },
+  "jam-ph": {
+   "source": "jam",
+   "quote": "the pH value of the product was 3.0 ± 0.2",
+   "at": "Section 3.2",
+   "level": "process"
+  },
+  "jam-store": {
+   "source": "jam",
+   "quote": "The confitures were subjected to storage for 180 days at 6 °C.",
+   "at": "Section 2.3",
+   "level": "process"
+  },
+  "jam-kept": {
+   "source": "jam",
+   "quote": "After 180 days, 74% of the initial anthocyanin content remained in the confitures cooked in the thermomix, and 60% in the confitures concentrated in the vacuum evaporator.",
+   "at": "Section 3.6",
+   "level": "process"
+  },
+  "puree-how": {
+   "source": "puree",
+   "quote": "pasteurization was performed for 15 min at 85 °C. After pasteurization, the product was immediately cooled and stored at 20 ± 1 °C without exposure to sunlight",
+   "at": "Section 2.3",
+   "level": "process"
+  },
+  "puree-ph": {
+   "source": "puree",
+   "quote": "pH values ranged from 2.60 to 2.91",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "puree-low": {
+   "source": "puree",
+   "quote": "59% of the initial anthocyanin content remained",
+   "at": "Section 3.3, after four months",
+   "level": "process"
+  },
+  "puree-high": {
+   "source": "puree",
+   "quote": "70% of the initial total anthocyanin content remained",
+   "at": "Section 3.3, after four months",
+   "level": "process"
+  },
+  "thin-kept": {
+   "source": "thin",
+   "quote": "The RW-dried powder (consisting of 98% haskap berries) retained approximately 93.8% of anthocyanins from the original frozen fruits",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "thin-soluble": {
+   "source": "thin",
+   "quote": "had a solubility of 75.63% in water",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "dried-flavor": {
+   "source": "dried",
+   "quote": "The comprehensive ranking of flavor acceptability was LJL-50 (8.10), LJL-55 (7.60), LJL-65 (6.20), LJL-60 (5.35), LJL-45 (4.30), and LJL-40 (2.75).",
+   "at": "Section 3.3. The number after LJL is the drying temperature in °C",
+   "level": "sensory"
+  },
+  "dried-enjoy": {
+   "source": "dried",
+   "quote": "Although both LJL-50 and LJL-55 received relatively high scores, neither was ranked as “enjoyable” with a score above 10",
+   "at": "Section 3.3",
+   "level": "sensory"
+  },
+  "dried-panel": {
+   "source": "dried",
+   "quote": "attributes of hot-air dried blue honeysuckle berries, a panel comprising 20 individuals … was recruited … using a 15-point scale with three ranks",
+   "at": "Section 3.3",
+   "level": "sensory"
+  },
+  "bread-whole": {
+   "source": "bread",
+   "quote": "Neither the whole berries nor the pomaces underwent further grinding or milling after drying",
+   "at": "Section 2.1",
+   "level": "process"
+  },
+  "crisp-ok": {
+   "source": "crisp",
+   "quote": "The final BHBY snack presents acceptable taste with crispy texture and desired color.",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "crisp-mix": {
+   "source": "crisp",
+   "quote": "the mixture recipe of the BHB pulp, fructose, and yoghurt",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "puffed": {
+   "source": "puff",
+   "quote": "Microwave intensity lower than 10 W/g achieved desired texture quality with suitable hardness and brittleness of BHB snack.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "cloud-less": {
+   "source": "juicing",
+   "quote": "steam juicing and pressing resulted in less cloudy juice than the centrifugal juicer",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "cloud-goal": {
+   "source": "juicing",
+   "quote": "Haskap juice markets are new compared with orange and apple juice, so the desirable level of cloud is undefined.",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "water-set": {
+   "source": "thesis",
+   "quote": "The beverages were formulated using different combinations of haskap, sorrel (Hibiscus sabdariffa), and ginger (Zingiber officinale) root extracts. A sensory analysis was conducted on the beverages",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "water-mix": {
+   "source": "thesis",
+   "quote": "Haskap with sorrel and haskap with sorrel and ginger beverages had the highest consumer preference",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "usda-fruit": {
+   "source": "cfr7",
+   "quote": "Fruits means any of the following fruits: … guavaberry, honeyberries, honeydew",
+   "at": "Definition of fruits",
+   "level": "regulatory"
+  },
+  "fda-japonica": {
+   "source": "fdalist",
+   "quote": "HONEYSUCKLE EXTRACT (LONICERA JAPONICA)",
+   "at": "Other names",
+   "level": "regulatory"
+  },
+  "fda-1999": {
+   "source": "fda99",
+   "quote": "your notice does not provide a sufficient basis for a determination that Lonicera japonica (honeysuckle)",
+   "at": "Third paragraph of the reply, June 2, 1999",
+   "level": "regulatory"
+  },
+  "fda-medicinal": {
+   "source": "fda99",
+   "quote": "the evidence that you submitted regarding medicinal use does not constitute the evidence of food use that is required",
+   "at": "Last paragraph before the conclusions",
+   "level": "regulatory"
   }
  },
  "sources": {
@@ -2733,13 +3126,6 @@
    "title": "Report of a talk on Polish berry acreage at a 2025 growers' forum (in Polish)",
    "year": 2025,
    "why": "Trade press. We found no official Polish figure for this crop that we could open."
-  },
-  "japanrev": {
-   "type": "review",
-   "ref": "PMC4780805",
-   "read": "full text",
-   "title": "Native fruit tree genetic resources in Japan",
-   "year": 2016
   },
   "apple": {
    "type": "journal",
@@ -3054,33 +3440,107 @@
    "read": "full text",
    "title": "Fruit Smoothies Enriched in a Honeysuckle Berry Extract-An Innovative Product with Health-Promoting Properties",
    "year": 2023
+  },
+  "jam": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2076-3417/13/24/12999",
+   "read": "full text",
+   "title": "Impact of Production Methods and Storage Time on the Bioactive Compounds and Antioxidant Activity of Confitures Made from Blue Honeysuckle Berry (Lonicera caerulea L.)",
+   "year": 2023
+  },
+  "puree": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2073-4395/9/12/860",
+   "read": "full text",
+   "title": "Effect of Processing Methods and Storage Time on the Content of Bioactive Compounds in Blue Honeysuckle Berry Purees",
+   "year": 2019
+  },
+  "juicing": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2076-3417/13/19/10784",
+   "read": "full text",
+   "title": "Haskap Juicing Method Effects on Haskap Juice Quality",
+   "year": 2023
+  },
+  "thin": {
+   "type": "journal",
+   "ref": "26471547",
+   "read": "abstract",
+   "title": "Refractance Window™ drying of haskap berry--preliminary results on anthocyanin retention and physicochemical properties",
+   "year": 2016
+  },
+  "crisp": {
+   "type": "journal",
+   "ref": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:IND607279120%20src:agr&resultType=core&format=json",
+   "read": "abstract",
+   "title": "Optimization of processing technology for blue honeysuckle berry snack: From microwave vacuum concentration to freeze-drying",
+   "year": 2021,
+   "why": "The publisher refused automated requests. This is the abstract as deposited in Europe PMC from AGRICOLA, for DOI 10.1111/jfpp.15151."
+  },
+  "puff": {
+   "type": "journal",
+   "ref": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:IND607598366%20src:agr&resultType=core&format=json",
+   "read": "abstract",
+   "title": "Effects of process parameters on texture quality of blue honeysuckle berry snack under continuous microwave puffing conditions",
+   "year": 2021,
+   "why": "The publisher refused automated requests. This is the abstract as deposited in Europe PMC from AGRICOLA, for DOI 10.1111/jfpp.16047."
+  },
+  "thesis": {
+   "type": "web",
+   "ref": "https://api.datacite.org/dois/10.48336/psqy-wk13",
+   "read": "abstract",
+   "title": "Development and characterization of antioxidant-rich haskap-based (Lonicera caerulea L.) functional beverages",
+   "year": 2023,
+   "why": "A master's thesis from Memorial University, not a journal paper. The university's site turns our audit tool away, so this points to the registered abstract."
+  },
+  "fda99": {
+   "type": "agency",
+   "ref": "https://webarchive.library.unt.edu/eot2008/20090115224421mp_/http://www.cfsan.fda.gov/~rdb/opa-g013.html",
+   "read": "full text",
+   "title": "Agency Response Letter: GRAS Notice No. GRN 000013",
+   "year": 1999,
+   "why": "FDA's own archive link would not load. This is the copy in the University of North Texas web archive."
+  },
+  "fdalist": {
+   "type": "agency",
+   "ref": "https://hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=FoodSubstances&id=HONEYSUCKLEEXTRACT",
+   "read": "page",
+   "title": "Substances Added to Food: Honeysuckle extract",
+   "year": 2026
+  },
+  "cfr7": {
+   "type": "regulation",
+   "ref": "cfr:7/9.201",
+   "read": "full text",
+   "title": "7 CFR 9.201, Definitions (USDA pandemic farm aid, CFAP 2)",
+   "year": 2026
   }
  },
  "searches": [
-  "PubMed: (haskap OR honeyberry OR \"Lonicera caerulea\" OR \"blue honeysuckle\" OR \"edible honeysuckle\" OR \"honeysuckle berries\") in title or abstract (280 records)",
-  "PubMed: plant names AND trial types (4 records, none of haskap alone)",
-  "PubMed: plant names AND human study words (10 records)",
-  "PubMed: plant names AND (storage OR color OR pH OR juice) (75 records)",
-  "PubMed: plant names AND composition words (212 records)",
-  "PubMed: plant names AND (bread, cookie, drink, taste) words (39 records)",
-  "PubMed: plant names AND breeding and supply words (62 records); AND US state names (3 records)",
-  "PubMed: plant names AND (allergy OR anaphylaxis OR \"oral allergy\") (1 record, the lab test cited here)",
-  "PubMed: plant names AND (cadmium OR lead OR arsenic OR pesticide OR oxalate OR mercury) (3 records, none measures residues in haskap)",
-  "PubMed: plant names AND (cytochrome OR CYP3A4 OR \"drug interaction\") (2 records, none in people)",
-  "PubMed: honeysuckle species AND (poisoning OR ingestion OR \"poison control\") (9 records)",
-  "Against the trial results. PubMed: plant names AND (placebo OR randomized) AND (\"no effect\" OR \"not significant\") (0 records). We read both trials for null and adverse outcomes and kept them.",
-  "Against color stability. PubMed: plant names AND (browning OR \"color loss\" OR degradation OR fading) AND (juice OR beverage OR puree) (4 records)",
-  "Against taste. PubMed: plant names AND (consumer OR liking) AND (low OR reject OR dislike OR bitter) (2 records). The sorbet and smoothie studies came from wider searches.",
-  "Europe PMC: extruded haskap (10 records, none an extruded snack); haskap in the title with cookie, cracker or bar (0 records)",
-  "Europe PMC: haskap AND (carbonated OR soda) (12 records, none in a soda); haskap AND \"high pressure\" (30 records, none a finished smoothie)",
-  "Europe PMC: haskap AND (cycling OR \"time trial\" OR recovery) AND placebo (19 records). No finished cycling trial.",
-  "Europe PMC: haskap in the title with human or trial words (21 records). Trials of blends were set aside, because the effect cannot be tied to haskap.",
-  "Europe PMC: haskap AND pH AND (color OR stability) (8 records)",
-  "FDA GRAS notice inventory, December 17, 2026: haskap, honeyberry, honeysuckle, Lonicera (0 of 1,375 notices)",
-  "FDA Substances Added to Food, and 21 CFR 73, 74, 101, 145, 146, 170, 172, 180, 182, 184 and 189: haskap, honeysuckle, Lonicera (0 matches)",
-  "Codex juice standard CXS 247-2005, whole text: Lonicera, honeysuckle, haskap (0 matches)",
+  "PubMed: (\"Lonicera caerulea\" OR haskap OR honeyberry OR \"blue honeysuckle\" OR \"honeysuckle berry\" OR \"honeysuckle berries\") (280 records)",
+  "PubMed: (\"Lonicera caerulea\" OR haskap OR honeyberry OR \"blue honeysuckle\" OR \"honeysuckle berry\" OR \"honeysuckle berries\") AND (\"clinical trial\"[Publication Type] OR \"randomized controlled trial\"[Publication Type] OR randomized[tiab] OR randomised[tiab] OR placebo[tiab] OR crossover[tiab] OR volunteers[tiab] OR participants[tiab]) (11 records)",
+  "PubMed: (\"Lonicera caerulea\" OR haskap OR honeyberry OR \"blue honeysuckle\" OR \"honeysuckle berry\" OR \"honeysuckle berries\") AND (toxicity OR toxic OR adverse OR allergy OR allergen OR \"NOAEL\" OR genotoxic* OR safety OR \"drug interaction\" OR CYP3A4 OR hepatotoxic*) (48 records)",
+  "PubMed: (\"Lonicera caerulea\" OR haskap OR honeyberry OR \"blue honeysuckle\" OR \"honeysuckle berry\" OR \"honeysuckle berries\") AND (stability OR storage OR degradation OR \"half-life\" OR unstable OR color OR colour OR beverage OR juice OR smoothie) (162 records)",
+  "PubMed: (\"Lonicera caerulea\" OR haskap OR honeyberry OR \"blue honeysuckle\" OR \"honeysuckle berry\" OR \"honeysuckle berries\") AND (bitter OR bitterness OR astringent OR sensory OR taste OR consumer OR liking) (36 records)",
+  "PubMed: (\"Lonicera caerulea\" OR haskap OR honeyberry OR \"blue honeysuckle\" OR \"honeysuckle berry\" OR \"honeysuckle berries\") AND (cadmium OR arsenic OR mercury OR \"heavy metals\" OR pesticide OR residue OR oxalate) (7 records, none a residue survey of the fruit)",
+  "PubMed: (\"Lonicera caerulea\" OR haskap OR honeyberry OR \"blue honeysuckle\" OR \"honeysuckle berry\" OR \"honeysuckle berries\") AND (frozen OR freezing OR drying OR dried OR baking OR extrusion) (26 records)",
+  "PubMed: (honeysuckle OR Lonicera) AND (poisoning OR \"poison control\" OR \"accidental ingestion\") (26 records)",
+  "Europe PMC: (TITLE:haskap OR TITLE:honeyberry OR TITLE:\"blue honeysuckle\" OR TITLE:\"Lonicera caerulea\" OR TITLE:\"honeysuckle berry\" OR TITLE:\"honeysuckle berries\") AND (TITLE:trial OR TITLE:human OR TITLE:humans OR TITLE:adults OR TITLE:volunteers OR TITLE:runners OR TITLE:cognitive OR TITLE:randomized OR TITLE:randomised OR TITLE:\"placebo-controlled\") (6 records)",
+  "Europe PMC: (TITLE:haskap OR TITLE:honeyberry OR TITLE:\"blue honeysuckle\" OR TITLE:\"Lonicera caerulea\" OR TITLE:\"honeysuckle berry\" OR TITLE:\"honeysuckle berries\") AND (TITLE:juice OR TITLE:beverage OR TITLE:drink OR TITLE:smoothie OR TITLE:nectar OR TITLE:wine OR TITLE:yogurt OR TITLE:yoghurt OR TITLE:kombucha) (8 records)",
+  "Europe PMC: (TITLE:haskap OR TITLE:honeyberry OR TITLE:\"blue honeysuckle\" OR TITLE:\"Lonicera caerulea\" OR TITLE:\"honeysuckle berry\" OR TITLE:\"honeysuckle berries\") AND (TITLE:cookie OR TITLE:bread OR TITLE:snack OR TITLE:extruded OR TITLE:powder OR TITLE:cereal OR TITLE:dried OR TITLE:drying OR TITLE:candy OR TITLE:jelly OR TITLE:gummies) (13 records, none extruded)",
+  "Europe PMC: (TITLE:haskap OR TITLE:honeyberry OR TITLE:\"blue honeysuckle\" OR TITLE:\"Lonicera caerulea\" OR TITLE:\"honeysuckle berry\" OR TITLE:\"honeysuckle berries\") AND (jam OR confiture OR puree) (11 records)",
+  "Europe PMC: (TITLE_ABS:haskap OR TITLE_ABS:honeyberry OR TITLE_ABS:\"blue honeysuckle\" OR TITLE_ABS:\"Lonicera caerulea\") AND (TITLE_ABS:bitter OR TITLE_ABS:iridoid OR TITLE_ABS:astringent OR TITLE_ABS:sensory OR TITLE_ABS:\"consumer acceptance\" OR TITLE_ABS:panel) (32 records)",
+  "Europe PMC: haskap AND \"frozen storage\" AND anthocyanin (5 records)",
+  "Europe PMC: \"Lonicera caerulea\" AND \"traditional food\" AND (\"third country\" OR EFSA) (3 records)",
+  "Europe PMC: haskap AND (carbonated OR soda OR \"soft drink\") (4 records, none a soda)",
+  "ClinicalTrials.gov: haskap, honeyberry, Lonicera caerulea or blue honeysuckle (9 trials). Trials of blends were set aside, because the effect cannot be tied to haskap.",
+  "Web search for haskap in a soda, lemonade, kombucha, smoothie, bar, cracker or extruded snack. It found the Memorial University thesis on flavored waters. No soda, smoothie or extruded snack.",
+  "FDA GRAS notice inventory, December 25, 2026: haskap, honeyberry, Lonicera (0 notices). Honeysuckle (1 notice, GRN 13, for Japanese honeysuckle buds in herbal tea).",
+  "FDA Substances Added to Food, December 25, 2026: haskap, honeyberry (0 entries). Honeysuckle, Lonicera (1 entry, a flavor from Japanese honeysuckle).",
+  "eCFR, all titles: haskap (0 sections), honeyberry (1, a USDA farm-aid list), honeysuckle (4), Lonicera (3). None is in title 21, which holds the food rules.",
+  "Codex juice standard CXS 247-2005, whole text: Lonicera, honeysuckle, haskap, honeyberry (0 matches)",
   "USDA Branded Foods, 466,727 labels: haskap or honeyberry (1 label, a yogurt with less than 1% honeyberries)",
   "EMBL-EBI UniChem: PubChem numbers for the named compounds, because PubChem itself did not answer. None was found for 7-ketologanin.",
-  "Not opened: the EFSA technical report on haskap, and the FDA web page with its table of juice color replies. We used the EU rule and a copy of the table in an FDA docket letter."
+  "Not opened: the EFSA technical report on haskap, FDA's own page of juice color replies, and a 2015 freezer study by the lab cited here. We used the EU rule, a copy of the replies in an FDA docket letter, and the lab's later summary."
  ]
 }

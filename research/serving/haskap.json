@@ -1,0 +1,140 @@
+{
+ "id": "haskap",
+ "trials": [
+  {
+   "claim": "run-n",
+   "form": "powder",
+   "kind": "repeated",
+   "grams": 6,
+   "why": "Thirty runners in two groups. 6 g a day for six days, then two 6 g doses on the test day."
+  },
+  {
+   "claim": "mem-n",
+   "form": "extract",
+   "kind": "acute",
+   "grams": null,
+   "why": "Single drinks of extract, dosed by pigment and not by weight of berry."
+  },
+  {
+   "claim": "week-n",
+   "form": "frozen",
+   "kind": "uncontrolled",
+   "grams": 165,
+   "why": "Ten people ate fresh berries for a week. There was no control group."
+  }
+ ],
+ "measures": {
+  "vitc-fresh": "frozen",
+  "vitc-dried": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "vitc-juice-lab": "juice",
+  "vitc-juice": {
+   "form": "juice",
+   "density": 1.05
+  },
+  "vitc-blend": "other",
+  "fiber": "frozen",
+  "potassium": "frozen"
+ },
+ "supplyGrade": "B",
+ "supplyWhy": "Canada's farm department publishes the harvest and area. The figures for China and Poland come from a paper and trade press.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 36,
+     "kind": "panel",
+     "label": "Taste 4.5 of 5, plain apple 4.7",
+     "text": "10% haskap juice in still apple juice scored 4.5 of 5 for taste. Its color scored lowest in the test. We found no test in a soda.",
+     "claims": [
+      "mix-10",
+      "mix-taste",
+      "mix-plain",
+      "mix-scale",
+      "mix-colorscore"
+     ]
+    },
+    {
+     "grams": 72,
+     "kind": "panel",
+     "label": "Taste fell to 3.4 of 5",
+     "text": "At 20% of apple juice, taste dropped to 3.4 of 5.",
+     "claims": [
+      "mix-20",
+      "mix-scale"
+     ]
+    },
+    {
+     "grams": 108,
+     "kind": "panel",
+     "label": "Taste back up to 4.4 of 5",
+     "text": "At 30% of apple juice, taste scored 4.4 of 5. The result is uneven, so treat one panel with care.",
+     "claims": [
+      "mix-20",
+      "mix-scale"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#cf4268",
+    "word": "Raspberry red",
+    "basis": "measured",
+    "text": "From a color reading of the new 10% blend in apple juice, a* 57.98 and b* 10.04, through a 2 mm layer. A full glass would look darker. After four months in the dark it had turned toward orange.",
+    "claims": [
+     "mix-red",
+     "mix-orange",
+     "mix-cell"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 6,
+     "kind": "trial",
+     "label": "Daily dose in the running trial",
+     "text": "Runners took 6 g of freeze-dried powder a day in 100 g of yogurt. No taste score was published for it.",
+     "claims": [
+      "run-dose",
+      "run-days",
+      "run-mix"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#94566f",
+    "word": "Muted berry purple",
+    "basis": "drawn",
+    "text": "Nobody has published the color of this powder in a smoothie. Fermented goat milk with haskap juice looked pinkish purple.",
+    "claims": [
+     "kefir-pink"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 6,
+     "kind": "trial",
+     "label": "Daily dose in the running trial",
+     "text": "The 6 g of powder runners took each day would be a fifth of a 30 g snack. They ate it in yogurt, not baked.",
+     "claims": [
+      "run-dose",
+      "run-mix"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#554345",
+    "word": "Dark, blue-violet brown",
+    "basis": "reported",
+    "text": "Cookies with haskap or chokeberry extract were the darkest of their set, with a blue-violet shade. That was extract, so powder may look lighter.",
+    "claims": [
+     "cook-dark"
+    ]
+   }
+  }
+ }
+}
