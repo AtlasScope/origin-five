@@ -6,15 +6,16 @@
  "family": "Apiaceae",
  "foodPart": "Taproot, juice and concentrate",
  "hook": {
-  "text": "In a test soft drink at 30 °C, vitamin C at 0.5 g per liter stripped away 89% of black carrot's color within one week.",
+  "text": "In a test soft drink at 30 °C, vitamin C at 0.5 g per liter stripped 89% of the color from purified black carrot pigment within one week.",
   "claims": [
    "z-vitc",
    "z-dose",
-   "z-soft"
+   "z-soft",
+   "z-src"
   ]
  },
  "summary": {
-  "text": "A dark purple carrot from Central Asia, now farmed in Turkey mostly for juice concentrate. US rules let its juice color most foods. It turns acid drinks red, and in a test soft drink it faded more slowly than açai or blackberry. Vitamin C undoes that.",
+  "text": "A dark purple carrot from Central Asia, now farmed in Turkey mostly for juice concentrate. US rules let its juice color most foods, and it turns acid drinks red. In a test soft drink its purified color faded more slowly than açai or blackberry. With vitamin C added, it faded faster than açai.",
   "claims": [
    "e-origin",
    "tr-tons",
@@ -22,6 +23,7 @@
    "m-color",
    "z-k",
    "z-soft",
+   "z-src",
    "z-vitc"
   ]
  },
@@ -216,13 +218,14 @@
   },
   {
    "name": "Chlorogenic acid",
-   "job": "A colorless phenolic acid, 35 to 44 mg per 100 g of dried root. Adding more to a test drink cut the color's half-life from 26 to 22 weeks.",
+   "job": "A colorless acid, 35 to 44 mg per 100 g of dried root. More cut one drink’s color half-life from 26 to 22 weeks, but helped a little in a heat test.",
    "pubchemCid": 1794427,
    "signature": false,
    "claims": [
     "e-cga",
+    "m-mono",
     "m-cga",
-    "m-mono"
+    "cga-heat"
    ]
   },
   {
@@ -277,18 +280,20 @@
    "what": "Anthocyanins",
    "form": "fresh root, Deep Purple, grown in Chile",
    "subject": "whole food",
-   "min": null,
-   "max": null,
-   "typical": 165.9,
+   "min": 67,
+   "max": 165.9,
+   "typical": null,
    "unit": "mg/100 g",
    "basis": "fresh",
-   "method": "pH differential",
+   "method": "HPLC, six pigments added up (low); pH differential (high)",
    "year": 2026,
    "claims": [
     "cl-anth",
+    "cl-hplc",
     "cl-cv"
    ],
-   "as": "cyanidin 3-glucoside"
+   "as": "cyanidin 3-glucoside",
+   "converted": "Two tests of the same roots. 67 is the sum of the six pigments in the HPLC rows of the table, of which the main one is 55.3."
   },
   {
    "id": "anth-italy",
@@ -378,20 +383,19 @@
    "as": "cyanidin 3-glucoside"
   },
   {
-   "id": "anth-concentrate-chile",
+   "id": "anth-concentrate-42",
    "what": "Anthocyanins in juice concentrate",
-   "form": "lab concentrate at 65 °Brix, Chile",
+   "form": "lab concentrate at 42 °Brix, India",
    "subject": "whole food",
    "min": null,
    "max": null,
-   "typical": 213.8,
-   "unit": "mg/100 g",
+   "typical": 22.72,
+   "unit": "g/L",
    "basis": "as sold",
-   "method": "pH differential",
-   "year": 2026,
+   "method": "Light absorbance of an acid extract",
+   "year": 2021,
    "claims": [
-    "cl-anth",
-    "cl-brix"
+    "y21-conc"
    ],
    "as": "cyanidin 3-glucoside"
   },
@@ -400,15 +404,16 @@
    "what": "Anthocyanins in dried juice",
    "form": "concentrate spray-dried with two parts maltodextrin",
    "subject": "extract",
-   "min": null,
-   "max": null,
-   "typical": 1.95,
+   "min": 1.19,
+   "max": 1.95,
+   "typical": null,
    "unit": "mg/g",
    "basis": "as sold",
-   "method": "pH differential",
+   "method": "HPLC (low) and pH differential (high), the same powder",
    "year": 2026,
    "claims": [
     "cl-powder",
+    "cl-powder2",
     "cl-ratio"
    ],
    "as": "cyanidin 3-glucoside"
@@ -624,7 +629,7 @@
   {
    "id": "half-color-30",
    "what": "Projected color half-life at 30 °C, no vitamin C",
-   "form": "soft drink base at pH 3.15, oxygen flushed out",
+   "form": "purified extract in soft drink base at pH 3.15, flushed with nitrogen",
    "subject": "extract",
    "min": null,
    "max": null,
@@ -644,7 +649,7 @@
   {
    "id": "vitc-loss-30",
    "what": "Color lost in one week with 0.5 g/L vitamin C, 30 °C",
-   "form": "soft drink base at pH 3.15, oxygen flushed out",
+   "form": "purified extract in soft drink base at pH 3.15, flushed with nitrogen",
    "subject": "extract",
    "min": null,
    "max": null,
@@ -663,7 +668,7 @@
   {
    "id": "half-color-25",
    "what": "Projected color half-life at 25 °C, no vitamin C",
-   "form": "sweet citric acid test drink at pH 3.5, oxygen flushed out",
+   "form": "sweet citric acid test drink at pH 3.5, flushed with nitrogen",
    "subject": "extract",
    "min": null,
    "max": null,
@@ -730,6 +735,40 @@
     "p-42",
     "p-how"
    ]
+  },
+  {
+   "id": "half-concentrate-20",
+   "what": "Pigment half-life in stored juice concentrate at 20 °C",
+   "form": "juice concentrate on its own",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 137,
+   "unit": "days",
+   "basis": "as sold",
+   "method": "First-order fit to pigment readings over 319 days",
+   "year": 2012,
+   "claims": [
+    "conc-half"
+   ]
+  },
+  {
+   "id": "half-candy-20",
+   "what": "Projected pigment half-life in Turkish delight at 20 °C",
+   "form": "starch candy colored with juice concentrate",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 165,
+   "unit": "days",
+   "basis": "as sold",
+   "method": "Light absorbance and HPLC over five months",
+   "year": 2011,
+   "claims": [
+    "lok-k",
+    "lok-how"
+   ],
+   "converted": "Half-life = 0.693 ÷ rate. The rate was 4.21 × 10⁻³ per day."
   },
   {
    "id": "level-soda",
@@ -818,9 +857,27 @@
    ]
   },
   {
+   "id": "lost-yogurt-15",
+   "what": "Pigment lost in yogurt in 15 days at 7 °C",
+   "form": "yogurt colored with juice concentrate, pH 4.53 falling to 4.13",
+   "subject": "finished serving",
+   "min": null,
+   "max": null,
+   "typical": 3.57,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "Light absorbance of an acid extract",
+   "year": 2021,
+   "claims": [
+    "y21-loss",
+    "y21-how",
+    "y21-ph"
+   ]
+  },
+  {
    "id": "kept-bread",
    "what": "Pigment kept after baking at 220 °C for 20 minutes",
-   "form": "bread with 2.5% to 10% black carrot powder",
+   "form": "bread crumb with 2.5% to 10% black carrot powder, crust removed",
    "subject": "finished serving",
    "min": 65,
    "max": 75,
@@ -831,7 +888,8 @@
    "year": 2024,
    "claims": [
     "br-keep",
-    "br-bake"
+    "br-bake",
+    "br-crumb"
    ]
   },
   {
@@ -869,6 +927,18 @@
     ]
    },
    {
+    "text": "Two pasteurized drinks in a patent filing were deep red, judged by eye, with 189.5 and 403 ppm of black carrot color. The first also held about 6% of other juice concentrate, so not all of that red need be carrot.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "pat-1",
+     "pat-deep",
+     "pat-2",
+     "pat-slight",
+     "pat-mix"
+    ]
+   },
+   {
     "text": "The shade follows acidity. Crude extracts were bright red at pH 2.5, purple at pH 4.5 and bluish at pH 7.",
     "subject": "extract",
     "level": "process",
@@ -877,13 +947,26 @@
     ]
    },
    {
-    "text": "Smoothies with 10% purple carrot measured red at pH 3.91 to 4.45.",
+    "text": "Smoothies with 10% purple carrot measured red at pH 3.91 to 4.45. They were dark as well as red. The palest, made with 44% banana, read 26.5 for lightness and 22.3 for redness.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "sm-red",
      "sm-ph",
-     "sm-recipe"
+     "sm-recipe",
+     "sm-look",
+     "sm-banana"
+    ]
+   },
+   {
+    "text": "In dry food it has not read clearly red. Potato chips soaked in a water extract held 21.98 to 39.73 mg of pigment per kg. Their redness reading never passed 7.96. The smoothies read 20.7 to 25.0. Bread with 7.5% ground root came out light purple.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "chip-load",
+     "chip-red",
+     "sm-red",
+     "br-hue"
     ]
    },
    {
@@ -896,13 +979,14 @@
     ]
    },
    {
-    "text": "A name is no guarantee. Four cultivars, Deep Purple among them, held 1.5 to 17.7 mg per 100 g in one study. Deep Purple grown in Chile held 165.9 in another.",
+    "text": "A name is no guarantee. Four cultivars, Deep Purple among them, held 1.5 to 17.7 mg per 100 g in one study. Deep Purple grown in Chile held 165.9 by one test in another. By a second test its main pigment alone was 55.3.",
     "subject": "whole food",
     "level": "composition",
     "claims": [
      "four",
      "four-cv",
      "cl-anth",
+     "cl-hplc",
      "cl-cv"
     ]
    }
@@ -914,6 +998,25 @@
     "level": "sensory",
     "claims": [
      "g-flavor"
+    ]
+   },
+   {
+    "text": "Ten judges scored yogurt with 1.5% juice concentrate best of four levels. It looked like strawberry yogurt.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "y21-look",
+     "y21-ten"
+    ]
+   },
+   {
+    "text": "Thirteen untrained judges tried four juices fermented with water kefir grains. Black carrot beat apple, grape and green cabbage on five of six traits, taste and overall liking among them.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "kb-who",
+     "kb-what",
+     "kb-top"
     ]
    },
    {
@@ -944,13 +1047,14 @@
     ]
    },
    {
-    "text": "Juice stayed clear and even after high pressure and after ultra-high heat.",
+    "text": "Filtered and centrifuged juice looked clear and even after high pressure and after 130 °C for 5 seconds. It was judged right after treatment, not after storage.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "hpp-clear",
+     "hpp-filter",
      "hpp-how",
-     "hpp-uht"
+     "hpp-130"
     ]
    },
    {
@@ -965,21 +1069,32 @@
   ],
   "stability": [
    {
-    "text": "In a test soft drink at pH 3.15 and 30 °C its color faded by about 0.42% a day, against 0.77% for açai and 1.08% for blackberry. At 4 °C it held for ten weeks. Oxygen had been flushed out of the bottles.",
+    "text": "In a soft drink base at pH 3.15 and 30 °C, purified color faded about 0.42% a day over ten weeks, against 0.77% for açai and 1.08% for blackberry. At 20 °C it lost 0.13% a day, and at 4 °C nothing. The paper does not mention light.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "z-soft",
      "z-src",
      "z-k",
+     "z-20",
      "z-ph",
      "z-cold",
-     "z-nitro",
      "z-weeks"
     ]
    },
    {
-    "text": "Vitamin C breaks it. At 0.5 g per liter and 30 °C, 89% of the color was gone in a week. That dose is about what straight orange juice holds.",
+    "text": "Those bottles were small and plastic. They were flushed with nitrogen but still held 3.2 mg of oxygen per liter. The authors add that purifying the color may itself make it last, because it removes other juice solids that speed up the loss.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "z-bottle",
+     "z-nitro",
+     "z-left",
+     "z-caveat"
+    ]
+   },
+   {
+    "text": "Vitamin C breaks the purified color. At 0.5 g per liter and 30 °C, 89% was gone in a week. Açai lost 73% and blackberry 93%. That dose is about what straight orange juice holds.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -989,13 +1104,55 @@
     ]
    },
    {
-    "text": "A second test drink sat for eight weeks at 25 °C. It projects a color half-life of 26 weeks, but the pigment itself halved in 56 days. Elderberry color, with simpler pigments, came to 23 weeks.",
+    "text": "Juice made from concentrate did better in a short heat test. At pH 3.5 and 95 °C for up to 4 hours, added vitamin C did it no harm, but clearly changed the color of strawberry and elderberry juice. We read the abstract only.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "sad-c",
+     "sad-how"
+    ]
+   },
+   {
+    "text": "Juice concentrate was least stable in orange juice, out of nine juices and nectars. That held for heating and for storage.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "k-oj",
+     "k-how"
+    ]
+   },
+   {
+    "text": "In a patent filing, a pasteurized drink with 403 ppm of black carrot color faded significantly in 36 hours of simulated sunlight at 86 °F, judged by eye. A quercetin additive (EMIQ) cut that to slight, also in a weaker recipe with 132 ppm of vitamin C.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "pat-2",
+     "pat-how",
+     "pat-fade",
+     "pat-slight",
+     "pat-1",
+     "pat-deep"
+    ]
+   },
+   {
+    "text": "Canned strawberries colored with the juice concentrate sat in light for 24 weeks. Their color changed less than that of strawberries colored with elderberry concentrate. We read the abstract only.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "can-how",
+     "can-color"
+    ]
+   },
+   {
+    "text": "A second test drink, at pH 3.5, sat for eight weeks at 25 °C. It projects a color half-life of 26 weeks, against 23 for elderberry. The pigment itself went the other way: half was gone in 56 days, against 63 for elderberry.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "m-store",
+     "m-made",
      "m-half",
-     "m-mono"
+     "m-mono",
+     "m-nigra"
     ]
    },
    {
@@ -1008,12 +1165,31 @@
     ]
    },
    {
-    "text": "Light, heat and vitamin C together are harsh. At pH 3.0 and 40 °C under light, half the color went in 2.9 days. Green tea extract stretched that to 6.7 days.",
+    "text": "With vitamin C at pH 3.0 and 40 °C, half the color went in 2.9 days under light. A sister test that mentions no light found 2 days, so light’s own share is unknown. Green tea extract stretched the 2.9 days to 6.7.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "chung",
-     "chung-how"
+     "chung-how",
+     "amino-2",
+     "amino-how"
+    ]
+   },
+   {
+    "text": "Vitamin C may act the other way in light. A 2022 review says it speeds loss in heat but slows loss under light stress. One study it cites tested black carrot color at pH 3. We could open only the abstract, which gives no results.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "rev-light",
+     "ay-how"
+    ]
+   },
+   {
+    "text": "Makers do pair this color with vitamin C. One US blood orange soda lists both on its label. So the pair has reached a shelf, but a label does not say how long the red lasts.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "label-soda"
     ]
    },
    {
@@ -1027,6 +1203,16 @@
     ]
    },
    {
+    "text": "The concentrate fades on the shelf. Half its pigment was gone in 603 days at 5 °C, 137 days at 20 °C and 29 days at 30 °C. Another lab found about 36 weeks at 20 °C and pH 4.3. The first authors advise storage below freezing.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "conc-half",
+     "conc-cold",
+     "kir-brix"
+    ]
+   },
+   {
     "text": "Dried juice keeps better. Spray-dried with maltodextrin, its pigment broke down more slowly than in the juice on its own over 198 days at 60 °C in the dark.",
     "subject": "extract",
     "level": "process",
@@ -1037,42 +1223,90 @@
     ]
    },
    {
-    "text": "In yogurt the main pigments had half-lives of 128.9 to 550.2 days, longest at 4% fat.",
+    "text": "In Turkish delight colored with the concentrate, the measured rates give a pigment half-life of about 165 days at 20 °C and 75 days at 30 °C. It faded faster at 12 °C than at 20 °C, which the abstract does not explain.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "yog"
+     "lok-how",
+     "lok-k"
+    ]
+   },
+   {
+    "text": "In yogurt the main pigments had half-lives of 128.9 to 550.2 days, longest at 4% fat. Yogurt colored with juice concentrate lost 3.57% of its pigment in 15 days at 7 °C.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "yog",
+     "y21-loss",
+     "y21-how"
     ]
    }
   ],
   "processing": [
    {
-    "text": "High pressure (500 MPa for 10 minutes) cost the juice no pigment. The reading rose 10.65%. Ultra-high heat cut it by 8.55%.",
+    "text": "High pressure (500 MPa for 10 minutes) cost the juice no pigment. The reading rose 10.65%. Heating to 130 °C for 5 seconds cut it by 8.55%. Both were read right after treatment.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "hpp-how",
      "hpp-tac",
-     "hpp-uht"
+     "hpp-uht",
+     "hpp-130"
     ]
    },
    {
-    "text": "Bread baked at 220 °C for 20 minutes kept 65% to 75% of its pigment.",
+    "text": "In shalgam, a fermented black carrot drink near pH 4, pressures of 100 to 500 MPa left the red reading unchanged. The measured pigment still fell, from 13.27 to between 4.96 and 12.96 mg per 100 mL. Nothing was stored.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "shal-how",
+     "shal-red",
+     "shal-ctl",
+     "shal-low",
+     "shal-high"
+    ]
+   },
+   {
+    "text": "Bread baked at 220 °C for 20 minutes kept 65% to 75% of its pigment in the crumb. The crust, which gets hottest, was cut off before the test.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "br-bake",
-     "br-keep"
+     "br-keep",
+     "br-crumb"
     ]
    },
    {
-    "text": "Puffing maize with 5% powder at up to 155 °C took a very small pigment load from 0.61 to 0.49 mg per 100 g. The paper does not mark that as a significant change.",
+    "text": "Puffing at up to 155 °C took maize with 5% powder from 0.61 to 0.49 mg of pigment per 100 g, not marked as a significant change. The carrot had an orange core. In a second snack, made with black carrot pulp, extrusion clearly cut some pigments.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "x-temp",
      "x-tac5",
-     "x-tac5e"
+     "x-tac5e",
+     "x-cv",
+     "pom"
+    ]
+   },
+   {
+    "text": "Ground root holds a puffed snack back. The expansion index fell from 2.59 for plain maize to 2.25 with 10% powder and 1.36 with 20%. Eleven tasters accepted 5% and 10% about as well as plain. Doubling the powder added no pigment.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "x-exp",
+     "x-acc",
+     "x-panel",
+     "x-tac5e",
+     "x-tac10e"
+    ]
+   },
+   {
+    "text": "Long heat and weak acid cost pigment. At pH 4.3 and 80 °C, half was gone after 8.4 hours in juice at 30 °Brix, and after 5.2 hours at 64 °Brix. In buffer, stability fell clearly above pH 5.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "kir-brix",
+     "kir-ph"
     ]
    },
    {
@@ -1146,6 +1380,24 @@
    ]
   },
   {
+   "subject": "whole food",
+   "controlled": false,
+   "design": "Crossover of three single servings, then blood and urine tests",
+   "n": 12,
+   "population": "Volunteers. The abstracts say no more",
+   "dose": "250 g raw, 250 g cooked and 500 g cooked purple carrot",
+   "duration": "One serving at a time, 3 weeks apart",
+   "outcome": "Pigments that reach the blood and urine",
+   "result": "mixed",
+   "text": "An absorption study, not a test of benefit. Pigments with an extra acid group, the main kind in black carrot, reached the blood 8 to 10 times less than simple ones. The larger serving lowered the share absorbed. Two papers seem to report this one trial.",
+   "claims": [
+    "kin-n",
+    "kin-how",
+    "cook-share",
+    "cook-dose"
+   ]
+  },
+  {
    "subject": "finished serving",
    "controlled": true,
    "design": "Single smoothies of purple or orange carrot, with white carrot as the control",
@@ -1180,9 +1432,11 @@
   {
    "topic": "Carrot allergy",
    "severity": "watch",
-   "text": "People allergic to carrots should avoid processed carrot too. In lab tests, heat and changes in acidity did not fully remove the allergen Dau c 1.",
+   "text": "One case report describes anaphylactic shock from carrot hidden in an ice cream. Heat and changes in acidity did not fully remove the allergen Dau c 1. FDA lets a label say \"Vegetable Juice Color\", which does not name carrot, so name it anyway.",
    "claims": [
-    "al"
+    "al-shock",
+    "al",
+    "reg-names"
    ]
   },
   {
@@ -1219,14 +1473,15 @@
    "form": "juice",
    "use": "Coloring foods generally, soft drinks included, at good manufacturing practice levels",
    "status": "listed",
-   "cite": "21 CFR 73.260(a) and (b); 21 CFR 70.3(f)",
-   "text": "Juice pressed from mature, fresh, edible vegetables is a listed color, and it may be concentrated. The rule sets no number. A food with a federal standard of identity needs that standard to allow added color.",
+   "cite": "21 CFR 73.260(a) and (b); 21 CFR 70.3(f); FDA update, May 12, 2017",
+   "text": "Juice pressed from mature, fresh, edible vegetables is a listed color, and it may be concentrated. FDA says it has advised that black carrot juice can meet this rule. The rule sets no number. A food with a federal standard of identity needs that standard to allow added color.",
    "briefs": [
     "sparkling"
    ],
    "claims": [
     "reg-prep",
     "reg-use",
+    "reg-fda17",
     "reg-lemonade"
    ]
   },
@@ -1251,8 +1506,8 @@
    "form": "juice-powder",
    "use": "Coloring foods generally with dried juice",
    "status": "listed",
-   "cite": "21 CFR 73.260(a)(1) and (a)(2)",
-   "text": "The listed juice may be dried. A color mixture may use only carriers that the color rules allow, so check the one in a spray-dried powder.",
+   "cite": "21 CFR 73.260(a); 21 CFR 73.1(a)(1); 21 CFR 184.1444",
+   "text": "The listed juice may be dried. A color mixture may use only carriers that the color rules allow. They allow ingredients that are generally recognized as safe, and maltodextrin, the usual one for spray drying, is on that list.",
    "briefs": [
     "sparkling",
     "smoothie",
@@ -1261,6 +1516,8 @@
    "claims": [
     "reg-prep",
     "reg-dil",
+    "reg-carrier",
+    "reg-malto",
     "reg-use"
    ]
   },
@@ -1283,17 +1540,17 @@
   {
    "market": "US",
    "form": "root-powder",
-   "use": "Dried ground carrot as a vegetable ingredient in a dry snack",
-   "status": "conventional",
-   "cite": "21 CFR 101.44(b); 21 CFR 70.3(f)",
-   "text": "Carrot is a common US food, though no rule we found names the dried powder. Ground root used on purpose as a color is not in 21 CFR 73.260, which covers juice and water infusions. Beet powder has its own color listing.",
+   "use": "Dried ground root used on purpose to color a snack",
+   "status": "other-use",
+   "cite": "21 CFR 73.260(a)(1); 21 CFR 70.3(f)",
+   "text": "The color rule covers pressed juice and water infusions, not ground root. A food substance used on purpose as a color is a color additive. As a plain vegetable ingredient carrot is ordinary food, but then the pack cannot sell the color. Beet powder has its own listing.",
    "briefs": [
     "snack"
    ],
    "claims": [
-    "reg-44",
-    "reg-natural",
     "reg-prep",
+    "reg-lemonade",
+    "reg-44",
     "reg-beet"
    ]
   },
@@ -1352,6 +1609,14 @@
    ]
   },
   {
+   "text": "A second source fits that scale. In 2013 the district farm office put one crop in Ereğli at about 80 thousand tons on 20 thousand decares. The 2018 estimate implies the same yield per decare.",
+   "claims": [
+    "tr-2013",
+    "tr-tons",
+    "tr-year"
+   ]
+  },
+  {
    "text": "One journal account puts Turkish output at about 14,000 tonnes of concentrate in 2013, mostly exported as food color to Italy, Denmark, France, Japan and China.",
    "claims": [
     "st-export"
@@ -1378,6 +1643,22 @@
     "nc-grow",
     "nc-us"
    ]
+  },
+  {
+   "text": "It is hard to grow well. An Australian project with about 30 field trials called poor crops a major obstacle. Average days of about 16 °C or less in the first weeks made too many plants bolt.",
+   "claims": [
+    "sup-hard",
+    "sup-trials",
+    "sup-bolt"
+   ]
+  },
+  {
+   "text": "A 2026 study backed by the US candy trade names black carrot as a crop whose color must be extracted soon after harvest. ADM advertises \"US and European Based Production\" but does not say where its carrots grow.",
+   "claims": [
+    "sup-soon",
+    "sup-who",
+    "sup-adm"
+   ]
   }
  ],
  "supplyFacts": {
@@ -1403,20 +1684,24 @@
    "form": "juice",
    "job": "Red to pink color",
    "use": {
-    "amount": 0.6,
-    "basis": "working assumption",
-    "text": "The color trade gave WHO a typical 10 mg/kg for sodas, or 3.6 mg in 360 mL. Two measured concentrates held 2.1 and 16.8 mg/g, so that takes 0.2 to 1.7 g. We use 0.6 g.",
+    "amount": 0.15,
+    "basis": "published formulation",
+    "text": "A patent filing colored drinks with 189.5 and 403 ppm, or 0.07 and 0.15 g in 360 mL. A 40 °Brix concentrate at 16.8 mg/g then gives 7 mg of pigment per liter. The trade’s typical level is 10.",
     "claims": [
-     "who-soda",
-     "cl-anth",
-     "d-conc"
+     "pat-1",
+     "pat-2",
+     "d-conc",
+     "who-soda"
     ]
    },
    "function": {
-    "text": "The juice is a listed US color for foods generally. A commercial extract, not plain juice, turned a sweet citric acid drink at pH 3.5 dark orange-red. That drink held 200 mg/L, about three times the top level the color trade proposed for sodas, so expect a lighter shade.",
-    "grade": "A",
+    "text": "Two drinks in a patent filing were deep red by eye with 189.5 and 403 ppm of black carrot color. A commercial extract at pH 3.5 measured dark orange-red, but at 200 mg of pigment per liter, about three times the trade’s top level for sodas. Expect a lighter shade.",
+    "grade": "B",
     "claims": [
-     "reg-use",
+     "pat-1",
+     "pat-deep",
+     "pat-2",
+     "pat-slight",
      "m-src",
      "m-recipe",
      "m-color",
@@ -1425,48 +1710,50 @@
     ]
    },
    "stability": {
-    "text": "Oxygen-free test drinks with no vitamin C project a color half-life of about 165 days at 30 °C and 26 weeks at 25 °C. With 0.5 g/L of vitamin C, 89% went in a week. Under light at 40 °C with vitamin C, half went in 2.9 days. No recipe we read included carbonation.",
-    "grade": "B",
+    "text": "Purified extract lost about 0.42% of its color a day at pH 3.15 and 30 °C, but 89% in a week with 0.5 g/L of vitamin C. The juice form has weaker tests. A drink in a patent faded markedly in 36 hours of simulated sun. Canned strawberries beat elderberry over 24 weeks in light. None was carbonated.",
+    "grade": "C",
     "claims": [
      "z-k",
-     "z-nitro",
+     "z-ph",
      "z-recipe",
-     "m-half",
-     "m-store",
-     "m-recipe",
      "z-vitc",
      "z-dose",
-     "chung",
-     "chung-how"
+     "pat-fade",
+     "pat-how",
+     "can-how",
+     "can-color"
     ]
    },
    "handling": {
-    "text": "It comes as a concentrate, 40 °Brix in one factory sample, and juice stays clear after heating. The work is in the recipe: no added vitamin C, little oxygen, and care with citrus. In one study the color was least stable in orange juice.",
-    "grade": "B",
+    "text": "Keep the concentrate cold. Half its pigment was gone in 137 days at 20 °C and 29 days at 30 °C, and the authors advise storage below freezing. Filtered, centrifuged juice looked clear right after 130 °C for 5 seconds. Leave out added vitamin C, and test each citrus lot.",
+    "grade": "C",
     "claims": [
-     "d-conc",
+     "conc-half",
+     "conc-cold",
      "hpp-clear",
-     "hpp-uht",
+     "hpp-filter",
+     "hpp-130",
      "z-vitc",
-     "z-nitro",
      "k-oj"
     ]
    },
    "objection": {
-    "text": "Citrus brings vitamin C, and vitamin C took most of this color in a week. That dose was high, about the level in straight orange juice. Without it the edge is still small: a projected 26 weeks in one drink test, against 23 for elderberry.",
+    "text": "Juice concentrate, the listed form, was least stable in orange juice out of nine juices and nectars. Vitamin C took 89% of a purified version in a week. In drink tests, red radish and red cabbage protected red better, and the same rule covers their juice.",
     "claims": [
+     "k-oj",
+     "k-how",
      "z-vitc",
-     "z-dose",
-     "oj-c",
-     "m-half"
+     "riv-how",
+     "riv-radish",
+     "reg-prep"
     ]
    },
-   "alternative": "Grape skin extract, a listed color for still and carbonated drinks (21 CFR 73.170).",
-   "pilot": "In a drink with 5% citrus juice and no added vitamin C, how much red is left in a clear bottle at pH 3.2 after 8 weeks under store light at 25 °C?"
+   "alternative": "Red radish or red cabbage juice, under the same rule (21 CFR 73.260). One review says red cabbage brings more off-flavor.",
+   "pilot": "In a clear bottle at pH 3.2 with 5% citrus juice, does 0.15 g of juice concentrate keep more red than red radish juice of equal starting color after 8 weeks under store light at 25 °C?"
   },
   "smoothie": {
    "form": "root",
-   "job": "Red color and a vegetable base",
+   "job": "Vegetable base with its own red color",
    "use": {
     "amount": 24,
     "basis": "published formulation",
@@ -1476,7 +1763,7 @@
     ]
    },
    "function": {
-    "text": "Smoothies of banana or pumpkin with 10% purple carrot measured clearly red and held 7.1 to 11.1 mg of pigment per 100 g. Seven tasters scored them 6.6 to 7.9 out of 9. It adds little vitamin A: orange carrot has about eight times the carotenoids.",
+    "text": "Smoothies of banana or pumpkin with 10% purple carrot measured clearly red and held 7.1 to 11.1 mg of pigment per 100 g. Seven tasters scored them 6.6 to 7.9 out of 9. No version without it was made. It adds little vitamin A: orange carrot has about eight times the carotenoids.",
     "grade": "A",
     "claims": [
      "sm-red",
@@ -1490,14 +1777,17 @@
     ]
    },
    "stability": {
-    "text": "No storage test of a purple carrot smoothie was found. In yogurt the main pigments had half-lives of 129 to 550 days. In kefir at 4 °C, black carrot kept its pigment worst of four juices. High pressure did not cost the juice any pigment.",
+    "text": "No storage test of a purple carrot smoothie was found. Yogurt with the juice concentrate lost 3.57% of its pigment in 15 days at 7 °C. In kefir at 4 °C over 12 weeks, black carrot kept its pigment worst of four juices. High pressure kept shalgam red near pH 4 but cut its pigment.",
     "grade": "C",
     "claims": [
-     "yog",
+     "y21-loss",
+     "y21-how",
      "kefir",
      "kefir-how",
-     "hpp-how",
-     "hpp-tac"
+     "shal-red",
+     "shal-ctl",
+     "shal-low",
+     "shal-high"
     ]
    },
    "handling": {
@@ -1522,89 +1812,92 @@
    "pilot": "After high-pressure treatment at pH 4.0, does a smoothie with 24 g of purple carrot keep its color and its taste score for 45 days at 4 °C?"
   },
   "snack": {
-   "form": "root-powder",
-   "job": "Purple color and a little fiber",
+   "form": "juice-powder",
+   "job": "Red to purple color",
    "use": {
-    "amount": 1.5,
-    "basis": "published formulation",
-    "text": "5% of a 30 g snack. A puffed maize snack worked at 5%, and a bread worked up to 7.5%.",
+    "amount": 0.6,
+    "basis": "working assumption",
+    "text": "The trade’s typical level for snacks is 30 mg of pigment per kg, or 0.9 mg in 30 g. A lab juice powder held 1.19 or 1.95 mg/g, by two tests. That takes 0.5 to 0.8 g. We use 0.6 g.",
     "claims": [
-     "x-five",
-     "br-sens"
+     "who-snack",
+     "cl-powder",
+     "cl-powder2"
     ]
    },
    "function": {
-    "text": "Powder from an Indian black carrot gave bread a pleasing light purple at 7.5%. The puffed snack used an orange-cored type and held only 0.49 mg of pigment per 100 g. At 1.5 g the powder adds 0.3 to 0.6 g of fiber.",
-    "grade": "B",
+    "text": "No test of dried juice in a baked or puffed snack was found. Potato chips soaked in a water extract held 22 to 40 mg of pigment per kg, near the trade’s typical 30, yet their redness reading never passed 7.96. Smoothies read 20.7 to 25.0. Bread with 7.5% ground root came out light purple.",
+    "grade": "C",
     "claims": [
-     "br-cv",
-     "br-hue",
-     "x-cv",
-     "x-tac5e",
-     "br-tdf",
-     "pa-tdf"
+     "chip-load",
+     "chip-red",
+     "who-snack",
+     "sm-red",
+     "br-hue"
     ]
    },
    "stability": {
-    "text": "Bread baked at 220 °C kept 65% to 75% of its pigment. Puffing at up to 155 °C took a tiny load from 0.61 to 0.49 mg per 100 g, not a significant change. A snack with black carrot pulp showed a marked loss of some pigments. No shelf test of a finished dry snack was found.",
-    "grade": "B",
+    "text": "In candy colored with the concentrate, measured rates give a pigment half-life of about 165 days at 20 °C. Bread crumb kept 65% to 75% of its pigment after baking at 220 °C. Extrusion clearly cut some pigments in a snack with black carrot pulp. No shelf test of a baked or puffed snack was found.",
+    "grade": "C",
     "claims": [
+     "lok-how",
+     "lok-k",
      "br-keep",
      "br-bake",
-     "x-temp",
-     "x-tac5",
-     "x-tac5e",
+     "br-crumb",
      "pom"
     ]
    },
    "handling": {
-    "text": "A dry powder that mixes into flour. At 5% the puffed snack expanded well. The expansion index then fell from 2.59 for plain maize to 2.25 at 10% powder and 1.36 at 20%. Eleven tasters accepted 5% and 10% about as well as plain.",
-    "grade": "A",
+    "text": "The lab powder held 3.8% water at a water activity of 0.29, and its particles tended to clump. It was dried with two parts maltodextrin to one part concentrate. Color rules limit the carrier, and maltodextrin is allowed.",
+    "grade": "B",
     "claims": [
-     "x-five",
-     "x-exp",
-     "x-acc",
-     "x-panel"
+     "cl-dry",
+     "cl-aw",
+     "cl-clump",
+     "cl-ratio",
+     "reg-dil",
+     "reg-carrier",
+     "reg-malto"
     ]
    },
    "objection": {
-    "text": "Ground carrot is not the listed color. If the pack sells the purple, FDA rules point to the juice, and beet powder already has its own listing. In the puffed snack, doubling the powder added no pigment.",
+    "text": "A dough near neutral will not stay red. Extracts turned purple at pH 4.5 and bluish at pH 7, and the pigment broke down faster above pH 5. Ground root, the simpler form, is not a listed color. Beet powder is.",
     "claims": [
+     "p-hue",
+     "kir-ph",
      "reg-prep",
      "reg-lemonade",
-     "reg-beet",
-     "x-tac5e",
-     "x-tac10e"
+     "reg-beet"
     ]
    },
    "alternative": "Beet powder, a listed color in its own right (21 CFR 73.40), or dried purple sweet potato.",
-   "pilot": "Does a baked or puffed snack with 5% powder from a solid purple carrot still look purple after 12 weeks at room temperature in a clear pack?"
+   "pilot": "Does 0.6 g of dried juice keep a 30 g baked or puffed snack clearly red or purple after 12 weeks at 25 °C in a clear pack?"
   },
   "notes": {}
  },
  "unknowns": [
   {
-   "text": "How much vitamin C the color can stand. Both dose tests we found used 0.5 g per liter, about the level in straight orange juice. A drink with 5% juice would hold far less.",
-   "settle": "A two-week test at 30 °C with 0, 20, 50, 100 and 500 mg of vitamin C per liter."
+   "text": "How much vitamin C the juice form can stand in storage. The harsh tests used color extracts and 0.5 g per liter. One test of juice from concentrate found no harm, but it lasted 4 hours at 95 °C.",
+   "settle": "A two-week test of juice concentrate at 30 °C with 0, 20, 50, 100 and 500 mg of vitamin C per liter."
   },
   {
-   "text": "How juice concentrate holds its color in a carbonated citrus drink under store light. The drink tests we read used extracts, and no recipe included carbonation.",
-   "settle": "An 8-week test in clear bottles at pH 3.2, at 10 to 70 mg/kg of pigment, with and without vitamin C."
+   "text": "How juice concentrate holds its color in a clear, carbonated citrus drink under store light. The nearest test is a patent’s, by eye, over 36 hours, with no carbonation.",
+   "settle": "An 8-week test in clear bottles at pH 3.2, with 0.07 to 0.5 g of concentrate per 360 mL, with and without vitamin C."
   },
   {
    "text": "How long a chilled smoothie with purple carrot keeps its color, taste and safety.",
    "settle": "A 45-day test at 4 °C after high pressure, with pH, color, taste and microbe counts."
   },
   {
-   "text": "How strong a given concentrate is. Two published ones differ almost eightfold.",
-   "settle": "A certificate for each lot with pigment by HPLC, Brix and pH."
+   "text": "How strong a concentrate still is on the day of use. In one study half the pigment was gone after 137 days at 20 °C.",
+   "settle": "A certificate for each lot with pigment by HPLC, Brix, pH and date, and a retest on the day of use."
   },
   {
    "text": "Whether a supplier's color is pressed juice or a resin-purified extract. That changes its US status.",
    "settle": "A written process description from the supplier, checked by food counsel."
   },
   {
-   "text": "How much is grown in the US, and how much Turkey grows now. We found trials and a 2018 estimate, no official count.",
+   "text": "How much is grown in the US, and how much Turkey grows now. We found US trials, a supplier’s claim of US production and two local Turkish estimates, but no official count.",
    "settle": "Extension or shipper figures for the US, and Turkish crop statistics that separate black from orange carrot."
   },
   {
@@ -1618,20 +1911,29 @@
  ],
  "searches": [
   "Kew range file: Daucus carota subsp. sativus",
-  "USDA branded foods: (black|purple) carrot (1,695 barcodes, 542 brand owners)",
+  "USDA branded foods: (black|purple) carrot (1,695 barcodes, 542 brand owners; 431 candies, 209 yogurts, 79 sodas). Of the 79 sodas, 3 also list vitamin C",
   "FDA GRAS notice inventory: carrot, anthocyanin (no notice for black carrot)",
   "PubMed, human trials: (\"black carrot\" OR \"black carrots\" OR \"purple carrot\" OR \"purple carrots\") AND (randomized OR randomised OR placebo OR crossover OR trial OR volunteers OR participants OR healthy subjects) (17 records)",
   "PubMed, absorption: (purple[ti] OR black[ti] OR \"purple-orange\"[tiab]) AND carrot*[ti] AND (women OR men OR humans[mesh]) AND (bioavailability OR plasma OR retinol OR serum) (6 records)",
   "Against stability in light. PubMed: (\"black carrot\"[tiab] OR \"purple carrot\"[tiab] OR \"black carrots\"[tiab]) AND (light[tiab] OR photo*[tiab] OR illumination[tiab]) AND (stability[tiab] OR half-li*[tiab]) (18 records; one lab found the simple pigments outlasted the acylated ones)",
-  "Against the acylation advantage in drinks: model beverages with elderberry and purple carrot (color half-life 23 against 26 weeks)",
-  "Against pigment survival in snacks. PubMed: black or purple carrot with snack, chips, cookie, biscuit, cracker, extrusion or bar (4 records; the pomace extrudate lost pigment). A 2021 potato chip study (10.1111/jfpp.16180) could not be opened",
-  "PubMed: black or purple carrot juice with high pressure, pasteurization or ultrasound (4 records)",
-  "Europe PMC: smoothie, storage, purple or black carrot (17 records, no storage test of a purple carrot smoothie)",
-  "Against safety. PubMed: Dau c 1 with heat, processing or allergenicity (26 records); purple or black carrot allergy (0 records)",
-  "Europe PMC: potassium, mineral, vitamin or fiber content of black carrot (163, 11, 7 and 1 records)",
+  "Against the color in drinks. PubMed: (\"black carrot\" OR \"purple carrot\") AND (\"soft drink\" OR beverage OR \"ascorbic acid\" OR light OR lemonade OR soda) (77 records)",
+  "Against the color beside vitamin C. PubMed: (\"black carrot\" OR \"purple carrot\") AND \"ascorbic acid\" AND (beverage OR juice) AND (degradation OR bleaching) (9 records)",
+  "Against it as the best red. PubMed: (\"black carrot\" OR \"purple carrot\") AND radish AND stability AND (beverage OR drink) (2 records)",
+  "Soft drinks. Europe PMC: \"black carrot\" AND anthocyanin AND (\"soft drink\" OR \"soft drinks\" OR lemonade OR \"carbonated\") (29 records, no shelf test of the juice in a carbonated drink among the titles)",
+  "Storage papers outside PubMed. Europe PMC, farm library records: SRC:AGR AND (\"black carrot\" OR \"purple carrot\") AND (stability OR storage OR degradation OR kinetics) (46 records; most of the juice concentrate evidence is here)",
+  "Snacks and candy outside PubMed. Europe PMC, farm library records: SRC:AGR AND (\"black carrot\" OR \"purple carrot\") AND (snack OR chips OR cookie OR cake OR bread OR extruded OR candy OR jelly OR confectionery OR \"Turkish delight\" OR cereal) (6 records)",
+  "Against the snack. PubMed: (\"black carrot\" OR \"purple carrot\") AND (extruded OR extrudate OR snack OR cookie OR biscuit OR cracker OR bread OR cake OR baking) (6 records; the pomace extrudate lost pigment)",
+  "PubMed, juice processing: (\"black carrot\"[tiab] OR \"purple carrot\"[tiab]) AND juice[tiab] AND (\"high pressure\"[tiab] OR pasteurization[tiab] OR pasteurisation[tiab] OR ultrasound[tiab]) (4 records)",
+  "Chilled drinks. Europe PMC: \"black carrot\" AND (smoothie OR \"high pressure processing\") (37 records, no storage test of a purple carrot smoothie among the titles)",
+  "Ready-to-serve drinks. Europe PMC: (\"black carrot\" OR \"purple carrot\") AND (nectar OR RTS OR \"ready-to-serve\" OR squash) AND storage AND anthocyanin (40 records). A 2015 guava drink with black carrot juice lost pigment and vitamin C in storage, but its abstract gives no figures",
+  "Against safety. PubMed: (\"black carrot\" OR \"purple carrot\") AND (allergy OR allergic OR anaphylaxis OR toxicity OR \"adverse effects\" OR nitrate OR lead OR cadmium OR pesticide) (18 records)",
+  "Against safety. PubMed: \"Dau c 1\" AND (heat OR processing OR allergenicity) (31 records)",
+  "Hidden carrot. PubMed: carrot AND (anaphylaxis OR allergy) AND (juice OR colorant OR colouring OR \"hidden allergen\") (9 records)",
+  "Adulteration. PubMed: (\"black carrot\" OR \"purple carrot\") AND (adulteration OR authenticity OR authentication) (0 records)",
   "Europe PMC and web: black carrot production in tonnes, Ereğli and Konya; US purple carrot growers and acreage (no official count)",
   "USDA SR Legacy: vitamin C in raw orange juice (50 mg per 100 g) and raw lemon juice (38.7 mg per 100 g)",
   "EFSA 2013 opinion on anthocyanins (E 163): the page could not be opened, so it is not cited",
+  "Could not be opened: a 2014 Egyptian test of strawberry jam with purple carrot puree kept six months in light (10.21608/ejar.2014.154839), a 2019 test of the color in light and heat with vitamin C (10.1021/acs.jafc.9b01672), and the full papers behind the 2006 to 2012 juice concentrate abstracts",
   "Web: JECFA and black carrot extract after 2019 (nothing newer; the 102nd meeting summary does not name it). Web: changes to 21 CFR 73.260 in 2025 and 2026 (none found)"
  ],
  "claims": {
@@ -2121,12 +2423,6 @@
    "at": "Section 3.2",
    "level": "process"
   },
-  "x-five": {
-   "source": "s-extr",
-   "quote": "the incorporation of 5% of PCP to yellow maize snacks provides high expansion, low density, well valued sensorial characteristics",
-   "at": "Conclusions",
-   "level": "process"
-  },
   "x-acc": {
    "source": "s-extr",
    "quote": "lower (38%) than those estimated for the other snacks (ranging from 76 to 78%)",
@@ -2144,12 +2440,6 @@
    "quote": "The fresh black carrot variety ‘Punjab Black Beauty’ was harvested from the vegetable farm of the Punjab Agricultural University, Ludhiana.",
    "at": "Section 2.1",
    "level": "process"
-  },
-  "br-sens": {
-   "source": "s-bread",
-   "quote": "black carrot powder could be used up to 7.5 % as an ingredient into bread with high acceptability",
-   "at": "Abstract",
-   "level": "sensory"
   },
   "br-anth": {
    "source": "s-bread",
@@ -2642,6 +2932,444 @@
    "quote": "carrots that are red, yellow or purple are becoming more frequently available in fresh, frozen and juice products",
    "at": "Page text",
    "level": "market"
+  },
+  "label-soda": {
+   "source": "s-soda-label",
+   "quote": "BLACK CARROT JUICE (FOR COLOR), VITAMIN C (ASCORBIC ACID)",
+   "at": "Ingredient list",
+   "level": "market"
+  },
+  "shal-how": {
+   "source": "s-shalgam-hpp",
+   "quote": "pressure, temperature, and time in the ranges of 100–500 MPa, 20–40 °C, and 5–15 min were used",
+   "at": "High Hydrostatic Pressure (HHP) Application",
+   "level": "process"
+  },
+  "shal-red": {
+   "source": "s-shalgam-hpp",
+   "quote": "there was no significant change in the saturated red color of the shalgam",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "shal-ctl": {
+   "source": "s-shalgam-hpp",
+   "quote": "C | 3.96 ± 0.01g | 13.27 ± 0.57",
+   "at": "Table 2, untreated control: pH and pigment in mg/100 mL",
+   "level": "process"
+  },
+  "shal-low": {
+   "source": "s-shalgam-hpp",
+   "quote": "9 | 4.07 ± 0.00e | 4.96 ± 0.18",
+   "at": "Table 2, run 9: pH and pigment in mg/100 mL",
+   "level": "process"
+  },
+  "shal-high": {
+   "source": "s-shalgam-hpp",
+   "quote": "14 | 4.13 ± 0.00b | 12.96 ± 0.95",
+   "at": "Table 2, run 14: pH and pigment in mg/100 mL",
+   "level": "process"
+  },
+  "kb-what": {
+   "source": "s-kefirdrink",
+   "quote": "black carrot (BC), apple (A), grape (G), and green cabbage (GC) juices are fermented with commercial WK grains",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "kb-who": {
+   "source": "s-kefirdrink",
+   "quote": "The final beverages were subjected to sensory analysis by 13 untrained judges",
+   "at": "Sensory evaluation",
+   "level": "sensory"
+  },
+  "kb-top": {
+   "source": "s-kefirdrink",
+   "quote": "BC-KLB received the highest scores for five (except alcohol perception) of the six characteristics evaluated by panelists … In terms of taste, overall acceptance, fragrance, and aroma, the BC-KLB treatment was markedly superior to the others",
+   "at": "Sensory evaluation",
+   "level": "sensory"
+  },
+  "ay-how": {
+   "source": "s-ay",
+   "quote": "the thermal stability at 43 °C and the photolysis stability in air and in an inert atmosphere (N2) of anthocyanins extracted from black carrot (BC), grape juice (GJ), and purple sweet potato (SP) were studied in the presence and absence of ascorbic acid (in citrate buffer at pH 3)",
+   "at": "Abstract, which gives no results",
+   "level": "process"
+  },
+  "rev-light": {
+   "source": "s-bevrev",
+   "quote": "unlike thermal stress, ascorbic acid reduces the photo stress induced degradation rates in both acylated and nonacylated anthocyanins … ascorbic acid increases the thermal degradation of both acylated and nonacylated anthocyanins",
+   "at": "Factors affecting stability in beverages",
+   "level": "process"
+  },
+  "reg-fda17": {
+   "source": "s-fda17",
+   "quote": "the FDA has advised that juice made from purple corn and black carrots can meet the specifications of the vegetable juice color additive regulation",
+   "at": "Constituent update, May 12, 2017",
+   "level": "regulatory"
+  },
+  "reg-names": {
+   "source": "s-fda17",
+   "quote": "may be declared as “Artificial Color,” “Artificial Color Added,” or “Color Added,” or by an equally informative term … such as “Colored with Fruit Juice” or “Vegetable Juice Color.”",
+   "at": "Constituent update, May 12, 2017",
+   "level": "regulatory"
+  },
+  "reg-carrier": {
+   "source": "s-carrier",
+   "quote": "The following substances may be safely used as diluents in color additive mixtures for food use exempt from certification … Substances that are generally recognized as safe under the conditions set forth in section 201(s) of the act.",
+   "at": "(a)(1)",
+   "level": "regulatory"
+  },
+  "reg-malto": {
+   "source": "s-malto",
+   "quote": "Maltodextrin … the ingredient is used in food with no limitation other than current good manufacturing practice",
+   "at": "(a) and (c)",
+   "level": "regulatory"
+  },
+  "z-20": {
+   "source": "s-zozio",
+   "quote": "Black carrot 20 0.13 ± 7.2.10 -03",
+   "at": "Table III: temperature, loss per day x 100",
+   "level": "process"
+  },
+  "z-left": {
+   "source": "s-zozio",
+   "quote": "the dissolved oxygen content did not vary … (3.2 ± 0.06) mg O2·L–1",
+   "at": "Section 3",
+   "level": "process"
+  },
+  "z-bottle": {
+   "source": "s-zozio",
+   "quote": "60-mL sterile food-qual … ity polyethylene bottles",
+   "at": "Section 2.4",
+   "level": "process"
+  },
+  "z-caveat": {
+   "source": "s-zozio",
+   "quote": "it is possible that purification of the anthocyanins improves their chemical stability by eliminating a lot of the non-phenolic solutes liable to promote degradation",
+   "at": "Section 3.1",
+   "level": "process"
+  },
+  "m-nigra": {
+   "source": "s-model",
+   "quote": "S. nigra | No copigment | 23 | 63",
+   "at": "Table 2",
+   "level": "process"
+  },
+  "sm-look": {
+   "source": "s-smooth",
+   "quote": "BCW | 26.5 ± 0.1 e | 22.3 ± 0.1 b | 3.4 ± 0.2 a",
+   "at": "Table 4: lightness, redness and yellowness of the BCW smoothie",
+   "level": "process"
+  },
+  "sm-banana": {
+   "source": "s-smooth",
+   "quote": "banana | 0 | 0 | 40 | 44 | 40",
+   "at": "Table 5",
+   "level": "process"
+  },
+  "pat-1": {
+   "source": "s-patent",
+   "quote": "a beverage Composition colored with 189.5 ppm black carrot and containing about 132 ppm ascorbic acid",
+   "at": "Example 5",
+   "level": "process"
+  },
+  "pat-deep": {
+   "source": "s-patent",
+   "quote": "Slight color fading of the deep red of the beverage composition colored with black carrot color and containing 152 ppm EMIQ was observed after each of 24",
+   "at": "Example 5, the 189.5 ppm drink",
+   "level": "process"
+  },
+  "pat-mix": {
+   "source": "s-patent",
+   "quote": "Juice Concentrate … 63,200-65,200 … Black Carrot Juice Concentrate … 189.5",
+   "at": "Table 5, parts per million",
+   "level": "process"
+  },
+  "pat-2": {
+   "source": "s-patent",
+   "quote": "a beverage composition colored with 403 ppm black carrot",
+   "at": "Example 6",
+   "level": "process"
+  },
+  "pat-how": {
+   "source": "s-patent",
+   "quote": "pasteurized in 480 mL glass bottles. The beverage compositions were then subjected to UV light radiation having an intensity of 0.35 W/m2 measured at 340 nm and a wavelength that simulates unfiltered sunlight in 86 degree Fahrenheit air temperature for 36 hours",
+   "at": "Examples 5 to 7",
+   "level": "process"
+  },
+  "pat-slight": {
+   "source": "s-patent",
+   "quote": "Slight color fading of the deep red of the beverage composition colored with 403 ppm natural black carrot color was observed after thirty-six hours of exposure to UV light radiation",
+   "at": "Example 6",
+   "level": "process"
+  },
+  "pat-fade": {
+   "source": "s-patent",
+   "quote": "Significant color fading of the deep red of the beverage composition colored with 403 black carrot color and containing 353.2 ppm fumaric acid but without any EMIQ was observed after 36 hours of UV light radiation exposure",
+   "at": "Comparative Example 7",
+   "level": "process"
+  },
+  "sad-how": {
+   "source": "s-sadilova",
+   "quote": "was investigated at pH 3.5 by heating at 95 °C for 2 and 4 h, respectively",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "sad-c": {
+   "source": "s-sadilova",
+   "quote": "Whereas a slight but insignificant stabilizing effect of added sugars and ascorbic acid was observed in juice prepared from black carrot concentrate, obvious color differences were detected in strawberry and elderberry juices when ascorbic acid was added.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "can-how": {
+   "source": "s-canned",
+   "quote": "using commercial concentrates from black carrots and elderberries as natural colourants … were monitored over a period of 24 weeks under light exposure",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "can-color": {
+   "source": "s-canned",
+   "quote": "Colour difference values ΔE * of black carrot-coloured strawberries were found to be smaller than those of the samples containing elderberry concentrate as a colourant.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "conc-half": {
+   "source": "s-conc",
+   "quote": "periods for ACN degradation in BCJCs were 603, 137 and 29 … days at 5, 20 and 30",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "conc-cold": {
+   "source": "s-conc",
+   "quote": "BCJCs should be kept at sub … freezing temperatures to minimise ACN degradation",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "kir-brix": {
+   "source": "s-kirca07",
+   "quote": "at pH 4.3, half-life periods for anthocyanins at 30, 45 and 64° Brix were, respectively, 8.4, 6.9 and 5.2 h during heating at 80 °C and 18.7, 30.8 and 35.9 weeks during storage at 20 °C",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "kir-ph": {
+   "source": "s-kirca07",
+   "quote": "significant decrease in anthocyanin stability was observed at pHs above 5.0",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "k-how": {
+   "source": "s-kirca",
+   "quote": "Fruit juices (apple, grape, orange, grapefruit, tangerine and lemon) and nectars (apricot, peach and pineapple) were coloured with black carrot juice concentrate",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "lok-how": {
+   "source": "s-lokum",
+   "quote": "traditional Turkish delight (lokum) was colored with black carrot juice concentrate, and the variations in anthocyanin content, during storage at different temperatures (12, 20 and 30C) for 5-month periods, were observed",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "lok-k": {
+   "source": "s-lokum",
+   "quote": "The k values for 12, 20 and 30C were found to be 6.91 × 10⁻³, 4.21 × 10⁻³and 9.21 × 10⁻³/day, respectively",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "chip-load": {
+   "source": "s-chips",
+   "quote": "The anthocyanin increased from 21.98 to 39.73 mg/kg for ALEBC‐infused potato chips for 15 to 120 min",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "chip-red": {
+   "source": "s-chips",
+   "quote": "particularly lightness (L*), redness (a*), and yellowness (b*) improved considerably from 18.03 to 52.88, 3.27 to 7.96, and −0.48 to 25.31, respectively",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "y21-conc": {
+   "source": "s-yog21",
+   "quote": "Total soluble solids, total anthocyanin content and total phenolic content (TPC) of BCC were 42°Brix, 22.72 g cyanidin-3-glucoside/L",
+   "at": "Results",
+   "level": "composition"
+  },
+  "y21-how": {
+   "source": "s-yog21",
+   "quote": "at regular interval of 3 days up to 15 days at refrigerated storage of 7 ± 1 °C",
+   "at": "Storage stability",
+   "level": "process"
+  },
+  "y21-loss": {
+   "source": "s-yog21",
+   "quote": "decreased to 30.626 mg cya-3-glu/L at the end of 15 days storage, which accounts for only 3.57% loss",
+   "at": "Results",
+   "level": "process"
+  },
+  "y21-ph": {
+   "source": "s-yog21",
+   "quote": "pH lowered from 4.54 to 4.12 and 4.53 to 4.13 for control and BCC added yoghurt, respectively",
+   "at": "Results",
+   "level": "process"
+  },
+  "y21-look": {
+   "source": "s-yog21",
+   "quote": "Maximum sensory scores were observed for yoghurt with 1.5% BCC, as it was similar to strawberry in colour and appearance",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "y21-ten": {
+   "source": "s-yog21",
+   "quote": "Yoghurt samples were presented to 10 panelists",
+   "at": "Sensory evaluation",
+   "level": "sensory"
+  },
+  "riv-how": {
+   "source": "s-rivals",
+   "quote": "The stability of some colorants has been studied in sugar and non-sugar drink models at three pH values (3, 4, and 5) under thermal and light conditions simulating rapid food aging",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "riv-radish": {
+   "source": "s-rivals",
+   "quote": "Colorants rich in acylated anthocyanins (purple carrot, red radish, and red cabbage) display great stability due to intramolecular copigmentation. The protection of red chromophore is higher for diacylated anthocyanins in red radish and red cabbage.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "cga-heat": {
+   "source": "s-cga",
+   "quote": "Chlorogenic acid addition evoked weak enhancement of thermal pigment stability at pH 3.6, while it was highly detrimental for all anthocyanins at pH 4.6.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "amino-how": {
+   "source": "s-amino",
+   "quote": "purple carrot anthocyanins (0.025%) in model beverages (0.05% l-ascorbic acid, citric acid, pH 3.0) stored at elevated temperature (40°C/7 days)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "amino-2": {
+   "source": "s-amino",
+   "quote": "The average half-life of anthocyanin color increased from 2 days to 6 days with l-tryptophan addition.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "cl-hplc": {
+   "source": "s-chile",
+   "quote": "Cyanidin-3-xylosyl(feruloylglucosyl)galactoside | 55.3 ± 3.0 b | 457.2 ± 10.0 a",
+   "at": "Table 1",
+   "level": "composition"
+  },
+  "cl-powder2": {
+   "source": "s-chile",
+   "quote": "Total AT by HPLC | 1.4 ± 0.33 | 57.2 ± 3.8 b | 1.19 ± 0.02",
+   "at": "Table 4",
+   "level": "composition"
+  },
+  "cl-dry": {
+   "source": "s-chile",
+   "quote": "Moisture (%) | 3.8 ± 0.3 b",
+   "at": "Table 3",
+   "level": "composition"
+  },
+  "cl-aw": {
+   "source": "s-chile",
+   "quote": "Water activity | 0.29 ± 0.02 a",
+   "at": "Table 3",
+   "level": "composition"
+  },
+  "cl-clump": {
+   "source": "s-chile",
+   "quote": "the particles are spherical, with irregular surfaces that tend to agglomerate",
+   "at": "Section 4.3",
+   "level": "process"
+  },
+  "br-crumb": {
+   "source": "s-bread",
+   "quote": "After aseptically separating the crust from the crumb, the crumb was freeze-dried",
+   "at": "Bread making",
+   "level": "process"
+  },
+  "hpp-filter": {
+   "source": "s-hpp",
+   "quote": "The pulp was filtered using 200-mesh gauze and centrifuged at 7000 g for 20 min",
+   "at": "BCJ preparation",
+   "level": "process"
+  },
+  "hpp-130": {
+   "source": "s-hpp",
+   "quote": "the BCJ was sterilized at 130℃ for 5 s",
+   "at": "Sterilization process",
+   "level": "process"
+  },
+  "al-shock": {
+   "source": "s-shock",
+   "quote": "We report a case of anaphylactic shock due to the inadvertent ingestion of carrot as a hidden allergen contained in an ice-cream.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "kin-n": {
+   "source": "s-kinetics",
+   "quote": "Volunteers (n 12) consumed purple carrots",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "kin-how": {
+   "source": "s-kinetics",
+   "quote": "The purple carrots were served as three different treatments in a crossover design with a 3-week washout between treatments. Purple carrot treatments were 250 g raw carrots, 250 g cooked carrots and 500 g cooked carrots.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cook-share": {
+   "source": "s-cooked",
+   "quote": "Acylation of anthocyanins resulted in an 11-14-fold decrease in anthocyanin recovery in urine and an 8-10-fold decrease in anthocyanin recovery in plasma",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cook-dose": {
+   "source": "s-cooked",
+   "quote": "Large dose size significantly reduced recovery of both acylated and nonacylated anthocyanins",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sup-hard": {
+   "source": "s-bolting",
+   "quote": "Considerable difficulty in growing satisfactory commercial “black” carrot crops that were both acceptable to processors and sufficiently profitable for growers, had been a major obstacle",
+   "at": "What was it all about?",
+   "level": "market"
+  },
+  "sup-trials": {
+   "source": "s-bolting",
+   "quote": "evaluating approximately 30 individual field trials and commercial crops",
+   "at": "What was it all about?",
+   "level": "market"
+  },
+  "sup-bolt": {
+   "source": "s-bolting",
+   "quote": "Any exposure to average day temperatures of about 16°C or less in the first 3-4 weeks after planting resulted in unacceptable levels of “early” bolting",
+   "at": "What was it all about?",
+   "level": "market"
+  },
+  "sup-soon": {
+   "source": "s-reformulate",
+   "quote": "In many crops, with black carrots being an example, the colorant needs to be extracted soon after harvest.",
+   "at": "Article text",
+   "level": "market"
+  },
+  "sup-who": {
+   "source": "s-reformulate",
+   "quote": "The Washington-based National Confectioners Association supported the research.",
+   "at": "Article text",
+   "level": "market"
+  },
+  "tr-2013": {
+   "source": "s-eregli",
+   "quote": "Bu yıl 20 bin dekar alanda yaklaşık 80 bin ton civarında üretim gerçekleşti",
+   "at": "Statement by Özkan Özgüven, district farm office",
+   "level": "market"
+  },
+  "sup-adm": {
+   "source": "s-adm",
+   "quote": "US and European Based Production",
+   "at": "p. 9",
+   "level": "market"
   }
  },
  "sources": {
@@ -2974,6 +3702,195 @@
    "title": "Grant aims to improve purple carrot (NC State University Plants for Human Health Institute)",
    "year": 2022,
    "why": "State-funded US field trials are described here. No journal or agency report on US purple carrot growing was found."
+  },
+  "s-fda17": {
+   "type": "agency",
+   "ref": "https://www.fda.gov/food/constituent-updates/fda-withdraws-draft-guidance-applicability-color-additive-regulations-authorizing-use-certain-fruit",
+   "read": "page",
+   "title": "FDA Withdraws Draft Guidance on the Applicability of Color Additive Regulations Authorizing the Use of Certain Fruit Juice and Vegetable Juice, May 12, 2017",
+   "year": 2017
+  },
+  "s-carrier": {
+   "type": "regulation",
+   "ref": "cfr:21/73.1",
+   "read": "page",
+   "title": "21 CFR 73.1 Diluents in color additive mixtures for food use exempt from certification",
+   "year": 2026
+  },
+  "s-malto": {
+   "type": "regulation",
+   "ref": "cfr:21/184.1444",
+   "read": "full text",
+   "title": "21 CFR 184.1444 Maltodextrin",
+   "year": 2026
+  },
+  "s-patent": {
+   "type": "web",
+   "ref": "https://patents.google.com/patent/US20130022712A1/en",
+   "read": "full text",
+   "title": "US 2013/0022712 A1, a Tropicana patent application on slowing the fading of natural colors in drinks under ultraviolet light",
+   "year": 2013,
+   "why": "The only recipe we found that doses black carrot juice concentrate in a bottled juice drink and shows what light does to it. The applicant judged the color by eye."
+  },
+  "s-sadilova": {
+   "type": "journal",
+   "ref": "10.1016/j.foodres.2009.04.008",
+   "read": "abstract",
+   "title": "Matrix dependent impact of sugar and ascorbic acid addition on color and anthocyanin stability of black carrot, elderberry and strawberry single strength and from concentrate juices upon thermal treatment",
+   "year": 2009
+  },
+  "s-canned": {
+   "type": "journal",
+   "ref": "10.1007/s00217-006-0356-3",
+   "read": "abstract",
+   "title": "Colour stability of canned strawberries using black carrot and elderberry juice concentrates as natural colourants",
+   "year": 2007
+  },
+  "s-conc": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.1111/j.1365-2621.2012.03098.x",
+   "read": "abstract",
+   "title": "Kinetics of anthocyanin degradation and polymeric colour formation in black carrot juice concentrates during storage",
+   "year": 2012,
+   "why": "Abstract as deposited with Crossref. The publisher refused automated requests."
+  },
+  "s-kirca07": {
+   "type": "journal",
+   "ref": "10.1016/j.foodchem.2006.01.019",
+   "read": "abstract",
+   "title": "Effects of temperature, solid content and pH on the stability of black carrot anthocyanins",
+   "year": 2007
+  },
+  "s-lokum": {
+   "type": "journal",
+   "ref": "https://agris.fao.org/search/en/records/65dfdf4e63b8185d9caf9ec7",
+   "read": "abstract",
+   "title": "Stability of black carrot anthocyanins in the Turkish delight (lokum) during storage",
+   "year": 2011,
+   "why": "Abstract as held in the FAO library index. The publisher refused automated requests."
+  },
+  "s-chips": {
+   "type": "journal",
+   "ref": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=EXT_ID:IND607621712%20AND%20SRC:AGR&resultType=core&format=json",
+   "read": "abstract",
+   "title": "Black carrot (Daucus carota subsp. sativus) anthocyanin-infused potato chips: Effect on bioactive composition, color attributes, cooking quality, and microbial stability",
+   "year": 2022,
+   "why": "Abstract as held in the US farm library index. The publisher refused automated requests."
+  },
+  "s-yog21": {
+   "type": "journal",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/pmc8357906/",
+   "read": "full text",
+   "title": "Colouring properties and stability of black carrot anthocyanins in yoghurt",
+   "year": 2021
+  },
+  "s-rivals": {
+   "type": "journal",
+   "ref": "11170573",
+   "read": "abstract",
+   "title": "Color stability of commercial anthocyanin-based extracts in relation to the phenolic composition. Protective effects by intra- and intermolecular copigmentation",
+   "year": 2001
+  },
+  "s-cga": {
+   "type": "journal",
+   "ref": "28946365",
+   "read": "abstract",
+   "title": "Effect of chlorogenic acid on spectral properties and stability of acylated and non-acylated cyanidin-3-O-glycosides",
+   "year": 2018
+  },
+  "s-amino": {
+   "type": "journal",
+   "ref": "27719910",
+   "read": "abstract",
+   "title": "Stability improvement of natural food colors: Impact of amino acid and peptide addition on anthocyanin stability in model beverages",
+   "year": 2017
+  },
+  "s-kinetics": {
+   "type": "journal",
+   "ref": "22300834",
+   "read": "abstract",
+   "title": "Anthocyanin kinetics are dependent on anthocyanin structure",
+   "year": 2012
+  },
+  "s-cooked": {
+   "type": "journal",
+   "ref": "16076146",
+   "read": "abstract",
+   "title": "Plasma and urine responses are lower for acylated vs nonacylated anthocyanins from raw and cooked purple carrots",
+   "year": 2005
+  },
+  "s-shock": {
+   "type": "journal",
+   "ref": "12199970",
+   "read": "abstract",
+   "title": "Anaphylaxis due to carrot as hidden food allergen",
+   "year": 2002
+  },
+  "s-bolting": {
+   "type": "agency",
+   "ref": "https://horticulture.com.au/Information-Hub/Our-Projects/Historical-Reports/VG06135",
+   "read": "page",
+   "title": "Hort Innovation (Australia): Development of a new processed carrot industry, project VG06135",
+   "year": 2016
+  },
+  "s-reformulate": {
+   "type": "web",
+   "ref": "https://www.foodbusinessnews.net/articles/30819-the-challenges-of-phasing-out-synthetic-food-dyes",
+   "read": "page",
+   "title": "The challenges of phasing out synthetic food dyes (Food Business News, August 11, 2026)",
+   "year": 2026,
+   "why": "Trade news on a study by RTI International. The study itself could not be opened."
+  },
+  "s-eregli": {
+   "type": "web",
+   "ref": "https://www.milliyet.com.tr/ekonomi/ihracatin-gozdesi-1667822",
+   "read": "page",
+   "title": "İhracatın gözdesi (Milliyet, February 12, 2013)",
+   "year": 2013,
+   "why": "A newspaper quoting the head of the district farm office. It is the only second figure on Turkish output that we found."
+  },
+  "s-adm": {
+   "type": "web",
+   "ref": "https://www.adm.com/globalassets/products--services/human-nutrition/products/colors/black-carrot-e-book-2024.pdf",
+   "read": "full text",
+   "title": "Rooted in Red: The Revolutionary Role of Black Carrots in Naturally Derived Color Solutions (ADM brochure)",
+   "year": 2024,
+   "why": "A supplier describing its own product. No public record says where this color is made."
+  },
+  "s-soda-label": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/499131",
+   "read": "page",
+   "title": "USDA FoodData Central, branded food 499131 (World Market, All Natural Blood Orange Soda)",
+   "year": 2019
+  },
+  "s-shalgam-hpp": {
+   "type": "journal",
+   "ref": "PMC10918790",
+   "read": "full text",
+   "title": "Effect of the High Hydrostatic Pressure Process on the Microbial and Physicochemical Quality of Shalgam",
+   "year": 2024
+  },
+  "s-kefirdrink": {
+   "type": "journal",
+   "ref": "PMC11561779",
+   "read": "full text",
+   "title": "The evaluation of black carrot, green cabbage, grape, and apple juices as substrates for the production of functional water kefir-like beverages",
+   "year": 2024
+  },
+  "s-ay": {
+   "type": "journal",
+   "ref": "31026157",
+   "read": "abstract",
+   "title": "Thermal and Photochemical Stability of Anthocyanins from Black Carrot, Grape Juice, and Purple Sweet Potato in Model Beverages in the Presence of Ascorbic Acid",
+   "year": 2019
+  },
+  "s-bevrev": {
+   "type": "review",
+   "ref": "https://pmc.ncbi.nlm.nih.gov/articles/pmc8814286/",
+   "read": "full text",
+   "title": "Sources and relative stabilities of acylated and nonacylated anthocyanins in beverage systems",
+   "year": 2022
   }
  }
 }

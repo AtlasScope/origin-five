@@ -67,7 +67,7 @@
    "pH": "3.15",
    "temp": "30 °C",
    "light": "light not stated",
-   "medium": "The same drink, no vitamin C, air flushed out",
+   "medium": "The same drink, no vitamin C, flushed with nitrogen",
    "note": "Our sum from the loss per day the authors printed. The test ran 10 weeks.",
    "math": "ln 2 / 0.0042 per day = 165 days",
    "claims": [
@@ -88,7 +88,7 @@
    "pH": "3.15",
    "temp": "20 °C",
    "light": "light not stated",
-   "medium": "The same drink, no vitamin C, air flushed out",
+   "medium": "The same drink, no vitamin C, flushed with nitrogen",
    "note": "Our sum from the loss per day the authors printed. The test ran 10 weeks.",
    "math": "ln 2 / 0.0013 per day = 533 days",
    "claims": [
@@ -108,7 +108,7 @@
    "pH": "3.5",
    "temp": "25 °C",
    "light": "light not stated",
-   "medium": "Model soft drink, air flushed out",
+   "medium": "Model soft drink, flushed with nitrogen",
    "note": "Half the pigment was gone at week 8, when the test ended.",
    "claims": [
     "m-mono",
@@ -452,6 +452,13 @@
    "claims": [
     "chung",
     "chung-how"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "text": "The juice concentrate, the form US rules list, lost half its pigment in 137 days at 20 °C. That is the concentrate itself, not a drink made with it.",
+   "claims": [
+    "conc-half"
    ]
   },
   {
