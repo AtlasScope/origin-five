@@ -140,11 +140,12 @@ export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {},
   for (const k of ['human', 'safety', 'regulatory', 'places', 'supply', 'tradition']) rec[k].forEach((x) => see(x.claims))
   for (const b of Object.values(bench)) { b.marks.forEach((m) => see(m.claims)); see(b.look?.claims) }
   extra.fading?.rows.forEach((r) => see(r.claims)); extra.fading?.left.forEach((r) => see(r.claims))
-  // A paper opened two ways (its page and its XML, say) is one source, read as well as the better reading.
-  const claims = {}, sources = {}, byUrl = {}, READ = ['abstract', 'page', 'full text']
+  // A paper opened two ways (its page and its PDF, say) is one source, read as well as the better reading.
+  const claims = {}, sources = {}, same = {}, READ = ['abstract', 'page', 'full text']
   for (const c of used) {
-    let id = rec.claims[c].source; const s = sourceFor(rec.sources[id], lib)
-    if (s.url && byUrl[s.url] && byUrl[s.url] !== id) { const kept = sources[byUrl[s.url]]; if (READ.indexOf(s.read) > READ.indexOf(kept.read)) kept.read = s.read; id = byUrl[s.url] } else { sources[id] ??= s; if (s.url) byUrl[s.url] = id }
+    let id = rec.claims[c].source; const s = sourceFor(rec.sources[id], lib), names = [s.url, work(s)].filter(Boolean), twin = names.map((n) => same[n]).find((x) => x && x !== id)
+    if (twin) { const kept = sources[twin]; sources[twin] = READ.indexOf(s.read) > READ.indexOf(kept.read) ? { ...kept, ...s } : { ...s, ...kept }; id = twin } else sources[id] ??= s
+    for (const n of names) same[n] ??= id
     claims[c] = id === rec.claims[c].source ? rec.claims[c] : { ...rec.claims[c], source: id }
   }
   const { schema, searches, supplyFacts, claims: _c, sources: _s, ...keep } = rec
@@ -187,9 +188,15 @@ export function sideFor(id, data) {
 }
 /** A journal's own name, without the translations and subtitles that library catalogs add to it. */
 export const journal = (t) => t.replace(/\s*\(.*\)$/, '').replace(/ = (Journal .*)$/, ' [$1]').replace(/ [=:] .*$/, '').replace(' + [i.e. und] ', ' und ').replace(/\. (?:Food science \+|Internationale ).*$/, '').replace(/(Part [A-Z]),.*$/, '$1').replace(/\.$/, '')
+/** Catalog titles arrive with stray line breaks, gaps inside brackets and, now and then, in capitals. */
+export const titled = (t) => { const s = t.replace(/\s+/g, ' ').replace(/\( /g, '(').replace(/ \)/g, ')').trim(); return /\p{Ll}/u.test(s) ? s : s.slice(0, 1) + s.slice(1).toLowerCase() }
+/** Surnames filed in capitals, but not the initials after them or an agency's own letters. */
+export const authored = (t) => t.replace(/\p{Lu}{4,}(?: \p{Lu}{4,})*(?= \p{Lu}{1,3}(?![\p{L}]))/gu, (names) => names.split(' ').map((w) => w[0] + w.slice(1).toLowerCase()).join(' '))
+/** One work, whatever address it was opened at. */
+const work = (s) => `${s.title.toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim()}, ${s.year}`
 function sourceFor(s, lib) {
   const l = lib[s.ref] ?? {}
-  return { type: s.type, ref: s.ref, read: s.read, title: l.title ?? s.title, year: l.year ?? s.year ?? null, url: l.url ?? '', ...(l.by && { by: l.by }), ...(l.where && { where: journal(l.where) }), ...(l.doi && { doi: l.doi }), ...(l.retracted && { retracted: true }) }
+  return { type: s.type, ref: s.ref, read: s.read, title: titled(l.title ?? s.title), year: l.year ?? s.year ?? null, url: l.url ?? '', ...(l.by && { by: authored(l.by) }), ...(l.where && { where: journal(l.where) }), ...(l.doi && { doi: l.doi }), ...(l.retracted && { retracted: true }) }
 }
 
 const sheet = (s) => s ? { date: s.date, place: s.place, collector: s.collector, herbarium: s.herbarium, catalog: s.catalog, url: s.url, sure: s.sure, ...(s.note && { note: s.note }) } : null
@@ -221,7 +228,7 @@ export function compile() {
     for (const b of Object.values(x.bench)) if (b.look?.pH !== undefined) b.look = { ...b.look, hex: lch(38, 52, hueAt(color[id].points, b.look.pH).hue) }
     more[id] = Object.fromEntries(BRIEFS.map((b) => [b, rec.briefs[b] && { objection: curl(rec.briefs[b].objection.text), pilot: curl(rec.briefs[b].pilot), look: x.bench[b]?.look ? { hex: x.bench[b].look.hex, word: x.bench[b].look.word, basis: x.bench[b].look.basis } : null }]))
     if (review) reviews.push(review)
-    files[`plants/${id}.json`] = typeset(x); claims += Object.keys(x.claims).length; Object.values(x.sources).forEach((s) => seen.add(s.ref))
+    files[`plants/${id}.json`] = typeset(x); claims += Object.keys(x.claims).length; Object.values(x.sources).forEach((s) => seen.add(work(s)))
     plants.push({ id, hook: curl(rec.hook.text), tease: curl(teases[id] ?? rec.hook.text), labels, gate: Object.fromEntries(BRIEFS.map((b) => [b, gateFor(rec, b)])), cells: by,
       use: Object.fromEntries(BRIEFS.map((b) => { const u = rec.briefs[b]; return [b, u ? { form: rec.forms.find((f) => f.id === u.form)?.label ?? u.form, amount: u.use.amount, basis: u.use.basis, job: curl(u.job) } : null] })),
       counts: { claims: Object.keys(x.claims).length, sources: Object.keys(x.sources).length, trials: rec.human.length, changes: review?.changes.length ?? 0 } })

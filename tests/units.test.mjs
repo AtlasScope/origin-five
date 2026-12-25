@@ -2,7 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import { bare, lower, num, span } from '../src/ui/num.ts'
-import { curl, journal, measured } from '../research/tools/compile.mjs'
+import { authored, curl, journal, measured, titled } from '../research/tools/compile.mjs'
 import { ROSTER } from '../src/data/roster.ts'
 
 const plants = ROSTER.map((r) => JSON.parse(readFileSync(new URL(`../src/data/plants/${r.id}.json`, import.meta.url), 'utf8')))
@@ -47,4 +47,12 @@ test('a journal goes by its own name, not by every name a library catalog gives 
     'Drug metabolism and disposition: the biological fate of chemicals',
     'Foods', 'Food chemistry: X', 'Comparative biochemistry and physiology. Toxicology & pharmacology',
   ])
+})
+
+test('titles and names lose their catalog capitals and stray gaps', () => {
+  assert.equal(titled('Wheat Biscuits Fortified with Baobab (\n      Adansonia Digitata L.\n   )'), 'Wheat Biscuits Fortified with Baobab (Adansonia Digitata L.)')
+  assert.equal(titled('SENSORY ATTRIBUTES OF SWEET POTATO CULTIVARS'), 'Sensory attributes of sweet potato cultivars')
+  assert.equal(titled('GRAS Notice 1144 as filed'), 'GRAS Notice 1144 as filed')
+  assert.deepEqual(['REVILLA ESCOBAR K and others', 'BASSA L and FRANCIS F', 'EFSA Panel on Nutrition and others', 'Mes JJ and others', 'JECFA'].map(authored),
+    ['Revilla Escobar K and others', 'Bassa L and Francis F', 'EFSA Panel on Nutrition and others', 'Mes JJ and others', 'JECFA'])
 })

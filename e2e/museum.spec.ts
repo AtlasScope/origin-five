@@ -114,6 +114,20 @@ test('pilot briefs: each of the five prints on one page, saves a sheet and share
   const csv = readFileSync(await file.path(), 'utf8'); expect(csv).toContain('Pilot question'); expect(csv).toContain('https://'); expect(csv.split('\n').length).toBeGreaterThan(18)
 })
 
+test('every brief, however long, prints on one sheet at full width', async ({ page }) => {
+  test.skip(!isDesktop(page), 'paper is the same size from every device'); test.setTimeout(240_000)
+  const wide = Math.round(((215.9 - 26) * 96) / 25.4), pairs = index.plants.flatMap((p) => Object.keys(p.cells).filter((b) => p.cells[b]).map((b) => [b, p.id]))
+  expect(pairs.length).toBeGreaterThan(60)
+  for (const [brief, id] of pairs) {
+    await open(page, `pilot/${brief}/${id}`); await expect(page.locator('.pi-src li').first()).toBeAttached()
+    for (const format of ['Letter', 'A4']) expect(((await page.pdf({ format })).toString('latin1').match(/\/Type\s*\/Page[^s]/g) ?? []).length, `${id}, ${brief}, ${format}`).toBe(1)
+    // Anything wider than the paper makes a browser shrink the whole sheet to fit it.
+    await page.emulateMedia({ media: 'print' }); await page.setViewportSize({ width: wide, height: 973 })
+    expect(await page.evaluate(() => document.documentElement.scrollWidth), `${id}, ${brief}`).toBeLessThanOrEqual(wide)
+    await page.emulateMedia({ media: null }); await page.setViewportSize({ width: 1440, height: 900 })
+  }
+})
+
 test('going back returns to the same place, and every room has its own title', async ({ page }) => {
   await open(page, ''); await expect(page).toHaveTitle('Origin Five')
   const card = page.locator('.cabinet li a').nth(9); await card.scrollIntoViewIfNeeded(); await page.mouse.wheel(0, 120); await page.waitForTimeout(300)

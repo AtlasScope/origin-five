@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useRef, useState } from 'react'
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react'
 import { BRIEF, ENTRIES, SUMMARY } from '../data/index.ts'
 import { CRITERION, STATUS } from '../data/criteria.ts'
 import { loadPlant, type Exhibit, type Source } from '../data/plant.ts'
@@ -24,10 +24,19 @@ const inShort = (s: Source) => {
   return [[s.by && s.where ? `${s.by}, ${s.where}` : s.title, s.year].filter(Boolean).join(', '), at]
 }
 
+/** A long brief is printed in smaller type, so that every one fits on a single sheet. Its load is its letters, with each source line counted as 78. */
+const setType = (el: HTMLElement | null) => {
+  if (!el) return
+  const letters = (css: string, first = 99) => [...el.querySelectorAll(css)].slice(0, first).reduce((n, e) => n + (e.textContent ?? '').length, 0)
+  const load = letters('.pi-cols section:not(.pi-wide) p') + 0.8 * letters('.pi-wide li', 3) + 78 * el.querySelectorAll('.pi-src li').length
+  el.classList.toggle('snug', load > 3250 && load <= 3450); el.classList.toggle('tight', load > 3450)
+}
+
 /** One page a buyer can print, send or argue with. */
 export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
   const { query } = useRoute(), { settings } = useStore(), [x, setX] = useState<Exhibit | null>(null), [y, setY] = useState<Exhibit | null>(null), [lost, setLost] = useState(false), [said, say] = useState('')
-  const read = useRef(false)
+  const read = useRef(false), sheet = useRef<HTMLElement>(null)
+  useLayoutEffect(() => setType(sheet.current))
   if (!read.current) { read.current = true; if (query.get('w') || query.get('e') || query.get('u')) queueMicrotask(() => set({ brief, settings: decodeSettings(query) })) }
   const q = useMemo(() => { const { b: _b, ...rest } = shareQuery({ brief, settings }); return rest }, [brief, settings])
   useEffect(() => { mark(`pilot/${brief}/${id}`, q) }, [brief, id, q])
@@ -50,7 +59,7 @@ export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
   }
   return (
     <Citations claims={x.claims} sources={x.sources}>
-      <article className="pilot wrap"><Textures />
+      <article className="pilot wrap" ref={sheet}><Textures />
         <header><div><h1>{p.name} in {A[brief]}</h1><p className="latin">{x.scientific}, {x.foodPart.toLowerCase()}</p></div><Plate id={id} alt={`Engraving of ${p.name}`} eager still /></header>
         <p className="pi-stand data">{row.open ? `Ranked ${row.rank} of ${open.length}` : 'Held at the food-use gate'}. Score {row.score.toFixed(0)} of 100{Object.keys(q).length ? ' with your priorities' : ' with the default priorities'}. {STATUS[SUMMARY[id].gate[brief].status]}, {SUMMARY[id].gate[brief].cite}.</p>
         <section className="pi-ask"><h2>The one question</h2><p>{b.pilot}</p></section>
@@ -61,7 +70,7 @@ export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
           <section><h2>In the factory</h2><p>{b.handling.text}<Cite of={b.handling.claims} /></p></section>
           {rival && <section><h2>Runner-up: <a href={href(`pilot/${brief}/${rival.id}`, q)}>{rival.name}</a></h2><p>{Math.abs(row.score - rival.score) < 0.05 ? 'Level on points.' : `${Math.abs(row.score - rival.score).toFixed(1)} points ${row.score > rival.score ? 'behind' : 'ahead'}.`} {turn ? `Move ${CRITERION[turn.id].name} from ${turn.from} to ${turn.to} and it goes in front.` : row.score > rival.score ? 'No single priority puts it in front.' : ''} {y?.briefs[brief]?.function.text}</p></section>}
           <section><h2>Consider instead</h2><p>{b.alternative}</p></section>
-          <section className="pi-wide"><h2>Still unresolved</h2><ul>{x.unknowns.slice(0, 5).map((u) => <li key={u.text}>{u.text} <span className="small">{u.settle}</span></li>)}</ul></section>
+          <section className="pi-wide"><h2>Still unresolved</h2><ul>{x.unknowns.slice(0, 5).map((u) => <li key={u.text}>{u.text} <span className="small">To settle it: {lower(u.settle)}</span></li>)}</ul></section>
         </div>
         <section className="pi-score"><Bar parts={row.parts} h={16} />
           <ul className="data">{CRITERIA.map((c) => <li key={c}><Swatch id={c} />{CRITERION[c].name} <b>{cells[c].points === null ? '?' : +cells[c].points!.toFixed(1)}</b><i>{cells[c].grade ?? '–'}, priority {settings.weights[c]}</i></li>)}</ul></section>

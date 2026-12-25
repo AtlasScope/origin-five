@@ -115,7 +115,7 @@ export function Method() {
         <ul className="limits">
           <li><b>How it tastes in your recipe.</b> Nobody here has made or tasted any of these products.</li>
           <li><b>How long it will last.</b> The studies tested other drinks and foods. None of them is a shelf-life prediction for yours.</li>
-          <li><b>What it costs.</b> We list no prices, because we found no public ones we could stand behind.</li>
+          <li><b>What it costs.</b> We give a price only where a published source prints one, with its year. No supplier has quoted us anything.</li>
           <li><b>That it is cleared.</b> Food law turns on the exact form, supplier and amount. Ask a regulatory specialist before you buy.</li>
           <li><b>That it is good for you.</b> We report what trials measured. That is not a health claim.</li>
           <li><b>What labels hide.</b> A flavor is often declared only as “natural flavor”, so a low label count is a floor.</li>

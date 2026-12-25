@@ -82,7 +82,7 @@ function Label({ x }: { x: Exhibit }) {
         <div><dt>Part used</dt><dd>{x.foodPart}</dd></div>
         <div><dt>Family</dt><dd>{x.family}</dd></div>
         {x.otherNames.length > 0 && <div><dt>Also called</dt><dd>{x.otherNames.slice(0, 4).map((n, i) => <span key={n.name}>{i > 0 && ', '}<i>{n.name}</i> ({n.where})<Cite of={n.claims} /></span>)}</dd></div>}
-        {x.first && <div><dt>Oldest pressed specimen we found</dt><dd>{x.first.date}, {x.first.place}.{x.first.collector ? ` ${x.first.collector}.` : ''} <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a><span className="small">{x.first.note ? ` ${x.first.note}` : ''}{x.first.date.startsWith('By') ? ' The exact year is unknown, so this is the latest it can be.' : x.first.sure ? '' : ' An undated sheet could be older.'}</span></dd></div>}
+        {x.first && <div><dt>Oldest pressed specimen we found</dt><dd>{x.first.date}, {x.first.place}.{x.first.collector ? ` ${x.first.collector}.` : ''} <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a>.<span className="small">{x.first.note ? ` ${x.first.note}` : ''}{x.first.date.startsWith('By') ? ' The exact year is unknown, so this is the latest it can be.' : x.first.sure ? '' : ' An undated sheet could be older.'}</span></dd></div>}
         {LABELS[x.id]?.note && <div><dt>The plate</dt><dd>{LABELS[x.id].note}</dd></div>}
         <div><dt>US foods naming it</dt><dd>{SUMMARY[x.id].labels === 0 ? 'None of 466,727' : `${SUMMARY[x.id].labels.toLocaleString('en-US')} of 466,727`}</dd></div>
       </dl>
@@ -257,8 +257,8 @@ function Second({ x }: { x: Exhibit }) {
     <Part title="What a skeptic changed">
       <p>A second agent tried to break this record. It opened {r.sourcesOpened} sources, checked {r.claimsChecked} statements{r.missed ? ` and turned up ${r.missed} ${r.missed === 1 ? 'thing' : 'things'} the first had missed` : ''}. Verdict: {r.verdict}. Its lasting doubt:</p>
       <blockquote className="doubt">{r.doubt}</blockquote>
-      {real.length > 0 && <ul className="changes">{shown.map((c) => <li key={c.field + c.why}><p><s>{c.was}</s> <span>{c.now}</span></p><p className="small">{c.why}</p></li>)}</ul>}{more}
-      {minor > 0 && <p className="small">{minor} smaller {minor === 1 ? 'correction' : 'corrections'} are in the repository.</p>}
+      {real.length > 0 && <ul className="changes">{shown.map((c) => <li key={c.field + c.why}><p><span className="vh">Before: </span><s>{c.was}</s><span className="vh">. Now:</span> <span>{c.now}</span></p><p className="small">{c.why}</p></li>)}</ul>}{more}
+      {minor > 0 && <p className="small">{minor === 1 ? 'One smaller correction is' : `${minor} smaller corrections are`} in the repository.</p>}
     </Part>
   )
 }
