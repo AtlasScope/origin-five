@@ -586,10 +586,11 @@
     ]
    },
    {
-    "text": "Mixed into the drink, it takes far more. In unsweetened orange juice, acceptance rose from about 10% to about 90% of 100 people with 0.5% to 0.75% powder, then fell at 1%. Nobody scored sweetness.",
+    "text": "Most tests give the fruit first, then the food. The one mixed drink we found that worked held far more. In unsweetened orange juice, acceptance rose from about 10% to about 90% of 100 people with 0.5% to 0.75% powder, then fell at 1%. Nobody scored sweetness.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
+     "w27-contrary",
      "oj-mix",
      "oj-n",
      "oj-90",
@@ -598,12 +599,15 @@
     ]
    },
    {
-    "text": "Taken before unsweetened lemonade, the fruit gave a taste profile much like sucralose, with strong sweetness and less sourness.",
+    "text": "It suits lemonade better than tea. In studies by one team, the fruit made unsweetened lemonade taste much as it does with sucralose, and 300 mg stood in for sugar in a liking test. Green tea took 600 mg, for a weaker effect. We read only the abstracts.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
      "ro-lem",
-     "ro-suc"
+     "ro-suc",
+     "an-dose",
+     "an-like",
+     "an-tea"
     ]
    },
    {
@@ -752,18 +756,20 @@
    "controlled": true,
    "design": "Consumer test of five juices tasted in turn, one without powder",
    "n": 100,
-   "population": "Consumers in Vietnam, no further details",
+   "population": "Consumers, no further details given",
    "dose": "Powder from fermented juice at 0, 0.25, 0.5, 0.75 or 1% in unsweetened orange juice",
    "duration": "Single tasting",
    "outcome": "Would accept the juice, yes or no",
    "result": "favorable",
-   "text": "About 90% accepted the juice with 0.5% to 0.75% powder, against about 10% without. At 1% acceptance fell. The effect lingers in the mouth, so one juice could change the next. The paper does not mention blinding or tasting order, and nobody scored sweetness.",
+   "text": "On the paper's fitted curve, about 90% accepted the juice with 0.5% to 0.75% powder, against about 10% without, and fewer at 1%. The effect lingers, so one juice could change the next. The paper mentions no blinding or tasting order, and nobody scored sweetness.",
    "claims": [
     "oj-n",
     "oj-mix",
+    "oj-powder",
     "oj-90",
     "oj-up",
-    "oj-curve"
+    "oj-curve",
+    "ef-last"
    ]
   },
   {
@@ -776,7 +782,7 @@
    "duration": "2 hours after one drink",
    "outcome": "Taste of 0.1% citric acid afterwards",
    "result": "null",
-   "text": "The drink did not change how later sips of citric acid tasted. The FDA filing prints no sweetness score for the drink itself. A 2024 paper with the same levels reports the same result, and two of its six authors work at Coca-Cola.",
+   "text": "The drink did not change how later sips of citric acid tasted. The FDA filing prints no sweetness score for the drink itself. A 2024 paper with the same levels reports minimal effects, and two of its six authors work at Coca-Cola.",
    "claims": [
     "fil-panel",
     "fil-100",
@@ -792,18 +798,19 @@
    "controlled": true,
    "design": "Four groups, placebo-controlled, not described as randomized",
    "n": 88,
-   "population": "Australian adults, 40 of them with overweight or obesity",
+   "population": "Adults living in Australia, 40 of them with overweight or obesity",
    "dose": "Tablet of 175, 350 or 700 mg between two servings of salad",
    "duration": "One session",
    "outcome": "Sourness, bitterness, liking and amount eaten",
    "result": "mixed",
-   "text": "Every dose made a sour, bitter salad taste less sour and less bitter. The meeting report found no change in liking. Only people with overweight or obesity on 700 mg ate more, a median of 82 g against 56 g.",
+   "text": "Every dose cut the salad's sourness and bitterness. Only people with overweight or obesity on 700 mg ate more, a median of 82 g against 56 g. The meeting report saw no change in liking. The full paper's abstract says it rose in that group. The tablet maker donated the tablets.",
    "claims": [
     "sa-n",
     "sa-dose",
     "sa-all",
     "sa-like",
-    "sa-eat"
+    "sa-eat",
+    "do-gift"
    ]
   },
   {
@@ -1306,10 +1313,11 @@
     ]
    },
    "function": {
-    "text": "Shown in a close match. Mixed into unsweetened orange juice, 0.5% to 0.75% powder raised acceptance from about 10% to about 90% of 100 people. Our 0.7 g is near the lowest level they tried, 0.25%. The same people tasted every juice in turn, so a blind repeat is needed.",
-    "grade": "B",
+    "text": "Mixed into unsweetened orange juice, 0.5% to 0.75% powder raised acceptance from about 10% to about 90% of 100 people. That powder came from partly fermented juice. Our 0.7 g is near their lowest level, 0.25%. Everyone tasted all five juices in turn, so a blind repeat is needed.",
+    "grade": "C",
     "claims": [
      "oj-mix",
+     "oj-powder",
      "oj-n",
      "oj-90",
      "oj-up",
@@ -1531,6 +1539,12 @@
    "source": "s-filing",
    "quote": "uses of miracle fruit powder in water-based beverages will have a sweetening effect, but has a little to no taste-modifying effects on foods and beverages that are subsequently consumed",
    "at": "Section 2.7.4.4",
+   "level": "sensory"
+  },
+  "w27-contrary": {
+   "source": "s-1027f",
+   "quote": "Contrary to the way miracle fruit powder was tested and evaluated in the sensory trials described above, … miracle fruit powder is intended for direct addition to various beverage and fermented",
+   "at": "Section 2.8",
    "level": "sensory"
   },
   "joss-drink": {
@@ -2178,7 +2192,7 @@
   "sa-like": {
    "source": "s-salad",
    "quote": "In terms of overall salad preference, no significant changes were observed",
-   "at": "Meeting abstract",
+   "at": "Meeting abstract. The abstract of the later full paper (OpenAlex, 10.1016/j.foodqual.2026.105998) says 700 mg did raise liking in the overweight or obese group",
    "level": "human"
   },
   "sa-eat": {
@@ -2331,6 +2345,12 @@
    "at": "English summary, page 71",
    "level": "sensory"
   },
+  "oj-powder": {
+   "source": "s-oj",
+   "quote": "The fermented fruit juice was freeze-dried into fruit powder … using 1.5% of immobilized yeast to ferment the fruit juice for 30 minutes produced a high-quality miracle fruit powder",
+   "at": "English summary, page 71",
+   "level": "process"
+  },
   "oj-up": {
    "source": "s-oj",
    "quote": "The addition of 0.5 … 0.75% of miracle fruit powder significantly improved consumer acceptability",
@@ -2346,7 +2366,7 @@
   "oj-90": {
    "source": "s-oj",
    "quote": "(khoLng 90%) … (khoLng 10%)",
-   "at": "Section 3.2, page 69. The hidden text of this PDF is garbled. The printed page reads khoảng 90% with powder and khoảng 10% without. Khoảng means about",
+   "at": "Section 3.2, page 69. The hidden text of this PDF is garbled. The printed page reads khoảng 90% with powder and khoảng 10% without. Khoảng means about. Both are read from the fitted curve in Figure 1, which has a wide 95% band",
    "level": "sensory"
   },
   "oj-curve": {
@@ -2358,7 +2378,7 @@
   "oj-sticky": {
    "source": "s-oj",
    "quote": "Không t8o thành b&t",
-   "at": "Table 2, page 65, control row, juice not fermented. The hidden text of this PDF is garbled. The printed row says it formed no powder but a sticky, soft, wet mass",
+   "at": "Table 2, page 65, control row, juice not fermented. The hidden text of this PDF is garbled. The printed row says it formed no powder but a sticky, soft, wet mass. Page 64 blames the high sugar content",
    "level": "process"
   },
   "oj-solu": {
@@ -2382,6 +2402,24 @@
   "ro-lem": {
    "source": "s-lemonade",
    "quote": "unsweetened lemonade and lemonades with sugar, sucralose and previous miracle fruit ingestions were evaluated",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "an-dose": {
+   "source": "s-andrade",
+   "quote": "the quantities of 150 mg, 300 mg and 600 mg of miracle fruit were effective in reducing acidity and promoting sweet perception",
+   "at": "Abstract, lemonade",
+   "level": "sensory"
+  },
+  "an-like": {
+   "source": "s-andrade",
+   "quote": "through the acceptance test, 300 mg miracle fruit showed to be an efficient substitute for sucrose and sucralose in lemonade",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "an-tea": {
+   "source": "s-andrade",
+   "quote": "Miracle fruit was also effective for bitter beverages, but its effect was less pronounced. Temporal results showed that higher miracle fruit quantities (600 mg) are necessary to achieve similar profiles of sucralose in green tea",
    "at": "Abstract",
    "level": "sensory"
   },
@@ -2788,6 +2826,13 @@
    "title": "Miracle fruit: An alternative sugar substitute in sour beverages",
    "year": 2016
   },
+  "s-andrade": {
+   "type": "journal",
+   "ref": "10.1016/j.lwt.2018.09.054",
+   "read": "abstract",
+   "title": "Effect of different quantities of miracle fruit on sour and bitter beverages",
+   "year": 2019
+  },
   "s-choi20": {
    "type": "journal",
    "ref": "31898814",
@@ -2890,6 +2935,7 @@
   "Against the trials. Table 2 of a 2024 review (PMC11489218) named no controlled study we had missed. A search of OpenAlex then found six more studies in people, two of them placebo-controlled",
   "OpenAlex, which covers journals that PubMed lacks: the four common names in titles since 2017, then in titles and abstracts together with words for tasting, drinks, sweets, baking, processing, patients and trials. It found the orange juice, chocolate, dose, salad, radiation and formula studies and the 2024 soft drink paper",
   "Found but not cited, because we could not open them: three student theses from one university in Ecuador that put the fruit into a passion fruit drink (2019), a gelatin and a chocolate (both 2020). By its indexed abstract, the drink turned sweet only from the second tasting",
+  "Found but not cited, because we could not open it: the full 2026 salad paper (10.1016/j.foodqual.2026.105998). Its indexed abstract says that 700 mg raised liking of the salad in the overweight or obese group, and that no dose made a sugary drink better liked",
   "Set aside: a 2024 gummy study that calls the plant both miracle fruit and monk fruit, and a 2019 yogurt study (PMC6480275) that mixed in the pulp but measured pH, acidity and bacteria, not taste",
   "USDA Branded Foods, 466,727 US barcodes: no ingredient list names miracle fruit, miracle berry, miraculin or Synsepalum"
  ]

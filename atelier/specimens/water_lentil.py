@@ -71,7 +71,7 @@ def root(name):
     """One unbranched root from the node under the frond, wandering down through the water to a blunt cap."""
     (cx, cy), head, L, _, lift, seed, n, start, drift, wave = FRONDS[name]; a = math.radians(head); x0, y0, z0 = lay(cx + start, cy + 0.07 * L * math.sin(a), -0.020); t = np.linspace(0, 1, 16); rest = 0.009 + 0.004 * (seed % 5)
     p = np.stack([x0 + drift * t ** 1.5 + wave * np.sin(t * 6.0 + 0.4) * t ** 0.6, y0 - n * t, lerp(z0, rest, smooth(0, 0.75, t))], -1); d = p[-1] - p[-2]; d /= np.linalg.norm(d); e = p[-1]
-    return [tube(p, lambda u: 0.0062 * (1 - 0.18 * u), 220, 14, lambda U, V, P: mix('#fbfaec', '#d6e3aa', clamp(0.8 * (1 - U) ** 2 + 0.35 * fbm(P, 16, 2))), 'root-' + name, gloss=0.4, sss=0.006), tube([e - d * 0.040, e - d * 0.014, e + d * 0.008], lambda u: 0.0062 + 0.0013 * np.sin(clamp(u * 1.1) * math.pi), 40, 16, '#e3e4a8', 'cap-' + name, gloss=0.4)]
+    return [tube(p, lambda u: 0.0076 * (1 - 0.16 * u), 220, 14, lambda U, V, P: mix('#fbfaec', '#d6e3aa', clamp(0.8 * (1 - U) ** 2 + 0.35 * fbm(P, 16, 2))), 'root-' + name, gloss=0.4, sss=0.006), tube([e - d * 0.040, e - d * 0.014, e + d * 0.008], lambda u: 0.0074 + 0.0013 * np.sin(clamp(u * 1.1) * math.pi), 40, 16, '#e3e4a8', 'cap-' + name, gloss=0.4)]
 
 
 def sheen(P):

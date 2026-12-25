@@ -6,7 +6,7 @@
  "family": "Sapotaceae",
  "foodPart": "Dried fruit pulp",
  "hook": {
-  "text": "Lucuma is sold as a natural sweetener. At equal sugar, US tasters found ice cream with 7% lucuma no sweeter than ice cream with 1.5%.",
+  "text": "Lucuma is sold as a natural sweetener. With the same added sugar, US tasters found ice cream with 7% lucuma no sweeter than ice cream with 1.5%.",
   "claims": [
    "min-sweet",
    "kb-lucuma",
@@ -17,7 +17,7 @@
   ]
  },
  "summary": {
-  "text": "The dried, ground pulp of an Andean fruit grown mostly in Peru, where it is a favorite ice cream flavor. It tastes of caramel, maple and pumpkin. By our arithmetic, 12 g brings about 3 g of sugar and 1.5 to 3.4 g of fiber. It is often called low glycemic, but the one human test we found scored the fruit 68, just below high.",
+  "text": "The dried, ground pulp of an Andean fruit grown mostly in Peru, where it is a favorite ice cream flavor. It tastes of caramel, maple and pumpkin. By our arithmetic, 12 g brings about 3 g of sugar and 1.5 to 3.4 g of fiber. It is often called low glycemic, but in the one human blood sugar test we found, the fruit scored 68, just below high.",
   "claims": [
    "min-flour",
    "ic-88",
@@ -522,26 +522,25 @@
   {
    "id": "betacarotene",
    "what": "Beta-carotene",
-   "form": "dried pulp, two studies",
+   "form": "freeze-dried ripe pulp, two lots",
    "subject": "whole food",
    "min": 1.88,
-   "max": 8.4,
+   "max": 2.73,
    "typical": null,
    "unit": "µg/g",
    "basis": "dry",
-   "n": "2 studies",
-   "converted": "Printed as 1,88 and 8,4. The high value is from a 2016 paper cited in a thesis. At 12 µg to 1 µg of vitamin A, 100 g gives 16 to 70 µg.",
-   "method": "Liquid chromatography in the 2021 study",
+   "n": "4 fruits per lot",
+   "converted": "Printed as 1,88 and 2,73. At 12 µg to 1 µg of vitamin A, 100 g gives about 16 to 23 µg.",
+   "method": "Liquid chromatography",
    "year": 2021,
    "claims": [
-    "in-betacar",
-    "cs-betacar"
+    "in-betacar"
    ]
   },
   {
    "id": "carotenoids-kept",
    "what": "Carotenoids left after 75 days",
-   "form": "packed flour at 18 to 22 °C",
+   "form": "flour in plain plastic bags, lit room, 18 to 22 °C, 89 to 90% humidity",
    "subject": "whole food",
    "min": 22.01,
    "max": 36.07,
@@ -553,7 +552,9 @@
    "year": 2020,
    "claims": [
     "cs-kept",
-    "cs-how"
+    "cs-how",
+    "cs-bags",
+    "cs-light"
    ]
   },
   {
@@ -684,13 +685,14 @@
     ]
    },
    {
-    "text": "In ice cream, 5% gave a yellow that over 63% of US tasters called about right with four of five powders. At 6.7%, 54% of tasters in a second test called the color too dark.",
+    "text": "In ice cream, 5% gave a yellow that over 63% of US tasters called about right with four of five powders. In a second test, at 6.1 to 7%, 43 to 54% of tasters called the color too dark.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
      "ic-five",
      "ic-yellow",
      "kb-lucuma",
+     "kb-dark-lo",
      "kb-dark"
     ]
    }
@@ -720,7 +722,18 @@
     ]
    },
    {
-    "text": "It adds little sweetness. Two ice creams with 6% sugar scored 3.3 and 3.4 of 9 for sweetness, though one held 1.5% lucuma and the other 7%. People liked the first one more, 6.1 to 4.3. Milk fat also differed, 13 and 10%.",
+    "text": "The caramel note was weak in that test. Only one of five powders tasted more of caramel than the caramel version itself, 4.55 against 3.59 of 7. Between 33 and 55% of tasters said the lucuma ice creams had too little caramel flavor.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "ic-five",
+     "ic-caramel",
+     "ic-car33",
+     "ic-car55"
+    ]
+   },
+   {
+    "text": "It adds little sweetness. With 6% added sugar, ice cream scored 3.3 of 9 for sweetness with 1.5% lucuma and 3.4 with 7%. Milk fat differed too. One with 4% lucuma and 6.6% sugar scored 4.0. Overall, the authors say, more lucuma did not make it sweeter.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
@@ -728,19 +741,31 @@
      "kb-lucuma",
      "kb-fat",
      "kb-sweet-lo",
+     "kb-sweet-mid",
      "kb-sweet-hi",
-     "kb-like-lo",
-     "kb-like-hi",
-     "kb-nosweet",
-     "kb-n"
+     "kb-nosweet"
     ]
    },
    {
-    "text": "Higher levels brought bitter and artificial notes. The authors set 1.5% as the least that people can taste.",
+    "text": "The other US test points the same way. None of five ice creams with 5% powder was significantly sweeter than the caramel version, 3.60 to 4.25 against 3.97 of 7.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "ic-five",
+     "ic-sweet"
+    ]
+   },
+   {
+    "text": "Higher levels brought bitter and artificial notes. With 6% added sugar, ice cream with 1.5% lucuma scored 6.1 of 9 for liking and ice cream with 7% scored 4.3. The authors set 1.5% as the least that people can taste.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
      "kb-bitter",
+     "kb-sugar",
+     "kb-lucuma",
+     "kb-like-lo",
+     "kb-like-hi",
+     "kb-n",
      "kb-min"
     ]
    },
@@ -753,6 +778,15 @@
      "gm-panel",
      "gm-flavor",
      "gm-texture"
+    ]
+   },
+   {
+    "text": "The makers of a sports drink found the powder in plain water \"somewhat unpleasant and insipid\". They added skim milk powder to improve the flavor.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "jd-insipid",
+     "jd-fix"
     ]
    }
   ],
@@ -789,21 +823,38 @@
   ],
   "stability": [
    {
-    "text": "Flour kept 75 days at 18 to 22 °C held on to only 22 to 36% of its carotenoids.",
+    "text": "Flour in plain plastic bags, in a room lit at night, kept only 22 to 36% of its carotenoids after 75 days at 18 to 22 °C and 89 to 90% humidity. A yellowness index fell less, at worst from 91.25 to 59.47.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "cs-kept",
-     "cs-how"
+     "cs-how",
+     "cs-bags",
+     "cs-light",
+     "cs-yellow"
     ]
    },
    {
-    "text": "Two studies disagree on vacuum packing. In one, flour under vacuum changed color less over 90 days. In the other, packs with air kept color better.",
+    "text": "A commercial powder packed in barrier film took up water at 18 to 25 °C and 45 to 55% humidity, from 9.71 to 11.35% in three months. Its finest grains clumped.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "st-made",
+     "st-ship",
+     "st-water",
+     "st-clump"
+    ]
+   },
+   {
+    "text": "Two studies disagree on vacuum packing. In oxygen-proof bags kept in the dark, flour under vacuum changed color less over 90 days. In plain plastic bags in a lit room, packs with air kept color better.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "gm-vacuum",
-     "cs-air"
+     "gm-bags",
+     "cs-air",
+     "cs-bags",
+     "cs-light"
     ]
    },
    {
@@ -816,7 +867,7 @@
     ]
    },
    {
-    "text": "Acid turns violaxanthin into auroxanthin. That was shown with pigment from mango. Commercial mango juice held auroxanthin and no violaxanthin. We found no test of lucuma in an acidic drink.",
+    "text": "Acid turns violaxanthin into auroxanthin. That was shown with pigment from mango. Commercial mango juice held auroxanthin and no violaxanthin. We found no test of lucuma's own pigments in an acidic drink.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -846,14 +897,26 @@
     ]
    },
    {
-    "text": "It has run in an extruder at 160 °C, at 5 to 15% of a corn mix. The authors say lucuma and maca flour soften the crunch, and that lucuma dulls the color.",
+    "text": "It has run in an extruder at 160 °C, at 5 to 15% of a corn mix. The authors say lucuma and maca flour soften the crunch, but texture scores did not differ (p = 0.22). They also say lucuma dulls the color.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "sn-heat",
      "sn-recipe",
      "sn-soft",
+     "sn-ptex",
      "sn-dull"
+    ]
+   },
+   {
+    "text": "A 2017 thesis made an acidic nectar from pulp: 1 part to 3 parts water at pH 3.5 to 3.8, with 0.15% CMC gum. It lists the finished nectar at pH 5.27, and gives its shelf life as 62 days in a table and 62 months in the text.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "ne-spec",
+     "ne-ph",
+     "ne-days",
+     "ne-months"
     ]
    }
   ]
@@ -869,7 +932,7 @@
    "duration": "One 2-hour test per serving",
    "outcome": "Glycemic index",
    "result": "null",
-   "text": "Lucuma scored 68, on a scale where glucose is 100 and high starts at 70. Blood sugar did not differ significantly from glucose at any time point. 5 of 14 people dropped out. The authors paid for the thesis. Fresh fruit was tested, not powder.",
+   "text": "Lucuma scored 68, where glucose is 100 and high starts at 70. At no time did blood sugar differ significantly from the glucose test. The score was worked out from group averages. 5 of 14 people dropped out. The authors paid for the thesis. Fresh fruit was tested, not powder.",
    "claims": [
     "gi-68",
     "gi-n",
@@ -881,7 +944,33 @@
     "gi-paid",
     "gi-drop",
     "gi-design",
-    "gi-times"
+    "gi-times",
+    "gi-avg"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Three-month comparison with a group that got no drink. No random assignment is reported",
+   "n": 21,
+   "population": "First-year male students in Bulgaria who trained with weights three times a week",
+   "dose": "15 g of lucuma powder with 15 g of skim milk powder in 200 mL of water, 2 to 3 times a week",
+   "duration": "3 months",
+   "outcome": "Fitness tests and body composition. No main outcome is named",
+   "result": "mixed",
+   "text": "Eight men drank it and 13 got nothing. Oxygen uptake rose more with the drink, by 8.8 against 3.3 mL/kg/min. Metabolic age, a body scale's estimate, got worse. No other measure differed. Half of the dry mix was milk powder, so neither change can be credited to lucuma.",
+   "claims": [
+    "jd-who",
+    "jd-control",
+    "jd-students",
+    "jd-recipe",
+    "jd-times",
+    "jd-vo2",
+    "jd-vo2-cg",
+    "jd-p",
+    "jd-metage",
+    "jd-metage-up",
+    "jd-rest"
    ]
   }
  ],
@@ -890,11 +979,13 @@
   {
    "topic": "Blood sugar claims",
    "severity": "watch",
-   "text": "Do not present it as safe for people with diabetes. A ministry report calls its glycemic index very low, but the one human test gave 68, just below high. The antidiabetic claims we could trace rest on test-tube work, and that effect weakens as the fruit ripens.",
+   "text": "Do not present it as safe for people with diabetes. A ministry report calls its glycemic index very low, but the one human blood sugar test gave 68, just below high. A 2023 review lists only test-tube studies of lucuma, and that activity fell as the fruit ripened.",
    "claims": [
     "min-lowgi",
     "gi-68",
     "gi-scale",
+    "rv-invitro1",
+    "rv-invitro2",
     "vitro-gluc",
     "in-falls"
    ]
@@ -902,19 +993,20 @@
   {
    "topic": "Vitamin A label claims",
    "severity": "watch",
-   "text": "One supplier label lists 495 µg of vitamin A per 100 g. The beta-carotene measured in the pulp would supply about 16 to 70 µg by our arithmetic. The main pigments supply none. Ask for a lab result before you repeat such a claim.",
+   "text": "One supplier label lists 495 µg of vitamin A per 100 g. By our arithmetic, the beta-carotene measured in ripe pulp would supply about 16 to 23 µg. A second study says it almost disappears as the fruit ripens. The main pigments supply none. Ask for a lab result first.",
    "claims": [
     "rb-vita",
     "in-betacar",
-    "cs-betacar",
+    "ga-lowbeta",
     "ga-noprova"
    ]
   },
   {
    "topic": "Allergy",
    "severity": "note",
-   "text": "We found no report of lucuma allergy in PubMed. Two fruits of the same plant family have caused reactions: mamey sapote, in a 2015 report, and sapodilla, where reports are rare.",
+   "text": "We found no report of lucuma allergy in PubMed, and German consumer advisers say the risk has hardly been studied. Two fruits of the same plant family have caused reactions: mamey sapote, in a 2015 report, and sapodilla, where reports are rare.",
    "claims": [
+    "vz-gaps",
     "al-mamey",
     "al-sapodilla"
    ]
@@ -925,6 +1017,16 @@
    "text": "An FDA alert on illegal colors lists lucuma cookies from Peru for Yellow 5 and Yellow 6. That is a dyed finished food, not the fruit powder. Ask flavor and blend suppliers what makes the color.",
    "claims": [
     "fda-dye"
+   ]
+  },
+  {
+   "topic": "Microbes in the powder",
+   "severity": "note",
+   "text": "One commercial powder held 20,000 to 200,000 bacteria per gram in storage. Salmonella was not detected. Set a limit with the supplier and test each lot, above all for a smoothie with no strong heat step.",
+   "claims": [
+    "st-made",
+    "st-low",
+    "st-high"
    ]
   }
  ],
@@ -970,7 +1072,7 @@
    ]
   },
   {
-   "text": "Supply leans on one country. A 2024 paper puts Peru at 88% of world output. Chile buys from Peru because its own crop is too small.",
+   "text": "Supply leans on one country. A 2024 paper puts Peru at 88% of world output, but we could not trace that figure to a statistic. Chile buys from Peru because its own crop is too small.",
    "claims": [
     "ic-88",
     "min-chile"
@@ -1017,25 +1119,28 @@
   "sparkling": null,
   "smoothie": {
    "form": "powder",
-   "job": "Caramel flavor, body and some fiber",
+   "job": "Mild caramel flavor and some fiber",
    "use": {
     "amount": 12,
     "basis": "published formulation",
-    "text": "5% by weight, the level of five powders in a US ice cream test. A second US test liked 1.5% best, or 3.6 g. A Peruvian milkshake held 12%, or about 30 g. We found no smoothie recipe.",
+    "text": "5% by weight, as in a US ice cream test. The best-liked recipe in a second test held 1.5%, or 3.6 g. A sports drink used 15 g in 200 mL of water. A Peruvian milkshake held about 12%, or 30 g.",
     "claims": [
      "ic-five",
      "kb-lucuma",
      "kb-like-top",
+     "jd-recipe",
      "gm-recipe"
     ]
    },
    "function": {
-    "grade": "B",
-    "text": "At 5% in US ice cream, all five powders beat a caramel version on flavor, 5.3 to 6.1 against 4.4 of 9, but its caramel may have been too weak. Peruvian milkshakes scored 8.3 to 8.5 of 10 with lab-made flour and 6.65 with a shop flour. 12 g brings about 1.5 to 3.4 g of fiber.",
+    "grade": "C",
+    "text": "In US ice cream, 5% beat a weak caramel version on flavor, 5.3 to 6.1 against 4.4 of 9, yet 33 to 55% of tasters wanted more caramel. Peruvian milkshakes got 8.3 to 8.5 of 10 with lab-made flour, 6.65 with a shop flour. Neither was acidic like a smoothie. 12 g brings about 1.5 to 3.4 g of fiber.",
     "claims": [
      "ic-five",
      "ic-flavor",
      "ic-weak",
+     "ic-car33",
+     "ic-car55",
      "gm-flavor",
      "gm-recipe",
      "al-fiber",
@@ -1045,39 +1150,43 @@
    },
    "stability": {
     "grade": "C",
-    "text": "No smoothie storage test was found. Dry flour kept 22 to 36% of its carotenoids after 75 days near 20 °C. Acid also changes violaxanthin, a main lucuma pigment. A smoothie is stored colder and for less time, so it may lose less. That is our inference.",
+    "text": "No smoothie storage test was found. Dry flour in plain bags in a lit room kept 22 to 36% of its carotenoids after 75 days near 20 °C. Acid also changes violaxanthin, a main lucuma pigment. A smoothie is stored colder and for less time, so it may lose less. That is our inference.",
     "claims": [
      "cs-kept",
      "cs-how",
+     "cs-bags",
+     "cs-light",
      "ax-acid",
      "ct-main"
     ]
    },
    "handling": {
     "grade": "B",
-    "text": "About half of the flour does not dissolve. In US ice cream, 45 to 58% of tasters found lucuma too powdery, against 19% for caramel. Buy a finer grind, then test homogenizing or a gum. Frozen pulp is the smoother choice, says a study of both forms.",
+    "text": "About half of the flour does not dissolve. In US ice cream, 45 to 58% of tasters found lucuma too powdery, against 19% for caramel. Buy a finer grind and test a gum: an acidic nectar used 0.15% CMC but reported no settling test. Frozen pulp is the smoother choice, says a study of both.",
     "claims": [
      "nz-soluble",
      "ic-58",
      "ic-45",
      "ic-19",
+     "ne-spec",
      "rb-frozen"
     ]
    },
    "objection": {
-    "text": "It is bought as a sweetener, and it barely sweetens. When US ice cream went from 1.5 to 7% lucuma and lost half of its sugar, liking fell from 7.2 to 4.3 of 9. About half of tasters also notice the powder.",
+    "text": "It is sold as a sweetener, and it barely sweetens. With the same 6% added sugar, US ice cream scored 6.1 of 9 for liking with 1.5% lucuma and 4.3 with 7%. In another US test, 45 to 58% of tasters called lucuma ice cream too powdery.",
     "claims": [
      "min-sweet",
-     "kb-lucuma",
+     "kb-nosweet",
      "kb-sugar",
-     "kb-like-top",
+     "kb-lucuma",
+     "kb-like-lo",
      "kb-like-hi",
      "ic-58",
      "ic-45"
     ]
    },
    "alternative": "Banana or date puree for sweetness and body, with vanilla or caramel flavor. Canned pumpkin for color and fiber.",
-   "pilot": "After 30 days at 4 °C, do 100 US smoothie drinkers prefer a recipe with 12 g of finely ground lucuma to the same recipe without it?"
+   "pilot": "After 30 days at 4 °C, do 100 US smoothie drinkers prefer 12 g of finely ground lucuma to the same smoothie with date puree at equal total sugar?"
   },
   "snack": {
    "form": "powder",
@@ -1093,7 +1202,7 @@
    },
    "function": {
     "grade": "B",
-    "text": "The best of 11 extruded corn puffs held 10% lucuma and scored 4.63 of 5 for flavor. With maca and spirulina held equal, going from 8.3 to 15% lucuma cut flavor from 4.17 to 3.50. No puff was made without lucuma, so we cannot say how much of the flavor is its own.",
+    "text": "The best of 11 extruded corn puffs held 10% lucuma and scored 4.63 of 5 for flavor. With maca and spirulina held equal, going from 8.3 to 15% lucuma cut flavor from 4.17 to 3.50. The panel scored liking, not caramel. No puff was made without lucuma, so its own share of the flavor is unknown.",
     "claims": [
      "sn-heat",
      "sn-recipe",
@@ -1107,23 +1216,28 @@
    },
    "stability": {
     "grade": "C",
-    "text": "We found no shelf test of these puffs. Dry flour kept 22 to 36% of its carotenoids after 75 days near 20 °C, so expect the yellow to fade. Heat may cost aroma too: drying at 70 °C removed 61% of the main buttery compound.",
+    "text": "We found no shelf test of these puffs. Dry flour in plain bags in a lit room kept 22 to 36% of its carotenoids after 75 days near 20 °C. A yellowness index fell less, so expect some fading. Heat may cost aroma too: drying at 70 °C removed 61% of the main buttery compound.",
     "claims": [
      "cs-kept",
      "cs-how",
+     "cs-bags",
+     "cs-light",
+     "cs-yellow",
      "nz-aroma"
     ]
    },
    "handling": {
     "grade": "B",
-    "text": "The dry flour went straight into the corn mix and through a twin-screw extruder. The authors say lucuma and maca flour soften the crunch, and that lucuma dulls the color. The flour held 12.27% water, above the 8.5% makers aim for, so test each lot.",
+    "text": "The dry flour went straight into the corn mix and through a twin-screw extruder. The authors say lucuma softens the crunch and dulls the color, but texture scores did not differ (p = 0.22). The flour held 12.27% water, above the 8.5% makers aim for, and stored powder gains more. Test each lot.",
     "claims": [
      "sn-heat",
      "sn-recipe",
      "sn-soft",
      "sn-dull",
+     "sn-ptex",
      "sn-protein",
-     "min-flour"
+     "min-flour",
+     "st-water"
     ]
    },
    "objection": {
@@ -1141,12 +1255,12 @@
    "pilot": "Do 60 US tasters prefer a corn puff with 10% lucuma to the same puff with 10% sweet potato flour, both fresh and after 12 weeks at 25 °C?"
   },
   "notes": {
-   "sparkling": "We do not propose lucuma for a clear citrus soda. About half of the flour does not dissolve, so it would cloud the drink and settle. It tastes of caramel, maple and pumpkin, not citrus. We found no published carbonated lucuma drink."
+   "sparkling": "We do not propose lucuma for a clear citrus soda. About half of the flour does not dissolve, so it would cloud the drink and settle. It tastes of caramel, maple and pumpkin, not citrus. One team found the powder in plain water unpleasant and insipid. We found no published carbonated lucuma drink."
   }
  },
  "unknowns": [
   {
-   "text": "The glycemic index of the powder, or of any food made with it. The one human test used fresh fruit, nine people and a portion size taken from a food table.",
+   "text": "The glycemic index of the powder, or of any food made with it. The one human blood sugar test used fresh fruit, nine people and a portion size taken from a food table.",
    "settle": "A standard glycemic index test in at least 10 people, with available carbohydrate measured in the same lot."
   },
   {
@@ -1154,11 +1268,11 @@
    "settle": "An AOAC 991.43 or 2011.25 fiber test on three lots from each supplier."
   },
   {
-   "text": "Whether the powder stays suspended in an acidic smoothie after high pressure or mild heat. No study was found.",
+   "text": "Whether the powder stays suspended and keeps its flavor in an acidic smoothie after high pressure or mild heat. The one acidic lucuma drink we found was made from pulp and had no settling test.",
    "settle": "A 30-day test at 4 °C with two grind sizes, with and without gum."
   },
   {
-   "text": "How much cadmium, lead, pesticide residue and mold is in the powder. PubMed holds no such test. FDA import alerts for these do not name lucuma.",
+   "text": "How much cadmium, lead, pesticide residue and aflatoxin is in the powder. PubMed holds no such test. FDA import alerts on metals and pesticides do not name lucuma.",
    "settle": "Lot certificates from the supplier, checked by an outside lab."
   },
   {
@@ -1516,13 +1630,13 @@
   "gm-flavor": {
    "source": "gamarra",
    "quote": "Sabor | 8.48 | 8.30 | 6.65",
-   "at": "Table 11, shop flour last",
+   "at": "Table 10, shop flour last",
    "level": "sensory"
   },
   "gm-texture": {
    "source": "gamarra",
    "quote": "Textura y consistencia | 8.25 | 8.08 | 6.65",
-   "at": "Table 11, shop flour last",
+   "at": "Table 10, shop flour last",
    "level": "sensory"
   },
   "gm-panel": {
@@ -1555,12 +1669,6 @@
    "at": "Conclusions",
    "level": "process"
   },
-  "cs-betacar": {
-   "source": "cosi",
-   "quote": "el contenido de β-caroteno fluctua entre 7,2 … 8,4 μg β-caroteno/g ms en tres estados",
-   "at": "Literature review, citing a 2016 paper",
-   "level": "composition"
-  },
   "cs-start": {
    "source": "cosi",
    "quote": "0.173 y 0.131 mg carotenoides /g m.s.",
@@ -1582,7 +1690,7 @@
   "nz-aroma": {
    "source": "nunez",
    "quote": "2,3-butanodiona | -38.3±10.45b | -34.91±6.75b | -61.44±2.54a",
-   "at": "Cuadro 9",
+   "at": "Cuadro 9, flour dried at 50, 60 and 70 °C",
    "level": "process"
   },
   "ga-fiber": {
@@ -2040,6 +2148,240 @@
    "quote": "located in the Chicama Valley, Peru, associated with the Moche culture, and occupied between 450 and 900 AD",
    "at": "Introduction",
    "level": "history"
+  },
+  "jd-who": {
+   "source": "sportsdrink",
+   "quote": "8 young men (experimental group; EG) consuming the beverage",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "jd-control": {
+   "source": "sportsdrink",
+   "quote": "a control group (CG) with 13 students",
+   "at": "Methods, test groups",
+   "level": "human"
+  },
+  "jd-students": {
+   "source": "sportsdrink",
+   "quote": "voluntary participation of first-year students … practicing fitness and bodybuilding for 90 … minutes three times a week",
+   "at": "Methods, participants",
+   "level": "human"
+  },
+  "jd-recipe": {
+   "source": "sportsdrink",
+   "quote": "15 g of lucuma powder, 15 g of skim cow … milk powder with fat content of 1.5 %, and … 200 ml of water",
+   "at": "Methods, recipe",
+   "level": "process"
+  },
+  "jd-times": {
+   "source": "sportsdrink",
+   "quote": "For three months, the students from the … EG consumed the lucuma-based carbohydrate … beverage 2-3 times a week, 30 minutes before",
+   "at": "Methods, test groups",
+   "level": "human"
+  },
+  "jd-insipid": {
+   "source": "sportsdrink",
+   "quote": "lucuma powder made the beverage somewhat … unpleasant and insipid",
+   "at": "Methods, powder mixed with water only",
+   "level": "sensory"
+  },
+  "jd-fix": {
+   "source": "sportsdrink",
+   "quote": "was improved with the addition of skim cow",
+   "at": "Methods, on the flavor of the drink",
+   "level": "sensory"
+  },
+  "jd-vo2": {
+   "source": "sportsdrink",
+   "quote": "oxygen intake by +8.800 ml/kg/min",
+   "at": "Results, group that drank it",
+   "level": "human"
+  },
+  "jd-vo2-cg": {
+   "source": "sportsdrink",
+   "quote": "in maximum oxygen intake by +3.2692 ml/kg",
+   "at": "Results, group with no drink",
+   "level": "human"
+  },
+  "jd-p": {
+   "source": "sportsdrink",
+   "quote": "VO2max | .083 | .776 | 2.695 | 19 | .014",
+   "at": "Table 6, between groups, last value is p",
+   "level": "human"
+  },
+  "jd-metage": {
+   "source": "sportsdrink",
+   "quote": "14.039 | .001 | 2.542 | 19 | .020",
+   "at": "Table 6, metabolic age row, last value is p",
+   "level": "human"
+  },
+  "jd-metage-up": {
+   "source": "sportsdrink",
+   "quote": "The difference between Metabolic Age2 … -Metabolic Age1 = 2.124",
+   "at": "Results, group that drank it",
+   "level": "human"
+  },
+  "jd-rest": {
+   "source": "sportsdrink",
+   "quote": "As regards the other param … eters, no statistically significant differences in … their modifications were identified",
+   "at": "Text after Table 6",
+   "level": "human"
+  },
+  "st-made": {
+   "source": "storage",
+   "quote": "Commercial Lucuma powder, produced in Peru",
+   "at": "Methods, material",
+   "level": "process"
+  },
+  "st-ship": {
+   "source": "storage",
+   "quote": "packaged in a co-extruded barrier film … markets – temperature from 18°C to 25°C and relative air … humidity – from 45% to 55%",
+   "at": "Methods and results, storage conditions",
+   "level": "process"
+  },
+  "st-water": {
+   "source": "storage",
+   "quote": "Humidity, % | 9.71 | 9.93 | 10.31 | 11.35",
+   "at": "Table 1, start to month 3",
+   "level": "process"
+  },
+  "st-clump": {
+   "source": "storage",
+   "quote": "that the finest fractions agglomerate from first to third month … due to increasing of humidity",
+   "at": "Results, particle size",
+   "level": "process"
+  },
+  "st-low": {
+   "source": "storage",
+   "quote": "Month 1 | 2.0x104 | <10 | <100 | Not detected",
+   "at": "Table 2, first value is total bacteria per g, 2.0 × 10^4. Last is Salmonella",
+   "level": "process"
+  },
+  "st-high": {
+   "source": "storage",
+   "quote": "Month 5 | 2.0x105 | <10 | <100 | Not detected",
+   "at": "Table 6, first value is total bacteria per g, 2.0 × 10^5. Last is Salmonella",
+   "level": "process"
+  },
+  "ne-spec": {
+   "source": "nectar",
+   "quote": "0.15 % CMC … Dilución: 1:3 … pH: 3.5 – 3.8",
+   "at": "Flow diagram for the final nectar",
+   "level": "process"
+  },
+  "ne-ph": {
+   "source": "nectar",
+   "quote": "CUADRO Nº 50: Análisis físico-químico … Ph 5.27",
+   "at": "Table 50, finished nectar",
+   "level": "process"
+  },
+  "ne-days": {
+   "source": "nectar",
+   "quote": "Vida en anaquel a distintas temperaturas … 15 62 2.2",
+   "at": "Table 48: temperature, days, months",
+   "level": "process"
+  },
+  "ne-months": {
+   "source": "nectar",
+   "quote": "°C se tiene una vida útil de 62 meses",
+   "at": "Conclusion below Table 48",
+   "level": "process"
+  },
+  "rv-invitro1": {
+   "source": "andes-review",
+   "quote": "9 | Fuentealba 10 | 2016 | Chile | In vitro | IVEIS d | Pouteria lucuma",
+   "at": "Table 2, first of two rows on lucuma",
+   "level": "in vitro"
+  },
+  "rv-invitro2": {
+   "source": "andes-review",
+   "quote": "11 | Pinto 11 | 2009 | Brazil | In vitro | IVEIS d | Pouteria lucuma",
+   "at": "Table 2, second of two rows on lucuma",
+   "level": "in vitro"
+  },
+  "vz-gaps": {
+   "source": "vz",
+   "quote": "Es liegen kaum wissenschaftliche Studien zu möglichen (Langzeit-) Risiken, Wechselwirkungen mit Medikamenten, zum allergenen Potential",
+   "at": "Section on safety",
+   "level": "market"
+  },
+  "ic-caramel": {
+   "source": "icecream",
+   "quote": "Caramel flavor | 3.59 b | 3.69 b | 3.57 b | 3.84 b | 3.64 b | 4.55 a | <0.0001",
+   "at": "Table 6, 7-point scale, caramel control first",
+   "level": "sensory"
+  },
+  "ic-car55": {
+   "source": "icecream",
+   "quote": "Herbazest | Too little | 21% | 0.24 | 64% | 1.94 * | 55% | 2.24 *",
+   "at": "Table 7, caramel is the third percentage, highest",
+   "level": "sensory"
+  },
+  "ic-car33": {
+   "source": "icecream",
+   "quote": "Terrasoul | Too little | 12% | 58% | 1.35 * | 33% | 2.08 *",
+   "at": "Table 7, caramel is the third percentage, lowest",
+   "level": "sensory"
+  },
+  "ic-sweet": {
+   "source": "icecream",
+   "quote": "Sweetness | 3.97 ab | 3.93 abc | 3.60 c | 3.84 bc | 3.76 bc | 4.25 a | 0.016",
+   "at": "Table 6, 7-point scale, caramel control first",
+   "level": "sensory"
+  },
+  "kb-dark-lo": {
+   "source": "babu",
+   "quote": "Too dark | 43.27% | 0.914 | 0.4",
+   "at": "Table 2.11, 6.11% lucuma",
+   "level": "sensory"
+  },
+  "kb-sweet-mid": {
+   "source": "babu",
+   "quote": "LIC7-M | 4.2 bcde | 4.0 cd",
+   "at": "Table 2.10, fruit flavor then sweetness",
+   "level": "sensory"
+  },
+  "cs-light": {
+   "source": "cosi",
+   "quote": "por las noches el ambiente se iluminó con un fluorescente",
+   "at": "Methods, storage",
+   "level": "process"
+  },
+  "cs-bags": {
+   "source": "cosi",
+   "quote": "tipo de empaque utilizado (polietileno y polipropileno)",
+   "at": "Results, type of bag",
+   "level": "process"
+  },
+  "cs-yellow": {
+   "source": "cosi",
+   "quote": "el índice de amarillez disminuyó en el tiempo desde 91.25 hasta 59.47 … desde 79.70 hasta 63.51",
+   "at": "Conclusions, blanched then unblanched flour",
+   "level": "process"
+  },
+  "gm-bags": {
+   "source": "gamarra",
+   "quote": "impermeables al oxígeno. Asimismo, se almacenó a temperatura ambiente … y en la oscuridad",
+   "at": "Methods, packing and storage",
+   "level": "process"
+  },
+  "sn-ptex": {
+   "source": "snack",
+   "quote": "Textura | 6.75 | 6.97 | 6.97 | 5.85 | 5.42 | 5.83 | 5.80 | 5.42 | 5.37 | 5.43 | 6.20 | 1.31 | 0.2234",
+   "at": "Table 4, last value is p",
+   "level": "sensory"
+  },
+  "ga-lowbeta": {
+   "source": "garcia",
+   "quote": "el bajo contenido de β-caroteno detectado indicarían que estos … carotenoides son rápidamente hidroxilados a medida que la maduración progresa, al punto … que casi desaparecen al alcanzar la madurez organoléptica",
+   "at": "Results, carotenoids",
+   "level": "composition"
+  },
+  "gi-avg": {
+   "source": "gi",
+   "quote": "Resumen de las glicemias promedio del grupo evaluado para cada tiempo, y las áreas que se … obtuvieron mediante el cálculo de los trapecios",
+   "at": "Title of Table 4",
+   "level": "human"
   }
  },
  "sources": {
@@ -2108,7 +2450,7 @@
    "read": "full text",
    "title": "Efecto de la temperatura de secado y las condiciones de almacenamiento sobre la calidad organoléptica de la harina de lúcuma (Pouteria Lucuma) tipo seda",
    "year": 2019,
-   "why": "University thesis. It holds the only published drink recipe with a weight of lucuma flour that we found."
+   "why": "University thesis. It holds the only taste scores we found for a drink made with lucuma flour."
   },
   "cosi": {
    "type": "book",
@@ -2278,26 +2620,65 @@
    "read": "full text",
    "title": "Pouteria lucuma Pulp and Skin: In Depth Chemical Profile and Evaluation of Antioxidant Activity",
    "year": 2021
+  },
+  "sportsdrink": {
+   "type": "journal",
+   "ref": "https://journal.nsa.bg/article/33056/download/pdf/",
+   "title": "Influence of a Lucuma-Based Carbohydrate Beverage on Athletes",
+   "year": 2020,
+   "read": "full text"
+  },
+  "storage": {
+   "type": "journal",
+   "ref": "https://www.agrojournal.org/25/06-30.pdf",
+   "title": "Storage studies of subtropical fruit Lucuma in powdered form",
+   "year": 2019,
+   "read": "full text"
+  },
+  "nectar": {
+   "type": "book",
+   "ref": "https://repositorio.ucsm.edu.pe/bitstreams/0ed3473a-eda9-43d0-a097-a57134ab3081/download",
+   "title": "Determinación de parámetros tecnológicos para la obtención de néctar de lúcuma (Pouteria lucuma), diseño y construcción de una marmita en acero inoxidable",
+   "year": 2017,
+   "read": "full text",
+   "why": "University thesis. It is the only acidic lucuma drink with a recipe that we found. It contradicts itself, so we rest nothing on its results."
+  },
+  "andes-review": {
+   "type": "review",
+   "ref": "PMC11138825",
+   "title": "Exploratory review on the evidence of Andean crops with hypoglycemic effect and their bioactive components",
+   "year": 2023,
+   "read": "full text"
+  },
+  "vz": {
+   "type": "web",
+   "ref": "https://www.verbraucherzentrale.de/node/7796",
+   "title": "Lucuma: Was Sie über das \"Gold der Inkas\" wissen müssen",
+   "year": 2025,
+   "read": "page",
+   "why": "Consumer advice centers of the German states. We found no US or EU agency review of lucuma's health claims that we could open."
   }
  },
  "searches": [
   "Kew WCVP: Lucuma bifera is the accepted name. Pouteria lucuma and Lucuma obovata are synonyms. Pouteria obovata is a synonym of Planchonella obovata, a different tree of Asia and the Pacific, so papers that use that name for lucuma have the wrong species.",
   "PubMed trials: (lucuma[tiab] OR \"Pouteria lucuma\"[tiab] OR \"Lucuma bifera\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]) (0 records, 25 Dec 2026)",
+  "Trials outside PubMed, on the web and in Spanish: lucuma beverage athletes, lúcuma glicemia pacientes diabetes, harina de lúcuma efecto hipoglucemiante. One sports drink study from Bulgaria. No study in people with diabetes.",
   "PubMed: lucuma AND (glycemic OR \"glycaemic\" OR glucose) (0 records). Thesis repositories: lucuma índice glicémico (1 human test)",
   "Against \"low glycemic\". Web and thesis repositories in Spanish and English: lucuma glycemic index human subjects. The one human test found gave 68.",
-  "Against \"natural sweetener\". Europe PMC: lucuma AND (chocolate OR sweetener OR sugar replacement) (8 and 5 records). No test found where it replaced sugar at equal sweetness.",
-  "Against color stability. UNALM, USIL and Europe PMC: harina de lúcuma color, carotenoides, almacenamiento. Two storage theses, which disagree on vacuum packing.",
+  "Against \"natural sweetener\". Europe PMC: lucuma AND sweetener (8 records), lucuma AND chocolate (13 records). No test found where it replaced sugar at equal sweetness.",
+  "Against color stability. UNALM, USIL and Europe PMC: harina de lúcuma color, carotenoides, almacenamiento. Two storage theses, which disagree on vacuum packing. A Bulgarian study followed water, grain size and microbes, not color.",
   "Against the fiber figure. Repositories: lúcuma fibra dietaria, fibra cruda. Reported values run from 0.1 to 30.6 g per 100 g because old and new tests measure different things.",
-  "FDA GRAS notice inventory, Substances Added to Food, and 21 CFR parts 73, 74, 101, 145, 146, 170, 172, 180, 182, 184 and 189: lucuma, Pouteria. No entry names lucuma.",
+  "FDA GRAS notices, Substances Added to Food and SCOGS, plus a full text search of the Code of Federal Regulations as of 22 Dec 2026: lucuma, Pouteria. The one hit is 40 CFR 180.41.",
   "FDA import alerts 99-05, 99-08, 99-19, 99-42, 99-43 and 45-02, searched for lucuma. Only 45-02 (colors) names it.",
   "EU Novel Food status Catalogue, public data behind the search page: lucuma, Pouteria. One entry, POL-NF-00480.",
   "Codex: regional standard CXS 305R-2011 for lucuma covers fresh fruit and excludes fruit for industrial processing.",
   "USDA branded foods, 29 Oct 2026 release: lucuma (125 barcodes). The largest groups are powdered drinks, nut butters, cereal and chocolate.",
-  "PubMed: lucuma AND (allergy OR allergen OR anaphylaxis) (0 records). Sapotaceae AND allergy (8 records). Mamey sapote AND allergy (1 record).",
+  "PubMed: lucuma AND (allergy OR allergen OR anaphylaxis) (0 records). Sapotaceae AND allergy (18 records). Mamey sapote AND allergy (1 record).",
   "PubMed: lucuma AND (cadmium OR lead OR \"heavy metals\" OR pesticide OR aflatoxin) (0 records)",
-  "Web and repositories: lúcuma galletas, snack extruido, barra, néctar, bebida, milkshake, smoothie. One extruded snack and one milkshake with weights. No carbonated drink and no acidic drink.",
+  "Web and repositories: lúcuma galletas, snack extruido, barra, néctar, bebida, milkshake, smoothie, yogurt. With the powder: one extruded snack, one milkshake, one sports drink. From pulp: one acidic nectar. No carbonated drink.",
   "PubMed: violaxanthin AND auroxanthin AND (acid OR juice) (7 records)",
   "Production: INEI, MIDAGRI, ODEPA and trade press. Tonnage found for Peru only.",
-  "Not reachable: a Turkish food authority risk assessment on Pouteria lucuma, the journal versions of three Peruvian theses, and Kew Plants of the World Online."
+  "Left out: a 2020 thesis on whey yogurt with lucuma pulp, because it describes 60 tasters and its raw scores cover 15. Also Vietnamese papers on lekima, which is canistel, though they call it Pouteria lucuma.",
+  "Not reachable: a Turkish food authority opinion on the fruit of Pouteria lucuma, adopted 25 Nov 2022, the journal versions of three Peruvian theses, and Kew Plants of the World Online."
  ]
 }

@@ -50,7 +50,8 @@ export type Exhibit = {
   /** Nutrients per serving, doses the evidence speaks about, and the look of the product. */
   bench: Partial<Record<BriefId, BenchData>>
   review: { date: string; claimsChecked: number; sourcesOpened: number; changes: { field: string; was: string; now: string; why: string; severity: string }[]; missed: Said[]; doubt: string; verdict: string } | null
-  redTeam?: { brief: BriefId; text: string; answer: string }[]
+  /** Raised by a separate team once the ranking was known. */
+  redTeam?: { brief: BriefId; text: string; claims: string[]; answer: string }[]
   /** Measured pigment color, when a reviewed series exists. */
   color?: ColorSeries
   first?: { date: string; place: string; collector: string | null; herbarium: string; catalog: string; url: string; sure: boolean; note?: string } | null

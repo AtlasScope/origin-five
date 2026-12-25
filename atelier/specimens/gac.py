@@ -15,13 +15,13 @@ def base(th):
     t = np.clip(th, 1e-4, math.pi - 1e-4); x, r = f(t); x1, r1 = f(np.clip(t + 0.004, 0, math.pi - 1e-5)); x0, r0 = f(np.clip(t - 0.004, 1e-5, math.pi)); dx, dr = x1 - x0, r1 - r0; n = np.hypot(dx, dr) + 1e-9; return x, r, -dr / n, dx / n
 
 
-def spine_sites(gap=0.84, seed=3):
+def spine_sites(gap=0.88, seed=3):
     """Random points on the skin pushed apart until they are evenly, but not regularly, spaced."""
     t = np.linspace(0, math.pi, 4000); x, r, _, _ = base(t); ds = np.hypot(np.gradient(x), np.gradient(r)); ar = np.concatenate([[0], np.cumsum((r * ds)[1:])]) * TAU; n = int(ar[-1] / (gap * gap * 0.866)); rng = np.random.default_rng(seed)
     q, a = np.interp(rng.random(n) * ar[-1], ar, t), rng.random(n) * TAU; put = lambda q, a: (lambda b: np.stack([b[0], b[1] * np.cos(a), b[1] * np.sin(a)], 1))(base(q)); P = put(q, a)
     for k in range(60):
         d, i = cKDTree(P).query(P, k=9); v = P[:, None] - P[i[:, 1:]]; P = P + (v / (d[:, 1:, None] + 1e-6) * np.maximum(1.12 * gap - d[:, 1:], 0)[..., None]).sum(1) * 0.22; q = np.interp(P[:, 0], x, t); P = put(q, np.arctan2(P[:, 2], P[:, 1]))
-    return P, (0.42 + 0.18 * rng.random(n)) * smooth(0.02, 0.16, q / math.pi) ** 0.7 * smooth(1.0, 0.90, q / math.pi) ** 0.5, 0.43 + 0.06 * rng.random(n)
+    return P, (0.40 + 0.16 * rng.random(n)) * smooth(0.02, 0.16, q / math.pi) ** 0.7 * smooth(1.0, 0.90, q / math.pi) ** 0.5, 0.31 + 0.06 * rng.random(n)
 
 
 SITES = spine_sites(); TREE = cKDTree(SITES[0])
@@ -29,12 +29,12 @@ SITES = spine_sites(); TREE = cKDTree(SITES[0])
 
 def hull(th, a):
     """Skin of the fruit: position, spine height 0..1 and a soft position for the color noise."""
-    x, r, nx, nr = base(th); Q = np.stack([x, r * np.cos(a), r * np.sin(a)], -1); d, i = TREE.query(Q, k=3); h = (SITES[1][i] * clamp(1 - d / SITES[2][i]) ** 1.18); j = h.argmax(-1); hh = h.max(-1); rel = hh / np.maximum(np.take_along_axis(SITES[1][i], j[..., None], -1)[..., 0], 0.05)
+    x, r, nx, nr = base(th); Q = np.stack([x, r * np.cos(a), r * np.sin(a)], -1); d, i = TREE.query(Q, k=3); h = (SITES[1][i] * clamp(1 - d / SITES[2][i]) ** 1.30); j = h.argmax(-1); hh = h.max(-1); rel = hh / np.maximum(np.take_along_axis(SITES[1][i], j[..., None], -1)[..., 0], 0.05)
     o = hh + 0.05 * fbm(Q, 0.35, 3, 2) + 0.02 * fbm(Q, 1.8, 2, 4); rr = r + nr * o; return np.stack([x + nx * o, rr * np.cos(a), rr * np.sin(a)], -1), rel, Q
 
 
 def skin_color(rel, Q):
-    n = fbm(Q, 0.22, 4, 6); c = mix('#cf3812', '#e8661a', clamp(0.42 + 1.25 * n)); c = mix(c, '#ae2413', 0.55 * smooth(0.1, 0.6, fbm(Q, 0.3, 3, 11))); c = mix(c, '#a82a10', 0.45 * smooth(0.28, 0.0, rel)); c = mix(c, '#f08d2c', 0.60 * smooth(0.30, 0.82, rel)); c = mix(c, '#8f4320', 0.60 * smooth(0.88, 1.0, rel))
+    n = fbm(Q, 0.22, 4, 6); c = mix('#cf3610', '#e9621a', clamp(0.40 + 1.25 * n)); c = mix(c, '#b42a14', 0.45 * smooth(0.1, 0.6, fbm(Q, 0.3, 3, 11))); c = mix(c, '#f08a2e', 0.55 * smooth(0.12, 0.75, rel)); c = mix(c, '#93451f', 0.65 * smooth(0.86, 1.0, rel)); f, _, _ = worley(Q, 2.4, 3); c = mix(c, '#f0a046', 0.45 * smooth(0.12, 0.05, f) * (rel < 0.05))
     return mix(c, '#a9a03c', 0.60 * smooth(-5.7, -6.7, Q[..., 0]))
 
 
@@ -56,62 +56,75 @@ def cut_face():
     def fn(U, V):
         s = V * 2; sd = np.where(s < 1, 0.0, math.pi); th = np.where(s < 1, s, 2 - s) * math.pi; rim = hull(th[0], sd[0])[0]; x, y = rim[None, :, 0] * U, rim[None, :, 1] * U; br = base(np.arccos(np.clip(-x / A, -1, 1)))[1]; d = tree.query(np.stack([x, y], -1))[0] * np.where(np.abs(y) > br, -1, 1); Q = np.stack([x, y, 0 * x], -1); an = np.arctan2(y * 1.35, x); S = np.stack([np.cos(an), np.sin(an), 0 * an], -1)
         e = np.sqrt((x / CAVX) ** 2 + (y / CAVY) ** 2) * (1 + 0.035 * noise(S, 1.6, 5) + 0.012 * noise(S, 6, 7)); gap = np.maximum(e - 1, 0) * 3.9; k = np.where(e < 1, 1 + (1 - e), d / np.maximum(d + gap, 1e-3)); por = fbm(Q * (1, 1, 0) + 5, 2.6, 4, 3, 0.6); pore = smooth(0.16, 0.42, por) * smooth(0.10, 0.25, k) * smooth(0.97, 0.86, k); fib = np.maximum(0, noise(np.stack([an * 13, k * 0.9, 0 * k], -1), 1.0, 14) - 0.22) * smooth(0.08, 0.3, k) * smooth(1.0, 0.8, k)
-        st.update(k=k, Q=Q, pore=pore, fib=fib, an=an); return x, y, -0.05 * smooth(0.0, 0.06, k) + 0.13 * fbm(Q, 0.9, 4, 8) - 0.045 * pore + 0.10 * fib - 0.60 * smooth(1.0, 1.10, k)
+        st.update(k=k, Q=Q, pore=pore, fib=fib, an=an); return x, y, -0.05 * smooth(0.0, 0.06, k) + 0.13 * fbm(Q, 0.9, 4, 8) - 0.045 * pore + 0.10 * fib - 1.15 * smooth(0.99, 1.30, k) ** 0.6
     def col(U, V, P):
-        k, Q = st['k'], st['Q']; s = noise(np.stack([st['an'] * 16, k * 1.2, 0 * k], -1), 1.0, 4); c = ramp(np.clip(k + 0.05 * s, 0, 1), FLESH) * (1 + 0.10 * s + 0.12 * fbm(Q, 1.1, 3, 9))[..., None]; c = mix(c, '#cf701c', 0.55 * st['pore']); c = mix(c, '#fbdc92', clamp(1.3 * st['fib'])); return mix(c, '#d2491c', smooth(1.0, 1.05, k))
+        k, Q = st['k'], st['Q']; s = noise(np.stack([st['an'] * 16, k * 1.2, 0 * k], -1), 1.0, 4); c = ramp(np.clip(k + 0.05 * s, 0, 1), FLESH) * (1 + 0.10 * s + 0.12 * fbm(Q, 1.1, 3, 9))[..., None]; c = mix(c, '#cf701c', 0.55 * st['pore']); c = mix(c, '#fbdc92', clamp(1.3 * st['fib'])); return mix(c, mix('#c94a1c', '#e98a30', clamp(0.45 + 1.4 * fbm(Q * (1, 2.2, 1), 1.6, 3, 21))), smooth(0.99, 1.05, k))
     return surface(fn, 380, 1240, col, close_v=True, tag='flesh', gloss=0.35)
 
 
-def cells():
-    """Seeds lie in two loose rows. Each aril swells until it meets its neighbors, like a cell in a foam."""
-    ac, bc = CAVX - 0.12, CAVY - 0.06; rng = np.random.default_rng(6); P = np.array([(-3.9, 0.5), (-2.9, -1.6), (-1.9, 1.7), (-0.8, -1.7), (0.1, 1.7), (1.2, -1.7), (2.0, 1.6), (3.0, -1.3), (3.8, 0.7), (-4.0, -0.7)]); G = rng.uniform(-1, 1, (9000, 2)) * (ac, bc); G = G[(G[:, 0] / ac) ** 2 + (G[:, 1] / bc) ** 2 < 1]
-    for _ in range(12): k = cKDTree(P * (1, 0.86)).query(G * (1, 0.86))[1]; P = P * 0.4 + 0.6 * np.array([G[k == i].mean(0) for i in range(len(P))])
-    P = P + rng.normal(size=P.shape) * 0.10; a = np.linspace(0, TAU, 220, endpoint=False); E = np.stack([np.cos(a), np.sin(a)], 1); out = []
-    for i, p in enumerate(P):
-        T = []
-        for j, q in enumerate(P):
-            if i != j: d = q - p; e = E @ d; T.append(np.where(e > 1e-3, d @ d / (2 * np.maximum(e, 1e-3)), 99))
-        qa, qb, qc = (E[:, 0] / ac) ** 2 + (E[:, 1] / bc) ** 2, 2 * (E[:, 0] * p[0] / ac ** 2 + E[:, 1] * p[1] / bc ** 2), (p[0] / ac) ** 2 + (p[1] / bc) ** 2 - 1; T.append((-qb + np.sqrt(np.maximum(qb * qb - 4 * qa * qc, 0))) / (2 * qa)); R = (np.array(T) ** -4.4).sum(0) ** (-1 / 4.4); S = np.stack([np.cos(a), np.sin(a), 0 * a + 7 * i], -1); out.append((p, a, R * 1.15 * (1 + 0.15 * noise(S, 1.0, 4) + 0.03 * noise(S, 3.4, 5))))
+# x, y, z, turn, half length, half width, half thickness; the last column marks the two that the knife passes through
+ARILS = [(-3.10, 1.38, -0.12, 126, 1.42, 0.94, 0.74, 0), (-1.72, 1.80, -0.34, 107, 1.50, 0.90, 0.76, 0), (-0.12, 1.92, -0.06, 86, 1.52, 0.96, 0.80, 0), (1.52, 1.80, 0.0, 77, 1.50, 0.90, 0.76, 1), (3.02, 1.30, -0.10, 50, 1.44, 0.98, 0.76, 0),
+         (-3.05, -1.42, -0.30, 58, 1.40, 0.92, 0.74, 0), (-1.42, -1.82, 0.0, 79, 1.50, 0.90, 0.77, 1), (0.20, -1.90, -0.30, 95, 1.52, 0.94, 0.78, 0), (1.80, -1.80, -0.06, 104, 1.50, 0.98, 0.78, 0), (3.32, -1.12, -0.32, 131, 1.36, 0.92, 0.72, 0), (-4.02, 0.02, -0.42, 170, 1.02, 0.86, 0.66, 0), (4.02, 0.10, -0.46, 12, 1.00, 0.84, 0.64, 0)]
+
+
+def aril_color(P, seed):
+    n = fbm(P + seed, 0.9, 4); c = mix('#a80e19', '#d0261a', clamp(0.38 + 1.3 * n)); c = mix(c, '#7c0c1a', 0.50 * smooth(0.05, 0.5, fbm(P + seed, 0.7, 3, 7))); return mix(c, '#ea6a3a', 0.28 * smooth(0.25, 0.6, fbm(P * (1, 2.4, 1) + seed, 1.8, 3, 3)))
+
+
+def aril(i, x, y, z, turn, a, b, c, *_):
+    """A soft oily sac around one seed: plump, a little creased lengthwise, squeezed by its neighbors."""
+    def bump(D): q = D + 7.3 * i; return 0.17 * noise(q, 1.05, 2) + 0.05 * fbm(q * (1, 2.2, 2.2), 1.5, 3, 5) - 0.055 * np.exp(-((D[..., 1] - 0.22 * np.sin(2.2 * D[..., 0] + i)) / 0.10) ** 2) * (D[..., 2] > 0)
+    return ellipsoid((x, y, z), (a, b, c), rot(0, 0, turn) @ rot(9 * math.sin(i * 2.3), 7 * math.cos(i * 1.7), 0), lambda U, V, P: aril_color(P, i * 1.7), bump, 110, f'aril{i}', gloss=0.55)
+
+
+def cut_aril(i, x, y, z, turn, a, b, *_):
+    """An aril and its seed sliced by the knife: red flesh, a dark woody coat, a pale kernel in two halves."""
+    def fn(U, V):
+        t = V * TAU; S = np.stack([np.cos(t), np.sin(t), 0 * t + 5 * i], -1); r = (np.abs(np.cos(t) / a) ** 2.3 + np.abs(np.sin(t) / b) ** 2.3) ** (-1 / 2.3) * (1 + 0.10 * noise(S, 1.1, 4)) * U; u, v = r * np.cos(t), r * np.sin(t); w = v - 0.05 * np.sin(2.1 * u + i); p = np.arctan2(w / 0.34, u / 0.98); wob = 1 + 0.045 * np.cos(5 * p + i) + 0.030 * np.cos(9 * p + 2.1 * i); k = (np.abs(u / 0.98) ** 2.3 + np.abs(w / 0.36) ** 2.3) ** (1 / 2.3) / wob; e = (np.abs(u / 0.85) ** 2.2 + np.abs(w / 0.225) ** 2.2) ** (1 / 2.2) / wob; fn.k, fn.e, fn.w, fn.u = k, e, w, u; q = np.stack([u, v, 0 * u + i], -1)
+        h = 0.10 + 0.05 * fbm(q, 1.2, 3) - 0.62 * smooth(0.84, 1.0, U) ** 1.5 + 0.05 * smooth(1.04, 0.98, k) - 0.05 * smooth(1.05, 0.97, e) - 0.025 * np.exp(-(w / 0.022) ** 2) * (e < 0.85); T = math.radians(turn); return x + u * math.cos(T) - v * math.sin(T), y + u * math.sin(T) + v * math.cos(T), z + h
+    def col(U, V, P):
+        k, e = fn.k, fn.e; m = mix('#cf2a1c', '#a81420', clamp(0.42 + 1.3 * fbm(P + i, 1.5, 3))); m = mix(m, '#f0713e', 0.45 * smooth(1.35, 1.03, k)); m = mix(m, '#8a0f1a', 0.7 * smooth(0.84, 0.97, U)); coat = mix('#50301f', '#7d5033', clamp(0.45 + 1.4 * fbm(P, 3.5, 2, 4))); ker = mix('#f2ecc9', '#d5d8a0', clamp(0.75 * np.exp(-(fn.w / 0.03) ** 2) + 0.8 * smooth(0.80, 1.0, e) + 0.25 * fbm(P, 2, 2)))
+        return np.where((e < 1.0)[..., None], ker, np.where((k < 1.0)[..., None], coat, m))
+    return surface(fn, 190, 340, col, close_v=True, tag=f'aril{i}', gloss=0.45)
+
+
+def strands():
+    """Stringy pulp: a loose cord along the middle and threads that tie each aril to the wall."""
+    rng = np.random.default_rng(8); fib = lambda U, V, P: mix(mix('#ee9a34', '#f8cd6c', clamp(0.5 + 1.2 * noise(np.stack([U * 5, V * 9, 0 * U], -1), 1.0, 3))), '#d8622a', 0.35 * smooth(0.1, 0.5, fbm(P, 1.3, 2, 6)))
+    out = [tube([(-3.5, 0.10, -0.42), (-2.2, -0.12, -0.22), (-0.8, 0.10, -0.26), (0.7, -0.05, -0.20), (2.2, 0.12, -0.28), (3.5, -0.08, -0.46)], lambda t: 0.20 + 0.07 * np.sin(t * 21) + 0.05 * np.sin(t * 47 + 1), 260, 26, fib, 'cord', gloss=0.5)]
+    for j, (x0, x1, sg) in enumerate([(-2.52, -2.42, 1), (-0.98, -0.90, 1), (0.72, 0.66, 1), (2.42, 2.28, 1), (-2.28, -2.20, -1), (-0.62, -0.58, -1), (1.02, 0.98, -1), (2.72, 2.60, -1)]):
+        w = CAVY * math.sqrt(max(0, 1 - (x0 / CAVX) ** 2)); out.append(tube([(x0, sg * (w + 0.12), -0.02), (x0 + 0.06, sg * w * 0.80, 0.02), (x1 + 0.10 * rng.normal(), sg * w * 0.45, -0.02 + 0.08 * rng.random()), (x1, sg * 0.12, -0.12)], lambda t, j=j: 0.075 - 0.030 * np.sin(t * math.pi) + 0.014 * np.sin(t * 23 + j), 110, 12, fib, f'strand{j}', gloss=0.5))
     return out
 
 
-def aril_color(P, seed, extra=0):
-    n = fbm(P + seed, 0.9, 4); c = mix('#ad1010', '#d42c14', clamp(0.36 + 1.3 * n)); c = mix(c, '#7f0c16', 0.50 * smooth(0.05, 0.5, fbm(P + seed, 0.7, 3, 7))); return mix(c, '#ea6a34', 0.35 * smooth(0.25, 0.6, fbm(P * (1, 2.4, 1) + seed, 1.8, 3, 3)))
-
-
-def aril(i, p, a, R):
-    def fn(U, V):
-        r = np.interp(V * TAU, a, R, period=TAU) * U * 0.985; x, y = p[0] + r * np.cos(V * TAU), p[1] + r * np.sin(V * TAU); q = np.stack([x, y, 0 * x + i], -1); w = clamp(1 - U ** 2.2) ** 0.60; z = -0.52 + 1.10 * w * (1 + 0.16 * math.sin(i * 2.3)) + (0.45 * noise(q, 0.62, 2) + 0.17 * fbm(q * (1, 1.6, 1), 1.35, 3, 5)) * w; return x, y, z
-    return surface(fn, 90, 200, lambda U, V, P: mix(aril_color(P, i * 1.7), '#7a0f14', 0.45 * smooth(0.80, 1.0, U)), close_v=True, tag=f'aril{i}', gloss=0.90)
-
-
-def cut_aril(i, p, a, R, turn, hl=1.14, hw=0.44):
-    """An aril and its seed sliced by the knife."""
-    c, s = math.cos(turn), math.sin(turn)
-    def shape(x, y):
-        u, v = (x * c + y * s) / hl, (-x * s + y * c) / hw; an = np.arctan2(v, u); return (np.abs(u) ** 2.7 + np.abs(v) ** 2.7) ** (1 / 2.7) / (1 + 0.035 * np.cos(an * 7 + i)), u, v
-    def fn(U, V): r = np.interp(V * TAU, a, R, period=TAU) * U * 0.985; x, y = r * np.cos(V * TAU), r * np.sin(V * TAU); k, u, v = shape(x, y); fn.k, fn.v, fn.u = k, v, u; q = np.stack([x, y, 0 * x + i], -1); z = 0.08 + 0.06 * fbm(q, 1.2, 3) - 0.60 * smooth(0.90, 1.0, U) - 0.06 * smooth(1.10, 1.0, k) + 0.08 * smooth(1.0, 0.93, k) - 0.05 * smooth(0.76, 0.70, k) - 0.02 * np.exp(-(v / 0.05) ** 2) * (k < 0.7); return p[0] + x, p[1] + y, z
-    def col(U, V, P):
-        k = fn.k; m = mix('#d2361c', '#b01a14', clamp(0.45 + 1.2 * fbm(P + i, 1.6, 3))); m = mix(m, '#8c1014', smooth(0.86, 0.98, U)); m = mix(m, '#ee7a44', 0.5 * smooth(1.25, 1.05, k)); s = np.where((k > 0.73)[..., None], mix('#4c2b18', '#80532f', smooth(0.86, 0.75, k)), mix('#ecebc6', '#d3d79c', clamp(0.2 + 0.8 * np.exp(-(fn.v / 0.09) ** 2) + 0.4 * fbm(P, 2, 2)))); return np.where((k < 1.0)[..., None], s, m)
-    return surface(fn, 170, 300, col, close_v=True, tag=f'aril{i}', gloss=0.6)
+def glint(m, amount=0.85, at=0.982, seed=0):
+    """The small window of reflected light that makes an oily surface look wet, painted the way a colorist leaves it blank."""
+    v, f = m['v'], m['f']; n = np.cross(v[f[:, 2]] - v[f[:, 0]], v[f[:, 3]] - v[f[:, 1]]); N = np.stack([sum(np.bincount(f[:, j], n[:, k], len(v)) for j in range(4)) for k in range(3)], 1); N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-12; N = np.where(N[:, 2:] < 0, -N, N); H = np.array([-0.30, 0.32, 0.90]); s = N @ (H / np.linalg.norm(H)) + 0.012 * noise(v + seed, 3.0, 2); return {**m, 'c': mix(m['c'], '#ffdccd', amount * smooth(at - 0.007, at + 0.007, s))}
 
 
 # ---------------------------------------------------------------- loose aril and seed
 
 
-def notched_seed(tag='seed', color=('#58402f', '#967250')):
-    """Flat woody seed with a coarsely toothed rim and a sculptured face: the 'wooden turtle' of Chinese pharmacy."""
-    def fn(U, V):
-        a = V * TAU; top = np.where(U < 0.5, 1.0, -1.0); q = clamp(1 - np.abs(2 * U - 1), 0, 1); tooth = 0.5 + 0.5 * np.cos(a * 12 + 0.8 * np.sin(a * 2)); R = 1 + 0.115 * (tooth - 0.5) - 0.05 * np.cos(2 * a); x, y = 1.32 * R * q * np.cos(a), 1.16 * R * q * np.sin(a); P = np.stack([x, y, 0 * x], -1); f, g, _ = worley(P, 1.9, 5); net = smooth(0.0, 0.16, g - f)
-        ring = np.exp(-((q - 0.80) / 0.07) ** 2) * (0.7 + 0.5 * tooth); z = 0.30 * np.sqrt(clamp(1 - q ** 3.2)) * (1 - 0.25 * smooth(0.6, 0.95, q)) + 0.055 * ring + 0.045 * net * smooth(0.75, 0.6, q); fn.s = clamp(0.25 + 0.5 * net * smooth(0.75, 0.6, q) + 0.7 * ring); return x, y, top * z
-    return surface(fn, 170, 260, lambda U, V, P: mix(*color, clamp(fn.s + 0.6 * fbm(P, 2.2, 3))), close_v=True, tag=tag, gloss=0.35)
+TEETH = np.random.default_rng(5)
+TEETH = (np.arange(11) * TAU / 11 + TEETH.uniform(-0.13, 0.13, 11), TEETH.uniform(0.55, 1.15, 11), TEETH.uniform(0.13, 0.20, 11))
 
 
-def loose_aril(at, turn, size=1.16):
-    """A soft oily sac, torn at one end so that the toothed seed shows."""
+def notched_seed(tag='seed'):
+    """Flat woody seed with an uneven, bluntly toothed rim and a sculptured face: the 'wooden turtle' of Chinese pharmacy."""
     def fn(U, V):
-        a = V * TAU; S = np.stack([np.cos(a), np.sin(a), 0 * a + 3], -1); lip = np.radians(90 + 30 * noise(S, 1.3, 2) + 9 * noise(S, 4.5, 3)); inn = smooth(0.86, 0.94, U); th = np.where(U < 0.88, U / 0.88 * lip, lip - (U - 0.88) / 0.12 * 0.35); D = np.stack([-np.cos(th), np.sin(th) * np.cos(a), np.sin(th) * np.sin(a)], -1); k = 1 + 0.13 * fbm(D * 1.0, 1.3, 3, 4) + 0.05 * fbm(D * (1, 1, 1), 3.4, 3, 6) + 0.07 * np.exp(-((U - 0.86) / 0.05) ** 2); fn.inn = inn; w = k * (1 - 0.13 * inn); return 1.78 * D[..., 0] * w, 1.55 * D[..., 1] * w, 0.92 * D[..., 2] * w
-    sac = surface(fn, 230, 260, lambda U, V, P: mix(aril_color(P * 1.2, 5.0), '#ee8a5c', 0.6 * fn.inn), close_v=True, tag='sac', gloss=0.85); s = move(notched_seed(), rot(-10, -8, 14), (0.42, 0.02, 0.05)); return [move(m, rot(0, 0, turn), at, size) for m in (sac, s)] + [move(notched_seed('seed2'), rot(0, 0, 150) @ rot(6, 5, 0), (7.55, -9.35, 0.42), 1.04)]
+        a = V * TAU; top = np.where(U < 0.5, 1.0, -1.0); q = clamp(1 - np.abs(2 * U - 1), 0, 1); tooth = sum(h * np.exp(-(((a - a0 + math.pi) % TAU - math.pi) / w) ** 2) for a0, h, w in zip(*TEETH)); R = 0.88 + 0.135 * tooth * smooth(0.2, 1.0, q) - 0.09 * np.exp(-((a - math.pi) / 0.55) ** 2); x, y = 1.40 * R * q * np.cos(a), 1.12 * R * q * np.sin(a); P = np.stack([x, y, 0 * x], -1); f, g, _ = worley(P, 1.35, 9); net = smooth(0.0, 0.22, g - f)
+        rib = tooth * smooth(0.42, 0.72, q) * smooth(1.02, 0.86, q); z = 0.31 * np.sqrt(clamp(1 - q ** 2.8)) * (1 - 0.30 * np.exp(-((q - 0.66) / 0.10) ** 2)) + 0.075 * rib + 0.060 * net * smooth(0.64, 0.46, q) + 0.02 * fbm(P, 3.2, 3, 4) * smooth(1.0, 0.8, q); fn.s = clamp(0.12 + 0.62 * net * smooth(0.66, 0.46, q) + 0.75 * rib); return x, y, top * z
+    def col(U, V, P): n = fbm(P, 2.4, 4, 8); c = mix('#48301f', '#8d6846', clamp(fn.s + 0.7 * n)); return mix(c, '#b9966c', 0.45 * smooth(0.75, 1.0, fn.s + 0.3 * n))
+    return surface(fn, 190, 420, col, close_v=True, tag=tag, gloss=0.40)
+
+
+def loose_aril(at, turn, size=1.12):
+    """One aril slit open and pushed back like a jacket, so that the toothed seed shows."""
+    el = math.radians(40); A, B1, B2 = np.array([math.cos(el), 0, math.sin(el)]), np.array([-math.sin(el), 0, math.cos(el)]), np.array([0, 1.0, 0])
+    def fn(U, V):
+        a = V * TAU; S = np.stack([np.cos(a), np.sin(a), 0 * a + 3], -1); lip = np.radians(112 + 9 * noise(S, 1.4, 2) + 4 * noise(S, 4.5, 3)); inn = smooth(0.87, 0.95, U); th = np.where(U < 0.89, U / 0.89 * lip, lip - (U - 0.89) / 0.11 * 0.42); D = -np.cos(th)[..., None] * A + (np.sin(th) * np.cos(a))[..., None] * B1 + (np.sin(th) * np.sin(a))[..., None] * B2
+        w = (1 + 0.15 * noise(D, 1.2, 4) + 0.05 * fbm(D * (1, 2, 2), 2.0, 3, 6) + 0.05 * np.exp(-((U - 0.86) / 0.045) ** 2)) * (1 - 0.17 * inn); fn.inn = inn; return 1.66 * D[..., 0] * w - 0.18, 1.52 * D[..., 1] * w, 0.95 * D[..., 2] * w
+    sac = surface(fn, 230, 260, lambda U, V, P: mix(aril_color(P * 1.2, 5.0), '#ec7f55', 0.75 * fn.inn), close_v=True, tag='sac', gloss=0.55); s = move(notched_seed(), rot(-6, -9, -12), (0.46, 0.0, 0.10)); return [glint(move(sac, rot(0, 0, turn), at, size)), move(s, rot(0, 0, turn), at, size), move(notched_seed('seed2'), rot(0, 0, 128) @ rot(6, 5, 0), (7.10, -8.55, 0.42), 1.06)]
 
 
 # ---------------------------------------------------------------- vine, tendril, leaf
@@ -127,14 +140,14 @@ def vine():
     lead = [tuple(NODE + (-0.05, 0.05, 0.05)), (-1.9, 10.55, 0.80), (-3.3, 10.72, 0.74), (-4.6, 10.25, 0.66)]; out.append(tube(lead + [tuple(q) for q in sp], lambda t: 0.115 - 0.060 * t, 760, 16, lambda U, V, P: mix('#8ba552', '#c0b765', U), 'tendril', gloss=0.3)); return out
 
 
-OUT = [(0, 8.7), (1.2, 8.15), (4, 7.0), (9, 5.9), (15, 5.05), (21, 4.35), (26, 4.02), (31, 4.35), (37, 5.2), (43, 6.1), (48, 6.75), (50.5, 7.15), (52, 7.35), (53.5, 7.0), (57, 6.2), (63, 5.35), (72, 4.65), (86, 4.05), (104, 3.55), (126, 3.05), (146, 2.55), (160, 1.75), (170, 0.85), (175, 0.35)]
+OUT = [(0, 9.0), (0.8, 8.45), (2.3, 7.8), (5, 7.1), (9.3, 6.3), (13.3, 5.5), (17, 4.7), (20.5, 3.9), (23.4, 3.3), (26, 3.05), (28.6, 3.25), (31.6, 3.8), (35.6, 4.6), (39.6, 5.4), (43.6, 6.1), (47.6, 6.75), (50.4, 7.2), (52, 7.65), (53.6, 7.1), (57, 6.35), (63, 5.5), (71, 4.75), (84, 4.1), (104, 3.55), (126, 3.05), (146, 2.55), (160, 1.75), (170, 0.85), (175, 0.35)]
 
 
 def leaf(at, turn, size=0.88):
     ang = np.radians([o[0] for o in OUT]); rad = np.array([o[1] for o in OUT]); Rf = PchipInterpolator(np.concatenate([-ang[:0:-1], ang]), np.concatenate([rad[:0:-1] * 0.97, rad])); lim = ang[-1]
     def edge(a): s = np.abs(a); q = s * 21 / 1.0; return Rf(a) * (1 + 0.030 * np.maximum(0, np.sin(q * 1.9 + 0.6 * np.sin(a * 5))) ** 3 * smooth(0.05, 0.12, s) * smooth(2.9, 2.5, s) + 0.012 * np.sin(a * 23))
     mains, sides = [], []                         # veins as point clouds with a half width
-    for d, L, w in ((0, 8.5, 0.085), (52, 7.1, 0.075), (-52, 6.9, 0.075), (104, 3.4, 0.05), (-104, 3.3, 0.05)):
+    for d, L, w in ((0, 8.8, 0.085), (52, 7.4, 0.075), (-52, 7.2, 0.075), (104, 3.4, 0.05), (-104, 3.3, 0.05)):
         t = np.linspace(0, 1, 400); th = np.radians(d) * (1 + 0.10 * (1 - t) ** 2 * (d != 0)); mains.append(np.stack([L * t * np.cos(th), L * t * np.sin(th), w * (1 - 0.75 * t)], 1)); n = 7 if abs(d) < 90 else 3
         for j in range(n):
             for sg in (1, -1):
@@ -151,10 +164,11 @@ def leaf(at, turn, size=0.88):
     return [m, tube([NODE + (0.05, -0.05, 0.05), NODE + (1.5, -0.35, 0.55), a + (-1.5, 0.75, 0.25), a + (-0.02, 0.10, 0.03), a + rot(0, 0, turn) @ np.array([0.35, 0, 0.0])], lambda t: 0.155 - 0.05 * t, 160, 20, '#93ab5a', 'petiole', gloss=0.3)]
 
 
-def fixed(): return vine() + leaf((3.75, 7.20, 0.0), -84) + loose_aril((5.75, -5.55, 1.05), -24)
+def fixed(): return vine() + leaf((4.35, 7.55, 0.0), -71, 0.78) + loose_aril((5.75, -5.55, 1.05), -24)
 def place(ms): return [move(m, RF, C) for m in ms]
 def whole(): return fixed() + place([fruit()]), FRAME
 
 
 def section():
-    cs = cells(); cutting = {4: math.radians(82), 5: math.radians(104)}; ar = [cut_aril(i, *c, cutting[i]) if i in cutting else aril(i, *c) for i, c in enumerate(cs)]; return fixed() + place([fruit(True), cut_face()] + ar), FRAME
+    whole_ones, cut_ones = [aril(i, *a) for i, a in enumerate(ARILS) if not a[7]], [cut_aril(i, *a) for i, a in enumerate(ARILS) if a[7]]
+    return fixed() + place([fruit(True), cut_face()] + strands() + cut_ones) + [glint(m, seed=3 * i) for i, m in enumerate(place(whole_ones))], FRAME

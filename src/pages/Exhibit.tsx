@@ -105,6 +105,7 @@ function Verdict({ x, brief }: { x: Exhibit; brief: BriefId }) {
             <p>{x.why[brief]?.[c] ?? CRITERION[c].ask}<Cite of={x.cites[brief]?.[c]} /></p></details></li>) })}</ul>
         <p className="small v-key">Points out of 4, then the grade of the evidence from A to D.{sure && row.open ? ` It finishes in the top five under ${Math.round(sure.top * 100)}% of all possible priorities.` : ''}</p>
         <div className="against"><h3>The strongest objection</h3><p>{b.objection.text}<Cite of={b.objection.claims} /></p></div>
+        {(x.redTeam ?? []).filter((t) => t.brief === brief).map((t) => <div key={t.text} className="against"><h3>What the red team said</h3><p>{t.text}<Cite of={t.claims} /></p><p>{t.answer}</p></div>)}
         {b.alternative && <div className="against"><h3>Consider instead</h3><p>{b.alternative}</p></div>}
         <div className="against"><h3>What one pilot would answer</h3><p>{b.pilot}</p></div>
         <p className="acts"><a className="act solid" href={href(`pilot/${brief}/${x.id}`)}>One-page pilot brief</a><a className="act" href={href('ranking', { b: brief })}>See the ranking</a></p>
@@ -241,11 +242,10 @@ function Second({ x }: { x: Exhibit }) {
   const minor = r.changes.length - real.length
   return (
     <Part title="What the second reader changed">
-      <p>A second researcher tried to break this record. They opened {r.sourcesOpened} sources and checked {r.claimsChecked} statements. Verdict: {r.verdict}.</p>
+      <p>A second agent tried to break this record. It opened {r.sourcesOpened} sources and checked {r.claimsChecked} statements. Verdict: {r.verdict}.</p>
       <blockquote className="doubt">{r.doubt}</blockquote>
       {real.length > 0 && <ul className="changes">{shown.map((c) => <li key={c.field + c.why}><p><s>{c.was}</s> <span>{c.now}</span></p><p className="small">{c.why}</p></li>)}</ul>}{more}
       {minor > 0 && <p className="small">{minor} smaller {minor === 1 ? 'correction' : 'corrections'} are in the repository.</p>}
-      {(x.redTeam ?? []).map((t) => <p key={t.text}><strong>After the ranking.</strong> {t.text} {t.answer}</p>)}
     </Part>
   )
 }

@@ -191,6 +191,7 @@ export function compile() {
       const m = mapFor(rec, b, map), c = cellsFor(rec, b, ratings.cells[id]?.[b], m, labels); by[b] = c.cells; why[b] = c.why; cites[b] = c.cites
       if (rec.briefs[b] && m) bench[b] = { items: best(rec, b, m).slice(0, 3), marks: m.marks.map((k) => ({ ...k, grams: +k.grams })).sort((p, q) => p.grams - q.grams), look: m.look }
     }
+    for (const t of team[id] ?? []) { const lost = t.claims.filter((k) => !rec.claims[k]); if (!t.claims.length || lost.length || !BRIEFS.includes(t.brief)) throw new Error(`redteam.json, ${id}: every objection needs a brief and claims from the record. Unknown: ${lost.join(', ') || 'none cited'}`) }
     rec.compounds = rec.compounds.map((c) => ({ ...c, ...(shapes[id]?.[c.name] && { shape: shapes[id][c.name] }) }))
     const x = exhibitFor(rec, { review, lib, why, cites, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }) } })
     if (color[id]) addColor(x, color[id], lib)
