@@ -364,14 +364,15 @@
    "pH": "3.16 to 3.66",
    "temp": "30 °C",
    "light": "light not stated",
-   "medium": "Cloudy juice in glass jars, 25 cultivars",
-   "note": "",
+   "medium": "Cloudy juice with 1% vitamin C, 25 cultivars",
+   "note": "In glass jars. The main US cherry, Montmorency, was not among them.",
    "math": "45.9 and 112.40 days, rounded",
    "claims": [
     "cloudy-half",
     "cloudy-25",
     "cloudy-ph",
-    "cloudy-jar"
+    "cloudy-jar",
+    "cloudy-asc"
    ]
   },
   {

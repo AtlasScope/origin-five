@@ -6,23 +6,27 @@
  "family": "Rosaceae",
  "foodPart": "Fruit, without the pit",
  "hook": {
-  "text": "Melatonin made this the sleep cherry. A 2001 test found 13 ng per gram. A 2016 test of 18 varieties, able to measure 0.01 ng, found none.",
+  "text": "Melatonin made this the sleep cherry, but labs disagree on whether it is there. Three found traces in the fruit. Two, one of them testing 18 varieties, found none.",
   "claims": [
    "how12-mel",
    "mel-13",
-   "mel-18",
-   "mel-none16"
+   "mel-09",
+   "mel-26",
+   "mel-none14",
+   "mel-none16",
+   "mel-18"
   ]
  },
  "summary": {
-  "text": "A sour red cherry. Michigan grows most of the US crop, and nearly all of it is pressed, frozen or dried. It is the benchmark here, not a discovery. It brings sharp fruit taste, sugar and potassium, and less red color than people expect. Trials on sleep, gout and recovery point both ways.",
+  "text": "A sour red cherry. Michigan grows most of the US crop, and nearly all of it is pressed, frozen or dried. It is the benchmark here, not a discovery. It brings sharp fruit taste, sugar and potassium. Its red pigment varies widely and fades. Trials on sleep, gout and recovery point both ways.",
   "claims": [
    "nass-mi",
    "nass-us",
    "it-processed",
    "malic-range",
    "fdc-k",
-   "juice-clear",
+   "pig-range",
+   "nec-half",
    "how12-res",
    "tuc-res",
    "mar-res",
@@ -100,10 +104,11 @@
    "lat": 44.9,
    "lon": -85.6,
    "kind": "cultivated",
-   "text": "Michigan grew 110.0 of the 142.2 million pounds of US tart cherries in 2025, about 77%.",
+   "text": "Michigan grew 110.0 of the 142.2 million pounds USDA counted in 2025, about 77%. In 2023, when USDA counted more states, its share was 66%.",
    "claims": [
     "nass-mi",
-    "nass-us"
+    "nass-us",
+    "nass-stop"
    ]
   },
   {
@@ -115,7 +120,8 @@
    "text": "Utah grew 32.2 million pounds in 2025. USDA now counts only Michigan and Utah.",
    "claims": [
     "nass-ut",
-    "nass-us"
+    "nass-us",
+    "nass-stop"
    ]
   },
   {
@@ -228,13 +234,17 @@
   },
   {
    "name": "Melatonin",
-   "job": "The reason it is sold for sleep. One lab found it in the fruit. Two later labs did not.",
+   "job": "The reason it is sold for sleep. Labs disagree on whether it is there, and two reviews say food holds too little to matter.",
    "pubchemCid": 896,
    "signature": false,
    "claims": [
     "mel-13",
+    "mel-09",
+    "mel-26",
     "mel-none14",
-    "mel-none16"
+    "mel-none16",
+    "mel-low",
+    "mel-wish"
    ]
   }
  ],
@@ -250,7 +260,7 @@
    "typical": null,
    "unit": "mg/100 mL",
    "basis": "as sold",
-   "n": "5 US brands",
+   "n": "6 US brand owners",
    "method": "Makers' label values in the USDA branded food file",
    "year": 2022,
    "claims": [
@@ -294,14 +304,14 @@
   },
   {
    "id": "antho-serving",
-   "what": "Anthocyanins in one 30 mL serving",
-   "form": "Concentrate, 4 retail products",
+   "what": "Anthocyanins in one serving as sold",
+   "form": "Concentrate, 5 retail products, 30 or 40 mL",
    "subject": "whole food",
    "min": 1.5,
-   "max": 14.3,
+   "max": 23.7,
    "typical": null,
    "unit": "other",
-   "unitText": "mg per 30 mL",
+   "unitText": "mg per serving",
    "basis": "as sold",
    "as": "cyanidin 3-glucoside",
    "n": "3 samples of each",
@@ -309,7 +319,7 @@
    "year": 2022,
    "claims": [
     "serv-lo",
-    "serv-hi"
+    "serv-bomb"
    ]
   },
   {
@@ -329,6 +339,24 @@
    "year": 2019,
    "claims": [
     "conc-273"
+   ]
+  },
+  {
+   "id": "antho-trade",
+   "what": "Anthocyanins",
+   "form": "Concentrate the US trade supplied for a trial",
+   "subject": "whole food",
+   "typical": 370.2,
+   "unit": "mg/L",
+   "basis": "as sold",
+   "as": "cyanidin 3-glucoside",
+   "n": "2 batches",
+   "method": "pH differential",
+   "converted": "Printed as 370·2 mg/l, with a raised decimal point.",
+   "year": 2022,
+   "claims": [
+    "kc-pig",
+    "kc-supply"
    ]
   },
   {
@@ -748,6 +776,24 @@
    ]
   },
   {
+   "id": "mel-2026",
+   "what": "Melatonin, 3 Hungarian varieties",
+   "form": "Extract of fresh fruit, 5 g made up to 25 mL",
+   "subject": "whole food",
+   "min": 1.56,
+   "max": 13.25,
+   "unit": "other",
+   "unitText": "ng/mL of extract",
+   "basis": "solution",
+   "n": "3 varieties",
+   "method": "HPLC with fluorescence detector",
+   "year": 2026,
+   "claims": [
+    "mel-26",
+    "mel-26-how"
+   ]
+  },
+  {
    "id": "k-frozen",
    "what": "Potassium",
    "nutrient": "potassium",
@@ -759,7 +805,7 @@
    "unit": "mg/100 g",
    "basis": "as sold",
    "n": "3 samples",
-   "method": "USDA, method not listed",
+   "method": "USDA, value dated 1982, method not listed",
    "year": 2019,
    "claims": [
     "frozen-k"
@@ -775,7 +821,7 @@
    "typical": 87.2,
    "unit": "g/100 g",
    "basis": "as sold",
-   "method": "USDA, method not listed",
+   "method": "USDA, value dated 1982, method not listed",
    "year": 2019,
    "claims": [
     "frozen-water"
@@ -792,7 +838,7 @@
    "typical": 1.6,
    "unit": "g/100 g",
    "basis": "as sold",
-   "method": "USDA estimate, no samples listed",
+   "method": "USDA estimate dated 1995, no samples listed",
    "year": 2019,
    "claims": [
     "frozen-fiber"
@@ -810,7 +856,7 @@
    "unit": "mg/100 g",
    "basis": "as sold",
    "n": "3 samples",
-   "method": "USDA, method not listed",
+   "method": "USDA, value dated 1982, method not listed",
    "year": 2019,
    "claims": [
     "frozen-vc"
@@ -826,7 +872,7 @@
    "typical": 67.2,
    "unit": "g/100 g",
    "basis": "as sold",
-   "method": "USDA estimate from labels, not a lab test",
+   "method": "USDA estimate from labels, dated 2013, not a lab test",
    "year": 2019,
    "claims": [
     "dried-sugar"
@@ -843,7 +889,7 @@
    "typical": 2.5,
    "unit": "g/100 g",
    "basis": "as sold",
-   "method": "USDA estimate from labels, not a lab test",
+   "method": "USDA estimate from labels, dated 2013, not a lab test",
    "year": 2019,
    "claims": [
     "dried-fiber"
@@ -860,7 +906,7 @@
    "typical": 376,
    "unit": "mg/100 g",
    "basis": "as sold",
-   "method": "USDA estimate from labels, not a lab test",
+   "method": "USDA estimate from labels, dated 2013, not a lab test",
    "year": 2019,
    "claims": [
     "dried-k"
@@ -1032,7 +1078,7 @@
   },
   {
    "id": "half-density",
-   "what": "Half-life of color density at 20 °C",
+   "what": "Half-life of color density at 20 °C, projected",
    "form": "Still nectar, 35% juice, pH 3.21",
    "subject": "finished serving",
    "min": 247,
@@ -1086,13 +1132,13 @@
  "behavior": {
   "color": [
    {
-    "text": "Juice color depends on the variety. Among 21 cultivars grown in Poland it ran from colorless in Montmorency, the main US variety, to very dark red in Demesova.",
+    "text": "Juice color depends on variety. A Polish study of 21 cultivars called Montmorency's juice colorless and Demesova's very dark red. Juice mixed from US concentrate still held 65 mg of pigment per liter.",
     "subject": "whole food",
     "level": "composition",
     "claims": [
      "juice-clear",
-     "it-variety",
-     "pig-21"
+     "pig-21",
+     "juice-65"
     ]
    },
    {
@@ -1106,20 +1152,24 @@
     ]
    },
    {
-    "text": "Four retail concentrates held 1.5 to 14.3 mg of anthocyanins per 30 mL, almost a tenfold spread. One was labeled 320 mg and measured 4.0.",
+    "text": "Five retail concentrates held 0.05 to 0.59 mg of anthocyanins per mL, a twelvefold spread. One whose maker gives 320 mg a serving measured 4.0. Concentrate the US trade supplied for a trial held 0.37 mg per mL.",
     "subject": "whole food",
     "level": "composition",
     "claims": [
+     "serv-five",
      "serv-lo",
-     "serv-hi",
-     "serv-label"
+     "serv-bomb",
+     "serv-label",
+     "kc-pig",
+     "kc-supply"
     ]
    },
    {
-    "text": "Trial papers often repeat a pigment figure instead of testing. A 2021 review found 17 that copied it from older studies, presumably of other batches. One brand was credited with 273 mg per 30 mL and tested at 7.",
+    "text": "Trial papers often repeat a pigment figure instead of testing. A 2021 review of 43 studies found 17 that copied it from older studies, presumably of other batches. One brand was credited with 273 mg per 30 mL and tested at 7.",
     "subject": "whole food",
     "level": "composition",
     "claims": [
+     "doses-43",
      "dose-reuse",
      "conc-273"
     ]
@@ -1134,14 +1184,14 @@
     ]
    },
    {
-    "text": "Red goes wrong in dough. Protected cherry pomace extract turned cookie dough grey-blue. Cherry powder left a printed snack, dried at 60 °C, darker and less red than the plain one.",
+    "text": "Red goes wrong in dough. Protected cherry pomace extract turned cookie dough grey-blue. Cherry powder left a printed snack less red than the plain one, whether the dough sat at pH 5.7 or 7.1. Only an extract in the baking powder dough came out redder.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "dough",
      "prt-red",
-     "prt-dark",
-     "prt-dry"
+     "prt-yeast",
+     "prt-ph"
     ]
    }
   ],
@@ -1165,11 +1215,35 @@
     ]
    },
    {
-    "text": "In a bread test, 60% of tasters preferred sweet cherry to sour cherry. The authors put that down to its milder acidity.",
+    "text": "In a bread test, 60% of tasters leaned to sweet cherry over sour cherry, but the difference was not significant. The authors guess at its milder acidity.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
-     "bread-60"
+     "bread-60",
+     "bread-ns"
+    ]
+   },
+   {
+    "text": "Straight juice is very acidic and mostly drunk as nectar. Even so, five of seven fresh European juices scored 5.3 to 8.9 of 10 for color strength, taste and smell. Montmorency was not among them.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "juice-acid",
+     "fresh-score",
+     "fresh-seven"
+    ]
+   },
+   {
+    "text": "In smoothies half carrot, sour cherry juice hid the carrot taste, which pear juice could not. Nine trained tasters still gave those smoothies only 3.3 to 4.1 of 9 for sweetness.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "smo-mix",
+     "smo-mask",
+     "smo-nine",
+     "smo-scale",
+     "smo-sweet-lo",
+     "smo-sweet-hi"
     ]
    }
   ],
@@ -1196,7 +1270,7 @@
   ],
   "stability": [
    {
-    "text": "In a still nectar with 35% juice at pH 3.21 and 20 °C, half the red pigment was gone in 104 to 131 days. Color density halved in 247 to 433 days. The paper does not mention light or the package.",
+    "text": "In a still nectar with 35% juice at pH 3.21 and 20 °C, half the red pigment was gone in 104 to 131 days. The fit puts color density at half in 247 to 433 days, beyond the 168 days tested. The paper does not mention light or the package.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -1209,7 +1283,7 @@
     ]
    },
    {
-    "text": "Cloudy juices from 25 cultivars, pH 3.2 to 3.7 in glass jars, lost half their pigment in 65 to 189 days at 4 °C and in 46 to 112 at 30 °C. The authors still called the red stable.",
+    "text": "Cloudy juices from 25 cultivars, with 1% ascorbic acid, at pH 3.2 to 3.7 in glass jars, lost half their pigment in 65 to 189 days at 4 °C and in 46 to 112 at 30 °C. The authors still called the red stable. Montmorency was not one of them.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -1217,11 +1291,12 @@
      "cloudy-red",
      "cloudy-25",
      "cloudy-ph",
-     "cloudy-jar"
+     "cloudy-jar",
+     "cloudy-asc"
     ]
    },
    {
-    "text": "Juice heated to 86 °C and kept dark in bags at pH 3.33 lost 58.4% of its pigment in 12 months at 20 °C. With ascorbic acid it lost 19.7%, and with acerola 2.6%. Yet the acerola juice drifted most in color.",
+    "text": "Juice heated to 86 °C and kept dark in bags at pH 3.33 lost 58.4% of its pigment in 12 months at 20 °C, 19.7% with ascorbic acid and 2.6% with acerola. Readings first rose 18 to 79% by month 4, so treat the gap with care. Acerola juice drifted most in color.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -1231,28 +1306,33 @@
      "asep-bag",
      "asep-ph",
      "asep-acerola",
+     "asep-rise",
      "asep-color"
     ]
    },
    {
-    "text": "Concentrate fades too. At 55 °Brix the main pigment halved in 80 days at 4 °C and 77 at 24 °C. There, ascorbic acid did harm at 45 °C, the reverse of the juice result.",
+    "text": "Concentrate fades too. At 55 °Brix in glass, the main pigment halved in 80 days at 4 °C and 77 at 24 °C. Ascorbic acid slowed that to 99 and 87 days. But at 45 °C it cut the half-life of the second pigment to 6.5 days.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "conc-half",
      "conc-55",
+     "conc-glass",
+     "conc-asc-main",
+     "conc-asc-hot",
      "conc-asc"
     ]
    },
    {
-    "text": "In stirred yogurt at pH 4.0, kept dark at 5 °C, sour cherry pigment halved in 6.7 weeks. Blueberry took 19.",
+    "text": "In stirred yogurt at pH 4.0, kept dark at 5 °C, sour cherry pigment halved in 6.7 weeks. Blueberry faded more slowly. Its 19 weeks is a projection, since the test ran for 8.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "yog-half",
      "yog-ph",
      "yog-dark",
-     "yog-20"
+     "yog-20",
+     "yog-8wk"
     ]
    },
    {
@@ -1264,7 +1344,7 @@
     ]
    },
    {
-    "text": "High pressure cost no pigment. Juice held 237 mg per liter after 500 MPa for 5 minutes, 221 untreated and 194 after a minute at 90 °C. The study did not find those three statistically different.",
+    "text": "High pressure cost no pigment. Juice held 237 mg per liter after 500 MPa for 5 minutes, 221 untreated and 194 after a minute at 90 °C, not statistically different. Other phenolics did not hold up: the total fell 42% under pressure.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -1272,7 +1352,29 @@
      "hpp-heat",
      "hpp-none",
      "hpp-how",
-     "hpp-sig"
+     "hpp-sig",
+     "hpp-phen0",
+     "hpp-phen500"
+    ]
+   },
+   {
+    "text": "In a test drink at pH 3 made with sour cherry extract, the color reading went from 0.28 to 0.18 in 49 days, kept dark at 21 °C. The authors still called it nearly constant.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "mod-row",
+     "mod-dark",
+     "mod-ph",
+     "mod-say"
+    ]
+   },
+   {
+    "text": "Three tart cherry jams kept only 12, 15 and 22% of their pigment after eight months at room temperature.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "jam-keep",
+     "jam-time"
     ]
    }
   ],
@@ -1366,11 +1468,13 @@
    "duration": "7 days",
    "outcome": "Sleep time and quality",
    "result": "favorable",
-   "text": "Sleep lasted longer and was better than with placebo. A later paper puts the gain at 34 minutes. The body took in more melatonin.",
+   "text": "Sleep lasted longer and was better than with placebo. A later paper puts the gain at 34 minutes. The authors credit melatonin from the juice. Later reviews call that unlikely, since food holds so little.",
    "claims": [
     "how12-n",
     "how12-res",
-    "how12-dose"
+    "how12-dose",
+    "mel-low",
+    "mel-wish"
    ]
   },
   {
@@ -1476,12 +1580,14 @@
    "duration": "28 days",
    "outcome": "Blood urate",
    "result": "null",
-   "text": "No dose lowered urate in blood or raised it in urine, with or without the drug allopurinol. It is the largest urate trial of plain concentrate we found.",
+   "text": "No dose lowered urate in blood or raised it in urine, with or without the drug allopurinol. It is the largest urate trial of plain concentrate we found. A 2026 pooling of four trials saw a small drop and called the evidence limited.",
    "claims": [
     "sta-res",
     "sta-dose",
     "sta-n",
-    "sta-allo"
+    "sta-allo",
+    "pool-urate",
+    "pool-four"
    ]
   },
   {
@@ -1531,7 +1637,7 @@
    "duration": "Single dose, followed 24 hours",
    "outcome": "Blood urate, blood pressure, CRP",
    "result": "null",
-   "text": "Nothing differed from water. The authors say normal daily swings may explain earlier short-term benefits seen without a control drink.",
+   "text": "Nothing differed from water. The authors say normal daily swings may partly explain earlier short-term benefits seen without a control drink.",
    "claims": [
     "l26-res",
     "l26-dose",
@@ -1649,17 +1755,23 @@
   {
    "subject": "finished serving",
    "controlled": true,
-   "design": "Double-blind, placebo, two groups",
+   "design": "Randomized, double-blind, placebo",
    "n": 50,
    "population": "Middle-aged adults",
    "dose": "Concentrate, 30 mL twice a day",
    "duration": "3 months",
-   "outcome": "Attention, alertness",
-   "result": "favorable",
-   "text": "Accuracy on an attention test was 3.3 percentage points higher than with placebo. Dose, length and group size match the null heart study above, so it is probably the same people.",
+   "outcome": "Attention, memory, alertness, sleep ratings",
+   "result": "mixed",
+   "text": "Accuracy on one attention test was 3.3 percentage points higher than with placebo, and people felt more alert. No other thinking test changed, nor did sleep ratings. By its registry number this is the null heart study above. The cherry trade supplied the concentrate.",
    "claims": [
     "kc-res",
-    "kc-n"
+    "kc-n",
+    "kc-alert",
+    "kc-null",
+    "kc-sleep",
+    "kc-reg",
+    "kim-reg",
+    "kc-supply"
    ]
   },
   {
@@ -1780,12 +1892,13 @@
    "duration": "4 weeks",
    "outcome": "Gut bacteria, glucose control, inflammation",
    "result": "null",
-   "text": "Gut bacteria, glucose control and inflammation markers did not change. The Cherry Marketing Institute paid for it.",
+   "text": "Gut bacteria, glucose control and inflammation markers did not change against placebo. One insulin index, Matsuda, got worse in the cherry group. The Cherry Marketing Institute paid for it.",
    "claims": [
     "lea-res",
     "lea-n",
     "lea-dose",
-    "lea-paid"
+    "lea-paid",
+    "lea-mats"
    ]
   },
   {
@@ -1798,14 +1911,16 @@
    "duration": "30 days",
    "outcome": "Gut bacteria, inflammation, glucose control",
    "result": "null",
-   "text": "No effect on gut bacteria, inflammation or glucose. Dose and length match the 44-person sleep study above, so it is probably the same trial. The Cherry Marketing Institute paid for it.",
+   "text": "No effect on gut bacteria, inflammation or glucose. Dose and length match the 44-person sleep study above, and the registry entry lists sleep as an outcome, so it is probably the same trial. The Cherry Marketing Institute paid for it.",
    "claims": [
     "mic-res",
     "mic-n",
     "mic-arms",
     "mic-dose",
     "mic-two",
-    "mic-paid"
+    "mic-paid",
+    "mic-nct",
+    "mic-reg"
    ]
   },
   {
@@ -1887,12 +2002,14 @@
    "duration": "4 weeks",
    "outcome": "Inflammation markers",
    "result": "mixed",
-   "text": "One marker, ESR, was lower than with the placebo drink. The usual marker, hsCRP, did not change.",
+   "text": "One marker, ESR, was lower than with the placebo drink, which raised it by 19%. Two signal proteins, MCP-1 and TNF-alpha, were also lower. The usual marker, hsCRP, did not change.",
    "claims": [
     "esr-n",
     "esr-dose",
     "esr-pos",
-    "esr-neg"
+    "esr-neg",
+    "esr-19",
+    "esr-two"
    ]
   },
   {
@@ -1973,13 +2090,16 @@
    "dose": "Juice blend, 236 mL twice a day",
    "duration": "8 days",
    "outcome": "Strength, soreness, inflammation",
-   "result": "favorable",
-   "text": "Strength came back faster and inflammation markers were lower. Soreness and other damage markers did not differ.",
+   "result": "mixed",
+   "text": "Strength came back faster and inflammation markers were lower. Soreness and other damage markers did not differ. A second report on the same runners found no change in mucosal immunity, but only the placebo group had cold-like symptoms.",
    "claims": [
     "h10-res",
     "h10-inf",
     "h10-n",
-    "h10-dose"
+    "h10-dose",
+    "muc-same",
+    "muc-null",
+    "muc-cold"
    ]
   },
   {
@@ -2047,10 +2167,12 @@
    "duration": "8 days",
    "outcome": "Leg strength after a long ride",
    "result": "favorable",
-   "text": "Leg strength held up better than with placebo over 72 hours.",
+   "text": "Leg strength held up better than with placebo over 72 hours, and two inflammation markers rose less. Other blood markers did not differ. The abstract leaves out the soreness and sprint results.",
    "claims": [
     "b15-res",
-    "b15-n"
+    "b15-n",
+    "b15-inf",
+    "b15-none"
    ]
   },
   {
@@ -2594,17 +2716,116 @@
     "sto-dose",
     "sto-res"
    ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized, double-blind, placebo, crossover",
+   "n": 25,
+   "population": "Adults with raised fasting urate",
+   "dose": "Powder of cherry skins, 960 mg a day in two capsules",
+   "duration": "One dose, then one week",
+   "outcome": "Blood urate after a high-purine soup",
+   "result": "null",
+   "text": "Blood urate after the soup did not differ from placebo, after one dose or after a week of doses. Two companies, one of them the powder maker, paid for the study.",
+   "claims": [
+    "pur-n",
+    "pur-dose",
+    "pur-week",
+    "pur-skin",
+    "pur-null",
+    "pur-paid"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
+   "design": "Random order, crossover, no placebo",
+   "n": 20,
+   "population": "Ten trained and ten recreational cyclists",
+   "dose": "Concentrate, 60 mL undiluted, once",
+   "duration": "Single dose, up to 150 minutes before",
+   "outcome": "15 km cycling time trial",
+   "result": "mixed",
+   "text": "Riders went 2.83% faster when they drank it 90 minutes before the test than when they drank nothing. Only the trained riders gained. There was no placebo, so everyone knew when they had cherry.",
+   "claims": [
+    "tim-n",
+    "tim-dose",
+    "tim-res",
+    "tim-who",
+    "tim-blind"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Three groups: cherries, apples or neither",
+   "n": 87,
+   "population": "Healthy adults",
+   "dose": "Whole sour cherries, 500 g a day",
+   "duration": "30 days",
+   "outcome": "Oxidants released by white blood cells",
+   "result": "favorable",
+   "text": "Blood cells released fewer oxidants in the cherry group, with no change on apples or on neither. The abstract does not say how groups were picked. The drop was still there ten days after stopping. Apart from phenolics in urine, nothing else changed.",
+   "claims": [
+    "who-dose",
+    "who-ctl",
+    "who-res",
+    "who-ctl0",
+    "who-rest"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized order, placebo, crossover",
+   "n": 12,
+   "population": "Healthy young adults",
+   "dose": "Supplement with 200 mg of anthocyanins a day, 100 on the last day",
+   "duration": "5 days",
+   "outcome": "Blood pressure after a ride in thin air",
+   "result": "null",
+   "text": "Blood pressure dropped after the ride by about as much with cherry as with placebo.",
+   "claims": [
+    "thi-n",
+    "thi-dose",
+    "thi-res"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized, two groups, no placebo described",
+   "n": 63,
+   "population": "Heart patients after angioplasty, aged 30 to 75",
+   "dose": "20 g dried sour cherries with 30 g black raisins and 2 g cranberry powder",
+   "duration": "8 weeks",
+   "outcome": "Blood urate, blood fats, inflammation",
+   "result": "mixed",
+   "text": "Blood urate fell against the control group. Blood fats, inflammation and blood sugar did not change. Three fruits were eaten together, so the result cannot be pinned on cherry.",
+   "claims": [
+    "cad-dose",
+    "cad-n",
+    "cad-who",
+    "cad-res",
+    "cad-null"
+   ]
   }
  ],
  "noHumanEvidence": null,
  "safety": [
   {
    "topic": "Kidney disease",
-   "text": "One patient with chronic kidney disease had acute kidney injury and high blood potassium after daily cherry concentrate. Both improved after stopping. It is a single case. US labels list 508 to 1200 mg of potassium per 100 mL of concentrate.",
+   "text": "Three people with chronic kidney disease had acute kidney injury after daily cherry: concentrate, black cherry concentrate, or 15 to 20 whole cherries. All improved after stopping. The first also paused two drugs. Concentrate labels list 508 to 1200 mg of potassium per 100 mL.",
    "severity": "watch",
    "claims": [
     "kidney",
     "kidney-stop",
+    "kid-drugs",
+    "kid-black",
+    "kid-black-stop",
+    "kid-whole",
+    "kid-whole-stop",
     "label-lo",
     "label-hi"
    ]
@@ -2655,7 +2876,7 @@
   {
    "market": "US",
    "form": "concentrate",
-   "use": "Juice in drinks, at any level",
+   "use": "Juice in drinks",
    "status": "conventional",
    "cite": "21 CFR 101.30(h)(1)",
    "text": "An ordinary juice. FDA's labeling rule lists red sour cherry at 14.0 °Brix and uses that number to work out the juice percentage printed on the label.",
@@ -2720,12 +2941,14 @@
    "form": "dried",
    "use": "Dried cherries in bars, cereals, nut mixes and baked goods",
    "status": "conventional",
-   "cite": "7 CFR 930.10",
-   "text": "An ordinary food. USDA's tart cherry marketing order names dehydrating as a normal commercial step, and a US trade report describes dried ones in nut mixes, cereals and baked goods.",
+   "cite": "21 CFR 145.125; 7 CFR 52.801; 7 CFR 930.10",
+   "text": "The fruit is named in FDA's canned cherry standard and USDA's frozen cherry grade. Neither covers dried ones, but USDA's tart cherry marketing order names dehydrating as a normal commercial step, and a US trade report describes dried ones in cereals and baked goods.",
    "briefs": [
     "snack"
    ],
    "claims": [
+    "canned",
+    "grade-frozen",
     "handle",
     "it-uses"
    ]
@@ -2800,7 +3023,7 @@
  "briefs": {
   "sparkling": {
    "form": "concentrate",
-   "job": "Tart fruit taste and color",
+   "job": "Tart cherry taste and some red color",
    "use": {
     "amount": 27,
     "basis": "published formulation",
@@ -2813,18 +3036,19 @@
     ]
    },
    "function": {
-    "text": "Real sourness and cherry taste, plus about 14 g of sugar. Color depends on the variety: juice of Montmorency, the main US cherry, is close to colorless, so a red drink needs a darker one. The tested nectar, at pH 3.21, was still and used a Turkish variety.",
-    "grade": "B",
+    "text": "Real sourness and cherry taste, plus about 14 g of sugar. Red is not assured, since retail concentrates differ about twelvefold in pigment. Five fresh European juices scored 5.3 to 8.9 of 10 for color strength, taste and smell. We found no taste test of a 35% drink.",
+    "grade": "C",
     "claims": [
-     "nec-ph",
-     "nec-kut",
-     "juice-clear",
-     "it-variety",
-     "conc-carb"
+     "conc-carb",
+     "serv-five",
+     "serv-lo",
+     "serv-bomb",
+     "fresh-score",
+     "eu-35"
     ]
    },
    "stability": {
-    "text": "A still nectar at pH 3.21 and 20 °C lost half its pigment in 104 to 131 days. Color density took at least 247. The paper does not mention light or the package, and we found no test of a lit or carbonated one. Concentrate itself halves its main pigment in 77 days at 24 °C.",
+    "text": "A still nectar at pH 3.21 and 20 °C lost half its pigment in 104 to 131 days. Color density was projected to take at least 247. The paper does not mention light or the package, and we found no test of a lit or carbonated one. Concentrate itself halves its main pigment in 77 days at 24 °C.",
     "grade": "B",
     "claims": [
      "nec-ph",
@@ -2835,26 +3059,25 @@
     ]
    },
    "handling": {
-    "text": "Concentrate mixes straight into water. The nectar stayed fairly clear, at 2.95 NTU new and 5.15 after 168 days. Its sugar is not labeled as added sugar when it counts toward the juice percentage. We found no published test of foaming.",
+    "text": "Concentrate mixes straight into water. The tested nectar, from a Turkish variety, stayed fairly clear, at 2.95 NTU new and 5.15 after 168 days. Its sugar is not labeled as added sugar when it counts toward the juice percentage. We found no published test of foaming.",
     "grade": "B",
     "claims": [
      "brix-68",
+     "nec-kut",
      "nec-haze0",
      "nec-haze168",
      "added-sugar"
     ]
    },
    "objection": {
-    "text": "It is an ordinary US juice, so it will not set a drink apart. The main US variety gives pale juice, and the pigment story is shaky: one product labeled 320 mg of anthocyanins measured 4.0 mg.",
+    "text": "It is an ordinary US juice, so it will not set a drink apart. The pigment story is shaky too: one concentrate whose maker gives 320 mg of anthocyanins a serving measured 4.0 mg.",
     "claims": [
      "brix-14",
-     "juice-clear",
-     "it-variety",
      "serv-label"
     ]
    },
    "alternative": "Cranberry juice. It is sharp, red and already familiar to US drinkers.",
-   "pilot": "Does a carbonated drink with 35% juice from a dark variety keep its red color for 12 weeks under store lighting at pH 3.0 to 3.3?"
+   "pilot": "Does a carbonated drink with 35% juice from US concentrate keep its red color for 12 weeks under store lighting at pH 3.0 to 3.3?"
   },
   "smoothie": {
    "form": "concentrate",
@@ -2862,14 +3085,14 @@
    "use": {
     "amount": 40,
     "basis": "trial dose",
-    "text": "30 mL of concentrate in a 240 mL bottle, about 40 g at 1.33 g per mL. That is one trial serving. 23 of the 28 repeat-dose concentrate trials here went to two or more a day.",
+    "text": "30 mL of concentrate in a 240 mL bottle, about 40 g at 1.33 g per mL. That is one trial serving. At least 24 of the 28 repeat-dose concentrate reports here went to two or more a day.",
     "claims": [
      "kim-serve",
      "kim-dose"
     ]
    },
    "function": {
-    "text": "One bottle can hold a trial serving. It adds sharp cherry taste, about 20 g of carbohydrate, at least 150 mg of potassium by label and no vitamin C. Smoothies made half from sour cherry juice scored 6.1 to 8.2 out of 9 for looks.",
+    "text": "One bottle can hold a trial serving. It adds sharp cherry taste, about 20 g of carbohydrate, at least 150 mg of potassium by label and no vitamin C. Smoothies made half from sour cherry juice scored 6.1 to 8.2 of 9 for looks, but only 3.3 to 4.1 for sweetness.",
     "grade": "B",
     "claims": [
      "kim-serve",
@@ -2879,17 +3102,21 @@
      "smo-mix",
      "smo-look-lo",
      "smo-look-hi",
-     "smo-scale"
+     "smo-scale",
+     "smo-sweet-lo",
+     "smo-sweet-hi"
     ]
    },
    "stability": {
-    "text": "High pressure cost no pigment: 237 mg per liter after 500 MPa, 221 untreated and 194 after heating, not statistically different. In stirred yogurt at pH 4.0, dark at 5 °C, half was gone in 6.7 weeks, against 19 for blueberry. We found no storage test after high pressure.",
+    "text": "High pressure cost no pigment: 237 mg per liter after 500 MPa, 221 untreated and 194 after heating, not statistically different. Total phenolics fell 42%. In stirred yogurt at pH 4.0, dark at 5 °C, half the pigment was gone in 6.7 weeks. We found no storage test after high pressure.",
     "grade": "B",
     "claims": [
      "hpp-500",
      "hpp-none",
      "hpp-heat",
      "hpp-sig",
+     "hpp-phen0",
+     "hpp-phen500",
      "yog-half",
      "yog-ph",
      "yog-dark"
@@ -2906,16 +3133,17 @@
     ]
    },
    "objection": {
-    "text": "Of 28 controlled trials here that gave concentrate for days or weeks, 9 were favorable, 5 mixed and 14 found nothing. Pooled, 21 trials showed no effect on blood pressure. The sure thing is about 20 g of carbohydrate.",
+    "text": "Of 28 reports here on concentrate taken for days or weeks, 8 were favorable, 6 mixed and 14 found nothing. Pooled, strength came back faster after hard exercise, but blood pressure did not move. The sure thing is about 20 g of carbohydrate.",
     "claims": [
      "sta-res",
      "kim-res",
      "lam-res",
+     "pool-mvc",
      "meta-bp",
      "conc-carb"
     ]
    },
-   "alternative": "Blueberry kept its pigment almost three times as long in the same yogurt test. Acerola is the better pick if vitamin C is the goal.",
+   "alternative": "Blueberry pigment faded more slowly in the same yogurt test. Acerola is the better pick if vitamin C is the goal.",
    "pilot": "Does a 240 mL smoothie with 30 mL of concentrate keep its red color and fresh cherry taste for 45 days at 4 °C after high pressure?"
   },
   "snack": {
@@ -2933,7 +3161,7 @@
     ]
    },
    "function": {
-    "text": "Chew and tartness, not color or nutrients. 6 g holds about 4 g of sugar and 0.15 g of fiber. One grower's unsweetened dried fruit held three times the pigment of its sweetened fruit. The only snack test we found used powder, and it came out darker and less red than the plain one.",
+    "text": "Chew and tartness, not color or nutrients. 6 g holds about 4 g of sugar and 0.15 g of fiber. One grower's unsweetened dried fruit held three times the pigment of its sweetened fruit. Cherry powder left a printed snack darker and less red than the plain one.",
     "grade": "C",
     "claims": [
      "dried-sugar",
@@ -2980,7 +3208,7 @@
    "settle": "A shelf test of a carbonated 35% juice drink, lit and dark, read at 4, 8 and 12 weeks."
   },
   {
-   "text": "It is not settled whether the fruit holds melatonin. One lab found 13 ng per gram and two later labs found none.",
+   "text": "It is not settled whether the fruit holds melatonin. Three labs found traces and two found none, and two reviews say food holds too little to matter for sleep.",
    "settle": "The same lots of Montmorency fruit and concentrate tested in two labs with a labeled melatonin standard."
   },
   {
@@ -2988,8 +3216,12 @@
    "settle": "Tests of the exact lot used, published with the trial."
   },
   {
-   "text": "Money, product or ownership from the cherry trade or the product's maker touched at least 22 of the 70 studies here. For 37 more we read only an abstract or a review, so we cannot say who paid.",
+   "text": "Money, product or ownership from the cherry trade or the product's maker touched at least 25 of the 75 studies here. For 37 more we read only an abstract or a review, so we cannot say who paid.",
    "settle": "The funding notes from the closed papers, and a large trial with no trade money."
+  },
+  {
+   "text": "We found no finished trial that counts gout attacks. One planned for 120 people stopped at 38 during the pandemic and lists no results.",
+   "settle": "A finished 12-month placebo trial that counts attacks, with no trade money."
   },
   {
    "text": "We found no lab values for the minerals in the concentrate, only label values. USDA's lab values are for juice.",
@@ -3050,7 +3282,7 @@
   "canned": {
    "source": "r-canned",
    "quote": "are prepared from mature pitted or unpitted cherries of the red tart or alternatively, red sour, light sweet or dark sweet varietal group",
-   "at": "(a)(1)",
+   "at": "(a)(2)",
    "level": "regulatory"
   },
   "pits": {
@@ -3272,43 +3504,43 @@
   "dried-sugar": {
    "source": "d-dried",
    "quote": "\"Total Sugars\" … \"value\":67.2",
-   "at": "Nutrient table, per 100 g",
+   "at": "Nutrient table, per 100 g; value last updated 3/1/2013",
    "level": "composition"
   },
   "dried-fiber": {
    "source": "d-dried",
    "quote": "\"Fiber, total dietary\" … \"value\":2.5",
-   "at": "Nutrient table, per 100 g",
+   "at": "Nutrient table, per 100 g; value last updated 3/1/2013",
    "level": "composition"
   },
   "dried-k": {
    "source": "d-dried",
    "quote": "\"Potassium, K\" … \"Estimated formulation based on ingredient list; Linear program used to estimate ingredients; Claim on label/serving\" … \"value\":376",
-   "at": "Nutrient table, per 100 g",
+   "at": "Nutrient table, per 100 g; value last updated 3/1/2013",
    "level": "composition"
   },
   "frozen-k": {
    "source": "d-frozen",
    "quote": "\"Potassium, K\" … \"value\":124",
-   "at": "Nutrient table, per 100 g",
+   "at": "Nutrient table, per 100 g; value last updated 8/1/1982",
    "level": "composition"
   },
   "frozen-vc": {
    "source": "d-frozen",
    "quote": "\"Vitamin C, total ascorbic acid\" … \"value\":1.7",
-   "at": "Nutrient table, per 100 g",
+   "at": "Nutrient table, per 100 g; value last updated 8/1/1982",
    "level": "composition"
   },
   "frozen-fiber": {
    "source": "d-frozen",
    "quote": "\"Fiber, total dietary\" … \"value\":1.6",
-   "at": "Nutrient table, per 100 g",
+   "at": "Nutrient table, per 100 g; value last updated 2/1/1995",
    "level": "composition"
   },
   "frozen-water": {
    "source": "d-frozen",
    "quote": "\"Water\" … \"value\":87.2",
-   "at": "Nutrient table, per 100 g",
+   "at": "Nutrient table, per 100 g; value last updated 8/1/1982",
    "level": "composition"
   },
   "label-hi": {
@@ -3407,16 +3639,10 @@
    "at": "Section 2.1",
    "level": "composition"
   },
-  "serv-hi": {
-   "source": "p-sheffield",
-   "quote": "SIS Rego Cherry Juice 30 ml | 14.3 ± 1.0",
-   "at": "Table 2, anthocyanins, mg per serving",
-   "level": "composition"
-  },
   "serv-lo": {
    "source": "p-sheffield",
-   "quote": "Active Edge Cherry Sachet 30 ml | 1.5 ± 0.7",
-   "at": "Table 2, anthocyanins, mg per serving",
+   "quote": "Active Edge Cherry Sachet 30 ml | 208 ± 8 | 7.0 | 1.5 ± 0.7 | 0.05",
+   "at": "Table 2: phenols, then anthocyanins, mg per serving and per mL",
    "level": "composition"
   },
   "serv-label": {
@@ -3729,12 +3955,6 @@
    "source": "p-printed",
    "quote": "L* | 79.2 ± 0.9 | 61.9 ± 0.4 | 68.1 ± 0.1",
    "at": "Table 6, lightness, tray dried: plain, powder, extract",
-   "level": "process"
-  },
-  "prt-dry": {
-   "source": "p-printed",
-   "quote": "Drying was carried out at 60 °C for 60 min for both drying methods.",
-   "at": "Section 2.7.1",
    "level": "process"
   },
   "ext-pig": {
@@ -5500,6 +5720,498 @@
    "quote": "As a cold soup, it is perfect in the hot summer sun.",
    "at": "Article text",
    "level": "history"
+  },
+  "mel-09": {
+   "source": "v-mel17",
+   "quote": "Tart cherries (frozen) | Prunus cerasus L. cv. Montmorency | 12.3 ± 2 ng/g DW",
+   "at": "Table 1, listing a 2009 test by another lab",
+   "level": "composition"
+  },
+  "mel-26": {
+   "source": "p-mel26",
+   "quote": "Melatonin was detected in all examined varieties (1.56 to 13.25 ng mL−1)",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "mel-26-how": {
+   "source": "p-mel26",
+   "quote": "5 g of each sample was placed in a Falcon tube and diluted with water to 25 mL",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "mel-low": {
+   "source": "v-swallow",
+   "quote": "it is difficult to accept that these are due to their low melatonin content",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "mel-wish": {
+   "source": "v-wishful",
+   "quote": "it is wishful thinking to expect that the amount of melatonin in \"melatonin-rich\" foods will impact on sleep",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "nass-stop": {
+   "source": "s-nass",
+   "quote": "1/ Estimates discontinued in 2024.",
+   "at": "Table note",
+   "level": "market"
+  },
+  "serv-bomb": {
+   "source": "p-sheffield",
+   "quote": "PAS Cherry Bomb 40 ml | 591 ± 23 | 14.8 | 23.7 ± 3.8 | 0.59",
+   "at": "Table 2: phenols, then anthocyanins, mg per serving and per mL",
+   "level": "composition"
+  },
+  "serv-five": {
+   "source": "p-sheffield",
+   "quote": "Across the five tart cherry juice concentrates analyzed",
+   "at": "Discussion",
+   "level": "composition"
+  },
+  "kc-pig": {
+   "source": "h-kimble-cog",
+   "quote": "found to contain on average 370·2 (sd: 112·2) mg/l of cyanidin-3-glucoside equivalents",
+   "at": "Methods, two batches",
+   "level": "composition"
+  },
+  "kc-supply": {
+   "source": "h-kimble-cog",
+   "quote": "The MC concentrate was supplied by Cherry Marketing Institute (Michigan, USA)",
+   "at": "Methods",
+   "level": "human"
+  },
+  "kc-alert": {
+   "source": "h-kimble-cog",
+   "quote": "There was also a treatment effect for higher alertness",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "kc-null": {
+   "source": "h-kimble-cog",
+   "quote": "There was no treatment or interaction effects between treatments for any other cognitive function variables",
+   "at": "Results",
+   "level": "human"
+  },
+  "kc-sleep": {
+   "source": "h-kimble-cog",
+   "quote": "There were no differences between treatments after 3 months for subjective sleep",
+   "at": "Results",
+   "level": "human"
+  },
+  "kc-reg": {
+   "source": "h-kimble-cog",
+   "quote": "This study was part of a larger trial examining other health indices associated with polyphenol intake that was registered as a clinical trial (clinicaltrials.gov; NCT04021342)",
+   "at": "Methods",
+   "level": "human"
+  },
+  "kim-reg": {
+   "source": "h-kimble",
+   "quote": "This study was registered as a clinical trial with clinicaltrials.gov [NCT04021342]",
+   "at": "Section 2.1",
+   "level": "human"
+  },
+  "doses-43": {
+   "source": "p-doses",
+   "quote": "A total number of 43 studies were found eligible for this review",
+   "at": "Methods",
+   "level": "human"
+  },
+  "prt-yeast": {
+   "source": "p-printed",
+   "quote": "a* | 3.9 ± 0.1 NSa | 2.6 ± 0.0 Ab | 2.9 ± 0.1 Bc",
+   "at": "Table 6, redness, yeast dough, tray dried: plain, powder, extract",
+   "level": "process"
+  },
+  "prt-ph": {
+   "source": "p-printed",
+   "quote": "with pH ranging from 5.7–6.5 in yeast-leavened samples and 7.1–8.2 for baking-powder-leavened formulations",
+   "at": "Results",
+   "level": "process"
+  },
+  "bread-ns": {
+   "source": "p-bread",
+   "quote": "no significant differences were noticed when comparing sour cherry- and cherry-enriched bakery products",
+   "at": "Sensory results",
+   "level": "sensory"
+  },
+  "fresh-score": {
+   "source": "p-fresh",
+   "quote": "scoring particularly high (5.3 to 8.9 of 10) in desirable sensory properties",
+   "at": "Abstract, five of seven juices",
+   "level": "sensory"
+  },
+  "fresh-seven": {
+   "source": "p-fresh",
+   "quote": "Maraska Brač (BR), Maraska MA (MA), Oblačinska 18 (18), Oblačinska Osječka (OS), Rexelle (REX), Heimann conserved (HEI), and Kelleris 16 (KEL)",
+   "at": "Abstract, the seven juices",
+   "level": "sensory"
+  },
+  "juice-acid": {
+   "source": "p-profile",
+   "quote": "Sour cherry juice has a high acidity and is usually consumed in the form of nectars",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "smo-mask": {
+   "source": "p-smoothie",
+   "quote": "PJ cannot mask the carrot taste, whereas SCJ can easily suppress it",
+   "at": "Section 3.4; PJ is pear juice, SCJ sour cherry juice",
+   "level": "sensory"
+  },
+  "smo-nine": {
+   "source": "p-smoothie",
+   "quote": "Nine fully trained panelists",
+   "at": "Section 2.5",
+   "level": "sensory"
+  },
+  "smo-sweet-lo": {
+   "source": "p-smoothie",
+   "quote": "SCJ–WC | 8.22 ± 0.17 a | 3.33 ± 0.07 ef",
+   "at": "Table 5, looks then sweetness, with white carrot",
+   "level": "sensory"
+  },
+  "smo-sweet-hi": {
+   "source": "p-smoothie",
+   "quote": "SCJ–YC | 7.33 ± 0.16 bcde | 4.11 ± 0.09 d",
+   "at": "Table 5, looks then sweetness, with yellow carrot",
+   "level": "sensory"
+  },
+  "cloudy-asc": {
+   "source": "p-cloudy",
+   "quote": "with an oxidation inhibitor (ascorbic acid; 1%, v/v)",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "asep-rise": {
+   "source": "p-aseptic",
+   "quote": "By month 4, a significant increase was observed for all samples, with a rate of 18.3% for the control sample, 42% for the ascorbic acid treated sample and 78.9% for the acerola treated juice",
+   "at": "Results, anthocyanins",
+   "level": "process"
+  },
+  "conc-asc-main": {
+   "source": "p-conc",
+   "quote": "4 99.0 Cy-3-GR 24 86.6 44.89 0.99 45 77.0",
+   "at": "Table 1, with ascorbic acid, main pigment: temperature, half-life in days",
+   "level": "process"
+  },
+  "conc-asc-hot": {
+   "source": "p-conc",
+   "quote": "Cy-3-R 24 342.0 825.33 0.84 45 6.5",
+   "at": "Table 1, with ascorbic acid, second pigment: temperature, half-life in days",
+   "level": "process"
+  },
+  "conc-glass": {
+   "source": "p-conc",
+   "quote": "Treatments were sealed in 100 mL screw-cap glass bottles",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "yog-8wk": {
+   "source": "p-yogurt",
+   "quote": "samples at 1, 2, 4, 6, and 8 weeks of storage were taken",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "hpp-phen0": {
+   "source": "p-hpp",
+   "quote": "control | 788.3 ± 7.8",
+   "at": "Table 3, total phenolics, mg per liter",
+   "level": "process"
+  },
+  "hpp-phen500": {
+   "source": "p-hpp",
+   "quote": "500 MPa | 455.9 ± 10.2",
+   "at": "Table 3, total phenolics, mg per liter",
+   "level": "process"
+  },
+  "mod-row": {
+   "source": "p-model",
+   "quote": "Beverage 5 (AN extract) | 0.28 ± 0.00a | 0.19 ± 0.01c | 0.17 ± 0.00eb | 0.18 ± 0.03bc",
+   "at": "Table 4, absorbance at 514 nm on days 0, 14, 35 and 49",
+   "level": "process"
+  },
+  "mod-dark": {
+   "source": "p-model",
+   "quote": "stored in the dark at room temperature (21°C) for 49 days",
+   "at": "Materials and methods",
+   "level": "process"
+  },
+  "mod-ph": {
+   "source": "p-model",
+   "quote": "low or acidic pH conditions (pH = 3)",
+   "at": "Results and discussion",
+   "level": "process"
+  },
+  "mod-say": {
+   "source": "p-model",
+   "quote": "remained nearly constant throughout the 49‐day storage period",
+   "at": "Results and discussion",
+   "level": "process"
+  },
+  "jam-keep": {
+   "source": "p-jam",
+   "quote": "retention of 22%, 15%, and 12%, respectively",
+   "at": "Abstract, regular, extra and light jam",
+   "level": "process"
+  },
+  "jam-time": {
+   "source": "p-jam",
+   "quote": "stored at room temperature for eight months",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "lea-mats": {
+   "source": "h-lear",
+   "quote": "although the Matsuda index decreased significantly in the MC group post-supplementation",
+   "at": "Results",
+   "level": "human"
+  },
+  "mic-reg": {
+   "source": "n-microbe",
+   "quote": "Changes in sleep quantity (hours and minutes) assessed via daily survey",
+   "at": "Outcome measures",
+   "level": "human"
+  },
+  "mic-nct": {
+   "source": "h-microbe",
+   "quote": "identifier: NCT04467372",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "esr-19": {
+   "source": "h-esr",
+   "quote": "which increased ESR by 19%",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "esr-two": {
+   "source": "h-esr",
+   "quote": "The chemokine MCP-1 and cytokine TNF-alpha were lower in participants after consuming TCJ",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "muc-same": {
+   "source": "h-mucosal",
+   "quote": "The subjects were the same cohort as those from previously published work",
+   "at": "Methods",
+   "level": "human"
+  },
+  "muc-null": {
+   "source": "h-mucosal",
+   "quote": "Mucosal immunity and salivary cortisol showed no interaction effect or treatment effect",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "muc-cold": {
+   "source": "h-mucosal",
+   "quote": "No URTS were reported in the CJ group whereas 50 % of runners in the PL group reported URTS at 24 h and 48 h post-Marathon",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "b15-inf": {
+   "source": "h-bell15",
+   "quote": "IL-6 (P < 0.001) and hsCRP (P < 0.05) responses to the trial were attenuated with MC (vs. PLA)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "b15-none": {
+   "source": "h-bell15",
+   "quote": "No other blood markers were significantly different between MC and PLA groups",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pool-urate": {
+   "source": "v-urate",
+   "quote": "Tart cherry intake may modestly lower serum uric acid concentration, but evidence is limited in quantity and consistency",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pool-four": {
+   "source": "v-urate",
+   "quote": "Four randomized trials (eight comparisons; 392 participants)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pool-mvc": {
+   "source": "v-recovery",
+   "quote": "significantly improved MVC recovery in the main analysis across all time points",
+   "at": "Abstract, 19 trials pooled",
+   "level": "human"
+  },
+  "pur-n": {
+   "source": "h-purine",
+   "quote": "A total of 25 adults",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pur-dose": {
+   "source": "h-purine",
+   "quote": "participants ingested capsules containing 960 mg of a placebo (PLA) or concentrated TC powder",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pur-week": {
+   "source": "h-purine",
+   "quote": "Participants continued consuming two capsules/day of the assigned treatment for one week",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pur-skin": {
+   "source": "h-purine",
+   "quote": "Montmorency tart cherry powder derived from TC skins",
+   "at": "Methods",
+   "level": "human"
+  },
+  "pur-null": {
+   "source": "h-purine",
+   "quote": "No statistically significant interaction effects or differences between treatments were seen in uric acid levels or PK profiles",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pur-paid": {
+   "source": "h-purine",
+   "quote": "Anderson Advanced Ingredients (Irvine, CA), in collaboration with Shoreline Fruit LLC (Traverse, MI), funded this study",
+   "at": "Funding statement",
+   "level": "human"
+  },
+  "tim-n": {
+   "source": "h-timing",
+   "quote": "Twenty participants (10 recreationally active, RA; 10 trained, T)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "tim-dose": {
+   "source": "h-timing",
+   "quote": "acute undiluted 60 mL dose of commercially available MCC",
+   "at": "Methods",
+   "level": "human"
+  },
+  "tim-res": {
+   "source": "h-timing",
+   "quote": "US 1603.1 ± 248 s vs. MCC90min 1554.8 ± 226.7 s, 2.83% performance improvement",
+   "at": "Abstract; US is unsupplemented",
+   "level": "human"
+  },
+  "tim-who": {
+   "source": "h-timing",
+   "quote": "Performance was significantly enhanced for trained … but not recreationally active participants",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "tim-blind": {
+   "source": "h-timing",
+   "quote": "The current study used an unsupplemented rather than a placebo control condition",
+   "at": "Discussion",
+   "level": "human"
+  },
+  "who-dose": {
+   "source": "h-whole",
+   "quote": "Thirty-four and 29 healthy subjects (on a regular diet) consumed 500 g of sour cherries containing 346.5 mg of total anthocyanins",
+   "at": "Abstract; the 29 ate apples",
+   "level": "human"
+  },
+  "who-ctl": {
+   "source": "h-whole",
+   "quote": "Twenty-four volunteers without any dietary intervention served as the control",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "who-res": {
+   "source": "h-whole",
+   "quote": "after 30-day consumption and after 10-day wash-out, respectively",
+   "at": "Abstract, when the drop was seen",
+   "level": "human"
+  },
+  "who-ctl0": {
+   "source": "h-whole",
+   "quote": "No changes in LBCL were noted in the apple consumers and controls",
+   "at": "Abstract; LBCL is the light given off by oxidants from white blood cells",
+   "level": "human"
+  },
+  "who-rest": {
+   "source": "h-whole",
+   "quote": "Other measured variables did not change in all groups over the study period",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "thi-n": {
+   "source": "h-thinair",
+   "quote": "12 healthy young adults (9 men and 3 women) completed cycle exercise to exhaustion",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "thi-dose": {
+   "source": "h-thinair",
+   "quote": "TC was 200 mg anthocyanin per day for 4 days and 100 mg on day 5",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "thi-res": {
+   "source": "h-thinair",
+   "quote": "PEH was not increased after exercise in hypoxia, with or without TC supplementation",
+   "at": "Abstract; PEH is the drop in blood pressure after exercise",
+   "level": "human"
+  },
+  "cad-dose": {
+   "source": "h-cad",
+   "quote": "30g black raisins, 20g dried sour cherries, and 2g cranberry powder",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cad-n": {
+   "source": "h-cad",
+   "quote": "Sixty-three patients completed the study (control, n = 32; anthocyanin-rich fruits group, n = 31)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cad-who": {
+   "source": "h-cad",
+   "quote": "CAD patients post-angioplasty (ages 30-75)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cad-res": {
+   "source": "h-cad",
+   "quote": "a significant reduction in plasma uric acid",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cad-null": {
+   "source": "h-cad",
+   "quote": "did not affect lipid profiles, inflammation, or glycemic indices",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "kid-black": {
+   "source": "x-black",
+   "quote": "develops acute kidney injury and metabolic disturbances secondary to consuming black cherry concentrate",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "kid-black-stop": {
+   "source": "x-black",
+   "quote": "improved after the discontinuation of black cherry concentrate",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "kid-whole": {
+   "source": "x-whole",
+   "quote": "15-20 fresh or frozen whole cherries nightly",
+   "at": "Case report",
+   "level": "human"
+  },
+  "kid-whole-stop": {
+   "source": "x-whole",
+   "quote": "her kidney function returned to baseline one month later",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "kid-drugs": {
+   "source": "x-whole",
+   "quote": "although lisinopril and furosemide were also temporarily withheld, introducing potential confounders",
+   "at": "Discussion, about the first case",
+   "level": "human"
   }
  },
  "sources": {
@@ -5911,8 +6623,8 @@
   },
   "h-kimble-cog": {
    "type": "journal",
-   "ref": "35109960",
-   "read": "abstract",
+   "ref": "PMC9723490",
+   "read": "full text",
    "title": "Polyphenol-rich tart cherries (Prunus Cerasus, cv Montmorency) improve sustained attention, feelings of alertness and mental fatigue and influence the plasma metabolome in middle-aged adults: a randomised, placebo-controlled trial",
    "year": 2022
   },
@@ -6037,8 +6749,8 @@
   },
   "h-gel": {
    "type": "journal",
-   "ref": "30959854",
-   "read": "abstract",
+   "ref": "PMC6524362",
+   "read": "full text",
    "title": "Cherry Gel Supplementation Does Not Attenuate Subjective Muscle Soreness or Alter Wellbeing Following a Match in a Team of Professional Rugby Union players: A Pilot Study",
    "year": 2019
   },
@@ -6142,8 +6854,8 @@
   },
   "h-stones": {
    "type": "journal",
-   "ref": "39128111",
-   "read": "abstract",
+   "ref": "PMC11232043",
+   "read": "full text",
    "title": "Effect of Prunus cerasus (Sour Cherry) on Nephrolithiasis in Children: The First Noninferiority Two-Arm Randomized Clinical Trial",
    "year": 2024
   },
@@ -6409,25 +7121,165 @@
    "title": "Sour Cherry Compote (Vişne Hoşafı), Republic of Türkiye Ministry of Culture and Tourism",
    "year": 2026,
    "why": "The Turkish culture ministry describing its own food. No study was needed for a recipe."
+  },
+  "p-mel26": {
+   "type": "journal",
+   "ref": "PMC12986907",
+   "read": "full text",
+   "title": "Changes in Biologically Active Compounds During the Ripening Period in Selected Hungarian-Bred Sour Cherry Varieties (Prunus cerasus L.)",
+   "year": 2026
+  },
+  "v-mel17": {
+   "type": "review",
+   "ref": "PMC5409706",
+   "read": "full text",
+   "title": "Dietary Sources and Bioactivities of Melatonin",
+   "year": 2017
+  },
+  "v-swallow": {
+   "type": "review",
+   "ref": "25975843",
+   "read": "abstract",
+   "title": "Are the proposed benefits of melatonin-rich foods too hard to swallow?",
+   "year": 2017
+  },
+  "v-wishful": {
+   "type": "review",
+   "ref": "33170194",
+   "read": "abstract",
+   "title": "Melatonin rich foods in our diet: food for thought or wishful thinking?",
+   "year": 2020
+  },
+  "h-purine": {
+   "type": "journal",
+   "ref": "PMC11478512",
+   "read": "full text",
+   "title": "Effects of Acute and One-Week Supplementation with Montmorency Tart Cherry Powder on Food-Induced Uremic Response and Markers of Health: A Proof-of-Concept Study",
+   "year": 2024
+  },
+  "h-timing": {
+   "type": "journal",
+   "ref": "PMC11451560",
+   "read": "full text",
+   "title": "Montmorency cherry supplementation enhances 15 km cycling time trial performance: Optimal timing 90-min pre-exercise",
+   "year": 2024
+  },
+  "h-whole": {
+   "type": "journal",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&rettype=abstract&retmode=text&id=28985142",
+   "read": "page",
+   "title": "Sour Cherries but Not Apples Added to the Regular Diet Decrease Resting and fMLP-Stimulated Chemiluminescence of Fasting Whole Blood in Healthy Subjects (PubMed abstract)",
+   "year": 2018
+  },
+  "h-thinair": {
+   "type": "journal",
+   "ref": "39545270",
+   "read": "abstract",
+   "title": "Post-Exercise Hypotension after Exercising in Hypoxia with and Without Tart Cherry Supplementation",
+   "year": 2025
+  },
+  "h-cad": {
+   "type": "journal",
+   "ref": "42128766",
+   "read": "abstract",
+   "title": "Anthocyanin-rich dried fruit consumption increases polyphenol excretion and lowers plasma uric acid in coronary artery disease: a randomized trial",
+   "year": 2026
+  },
+  "h-mucosal": {
+   "type": "journal",
+   "ref": "PMC4432790",
+   "read": "full text",
+   "title": "Influence of a montmorency cherry juice blend on indices of exercise-induced stress and upper respiratory tract symptoms following marathon running: a pilot investigation",
+   "year": 2015
+  },
+  "n-microbe": {
+   "type": "dataset",
+   "ref": "https://clinicaltrials.gov/api/v2/studies/NCT04467372",
+   "read": "page",
+   "title": "ClinicalTrials.gov record NCT04467372, juice and powder trial on gut bacteria",
+   "year": 2026
+  },
+  "v-recovery": {
+   "type": "review",
+   "ref": "PMC13057130",
+   "read": "full text",
+   "title": "Effects of Tart Cherry Juice Supplementation on Recovery from Exercise-Induced Muscle Damage in Athletes: A Systematic Review and Meta-Analysis",
+   "year": 2026
+  },
+  "v-urate": {
+   "type": "review",
+   "ref": "PMC13236459",
+   "read": "abstract",
+   "title": "Tart cherry intake and serum uric acid: Meta-analysis of randomized controlled trials and evidence from network pharmacology",
+   "year": 2026
+  },
+  "x-whole": {
+   "type": "journal",
+   "ref": "PMC13659183",
+   "read": "full text",
+   "title": "Acute Kidney Injury Following Whole Cherry Consumption as a Sleep Aid in a Geriatric Patient With Chronic Kidney Disease",
+   "year": 2026
+  },
+  "x-black": {
+   "type": "journal",
+   "ref": "30963415",
+   "read": "abstract",
+   "title": "A case of acute kidney injury secondary to black cherry concentrate in a patient with chronic kidney disease secondary to type 2 diabetes mellitus",
+   "year": 2019
+  },
+  "p-fresh": {
+   "type": "journal",
+   "ref": "31610613",
+   "read": "abstract",
+   "title": "Quality and Sensory Study of Fresh Sour Cherry Juices Upon Cultivar, Growing Area and Weather Conditions",
+   "year": 2019
+  },
+  "p-profile": {
+   "type": "journal",
+   "ref": "30570961",
+   "read": "abstract",
+   "title": "[Sour cherry juice nutritional profile]",
+   "year": 2018
+  },
+  "p-jam": {
+   "type": "journal",
+   "ref": "PMC6679050",
+   "read": "full text",
+   "title": "Stability of Anthocyanins, Phenolics and Color of Tart Cherry Jams",
+   "year": 2019
+  },
+  "p-model": {
+   "type": "journal",
+   "ref": "PMC12124996",
+   "read": "full text",
+   "title": "Enhanced Stability of Extracted Sour Cherry Anthocyanins Copigmented With Tannic Acid and Encapsulated by Spray Drying",
+   "year": 2025
   }
  },
  "searches": [
-  "PubMed: tart cherry, sour cherry, Montmorency or cherry juice, with controlled trial filters (74 records)",
-  "PubMed: same names with randomized, placebo or crossover in title or abstract, no filter (128 records). This found null rugby, marathon and gel trials that the filter missed.",
-  "Trial list compared with every study in the tables of a 2021 review (PMC8032894), then new searches on powders, capsules, gut, bone and kidney stones. This added 25 studies to the first list.",
-  "Three trials in that review have closed papers. They are listed from its tables only: urate (10.1016/j.jff.2014.09.004), insulin (10.1016/j.jff.2019.03.029) and a powder trial by Beals. An uptake study (26163338) and a protocol without results (PMC13029778) are left out.",
-  "PubMed: \"tart cherry\" AND sleep, 2024 to 2026 (13 records)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (randomized[tiab] OR randomised[tiab] OR placebo[tiab] OR crossover[tiab]) (118 records)",
+  "PubMed: (\"cherry juice\" OR \"cherry concentrate\" OR \"cherry extract\" OR \"cherry powder\" OR \"cherry supplement*\" OR \"tart cherr*\" OR \"sour cherr*\" OR Montmorency OR CherryPURE OR CherryActive OR VitaCherry) AND (randomized OR randomised OR placebo OR crossover OR \"cross-over\" OR \"controlled trial\" OR \"clinical trial\"[pt]) AND humans[mh] (122 records, read by the verifier; five trials the first list had missed)",
+  "Trial list compared with every study in the tables of a 2021 review (PMC8032894). Three trials in that review have closed papers and are listed from its tables only: urate (10.1016/j.jff.2014.09.004), insulin (10.1016/j.jff.2019.03.029) and a powder trial by Beals.",
+  "Left out: uptake studies (26163338, 36843307), a seed extract (25640007), blends with little cherry (31512550, 42836311), gout trials that do not name the species (32453288, 30870252), sweet cherry trials, and a protocol without results (PMC13029778)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (meta-analysis[pt] OR systematic review[pt]) (21 records)",
+  "PubMed: \"tart cherry\" AND sleep AND 2024:2026[dp] (13 records)",
   "PubMed: \"tart cherry\" AND (urate OR \"uric acid\" OR gout) (22 records)",
+  "PubMed: (cherry[ti] OR cherries[ti]) AND gout[ti] (16 records)",
+  "ClinicalTrials.gov: the gout attack trial NCT03621215 was stopped at 38 people because of COVID restrictions; NCT04021342 and NCT04467372 were read to see which papers share a trial",
   "Funding notes read in the open file of every trial that has one",
-  "Against the melatonin story: PubMed, melatonin content in sour or tart cherry by mass spectrometry (12 records)",
+  "PubMed, against the melatonin story: melatonin AND (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\") AND (content OR determination OR quantification OR HPLC OR \"mass spectrometry\") (14 records)",
   "Against the pigment story: measured anthocyanins against label claims in cherry supplements",
-  "Against the health story: pooled analyses of blood pressure, urate and recovery; a 21-trial analysis found no effect on blood pressure",
-  "PubMed: sour cherry AND anthocyanin AND (storage OR stability OR color) (64 records); with light or illumination (23 records, none on lit drinks); with carbonated or sparkling (3 records, none relevant)",
-  "PubMed: sour cherry with smoothie (7 records), with yogurt, milk or dairy (10), with high pressure (26)",
-  "PubMed: dried sour cherry with moisture or water activity (3 records), with storage or quality (16); sour cherry with extruded, snack or muffin (5)",
-  "PubMed and OpenAlex: sour cherry in bars, granola, cookies or bread (no bar recipe found)",
-  "PubMed: tart cherry AND (case report OR interaction OR warfarin) (56 records, one kidney case, no drug interaction report)",
-  "FDA GRAS notice inventory, December 2026: no notice for tart or sour cherry. EFSA Journal: no food safety opinion on sour cherry fruit found.",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND anthocyanin* AND (storage OR half-life OR \"shelf life\" OR degradation) (102 records)",
+  "PubMed, against the color: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (light OR illumination OR photodegradation OR fluorescent) AND (anthocyanin* OR juice OR color) (37 records, none on a lit drink)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (carbonated OR sparkling OR \"soft drink\") (12 records, none a test of a fizzy cherry drink)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (sensory OR panelists OR hedonic) (44 records)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (smoothie OR \"high pressure\" OR yogurt OR yoghurt) (44 records)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (dried OR drying OR dehydrated) AND (sensory OR texture OR storage OR \"water activity\" OR moisture) (15 records)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (snack OR extruded OR extrusion OR cookie OR cookies OR muffin OR muffins OR granola) (30 records, no bar with dried pieces)",
+  "PubMed, against safety: (cherry[ti] OR cherries[ti]) AND (kidney OR renal OR AKI OR hyperkalemia) AND (\"case report\" OR \"case reports\"[pt]) (4 records, three used here)",
+  "PubMed: (\"tart cherry\" OR \"cherry juice\" OR \"cherry concentrate\" OR \"tart cherries\") AND (hyperkalemia OR \"kidney injury\" OR \"adverse event\" OR \"adverse events\" OR diarrhea OR \"drug interaction\") (13 records)",
+  "PubMed: (\"tart cherry\" OR \"tart cherries\" OR \"sour cherry\" OR \"sour cherries\" OR \"Prunus cerasus\" OR Montmorency) AND (warfarin OR \"drug interaction\" OR \"drug interactions\" OR cytochrome) (7 records, no report in a person)",
+  "FDA GRAS notice inventory, December 2026: no notice for cherry fruit. EFSA Journal: ten papers with cherry in the title, all on pesticide limits, plant pests or live plants, none on eating the fruit",
   "Kew: native only to the North Caucasus",
   "USDA FoodData Central: analyzed juice, estimated dried cherries, and branded labels for undiluted concentrate"
  ]

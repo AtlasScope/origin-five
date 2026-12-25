@@ -1,0 +1,232 @@
+{
+ "id": "tart-cherry",
+ "date": "2026-12-25",
+ "claimsChecked": 416,
+ "sourcesOpened": 148,
+ "changes": [
+  {
+   "field": "behavior.stability[3]",
+   "was": "Ascorbic acid did harm to the concentrate at 45 °C, the reverse of the juice result",
+   "now": "It slowed the loss of the main pigment at 4 and 24 °C. At 45 °C it cut the half-life of the second pigment to 6.5 days",
+   "why": "The table shows ascorbic acid stretching the main half-life from 80 to 99 days and from 77 to 87. The harm was one pigment at one hot temperature.",
+   "severity": "wrong"
+  },
+  {
+   "field": "hook, compounds.Melatonin, unknowns[1]",
+   "was": "One lab found melatonin in the fruit in 2001 and two later labs did not",
+   "now": "Three labs found traces and two found none",
+   "why": "A 2009 lab and a 2026 lab also found some. Setting one old yes against one new no made an open question look settled.",
+   "severity": "wrong"
+  },
+  {
+   "field": "safety[0]",
+   "was": "One case of kidney injury after daily cherry concentrate, \"a single case\"",
+   "now": "Three cases: concentrate, black cherry concentrate and whole cherries, all in people with chronic kidney disease",
+   "why": "Two more reports are in print, from 2019 and 2026. The newest also notes that the first patient paused two drugs, so stopping cherry may not be the whole reason for recovery.",
+   "severity": "wrong"
+  },
+  {
+   "field": "searches",
+   "was": "Two logged counts, 64 and 56 records",
+   "now": "Every logged PubMed search is an exact string whose count came back the same",
+   "why": "Rerun today, those two strings gave 129 and 32. Loose searches were replaced with ones anyone can repeat.",
+   "severity": "wrong"
+  },
+  {
+   "field": "human[16]",
+   "was": "Favorable: attention improved. \"Probably the same people\" as the null heart study",
+   "now": "Mixed: one attention test and alertness improved, no other thinking test and no sleep rating did. It is the same trial",
+   "why": "The full text is open. It gives the same registry number as the null heart study and says the cherry trade supplied the concentrate.",
+   "severity": "overstated"
+  },
+  {
+   "field": "human[34]",
+   "was": "Favorable: marathon runners regained strength faster",
+   "now": "Mixed: strength and inflammation were better, soreness and other damage markers were not",
+   "why": "The record calls a trial with split results mixed everywhere else. A second report on the same runners is now described too.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.smoothie.objection",
+   "was": "Of 28 controlled trials, 9 favorable, 5 mixed and 14 found nothing",
+   "now": "Of 28 reports, 8 favorable, 6 mixed and 14 found nothing. Pooled, strength returned faster and blood pressure did not move",
+   "why": "The attention paper moved to mixed. It and the null heart paper are one trial, so these are reports and not separate trials.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.function",
+   "was": "Grade B",
+   "now": "Grade C, with the missing taste test stated",
+   "why": "Nobody has published a taste test of a 35% cherry drink. The closest is a panel on undiluted European juices, read as an abstract.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.color[0], summary, briefs.sparkling",
+   "was": "Montmorency, the main US cherry, gives pale juice, and the plant is less red than people expect",
+   "now": "A Polish study called its juice colorless, but juice mixed from US concentrate held 65 mg of pigment per liter",
+   "why": "The pale juice rested on one study of fruit grown in Poland. The record already held the US number that disagrees.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.stability[0], behavior.stability[4], briefs.sparkling.stability, briefs.smoothie.alternative",
+   "was": "Color density halved in 247 to 433 days, and blueberry pigment took 19 weeks",
+   "now": "Both are projections, past the 168 days and the 8 weeks that were tested",
+   "why": "A half-life longer than the test is a curve drawn forward, not something anyone saw.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.taste[2]",
+   "was": "60% of tasters preferred sweet cherry bread because sour cherry is more acidic",
+   "now": "60% leaned that way, but the difference was not significant",
+   "why": "The paper calls it a trend and only guesses at the reason.",
+   "severity": "overstated"
+  },
+  {
+   "field": "places[0]",
+   "was": "Michigan grew about 77% of US tart cherries in 2025",
+   "now": "77% of the crop USDA still counts, against 66% in 2023",
+   "why": "USDA stopped counting the other states in 2024, so the share rose on paper.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.color[2], measurements.antho-serving",
+   "was": "Four retail concentrates, almost a tenfold spread in pigment",
+   "now": "Five concentrates, 0.05 to 0.59 mg per mL, a twelvefold spread. The trade's own trial concentrate held 0.37",
+   "why": "The same table lists a fifth product, the strongest, sold in 40 mL packs. It had been left out without a word.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie.function",
+   "was": "Smoothies half sour cherry juice scored 6.1 to 8.2 of 9 for looks",
+   "now": "The same smoothies scored only 3.3 to 4.1 for sweetness",
+   "why": "Only the flattering column of the table had been used.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability[6], briefs.smoothie.stability",
+   "was": "High pressure cost no pigment",
+   "now": "True, but total phenolics fell 42% in the same samples",
+   "why": "It is in the same table as the pigment.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability[1], behavior.stability[2]",
+   "was": "Cloudy juices and bagged juice kept their pigment for months",
+   "now": "The cloudy juices held 1% ascorbic acid and none was Montmorency. In the bagged juice, readings first rose 18 to 79%",
+   "why": "These conditions decide whether the numbers apply to a plain US juice drink.",
+   "severity": "missing"
+  },
+  {
+   "field": "human[70] to human[74]",
+   "was": "70 studies",
+   "now": "75 studies. The five added are two null, two mixed and one favorable",
+   "why": "They date from 2018 to 2026. None of them shows the concentrate beating a placebo.",
+   "severity": "missing"
+  },
+  {
+   "field": "human[23], human[0], human[29], human[38]",
+   "was": "Main result only",
+   "now": "A worse insulin index with cherry, doubts about the melatonin explanation, and markers that did and did not move",
+   "why": "A reader needs the other half of each result.",
+   "severity": "missing"
+  },
+  {
+   "field": "unknowns[4]",
+   "was": "Not mentioned",
+   "now": "The one long trial that counts gout attacks stopped at 38 of 120 people and lists no results",
+   "why": "Gout is a main reason people buy it, and no finished trial we found counts attacks.",
+   "severity": "missing"
+  },
+  {
+   "field": "regulatory[4]",
+   "was": "Dried cherries rested on the marketing order alone",
+   "now": "The fruit is named in FDA's canned cherry standard and USDA's frozen grade, and the record says neither covers dried ones",
+   "why": "The gate stays open, but the reader can now see how it was reached.",
+   "severity": "missing"
+  },
+  {
+   "field": "unknowns[3]",
+   "was": "Trade money or product touched at least 22 of 70 studies",
+   "now": "At least 25 of 75",
+   "why": "One new trial was paid for by the powder maker, and one older trial used concentrate given by the trade.",
+   "severity": "minor"
+  },
+  {
+   "field": "measurements.k-frozen, measurements.vc-frozen, measurements.k-dried",
+   "was": "USDA values listed as 2019",
+   "now": "Frozen fruit values are dated 1982, dried fruit estimates 2013",
+   "why": "2019 is when USDA reposted the table, not when it measured the fruit.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A 2026 Hungarian study found melatonin in all three varieties it tested, and a 2017 review lists a 2009 test that found some in frozen Montmorency. Two reviews argue that food holds too little to act on sleep at all.",
+   "claims": [
+    "mel-26",
+    "mel-09",
+    "mel-low",
+    "mel-wish"
+   ]
+  },
+  {
+   "text": "In a 2024 trial, 960 mg of cherry skin powder a day did not change blood urate after a soup high in purines. The powder maker helped pay for it.",
+   "claims": [
+    "pur-null",
+    "pur-dose",
+    "pur-paid"
+   ]
+  },
+  {
+   "text": "A 2024 cycling trial found concentrate helped trained riders but not recreational ones. It compared cherry with drinking nothing.",
+   "claims": [
+    "tim-who",
+    "tim-res",
+    "tim-blind"
+   ]
+  },
+  {
+   "text": "Pooled analyses from 2026 are kinder than the single trials. Strength came back faster after hard exercise, and urate fell a little in four trials. The urate paper calls its evidence limited.",
+   "claims": [
+    "pool-mvc",
+    "pool-urate",
+    "pool-four"
+   ]
+  },
+  {
+   "text": "Two more kidney injury reports, one with black cherry concentrate and one with 15 to 20 whole cherries a night.",
+   "claims": [
+    "kid-black",
+    "kid-whole"
+   ]
+  },
+  {
+   "text": "Heart patients who ate 20 g of dried sour cherries with raisins and cranberry powder for 8 weeks had lower urate. The mix cannot be split.",
+   "claims": [
+    "cad-dose",
+    "cad-res",
+    "cad-null"
+   ]
+  },
+  {
+   "text": "Three tart cherry jams kept 12 to 22% of their pigment after eight months at room temperature. A test drink at pH 3 lost about a third of its color reading in 49 days in the dark.",
+   "claims": [
+    "jam-keep",
+    "jam-time",
+    "mod-row",
+    "mod-dark",
+    "mod-ph"
+   ]
+  },
+  {
+   "text": "Sour cherry juice hid the taste of carrot in a smoothie, which pear juice could not do. The same drinks scored low for sweetness.",
+   "claims": [
+    "smo-mask",
+    "smo-sweet-lo",
+    "smo-sweet-hi"
+   ]
+  }
+ ],
+ "doubt": "Only 8 of 28 reports on concentrate taken for days or weeks were favorable, and trade money or product touched at least 25 of the 75 studies. Nobody has published how the red holds up under light or in a fizzy drink, and retail concentrates differ twelvefold in pigment.",
+ "verdict": "stands after correction"
+}

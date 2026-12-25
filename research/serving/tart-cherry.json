@@ -1,0 +1,674 @@
+{
+ "id": "tart-cherry",
+ "trials": [
+  {
+   "claim": "how12-n",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for a week, 80 g at 1.33 g per mL, against placebo."
+  },
+  {
+   "claim": "pig-pos",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A blend of cherry and apple juice, not plain juice or concentrate."
+  },
+  {
+   "claim": "los-res",
+   "form": "juice",
+   "kind": "tiny",
+   "grams": 504,
+   "why": "Only 8 people finished. 480 mL of juice a day at about 1.05 g per mL."
+  },
+  {
+   "claim": "tuc-dose",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": 504,
+   "why": "The juice arm drank 240 mL twice a day for 30 days. Another arm took powder capsules."
+  },
+  {
+   "claim": "hoc-n",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 100,
+   "why": "Five 30 mL servings in 48 hours, about 100 g a day."
+  },
+  {
+   "claim": "obe-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Whole cherry powder in 500 mg doses."
+  },
+  {
+   "claim": "sta-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "Five dose groups for 28 days. The figure is the top dose, 30 mL twice a day."
+  },
+  {
+   "claim": "mar-res",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": 252,
+   "why": "240 mL of 100% juice a day for four weeks."
+  },
+  {
+   "claim": "hil-8",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": 504,
+   "why": "Juice or powder capsules for 48 hours. The figure is the higher juice dose."
+  },
+  {
+   "claim": "l26-res",
+   "form": "concentrate",
+   "kind": "acute",
+   "grams": 40,
+   "why": "One 30 mL drink, followed for a day."
+  },
+  {
+   "claim": "rev-urate",
+   "form": "concentrate",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "We know it only from a review that does not state a control. 30 mL once or twice a day."
+  },
+  {
+   "claim": "ext-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "An extract powder, 500 mg a day."
+  },
+  {
+   "claim": "cit-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A citrate mixture with 25% cherry powder."
+  },
+  {
+   "claim": "kbp-n",
+   "form": "concentrate",
+   "kind": "acute",
+   "grams": 80,
+   "why": "One 60 mL drink, followed for eight hours."
+  },
+  {
+   "claim": "kco-dose",
+   "form": "concentrate",
+   "kind": "acute",
+   "grams": 80,
+   "why": "One 60 mL drink, followed for five hours."
+  },
+  {
+   "claim": "kim-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for three months against placebo."
+  },
+  {
+   "claim": "kc-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "The same three-month trial as the row above, reported for thinking and sleep."
+  },
+  {
+   "claim": "kp-dose",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for 28 days against placebo."
+  },
+  {
+   "claim": "sin-dose",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "60 mL a day for 20 days against placebo."
+  },
+  {
+   "claim": "l14-dose",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 40,
+   "why": "30 mL a day for six weeks against a matched drink."
+  },
+  {
+   "claim": "des-res",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A week of juice. The abstract gives no volume."
+  },
+  {
+   "claim": "cha-dose",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 90,
+   "why": "68 mL a day for 12 weeks against a matched drink."
+  },
+  {
+   "claim": "joh-dose",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": 504,
+   "why": "240 mL of juice twice a day for 12 weeks against placebo."
+  },
+  {
+   "claim": "lea-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for four weeks against placebo."
+  },
+  {
+   "claim": "mic-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 79,
+   "why": "1 oz twice a day for 30 days. Another arm took powder capsules."
+  },
+  {
+   "claim": "fox-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for 20 days against placebo."
+  },
+  {
+   "claim": "rev-insulin",
+   "form": "concentrate",
+   "kind": "uncontrolled",
+   "grams": 40,
+   "why": "We know it only from a review that does not state a control."
+  },
+  {
+   "claim": "fmd-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Powder capsules, dosed by pigment."
+  },
+  {
+   "claim": "old-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A blend of cherry and apple juice."
+  },
+  {
+   "claim": "esr-n",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": 252,
+   "why": "240 mL of 100% juice a day for four weeks against a placebo drink."
+  },
+  {
+   "claim": "fat-n",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "Single meals. The abstract gives no amount of cherry."
+  },
+  {
+   "claim": "muf-des",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "Single test meals of muffins with cherry pomace."
+  },
+  {
+   "claim": "gut-des",
+   "form": "juice",
+   "kind": "uncontrolled",
+   "grams": 249,
+   "why": "8 oz a day for five days, with no control group."
+  },
+  {
+   "claim": "con-dose",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A blend of cherry and apple juice."
+  },
+  {
+   "claim": "h10-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A blend of cherry and apple juice."
+  },
+  {
+   "claim": "kue-dose",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A blend of cherry and apple juice."
+  },
+  {
+   "claim": "bow-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day around one hard session, against placebo."
+  },
+  {
+   "claim": "b14-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for a week against placebo."
+  },
+  {
+   "claim": "b15-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for eight days against placebo."
+  },
+  {
+   "claim": "b16-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for eight days against placebo."
+  },
+  {
+   "claim": "qui-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for eight days against placebo."
+  },
+  {
+   "claim": "wan-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": null,
+   "why": "About nine days of concentrate. The abstract gives no volume."
+  },
+  {
+   "claim": "bro-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for eight days against placebo."
+  },
+  {
+   "claim": "abb-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A cherry gel."
+  },
+  {
+   "claim": "mor-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day around a match, against placebo."
+  },
+  {
+   "claim": "gel-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A cherry gel."
+  },
+  {
+   "claim": "lam-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for nine days against placebo."
+  },
+  {
+   "claim": "pol-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 120,
+   "why": "90 mL a day for six days against placebo."
+  },
+  {
+   "claim": "sas-res",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": 315,
+   "why": "300 mL of juice a day for six days against a sports drink."
+  },
+  {
+   "claim": "ice-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "30 mL twice a day for eight days against placebo."
+  },
+  {
+   "claim": "spr-n",
+   "form": "concentrate",
+   "kind": "acute",
+   "grams": 40,
+   "why": "One drink. The abstract says 30 mL, a later review says 60."
+  },
+  {
+   "claim": "pro-n",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "60 mL a day for two weeks against placebo."
+  },
+  {
+   "claim": "mon-n",
+   "form": "juice",
+   "kind": "tiny",
+   "grams": null,
+   "why": "Seven people. The abstract gives no volume."
+  },
+  {
+   "claim": "lif-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Powder of cherry skins, 480 mg a day."
+  },
+  {
+   "claim": "run-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Powder of cherry skins, 480 mg a day."
+  },
+  {
+   "claim": "tt-n",
+   "form": "other",
+   "kind": "tiny",
+   "grams": null,
+   "why": "Eight cyclists took freeze-dried powder in capsules."
+  },
+  {
+   "claim": "dav-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Cherry powder, 500 mg a day."
+  },
+  {
+   "claim": "s26-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Cherry powder, 500 mg a day."
+  },
+  {
+   "claim": "rev-beals",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "We know this powder trial only from a review that does not state a control."
+  },
+  {
+   "claim": "sqt-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "An extract, 500 mg a day."
+  },
+  {
+   "claim": "hyp-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Extract capsules, dosed by pigment."
+  },
+  {
+   "claim": "wom-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Extract capsules, 1000 mg a day."
+  },
+  {
+   "claim": "elb-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A spray-dried extract, 5.1 g a day."
+  },
+  {
+   "claim": "vis-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Extract capsules, dosed by pigment."
+  },
+  {
+   "claim": "kne-res",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A juice blend, two 8 oz bottles a day."
+  },
+  {
+   "claim": "aia-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 39,
+   "why": "1 oz a day for six weeks against placebo."
+  },
+  {
+   "claim": "bon-n",
+   "form": "concentrate",
+   "kind": "uncontrolled",
+   "grams": 80,
+   "why": "Two doses were compared and nobody got a placebo. The figure is the higher one."
+  },
+  {
+   "claim": "col-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 80,
+   "why": "60 mL a day for six weeks against placebo."
+  },
+  {
+   "claim": "adh-res",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": 200,
+   "why": "75 mL twice a day for two weeks on top of usual care."
+  },
+  {
+   "claim": "sto-n",
+   "form": "concentrate",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Dosed by body weight, 1.25 mL per kg a day, against potassium citrate."
+  },
+  {
+   "claim": "pur-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Powder of cherry skins, 960 mg a day."
+  },
+  {
+   "claim": "tim-n",
+   "form": "concentrate",
+   "kind": "acute",
+   "grams": 80,
+   "why": "One 60 mL drink before a ride. The control drank nothing."
+  },
+  {
+   "claim": "who-dose",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "500 g of whole cherries a day. The abstract does not say if they were fresh or frozen."
+  },
+  {
+   "claim": "thi-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A supplement dosed by pigment."
+  },
+  {
+   "claim": "cad-dose",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "20 g of dried cherries eaten together with raisins and cranberry powder."
+  }
+ ],
+ "measures": {
+  "k-concentrate": {
+   "form": "concentrate",
+   "density": 1.33
+  },
+  "k-juice": "juice",
+  "mg-juice": "juice",
+  "mn-juice": "juice",
+  "cu-juice": "juice",
+  "fe-juice": "juice",
+  "vc-juice": "juice",
+  "k-frozen": "frozen",
+  "fiber-frozen": "frozen",
+  "vc-frozen": "frozen",
+  "fiber-dried": "dried",
+  "k-dried": "dried"
+ },
+ "supplyGrade": "B",
+ "supplyWhy": "USDA publishes the US harvest every year. World output and the ranking of countries come from a paper and a trade report.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 27,
+     "kind": "rule",
+     "label": "35% juice, the EU floor for nectar",
+     "text": "EU law asks for at least 35% juice in sour cherry nectar. A still nectar at that level stayed fairly clear, but half its pigment was gone in 104 to 131 days at 20 °C.",
+     "claims": [
+      "eu-35",
+      "nec-35",
+      "nec-haze168",
+      "nec-half",
+      "nec-store"
+     ]
+    },
+    {
+     "grams": 40,
+     "kind": "trial",
+     "label": "One trial serving",
+     "text": "30 mL of concentrate, the usual single serving in trials. In one can that is about half juice.",
+     "claims": [
+      "kim-serve",
+      "brix-14",
+      "brix-68"
+     ]
+    },
+    {
+     "grams": 80,
+     "kind": "trial",
+     "label": "Daily dose in most trials",
+     "text": "30 mL twice a day. All of it in one can would make a drink about as strong as straight juice, near 14 °Brix.",
+     "claims": [
+      "kim-dose",
+      "brix-14",
+      "brix-68"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#c4515c",
+    "word": "Light cherry red, clear",
+    "basis": "drawn",
+    "text": "Nobody has published the color of this drink. Straight juice from US concentrate held 65 mg of pigment per liter, and this is about a third as strong. Retail concentrates vary about twelvefold.",
+    "claims": [
+     "juice-65",
+     "serv-lo",
+     "serv-bomb"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 40,
+     "kind": "trial",
+     "label": "One trial serving",
+     "text": "30 mL of concentrate. In a three-month trial people took it twice a day, and blood pressure did not move.",
+     "claims": [
+      "kim-serve",
+      "kim-dose",
+      "kim-res"
+     ]
+    },
+    {
+     "grams": 80,
+     "kind": "trial",
+     "label": "Daily dose in most trials",
+     "text": "30 mL twice a day. After hard exercise, strength was back to 90.9% of normal in 24 hours, against 84.9% on placebo. Other trials at this dose found nothing.",
+     "claims": [
+      "bow-dose",
+      "bow-res",
+      "lam-res"
+     ]
+    },
+    {
+     "grams": 100,
+     "kind": "trial",
+     "label": "Stomach pain in some children",
+     "text": "Children took 75 mL of concentrate twice a day, and 28.6% of them had abdominal pain.",
+     "claims": [
+      "adh-dose",
+      "adh-pain"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#a24f59",
+    "word": "Dusky cherry red",
+    "basis": "drawn",
+    "text": "Nobody has published the color of a smoothie with this much concentrate. Carrot smoothies made half from sour cherry juice scored 6.1 to 8.2 of 9 for looks.",
+    "claims": [
+     "smo-mix",
+     "smo-look-lo",
+     "smo-look-hi",
+     "smo-scale"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 20,
+     "kind": "trial",
+     "label": "Amount in a heart patient trial",
+     "text": "Heart patients ate 20 g of dried sour cherries with 30 g of black raisins and 2 g of cranberry powder. Blood urate fell, but the mix hides which fruit did it.",
+     "claims": [
+      "cad-dose",
+      "cad-who",
+      "cad-res"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#b58455",
+    "word": "Golden with dark red pieces",
+    "basis": "drawn",
+    "text": "Nobody has published the color of a bar with the dried pieces. The one snack test used powder, and it came out darker and less red than the plain snack.",
+    "claims": [
+     "prt-red",
+     "prt-dark"
+    ]
+   }
+  }
+ }
+}
