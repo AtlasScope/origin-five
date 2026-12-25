@@ -4,7 +4,7 @@ Section: two flowers and the large flower cut lengthwise (tube, three of the fiv
 the front leaf folded over to show the white felt and vein net beneath."""
 from atelier import *
 from scipy.interpolate import PchipInterpolator
-FRAME = (0.0, -0.10, 11.8, 1.2)
+FRAME = (-0.02, -0.50, 13.0, 1.2)
 HALF = np.array([-0.27, 0.285, 0.919])  # half vector between key light and eye, for painted highlights
 
 
@@ -92,7 +92,7 @@ def sepals(tag, cut=False, size=1.0, spread=0.0, seed=0, n=(26, 9), hug=0.13, st
         a0 = TAU * k / 5
         if cut and math.sin(a0) > 0.5: continue
         def fn(U, V, a0=a0, k=k):
-            tp = np.sin(clamp(U * 3.0 + 0.62) * math.pi / 2) * (1 - U ** 1.6) ** 0.9; x = -0.09 + 0.62 * size * U; r = hold(np.minimum(x, 0.6)) + 0.008 + (0.075 + 0.030 * math.sin(k * 2.2 + seed) + spread) * U ** 2.4; w = 0.070 * size * tp + 0.002; a = a0 + (V * 2 - 1) * w / r; q = r + 0.020 * (1 - (V * 2 - 1) ** 2) * (0.06 + 0.94 * tp) * smooth(0, 0.12, U); return x, q * np.cos(a), q * np.sin(a)
+            tp = np.sin(clamp(U * 3.0 + 0.62) * math.pi / 2) * (1 - U ** 1.6) ** 0.9; x = -0.09 + 0.62 * size * U; r = hold(np.minimum(x, 0.6)) + 0.008 + (0.026 + 0.014 * math.sin(k * 2.2 + seed) + spread) * U ** 2.4; w = 0.070 * size * tp + 0.002; a = a0 + (V * 2 - 1) * w / r; q = r + 0.020 * (1 - (V * 2 - 1) ** 2) * (0.06 + 0.94 * tp) * smooth(0, 0.12, U); return x, q * np.cos(a), q * np.sin(a)
         out.append(surface(fn, n[0], n[1], lambda U, V, P: mix(mix('#8fa354', '#7d6d62', smooth(0.40, 1.0, U) * 0.55), '#b9c67e', 0.6 * np.exp(-((V - 0.5) / 0.14) ** 2)), tag=tag))
     e = lathe(prof, 36, 40, lambda U, V, P: mix('#8d9a4e', '#97a95a', U), tag=tag)
     if cut: up = e['v'][:, 2] > 0; e['c'] = np.where(up[:, None], hexrgb('#dbe0b0'), e['c']); e = clamp_to_plane(e)
@@ -126,8 +126,8 @@ def flower(R, t, s=1.0, tag='flower', cut=False, seed=0, big=False, tint=0.0):  
         for k, (a, x0, x1) in enumerate([(TAU * 0.6, 0.66, 1.05), (TAU * 0.8, 0.52, 0.86), (TAU - 0.05, 0.60, 0.97)]): m += stamen(k, a, x0, x1, f'stamen{k % 2}', 1.0 if big else 1.35)  # three of five stay with this half
         m = [{**x, 'v': x['v'] * [1, 1, 0.42]} for x in m] + [move(x, None, (0, 0, 0.012)) for x in pistil('pistil', True, big)]  # a cut flower laid flat: press the trough so light reaches it
     else:
-        m.append(surface(lambda U, V: (0.80 - 0.22 * (1 - U), 0.196 * U * np.cos(V * TAU), 0.196 * U * np.sin(V * TAU)), 12, 40, lambda U, V, P: mix('#d9cf9c', '#efe6ee', U), close_v=True, tag=tag))  # pale throat
-        for k in range(5): a = TAU * k / 5; m.append(ellipsoid((0.98, 0.13 * math.cos(a), 0.13 * math.sin(a)), (0.075, 0.045, 0.045), None, '#b8854e', n=14, tag=tag + 'a'))
+        m.append(surface(lambda U, V: (1.00 - 0.16 * (1 - U), 0.262 * U * np.cos(V * TAU), 0.262 * U * np.sin(V * TAU)), 12, 40, lambda U, V, P: mix('#efe3ae', '#f6eef6', U), close_v=True, tag=tag))  # pale throat
+        for k in range(5): a = TAU * k / 5; m.append(ellipsoid((1.10, 0.155 * math.cos(a), 0.155 * math.sin(a)), (0.075, 0.052, 0.052), None, '#e3b574', n=14, tag=tag + 'a'))
     return [move(shine(x, 0.35, 14, '#ffffff') if x['tag'] == tag else x, R, t, s) for x in m]
 
 
@@ -162,9 +162,9 @@ def tuft(f, ring, n, big, name, seed=0):
 
 
 def cluster(cut):
-    out = cyme((0.02, 3.42), 116, 1, 3.45, 0.90, 'L', [(0.22, 6, 8, 1.0, 20, 0), (0.37, -2, 27, 1.02, 40, 0), (0.52, 2, 5, 1.08, 0, 1)], (0.63, 10, 1.0), cut, 3, late=[(0.445, 6, 1.0)])
+    out = cyme((0.02, 3.42), 116, 1, 3.45, 0.90, 'L', [(0.34, -4, 27, 1.02, 40, 0), (0.52, 2, 5, 1.08, 0, 1)], (0.63, 10, 1.0), cut, 3, late=[(0.445, 6, 1.0)])
     out += cyme((0.10, 3.60), 50, -1, 2.85, 0.94, 'R', [(0.13, -5, 17, 0.95, 10, 0), (0.33, -2, 7, 1.08, 0, 1), (0.50, 0, 26, 1.0, 25, 0)], (0.62, 9, 1.08), cut, 8, late=[(0.42, -4, 1.02)])
-    return out + tuft((0.07, 3.56, 1.06), [(226, 24, 1.0, 15), (318, 30, 1.02, 40)], 9, 0.82, 'C', 5)
+    return out + tuft((0.07, 3.56, 1.06), [(222, 42, 1.0, 15), (316, 62, 1.04, 40)], 9, 0.82, 'C', 5)
 
 
 # ---------------------------------------------------------------- shoot

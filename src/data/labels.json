@@ -986,55 +986,55 @@
 "sansho": {
 "whole": "A sansho twig with paired thorns and ripening husks",
 "section": "Opened fruits: a thin warty husk, its pale lining and one glossy black seed",
-"width": 6.1,
+"width": 6.4,
 "note": "One scale throughout.",
 "parts": [
 {
 "text": "Oil glands",
-"x": 0.534,
-"y": 0.537,
+"x": 0.503,
+"y": 0.54,
 "ax": 0.718,
-"ay": 0.4157,
+"ay": 0.3983,
 "side": "r"
 },
 {
 "text": "Pale lining of empty husk",
-"x": 0.552,
-"y": 0.645,
+"x": 0.53,
+"y": 0.631,
 "ax": 0.668,
-"ay": 0.4852,
+"ay": 0.4678,
 "side": "r"
 },
 {
 "text": "Halved seed",
-"x": 0.657,
-"y": 0.625,
-"ax": 0.778,
-"ay": 0.5374,
-"side": "r"
-},
-{
-"text": "Black seed",
-"x": 0.743,
-"y": 0.679,
-"ax": 0.868,
-"ay": 0.607,
+"x": 0.627,
+"y": 0.606,
+"ax": 0.738,
+"ay": 0.52,
 "side": "r"
 },
 {
 "text": "Husk wall",
-"x": 0.4145,
-"y": 0.63,
-"ax": 0.358,
-"ay": 0.7809,
-"side": "l"
+"x": 0.504,
+"y": 0.806,
+"ax": 0.508,
+"ay": 0.9635,
+"side": "r"
 },
 {
 "text": "Paired thorns",
-"x": 0.273,
-"y": 0.66,
+"x": 0.272,
+"y": 0.645,
 "ax": 0.168,
-"ay": 0.6765,
+"ay": 0.6591,
+"side": "l"
+},
+{
+"text": "Black seed",
+"x": 0.419,
+"y": 0.6,
+"ax": 0.168,
+"ay": 0.5635,
 "side": "l"
 }
 ]
@@ -1202,55 +1202,55 @@
 "waxflower": {
 "whole": "A flowering sprig of Geraldton waxflower with needle leaves",
 "section": "One flower halved, and a slice of leaf showing its three sides and oil glands",
-"width": 5.55,
+"width": 5.95,
 "note": "The scale fits the sprig. The loose leaf slice is drawn about six times larger.",
 "parts": [
 {
 "text": "Nectar cup",
-"x": 0.712,
-"y": 0.6,
-"ax": 0.798,
-"ay": 0.4769,
-"side": "r"
-},
-{
-"text": "Style",
-"x": 0.75,
-"y": 0.607,
-"ax": 0.878,
-"ay": 0.5282,
-"side": "r"
-},
-{
-"text": "Stamen",
-"x": 0.807,
-"y": 0.63,
-"ax": 0.878,
-"ay": 0.6051,
+"x": 0.735,
+"y": 0.662,
+"ax": 0.828,
+"ay": 0.54,
 "side": "r"
 },
 {
 "text": "Petal",
-"x": 0.84,
-"y": 0.664,
-"ax": 0.928,
-"ay": 0.6735,
-"side": "r"
-},
-{
-"text": "Oil gland",
-"x": 0.852,
-"y": 0.822,
-"ax": 0.878,
-"ay": 0.8872,
+"x": 0.815,
+"y": 0.59,
+"ax": 0.898,
+"ay": 0.59,
 "side": "r"
 },
 {
 "text": "Ovary with ovules",
+"x": 0.703,
+"y": 0.703,
+"ax": 0.738,
+"ay": 0.7567,
+"side": "r"
+},
+{
+"text": "Stamen",
 "x": 0.674,
-"y": 0.639,
-"ax": 0.668,
-"ay": 0.6991,
+"y": 0.612,
+"ax": 0.618,
+"ay": 0.665,
+"side": "l"
+},
+{
+"text": "Style",
+"x": 0.706,
+"y": 0.64,
+"ax": 0.648,
+"ay": 0.74,
+"side": "l"
+},
+{
+"text": "Oil gland",
+"x": 0.779,
+"y": 0.843,
+"ax": 0.738,
+"ay": 0.89,
 "side": "l"
 }
 ]
@@ -1258,55 +1258,55 @@
 "yerba-santa": {
 "whole": "A flowering shoot of yerba santa, with one flower enlarged",
 "section": "Flowers cut lengthwise, and a folded leaf showing its white felted underside",
-"width": 11.8,
+"width": 13,
 "note": "The scale fits the shoot. The loose flower at lower right is drawn 2.6 times larger.",
 "parts": [
 {
 "text": "Glossy upper face",
-"x": 0.735,
-"y": 0.366,
+"x": 0.695,
+"y": 0.487,
 "ax": 0.778,
-"ay": 0.2983,
+"ay": 0.5817,
 "side": "r"
 },
 {
 "text": "Anther",
-"x": 0.822,
-"y": 0.83,
-"ax": 0.838,
-"ay": 0.7567,
+"x": 0.812,
+"y": 0.778,
+"ax": 0.888,
+"ay": 0.715,
 "side": "r"
 },
 {
 "text": "Style",
-"x": 0.752,
-"y": 0.8485,
-"ax": 0.748,
-"ay": 0.7817,
+"x": 0.728,
+"y": 0.785,
+"ax": 0.678,
+"ay": 0.715,
 "side": "l"
 },
 {
 "text": "Corolla tube wall",
-"x": 0.8,
-"y": 0.903,
-"ax": 0.788,
-"ay": 0.965,
+"x": 0.78,
+"y": 0.804,
+"ax": 0.768,
+"ay": 0.9067,
 "side": "l"
 },
 {
 "text": "Ovary",
-"x": 0.645,
-"y": 0.846,
-"ax": 0.638,
-"ay": 0.7817,
+"x": 0.634,
+"y": 0.815,
+"ax": 0.598,
+"ay": 0.765,
 "side": "l"
 },
 {
 "text": "White felted underside",
-"x": 0.305,
-"y": 0.655,
+"x": 0.325,
+"y": 0.63,
 "ax": 0.288,
-"ay": 0.89,
+"ay": 0.8067,
 "side": "l"
 }
 ]
