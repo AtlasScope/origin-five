@@ -53,7 +53,7 @@ export function Draft() {
             const cells = SUMMARY[id].cells[brief]!, open = SUMMARY[id].gate[brief].state === 'open', use = SUMMARY[id].use[brief]
             return (
               <label key={id} className={hold === id ? 'on' : ''} style={{ gridColumn: i + 1 }}>
-                <input type="radio" name="draft" value={id} checked={hold === id} onChange={() => setHold(id)} className="vh"
+                <input type="radio" name="draft" value={LETTERS[i]} checked={hold === id} onChange={() => setHold(id)} className="vh"
                   aria-label={`Plant ${LETTERS[i]}. ${CRITERIA.map((c) => `${CRITERION[c].name} ${cells[c].points === null ? 'unknown' : `${+cells[c].points!.toFixed(1)} of 4`}`).join(', ')}. ${open ? 'Cleared for this use' : 'Not cleared for this use'}. ${use?.job ?? ''}`} />
                 <span className="card-letter" aria-hidden="true">{LETTERS[i]}</span>
                 {CRITERIA.map((c) => <Pips key={c} cell={cells[c]} />)}
