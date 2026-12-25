@@ -19,7 +19,7 @@ import { Catch, Lost, Plain } from '../ui/Catch'
 import { Cite, Citations } from '../ui/Cite'
 import { Finder } from '../ui/Finder'
 import { useFirst, useWide } from '../ui/Rest'
-import { bare, list, lower, num, span, upper, words as count } from '../ui/num'
+import { bare, basisOf, list, lower, num, span, upper, words as count } from '../ui/num'
 import { Switch } from '../ui/Switch'
 import { Bar, Swatch, Textures } from '../ui/Texture'
 import shapes from '../data/molecules.json'
@@ -141,12 +141,12 @@ function Inside({ x }: { x: Exhibit }) {
   )
 }
 
-/** Measured ranges. Rows share an axis only when they share a unit and a substance. */
 /** The unit follows the number, except that a percent sign hugs it and pH goes first. */
 function Amount({ m }: { m: Measurement }) {
-  const pH = m.unit === 'pH', part = m.unit === '%', unit = [!pH && !part && m.unit, m.as && `as ${m.as}`].filter(Boolean).join(' '), basis = m.basis === 'not stated' ? 'basis not stated' : m.basis === 'solution' ? 'in solution' : m.basis === 'fresh' || m.basis === 'dry' ? `${part && !m.as ? 'by ' : ''}${m.basis} weight` : m.basis
-  return <p className="range-num"><b>{pH && 'pH '}{span(m.min, m.max, m.typical)}{part && '%'}</b> <span className="data">{unit && `${unit}, `}{basis}</span><Cite of={m.claims} /></p>
+  const pH = m.unit === 'pH', part = m.unit === '%', unit = [!pH && !part && !m.what.toLowerCase().startsWith(m.unit.toLowerCase()) && m.unit, m.as && `as ${m.as}`].filter(Boolean).join(' ')
+  return <p className="range-num"><b>{pH && 'pH '}{span(m.min, m.max, m.typical)}{part && '%'}</b> <span className="data">{[unit, basisOf(m)].filter(Boolean).join(', ')}</span><Cite of={m.claims} /></p>
 }
+/** Measured ranges. Rows share an axis only when they share a unit and a substance. */
 function Ranges({ all }: { all: Measurement[] }) {
   const groups = useMemo(() => {
     const g = new Map<string, Measurement[]>()

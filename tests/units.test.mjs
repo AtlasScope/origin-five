@@ -1,7 +1,7 @@
 import test from 'node:test'
 import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
-import { bare, lower, num, span } from '../src/ui/num.ts'
+import { bare, basisOf, lower, num, span } from '../src/ui/num.ts'
 import { authored, curl, journal, measured, titled } from '../research/tools/compile.mjs'
 import { ROSTER } from '../src/data/roster.ts'
 
@@ -55,4 +55,12 @@ test('titles and names lose their catalog capitals and stray gaps', () => {
   assert.equal(titled('GRAS Notice 1144 as filed'), 'GRAS Notice 1144 as filed')
   assert.deepEqual(['REVILLA ESCOBAR K and others', 'BASSA L and FRANCIS F', 'EFSA Panel on Nutrition and others', 'Mes JJ and others', 'JECFA'].map(authored),
     ['Revilla Escobar K and others', 'Bassa L and Francis F', 'EFSA Panel on Nutrition and others', 'Mes JJ and others', 'JECFA'])
+})
+
+test('a basis is printed only where it says something about the number', () => {
+  const say = (unit, basis, what = 'Vitamin C', as = null) => basisOf({ unit, basis, what, as })
+  assert.deepEqual([say('mg/100 g', 'fresh'), say('%', 'dry'), say('%', 'dry', 'Phenolics', 'gallic acid'), say('µg/kg', 'not stated'), say('mg/L', 'solution'), say('ppm', 'as sold'), say('%', 'fresh', 'Aril as a share of the whole fruit')],
+    ['fresh weight', 'by dry weight', 'dry weight', 'basis not stated', 'in solution', 'as sold', 'by fresh weight'])
+  // "23 to 33% by dry weight" would read as the content of the pulp, when it is the share that survived.
+  assert.deepEqual([say('%', 'dry', 'Miraculin left in dried pulp after 5 min'), say('pH', 'fresh'), say('points of 9', 'as sold', 'Overall liking'), say('days', 'solution', 'Color half-life'), say('°C', 'solution'), say('g per 100 g oil', 'not stated')], ['', '', '', '', '', ''])
 })
