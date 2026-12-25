@@ -1,0 +1,220 @@
+{
+ "id": "breadfruit",
+ "date": "2026-12-25",
+ "claimsChecked": 164,
+ "sourcesOpened": 54,
+ "changes": [
+  {
+   "field": "measurements.fiber-flour, fiber-ecuador",
+   "was": "4.06 to 11.0 g per 100 g, two studies",
+   "now": "4.7 to 11.0 g per 100 g, four Trinidad cultivars",
+   "why": "The 4.06% figure sits in a table that names Ecuador’s crude fiber standard, which is a different test. Cutting it moves the snack’s low end from 0.9 to 1.04% of a Daily Value. That is a rounding edge, not a gain.",
+   "severity": "wrong"
+  },
+  {
+   "field": "safety: Lead and cadmium, measurements.lead, cadmium",
+   "was": "One flour lot held 0.085 mg/kg lead and 0.012 mg/kg cadmium",
+   "now": "No usable result for the flour. Ask for results on each lot",
+   "why": "The table’s title says flour, but its note says the tests were run on a corn flake recipe.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.snack.handling, measurements.flake-water",
+   "was": "Flakes ended at 10.5 to 11.1% moisture, so plan a longer drying step",
+   "now": "Cut",
+   "why": "The three flake values are the same numbers the paper prints for its raw flour, and its methods say the flakes were dried to under 8%.",
+   "severity": "wrong"
+  },
+  {
+   "field": "behavior.taste, behavior.stability, safety: Oxalate",
+   "was": "The maker’s notice, the company",
+   "now": "The FDA notice, filed by a university lab",
+   "why": "A lab at the University of British Columbia filed the notice. No flour maker stands behind it, so a buyer has to check each supplier’s method.",
+   "severity": "wrong"
+  },
+  {
+   "field": "behavior.taste: fermented drink",
+   "was": "A version with less sugar tasted bitter and was liked least",
+   "now": "A version with 5% sugar and three times the culture tasted bitter and was liked least",
+   "why": "Another recipe with the same 5% sugar was not described as bitter. Sugar alone does not explain it.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.snack.function",
+   "was": "Corn flakes expanded up to 4.0 times and the best recipe scored 7.9 of 9",
+   "now": "Bread scored 5.42 against 6.46 with rice flour. Cookies scored 6.80 against 7.33 with plantain flour",
+   "why": "The flake study made no version without breadfruit, so it cannot show what the flour does. Two papers with a comparison can, and the other flour won in both.",
+   "severity": "overstated"
+  },
+  {
+   "field": "places: Manabí, behavior.processing, measurements.protein-flour",
+   "was": "Fruit flour with 3.42 to 10.12% protein",
+   "now": "3.24 to 5.5% protein. The flake study is left out and its seed step is disclosed",
+   "why": "The flake paper dips fruit pulp but also says seeds were roasted, peeled and chopped. Its protein is about twice what other labs found.",
+   "severity": "overstated"
+  },
+  {
+   "field": "measurements.swell-left, behavior.stability, briefs.snack.stability",
+   "was": "Stored flour lost a third of its swelling power",
+   "now": "It lost a third in 60 °C water and 3% in 80 °C water",
+   "why": "The record used only the coolest test in the table. Snacks are cooked far above 80 °C, where almost nothing was lost.",
+   "severity": "overstated"
+  },
+  {
+   "field": "hook",
+   "was": "Raw flour did not thicken room-temperature water at all",
+   "now": "Raw flour gave no thickness reading in water at 25 °C",
+   "why": "The table says not detected. A Pacific market study says raw flour does thicken cold water.",
+   "severity": "overstated"
+  },
+  {
+   "field": "compounds: Resistant starch, behavior.processing",
+   "was": "Extruded flour held 34 to 43%",
+   "now": "The range includes flour stripped of fat, protein or pectin",
+   "why": "The abstract gives one range for all the extruded lots, not for plain flour alone.",
+   "severity": "overstated"
+  },
+  {
+   "field": "compounds: Protein",
+   "was": "Holds every essential amino acid and digests better than wheat protein",
+   "now": "A 6 g dose brings less than half a gram",
+   "why": "A serving holds a third of a gram at most, so praise for its quality misleads.",
+   "severity": "overstated"
+  },
+  {
+   "field": "supply: American Samoa",
+   "was": "Grew almost 2.5 million pounds in 2023",
+   "now": "Grew almost 2.5 million pounds and sold less than 5%",
+   "why": "The same news report says so. Fruit eaten at home is not supply.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.objection, briefs.snack.pilot, behavior.taste, summary",
+   "was": "A bland starch, so why not rice, corn or cassava?",
+   "now": "108 people scored gluten-free bread higher with rice flour. The pilot now tests against rice flour",
+   "why": "The largest taste test we found was not in the record, and it went against the plant.",
+   "severity": "missing"
+  },
+  {
+   "field": "human: 2006 glycemic index test, safety: Blood sugar claims",
+   "was": "The abstract does not give breadfruit’s own score",
+   "now": "Boiled 47 and roasted 72, in ten people",
+   "why": "The full paper is free to read. Roasting moved the food from low to high on the authors’ own scale.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: Seeds in the flour",
+   "was": "Not covered",
+   "now": "Buy flour made from the flesh only",
+   "why": "A 1995 rat study called raw seeds of this species toxic. The FDA notice disputes the species and the size of the study, but the letter covers flesh only.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: Germs in stored flour",
+   "was": "Not covered",
+   "now": "Mold rose from near zero to 1,700 per gram in foil after 16 weeks",
+   "why": "The storage paper also counted mold and bacteria. Both rose in every kind of pack.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie.stability",
+   "was": "No storage test, only a guess from paste that cools",
+   "now": "Still not measured in a drink. Two lab signs of firming in the cold are added",
+   "why": "A paper already in the record held cooked paste at 4 °C for 7 days. A 2026 abstract found that breadfruit gels firm faster than banana gels.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie.function, briefs.smoothie.pilot",
+   "was": "Compared with wheat flour only",
+   "now": "Compared with banana flour too, and the pilot now has a rival",
+   "why": "Banana flour was in the same table and is what a buyer would use instead.",
+   "severity": "minor"
+  },
+  {
+   "field": "supply: flour",
+   "was": "No commercial plant in the Pacific island countries",
+   "now": "Small lots on sale in Samoa and Fiji, but no commercial processing",
+   "why": "The same 2018 study describes the flour on store shelves in both countries.",
+   "severity": "minor"
+  },
+  {
+   "field": "searches",
+   "was": "17 records for the human search without field tags",
+   "now": "47 records, mostly on jackfruit. Four searches for bad news added",
+   "why": "We reran 17 of the 20 logged searches. Only this count was off.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A 2018 gluten-free bread study with 108 tasters. Bread with 20% breadfruit flour scored 5.42 of 9 and bread with rice flour scored 6.46. The authors advise 20% or less.",
+   "claims": [
+    "gb-n",
+    "gb-like",
+    "gb-pref",
+    "gb-rice",
+    "gb-20"
+   ]
+  },
+  {
+   "text": "Evidence in the plant’s favor: a 2022 abstract says gluten-free muffins made with breadfruit flour were liked better than rice muffins. It gives no scores.",
+   "claims": [
+    "mu-like"
+   ]
+  },
+  {
+   "text": "A 2026 abstract that compares breadfruit flour with banana flour. Breadfruit needs twice as much to set a gel. Its gels are stiffer at equal strength and firm faster.",
+   "claims": [
+    "ge-4",
+    "ge-thick",
+    "ge-fast"
+   ]
+  },
+  {
+   "text": "Roasted breadfruit scored 72 on the glycemic index in ten people. Boiled breadfruit scored 47.",
+   "claims": [
+    "g6-row",
+    "g6-low",
+    "g6-high"
+   ]
+  },
+  {
+   "text": "A 1995 rat study that calls raw Artocarpus altilis seeds toxic, and the FDA notice’s reply.",
+   "claims": [
+    "sd-toxic",
+    "sd-raw",
+    "no-seedless",
+    "no-rats"
+   ]
+  },
+  {
+   "text": "Mold and bacteria counts, and the 80 °C swelling test, in a storage paper the record already cited.",
+   "claims": [
+    "pk-germs",
+    "pk-mold",
+    "pk-80"
+   ]
+  },
+  {
+   "text": "A pasta made with the flour was acceptable to 80.3% of 71 tasters. It was not compared with another pasta.",
+   "claims": [
+    "pa-like",
+    "pa-mix",
+    "pa-tap"
+   ]
+  },
+  {
+   "text": "One trial in Samoa used 12 kg of fruit for each kg of flour. A Trinidad lab turned 19.5 to 34.0% of whole fruit into flour.",
+   "claims": [
+    "pa-12",
+    "br-yield-jm"
+   ]
+  },
+  {
+   "text": "The 2018 Pacific study also says imported gluten-free flours cost less than breadfruit flour. We left that out of the record because the protocol bars prices.",
+   "claims": []
+  }
+ ],
+ "doubt": "In the one large head-to-head taste test, 108 people liked gluten-free bread less with 20% breadfruit flour than with rice flour. No study shows what the flour adds to a crisp snack or a cold smoothie.",
+ "verdict": "weaker than claimed"
+}
