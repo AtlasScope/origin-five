@@ -1,0 +1,36 @@
+<!doctype html><meta charset=utf8><style>body{margin:0;background:#e9e5d8}canvas{display:block}</style><canvas id=c></canvas><script type=module>
+const q=new URLSearchParams(location.search),name=q.get('n')||'lime',W=+q.get('w')||390,A=+q.get('a')||.6,cell=+q.get('cell')||2.6,cv=document.getElementById('c'),d=devicePixelRatio
+cv.width=W*d;cv.height=W*A*d;cv.style.width=W+'px'
+const gl=cv.getContext('webgl2',{antialias:false,preserveDrawingBuffer:true})
+const vs=`#version 300 es
+in vec2 a;out vec2 v;void main(){v=a*.5+.5;gl_Position=vec4(a,0,1);}`
+const fs=`#version 300 es
+precision highp float;in vec2 v;out vec4 o;uniform sampler2D uW,uR,uL;uniform vec2 uS;uniform float uC,uD;uniform vec2 uLight;
+const vec3 PAPER=vec3(.914,.898,.847),INK=vec3(.13,.115,.10);
+float h(vec2 p){vec3 q=fract(vec3(p.xyx)*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+vec2 h2(vec2 p){return vec2(h(p),h(p+17.3));}
+float n(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+float fb(vec2 p){return n(p)*.5+n(p*2.1+3.)*.3+n(p*4.3+9.)*.2;}
+float dens(vec2 uv,out vec2 tg,out float body){vec4 w=texture(uW,uv);vec3 r=texture(uR,uv).rgb;body=w.a;vec2 nn=r.rg*2.-1.;float nl=dot(nn,uLight)-dot(nn,vec2(-.58,.58));
+ float T=clamp(r.b+nl*.42*body,0.,1.);float l=dot(w.rgb,vec3(.3,.59,.11));tg=normalize(vec2(-nn.y,nn.x)+vec2(1e-4,2e-4));
+ float dB=1.-smoothstep(.0,.86,T*(.70+.46*l));float dS=(1.-r.b)*.62;return mix(dS,dB,step(.5,body));}
+void main(){vec2 p=vec2(v.x,1.-v.y)*uS;vec2 uv=vec2(v.x,1.-v.y);float aa=.55/uD;
+ vec4 w=texture(uW,uv);vec3 r=texture(uR,uv).rgb;float L=texture(uL,uv).r;float body=smoothstep(.35,.65,w.a);
+ vec2 g=p/uC;vec2 ci=floor(g);float ink=0.;
+ for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 c=ci+vec2(i,j);vec2 jt=(h2(c)-.5)*.62;vec2 cc=(c+.5+jt)*uC;vec2 cu=cc/uS;vec2 tg;float b;float D=dens(cu,tg,b);
+  float keep=step(h(c+5.7),smoothstep(.03,.34,D));float rad=uC*(.13+.47*pow(D,.95))*keep;float an=mix(1.,1.75,smoothstep(.12,.5,D)*b)*1.;vec2 e=p-cc;vec2 q=vec2(dot(e,tg),dot(e,vec2(-tg.y,tg.x)));q.x/=an;q.y*=mix(1.,1.12,b);
+  ink=max(ink,smoothstep(rad+aa,rad-aa,length(q))*step(.001,rad));}
+ float T=r.b;vec2 nn=r.rg*2.-1.;T=clamp(T+(dot(nn,uLight)-dot(nn,vec2(-.58,.58)))*.3*w.a,0.,1.);
+ float gr=fb(p*.05)*.5+fb(p*.55)*.5;float hi=smoothstep(.80,1.0,T);float ws=(.90+.30*(gr-.5))*(1.-hi*.62*(.25+.75*dot(w.rgb,vec3(.3,.59,.11))));
+ float pool=1.-smoothstep(.5,1.,textureLod(uW,uv,3.5).a);ws+=pool*.16;
+ vec3 pig=pow(w.rgb,vec3(.66));vec3 paper=PAPER*(1.+.022*(fb(p*.9)-.5)+.012*(n(p*3.)-.5));vec3 col=mix(paper,paper*pig*1.12,clamp(ws,0.,1.)*body);
+ vec3 inkB=mix(INK,w.rgb*.34,.72);vec3 ic=mix(INK*1.25,inkB,body);col=mix(col,ic,ink*mix(.42,.80,body));
+ float ln=smoothstep(.34,.95,L*(.80+.40*fb(p*.22)));col=mix(col,mix(INK,w.rgb*.25,.4),ln*.82);
+ o=vec4(col,1);}`
+const sh=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);if(!gl.getShaderParameter(x,gl.COMPILE_STATUS))document.title='ERR '+gl.getShaderInfoLog(x);return x}
+const pr=gl.createProgram();gl.attachShader(pr,sh(gl.VERTEX_SHADER,vs));gl.attachShader(pr,sh(gl.FRAGMENT_SHADER,fs));gl.linkProgram(pr);gl.useProgram(pr)
+const b=gl.createBuffer();gl.bindBuffer(gl.ARRAY_BUFFER,b);gl.bufferData(gl.ARRAY_BUFFER,new Float32Array([-1,-1,3,-1,-1,3]),gl.STATIC_DRAW);const al=gl.getAttribLocation(pr,'a');gl.enableVertexAttribArray(al);gl.vertexAttribPointer(al,2,gl.FLOAT,false,0,0)
+const tex=async(u,i,s)=>{const im=await createImageBitmap(await(await fetch(u)).blob(),{premultiplyAlpha:'none',colorSpaceConversion:'none'});const t=gl.createTexture();gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,t);gl.texImage2D(gl.TEXTURE_2D,0,gl.RGBA,gl.RGBA,gl.UNSIGNED_BYTE,im);gl.generateMipmap(gl.TEXTURE_2D);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR_MIPMAP_LINEAR);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_S,gl.CLAMP_TO_EDGE);gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_WRAP_T,gl.CLAMP_TO_EDGE);gl.uniform1i(gl.getUniformLocation(pr,s),i)}
+await Promise.all([tex(name+'.wash.webp',0,'uW'),tex(name+'.relief.webp',1,'uR'),tex(name+'.line.webp',2,'uL')])
+const U=n=>gl.getUniformLocation(pr,n);gl.viewport(0,0,cv.width,cv.height);gl.uniform2f(U('uS'),W,W*A);gl.uniform1f(U('uC'),cell);gl.uniform1f(U('uD'),d);gl.uniform2f(U('uLight'),+(q.get('lx')||-.58),+(q.get('ly')||.58));gl.drawArrays(gl.TRIANGLES,0,3);document.title=document.title.startsWith('ERR')?document.title:'ok'
+</script>
