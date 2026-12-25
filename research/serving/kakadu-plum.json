@@ -5,47 +5,36 @@
   "vitc-powder": "powder",
   "vitc-seeded": {
    "form": "powder",
-   "moisture": 5
+   "moisture": 6
   },
   "fiber": {
    "form": "powder",
-   "moisture": 5
+   "moisture": 6
   }
  },
  "supplyGrade": "C",
- "supplyWhy": "Australia's trade agency reported one alliance's harvest. The published national totals conflict, and none is an official count.",
+ "supplyWhy": "Agency statements and one alliance's harvest. No official national tonnage.",
  "briefs": {
   "sparkling": {
    "marks": [
     {
      "grams": 0.5,
      "kind": "rule",
-     "label": "Daily amount a Swiss review accepted",
-     "text": "A June 2026 Swiss review saw no safety concern at about 0.5 g a day for an adult, stirred into water or food. It is not a US clearance, and a higher dose needs its own review.",
+     "label": "Swiss reviewers' adult daily amount",
+     "text": "In June 2026 Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. They said a higher dose needs its own review.",
      "claims": [
       "ch-dose",
       "ch-higher"
      ]
-    },
-    {
-     "grams": 1,
-     "kind": "process",
-     "label": "Serving cited in a 2020 paper",
-     "text": "A 2020 analysis cites 1 g a day as the suggested serving and works out 14.2 mg of oxalate in it. That is twice what the Swiss reviewers looked at.",
-     "claims": [
-      "ox-serve",
-      "ch-dose"
-     ]
     }
    ],
    "look": {
-    "hex": "#efe7cb",
-    "word": "Very pale straw",
-    "basis": "reported",
-    "text": "The Swiss file calls the powder cream to yellowish. The one prototype soda was filtered, so ours is drawn clear.",
+    "hex": "#e9e2c4",
+    "word": "Pale straw, may be hazy",
+    "basis": "drawn",
+    "text": "Nobody has published the color of a drink made with this powder alone. The powder itself is described as cream to yellowish.",
     "claims": [
-     "ch-look",
-     "drink-made"
+     "ch-look"
     ]
    }
   },
@@ -54,29 +43,19 @@
     {
      "grams": 0.5,
      "kind": "rule",
-     "label": "Daily amount a Swiss review accepted",
-     "text": "The June 2026 Swiss review names protein shakes. It saw no safety concern at about 0.5 g a day for an adult. It is not a US clearance, and a higher dose needs its own review.",
+     "label": "Swiss reviewers' adult daily amount",
+     "text": "In June 2026 Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. They said a higher dose needs its own review.",
      "claims": [
       "ch-dose",
       "ch-higher"
      ]
-    },
-    {
-     "grams": 1,
-     "kind": "process",
-     "label": "Serving cited in a 2020 paper",
-     "text": "A 2020 analysis cites 1 g a day as the suggested serving and works out 14.2 mg of oxalate in it. That is twice what the Swiss reviewers looked at.",
-     "claims": [
-      "ox-serve",
-      "ch-dose"
-     ]
     }
    ],
    "look": {
-    "hex": "#ecdcae",
-    "word": "Set by the fruit",
+    "hex": "#e8dcb8",
+    "word": "Cream, color of the base",
     "basis": "drawn",
-    "text": "Half a gram of cream-colored powder would not color 240 g of smoothie. Drawn as a pale fruit base.",
+    "text": "Nobody has published a smoothie made with this powder. The powder is cream to yellowish, so the base should set the color.",
     "claims": [
      "ch-look"
     ]
@@ -85,21 +64,31 @@
   "snack": {
    "marks": [
     {
+     "grams": 0.2,
+     "kind": "rule",
+     "label": "Covers a young child's vitamin C",
+     "text": "Swiss reviewers say 0.1 to 0.2 g covers the 30 mg of vitamin C a child needs each day at ages 4 to 6. They do not recommend the powder for children.",
+     "claims": [
+      "ch-kid",
+      "ch-child"
+     ]
+    },
+    {
      "grams": 0.5,
      "kind": "rule",
-     "label": "Daily amount a Swiss review accepted",
-     "text": "The June 2026 Swiss review names muesli. It saw no safety concern at about 0.5 g a day for an adult and does not recommend the powder for children. It is not a US clearance.",
+     "label": "Swiss reviewers' adult daily amount",
+     "text": "In June 2026 Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. They said a higher dose needs its own review.",
      "claims": [
       "ch-dose",
-      "ch-child"
+      "ch-higher"
      ]
     }
    ],
    "look": {
-    "hex": "#dcbf8c",
-    "word": "Baked, with a cream dust",
+    "hex": "#d9b77c",
+    "word": "Baked gold, pale dusting",
     "basis": "drawn",
-    "text": "Drawn as a plain baked cracker. The powder is cream to yellowish, and we found no color reading for a snack dusted with it.",
+    "text": "Nobody has published a snack made with this powder. The powder is cream to yellowish, so a dusting should barely show.",
     "claims": [
      "ch-look"
     ]

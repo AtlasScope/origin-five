@@ -6,17 +6,20 @@
  "family": "Rosaceae",
  "foodPart": "Fruit",
  "hook": {
-  "text": "Sterilized pouches of concentrated Roxburgh rose juice still swell in storage. A 2026 study blames vitamin C breaking down into gas, not microbes.",
+  "text": "Sterilized pouches of concentrated Roxburgh rose juice still swell in storage. A study that held the juice at 50 °C blames vitamin C turning into gas, not microbes.",
   "claims": [
    "g-sterile",
+   "g-50",
    "g-why",
    "g-new"
   ]
  },
  "summary": {
-  "text": "The prickly yellow fruit of a rose farmed mostly in Guizhou, China, where it is called cili. Ripe fruit of one variety held 1,440 mg of vitamin C per 100 g, sixteen times the Daily Value. The juice is sour and drying. Heat and storage destroy much of the vitamin. We found no US document that clears the juice as a food ingredient.",
+  "text": "The prickly yellow fruit of a rose farmed mostly in Guizhou, China, where it is called cili. By HPLC, ripe fruit held 1,089 to 1,762 mg of vitamin C per 100 g, at least twelve times the Daily Value. The juice is sour and drying. Heat and storage destroy much of the vitamin. We found no US document that clears the juice as a food ingredient.",
   "claims": [
-   "v-hplc",
+   "gn-low",
+   "gn-hi",
+   "gn-how",
    "dv",
    "g-where",
    "n-gelao",
@@ -26,7 +29,8 @@
    "h-raw",
    "p-heat",
    "us-none",
-   "us-hips"
+   "us-hips",
+   "p-lost"
   ]
  },
  "otherNames": [
@@ -190,8 +194,11 @@
    "signature": true,
    "claims": [
     "v-hplc",
+    "gn-hi",
     "j-apple",
-    "h-raw"
+    "ap-dose",
+    "h-raw",
+    "p-lost"
    ]
   },
   {
@@ -208,13 +215,14 @@
   },
   {
    "name": "Superoxide dismutase (SOD)",
-   "job": "An enzyme featured in cili products. Heating or a month of storage cuts its activity in juice.",
+   "job": "An enzyme featured in cili products. Strong heat, or a month at 4 °C, cuts its activity in cili juice and drinks.",
    "pubchemCid": null,
    "signature": true,
    "claims": [
     "o97-what",
     "p-heat",
     "p-hpp",
+    "p-days",
     "h-sod"
    ]
   },
@@ -249,7 +257,7 @@
    "typical": null,
    "unit": "mg/100 g",
    "basis": "as sold",
-   "n": "7 juices from Guizhou, made July to November 2020",
+   "n": "7 juices from Guizhou, made July to November 2020. The test date is not given",
    "method": "HPLC",
    "year": 2023,
    "converted": "Table 3 gives 752.47 and 1,996.29 mg per 100 mL. We divided by 1.04 g per mL, our estimate of the juice’s density.",
@@ -259,23 +267,6 @@
     "j-rule",
     "j-label",
     "j-date"
-   ]
-  },
-  {
-   "id": "vitc-juice-apple",
-   "what": "Vitamin C in cili juice",
-   "nutrient": "vitaminC",
-   "form": "cili juice used to stop apple juice browning",
-   "subject": "whole food",
-   "min": null,
-   "max": null,
-   "typical": 1.67,
-   "unit": "g/100 g",
-   "basis": "not stated",
-   "method": "Not stated in the abstract",
-   "year": 2021,
-   "claims": [
-    "j-apple"
    ]
   },
   {
@@ -293,6 +284,24 @@
    "year": 2022,
    "claims": [
     "j-five"
+   ]
+  },
+  {
+   "id": "vitc-juice-uht",
+   "what": "Vitamin C in UHT-treated cili juice",
+   "nutrient": "vitaminC",
+   "form": "juice from pulped, filtered fruit, UHT treated and aseptically filled",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 1724.75,
+   "unit": "mg/100 g",
+   "basis": "not stated",
+   "method": "Not stated in the paper",
+   "year": 2023,
+   "claims": [
+    "sr-c",
+    "sr-uht"
    ]
   },
   {
@@ -366,19 +375,49 @@
    "id": "vitc-fruit-hplc",
    "what": "Vitamin C in ripe fruit, HPLC",
    "nutrient": "vitaminC",
-   "form": "ripe fruit flesh, variety Guinong 5",
+   "form": "ripe fruit, variety Guinong 5 where named",
    "subject": "whole food",
-   "min": null,
-   "max": null,
-   "typical": 1440.2,
+   "min": 1089,
+   "max": 1762,
+   "typical": null,
    "unit": "mg/100 g",
    "basis": "fresh",
    "method": "HPLC",
-   "year": 2022,
+   "year": 2025,
    "claims": [
+    "gn-low",
+    "gn-hi",
+    "gn-3yr",
+    "gn-top",
+    "gn-how",
     "v-hplc",
     "v-hplc-how",
     "v-hplc-var"
+   ],
+   "n": "5 values from 2 papers, one of them a three-year average"
+  },
+  {
+   "id": "vitc-fruit-titration",
+   "what": "Vitamin C in ripe fruit, titration",
+   "nutrient": "vitaminC",
+   "form": "ripe fruit: Guinong 5, stored frozen (low), and Guinong 9 (high)",
+   "subject": "whole food",
+   "min": 2075,
+   "max": 2274.6,
+   "typical": null,
+   "unit": "mg/100 g",
+   "basis": "fresh",
+   "n": "2 papers",
+   "method": "2,6-dichloroindophenol titration",
+   "year": 2025,
+   "claims": [
+    "p-fruit",
+    "p-titr",
+    "p-var",
+    "p-frozen",
+    "gn9",
+    "gn9-how",
+    "gn9-var"
    ]
   },
   {
@@ -439,7 +478,8 @@
    "claims": [
     "v-cold",
     "v-cold-unit",
-    "v-cold-ripe"
+    "v-cold-ripe",
+    "v-cold-days"
    ]
   },
   {
@@ -481,7 +521,7 @@
   {
    "id": "vitc-heat",
    "what": "Vitamin C left after heating raw juice",
-   "form": "raw cili juice, no additives",
+   "form": "cili juice diluted 1 to 1 with water, no additives",
    "subject": "whole food",
    "min": 16.73,
    "max": 30.86,
@@ -492,14 +532,15 @@
    "method": "Low: 50 h at 45 °C. High: 6 h at 45 °C. Typical: 30 min at 100 °C",
    "year": 2011,
    "claims": [
-    "h-raw"
+    "h-raw",
+    "h-dil"
    ]
   },
   {
    "id": "vitc-month",
    "what": "Vitamin C left after 30 days at 4 °C",
-   "form": "cili juice, heated or pressure treated",
-   "subject": "whole food",
+   "form": "sweetened drink, 45% half-strength cili juice, pH 3.39",
+   "subject": "finished serving",
    "min": 28.35,
    "max": 52.8,
    "typical": null,
@@ -511,14 +552,17 @@
     "p-heat",
     "p-hpp",
     "p-how",
-    "p-days"
+    "p-days",
+    "p-half",
+    "p-mix",
+    "p-ph"
    ]
   },
   {
    "id": "sod-month",
    "what": "SOD activity left after 30 days at 4 °C",
-   "form": "cili juice, heated or pressure treated",
-   "subject": "whole food",
+   "form": "sweetened drink, 45% half-strength cili juice, pH 3.39",
+   "subject": "finished serving",
    "min": 41.65,
    "max": 64.49,
    "typical": null,
@@ -530,16 +574,19 @@
     "p-heat",
     "p-hpp",
     "p-how",
-    "p-days"
+    "p-days",
+    "p-half",
+    "p-mix",
+    "p-ph"
    ]
   },
   {
    "id": "sod-fruit",
    "what": "SOD activity in ripe fruit",
-   "form": "ripe fruit, variety Guinong 5, three studies",
+   "form": "ripe fruit, variety Guinong 5, four studies",
    "subject": "whole food",
    "min": 376.95,
-   "max": 1080.86,
+   "max": 2003.19,
    "typical": null,
    "unit": "U/g",
    "basis": "fresh",
@@ -548,7 +595,9 @@
    "claims": [
     "o20-lo",
     "o21-hi",
-    "sod-ripe"
+    "sod-ripe",
+    "p-fruit",
+    "p-var"
    ]
   },
   {
@@ -671,7 +720,7 @@
     ]
    },
    {
-    "text": "Stored juice browns. A 2023 study ranked sugar reactions as the main cause, ahead of vitamin C breakdown and phenols.",
+    "text": "Stored juice browns. A 2023 study ranked sugar reactions as the main cause, ahead of vitamin C breakdown and phenols. Its abstract does not give the storage time or temperature.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -680,12 +729,26 @@
     ]
    },
    {
-    "text": "Heating makes browning worse. Juice held at 90 °C for 15 minutes browned more than juice treated at 500 MPa.",
-    "subject": "whole food",
+    "text": "Heat browns it too. A cili drink at pH 3.39 turned browner after 15 minutes at 90 °C, but not after 500 MPa. Over 30 days at 4 °C, both versions then lost brown color.",
+    "subject": "finished serving",
     "level": "process",
     "claims": [
-     "p-brown",
-     "p-how"
+     "p-dark",
+     "p-how",
+     "p-ph",
+     "p-pale",
+     "p-days",
+     "p-brown"
+    ]
+   },
+   {
+    "text": "A 2005 patent application for a soda with 3% cili juice calls for a golden yellow or brown drink. That is the applicant’s target, not a reading.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "pat-mix",
+     "pat-co2",
+     "pat-color"
     ]
    }
   ],
@@ -738,63 +801,98 @@
     ]
    },
    {
-    "text": "A lab recipe put 0.06 g of cili powder in a 1 g fizzing tablet and reported good fizz. It is the closest thing to a carbonated recipe we could open.",
+    "text": "A lab recipe put 0.06 g of cili powder in a 1 g fizzing tablet and reported good fizz. A 2005 patent application describes a carbonated drink with 3% cili juice and allows a little pulp sediment.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "tb-mix",
-     "tb-fizz"
+     "tb-fizz",
+     "pat-mix",
+     "pat-co2",
+     "pat-look"
     ]
    }
   ],
   "stability": [
    {
-    "text": "Raw juice kept 31% of its vitamin C after 6 hours at 45 °C, and 28% after 30 minutes at 100 °C.",
+    "text": "Cili juice diluted 1 to 1 with water kept 31% of its vitamin C after 6 hours at 45 °C, and 28% after 30 minutes at 100 °C.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "h-raw"
+     "h-raw",
+     "h-dil"
     ]
    },
    {
-    "text": "After 30 days at 4 °C, juice treated at 500 MPa kept 53% of its vitamin C. Juice heated to 90 °C kept 28%. At least one author works for a cili juice maker.",
-    "subject": "whole food",
+    "text": "A sweetened cili drink at pH 3.39 was kept in small PET bottles at 4 °C for 30 days. It held 53% of its vitamin C after 500 MPa, and 28% after 90 °C. Heating alone took only 19%. At least one author works for a cili juice maker.",
+    "subject": "finished serving",
     "level": "process",
     "claims": [
-     "p-hpp",
-     "p-heat",
+     "p-mix",
+     "p-half",
+     "p-ph",
+     "p-pet",
      "p-how",
      "p-days",
+     "p-hpp",
+     "p-heat",
+     "p-first",
      "p-maker"
     ]
    },
    {
-    "text": "Sterilized pouches of concentrated juice swelled in storage. The authors trace the gas to vitamin C breaking down. A higher pH and cooler storage reduced it.",
+    "text": "Sterilized pouches of concentrated juice swell in storage. A study that held the juice at 50 °C traces the gas to vitamin C breaking down. A higher pH and cooler storage reduced it.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "g-sterile",
+     "g-50",
      "g-why",
      "g-fix"
     ]
    },
    {
-    "text": "Raw juice packs can also swell because of microbes. One Bacillus strain taken from swollen packs survived 20 minutes at up to 80 °C.",
+    "text": "Microbes may swell raw juice packs too. One Bacillus strain from swollen packs survived 20 minutes at up to 80 °C. The authors say more tests are needed before calling it the cause.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "bac-swell",
-     "bac-heat"
+     "bac-gas",
+     "bac-heat",
+     "bac-cause"
     ]
    },
    {
-    "text": "The SOD enzyme is tough once purified. It lost nothing below 80 °C or in simulated stomach fluid. In whole juice, 42% of the activity was left after heating and 30 days at 4 °C, and 64% after pressure.",
+    "text": "In unheated raw juice seeded with that strain, vitamin C fell slowly over 28 days at 4 °C, and faster at 25 °C.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "bac-raw",
+     "bac-inoc",
+     "bac-days",
+     "bac-cold",
+     "bac-warm"
+    ]
+   },
+   {
+    "text": "The bottle counts. At 4 °C, a cili drink held about 10% more vitamin C in PEN/PET bottles than in plain PET. The study also stored bottles at 25, 37 and 55 °C, but its abstract gives no loss figures.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "bt-gain",
+     "bt-temps"
+    ]
+   },
+   {
+    "text": "The SOD enzyme is tough once purified. It lost nothing below 80 °C or in simulated stomach fluid. In a cili drink at pH 3.39, 42% of the activity was left after heating and 30 days at 4 °C, and 64% after pressure.",
     "subject": "extract",
     "level": "in vitro",
     "claims": [
      "sod-pure",
+     "p-ph",
      "p-heat",
-     "p-hpp"
+     "p-hpp",
+     "p-days"
     ]
    },
    {
@@ -803,7 +901,8 @@
     "level": "process",
     "claims": [
      "v-cold",
-     "v-cold-unit"
+     "v-cold-unit",
+     "v-cold-days"
     ]
    },
    {
@@ -837,12 +936,26 @@
     ]
    },
    {
-    "text": "Lactic fermentation was gentler. A drink with 30% cili juice kept more than 90% of its vitamin C.",
+    "text": "One fermented drink came through well. UHT juice with 1,725 mg of vitamin C per 100 g was cut with 4 volumes of water, pasteurized and fermented at 32 °C for 64.5 hours. It ended at 376 mg, no less than dilution alone would leave.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "sr-c",
+     "sr-uht",
+     "sr-dil",
+     "sr-ferm"
+    ]
+   },
+   {
+    "text": "Lactic fermentation was gentler. A drink with 30% cili juice kept more than 90% of its vitamin C in that step, and yogurt showed no significant change in 9.5 hours. Before that, two days with a mushroom culture cost the drink about 20% on day one.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
      "d30-keep",
-     "d30-mix"
+     "d30-mix",
+     "d30-tv",
+     "d30-tvl",
+     "y11-keep"
     ]
    },
    {
@@ -885,14 +998,14 @@
   {
    "subject": "whole food",
    "controlled": true,
-   "design": "Randomized, double-blind, placebo-controlled, parallel groups",
+   "design": "Randomized, double-blind, placebo-controlled, parallel groups. 84 of 92 finished",
    "n": 84,
    "population": "Adults aged 30 to 65 in China with arsenic poisoning from coal smoke",
    "dose": "20 mL of cili juice a day, the dose on the label",
    "duration": "90 days",
    "outcome": "Metals and minerals in hair",
    "result": "mixed",
-   "text": "Arsenic, aluminum and cadmium in hair fell and selenium rose, compared with placebo. The abstract says low copper was corrected, but the results say copper fell. The authors have no evidence that symptoms improve. The juice maker also made the placebo. Of 92 people, 84 finished.",
+   "text": "Against placebo, arsenic, aluminum and cadmium in hair fell and selenium rose. Copper fell, but the abstract says it recovered. The authors have no evidence that symptoms improve. The juice maker made the placebo. A second paper, apparently on the same 92 people, was retracted.",
    "claims": [
     "hr-how",
     "hr-dose",
@@ -903,7 +1016,10 @@
     "hr-rose",
     "hr-abs",
     "hr-not",
-    "hr-plc"
+    "hr-plc",
+    "hr-village",
+    "rt-same",
+    "rt-notice"
    ]
   },
   {
@@ -916,7 +1032,7 @@
    "duration": "Three months",
    "outcome": "Inflammation markers made by blood immune cells",
    "result": "favorable",
-   "text": "Of 106 patients assigned, 89 finished. The juice group had fewer Th17 immune cells and less IL-17 and IL-6. The authors call the evidence limited. The same team ran the hair trial above, and a later paper puts its 46 juice patients in the same village. Some people may be in both.",
+   "text": "Of 106 patients assigned, 89 finished. The juice group had fewer Th17 immune cells and less IL-17 and IL-6. The authors call the evidence limited. A 2024 paper on 46 juice and 43 placebo patients looks like this same trial. The same team ran the hair trial in the same village.",
    "claims": [
     "t17-n",
     "t17-end",
@@ -925,7 +1041,30 @@
     "mb-dose",
     "mb-n",
     "mb-village",
-    "hr-village"
+    "hr-village",
+    "hv-n"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Randomized by village into three pairs of herbal medicines. No untreated group",
+   "n": 1480,
+   "population": "Patients in China with skeletal fluorosis",
+   "dose": "Concentrated cili juice plus a herbal medicine, Gusongbao. The paper gives no juice amount",
+   "duration": "Three months",
+   "outcome": "Grade of bone disease, pain, blood pressure and blood fats",
+   "result": "null",
+   "text": "The disease grade did not differ between groups. It did not improve in 72.9% of the cili group, against 72.0% and 70.7%. Diastolic blood pressure and pain each fell more than in one other group. Cili always came with the medicine, so its own effect is unknown.",
+   "claims": [
+    "fl-n",
+    "fl-arm",
+    "fl-mix",
+    "fl-form",
+    "fl-tab",
+    "fl-bp",
+    "fl-pain",
+    "fl-out"
    ]
   },
   {
@@ -966,7 +1105,7 @@
   {
    "subject": "extract",
    "controlled": true,
-   "design": "Randomized, placebo-controlled, blinded",
+   "design": "Randomized, placebo-controlled, single-blind",
    "n": 60,
    "population": "Healthy women in China aged 30 to 50",
    "dose": "200 mg of cili fruit extract plus 150 mg of cherry blossom extract a day",
@@ -980,7 +1119,8 @@
     "sk-up",
     "sk-plc",
     "sk-emp",
-    "sk-coi"
+    "sk-coi",
+    "sk-blind"
    ]
   },
   {
@@ -1076,30 +1216,66 @@
   },
   {
    "topic": "Fungicide residues",
-   "text": "Field trials left up to 1.84 mg/kg of triadimefon and 1.76 mg/kg of kresoxim-methyl. One team proposed a limit of 0.5 mg/kg for the first. Ask for a residue test on each lot.",
+   "text": "Field trials left up to 1.84 mg/kg of triadimefon and 1.76 mg/kg of kresoxim-methyl. One team proposed a limit of 0.5 mg/kg for the first. The other judged the second safe at the advised dose. Ask for a residue test on each lot.",
    "severity": "watch",
    "claims": [
     "tdf-res",
     "tdf-mrl",
-    "kres-res"
+    "kres-res",
+    "kr-ok"
+   ]
+  },
+  {
+   "topic": "Metals from the soil",
+   "text": "A 2026 study took 245 paired soil and fruit samples from 22 growing areas. All the fruit met national limits for lead and cadmium. Cadmium passed the soil screening level in 20.5% of soils, so the authors want it watched.",
+   "severity": "watch",
+   "claims": [
+    "hm-n",
+    "hm-ok",
+    "hm-soil",
+    "hm-watch"
+   ]
+  },
+  {
+   "topic": "Benzene from a preservative",
+   "text": "FDA says benzene can form at very low levels in some drinks that contain both benzoate and vitamin C, helped by heat and light. The one carbonated cili recipe we found uses sodium benzoate. A cili soda needs another way to stop spoilage.",
+   "severity": "watch",
+   "claims": [
+    "benz",
+    "benz-low",
+    "pat-mix",
+    "pat-co2"
    ]
   },
   {
    "topic": "Diluted or mislabeled juice",
-   "text": "A 2025 paper calls processed cili juice especially open to fraud. One drink in a 2023 survey held 12 mg of vitamin C per 100 mL and did not state its juice content.",
+   "text": "A 2025 paper calls processed cili juice open to fraud, yet its DNA test found cili in all five products it tried. In a 2023 survey, one drink held 12 mg of vitamin C per 100 mL and gave no juice share. One 100% juice had citric acid as its main acid.",
    "severity": "watch",
    "claims": [
     "fraud",
     "b-low",
-    "b-label"
+    "b-label",
+    "dna-all",
+    "dna-prim",
+    "j-label",
+    "j-citric"
    ]
   },
   {
    "topic": "Gaps in safety testing",
-   "text": "We found no toxicity or allergy study of the juice. The largest dose in a human study was 120 mL a day for one month, and its abstract does not mention side effects. An 8-week trial of a mixed drink with 100 mg of extract reported no adverse events.",
+   "text": "We found no toxicity or allergy study of the juice. The largest stated dose in people was 120 mL a day for one month, with no word on side effects in the abstract. A larger trial dropped 322 patients for side effects or other medicines and does not say how many took cili.",
    "severity": "note",
    "claims": [
     "s13-dose",
+    "fl-out",
+    "fl-mix"
+   ]
+  },
+  {
+   "topic": "Side effects of the extract",
+   "text": "An 8-week trial of a mixed drink with 100 mg of cili extract a day reported no adverse events.",
+   "severity": "note",
+   "claims": [
     "tr-ml",
     "tr-dose",
     "tr-safe"
@@ -1202,10 +1378,11 @@
  ],
  "supply": [
   {
-   "text": "Qiannan Prefecture in Guizhou reported 203,600 tonnes of fresh fruit in 2025 from about 34,200 hectares. A provincial trade group puts all of Guizhou at about 400,000 tonnes a year.",
+   "text": "Qiannan Prefecture in Guizhou reported 203,600 tonnes of fresh fruit in 2025 from about 34,200 hectares. A trade group puts Guizhou at about 400,000 tonnes a year. A 2026 paper says about 1 million for China, citing no statistics.",
    "claims": [
     "q-crop",
-    "g-crop"
+    "g-crop",
+    "bac-crop"
    ]
   },
   {
@@ -1229,15 +1406,15 @@
    "claims": [
     "g-season",
     "g-short",
-    "weight"
+    "weight",
+    "v-cold-days"
    ]
   },
   {
-   "text": "Exports look small. A provincial news report calls a shipment to Malaysia in October 2025 the first bulk export of cili juice in recent years. In the US we found two listings by online grocers.",
+   "text": "Reports on exports conflict. A provincial news report calls an October 2025 shipment to Malaysia the first bulk export of cili juice in recent years. A 2026 paper says about 70% of the raw juice is exported, citing no statistics.",
    "claims": [
     "g-export",
-    "us-weee",
-    "us-yami"
+    "bac-exp"
    ]
   },
   {
@@ -1275,16 +1452,18 @@
    "form": "juice",
    "job": "Tart fruit note with vitamin C",
    "use": {
-    "amount": 18,
-    "basis": "working assumption",
-    "text": "5% of the serving is our assumption. A still drink at pH 3.71 used 20% cili pulp with passion fruit. We found no carbonated recipe that states its juice share.",
+    "amount": 11,
+    "basis": "published formulation",
+    "text": "A 2005 patent application for a carbonated cili drink uses 3% juice, about 11 g in a 360 g can. It reports no taste or shelf test. A still drink at pH 3.71 used 20% cili pulp with passion fruit.",
     "claims": [
+     "pat-mix",
+     "pat-co2",
      "st-mix",
      "st-ph"
     ]
    },
    "function": {
-    "text": "In the weakest of seven juices tested, 18 g holds about 130 mg of vitamin C. If 28% survives, as in heated juice after 30 days at 4 °C, 37 mg is left, or 41% of the Daily Value. A Chinese maker has sold a cili sparkling water. We found no taste test of one.",
+    "text": "At 11 g, the weakest of seven juices tested brings about 80 mg of vitamin C. If 28% survives, as in a heated cili drink after 30 days at 4 °C, 23 mg is left, or 25% of the Daily Value. A Chinese maker has sold a cili sparkling water. We found no taste test of one.",
     "grade": "C",
     "claims": [
      "j-low",
@@ -1295,37 +1474,44 @@
     ]
    },
    "stability": {
-    "text": "Juice heated to 90 °C for 15 minutes kept 28% of its vitamin C after 30 days at 4 °C. Sterilized pouches of concentrate swelled as vitamin C turned into gas. Stored juice also browned and lost flavor. We found no test on a warm shelf in light.",
+    "text": "A cili drink at pH 3.39, heated to 90 °C for 15 minutes, kept 28% of its vitamin C after 30 days at 4 °C. Raw juice seeded with a gas-forming Bacillus lost it faster at 25 °C than at 4 °C. Sterilized concentrate swells as vitamin C turns to gas. We found no open test of a drink on a warm, lit shelf.",
     "grade": "C",
     "claims": [
+     "p-ph",
      "p-heat",
      "p-how",
      "p-days",
+     "bac-gas",
+     "bac-inoc",
+     "bac-days",
+     "bac-cold",
+     "bac-warm",
      "g-sterile",
-     "g-why",
-     "br-loss",
-     "br-why"
+     "g-why"
     ]
    },
    "handling": {
-    "text": "Expect haze and a drying taste. Raw juice lets 8% of light through. Fining with ginger protein raised that to 92% and removed 47% of the tannin, but it also took 24% of the vitamin C.",
+    "text": "Expect haze and a drying taste. Raw juice lets 8% of light through. Fining with ginger protein raised that to 92% and removed 47% of the tannin, but took 24% of the vitamin C. Leave out benzoate: with vitamin C, heat and light, it can form traces of benzene.",
     "grade": "C",
     "claims": [
      "clear",
-     "tan-ging"
+     "tan-ging",
+     "benz",
+     "benz-low"
     ]
    },
    "objection": {
-    "text": "Vitamin C is the reason to buy this fruit, and it is the part that fails here. Heat and a month of storage destroy most of it, and in concentrate the breakdown makes gas. No US document we found clears the juice.",
+    "text": "Vitamin C is the reason to buy this fruit, and it is the part that fails here. A heated cili drink lost 72% of it in a month, even at 4 °C, and in concentrate the breakdown makes gas. No US document we found clears the juice.",
     "claims": [
-     "p-heat",
+     "p-lost",
+     "p-days",
      "g-why",
      "us-hips",
      "us-none"
     ]
    },
    "alternative": "Lemon juice with added ascorbic acid. Acerola juice if the vitamin C has to come from fruit.",
-   "pilot": "Over 12 weeks at 25 °C in light, how much do vitamin C, color and bottle pressure change in a pH 3.2 sparkling drink with 5% cili juice?"
+   "pilot": "After 12 weeks at 25 °C in light, does a pH 3.2 sparkling drink with 3% cili juice still hold 18 mg of vitamin C per can, with no rise in bottle pressure?"
   },
   "smoothie": {
    "form": "juice",
@@ -1341,7 +1527,7 @@
     ]
    },
    "function": {
-    "text": "Yogurt with about 11% cili juice held 1.53 mg of vitamin C per gram, or 367 mg in 240 g. Twenty panelists who knew the fruit scored it 82 out of 100. At 14 g, even the weakest juice tested brings about 101 mg. In apple juice, 0.25 to 1.25% cili juice slowed browning.",
+    "text": "Yogurt with about 11% cili juice, fermented first with a mushroom culture, held 1.53 mg of vitamin C per gram, or 367 mg in 240 g. Twenty panelists who knew the fruit scored it 82 out of 100. At 14 g, even the weakest juice tested brings about 101 mg.",
     "grade": "B",
     "claims": [
      "y11-vitc",
@@ -1350,18 +1536,24 @@
      "y11-panel",
      "y11-scale",
      "j-low",
-     "ap-dose"
+     "y11-tv"
     ]
    },
    "stability": {
-    "text": "After 30 days at 4 °C, juice treated at 500 MPa kept 53% of its vitamin C, and heated juice kept 28%. In yogurt, vitamin C did not change over 9.5 hours of fermentation. We found no measurement after weeks in a finished smoothie or yogurt.",
-    "grade": "C",
+    "text": "A diluted cili drink at pH 3.39 kept 53% of its vitamin C after 500 MPa and 30 days at 4 °C, or 28% if heated to 90 °C instead. Unheated raw juice, seeded with a gas-forming Bacillus, lost it only slowly over 28 days at 4 °C. We found no measurement after weeks in a finished smoothie or yogurt.",
+    "grade": "B",
     "claims": [
+     "p-mix",
+     "p-ph",
      "p-hpp",
      "p-heat",
      "p-how",
      "p-days",
-     "y11-keep"
+     "bac-gas",
+     "bac-raw",
+     "bac-inoc",
+     "bac-days",
+     "bac-cold"
     ]
    },
    "handling": {
@@ -1378,11 +1570,12 @@
     ]
    },
    "objection": {
-    "text": "No US document we found clears this juice, and about half of its vitamin C is gone after a month in the cold. The sour, drying taste needs milk, sugar or fining to hide it. Plain vitamin C powder has none of these problems.",
+    "text": "No US document we found clears this juice. A pressure-treated cili drink lost 47% of its vitamin C in a month at 4 °C. The sour, drying taste needs milk, sugar or fining to hide it. Plain vitamin C powder adds no drying taste.",
     "claims": [
      "us-hips",
      "us-none",
-     "p-hpp",
+     "p-lost",
+     "p-days",
      "d30-sour"
     ]
    },
@@ -1446,19 +1639,19 @@
    "settle": "A food lawyer’s written opinion, then a GRAS notice for the juice and FDA’s answer."
   },
   {
-   "text": "How much vitamin C, color and pressure change in a bottled drink at pH 3 on a warm, lit shelf.",
-   "settle": "A 12-week test at 25 °C in light, with vitamin C by HPLC and bottle pressure every two weeks."
+   "text": "How much vitamin C, color and pressure change in a bottled drink at pH 3 on a warm, lit shelf. A 2022 study stored one at 4 to 55 °C, but we could read only its abstract.",
+   "settle": "That paper’s full text. Then a 12-week test at 25 °C in light, with vitamin C by HPLC and bottle pressure every two weeks."
   },
   {
-   "text": "Which number is right for ripe fruit. For one variety, HPLC gave 1,440 mg of vitamin C per 100 g and a color test gave 3,145 mg.",
-   "settle": "Both tests run on the same fruit on the same day."
+   "text": "Which number is right for ripe fruit. HPLC gave 1,089 to 1,762 mg of vitamin C per 100 g. Titration and a color test gave 2,075 to 3,145 mg.",
+   "settle": "All three tests run on the same fruit on the same day."
   },
   {
    "text": "How much vitamin C survives baking.",
    "settle": "HPLC on a cracker with cili juice, before and after baking at 150 °C."
   },
   {
-   "text": "What daily cili juice does in healthy people. The controlled juice trials enrolled patients with arsenic poisoning and measured markers.",
+   "text": "What daily cili juice does in healthy people. All three controlled juice trials enrolled patients with arsenic or fluoride poisoning. Two of them came from one team.",
    "settle": "A placebo-controlled trial of 20 mL a day in healthy adults, with vitamin C matched in the placebo."
   },
   {
@@ -2505,7 +2698,7 @@
   },
   "hg-n": {
    "source": "hang",
-   "quote": "7 subjects withdrew voluntarily for personal reasons, resulting in 43 subjects completing the entire study",
+   "quote": "A total of 50 subjects were enrolled, and all registered subjects consumed the IP at least once. Subsequently, 7 subjects withdrew voluntarily for personal reasons, resulting in 43 subjects completing the entire study",
    "at": "Results",
    "level": "human"
   },
@@ -2760,6 +2953,408 @@
    "quote": "Rosa roxburghii fruit has a short postharvest shelf life, with rapid declines in quality and antioxidant capacity",
    "at": "Abstract",
    "level": "process"
+  },
+  "p-half": {
+   "source": "press",
+   "quote": "所得浆液与纯净水按质量比1∶1混合",
+   "at": "Methods. In English: the fruit pulp was first mixed 1 to 1 with purified water",
+   "level": "process"
+  },
+  "p-mix": {
+   "source": "press",
+   "quote": "最终确定刺梨原汁与纯净水质量比例为4.5∶5.5，糖度6.1 °Brix",
+   "at": "Methods. In English: the drink was 4.5 parts of that juice to 5.5 parts of water, sweetened to 6.1 °Brix",
+   "level": "process"
+  },
+  "p-pet": {
+   "source": "press",
+   "quote": "用50 mL聚对苯二甲酸乙二醇酯（polyethylene terephthalate，PET）塑料瓶包装刺梨汁后",
+   "at": "Methods. In English: the drink was packed in 50 mL PET bottles",
+   "level": "process"
+  },
+  "p-ph": {
+   "source": "press",
+   "quote": "未处理的刺梨汁pH值与TSS含量分别是3.39、6.07 °Brix",
+   "at": "Results. In English: the untreated drink had a pH of 3.39 and 6.07 °Brix",
+   "level": "composition"
+  },
+  "p-first": {
+   "source": "press",
+   "quote": "热处理（第0天）使刺梨汁中VC质量浓度相较未处理组下降18.60%",
+   "at": "Results. In English: heating alone, on day 0, lowered vitamin C by 18.60%",
+   "level": "process"
+  },
+  "p-lost": {
+   "source": "press",
+   "quote": "超高压处理组和热处理组在贮藏结束后VC质量浓度分别下降了47.20%和71.65%",
+   "at": "Results. In English: by the end of storage, vitamin C had fallen by 47.20% in the pressure group and 71.65% in the heated group",
+   "level": "process"
+  },
+  "p-dark": {
+   "source": "press",
+   "quote": "超高压处理组第0天刺梨汁褐变度为0.317，相较未处理组无显著性变化（P＞0.05），而热处理组第0天褐变度提高至0.395",
+   "at": "Results. In English: on day 0, browning was unchanged after pressure (0.317) and rose after heat (0.395)",
+   "level": "process"
+  },
+  "p-pale": {
+   "source": "press",
+   "quote": "贮藏30 d后，两种处理的刺梨汁褐变度均较第0天显著下降（P＜0.05），超高压组降至0.153，热处理组降至0.227",
+   "at": "Results. In English: after 30 days, browning had dropped in both groups, to 0.153 and 0.227",
+   "level": "process"
+  },
+  "p-fruit": {
+   "source": "press",
+   "quote": "VC含量为2 075.00 mg/100 g，SOD活力高达2 003.19 U/g",
+   "at": "Results. In English: the fruit held 2,075.00 mg of vitamin C per 100 g and 2,003.19 U of SOD per g",
+   "level": "composition"
+  },
+  "p-var": {
+   "source": "press",
+   "quote": "实验所用刺梨品种为‘贵农5号’",
+   "at": "Methods. In English: the variety was Guinong 5",
+   "level": "composition"
+  },
+  "p-frozen": {
+   "source": "press",
+   "quote": "存放于-18 ℃冷库中，30 d内使用",
+   "at": "Methods. In English: the fruit was stored at -18 °C and used within 30 days",
+   "level": "process"
+  },
+  "p-titr": {
+   "source": "press",
+   "quote": "《食品安全国家标准 食品中抗坏血酸的测定》，采用2,6-二氯靛酚滴定法",
+   "at": "Methods. In English: vitamin C by 2,6-dichloroindophenol titration, following China’s national standard",
+   "level": "composition"
+  },
+  "g-50": {
+   "source": "swellnews",
+   "quote": "To simulate the bloating process, the researchers incubated the juice at 50 °C",
+   "at": "News page of the authors’ academy",
+   "level": "process"
+  },
+  "bac-raw": {
+   "source": "bac",
+   "quote": "The fresh juice was received no thermal, high-pressure-processing or irradiation treatment",
+   "at": "Section 2.1, wording as printed",
+   "level": "process"
+  },
+  "bac-gas": {
+   "source": "bac",
+   "quote": "a gas-producing strain, CL-5, was isolated from swollen RRT raw juice packages and assigned to the genus Bacillus species",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "bac-cause": {
+   "source": "bac",
+   "quote": "is required before strain CL-5 can be described as the causative agent",
+   "at": "Discussion of limits, on tests still to be done",
+   "level": "process"
+  },
+  "bac-inoc": {
+   "source": "bac",
+   "quote": "The storage trials were conducted using RRT raw juice samples inoculated with strain CL-5",
+   "at": "Section 2.6",
+   "level": "process"
+  },
+  "bac-days": {
+   "source": "bac",
+   "quote": "All RRT raw juice samples were stored at 4 and 25 °C, respectively, and samples were taken at 0, 7, 14, 21, and 28 d for the determination of quality indices",
+   "at": "Section 2.6",
+   "level": "process"
+  },
+  "bac-cold": {
+   "source": "bac",
+   "quote": "Under refrigerated conditions (4 °C), as shown in Figure 4C, Vc degraded slowly in all three groups",
+   "at": "Results, Vc is vitamin C",
+   "level": "process"
+  },
+  "bac-warm": {
+   "source": "bac",
+   "quote": "Under ambient-temperature storage (25 °C), oxidative loss accelerated in all samples, and the CK group exhibited the largest Vc decline by day 28",
+   "at": "Results, CK is the group without preservative",
+   "level": "process"
+  },
+  "bac-crop": {
+   "source": "bac",
+   "quote": "with an annual fresh fruit output of approximately 1 million tons",
+   "at": "Introduction, for 2024. It cites a juice chemistry paper, not statistics",
+   "level": "market"
+  },
+  "bac-exp": {
+   "source": "bac",
+   "quote": "Approximately 70% of the raw RRT juice is exported globally",
+   "at": "Introduction. It cites a juice chemistry paper, not statistics",
+   "level": "market"
+  },
+  "h-dil": {
+   "source": "fining",
+   "quote": "化水与刺梨汁体积比 1:1 稀释的刺梨汁备用",
+   "at": "Section 1.3.1. In English: the juice was diluted 1 to 1 with purified water before testing",
+   "level": "process"
+  },
+  "gn-hi": {
+   "source": "genome",
+   "quote": "found that R. roxburghii (R.rox) fruit had the highest AsA concentration (1762 mg/100 g FW)",
+   "at": "Results. AsA is vitamin C, FW is fresh weight",
+   "level": "composition"
+  },
+  "gn-3yr": {
+   "source": "genome",
+   "quote": "AsA concentrations are averaged over 3 years",
+   "at": "Figure 1, on the 1,762 mg value",
+   "level": "composition"
+  },
+  "gn-top": {
+   "source": "genome",
+   "quote": "and had the highest AsA concentration (1304 mg/100 g FW)",
+   "at": "Results, fruit grown in Guiyang in 2023",
+   "level": "composition"
+  },
+  "gn-low": {
+   "source": "genome",
+   "quote": "had the lowest AsA concentration (1089 mg/100 g FW), whereas fruit from Laifeng, with an intermediate temperature range (average temperature 21°C–30°C), exhibited intermediate AsA levels (1251 mg/100 g FW)",
+   "at": "Results, the lowest value is from Wuhan, 2023",
+   "level": "composition"
+  },
+  "gn-how": {
+   "source": "genome",
+   "quote": "analyzed using an Agilent 1260 high-performance liquid chromatography instrument",
+   "at": "Methods",
+   "level": "composition"
+  },
+  "gn9": {
+   "source": "omics",
+   "quote": "peaking at 2274.60 mg/(100 g FW) when the fruit reached maturity (84 DAA)",
+   "at": "Abstract, 84 days after bloom",
+   "level": "composition"
+  },
+  "gn9-how": {
+   "source": "omics",
+   "quote": "using the 2,6-dichloroindophenol (2,6-D) solution titration method",
+   "at": "Introduction",
+   "level": "composition"
+  },
+  "gn9-var": {
+   "source": "omics",
+   "quote": "Rosa roxburghii Tratt (RRT) (variety: Guinong 9) fruits were all collected",
+   "at": "Section 2.1",
+   "level": "composition"
+  },
+  "sr-c": {
+   "source": "uhtjuice",
+   "quote": "RRTJ (vitamin C: 1724.75 ± 14.86 mg/100 g",
+   "at": "Section 2.1, RRTJ is cili juice",
+   "level": "composition"
+  },
+  "sr-uht": {
+   "source": "uhtjuice",
+   "quote": "aseptically filled into RRTJ after ultra-high temperature instant sterilization",
+   "at": "Section 2.1",
+   "level": "process"
+  },
+  "sr-dil": {
+   "source": "uhtjuice",
+   "quote": "was mixed with 4 volumes of distilled water, 9.7% sucrose was added, pasteurized",
+   "at": "Section 2.1",
+   "level": "process"
+  },
+  "sr-ferm": {
+   "source": "uhtjuice",
+   "quote": "and fermented at 32 °C for 64.5 h to obtain FRRT (vitamin C: 375.65 ± 7.39 mg/100 g",
+   "at": "Section 2.1, FRRT is the fermented drink",
+   "level": "process"
+  },
+  "y11-tv": {
+   "source": "yog11",
+   "quote": "was added to the suspension of 4 % Trametes versicolor seed bacteria suspension and fermented for 2 days (27 °C, 170 r/min)",
+   "at": "Section 2.4, a mushroom culture",
+   "level": "process"
+  },
+  "d30-tv": {
+   "source": "drink30",
+   "quote": "4 % T. versicolor fermentation for 2 days at 27 °C, and 3 % L. plantarum LB12 fermentation for 24 h at 37 °C",
+   "at": "Section 2.2.4",
+   "level": "process"
+  },
+  "d30-tvl": {
+   "source": "drink30",
+   "quote": "vitamin C content in the mixed liquid on the first day of fermentation decreased by about 20 %",
+   "at": "Section 3.5, the mushroom step",
+   "level": "process"
+  },
+  "bt-gain": {
+   "source": "bottle",
+   "quote": "at 4 °C, the vitamin C, superoxide dismutase, and total polyphenol contents of beverages stored in PEN/PET bottles increased by 9.95 ± 0.49%",
+   "at": "Abstract, compared with the same drink in plain PET",
+   "level": "process"
+  },
+  "bt-temps": {
+   "source": "bottle",
+   "quote": "storage temperature (4, 25, 37, and 55 ℃) on the shelf life of chestnut rose beverage",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "pat-mix": {
+   "source": "soda",
+   "quote": "本发明最佳配方为：富硒刺梨原汁(含硒量为0.016ppm)3kg，绞股蓝总甙10g，白糖10kg，柠檬酸0.13kg，苯甲酸钠1g",
+   "at": "In English: the best recipe is 3 kg cili juice, 10 g gynostemma glycosides, 10 kg sugar, 0.13 kg citric acid and 1 g sodium benzoate",
+   "level": "process"
+  },
+  "pat-co2": {
+   "source": "soda",
+   "quote": "稀释至100kg并充入CO2",
+   "at": "In English: made up to 100 kg and charged with CO2",
+   "level": "process"
+  },
+  "pat-color": {
+   "source": "soda",
+   "quote": "①色泽：金黄色或棕色；②滋味与香味：具有天然刺梨的芳香气味",
+   "at": "Quality targets set by the applicant. In English: 1, color, golden yellow or brown; 2, taste and smell, the natural cili aroma",
+   "level": "process"
+  },
+  "pat-look": {
+   "source": "soda",
+   "quote": "透明或透明的液体，静置后允许有少量果肉沉淀",
+   "at": "In English: a clear liquid that may show a little pulp sediment after standing",
+   "level": "process"
+  },
+  "benz": {
+   "source": "benzene",
+   "quote": "Exposure to heat and light can stimulate the formation of benzene in some beverages that contain benzoate salts and ascorbic acid (vitamin C)",
+   "at": "How does benzene get into beverages",
+   "level": "regulatory"
+  },
+  "benz-low": {
+   "source": "benzene",
+   "quote": "Benzene can form at very low levels (ppb level) in some beverages that contain both benzoate salts and ascorbic acid (vitamin C)",
+   "at": "How does benzene get into beverages",
+   "level": "regulatory"
+  },
+  "rt-same": {
+   "source": "retr",
+   "quote": "a total of 92 arsenic poisoning patients (aged 30 to 65 yeas) were chosen from the Jiaole village",
+   "at": "Section 2.1, spelling as printed",
+   "level": "human"
+  },
+  "rt-notice": {
+   "source": "notice",
+   "quote": "This article has been retracted by Hindawi following an investigation undertaken by the publisher",
+   "at": "Retraction notice",
+   "level": "human"
+  },
+  "hv-n": {
+   "source": "foxp3",
+   "quote": "screened subjects from the arseniasis patients for RRTJ (n = 46) or placebo (n = 43)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sk-blind": {
+   "source": "skin",
+   "quote": "The study was a randomized, placebo-controlled, single-blind clinical trial",
+   "at": "Section 2.1",
+   "level": "human"
+  },
+  "fl-n": {
+   "source": "fluor",
+   "quote": "This multicenter randomized controlled trial was conducted on 1,480 skeletal fluorosis patients",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fl-arm": {
+   "source": "fluor",
+   "quote": "utilizing village-based grouping for concealed allocation (the same village received identical treatments",
+   "at": "Study design",
+   "level": "human"
+  },
+  "fl-mix": {
+   "source": "fluor",
+   "quote": "and Drug 3 (Gusongbao granules + Rosa roxburghii juice)",
+   "at": "Study design",
+   "level": "human"
+  },
+  "fl-form": {
+   "source": "fluor",
+   "quote": "a concentrated juice formulation was used for Rosa roxburghii. The dosage of all administered agents was determined in accordance with the manufacturers",
+   "at": "Methods. No amount is printed",
+   "level": "human"
+  },
+  "fl-tab": {
+   "source": "fluor",
+   "quote": "No therapeutic effect | 355 (72.0%) | 348 (70.7%) | 361 (72.9%) | 0.221 | 0.900",
+   "at": "Table 1. The last group took cili. The last number is the p value",
+   "level": "human"
+  },
+  "fl-bp": {
+   "source": "fluor",
+   "quote": "Compared with Drug 1, Drug 3 significantly improved diastolic blood pressure reduction (β = −2.263, P = 0.010)",
+   "at": "Results",
+   "level": "human"
+  },
+  "fl-pain": {
+   "source": "fluor",
+   "quote": "Drug main effects indicated that Drug 3 significantly lowered the VAS score compared with Drug 2 (β = −1.180, SE = 0.575, p = 0.040)",
+   "at": "Results. VAS is a pain score",
+   "level": "human"
+  },
+  "fl-out": {
+   "source": "fluor",
+   "quote": "After 3 months of treatment, 322 patients were excluded (adverse events, BP/lipid-affecting drugs)",
+   "at": "Study design",
+   "level": "human"
+  },
+  "hm-n": {
+   "source": "metals",
+   "quote": "245 paired soil-fruit samples were collected from 22 major Rosa roxburghii production areas in Guizhou Province",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "hm-ok": {
+   "source": "metals",
+   "quote": "Pb and Cd concentrations in all fruit samples complied with applicable national food safety limits, with 100% compliance",
+   "at": "Abstract, lead and cadmium",
+   "level": "composition"
+  },
+  "hm-soil": {
+   "source": "metals",
+   "quote": "Soil Cd, Hg, and As were above the agricultural soil screening values in 20.5%, 0.84%, and 5.01% of samples",
+   "at": "Abstract, cadmium, mercury and arsenic",
+   "level": "composition"
+  },
+  "hm-watch": {
+   "source": "metals",
+   "quote": "While Cd and Hg should remain priority elements for follow-up monitoring in karst orchards",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "kr-ok": {
+   "source": "kres",
+   "quote": "suggesting that the use of kresoxim-methyl on R. roxburghii at recommended dosage was safe to consumers",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "dna-all": {
+   "source": "dna",
+   "quote": "DNA amplification was achieved for all samples utilizing all four techniques",
+   "at": "Results, five store juices and drinks",
+   "level": "composition"
+  },
+  "dna-prim": {
+   "source": "dna",
+   "quote": "using specific primers for the internal transcribed spacer 2 (ITS2), a nuclear ribosomal gene region specific to the Chestnut rose",
+   "at": "Introduction",
+   "level": "composition"
+  },
+  "j-citric": {
+   "source": "shelf",
+   "quote": "则以柠檬酸为主 … 抗坏血酸和苹果酸次之",
+   "at": "In English: in juice YAJ, unlike the other 13 samples, citric acid was the main acid, then ascorbic and malic acid",
+   "level": "composition"
+  },
+  "v-cold-days": {
+   "source": "cold",
+   "quote": "before being stored at 4°C for 14days … On days 0, 2, 4, 6, 8, 10, 12, and 14 after BTH treatment",
+   "at": "Methods, the days behind the eight columns in Tables 1 and 2",
+   "level": "process"
   }
  },
  "sources": {
@@ -2870,8 +3465,8 @@
   },
   "press": {
    "type": "journal",
-   "ref": "https://www.spkx.net.cn/CN/10.7506/spkx1002-6630-20210807-093",
-   "read": "abstract",
+   "ref": "https://www.spkx.net.cn/article/2022/1002-6630/2022-43-15-012.html",
+   "read": "full text",
    "title": "Ultra-high pressure compared with heat sterilization for Rosa roxburghii juice during storage (Food Science 43(15):101, in Chinese)",
    "year": 2022
   },
@@ -2891,8 +3486,8 @@
   },
   "bac": {
    "type": "journal",
-   "ref": "https://doaj.org/api/articles/40b9764ad001430795d376f5ecd87a43",
-   "read": "abstract",
+   "ref": "https://www.mdpi.com/2304-8158/15/24/4476",
+   "read": "full text",
    "title": "Effect of Carvacrol on Gas-Producing Spoilage Microbes and Volatile Flavor in Rosa roxburghii Tratt Raw Juice (Foods, doi 10.3390/foods15244476)",
    "year": 2026
   },
@@ -3258,22 +3853,111 @@
    "read": "full text",
    "title": "Diversity, knowledge, and valuation of plants used as fermentation starters for traditional glutinous rice wine by Dong communities in Southeast Guizhou, China",
    "year": 2019
+  },
+  "swellnews": {
+   "type": "web",
+   "ref": "https://english.cas.cn/newsroom/research-news/202602/t20260210_1150395.shtml",
+   "read": "page",
+   "title": "Chinese Academy of Sciences: Chemical Mechanism Identified Behind Bloating in Rosa roxburghii Juice",
+   "year": 2026,
+   "why": "The study itself is behind a paywall. Its authors’ academy gives the test temperature, which the abstract leaves out."
+  },
+  "retr": {
+   "type": "journal",
+   "ref": "PMC9073550",
+   "read": "full text",
+   "title": "Assessing the Role of Nrf2/GPX4-Mediated Oxidative Stress in Arsenic-Induced Liver Damage and the Potential Application Value of Rosa roxburghii Tratt [Rosaceae]",
+   "year": 2022,
+   "why": "Retracted in 2024. Cited only to show that it covers the same 92 patients as the hair trial. We use none of its results."
+  },
+  "notice": {
+   "type": "journal",
+   "ref": "PMC10791254",
+   "read": "full text",
+   "title": "Retracted: Assessing the Role of Nrf2/GPX4-Mediated Oxidative Stress in Arsenic-Induced Liver Damage and the Potential Application Value of Rosa roxburghii Tratt [Rosaceae]",
+   "year": 2024,
+   "why": "This is the retraction notice itself."
+  },
+  "foxp3": {
+   "type": "journal",
+   "ref": "38371687",
+   "read": "abstract",
+   "title": "Rosa roxburghii Tratt juice inhibits NF-κB and increases IL-2 to alleviates the Foxp3-mediated Tregs imbalance in the peripheral blood of arseniasis patients",
+   "year": 2024
+  },
+  "fluor": {
+   "type": "journal",
+   "ref": "PMC13076280",
+   "read": "full text",
+   "title": "Exploring the therapeutic synergy of drug-lifestyle interventions in fluorosis: a randomized trial on cardiovascular metabolic outcomes from the China fluorosis cohort (CFC)",
+   "year": 2026
+  },
+  "genome": {
+   "type": "journal",
+   "ref": "PMC12365842",
+   "read": "full text",
+   "title": "Molecular mechanisms of high levels of L-ascorbic acid accumulation in chestnut rose fruits",
+   "year": 2025
+  },
+  "omics": {
+   "type": "journal",
+   "ref": "PMC11899413",
+   "read": "full text",
+   "title": "Integrated Analysis of Transcriptomics and Proteomics Provides Insights into the Accumulation Mechanism of Ascorbic Acid in Rosa roxburghii Tratt",
+   "year": 2025
+  },
+  "uhtjuice": {
+   "type": "journal",
+   "ref": "PMC10486608",
+   "read": "full text",
+   "title": "Effect and Correlation of Rosa roxburghii Tratt Juice Fermented by Lactobacillus paracasei SR10-1 on Oxidative Stress and Gut Microflora Dysbiosis in Streptozotocin (STZ)-Induced Type 2 Diabetes Mellitus Mice",
+   "year": 2023
+  },
+  "bottle": {
+   "type": "journal",
+   "ref": "34509940",
+   "read": "abstract",
+   "title": "The shelf-life of chestnut rose beverage packaged in PEN/PET bottles under long term storage: A comparison to packaging in ordinary PET bottles",
+   "year": 2022
+  },
+  "metals": {
+   "type": "journal",
+   "ref": "42526215",
+   "read": "abstract",
+   "title": "Heavy metal ecological risk, bioaccumulation, and dietary health risks in a karst soil-fruit system of Rosa roxburghii in Southwest China",
+   "year": 2026
+  },
+  "soda": {
+   "type": "web",
+   "ref": "https://patents.google.com/patent/CN1666668A/zh",
+   "read": "page",
+   "title": "CN1666668A, Hubei University: carbonated cili drink with gynostemma glycosides and selenium-rich water (Chinese patent application)",
+   "year": 2005,
+   "why": "The only carbonated cili recipe we found. It is the applicant’s own account, with no test. Its vitamin C target is out of reach with 3% juice, so we use only the recipe."
+  },
+  "benzene": {
+   "type": "agency",
+   "ref": "https://www.fda.gov/food/environmental-contaminants-food/questions-and-answers-occurrence-benzene-soft-drinks-and-other-beverages",
+   "read": "page",
+   "title": "FDA: Questions and Answers on the Occurrence of Benzene in Soft Drinks and Other Beverages",
+   "year": 2022
   }
  },
  "searches": [
-  "PubMed: \"Rosa roxburghii\". 332 records.",
-  "PubMed: (cili OR \"Rosa roxburghii\" OR \"Rosa roxburghi\" OR \"chestnut rose\") AND (Clinical Trial[pt] OR Randomized Controlled Trial[pt] OR randomized[tiab] OR volunteers[tiab] OR placebo[tiab]). 23 records. Used for the human studies.",
-  "PubMed: \"Panax notoginseng\" AND \"Rosa roxburghii\". 0 records, so no indexed trial of the blend in the US bars.",
-  "PubMed: ActiGin, Senactiv or NuLiv with exercise. 6 records, all on ginsenoside alone.",
-  "PubMed: \"superoxide dismutase\" AND \"Rosa roxburghii\". 31 records.",
-  "PubMed: superoxide dismutase with simulated gastric fluid or simulated digestion, in plants, fruit or juice. 12 records. Disconfirming, for the enzyme claim.",
-  "PubMed: Rosa roxburghii or cili with toxicity, toxicology, allergy or adverse. 45 records. No toxicity or allergy study of the juice.",
-  "PubMed: Rosa roxburghii with lead, cadmium or heavy metals in the fruit. No record.",
-  "PubMed: Rosa roxburghii with beverage, yogurt, drink, sensory or consumer. 12 records.",
-  "Europe PMC: Rosa roxburghii with ethnobotany. 19 records. Rosa roxburghii with beverage or yogurt. 56 records.",
-  "DOAJ: Rosa roxburghii, 刺梨 and chestnut rose. 104 open articles.",
-  "Vitamin C values, disconfirming: lowest published numbers, HPLC against color tests, and losses in heat and storage.",
-  "Off-flavor, browning and swelling packs in cili juice. Disconfirming, for the drink briefs. Five papers found.",
+  "PubMed: \"Rosa roxburghii\" (332 records)",
+  "PubMed: (cili OR \"Rosa roxburghii\" OR \"Rosa roxburghi\" OR \"chestnut rose\") AND (Clinical Trial[pt] OR Randomized Controlled Trial[pt] OR randomized[tiab] OR volunteers[tiab] OR placebo[tiab]) (23 records, used for the human studies)",
+  "PubMed: \"Panax notoginseng\" AND \"Rosa roxburghii\" (0 records, so no indexed trial of the blend in the US bars)",
+  "PubMed: (ActiGin OR Senactiv OR NuLiv) AND exercise (6 records, all on ginsenoside alone)",
+  "PubMed: \"superoxide dismutase\" AND \"Rosa roxburghii\" (31 records)",
+  "PubMed: \"superoxide dismutase\" AND (\"simulated gastric fluid\" OR \"simulated digestion\") AND (plant OR fruit OR juice) (7 records, disconfirming, for the enzyme claim)",
+  "PubMed: \"Rosa roxburghii\" AND (toxicity OR toxicology OR allergy OR adverse) (46 records, no toxicity or allergy study of the juice)",
+  "PubMed: \"Rosa roxburghii\" AND (lead OR cadmium OR \"heavy metal\" OR \"heavy metals\") AND fruit (3 records, one measured metals in 245 paired soil and fruit samples)",
+  "PubMed: \"Rosa roxburghii\"[tiab] AND (beverage[tiab] OR yogurt[tiab] OR drink[tiab] OR sensory[tiab] OR consumer[tiab]) (21 records)",
+  "Europe PMC: \"Rosa roxburghii\" AND ethnobotany (14 records)",
+  "Europe PMC: \"Rosa roxburghii\" AND (beverage OR yogurt) (97 records)",
+  "DOAJ: \"Rosa roxburghii\" 242 open articles, 刺梨 8, \"chestnut rose\" 16",
+  "PubMed: (\"Rosa roxburghii\" OR \"Roxburgh rose\" OR \"chestnut rose\") AND (\"vitamin C\" OR \"ascorbic acid\" OR ascorbate) AND (stability OR degradation OR storage OR loss OR retention OR heat OR thermal OR pasteuriz* OR sterili* OR drying OR dried) (41 records, disconfirming, for vitamin C)",
+  "PubMed: (\"Rosa roxburghii\" OR \"Roxburgh rose\" OR \"chestnut rose\") AND (astringen* OR tannin* OR bitter* OR sour* OR sensory OR \"off-flavor\" OR taste) (46 records, disconfirming, for taste)",
   "eCFR: roxburghii. 0 results. Rose hip and Rosa in 21 CFR 172, 182 and 184 and in 40 CFR 180.41.",
   "FDA GRAS Notice Inventory and Substances Added to Food: roxburghii. 0 records in each.",
   "USDA FoodData Central branded labels, release 2026-10-29. 6 of 466,727 barcodes name Rosa roxburghii, all from MOD_E, LLC.",
@@ -3281,8 +3965,10 @@
   "FDA list of new dietary ingredient notices, updated 9 July 2026: roxburghii, cili, rose. No entry for this plant.",
   "NIH Dietary Supplement Label Database: \"rosa roxburghii\". 103 labels matched, and 30 name the species in the search record.",
   "Web: cili juice sold in the US. Listings at two online grocers, Weee! and Yami.",
-  "PubMed 41988524, a 2026 trial in 1,480 fluorosis patients. Left out because cili was given with a medicine, Gusongbao, and never alone.",
-  "Web, in Chinese: cili soda recipes (刺梨 碳酸饮料 配方), cili yogurt and smoothies (刺梨 酸奶, 奶昔), and provincial standards for cili juice. The standards sites did not load.",
+  "PubMed: (\"Rosa roxburghii\" OR \"Roxburgh rose\" OR \"chestnut rose\") AND (adulterat* OR authentic* OR counterfeit OR \"DNA\" OR fraud OR isotope) (21 records, for adulteration)",
+  "Europe PMC: (\"Rosa roxburghii\" OR cili) AND fluorosis (8 records, one a 1,480-patient trial with a null main result)",
+  "Europe PMC: (\"Rosa roxburghii\" OR cili OR \"RRTJ\") AND (arsenic OR arsenism OR arsenicosis OR arseniasis) AND (patients OR participants OR volunteers) (28 records, with one retracted paper and one trial reported twice)",
+  "Web, in Chinese: cili soda recipes (刺梨 碳酸饮料 配方), cili yogurt and smoothies (刺梨 酸奶, 奶昔), and provincial standards for cili juice. The standards sites did not load. Europe PMC’s patent records gave one carbonated recipe, CN1666668",
   "Web: Senactiv GRAS status. One trade blog, no FDA letter.",
   "Web, in Chinese: Guizhou and Qiannan cili harvest in tonnes, 2024 to 2026."
  ]
