@@ -33,7 +33,7 @@
 
 @media (min-width: 620px) {
   .acid-in { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); column-gap: 28px } .acid header { grid-column: 1 / 3 } .acid-flower { width: 100%; margin: 0 } .acid-read { align-self: end; padding-top: 214px }
-  .acid-wet { inset: 280px 0 0 } .acid-dry .wrap { max-width: 760px; margin-inline: auto }
+  .acid-wet { inset: 280px 0 0 } .acid-dry .wrap { max-width: 760px; margin-inline: 0 }
 }
 @media (min-width: 1000px) and (min-height: 521px) {
   .acid { margin-top: 110px }

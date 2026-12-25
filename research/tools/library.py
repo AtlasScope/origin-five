@@ -81,6 +81,7 @@ if __name__ == '__main__':
     for v in json.load(open(os.path.join(HERE, 'color.json'), encoding='utf8')).values():
         for r, s in v['sources'].items(): want.setdefault(r, s)
     for r, s in json.load(open(os.path.join(HERE, 'fading.json'), encoding='utf8'))['sources'].items(): want.setdefault(r, s)
+    for r, s in json.load(open(os.path.join(HERE, 'side.json'), encoding='utf8'))['sources'].items(): want.setdefault(r, s)
     fresh = '--fresh' in sys.argv; todo = [(r, s) for r, s in want.items() if fresh or r not in old or 'unresolved' in old[r]]
     with ThreadPoolExecutor(5) as ex: got = dict(ex.map(one, todo))
     lib = {r: got.get(r) or old[r] for r in sorted(want)}

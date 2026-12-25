@@ -116,7 +116,7 @@
   .molecules li { flex-basis: 320px } .molecules .molecule { height: 280px } .molecules.n1 li { flex-basis: min(100%, 560px) } .molecules.n1 .molecule { height: 400px }
   .range-grid { columns: 2; column-gap: 40px } .range { break-inside: avoid }
   .sheet { margin: auto auto 0; max-width: 620px }
-  .ex-rest { max-width: 760px; margin-inline: auto }
+  .ex-rest { max-width: 760px; margin-inline: 0 }
 }
 @media (max-height: 520px) { .finder { position: static } .exhibit h2[id] { scroll-margin-top: 14px } }
 @media (min-width: 620px) and (max-height: 520px) { .ex-plate .knife-plate { height: calc(100svh - 110px); width: auto; margin-inline: auto } }

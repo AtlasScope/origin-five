@@ -162,7 +162,7 @@ function fold(x, claims, sources, lib) {
   for (const [id, q] of Object.entries(claims)) {
     if (x.claims[id]) throw new Error(`${x.id}: claim ${id} clashes with the record`)
     if (!at[q.ref]) { at[q.ref] = `more-${Object.keys(at).length + 1}`; x.sources[at[q.ref]] = sourceFor({ ref: q.ref, ...sources[q.ref] }, lib) }
-    x.claims[id] = { source: at[q.ref], quote: q.quote, at: q.at, level: q.level }
+    x.claims[id] = { source: at[q.ref], quote: q.quote, at: q.at, level: q.level, ...(q.note && { note: q.note }) }
   }
 }
 const FADE = { half: 1, range: 2, between: 2, longer: 1, less: 1 }
@@ -172,6 +172,15 @@ export function fadingFor(rec, data) {
   for (const r of [...rows, ...left]) for (const c of r.claims) if (!rec.claims[c] && !own[c]) throw new Error(`fading.json, ${rec.id}: unknown claim ${c}`)
   for (const r of rows) if (!r.claims.length || FADE[r.kind] !== r.days.length || r.days.some((d, i) => !(d > (r.days[i - 1] ?? 0)))) throw new Error(`fading.json, ${rec.id}: ${r.medium} needs a kind, its days in order and a claim`)
   return rows.length ? { rows: rows.map(({ plant, math, ...r }) => r), left: left.map(({ plant, ...r }) => r) } : null
+}
+/** Tests that put several plants through one product in one lab. Each exhibit gets the ones its plant was in. */
+export function sideFor(id, data) {
+  const tests = data.tests.filter((t) => t.plants.includes(id))
+  for (const t of tests) {
+    const cited = [...t.claims, ...t.note.claims, ...t.panels.flatMap((p) => p.claims)], lost = cited.filter((c) => !data.claims[c]); if (lost.length) throw new Error(`side.json, ${t.id}: unknown claim ${lost.join(', ')}`)
+    for (const p of t.panels) { const mine = p.rows.filter((r) => r.plant).map((r) => r.plant); if (t.plants.some((k) => !mine.includes(k)) || mine.some((k) => !t.plants.includes(k))) throw new Error(`side.json, ${t.id}: ${p.name} does not show the plants it lists`); if (p.rows.some((r) => [...r.left, ...(r.deep ?? [])].some((v) => !(v >= 0 && v <= 100)))) throw new Error(`side.json, ${t.id}: a share outside 0 to 100`) }
+  }
+  return tests.length ? { tests, claims: Object.fromEntries([...new Set(tests.flatMap((t) => [...t.claims, ...t.note.claims, ...t.panels.flatMap((p) => p.claims)]))].map((c) => [c, data.claims[c]])) } : null
 }
 function sourceFor(s, lib) {
   const l = lib[s.ref] ?? {}
@@ -189,7 +198,7 @@ function methodFor(reviews) {
 }
 
 export function compile() {
-  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), teases = read(join(R, 'teases.json'), {}), color = read(join(R, 'color.json'), {}), storage = read(join(R, 'fading.json'), { rows: [], left_out: [], claims: {}, sources: {} })
+  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), teases = read(join(R, 'teases.json'), {}), color = read(join(R, 'color.json'), {}), storage = read(join(R, 'fading.json'), { rows: [], left_out: [], claims: {}, sources: {} }), side = read(join(R, 'side.json'), { tests: [], sources: {}, claims: {} })
   const files = {}, plants = [], seen = new Set(), reviews = [], more = {}; let claims = 0
   for (const { id } of ROSTER) {
     const p = join(R, 'plants', `${id}.json`); if (!existsSync(p)) continue
@@ -203,6 +212,7 @@ export function compile() {
     const fading = fadingFor(rec, storage), x = exhibitFor(rec, { review, lib, why, cites, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }), ...(fading && { fading }) } })
     if (color[id]) { const { claims: said, sources, ...keep } = color[id]; fold(x, said, sources, lib); x.color = keep }
     fold(x, storage.claims[id] ?? {}, storage.sources, lib)
+    const beside = sideFor(id, side); if (beside) { fold(x, beside.claims, side.sources, lib); x.side = beside.tests.map(({ plants, ...t }) => t) }
     for (const b of Object.values(x.bench)) if (b.look?.pH !== undefined) b.look = { ...b.look, hex: lch(38, 52, hueAt(color[id].points, b.look.pH).hue) }
     more[id] = Object.fromEntries(BRIEFS.map((b) => [b, rec.briefs[b] && { objection: curl(rec.briefs[b].objection.text), pilot: curl(rec.briefs[b].pilot), look: x.bench[b]?.look ? { hex: x.bench[b].look.hex, word: x.bench[b].look.word, basis: x.bench[b].look.basis } : null }]))
     if (review) reviews.push(review)

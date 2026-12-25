@@ -31,6 +31,9 @@ def main():
         f = json.load(open(os.path.join(root, 'fading.json'), encoding='utf8'))
         for k, v in f['claims'].items():
             recs.append({'id': 'fading:' + k, 'claims': {c: {**q, 'source': q['ref']} for c, q in v.items()}, 'sources': {q['ref']: {'ref': q['ref'], 'title': f['sources'].get(q['ref'], {}).get('title', '')} for q in v.values()}})
+    if '--all' in a or not a:  # tests that put several plants through one product
+        f = json.load(open(os.path.join(root, 'side.json'), encoding='utf8'))
+        recs.append({'id': 'side by side', 'claims': {c: {**q, 'source': q['ref']} for c, q in f['claims'].items()}, 'sources': {r: {'ref': r, 'title': s['title']} for r, s in f['sources'].items()}})
     for rec in recs:
         with ThreadPoolExecutor(6) as ex: res = dict(ex.map(lambda c: one(rec, c), rec['claims']))
         good = [c for c in res if res[c]['ok']]; total += len(res); ok += len(good)

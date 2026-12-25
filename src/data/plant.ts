@@ -34,6 +34,11 @@ export type BenchItem = { ids: string[]; /** Only an average was published, so t
  */
 export type FadeMark = { kind: 'half' | 'range' | 'between' | 'longer' | 'less'; days: number[]; projected?: boolean }
 export type Fade = FadeMark & { say?: string; of: 'color' | 'pigment'; pH: string; temp: string; light: string; medium: string; note: string; claims: string[] }
+/** One lab, one product, several plants. `left` is the share kept by each product tested. `deep` marks the ones dosed too high for a clear drink. */
+export type SideTest = {
+  id: string; title: string; text: string; claims: string[]; measure: string; key: { left: string; deep?: string }; note: Said
+  panels: { name: string; how: string; claims: string[]; rows: { name: string; plant?: string; left: number[]; deep?: number[] }[] }[]
+}
 export type BenchData = { items: BenchItem[]; marks: Mark[]; look: Look | null }
 export type Exhibit = {
   id: string; common: string; scientific: string; family: string; foodPart: string
@@ -65,6 +70,8 @@ export type Exhibit = {
   color?: ColorSeries
   /** Published storage tests in sour liquids, for the plants used as colors. */
   fading?: { rows: Fade[]; left: Said[] }
+  /** Tests in which this plant stood next to others under the same conditions. */
+  side?: SideTest[]
   first?: { date: string; place: string; collector: string | null; herbarium: string; catalog: string; url: string; sure: boolean; note?: string } | null
 }
 
