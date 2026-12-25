@@ -40,13 +40,13 @@
 "tiles": 4
 },
 "butterfly-pea-section": {
-"w": 460,
-"h": 515,
+"w": 1000,
+"h": 1260,
 "tiles": 4
 },
 "butterfly-pea-whole": {
-"w": 460,
-"h": 515,
+"w": 1000,
+"h": 1260,
 "tiles": 4
 },
 "cacao-pulp-section": {

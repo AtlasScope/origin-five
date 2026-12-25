@@ -24,10 +24,10 @@ def banner(cut=False):
     return surface(fn, 230, 520, col, tag='banner', gloss=0.18, sss=0.08)
 
 
-def petal(side, L=2.15, W=1.45, spread=17, lift=0.95):
+def petal(side, L=2.15, W=1.28, spread=21, lift=1.02):
     def c(U, V, P): return mix(ramp(U, [(0, '#f3efe0'), (0.22, '#b9b6ea'), (0.42, '#3c42c0'), (1, '#262595')]), '#16145c', 0.0 * U)
     b = blade(L, W, (120, 70), (0.64, 1.7), 1.6, 0.30 * 1, -0.55, 0.05, 2, 7, 28, c, '#191765', True, seed=side + 3, thickness_tag=f'wing{side}', gloss=0.18)
-    return move(b, rot(0, 0, -90 + side * spread) @ rot(side * 34, 0, 0), (side * 0.10, 1.38, lift))
+    return move(b, rot(0, 0, -90 + side * spread) @ rot(0, -17, 0) @ rot(side * 30, 0, 0), (side * 0.13, 1.38, lift + (side > 0) * 0.07))  # tips lean toward the reader, clear of the banner
 
 
 def keel(cut=False):

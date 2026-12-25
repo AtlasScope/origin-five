@@ -264,11 +264,31 @@
    "temp": "20 °C",
    "light": "light not stated",
    "medium": "Buffer, three jagua blue powders",
-   "note": "The maker projected this from a 19-day test.",
+   "note": "The maker projected this from a 19-day test. Its older patent graphs a faster loss, about a third in 15 days.",
    "math": "63.5767 and 95.8833 days, rounded",
    "claims": [
     "pt-20",
-    "pt-test"
+    "pt-test",
+    "o-fig6",
+    "o-test"
+   ]
+  },
+  {
+   "plant": "jagua",
+   "kind": "half",
+   "days": [
+    86
+   ],
+   "projected": true,
+   "of": "color",
+   "pH": "3.6",
+   "temp": "20 °C",
+   "light": "in the dark",
+   "medium": "Model solution",
+   "note": "Projected from a 50-day test. Spirulina, another natural blue, took 70 days.",
+   "claims": [
+    "br-half",
+    "jf-half"
    ]
   },
   {
@@ -460,19 +480,17 @@
   },
   {
    "plant": "jagua",
-   "text": "A blue solution at pH 3.6 took 86 days to lose half its color, with no temperature in the free abstract.",
+   "text": "Six drinks in FDA’s file lost 15 to 47% in 28 to 79 days at 25 °C, with no acidity stated.",
    "claims": [
-    "br-half"
-   ]
-  },
-  {
-   "plant": "jagua",
-   "text": "Four drinks in FDA’s file lost 18 to 47% in 28 to 49 days, with no acidity stated.",
-   "claims": [
-    "ch-soft",
+    "ch-energy",
+    "ch-energy-t",
     "ch-water",
-    "ch-vit",
-    "ch-fruit"
+    "ch-water-t",
+    "ch-sport",
+    "ch-sport-t",
+    "ch-fruit",
+    "ch-fruit-t",
+    "ch-cond"
    ]
   },
   {

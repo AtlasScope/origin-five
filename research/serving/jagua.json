@@ -1,0 +1,101 @@
+{
+ "id": "jagua",
+ "trials": [
+  {
+   "claim": "ju-dose",
+   "form": "ripe-pulp",
+   "kind": "acute",
+   "grams": null,
+   "why": "One 500 mL drink of fruit juice, to find the fruit's compounds in urine. It was not the blue color."
+  },
+  {
+   "claim": "j3-dose",
+   "form": "ripe-pulp",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "Fruit juice twice a day for three weeks, before and after in the same men. It was not the blue color."
+  }
+ ],
+ "measures": {
+  "protein-powder": "jagua-blue"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "EFSA repeats the maker on wild picking, and Colombia's Humboldt Institute counted planted trees. No tonnage is published.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.072,
+     "kind": "rule",
+     "label": "The maker's top level for blue",
+     "text": "0.020% in fruit-based drinks, from FDA's file. The rule itself sets no number.",
+     "claims": ["ex-fruit", "cfr-gmp"]
+    },
+    {
+     "grams": 0.082,
+     "kind": "rule",
+     "label": "Canada's proposed ceiling",
+     "text": "80 ppm, counted as blue polymer. With the strongest powder in FDA's file, 35% polymer, that is about 0.082 g in 360 mL. It is a proposal, not yet a rule.",
+     "claims": ["ca-80", "ch-poly"]
+    }
+   ],
+   "look": {
+    "hex": "#65798d",
+    "word": "Slate blue",
+    "basis": "reported",
+    "text": "Sampled by us from FDA's photo of a clear soft drink at 0.02%. In the same photos a yellow base turns it gray or green.",
+    "claims": ["ch-fig"]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 0.038,
+     "kind": "rule",
+     "label": "The maker's top level",
+     "text": "0.016% in smoothies, for green or purple shades. FDA's table marks blue as not intended.",
+     "claims": ["ex-smooth", "ex-na"]
+    },
+    {
+     "grams": 0.055,
+     "kind": "rule",
+     "label": "Canada's proposed ceiling",
+     "text": "80 ppm, counted as blue polymer. With the strongest powder in FDA's file, 35% polymer, that is about 0.055 g in 240 mL. It is a proposal, not yet a rule.",
+     "claims": ["ca-80", "ch-poly"]
+    }
+   ],
+   "look": {
+    "hex": "#84988d",
+    "word": "Pale gray-green",
+    "basis": "reported",
+    "text": "FDA's file shows no smoothie. This is its photo of a yellow-green nutritional drink at 0.02%, sampled by us.",
+    "claims": ["ch-fig"]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.09,
+     "kind": "rule",
+     "label": "The maker's top level for corn chips",
+     "text": "0.300% in tortilla, corn and other chips, from FDA's file. For potato chips the same table marks blue as not intended.",
+     "claims": ["ex-chips", "ex-potato", "ex-na"]
+    },
+    {
+     "grams": 0.15,
+     "kind": "process",
+     "label": "Crackers turn dark blue-gray",
+     "text": "At 0.5% the crackers in FDA's photos look dark blue-gray, as we read them. The rule does not name crackers.",
+     "claims": ["ch-fig", "cfr-snacks"]
+    }
+   ],
+   "look": {
+    "hex": "#56686d",
+    "word": "Slate gray",
+    "basis": "reported",
+    "text": "No corn chip is shown in FDA's file. This is its photo of a cracker at 0.3%, sampled by us.",
+    "claims": ["ch-fig"]
+   }
+  }
+ }
+}

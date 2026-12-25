@@ -6,7 +6,7 @@
  "family": "Rubiaceae",
  "foodPart": "Unripe fruit, made into a blue color",
  "hook": {
-  "text": "Its seller calls this blue heat, light and pH stable. In FDA's file it lost 3% of its color on potato chips in 85 days, and 47% in a fruit drink in 49.",
+  "text": "Its seller calls this blue heat, light and pH stable. At 25 °C in FDA's file it lost 3% of its color on potato chips in 85 days, and 47% in a fruit drink in 49.",
   "claims": [
    "ot-claim",
    "ch-chip",
@@ -75,7 +75,8 @@
    "id": "ripe-pulp",
    "label": "Ripe fruit pulp, for juice and sweets",
    "claims": [
-    "em-uses"
+    "em-uses",
+    "ef-ripe"
    ]
   }
  ],
@@ -122,10 +123,11 @@
    "lat": -11.5,
    "lon": -38.3,
    "kind": "mixed",
-   "text": "Fruit is gathered mainly from wild trees, with some small plantings. It is eaten ripe, not made into blue.",
+   "text": "Fruit is gathered mainly from wild trees, with some small plantings. Its liqueur marks the June festivals here. In Brazil unripe fruit also gives a blue dye.",
    "claims": [
     "em-wild",
-    "em-uses"
+    "em-licor",
+    "em-blue"
    ]
   }
  ],
@@ -139,8 +141,16 @@
    ]
   },
   {
+   "place": "Indigenous peoples of Brazil",
+   "text": "Gabriel Soares de Sousa wrote in 1587 that they painted patterns on the body with juice of the unripe fruit. It went on clear as water, dried black as jet and lasted nine days. Embrapa, a Brazilian farm research agency, quotes him.",
+   "claims": [
+    "em-1587",
+    "em-blue"
+   ]
+  },
+  {
    "place": "Northeast Brazil",
-   "text": "Ripe fruit goes into sweets, preserves, juice, wine and spirits. Its liqueur is part of the June festivals, above all in Bahia and Sergipe.",
+   "text": "Fresh fruit goes into sweets, preserves, juice, wine and spirits. Its liqueur is part of the June festivals, above all in Bahia and Sergipe.",
    "claims": [
     "em-uses",
     "em-licor"
@@ -300,10 +310,11 @@
    "basis": "solution",
    "method": "Color meter for 19 days, then a first-order fit. Light not stated",
    "year": 2016,
-   "converted": "Rounded from 63.5767 and 95.8833 days. The high end is the version dried with starch.",
+   "converted": "Rounded from 63.5767 and 95.8833 days. The high end is the unfermented version. FDA's file describes no fermentation step.",
    "claims": [
     "pt-20",
-    "pt-test"
+    "pt-test",
+    "pt-three"
    ]
   },
   {
@@ -318,27 +329,46 @@
    "basis": "solution",
    "method": "Color meter for 19 days, then a first-order fit. Light not stated",
    "year": 2016,
-   "converted": "Rounded from 121.697 and 169.267 days.",
+   "converted": "Rounded from 121.697 and 169.267 days. The high end is the unfermented version.",
    "claims": [
     "pt-6",
-    "pt-test"
+    "pt-test",
+    "pt-three"
+   ]
+  },
+  {
+   "id": "loss-ph3-15d",
+   "what": "Color lost at pH 3 and 20 °C, 15 days",
+   "form": "the maker's blue, 0.01 g in 40 mL",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 32,
+   "unit": "%",
+   "basis": "solution",
+   "method": "Absorbance, read by us off a graph in the maker's older patent. Light not stated",
+   "year": 2011,
+   "converted": "Read off Fig. 6 by us: absorbance fell from about 0.40 to 0.27 in 360 hours.",
+   "claims": [
+    "o-fig6",
+    "o-test"
    ]
   },
   {
    "id": "halflife-ph36",
    "what": "Color half-life at pH 3.6 and 20 °C, dark",
-   "form": "jagua blue in water",
+   "form": "jagua blue in solution",
    "subject": "extract",
-   "min": 86,
-   "max": 105,
-   "typical": null,
+   "min": null,
+   "max": null,
+   "typical": 86,
    "unit": "days",
    "basis": "solution",
    "method": "50-day dark storage test, then a projection",
-   "year": 2022,
+   "year": 2016,
    "claims": [
-    "jf-half",
-    "br-half"
+    "br-half",
+    "jf-half"
    ]
   },
   {
@@ -426,6 +456,40 @@
    ]
   },
   {
+   "id": "loss-sport",
+   "what": "Color lost in a sport drink, 79 days",
+   "form": "sport drink with jagua blue, 4 to 25 °C",
+   "subject": "finished serving",
+   "min": 30,
+   "max": 47,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-sport",
+    "ch-sport-t"
+   ]
+  },
+  {
+   "id": "loss-energy",
+   "what": "Color lost in an energy drink, 70 days",
+   "form": "energy drink with jagua blue, 25 °C (low) and 4 °C (high)",
+   "subject": "finished serving",
+   "min": 15,
+   "max": 20,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "year": 2023,
+   "claims": [
+    "ch-energy",
+    "ch-energy-t"
+   ]
+  },
+  {
    "id": "loss-yogurt",
    "what": "Color lost in yogurt, 22 days at 4 °C",
    "form": "yogurt with jagua blue",
@@ -435,11 +499,12 @@
    "typical": 9,
    "unit": "%",
    "basis": "as sold",
-   "method": "HPLC of the main blue component, maker's test in FDA's file. pH and light not given",
+   "method": "HPLC of the main blue component, maker's test in FDA's file. EFSA gives pH 4 and 42 days",
    "year": 2023,
    "claims": [
     "ch-yog",
-    "ch-yog-t"
+    "ch-yog-t",
+    "ef-yog"
    ]
   },
   {
@@ -515,7 +580,7 @@
  "behavior": {
   "color": [
    {
-    "text": "It stays blue in acid. Between pH 3.6 and 5.0 its hue was close to that of synthetic Blue No. 2.",
+    "text": "At pH 3.6 to 5.0 its hue was close to that of synthetic Blue No. 2. That comes from an abstract. We found no published reading of the hue at pH 2.8 to 3.5, the range set for the sparkling drink.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -523,19 +588,22 @@
     ]
    },
    {
-    "text": "FDA's file has photos of each food at rising doses. As we read them, 0.02% makes a clear soft drink slate blue, and 0.1% barely shows on potato chips. Yellow cereal and crackers turn gray-green before they look navy.",
+    "text": "FDA's file has photos of each food at rising doses. As we read them, 0.02% makes a clear soft drink slate blue. Potato chips stay yellow even at 0.4%, and the maker proposes no blue for them. Cereal and crackers go gray-green, then dark blue-gray at 0.5%.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
-     "ch-fig"
+     "ch-fig",
+     "ex-potato",
+     "ex-na"
     ]
    },
    {
-    "text": "A lab sample of the glycine blue read L* 56.5, a* -9.5 and b* -22.1. That is a muted blue that leans green. The patent does not give the pH.",
+    "text": "A lab sample of the glycine blue, thinned in deionized water, read L* 56.5, a* -9.5 and b* -22.1. That is a muted blue that leans green. It says nothing about the color in acid.",
     "subject": "extract",
     "level": "process",
     "claims": [
-     "pt-lab"
+     "pt-lab",
+     "pt-water"
     ]
    },
    {
@@ -587,29 +655,44 @@
   ],
   "stability": [
    {
-    "text": "At pH 3.0 the time to lose half the color was 64 to 96 days at 20 °C, and 122 to 169 days at 6 °C. The maker projected this from a 19-day test. The patent does not say if the samples were kept dark.",
+    "text": "At pH 3.0 the maker's newer patent projects half the color lost in 64 to 96 days at 20 °C, and in 122 to 169 days at 6 °C. That stretches a 19-day test of three versions. The patent does not say if the samples were kept dark.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "pt-test",
      "pt-20",
-     "pt-6"
+     "pt-6",
+     "pt-three"
     ]
    },
    {
-    "text": "At pH 3.6 it took 86 days to lose half its color, against 70 for spirulina. In gelatin gels under light it took 15 days, against 4 for spirulina. We could read only the abstract.",
+    "text": "The maker's older patent shows a faster loss. As we read its graphs, the blue lost about a third of its absorbance in 15 days at pH 3 and 20 °C, and about a fifth at pH 7. Blue No. 2 lost nearly all of it at pH 3. Light is not stated.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "o-fig6",
+     "o-fig8",
+     "o-test",
+     "o-make"
+    ]
+   },
+   {
+    "text": "At pH 3.6 and 20 °C in the dark, half the color was projected to go in 86 days, against 70 for spirulina. The test ran 50 days. In gelatin gels under light it took 15 days, against 4 for spirulina. We could read only the abstract.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "br-half",
+     "jf-half",
      "br-light"
     ]
    },
    {
-    "text": "In FDA's file, drinks at 25 °C lost 18% (soft drink, 42 days), 22% (flavored water, 28 days), 33% (vitamin water, 42 days) and 47% (fruit drink, 49 days). At 4 °C each lost almost as much. No pH or light level is given.",
+    "text": "In FDA's file, drinks at 25 °C lost 15% (energy, 70 days), 18% (soft, 42), 22% (flavored water, 28), 33% (vitamin water, 42) and 47% (fruit, 49; sport, 79). Only the sport drink did much better at 4 °C, losing 30%. No pH or light level is given.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
+     "ch-energy",
+     "ch-energy-t",
      "ch-soft",
      "ch-soft-t",
      "ch-water",
@@ -618,6 +701,8 @@
      "ch-vit-t",
      "ch-fruit",
      "ch-fruit-t",
+     "ch-sport",
+     "ch-sport-t",
      "ch-cond",
      "ch-hplc"
     ]
@@ -668,13 +753,23 @@
     ]
    },
    {
-    "text": "A 2001 abstract made the same kind of blue from gardenia genipin and amino acids, glycine among them. It held up under 5,000 to 20,000 lux (time not stated) and for 10 hours at 60 to 90 °C. It kept better in alkaline buffers than in acid. The lowest pH was 5.",
+    "text": "A 2001 abstract made the same kind of blue from gardenia genipin and amino acids like glycine. It held for 10 hours at 60 to 90 °C and, a review adds, at pH 7 for 10 hours under 5,000 lux. It kept better in alkaline buffers than in acid. The lowest pH was 5.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "pk-gly",
      "pk-stab",
-     "pk-ph"
+     "pk-ph",
+     "rv-10h"
+    ]
+   },
+   {
+    "text": "We found no side-by-side test against butterfly pea. A 2021 review of butterfly pea compares separate studies. It calls genipin blues unstable in drinks near pH 3, where butterfly pea did not clump, but steadier than butterfly pea in light.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "rv-acid",
+     "rv-light"
     ]
    },
    {
@@ -746,23 +841,39 @@
  },
  "human": [
   {
-   "subject": "extract",
-   "controlled": false,
-   "design": "Repeated patch test on skin, filed with FDA by the maker",
-   "n": 55,
-   "population": "Adults aged 18 to 79 who said they had sensitive skin",
-   "dose": "none by mouth, only a skin patch with about 0.05 mL per square cm",
-   "duration": "About 5 weeks, May 1 to June 7, 2013",
-   "outcome": "Skin reactions",
-   "result": "null",
-   "text": "No skin reaction was seen. This says nothing about eating it. FDA noted that the genipin content was not given. EFSA counted 52 people and set the study aside, because its link to food allergy is unclear.",
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Open-label crossover, one drink of juice against sugar water",
+   "n": 16,
+   "population": "Healthy men aged 18 to 38",
+   "dose": "500 mL of genipap juice, once",
+   "duration": "One day",
+   "outcome": "Fruit compounds in urine",
+   "result": "mixed",
+   "text": "An intake study, not a test of benefit. Breakdown products of the fruit's iridoids, the group that includes genipin, were in every man's urine after the juice and in none before it. The juice was not the blue color.",
    "claims": [
-    "tx-patch",
-    "tx-who",
-    "tx-dates",
-    "tx-noconc",
-    "ef-52",
-    "ef-unclear"
+    "ju-dose",
+    "ju-who",
+    "ju-control",
+    "ju-seen"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": false,
+   "design": "Before and after comparison, no separate group",
+   "n": 16,
+   "population": "Healthy adult men",
+   "dose": "250 mL of genipap juice, twice a day",
+   "duration": "Three weeks",
+   "outcome": "Fruit compounds in urine",
+   "result": "mixed",
+   "text": "An intake study, not a test of benefit. It tentatively named 31 compounds in urine that changed after the juice. The men had a control drink before and after the three weeks. We could read only the abstract.",
+   "claims": [
+    "j3-dose",
+    "j3-aim",
+    "j3-control",
+    "j3-found"
    ]
   }
  ],
@@ -789,10 +900,11 @@
   {
    "topic": "Skin allergy from tattoo dye",
    "severity": "watch",
-   "text": "Two published cases link jagua tattoo dye to skin allergy, one only suspected. In the other, a 39-year-old woman, genipin was the cause. FDA caps genipin in the food color at 20 mg/kg and saw no significant allergy risk from eating it. JECFA found no reports of food allergy.",
+   "text": "EFSA found four papers on skin allergy from jagua tattoo dye. In three of them, patch tests pointed to genipin. FDA caps genipin in the food color at 20 mg/kg and saw no significant allergy risk from eating it. JECFA found no reports of food allergy.",
    "claims": [
+    "ef-derm",
+    "ef-patch",
     "de-tattoo",
-    "wa-case",
     "cfr-genipin",
     "tx-oral",
     "jf-allergy"
@@ -808,6 +920,17 @@
     "cfr-metals",
     "ch-as",
     "ch-lead"
+   ]
+  },
+  {
+   "topic": "Tumors in the 12-month rat study",
+   "severity": "note",
+   "text": "Two of 25 males at the top dose had malignant lymphoma. After a second pathologist's review, EFSA judged them not likely caused by the color. JECFA put tumors in the study within the usual range. The maker ran no long-term cancer study and filed one on gardenia blue instead.",
+   "claims": [
+    "ef-lymph",
+    "ef-lymph-ok",
+    "jf-neo",
+    "tx-nolong"
    ]
   },
   {
@@ -853,13 +976,15 @@
    ]
   },
   {
-   "topic": "Genipap juice in people",
+   "topic": "Patch test on skin",
    "severity": "note",
-   "text": "Men drank 500 mL of genipap juice once, or 250 mL twice a day for three weeks. The studies looked for markers in urine. They did not test safety, and the juice was not the blue color.",
+   "text": "A patch test filed with FDA saw no skin reaction in 55 adults who said they had sensitive skin. FDA noted that the genipin content was not given. EFSA counted 52 people and set the study aside, because its link to food allergy is unclear.",
    "claims": [
-    "ju-dose",
-    "j3-dose",
-    "j3-aim"
+    "tx-patch",
+    "tx-who",
+    "tx-noconc",
+    "ef-52",
+    "ef-unclear"
    ]
   }
  ],
@@ -870,16 +995,16 @@
    "use": "Coloring non-alcoholic fruit-based or fruit-flavored drinks, at good manufacturing practice levels",
    "status": "listed",
    "cite": "21 CFR 73.225(c); 88 FR 75490, Nov 3, 2023",
-   "text": "The rule names fruit-based and fruit-flavored drinks, not soda. The maker's 2026 petition asks only to add pet food. FDA's intake estimate counted carbonated citrus juice drinks. The maker dropped soft drinks from its JECFA request. We read the listing as open for a sparkling drink made with juice.",
+   "text": "The rule names fruit-based and fruit-flavored drinks, not soda. FDA declined a first filing in 2020, and the maker then cut several foods. It also withdrew soft drinks at JECFA. FDA's intake estimate counted carbonated citrus juice drinks. We read it as open for a sparkling drink made with juice.",
    "briefs": [
     "sparkling"
    ],
    "claims": [
     "cfr-drinks",
     "cfr-gmp",
-    "fr-pet26",
-    "ex-carb",
-    "jf-withdrew"
+    "ex-declined",
+    "jf-withdrew",
+    "ex-carb"
    ]
   },
   {
@@ -905,7 +1030,7 @@
    "use": "Coloring flavored potato chips, tortilla, corn and other chips, and multicolored cereals, at good manufacturing practice levels",
    "status": "listed",
    "cite": "21 CFR 73.225(c); 88 FR 75490, Nov 3, 2023",
-   "text": "Chips and multicolored cereals are named. Crackers and pretzels are not, although FDA's file includes a cracker test. FDA received no objections, the rule took effect on December 4, 2023, and its text has not changed since.",
+   "text": "Chips and multicolored cereals are named. Crackers and pretzels are not, although FDA's file includes a cracker test. FDA received no objections, the rule took effect on December 4, 2023, and its text has not changed since. The maker's 2026 petition asks only to add pet food.",
    "briefs": [
     "snack"
    ],
@@ -915,7 +1040,8 @@
     "ch-crack",
     "fr-none",
     "fr-eff",
-    "cfr-hist"
+    "cfr-hist",
+    "fr-pet26"
    ]
   },
   {
@@ -924,7 +1050,7 @@
    "use": "Huito juice sold as a fruit juice color, for example in vegetable juice and crackers",
    "status": "crop-only",
    "cite": "21 CFR 73.250; 40 CFR 180.41, crop subgroup 24C",
-   "text": "Sold in the US since 2009. Its maker says it meets the fruit juice color rule, which covers juice from mature, edible fruit. We found no FDA statement on huito. FDA has said that being edible is not enough. EPA's crop list names the fruit only to set pesticide limits.",
+   "text": "Sold in the US since 2009. Its maker says it meets the fruit juice color rule, which covers juice from mature, edible fruit. We found no FDA statement on huito. A 2016 FDA draft said being edible is not enough, but FDA later withdrew it. EPA lists the fruit only for pesticide limits.",
    "briefs": [],
    "claims": [
     "fn-2009",
@@ -932,6 +1058,7 @@
     "nu-basis",
     "fj-mature",
     "fj-guid",
+    "fj-withdrawn",
     "epa-24c",
     "epa-what",
     "lb-v8",
@@ -956,7 +1083,7 @@
    "form": "jagua-blue",
    "use": "Color in dairy foods, cereals, snacks and sweets, as proposed to EFSA",
    "status": "none-found",
-   "cite": "EFSA Journal, November 2025 (PMC12666595)",
+   "cite": "EFSA Journal, December 2025 (PMC12666595)",
    "text": "EFSA saw no safety concern at the proposed uses and levels. We found no EU authorization as of December 25, 2026. Health Canada also said in 2026 that the European Commission had not yet authorized it.",
    "briefs": [],
    "claims": [
@@ -989,10 +1116,11 @@
    ]
   },
   {
-   "text": "The maker told EFSA that the fruit is picked mainly from wild trees in the Colombian rainforest. It said planting programs were set up in recent years.",
+   "text": "The maker told EFSA the fruit is picked mainly from wild trees in the Colombian rainforest, with planting programs added in recent years. A July 2026 news report says it all now comes from farms in Magdalena Medio.",
    "claims": [
     "ef-wild",
-    "ef-farm"
+    "ef-farm",
+    "in-farms"
    ]
   },
   {
@@ -1044,7 +1172,7 @@
  "briefs": {
   "sparkling": {
    "form": "jagua-blue",
-   "job": "Color, slate to navy blue",
+   "job": "Color, slate blue",
    "use": {
     "amount": 0.072,
     "basis": "notified use",
@@ -1055,7 +1183,7 @@
     ]
    },
    "function": {
-    "text": "It stays blue in acid. In FDA's photos, 0.02% turns a clear soft drink slate blue, a pale yellow fruit drink grayer and a yellow energy drink green, so the base should be nearly colorless. Three Sunkist drink concentrates list it, each beside a vegetable juice color. It is there for color alone.",
+    "text": "In FDA's photos 0.02% turns a clear soft drink slate blue, a pale yellow fruit drink grayer and a yellow energy drink green, so the base must be nearly colorless. Its hue is published only for pH 3.6 to 5.0. Three Sunkist concentrates list it, each with a vegetable juice color. It gives color alone.",
     "grade": "B",
     "claims": [
      "ch-fig",
@@ -1066,41 +1194,45 @@
     ]
    },
    "stability": {
-    "text": "The maker projects half the color lost in 64 to 96 days at pH 3.0 and 20 °C. At 25 °C a soft drink lost 18% in 42 days and a fruit drink 47% in 49, pH and light not given. A related huito blue turned green in lemonade at pH 2.8 to 3.2. The one test at pH 3 in light used a UV lamp.",
+    "text": "The maker's patents disagree at pH 3 and 20 °C: a graph shows about a third gone in 15 days, a projection half in 64 to 96. In FDA's file a fruit drink lost 47% in 49 days at 25 °C, pH and light not given. In light, gels lost half in 15 days. A huito lemonade at pH 2.8 to 3.2 and 90 °F turned green.",
     "grade": "B",
     "claims": [
+     "o-fig6",
+     "o-test",
      "pt-20",
      "pt-test",
-     "pt-uv",
-     "ch-soft",
-     "ch-soft-t",
      "ch-fruit",
      "ch-fruit-t",
+     "br-light",
      "wi-lem",
      "wi-cond"
     ]
    },
    "handling": {
-    "text": "It should dissolve at this level. EFSA puts the blue polymer's solubility at 6 g per liter or more, and this drink needs 0.2 g of powder per liter. The powder keeps for 3 years and the liquid for 4 months. We found no test with carbonation, preservatives or citrus oil emulsions.",
+    "text": "EFSA found that at least 6 g of the blue polymer dissolves per liter. This drink needs 0.2 g of powder per liter. The powder keeps for 3 years, the liquid for 4 months. Two Sunkist water concentrates mix it with acids and sorbate. We found no test that names carbonation or citrus oil emulsions.",
     "grade": "B",
     "claims": [
      "ef-sol",
      "ex-fruit",
      "ch-3yr",
-     "ch-4mo"
+     "ch-4mo",
+     "lb-wblue",
+     "lb-wgrape"
     ]
    },
    "objection": {
-    "text": "A soft drink has 6 to 9 months of shelf life. FDA's file followed the color in one for 42 days and saw 18% gone. If that pace held, more than half would be gone by month six. The rule never names soda, and one company controls US supply.",
+    "text": "The drink the rule names is the one that fades fastest. In FDA's file a fruit drink lost 47% of its color in 49 days at 25 °C and 44% at 4 °C, against a shelf life of 6 to 12 months. A soft drink lost only 18% in 42 days, but the rule never names soda.",
     "claims": [
+     "ch-fruit",
+     "ch-fruit-t",
+     "ch-cond",
      "ch-soft",
      "ch-soft-t",
-     "cfr-drinks",
-     "po-excl"
+     "cfr-drinks"
     ]
    },
    "alternative": "Galdieria extract blue (21 CFR 73.167), listed for non-alcoholic beverages in general. Butterfly pea extract (21 CFR 73.69) names soft drinks, if purple will do.",
-   "pilot": "In a pH 3.2 sparkling lemonade with 0.02% color and added vitamin C, is at least 80% of the blue left after 12 weeks at 25 °C under store light?"
+   "pilot": "In a pH 3.2 sparkling lemonade made with juice and 0.02% color, is at least 80% of the blue left after 12 weeks at 25 °C under store light?"
   },
   "smoothie": {
    "form": "jagua-blue",
@@ -1124,14 +1256,15 @@
     ]
    },
    "stability": {
-    "text": "FDA's file uses a fruit drink to stand in for smoothies. It lost 44% of its color in 49 days at 4 °C, almost as much as at 25 °C. Yogurt lost 9% in 22 days at 4 °C. FDA's memo gives no pH or light. We found no test of high-pressure treatment.",
+    "text": "FDA's file uses a fruit drink to stand in for smoothies. It lost 44% of its color in 49 days at 4 °C, almost as much as at 25 °C, pH and light not given. Yogurt at pH 4 lost 9% at 4 °C, over 22 days in FDA's table and 42 in EFSA's. We found no test of high-pressure treatment.",
     "grade": "B",
     "claims": [
      "ch-fruit",
      "ch-fruit-t",
      "ch-cond",
      "ch-yog",
-     "ch-yog-t"
+     "ch-yog-t",
+     "ef-yog"
     ]
    },
    "handling": {
@@ -1143,19 +1276,19 @@
     ]
    },
    "objection": {
-    "text": "Cold storage does not rescue it: the fruit drink that stands in for smoothies lost 44% of its color in 49 days at 4 °C. Spinach turns a smoothie green and blueberries turn it purple as ordinary ingredients, which FDA does not count as added color.",
+    "text": "Cold storage does not rescue it: the fruit drink that stands in for smoothies lost 44% of its color in 49 days at 4 °C. Spinach or blueberries already turn a smoothie green or purple, and FDA does not count them as added color when they are there as food.",
     "claims": [
      "ch-fruit",
      "ch-fruit-t",
      "cfr-food"
     ]
    },
-   "alternative": "Spinach or blueberries for the shade itself. Galdieria extract blue (21 CFR 73.167) names fruit smoothies, if the brand wants a true blue.",
+   "alternative": "Spinach or blueberries, if the recipe wants them as food. Used only to color, they count as color additives (21 CFR 70.3). For a true blue, galdieria extract (21 CFR 73.167) names fruit smoothies.",
    "pilot": "In a pH 3.8 mango smoothie with 0.016% color, does the green look the same to a panel after high-pressure treatment and 45 days at 4 °C?"
   },
   "snack": {
    "form": "jagua-blue",
-   "job": "Color, navy on pale corn",
+   "job": "Color, gray-blue for a pale corn chip",
    "use": {
     "amount": 0.09,
     "basis": "notified use",
@@ -1165,16 +1298,18 @@
     ]
    },
    "function": {
-    "text": "In FDA's photos, 0.1% barely shows on yellow potato chips. Crackers and yellow cereal turn gray-green at low doses and a dark blue-gray at 0.5%. A pale base matters: a Tyson blue tortilla chip that names this color starts from white corn. It is there for color alone.",
-    "grade": "B",
+    "text": "In FDA's photos yellow potato chips stay yellow even at 0.4%, and its table marks blue as not intended for them. Crackers and yellow cereal look gray-green at low doses and dark blue-gray at 0.5%. No corn chip is shown. A Tyson blue tortilla chip that names this color starts from white corn.",
+    "grade": "C",
     "claims": [
      "ch-fig",
+     "ex-potato",
+     "ex-na",
      "lb-tyson"
     ]
    },
    "stability": {
     "text": "At 25 °C crackers baked at 176 °C lost 8% in 84 days, potato chips 3% in 85 and cereal 1% in 82. At 45 °C the losses were 16%, 7% and 12%. Light, packaging and the loss during baking are not given. Dry powder lost 12% in 20 minutes at 176 °C.",
-    "grade": "A",
+    "grade": "B",
     "claims": [
      "ch-crack",
      "ch-crack-t",
@@ -1197,12 +1332,14 @@
     ]
    },
    "objection": {
-    "text": "Blue corn already makes a blue chip with no added color. This one needs a pale base and 15 times the drink level, or it reads gray-green. The rule names chips and cereals but not crackers or pretzels.",
+    "text": "Blue corn makes a blue chip with no added color. This one needs a pale base and 15 times the drink level. The maker does not even propose blue for potato chips; they stay yellow in FDA's photos. The rule names chips and cereals but not crackers or pretzels.",
     "claims": [
      "ch-fig",
      "ex-chips",
      "ex-fruit",
-     "cfr-snacks"
+     "cfr-snacks",
+     "ex-potato",
+     "ex-na"
     ]
    },
    "alternative": "Blue corn, which brings its own color and is a familiar US chip. Butterfly pea extract (21 CFR 73.69) also names crackers and pretzels.",
@@ -1212,7 +1349,7 @@
  },
  "unknowns": [
   {
-   "text": "How fast it fades at pH 2.8 to 3.5 in store light. The maker ran a UV lamp test at pH 3.0, but shows the glycine result only in a chart.",
+   "text": "How fast it fades at pH 2.8 to 3.5 in store light. The maker's two patents disagree at pH 3, and neither states the light in its storage test.",
    "settle": "A 12-week test in clear bottles under store light, with foil-wrapped twins and color-meter readings."
   },
   {
@@ -1220,7 +1357,11 @@
    "settle": "Appendix III of the maker's January 31, 2019 filing, or a test that adds juice and vitamin C one at a time."
   },
   {
-   "text": "Whether FDA would accept this color in a sparkling drink with no juice.",
+   "text": "How it holds up beside butterfly pea in the same drink. A 2021 review ranks butterfly pea ahead near pH 3, but it compares separate studies.",
+   "settle": "Both colors in one pH 3.2 drink base, read side by side for 12 weeks."
+  },
+  {
+   "text": "Whether FDA would accept this color in a sparkling drink with no juice. Two Sunkist flavored water concentrates use it and list no fruit juice, but a label is not a clearance.",
    "settle": "A written question to FDA's color additive staff."
   },
   {
@@ -1496,12 +1637,6 @@
   "tx-patch": {
    "source": "tox",
    "quote": "occlusive patch test conditions to the skin of 55 human subjects … There was no skin reactivity observed at any time during the study",
-   "at": "Section VI",
-   "level": "human"
-  },
-  "tx-dates": {
-   "source": "tox",
-   "quote": "Study start date: May 1 , 2013; Final evaluation: June 7, 2013",
    "at": "Section VI",
    "level": "human"
   },
@@ -2029,7 +2164,7 @@
   },
   "em-uses": {
    "source": "embrapa",
-   "quote": "são utilizados na alimentação humana, na fabricação de doces, compota, suco, refresco, vinho e aguardente",
+   "quote": "Os frutos in natura (Figura 1) são utilizados na alimentação humana, na fabricação de doces, compota, suco, refresco, vinho e aguardente",
    "at": "Introdução",
    "level": "history"
   },
@@ -2095,7 +2230,7 @@
   },
   "cfr-food": {
    "source": "cfr70",
-   "quote": "Food ingredients such as cherries, green or red peppers, chocolate, and orange juice which contribute their own natural color when mixed with other foods are not regarded as color additives",
+   "quote": "Food ingredients such as cherries, green or red peppers, chocolate, and orange juice which contribute their own natural color when mixed with other foods are not regarded as color additives; but where a food substance such as beet juice is deliberately used as a color, as in pink lemonade, it is a color additive",
    "at": "(f)",
    "level": "regulatory"
   },
@@ -2137,13 +2272,13 @@
   },
   "lb-wblue": {
    "source": "sunkwb",
-   "quote": "CITRIC ACID, MALIC ACID … VEGETABLE JUICE (COLOR) … JAGUA BLUE (COLOR)",
+   "quote": "WATER, AND LESS THAN 1% OF NATURAL FLAVORS, CITRIC ACID, MALIC ACID, POTASSIUM SORBATE (PRESERVATIVE), SODIUM CITRATE, VEGETABLE JUICE (COLOR), ACESULFAME POTASSIUM, CELLULOSE GUM, XANTHAN GUM, SODIUM HEXAMETAPHOSPHATE (PRESERVATIVE), SUCRALOSE, NIACINAMIDE (VITAMIN B3), CALCIUM PANTOTHENATE (VITAMIN B5), JAGUA BLUE (COLOR)",
    "at": "ingredients",
    "level": "market"
   },
   "lb-wgrape": {
    "source": "sunkwg",
-   "quote": "CITRIC ACID, MALIC ACID … VEGETABLE JUICE (COLOR) … JAGUA BLUE (COLOR)",
+   "quote": "WATER, AND LESS THAN 1% OF CITRIC ACID, MALIC ACID, NATURAL FLAVORS, POTASSIUM SORBATE (PRESERVATIVE), SODIUM CITRATE, ACESULFAME POTASSIUM, VEGETABLE JUICE (COLOR), CELLULOSE GUM, XANTHAN GUM, SODIUM HEXAMETAPHOSPHATE (PRESERVATIVE), SUCRALOSE, NIACINAMIDE (VITAMIN B3), JAGUA BLUE (COLOR)",
    "at": "ingredients",
    "level": "market"
   },
@@ -2189,12 +2324,6 @@
    "at": "Abstract",
    "level": "animal"
   },
-  "wa-case": {
-   "source": "waton",
-   "quote": "A putative case of allergic contact dermatitis caused by a jagua tattoo",
-   "at": "Title",
-   "level": "human"
-  },
   "ef-stable": {
    "source": "efsa",
    "quote": "The Panel considered jagua (genipin‐glycine) blue to be stable as a powder and in food matrices under the evaluated conditions",
@@ -2218,6 +2347,198 @@
    "quote": "The petition states that only the unripe fruit is used to produce",
    "at": "Section 1",
    "level": "process"
+  },
+  "o-test": {
+   "source": "pat11",
+   "quote": "was tested for stability in a concentration of 0.01 grams/40 ml and compared with synthetic colorant Blue No.2 (Azul 2) (0.0003 grams/40 ml). Both tested compounds were maintained for 15 days",
+   "at": "Stability test",
+   "level": "process"
+  },
+  "o-make": {
+   "source": "pat11",
+   "quote": "heating up the mixed juice and glycine for 2 hours at about 70° C",
+   "at": "Detailed description",
+   "level": "process"
+  },
+  "o-fig6": {
+   "source": "pat11",
+   "quote": "FIG. 6 shows a graphic comparing the absorbance in relation to time of the blue colorant of the present application (A-Jagua), and the absorbance in relation to time of the Blue 2 dye (Azul-2), when the temperature is 20° C. and the pH is 3",
+   "at": "Fig. 6",
+   "level": "process"
+  },
+  "o-fig8": {
+   "source": "pat11",
+   "quote": "FIG. 8 shows a graphic comparing the absorbance in relation to time of the blue colorant of the present application (A-Jagua), and the absorbance in relation to time of the Blue 2 dye (Azul-2), when the temperature is 20° C. and the pH is 7",
+   "at": "Fig. 8",
+   "level": "process"
+  },
+  "pt-three": {
+   "source": "pat",
+   "quote": "a fermented product, centrifuged and concentrated, with vehicle … a non-fermented product, with vehicle",
+   "at": "Example 10",
+   "level": "process"
+  },
+  "pt-water": {
+   "source": "pat",
+   "quote": "samples were prepared by diluting 20 μL of the reaction solution in 5 mL of deionized water",
+   "at": "Example 12",
+   "level": "process"
+  },
+  "rv-acid": {
+   "source": "vidana",
+   "quote": "Unstable in acidic beverages with pH around pH 3 (Buchweitz, 2016) | No aggregate formation in acidic solutions with pH around pH 3 (Lakshan et al., 2019)",
+   "at": "Table 2",
+   "level": "process"
+  },
+  "rv-light": {
+   "source": "vidana",
+   "quote": "both phycocyanin and blue pea flower anthocyanins showed unstable nature against photo stress compared to genipin-derived pigments",
+   "at": "Stability of anthocyanins",
+   "level": "process"
+  },
+  "rv-10h": {
+   "source": "vidana",
+   "quote": "Photostability | Stable (colour remaining >90%) at pH 7 compared with pH 5 and 9 for 10 h under 5,000 lux",
+   "at": "Table 2",
+   "level": "process"
+  },
+  "ch-sport": {
+   "source": "chem",
+   "quote": "Sport drinks | Sport drink | 30% | 47% (25)",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-sport-t": {
+   "source": "chem",
+   "quote": "Sport drink | 9 months | 79 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ch-energy": {
+   "source": "chem",
+   "quote": "Energy drinks | Energy drink | 20% | 15% (25)",
+   "at": "Table 3",
+   "level": "process"
+  },
+  "ch-energy-t": {
+   "source": "chem",
+   "quote": "Energy drink | 12-24 months | 70 days",
+   "at": "Table 4",
+   "level": "process"
+  },
+  "ex-declined": {
+   "source": "expo",
+   "quote": "In a letter dated March 3, 2020, we declined to file the petition because the toxicology information was inadequate to support the safety of jagua (genipin-glycine) blue at the dietary exposure resulting from the proposed uses. Subsequently, Ecoflora removed several food categories from their proposed uses",
+   "at": "Introduction",
+   "level": "regulatory"
+  },
+  "ex-potato": {
+   "source": "expo",
+   "quote": "Flavored potato chips | N/A | 0.154",
+   "at": "Table 1",
+   "level": "regulatory"
+  },
+  "ef-yog": {
+   "source": "efsa",
+   "quote": "yogurt (2% fat, pH 4, 42 days at 4°C)",
+   "at": "Section 3.1.4",
+   "level": "process"
+  },
+  "ef-derm": {
+   "source": "efsa",
+   "quote": "four publications reporting on contact dermatitis following dermal exposure",
+   "at": "Allergenicity",
+   "level": "human"
+  },
+  "ef-patch": {
+   "source": "efsa",
+   "quote": "In these papers (except Waton et al., 2017), patch testing was performed and indicated genipin as causative allergen",
+   "at": "Allergenicity",
+   "level": "human"
+  },
+  "ef-lymph": {
+   "source": "efsa",
+   "quote": "two of them from high dose group (at 32 or 34 weeks), for which the cause of morbidity was considered to be malignant lymphoma (incidence: 2/25)",
+   "at": "Chronic toxicity and carcinogenicity",
+   "level": "animal"
+  },
+  "ef-lymph-ok": {
+   "source": "efsa",
+   "quote": "A peer‐review of the study by a second pathologist was provided … the Panel considered that the observed malignant lymphomas were not likely to be treatment‐related",
+   "at": "Chronic toxicity and carcinogenicity",
+   "level": "animal"
+  },
+  "jf-neo": {
+   "source": "fas80",
+   "quote": "Neoplastic lesions found in Jagua blue-treated animals were within the range of background lesions reported in Wistar rats of these ages",
+   "at": "Jagua blue, Section 2.2.3",
+   "level": "animal"
+  },
+  "tx-nolong": {
+   "source": "tox",
+   "quote": "Ecoflora did not conduct any long-term carcinogenicity study. However, to address the data gap, EcoFlora submitted a non-GLP carcinogenicity study in Fischer 344 (F344) rats on genipin-based blue from Gardenia jasminoides",
+   "at": "Carcinogenicity",
+   "level": "animal"
+  },
+  "ef-ripe": {
+   "source": "efsa",
+   "quote": "the pulp of the mature fruits is cooked with sugar to produce a syrup used for the preparation of various beverages and desserts",
+   "at": "Section 3.1.1",
+   "level": "history"
+  },
+  "em-blue": {
+   "source": "embrapa",
+   "quote": "Os frutos verdes fornecem um líquido de cor azulada (genipina), que é frequentemente usado como corante natural, sobretudo pelos índios (Lorenzi; Mattos, 2002) e recentemente tem sido incluído na culinária",
+   "at": "Introdução",
+   "level": "history"
+  },
+  "em-1587": {
+   "source": "embrapa",
+   "quote": "antes de amadurecer, tinge o sumo dela muito, com a qual tinta se tinge toda a nação do gentio em lavores pelo corpo e quando põe esta tinta é branca como água, e como se enxuga se faz preta como azeviche … e dura nove dias … Tratado Descriptivo do Brasil em 1587",
+   "at": "Introdução, quoting Gabriel Soares de Sousa",
+   "level": "history"
+  },
+  "in-farms": {
+   "source": "intelli",
+   "quote": "Ecoflora now processes the pigment at industrial scale, sourcing all its raw material from farming operations in the Magdalena Medio region",
+   "at": "page text",
+   "level": "market"
+  },
+  "fj-withdrawn": {
+   "source": "guid",
+   "quote": "The Food and Drug Administration is withdrawing a 2016 draft guidance on the use of fruit juice and vegetable juice as color additives",
+   "at": "page text",
+   "level": "regulatory"
+  },
+  "ju-who": {
+   "source": "juice1",
+   "quote": "Sixteen male volunteers, aged between 18 and 38 years old",
+   "at": "Section 2.1",
+   "level": "human"
+  },
+  "ju-control": {
+   "source": "juice1",
+   "quote": "In the control intervention, the volunteers drank 500 mL of water with sugar (the same preparation of genipap juice without the fruit pulp)",
+   "at": "Section 2.3",
+   "level": "human"
+  },
+  "ju-seen": {
+   "source": "juice1",
+   "quote": "were detected in the urine of all volunteers after oral ingestion of genipap juice; they were not detected at all in urine before ingestion",
+   "at": "Discussion",
+   "level": "human"
+  },
+  "j3-control": {
+   "source": "juice3w",
+   "quote": "Before and after the three weeks of consumption. the subjects drank a control drink",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "j3-found": {
+   "source": "juice3w",
+   "quote": "Thirty-one statistically affected urinary metabolites were putatively identified",
+   "at": "Abstract",
+   "level": "human"
   }
  },
  "sources": {
@@ -2417,13 +2738,6 @@
    "title": "Genipin induces developmental toxicity through oxidative stress and apoptosis in zebrafish",
    "year": 2021
   },
-  "waton": {
-   "type": "journal",
-   "ref": "28386982",
-   "read": "page",
-   "title": "A putative case of allergic contact dermatitis caused by a jagua tattoo",
-   "year": 2017
-  },
   "derm": {
    "type": "journal",
    "ref": "28675523",
@@ -2451,7 +2765,7 @@
    "read": "full text",
    "title": "US 9,376,569 B2, Colorant compounds derived from genipin or genipin containing materials (Ecoflora SAS)",
    "year": 2016,
-   "why": "The maker's own patent holds the only public half-life test of this blue at pH 3. No journal has one."
+   "why": "The maker's own patent, and the only half-lives published for this blue at pH 3. No journal has any."
   },
   "wild": {
    "type": "web",
@@ -2580,6 +2894,29 @@
    "read": "full text",
    "title": "USDA FoodData Central, Branded Foods: Goldfish Colors Cheddar Crackers, Snack Crackers, 10 oz box, FDC ID 2698139",
    "year": 2024
+  },
+  "pat11": {
+   "type": "web",
+   "ref": "https://patents.google.com/patent/US7927637B2/en",
+   "read": "full text",
+   "title": "US 7,927,637 B2, Blue colorant derived from Genipa americana fruit (Ecoflora SA)",
+   "year": 2011,
+   "why": "The maker's older patent on this blue. Its graphs at pH 3, 5 and 7 have not been published in a journal. We read the drawings from the US patent office copy."
+  },
+  "vidana": {
+   "type": "review",
+   "ref": "PMC8718764",
+   "read": "full text",
+   "title": "Anthocyanins From Clitoria ternatea Flower: Biosynthesis, Extraction, Stability, Antioxidant Activity, and Applications",
+   "year": 2021
+  },
+  "intelli": {
+   "type": "web",
+   "ref": "https://www.intellinews.com/rare-colombian-fruit-offers-food-industry-a-sustainable-natural-blue-455639/",
+   "read": "page",
+   "title": "Rare Colombian fruit offers food industry a sustainable natural blue (IntelliNews, July 20, 2026)",
+   "year": 2026,
+   "why": "The newest account we found of where the maker gets its fruit. No agency or journal reports it."
   }
  },
  "searches": [
@@ -2589,6 +2926,7 @@
   "PubMed: (genipap OR genipin) AND food AND (color OR colorant) (59 records)",
   "PubMed, to disprove acid stability: genipin AND blue AND (acid OR \"pH 3\" OR \"ascorbic acid\" OR fading) (30 records)",
   "PubMed, to disprove light stability: (genipin OR \"Genipa americana\" OR genipap OR jagua) AND blue AND (stability OR fading OR degradation) AND (acid OR pH OR \"ascorbic acid\" OR light) (43 records)",
+  "PubMed, against butterfly pea: (genipin OR jagua OR huito OR \"Genipa americana\" OR \"gardenia blue\") AND (\"Clitoria ternatea\" OR \"butterfly pea\") (1 record, a review of separate studies)",
   "PubMed, to disprove safety: \"Genipa americana\" AND (genotoxic OR genotoxicity OR mutagenic OR allergy OR dermatitis OR pregnancy OR toxicity) (15 records)",
   "PubMed, for taste: (genipap OR jagua OR huito OR \"Genipa americana\" OR \"gardenia blue\") AND (sensory OR taste OR flavor OR flavour OR aroma) (6 records, none a taste test of the blue)",
   "PubMed human trials: the broad string in noHumanEvidence (24 records: 2 juice studies, 1 allergy case, 21 others, none a trial of the fruit, mostly the place name Jagua in Cuba)",
@@ -2599,9 +2937,10 @@
   "Regulations.gov docket FDA-2020-C-2131 (7 documents, three FDA review memos read)",
   "eCFR: 21 CFR 73.225, 73.250, 73.167, 73.168, 73.69 and 73.530; 40 CFR 180.41 for Genipa",
   "USDA FoodData Central labels: jagua, huito, genipa, genipin (98 barcodes; 4 name jagua blue, 92 name huito; no carbonated drink)",
-  "Google Patents: Ecoflora and Wild Flavors blue colors (US7927637B2, US8557319B2, US9376569B2)",
+  "Google Patents: Ecoflora and Wild Flavors blue colors (US7927637B2, US8557319B2, US9376569B2); the drawings of US7927637B2 read for its pH 3, 5 and 7 graphs",
   "Web: huito blue FDA opinion 73.250 (none found); jagua blue taste test (none found); jagua blue sparkling drink launch (none found)",
   "Web: jagua blue EU regulation 2026 (no authorization found); Health Canada jagua final notice (none found)",
-  "Web: jagua or huito harvest tonnes Colombia, Peru, Brazil (none found)"
+  "Web: jagua or huito harvest tonnes Colombia, Peru, Brazil (none found)",
+  "Web: a second maker of jagua blue for food (none found)"
  ]
 }
