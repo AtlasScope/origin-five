@@ -22,7 +22,7 @@
 .shown .mine a { border-top: 3px solid var(--ink); padding-top: 4px }
 .shown li:first-child { grid-column: 1 / 3 } .shown li:first-child .plate { width: 62%; margin: 0 auto }
 .shown .card-letter { position: absolute; left: 0; top: 8px; font-size: 23px }
-.shown b { font-size: 22px; font-weight: 600; line-height: 1.05; display: block; margin-top: 4px }
+.shown b { font-size: 22px; font-weight: 600; line-height: 1.05; display: block; margin-top: 4px } .shown .small { display: block; line-height: 1.35; margin-top: 3px }
 .shift { margin-top: 32px } .shift h2 { font-size: 27px }
 .shift table { width: 100%; margin-top: 8px } .shift th, .shift td { text-align: right; padding: 8px 0; border-top: 1px solid var(--rule); font-weight: 500 }
 .shift th:first-child { text-align: left; font-weight: 600 } .shift thead th { border: 0; color: var(--ink-2); font-size: 13px; padding: 4px 0 }

@@ -2,6 +2,7 @@ import { useMemo, useRef, useState } from 'react'
 import { BRIEF, ENTRIES, SUMMARY } from '../data/index.ts'
 import { CRITERION } from '../data/criteria.ts'
 import { BY_ID, IDS } from '../data/roster.ts'
+import { dealFive, placeFive, type Placed } from '../engine/draft.ts'
 import { rank } from '../engine/rank.ts'
 import { decodeChallenge, encodeChallenge, type Challenge } from '../engine/share.ts'
 import { BRIEFS, CRITERIA, type BriefId, type Cell } from '../engine/types.ts'
@@ -13,13 +14,10 @@ import { share } from '../ui/share'
 const LETTERS = ['A', 'B', 'C', 'D', 'E'], A: Record<BriefId, string> = { sparkling: 'a sparkling drink', smoothie: 'a smoothie', snack: 'a dry snack' }
 const nth = (n: number) => ['first', 'second', 'third', 'fourth', 'fifth'][n - 1]
 
-/** Deal five plants that make sense in both products: two strong, two middling, one long shot, shuffled. */
+/** Deal five plants that were proposed for both products. */
 function deal(): Challenge {
   const { settings, brief } = get(), others = BRIEFS.filter((b) => b !== brief), second = others[Math.floor(Math.random() * others.length)]
-  const pool = rank(ENTRIES, brief, settings).filter((r) => SUMMARY[r.id].cells[second]), third = Math.max(2, Math.floor(pool.length / 3))
-  const take = (from: typeof pool, n: number) => { const c = [...from]; return Array.from({ length: Math.min(n, c.length) }, () => c.splice(Math.floor(Math.random() * c.length), 1)[0].id) }
-  const cards = [...take(pool.slice(0, third), 2), ...take(pool.slice(third, third * 2), 2), ...take(pool.slice(third * 2), 1)]
-  for (let i = cards.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [cards[i], cards[j]] = [cards[j], cards[i]] }
+  const cards = dealFive(rank(ENTRIES, brief, settings).filter((r) => SUMMARY[r.id].cells[second]))
   return { brief, cards, settings, pick: null, second: { brief: second, pick: cards[0] } }
 }
 
@@ -34,10 +32,7 @@ export function Draft() {
   const second = game.second?.brief ?? BRIEFS[(BRIEFS.indexOf(game.brief) + 1) % 3]
   const [round, setRound] = useState<1 | 2 | 3>(1), [hold, setHold] = useState<string | null>(null), [picks, setPicks] = useState<[string | null, string | null]>([null, null]), [said, say] = useState('')
   const brief = round === 1 ? game.brief : second, top = useRef<HTMLHeadingElement>(null)
-  const place = useMemo(() => {
-    const at = (b: BriefId) => { const r = rank(ENTRIES, b, game.settings).filter((x) => game.cards.includes(x.id)); return new Map(r.map((x, i) => [x.id, { n: i + 1, score: x.score, open: x.open }])) }
-    return { one: at(game.brief), two: at(second) }
-  }, [game, second])
+  const place = useMemo(() => ({ one: placeFive(rank(ENTRIES, game.brief, game.settings), game.cards), two: placeFive(rank(ENTRIES, second, game.settings), game.cards) }), [game, second])
   const step = (next: 1 | 2 | 3) => { setRound(next); requestAnimationFrame(() => { scrollTo({ top: 0 }); top.current?.focus({ preventScroll: true }) }) }
   const back = () => {
     if (round === 1) { setPicks([hold, null]); step(2) } else { const p: [string, string] = [picks[0]!, hold!]; setPicks(p); mark('draft', { c: encodeChallenge({ ...game, pick: p[0], second: { brief: second, pick: p[1] } }, IDS) }); step(3) }
@@ -69,7 +64,7 @@ export function Draft() {
           <div className="board-rows small" aria-hidden="true"><span />{CRITERIA.map((c) => <span key={c}>{CRITERION[c].name}</span>)}<span>US food use</span></div>
         </div>
       </fieldset>
-      <p className="draft-key small">Four squares is the best score. A question mark means nobody has measured it.</p>
+      <p className="draft-key small">Four squares is the best score. A question mark means nobody has measured it. Held means we found no US rule that covers this use.</p>
       <div className="draft-act">
         <p className="data" role="status">{hold ? <>Plant {h}: {SUMMARY[hold].use[brief]?.job ?? 'no defined job'}{SUMMARY[hold].labels > 0 ? `. ${SUMMARY[hold].labels.toLocaleString('en-US')} US foods name it` : '. No US food names it'}</> : 'Tap a card to look closer'}</p>
         <button className="act solid" disabled={!hold} onClick={back}>{round === 1 ? (h ? `Back plant ${h}` : 'Back a plant') : hold === picks[0] ? `Stay with ${h}` : `Switch to ${h}`}</button>
@@ -78,19 +73,26 @@ export function Draft() {
   )
 }
 
-type Place = Map<string, { n: number; score: number; open: boolean }>
+type Place = Map<string, Placed>
+/** One plain sentence or two on how a pick did in one product. A held plant never wins, however good its evidence. */
+function verdict(id: string, b: BriefId, place: Place, short: boolean): string {
+  const me = place.get(id)!, name = BY_ID[id].name, lead = [...place].find(([, v]) => v.n === 1)?.[0], start = `For ${A[b]}, ${name}`
+  if (SUMMARY[id].gate[b].state === 'closed') return `${start} is ruled out: a US authority has said no.${lead ? ` ${BY_ID[lead].name} leads.` : ''}`
+  if (!me.open) return `${start} is held: we found no US rule that covers it.${lead ? ` ${BY_ID[lead].name} leads those that clear.` : ' So are the other four.'}`
+  return me.n === 1 ? `${start} ${short ? 'comes first' : 'comes first of these five'}.` : `${start} comes ${nth(me.n!)}. ${BY_ID[lead!].name} leads.`
+}
 function Reveal({ game, second, picks, place, friend, again, onShare, said, top }: { game: Challenge; second: BriefId; picks: [string, string]; place: { one: Place; two: Place }; friend: Challenge | null; again: () => void; onShare: () => void; said: string; top: React.RefObject<HTMLHeadingElement | null> }) {
-  const [a, b] = picks, name = (id: string) => BY_ID[id].name, best1 = [...place.one].find(([, v]) => v.n === 1)![0], best2 = [...place.two].find(([, v]) => v.n === 1)![0]
+  const [a, b] = picks, name = (id: string) => BY_ID[id].name, spot = (v: Placed) => v.n ?? 'held'
   const c1 = SUMMARY[a].cells[game.brief]!, c2 = SUMMARY[a].cells[second]!, moved = CRITERIA.filter((c) => c1[c].points !== c2[c].points)
   const show = (x: Cell) => (x.points === null ? 'unknown' : String(+x.points.toFixed(1)))
   return (
     <div className="draft reveal wrap">
       <header><h1 ref={top} tabIndex={-1}>{a === b ? `You backed ${name(a)}, twice` : `You backed ${name(a)}, then ${name(b)}`}</h1>
-        <p>Of these five, the evidence puts it {nth(place.one.get(a)!.n)} for {A[game.brief]}. {b === a ? `For ${A[second]} it comes ${nth(place.two.get(b)!.n)}.` : `${name(b)} comes ${nth(place.two.get(b)!.n)} for ${A[second]}.`} {best1 === best2 ? `${name(best1)} leads both.` : `${name(best1)} leads the first, ${name(best2)} the second.`}</p></header>
+        <p>{verdict(a, game.brief, place.one, false)} {verdict(b, second, place.two, true)}</p></header>
       <ul className="shown">{game.cards.map((id, i) => (
         <li key={id} className={picks.includes(id) ? 'mine' : ''} style={{ '--i': i } as React.CSSProperties}><a href={href(`plant/${id}`)}>
           <span className="card-letter" aria-hidden="true">{LETTERS[i]}</span><Plate id={id} alt="" eager /><b>{name(id)}</b>
-          <span className="small">{BRIEF[game.brief].short} {place.one.get(id)!.n}, {BRIEF[second].short.toLowerCase()} {place.two.get(id)!.n}{place.one.get(id)!.open && place.two.get(id)!.open ? '' : ', held at the gate'}</span>
+          <span className="small">{BRIEF[game.brief].short} {spot(place.one.get(id)!)}, {BRIEF[second].short.toLowerCase()} {spot(place.two.get(id)!)}</span>
         </a></li>))}</ul>
       <section className="shift"><h2>What moved for {name(a)}</h2>
         {moved.length ? <table className="data"><thead><tr><th scope="col">Criterion</th><th scope="col">{BRIEF[game.brief].short}</th><th scope="col">{BRIEF[second].short}</th></tr></thead><tbody>{moved.map((c) => <tr key={c}><th scope="row">{CRITERION[c].name}</th><td>{show(c1[c])}</td><td>{show(c2[c])}</td></tr>)}</tbody></table> : <p>Nothing. It earns the same points in both products.</p>}

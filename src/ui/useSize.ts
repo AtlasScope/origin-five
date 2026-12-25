@@ -1,12 +1,12 @@
 import { useLayoutEffect, useState, type RefObject } from 'react'
 
-/** Element size in CSS pixels, rounded, updated on resize. */
+/** Element size in CSS pixels, updated on resize. This is the laid-out size, so an element caught in the middle of a turn or a zoom is not mistaken for a small one. */
 export function useSize(ref: RefObject<HTMLElement | null>) {
   const [s, set] = useState<{ w: number; h: number } | null>(null)
   useLayoutEffect(() => {
     const el = ref.current
     if (!el) return
-    const read = () => { const r = el.getBoundingClientRect(), w = Math.round(r.width), h = Math.round(r.height); set((p) => (p && p.w === w && p.h === h ? p : { w, h })) }
+    const read = () => { const w = el.offsetWidth, h = el.offsetHeight; set((p) => (p && p.w === w && p.h === h ? p : { w, h })) }
     read()
     const o = new ResizeObserver(read)
     o.observe(el)

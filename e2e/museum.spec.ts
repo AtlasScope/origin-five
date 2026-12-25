@@ -91,6 +91,8 @@ test('blind draft: names stay hidden until the pick, then a friend can take the 
   await page.locator('.board label').nth(1).click(); await page.getByRole('button', { name: /^Back plant B/ }).click()
   await expect(page.locator('main h1')).toContainText('Now make it'); await page.locator('.board label').nth(3).click(); await page.getByRole('button', { name: /Switch to D/ }).click()
   await expect(page.locator('main h1')).toContainText('You backed'); await expect(page.locator('.shift')).toContainText('What moved')
+  // The cards turn over as they appear. Each print still has to match the screen's own sharpness.
+  await expect.poll(() => page.locator('.shown canvas').evaluateAll((all) => all.map((c) => (c as HTMLCanvasElement).width / ((c as HTMLCanvasElement).offsetWidth * Math.min(3, devicePixelRatio))).every((k) => k > 0.97)), { timeout: 30_000 }).toBe(true)
   const link = page.url(); expect(link).toMatch(/c=/)
   const friend = await (await context.browser()!.newContext({ viewport: page.viewportSize()! })).newPage(); await friend.goto(link)
   await expect(friend.locator('header p').first()).toContainText('A friend dealt you these five')
