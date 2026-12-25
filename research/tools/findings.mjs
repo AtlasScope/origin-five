@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Write the tables of research/FINDINGS.md from the compiled data, so the report cannot drift from the site.
+// Write the tables of research/FINDINGS.md and the short list in README.md from the compiled data, so neither can drift from the site.
 // The hand-written parts stay as they are. Only the text between <!-- name --> and <!-- /name --> is replaced.
 // Usage: node research/tools/findings.mjs           rewrite the tables
 //        node research/tools/findings.mjs --check   exit 1 if a table is out of date
@@ -12,7 +12,7 @@ import { BRIEFS, DEFAULTS, GRADES } from '../../src/engine/types.ts'
 import { CRITERION, STATUS } from '../../src/data/criteria.ts'
 import { ROSTER } from '../../src/data/roster.ts'
 
-const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..'), FILE = join(ROOT, 'research/FINDINGS.md'), read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'))
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..', '..'), read = (p) => JSON.parse(readFileSync(join(ROOT, p), 'utf8'))
 const index = read('src/data/index.json'), method = read('src/data/method.json'), team = read('research/redteam.json'), P = Object.fromEntries(ROSTER.map((r) => [r.id, r]))
 const X = Object.fromEntries(index.plants.map((p) => [p.id, read(`src/data/plants/${p.id}.json`)])), NAME = { sparkling: 'Sparkling citrus drink', smoothie: 'Refrigerated smoothie', snack: 'Dry snack' }
 const entries = index.plants.map((p) => ({ id: p.id, name: P[p.id].name, benchmark: !!P[p.id].benchmark, cells: p.cells, gate: p.gate })), pct = (v) => `${Math.round(v * 100)}%`, cell = (s) => String(s).replace(/\|/g, '/').replace(/\s+/g, ' ').trim()
@@ -45,10 +45,17 @@ parts.redteam = Object.entries(team).flatMap(([id, list]) => list.map((t) => `- 
 
 parts.unknown = index.five.map((f) => `- **${P[f.id].name}.** ${(X[f.id].unknowns ?? []).slice(0, 3).map((u) => `${u.text} *To settle it:* ${u.settle}`).join(' ')}`).join('\n')
 
-let doc = readFileSync(FILE, 'utf8'); const stale = []
-for (const [k, v] of Object.entries(parts)) {
-  const re = new RegExp(`(<!-- ${k} -->\\n)[\\s\\S]*?(\\n<!-- /${k} -->)`); if (!re.test(doc)) throw new Error(`FINDINGS.md has no place for "${k}"`)
-  const next = doc.replace(re, (_, a, z) => `${a}${v}${z}`); if (next !== doc) stale.push(k); doc = next
+const picks = { picks: table(['', 'Plant', 'Product', 'Job', 'Top five'], index.five.map((f, i) => [i + 1, P[f.id].name, NAME[f.brief], say(X[f.id].briefs[f.brief].job) || say(index.plants.find((p) => p.id === f.id).use[f.brief].job), pct(f.top)])) }
+
+const stale = []
+for (const [file, set] of [['research/FINDINGS.md', parts], ['README.md', picks]]) {
+  let doc = readFileSync(join(ROOT, file), 'utf8'); const was = doc
+  for (const [k, v] of Object.entries(set)) {
+    const re = new RegExp(`(<!-- ${k} -->\\n)[\\s\\S]*?(\\n<!-- /${k} -->)`); if (!re.test(doc)) throw new Error(`${file} has no place for "${k}"`)
+    const next = doc.replace(re, (_, a, z) => `${a}${v}${z}`); if (next !== doc) stale.push(`${file} ${k}`); doc = next
+  }
+  if (doc !== was && !process.argv.includes('--check')) writeFileSync(join(ROOT, file), doc)
 }
-if (process.argv.includes('--check')) { if (stale.length) { console.error(`research/FINDINGS.md is out of date: ${stale.join(', ')}. Run node research/tools/findings.mjs`); process.exit(1) } console.log('research/FINDINGS.md matches the data') }
-else { writeFileSync(FILE, doc); console.log(stale.length ? `updated: ${stale.join(', ')}` : 'nothing changed') }
+if (!process.argv.includes('--check')) console.log(stale.length ? `updated: ${stale.join(', ')}` : 'nothing changed')
+else if (stale.length) { console.error(`Out of date: ${stale.join(', ')}. Run node --experimental-strip-types research/tools/findings.mjs`); process.exit(1) }
+else console.log('README.md and research/FINDINGS.md match the data')
