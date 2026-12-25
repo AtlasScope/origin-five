@@ -12,7 +12,7 @@ import { href, mark, useRoute } from '../router'
 import { set, shareQuery, useStore } from '../store'
 import { Citations, Cite } from '../ui/Cite'
 import { lower, num } from '../ui/num'
-import { download, share } from '../ui/share'
+import { download, printPage, share } from '../ui/share'
 import { Bar, Swatch, Textures } from '../ui/Texture'
 
 const A: Record<BriefId, string> = { sparkling: 'a sparkling drink', smoothie: 'a smoothie', snack: 'a dry snack' }
@@ -39,13 +39,13 @@ export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
   if (!x) return <div className="pilot wrap"><h1>{p.name}</h1></div>
   if (!b || !row || !cells) return <div className="pilot wrap"><h1>{p.name} has no place in {A[brief]}</h1><p>{x.briefs.notes?.[brief]}</p><p className="acts"><a className="act" href={href(`plant/${id}`)}>Open the exhibit</a></p></div>
   const red = (x.redTeam ?? []).filter((t) => t.brief === brief)
-  const save = () => {
+  const save = async () => {
     const src = (list: string[] = []) => [...new Set(list.map((c) => x.sources[x.claims[c]?.source]?.url).filter(Boolean))].join(' ')
     const out: unknown[][] = [['Origin Five pilot brief'], ['Product', BRIEF[brief].name], ['Ingredient', p.name, x.scientific], ['Form', SUMMARY[id].use[brief]?.form], ['Amount per serving (g)', b.use.amount, b.use.basis], ['US food-use basis', STATUS[SUMMARY[id].gate[brief].status], SUMMARY[id].gate[brief].cite], ['Score', +row.score.toFixed(1)], ['Rank', row.open ? row.rank : 'held'], ['Priorities code', encodeWeights(settings.weights)], [],
       ['Criterion', 'Points (0 to 4)', 'Evidence grade', 'Priority', 'Adds to score', 'Reason', 'Sources'],
       ...CRITERIA.map((c) => { const k = row.parts.find((z) => z.id === c)!; return [CRITERION[c].name, k.off ? 'switched off' : cells[c].points ?? 'unknown', cells[c].grade ?? '', settings.weights[c], +k.share.toFixed(2), x.why[brief]?.[c] ?? '', src(x.cites[brief]?.[c])] }), [],
       ['Strongest objection', b.objection.text, src(b.objection.claims)], ...red.map((t) => ['Red team', `${t.text} ${t.answer}`, src(t.claims)]), ['Alternative', b.alternative], ['Pilot question', b.pilot], ['Runner-up', rival ? BY_ID[rival.id].name : '', rival ? +rival.score.toFixed(1) : ''], [], ['Still unknown', 'What would settle it'], ...x.unknowns.map((u) => [u.text, u.settle])]
-    download(`origin-five-${brief}-${id}.csv`, toCSV(out))
+    say(await download(`origin-five-${brief}-${id}.csv`, toCSV(out)))
   }
   return (
     <Citations claims={x.claims} sources={x.sources}>
@@ -65,7 +65,7 @@ export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
         <section className="pi-score"><Bar parts={row.parts} h={16} />
           <ul className="data">{CRITERIA.map((c) => <li key={c}><Swatch id={c} />{CRITERION[c].name} <b>{cells[c].points === null ? '?' : +cells[c].points!.toFixed(1)}</b><i>{cells[c].grade ?? '–'}, priority {settings.weights[c]}</i></li>)}</ul></section>
         <ol className="pi-src small">{Object.entries(x.sources).filter(([k]) => [b.use, b.function, b.stability, b.handling, b.objection, ...red].some((s) => s.claims.some((c) => x.claims[c]?.source === k))).map(([k, s]) => <li key={k}><b>{Object.keys(x.sources).indexOf(k) + 1}</b><a href={s.url} target="_blank" rel="noreferrer"><span className="scr">{[s.by, s.title, s.where, s.year].filter(Boolean).join('. ')}</span><span className="prn"><i>{inShort(s)[0]}</i><u>{inShort(s)[1]}</u></span></a></li>)}</ol>
-        <p className="acts no-print"><button className="act solid" onClick={async () => say(await share(`${p.name} in ${A[brief]}`, `Pilot brief: ${b.pilot}`, href(`pilot/${brief}/${id}`, q)))}>Share this brief</button><button className="act" onClick={() => print()}>Print</button><button className="act" onClick={save}>Download CSV</button><a className="act" href={href(`plant/${id}`)}>Open the exhibit</a><span className="small" role="status">{said}</span></p>
+        <p className="acts no-print"><button className="act solid" onClick={async () => say(await share(`${p.name} in ${A[brief]}`, `Pilot brief: ${b.pilot}`, href(`pilot/${brief}/${id}`, q)))}>Share this brief</button><button className="act" onClick={() => say(printPage())}>Print</button><button className="act" onClick={save}>Download CSV</button><a className="act" href={href(`plant/${id}`)}>Open the exhibit</a><span className="small" role="status">{said}</span></p>
         <p className="small pi-foot">Published evidence only. Nothing here has been tested in your recipe, priced by a supplier or cleared by a regulator for you.</p>
       </article>
     </Citations>
