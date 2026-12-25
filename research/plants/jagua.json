@@ -21,6 +21,7 @@
    "cfr-id",
    "cfr-drinks",
    "cfr-snacks",
+   "fr-eff",
    "ex-fruit"
   ]
  },
@@ -622,7 +623,7 @@
     ]
    },
    {
-    "text": "Dry foods held it better. At 25 °C cereal lost 1% in 82 days, potato chips 3% in 85 and crackers 8% in 84.",
+    "text": "Dry foods held it better. At 25 °C cereal lost 1% in 82 days, potato chips 3% in 85 and crackers 8% in 84. Light and packaging are not given.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -667,7 +668,17 @@
     ]
    },
    {
-    "text": "EFSA judged it stable in the foods it reviewed, from yogurt to potato chips. None of them was a soft drink or a fruit drink.",
+    "text": "A 2001 abstract made the same kind of blue from gardenia genipin and amino acids, glycine among them. It held up under 5,000 to 20,000 lux (time not stated) and for 10 hours at 60 to 90 °C. It kept better in alkaline buffers than in acid. The lowest pH was 5.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "pk-gly",
+     "pk-stab",
+     "pk-ph"
+    ]
+   },
+   {
+    "text": "EFSA judged it stable in 14 foods, among them yogurt at pH 4, soy milk and potato chips. None was a soft drink or a fruit drink.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -676,10 +687,11 @@
     ]
    },
    {
-    "text": "Dry powder lost 12% of its color after 20 minutes at 176 °C.",
+    "text": "Dry powder lost no measurable color in 48 months at room temperature, and 12% in 20 minutes at 176 °C.",
     "subject": "extract",
     "level": "process",
     "claims": [
+     "ef-48",
      "ef-heat"
     ]
    }
@@ -746,6 +758,7 @@
    "text": "No skin reaction was seen. This says nothing about eating it. FDA noted that the genipin content was not given. EFSA counted 52 people and set the study aside, because its link to food allergy is unclear.",
    "claims": [
     "tx-patch",
+    "tx-who",
     "tx-dates",
     "tx-noconc",
     "ef-52",
@@ -754,7 +767,7 @@
   }
  ],
  "noHumanEvidence": {
-  "text": "We found no trial of eating this blue. Two Brazilian studies gave 16 men juice from ripe fruit and tracked markers in urine, not health effects.",
+  "text": "We found no trial of eating this blue. Two studies each gave 16 men genipap juice and tracked markers in urine, not health effects.",
   "search": "(\"Genipa americana\" OR jagua OR genipap OR jenipapo OR huito OR \"genipin-glycine\") AND (volunteers OR randomized OR participants OR subjects OR \"clinical trial\" OR patients)",
   "hits": 24,
   "date": "2026-12-25"
@@ -776,9 +789,10 @@
   {
    "topic": "Skin allergy from tattoo dye",
    "severity": "watch",
-   "text": "A 39-year-old woman became allergic to a jagua tattoo dye bought online. Genipin was the cause. FDA caps genipin in the food color at 20 mg/kg and saw no significant allergy risk from eating it. JECFA found no reports of food allergy.",
+   "text": "Two published cases link jagua tattoo dye to skin allergy, one only suspected. In the other, a 39-year-old woman, genipin was the cause. FDA caps genipin in the food color at 20 mg/kg and saw no significant allergy risk from eating it. JECFA found no reports of food allergy.",
    "claims": [
     "de-tattoo",
+    "wa-case",
     "cfr-genipin",
     "tx-oral",
     "jf-allergy"
@@ -799,10 +813,22 @@
   {
    "topic": "DNA damage in a cell test",
    "severity": "note",
-   "text": "An extract of the unripe fruit damaged DNA in hamster cells at 25 µg/mL. The finished color is a different material, and EFSA judged it not genotoxic.",
+   "text": "An unripe-fruit extract, studied as a color source, damaged DNA in hamster cells at 25 µg/mL. It was mainly genipin and genipin bound to sugar. FDA caps genipin in the finished color at 20 mg/kg, and EFSA judged that color not genotoxic.",
    "claims": [
     "ge-dna",
+    "ge-main",
+    "cfr-genipin",
     "ef-nogen"
+   ]
+  },
+  {
+   "topic": "Genipin itself",
+   "severity": "note",
+   "text": "Genipin, the starting material, slowed hatching and growth in zebrafish embryos at 50 µg/mL. FDA caps what is left in the color at 20 mg/kg. At the maker's top drink level that comes to 0.004 µg/mL at most.",
+   "claims": [
+    "xi-egg",
+    "cfr-genipin",
+    "ex-fruit"
    ]
   },
   {
@@ -817,17 +843,19 @@
   {
    "topic": "Some of the color is absorbed",
    "severity": "note",
-   "text": "In animals fed the color, urine turned green and some organs were tinted. EFSA judged the tint in rats not harmful. How much people absorb has not been measured.",
+   "text": "In animals fed the color, urine turned green and some organs were tinted. EFSA judged the tint in rats not harmful. Rats absorbed 0.9% of a related gardenia blue, and some built up in the kidneys without damage. How much people absorb has not been measured.",
    "claims": [
     "ef-absorb",
     "ef-notadv",
+    "fe-abs",
+    "fe-kid",
     "fr-gap"
    ]
   },
   {
-   "topic": "Ripe juice in people",
+   "topic": "Genipap juice in people",
    "severity": "note",
-   "text": "Men drank ripe genipap juice in amounts up to 250 mL twice a day for three weeks. The studies looked for markers in urine. They did not test safety, and the juice was not the blue color.",
+   "text": "Men drank 500 mL of genipap juice once, or 250 mL twice a day for three weeks. The studies looked for markers in urine. They did not test safety, and the juice was not the blue color.",
    "claims": [
     "ju-dose",
     "j3-dose",
@@ -966,7 +994,7 @@
    ]
   },
   {
-   "text": "Planting is under way. The Humboldt Institute counted 49,990 trees in 2020, and the maker claimed 100,000 in 2023. A tree gives its first harvest at about year five.",
+   "text": "Planting is under way. The Humboldt Institute's 2020 report counted 49,990 trees, and the maker claimed 100,000 in 2023. A tree gives its first harvest at about year five.",
    "claims": [
     "hu-count",
     "us-trees",
@@ -1034,11 +1062,12 @@
     ]
    },
    "stability": {
-    "text": "The maker projects half the color lost in 64 to 96 days at pH 3.0 and 20 °C. At 25 °C a soft drink lost 18% in 42 days and a fruit drink 47% in 49, pH and light not given. A related huito blue turned green in lemonade at pH 2.8 to 3.2. We found no usable test of this blue in acid under light.",
+    "text": "The maker projects half the color lost in 64 to 96 days at pH 3.0 and 20 °C. At 25 °C a soft drink lost 18% in 42 days and a fruit drink 47% in 49, pH and light not given. A related huito blue turned green in lemonade at pH 2.8 to 3.2. The one test at pH 3 in light used a UV lamp.",
     "grade": "B",
     "claims": [
      "pt-20",
      "pt-test",
+     "pt-uv",
      "ch-soft",
      "ch-soft-t",
      "ch-fruit",
@@ -1091,7 +1120,7 @@
     ]
    },
    "stability": {
-    "text": "FDA's file uses a fruit drink to stand in for smoothies. It lost 44% of its color in 49 days at 4 °C, almost as much as at 25 °C. Yogurt lost 9% in 22 days at 4 °C. We found no test of high-pressure treatment.",
+    "text": "FDA's file uses a fruit drink to stand in for smoothies. It lost 44% of its color in 49 days at 4 °C, almost as much as at 25 °C. Yogurt lost 9% in 22 days at 4 °C. FDA's memo gives no pH or light. We found no test of high-pressure treatment.",
     "grade": "B",
     "claims": [
      "ch-fruit",
@@ -1110,10 +1139,11 @@
     ]
    },
    "objection": {
-    "text": "Cold storage does not rescue it: the fruit drink that stands in for smoothies lost 44% of its color in 49 days at 4 °C. Spinach already makes a smoothie green and blueberries make it purple, and they count as food rather than added color.",
+    "text": "Cold storage does not rescue it: the fruit drink that stands in for smoothies lost 44% of its color in 49 days at 4 °C. Spinach turns a smoothie green and blueberries turn it purple as ordinary ingredients, which FDA does not count as added color.",
     "claims": [
      "ch-fruit",
-     "ch-fruit-t"
+     "ch-fruit-t",
+     "cfr-food"
     ]
    },
    "alternative": "Spinach or blueberries for the shade itself. Galdieria extract blue (21 CFR 73.167) names fruit smoothies, if the brand wants a true blue.",
@@ -1139,7 +1169,7 @@
     ]
    },
    "stability": {
-    "text": "At 25 °C crackers baked at 176 °C lost 8% in 84 days, potato chips 3% in 85 and cereal 1% in 82. At 45 °C the losses were 16%, 7% and 12%. How much is lost during baking is not given. Dry powder lost 12% in 20 minutes at 176 °C.",
+    "text": "At 25 °C crackers baked at 176 °C lost 8% in 84 days, potato chips 3% in 85 and cereal 1% in 82. At 45 °C the losses were 16%, 7% and 12%. Light, packaging and the loss during baking are not given. Dry powder lost 12% in 20 minutes at 176 °C.",
     "grade": "A",
     "claims": [
      "ch-crack",
@@ -1269,7 +1299,7 @@
   },
   "ex-smooth": {
    "source": "expo",
-   "quote": "Smoothies | N/A | 0.016",
+   "quote": "Smoothies … N/A … 0.016 … (green, purple)",
    "at": "Table 1",
    "level": "regulatory"
   },
@@ -1341,7 +1371,7 @@
   },
   "ch-chip": {
    "source": "chem",
-   "quote": "Potato chips, favored tortilla, | Potato chips | 3% | 5% | 7%",
+   "quote": "Potato chips, favored tortilla, … Potato chips … 3% … 5% … 7% … corn, and other chips … (25) … (35) … (45)",
    "at": "Table 3",
    "level": "process"
   },
@@ -1353,7 +1383,7 @@
   },
   "ch-crack": {
    "source": "chem",
-   "quote": "Savory snacks | Crackers, flavored | Cracker | 8% | 12% | 16%",
+   "quote": "Crackers, flavored … Cracker … 8% … 12% … 16% … (25) … (35) … (45)",
    "at": "Table 3",
    "level": "process"
   },
@@ -1365,7 +1395,7 @@
   },
   "ch-cer": {
    "source": "chem",
-   "quote": "RTE cereal, multi-colored | RTE cereal | 1% | 2% | 12%",
+   "quote": "RTE cereal, multi-colored … RTE cereal … 1% … 2% … 12% … (25) … (35) … (45)",
    "at": "Table 3",
    "level": "process"
   },
@@ -1528,7 +1558,7 @@
   "ef-heat": {
    "source": "efsa",
    "quote": "After the 176°C/20 min treatment, the colour intensity diminished by 12%",
-   "at": "Section 3.1",
+   "at": "Section 3.1.4",
    "level": "process"
   },
   "ef-ext": {
@@ -1875,8 +1905,8 @@
   },
   "ef-coat": {
    "source": "efsa",
-   "quote": "potato chips (surface coated, 85 days at 25, 35 and 45°C)",
-   "at": "Section 3.1",
+   "quote": "yogurt (2% fat, pH 4, 42 days at 4°C) … potato chips (surface coated, 85 days at 25, 35 and 45°C) … soy milk (1.5% fat, pH 6, 29 days at 4 and 25°C)",
+   "at": "Section 3.1.4",
    "level": "process"
   },
   "ch-as": {
@@ -1894,7 +1924,7 @@
   "ch-sun": {
    "source": "chem",
    "quote": "The proposed label also recommends storing the color additive protected from direct sunlight and moisture",
-   "at": "Section 9, Labeling",
+   "at": "Section 7, Labeling Requirements",
    "level": "process"
   },
   "ch-cond": {
@@ -2053,6 +2083,18 @@
    "at": "Catalog card",
    "level": "history"
   },
+  "tx-who": {
+   "source": "tox",
+   "quote": "Subjects (11 males and 44 females) … aged from 18 to 79 years with self-perceived sensitive skin … (~0.05 ml/cm2 of test material",
+   "at": "Section VI",
+   "level": "human"
+  },
+  "cfr-food": {
+   "source": "cfr70",
+   "quote": "Food ingredients such as cherries, green or red peppers, chocolate, and orange juice which contribute their own natural color when mixed with other foods are not regarded as color additives",
+   "at": "(f)",
+   "level": "regulatory"
+  },
   "ch-vit": {
    "source": "chem",
    "quote": "Enhanced or fortified waters | Vitamin water | 28% | 33% (25)",
@@ -2070,6 +2112,60 @@
    "quote": "set up in a simple sugar-acid tasting solution. After 8 weeks, a fade of approximately 20% was observed",
    "at": "Example 4",
    "level": "process"
+  },
+  "ge-main": {
+   "source": "geno",
+   "quote": "The main compounds identified were genipin, and genipin 1-β-gentiobioside",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "ef-48": {
+   "source": "efsa",
+   "quote": "There was no detectable loss in colour and no new HPLC peaks formed after 48 months storage at room temperature",
+   "at": "Section 3.1.4",
+   "level": "process"
+  },
+  "pk-gly": {
+   "source": "paik",
+   "quote": "The resulting genipin was transformed to blue pigments by reaction with amino acids (glycine, lysine, or phenylalanine)",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "pk-ph": {
+   "source": "paik",
+   "quote": "at different pH levels within the range 5.0-9.0",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "pk-stab": {
+   "source": "paik",
+   "quote": "The blue pigments remained stable after 10 h at temperatures of 60-90 degrees C … The pigments were more stable at alkaline pH than neutral and acidic pH. Similarly, the pigments were stable under light irradiance of 5000-20 000 lux",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "fe-abs": {
+   "source": "fenn",
+   "quote": "The percent of the dose absorbed was 0.9%, based on radioactivity in urine, bile, and carcass minus digestive tract contents",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "fe-kid": {
+   "source": "fenn",
+   "quote": "14C accumulated in kidney, and was slowly removed following cessation of dosing, consistent with previous studies, in the absence of any functional or histopathological changes",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "xi-egg": {
+   "source": "xia",
+   "quote": "zebrafish embryos treated with 50 μg/ml dose of genipin display inhibited hatching rates and body length",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "wa-case": {
+   "source": "waton",
+   "quote": "A putative case of allergic contact dermatitis caused by a jagua tattoo",
+   "at": "Title",
+   "level": "human"
   },
   "ef-stable": {
    "source": "efsa",
@@ -2145,6 +2241,13 @@
    "read": "full text",
    "title": "21 CFR 73.250, Fruit juice",
    "year": 1995
+  },
+  "cfr70": {
+   "type": "regulation",
+   "ref": "cfr:21/70.3",
+   "read": "full text",
+   "title": "21 CFR 70.3, Definitions (color additives)",
+   "year": 1996
   },
   "epa": {
    "type": "regulation",
@@ -2243,6 +2346,34 @@
    "read": "abstract",
    "title": "In vitro bioactivity approach of unripe genipap (Genipa americana L., Rubiaceae) fruit extract and its solid lipid microparticle",
    "year": 2020
+  },
+  "paik": {
+   "type": "journal",
+   "ref": "11170609",
+   "read": "abstract",
+   "title": "Physical stability of the blue pigments formed from geniposide of gardenia fruits: effects of pH, temperature, and light",
+   "year": 2001
+  },
+  "fenn": {
+   "type": "journal",
+   "ref": "39536900",
+   "read": "abstract",
+   "title": "Limited uptake of [14C]Gardenia Blue administered orally in male and female rats and mice",
+   "year": 2025
+  },
+  "xia": {
+   "type": "journal",
+   "ref": "33316388",
+   "read": "abstract",
+   "title": "Genipin induces developmental toxicity through oxidative stress and apoptosis in zebrafish",
+   "year": 2021
+  },
+  "waton": {
+   "type": "journal",
+   "ref": "28386982",
+   "read": "page",
+   "title": "A putative case of allergic contact dermatitis caused by a jagua tattoo",
+   "year": 2017
   },
   "derm": {
    "type": "journal",
@@ -2405,10 +2536,10 @@
  "searches": [
   "PubMed: jagua blue OR genipin-glycine (48 hits); Genipa americana (76 hits)",
   "PubMed: genipin colorant AND (stability OR light OR beverage) (72 hits); genipap OR genipin in foods (45 hits)",
-  "PubMed, to disprove acid stability: genipin blue AND (acid OR pH 3 OR ascorbic acid OR fading)",
-  "PubMed, to disprove safety: Genipa americana AND (genotoxic OR allergy OR dermatitis OR pregnancy)",
+  "PubMed, to disprove acid stability: genipin AND blue AND (acid OR pH 3 OR ascorbic acid OR fading) (30 hits); the same for genipin, genipap or jagua AND (stability OR fading OR degradation) AND (acid OR pH OR light) (43 hits)",
+  "PubMed, to disprove safety: Genipa americana AND (genotoxic OR genotoxicity OR mutagenic OR allergy OR dermatitis OR pregnancy OR toxicity) (15 hits)",
   "PubMed: Genipa americana AND (aroma OR sensory OR taste) (5 hits, none on the blue)",
-  "PubMed human trials: the broad string in noHumanEvidence (24 hits: 2 ripe-juice studies, 1 allergy case, 21 off topic, mostly the place name Jagua in Cuba)",
+  "PubMed human trials: the broad string in noHumanEvidence (24 hits: 2 juice studies, 1 allergy case, 21 others, none a trial of the fruit, mostly the place name Jagua in Cuba)",
   "PubMed human trials: \"jagua blue\" OR \"genipin-glycine\" OR \"gardenia blue\" AND (volunteers OR randomized OR participants) (1 hit, a rat study)",
   "Europe PMC: jagua blue OR huito blue (11 hits); sensory AND genipap (59 hits)",
   "Federal Register API: jagua (6 documents); fruit juice color guidance (2 documents)",

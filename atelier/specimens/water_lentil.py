@@ -17,8 +17,8 @@ def lay(x, y, z, rel=0.62):
 # name: colony center, heading in degrees, length, width, lift, seed, then its root: length, sideways start, drift, wave
 FRONDS = {
     'b2': ((0.175, 0.225), 148, 0.300, 0.218, 0.000, 4, 0.46, -0.030, -0.030, 0.016), 'b1': ((0.175, 0.225), 14, 0.345, 0.255, 0.024, 5, 0.60, 0.030, 0.050, -0.016), 'b3': ((0.185, 0.205), -72, 0.170, 0.128, -0.022, 6, 0.27, 0.000, 0.000, 0.010),
-    'a3': ((-0.115, -0.035), 98, 0.350, 0.240, -0.010, 3, 0.50, 0.010, -0.010, -0.014), 'a4': ((-0.125, -0.065), 262, 0.180, 0.135, -0.026, 9, 0.30, -0.030, -0.030, 0.010),
-    'a2': ((-0.115, -0.035), 203, 0.365, 0.268, 0.012, 2, 0.60, -0.070, -0.140, -0.020), 'a1': ((-0.115, -0.035), -14, 0.395, 0.288, 0.036, 1, 0.64, 0.050, 0.070, 0.022)}
+    'a3': ((-0.115, -0.035), 98, 0.350, 0.240, -0.016, 3, 0.50, 0.010, -0.010, -0.014), 'a4': ((-0.125, -0.065), 262, 0.180, 0.135, -0.026, 9, 0.30, -0.030, -0.030, 0.010),
+    'a2': ((-0.115, -0.035), 203, 0.365, 0.268, 0.018, 2, 0.60, -0.070, -0.140, -0.020), 'a1': ((-0.115, -0.035), -14, 0.395, 0.288, 0.044, 1, 0.64, 0.050, 0.070, 0.022)}
 KNIFE = {'a1': lambda Y: -0.40 + 0.62 * clamp((Y + 0.30) / 0.80) ** 2.2, 'a2': lambda Y: -0.30 + 0.50 * clamp((0.30 - Y) / 0.80) ** 2.0}  # the skin comes off beyond this line: X for each Y, in shares of length and width
 
 
@@ -51,7 +51,7 @@ def frond(name, knife=None):
         x, y = plan(U, V); r = rho(x, y); nv = veins(x, y, L, W); w = chambers(x, y, r, seed); v = np.exp(-(nv / 0.0022) ** 2) * smooth(1, 0.8, r); g = gap(x, y) if knife else 0 * x - 1
         mem.update(x=x, y=y, r=r, v=v, w=w, g=g); return place(x, y, top(x, y, r) - 0.0005 * v + 0.0002 * smooth(0.001, 0.008, w) + (curl(g, r) if knife else 0))
     def skin(U, V, P):
-        m = mem; r = m['r']; n = fbm(P + seed, 7, 3); base = mix(mix('#4f8f1e', '#79b134', clamp(0.5 + 0.9 * n)), '#9cc746', young * 0.8); base = mix(base, '#3f7917', 0.42 * smooth(0.10 * L, -0.45 * L, m['x']) * (1 - young)); base = mix(base, '#a6cf5c', 0.17 * smooth(0.002, 0.009, m['w']) * smooth(0.98, 0.8, r)); base = mix(base, '#b9d873', 0.75 * smooth(0.930, 0.975, r)); base = mix(base, '#cfe292', 0.42 * m['v'])
+        m = mem; r = m['r']; n = fbm(P + seed, 7, 3); base = mix(mix('#4f8f1e', '#79b134', clamp(0.5 + 0.9 * n + 0.22 * math.sin(seed * 2.1))), '#9cc746', young * 0.8); base = mix(base, '#3f7917', 0.42 * smooth(0.10 * L, -0.45 * L, m['x']) * (1 - young)); base = mix(base, '#a6cf5c', 0.17 * smooth(0.002, 0.009, m['w']) * smooth(0.98, 0.8, r)); base = mix(base, '#b9d873', 0.75 * smooth(0.930, 0.975, r)); base = mix(base, '#cfe292', 0.42 * m['v'])
         a = math.radians(128) - math.radians(head); e, k = 2 * m['x'] / L, 2 * m['y'] / W; q = np.hypot(e, k) + 1e-9; side = (e * math.cos(a) + k * math.sin(a)) / q; wet = np.exp(-((r - 0.76 + 0.05 * n) / 0.085) ** 2) * smooth(0.62, 0.97, side + 0.10 * n) * (0.62 + 0.38 * smooth(0.001, 0.006, m['w'])) * (1 - 0.5 * m['v']); return mix(base, '#f4f8e0', 0.66 * wet)
     def under(U, V): x, y = plan(U, V); r = rho(x, y); return place(x, y, EDGE * 0.5 - (EDGE * 0.5 + BELLY * (1 - r ** 3)) * np.sqrt(clamp(1 - clamp((r - 0.93) / 0.07) ** 2)))
     n = (640, 470) if knife else (300, 230); t = surface(upper, *n, skin, tag=name, gloss=0.55, sss=0.004); out = [surface(under, 160, 130, lambda U, V, P: mix('#9cc255', '#bcd785', V), tag=name, gloss=0.3)]
@@ -95,11 +95,11 @@ def grains(cut=()):
 
 
 def water():
-    """Ripples: hair-fine broken rings on the water around each colony. Thinner than a pixel, so they print as a faint dotted line."""
+    """Ripples. Each is an upright fin of no thickness: from above it is invisible, but its shadow prints as a soft stippled ring behind the roots."""
     out = []
-    for j, (cx, cy, R, arcs) in enumerate([(-0.115, -0.05, 0.415, [(196, 238)]), (-0.115, -0.05, 0.470, [(204, 230)]), (0.19, 0.22, 0.330, [(282, 366)]), (0.19, 0.22, 0.385, [(296, 344)])]):
-        for p, q in arcs:
-            t = np.radians(np.linspace(p, q, 14)); r = R * (1 + 0.012 * np.sin(t * 7 + j * 2.1)); x, y, _ = lay(cx + r * np.cos(t), cy + r * np.sin(t), 0); out.append(tube(np.stack([x, y, 0 * x + 0.0010], -1), lambda u: 0.00022 * np.sin(math.pi * clamp(u, 0.02, 0.98)) ** 0.5, 300, 6, '#c9d9cf', 'water', caps=False))
+    for j, (cx, cy, R, p, q) in enumerate([(-0.115, -0.05, 0.40, 188, 352), (-0.115, -0.05, 0.50, 200, 330), (-0.115, -0.05, 0.61, 214, 316), (0.19, 0.22, 0.35, 296, 372), (0.19, 0.22, 0.45, 300, 356)]):
+        def fin(U, V, cx=cx, cy=cy, R=R, p=p, q=q, j=j): t = np.radians(lerp(p, q, U)); r = R * (1 + 0.010 * np.sin(t * 7 + j * 2.1)); x, y, _ = lay(cx + r * np.cos(t), cy + r * np.sin(t), 0); return x, y, V * (0.0125 - 0.0012 * j) * np.sin(math.pi * U) ** 0.8
+        out.append(surface(fin, 300, 3, '#dfe8e0', tag='water'))
     return out
 
 

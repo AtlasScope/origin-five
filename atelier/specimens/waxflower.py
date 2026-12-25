@@ -81,8 +81,8 @@ def tooth(a, tag):
     r0 = 0.310; c, s = math.cos(a), math.sin(a); p = [(0.535, r0 * c, r0 * s), (0.585, (r0 + 0.006) * c, (r0 + 0.006) * s), (0.640, (r0 - 0.012) * c, (r0 - 0.012) * s)]; return tube(p, lambda t: 0.030 * (1 - t) + 0.005, 16, 10, '#fbeae6', tag + 'rim')
 
 
-def style(tag, lean=0.03):
-    p = [(0.282, 0, 0), (0.42, 0.004, 0.008), (0.60, lean * 0.6, 0.012), (0.76, lean, 0.016)]; e = np.array(p[-1]); out = [tube(p, lambda t: 0.033 - 0.010 * t, 60, 16, lambda U, V, P: mix('#f6d5d2', '#fdf6ef', U), tag + 'style'), ellipsoid(e + (0.014, 0, 0), (0.028, 0.034, 0.034), None, '#e8a7a5', n=18, tag=tag + 'stigma')]
+def style(tag, lean=0.03, sss=0.0):
+    p = [(0.282, 0, 0), (0.42, 0.004, 0.008), (0.60, lean * 0.6, 0.012), (0.76, lean, 0.016)]; e = np.array(p[-1]); out = [tube(p, lambda t: 0.033 - 0.010 * t, 60, 16, lambda U, V, P: mix('#f6d5d2', '#fdf6ef', U), tag + 'style', sss=sss), ellipsoid(e + (0.014, 0, 0), (0.028, 0.034, 0.034), None, '#e8a7a5', n=18, tag=tag + 'stigma')]
     for k in range(13): a = TAU * k / 13 + 0.2; d = np.array([0.35, math.cos(a), math.sin(a)]); q = e - (0.012, 0, 0); out.append(tube([q + d * 0.012, q + d * 0.062], lambda t: 0.0068 * (1 - 0.6 * t), 6, 6, '#fbe3dc', tag + 'hair', caps=False))
     return out
 
@@ -107,7 +107,7 @@ def flower(R, t, tag, cut=False, rise=14, pink=0.5, seed=0, roll=0.0, squash=1.0
         a = TAU * k / 10 + roll
         if cut and math.sin(a) > 0.02: continue
         out.append(tooth(a, tag))
-    return [move(m, R, t, size) for m in out + style(tag, 0.05 * math.sin(seed * 3))]
+    return [move(m, R, t, size) for m in out + style(tag, 0.05 * math.sin(seed * 3), 0 if cut else 0.12)]  # thin living tissue: light passes through a style seen end on
 
 
 def bud(R, t, r, tag, seed=0, open_=0.5):

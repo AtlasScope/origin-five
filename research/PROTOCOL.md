@@ -107,9 +107,10 @@ Added on 2026-12-25, after eight records were drafted and before anything was sc
 3. **FDA's letter decides, not its summary row.** FDA's inventory entry can differ from the letter behind it. For cacao pulp it still lists a use the letter says was dropped. A use that appears only in the entry, or in later correspondence we could not open, is held as `other-use` until someone reads the letter.
 4. **A pesticide limit is not a food-use basis.** A crop listed in 40 CFR 180 stays `crop-only`.
 5. **Pool the studies.** When several studies measured one nutrient in the same form, Delivery uses the lowest value of all of them. If only an average was published, it is used and graded no better than C.
-6. **Convert out loud.** A value per 100 mL needs a density and a dry-weight value needs a moisture. The conversion is written in `serving.json`, or the build stops.
+6. **Convert out loud.** A value per 100 mL needs a density and a dry-weight value needs a moisture. The conversion is written in `serving/<plant>.json`, or the build stops.
 7. **What counts as a trial.** Single-dose studies, sugar-response tests, studies without a control and studies too small to show an effect count as acute or uncontrolled, whatever they found.
 8. **Conditions travel with the number.** A stability result keeps its pH, light, temperature, time and package. A result from much gentler conditions than the brief cannot earn 4.
+9. **From two raters to one score.** The raters read the evidence with plant and place names hidden, each in a different order. Each gives points, a grade and one sentence. Where points and grade match, that is the score. Where they differ, a third reader sees the evidence and both reasons, without knowing who wrote which, and decides. We publish how often the first two agreed.
 
 ## Record format
 

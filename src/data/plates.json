@@ -1,4 +1,19 @@
 {
+"acerola-section": {
+"w": 1000,
+"h": 1060,
+"tiles": 4
+},
+"acerola-whole": {
+"w": 1000,
+"h": 1060,
+"tiles": 4
+},
+"baobab-section": {
+"w": 1000,
+"h": 1200,
+"tiles": 4
+},
 "baobab-whole": {
 "w": 1000,
 "h": 1200,
@@ -74,6 +89,21 @@
 "h": 1120,
 "tiles": 4
 },
+"jagua-whole": {
+"w": 1000,
+"h": 1142,
+"tiles": 4
+},
+"kakadu-plum-section": {
+"w": 1000,
+"h": 1100,
+"tiles": 4
+},
+"kakadu-plum-whole": {
+"w": 1000,
+"h": 1100,
+"tiles": 4
+},
 "kokum-section": {
 "w": 1000,
 "h": 1000,
@@ -84,14 +114,34 @@
 "h": 1000,
 "tiles": 4
 },
+"lucuma-whole": {
+"w": 1000,
+"h": 1190,
+"tiles": 4
+},
 "miracle-fruit-section": {
-"w": 520,
-"h": 587,
+"w": 1000,
+"h": 1120,
 "tiles": 4
 },
 "miracle-fruit-whole": {
 "w": 1000,
 "h": 1120,
+"tiles": 4
+},
+"purple-sweet-potato-section": {
+"w": 1000,
+"h": 1170,
+"tiles": 4
+},
+"purple-sweet-potato-whole": {
+"w": 1000,
+"h": 1170,
+"tiles": 4
+},
+"roxburgh-rose-whole": {
+"w": 1000,
+"h": 1080,
 "tiles": 4
 },
 "sansho-section": {
@@ -114,6 +164,26 @@
 "h": 1160,
 "tiles": 4
 },
+"smoothie-product": {
+"w": 1000,
+"h": 1160,
+"tiles": 5
+},
+"snack-product": {
+"w": 1000,
+"h": 940,
+"tiles": 5
+},
+"sparkling-product": {
+"w": 1000,
+"h": 1160,
+"tiles": 5
+},
+"tart-cherry-section": {
+"w": 1000,
+"h": 1120,
+"tiles": 4
+},
 "tart-cherry-whole": {
 "w": 1000,
 "h": 1120,
@@ -127,6 +197,16 @@
 "water-lentil-whole": {
 "w": 1000,
 "h": 1110,
+"tiles": 4
+},
+"waxflower-section": {
+"w": 1000,
+"h": 1170,
+"tiles": 4
+},
+"waxflower-whole": {
+"w": 1000,
+"h": 1170,
 "tiles": 4
 },
 "yerba-santa-section": {

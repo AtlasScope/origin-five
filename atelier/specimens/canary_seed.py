@@ -4,12 +4,12 @@ from atelier import *
 from scipy.interpolate import PchipInterpolator as curve
 FRAME = (0.0, -0.06, 4.7, 1.15)
 LEAN, FOOT = rot(0, 0, -8), np.array([-0.42, -0.95, 0.44])  # the head leans to the right; FOOT is where the stalk enters it
-FRONT, BACK = 0.55, 0.26  # depth of the head is flattened toward the paper, the far side more
-WING = curve([0, 0.10, 0.25, 0.48, 0.66, 0.78, 0.87, 0.93, 0.965, 1], [0.16, 0.30, 0.56, 0.90, 1.0, 0.95, 0.74, 0.44, 0.17, 0.01])  # outer edge of the winged keel, base to tip
-BODY = curve([0, 0.10, 0.30, 0.50, 0.70, 0.85, 0.93, 1], [0.14, 0.28, 0.48, 0.54, 0.43, 0.24, 0.11, 0.0])  # the crease where wing meets body
+FRONT, BACK = 0.55, 0.05  # depth of the head is flattened toward the paper, the far side more
+WING = curve([0, 0.10, 0.25, 0.45, 0.60, 0.71, 0.81, 0.89, 0.95, 1], [0.13, 0.25, 0.52, 0.88, 1.0, 0.93, 0.69, 0.41, 0.18, 0.01])  # outer edge of the winged keel, base to tip
+KEEL = curve([0, 0.08, 0.25, 0.46, 0.60, 0.74, 0.86, 0.94, 1], [0.11, 0.20, 0.43, 0.63, 0.65, 0.52, 0.29, 0.12, 0.0])  # the fold where the wing leaves the body, marked by a green line
 SEED = curve([0, 0.05, 0.14, 0.28, 0.46, 0.64, 0.80, 0.92, 1], [0.10, 0.42, 0.72, 0.94, 1.0, 0.86, 0.55, 0.22, 0.02])
-R_BASE = curve([0, 0.15, 0.35, 0.55, 0.75, 0.9, 1], [0.08, 0.35, 0.46, 0.42, 0.28, 0.12, 0.0])  # where spikelets are seated, distance from the axis
-TILT_OUT = curve([0, 0.15, 0.35, 0.55, 0.75, 0.9, 1], [56, 42, 31, 25, 18, 11, 2])  # and how far they stand off it, degrees
+R_BASE = curve([0, 0.15, 0.35, 0.55, 0.75, 0.9, 1], [0.07, 0.31, 0.42, 0.39, 0.27, 0.12, 0.0])  # where spikelets are seated, distance from the axis
+TILT_OUT = curve([0, 0.05, 0.15, 0.35, 0.55, 0.75, 0.9, 1], [64, 54, 43, 33, 27, 20, 12, 2])  # and how far they stand off it, degrees
 
 
 def sheen(P, lo=0.93, hi=0.995):
@@ -64,20 +64,22 @@ def freed(L, W, tag, c0, c1):
 # ---------------------------------------------------------------- the spikelet: two boat-shaped glumes, green along the keel, each with a pale wing
 
 
-def spikelet(L, W, tag, k, ripe, cut=False):
-    """Seen flat. The two keels meet at the tip. cut=True opens the front to show the floret inside."""
+def spikelet(L, W, tag, k, ripe, cut=False, n=(54, 86)):
+    """Seen flat: the body swells between two green keels that meet at the tip, a fine green nerve runs inside each, and a pale wing stands
+    outside. cut=True opens the front to show the floret inside."""
     m = {}
     def fn(U, V):
-        x = 1 - (1 - U) ** 1.45; v = V * 2 - 1; a = np.abs(v); b, w = BODY(x) * W / 2, WING(x) * W / 2 * (1 + 0.03 * np.sin(x * 21 + k + v)); q = clamp(a / 0.55); p = clamp((a - 0.55) / 0.45); y = np.sign(v) * np.where(a < 0.55, q * b, b + p * (w - b)); f = smooth(-0.15, 0.35, x) * (1 - 0.55 * smooth(0.6, 1, x)); qs = q * np.sign(v)
-        body = 0.050 * f * (1 - q ** 2.2) ** 0.8; body = np.where(cut, -0.8 * body, body + 0.0045 * smooth(0.10, 0.16, qs) * smooth(0.98, 0.8, x) * (1 - q) + 0.002 * np.exp(-((q - 0.56) / 0.07) ** 2)); z = np.where(a < 0.55, body, -0.004 * np.sin(math.pi * clamp(p * 2.5)) + 0.020 * p ** 1.7 * smooth(0.2, 0.6, x)); m.update(x=x, q=q, p=p, qs=qs, wing=a >= 0.55); return x * L, y, z - 0.035 * (x - 0.3) ** 2
+        x = 1 - (1 - U) ** 1.35; v = V * 2 - 1; a = np.abs(v); b, w = KEEL(x) * W / 2, WING(x) * W / 2 * (1 + 0.025 * np.sin(x * 21 + k + v)); inside = a < 0.6; q = clamp(a / 0.6); p = clamp((a - 0.6) / 0.4); y = np.sign(v) * np.where(inside, q * b, b + p * (w - b)); f = smooth(-0.15, 0.35, x) * (1 - 0.55 * smooth(0.6, 1, x)); qs = q * np.sign(v)
+        body = 0.062 * f * np.sqrt(clamp(1 - q ** 2.4)); body = np.where(cut, -0.7 * body, body + 0.004 * smooth(0.06, 0.12, qs) * smooth(0.98, 0.8, x) * (1 - q)); z = np.where(inside, body, 0.004 * np.exp(-p / 0.12) + 0.022 * p ** 1.6 * smooth(0.2, 0.6, x)); m.update(x=x, q=q, p=p, qs=qs, wing=~inside, d=np.abs(y) - b, b=b); return x * L, y, z - 0.020 * (x - 0.3) ** 2
     def col(U, V, P):
-        x, q, p = m['x'], m['q'], m['p']; n = fbm(P + k * 1.7, 4, 3); straw = clamp(ripe + 0.5 * n); body = mix(mix('#d3d088', '#e0d293', clamp(0.5 + n)), '#cfa65c', 0.70 * straw); body = mix(body, '#6f9438', 0.62 * np.exp(-((q - 0.56) / 0.075) ** 2) * smooth(0.02, 0.3, x) * (1 - 0.6 * straw)); body = mix(body, '#8f7f3c', 0.55 * np.exp(-((m['qs'] - 0.13) / 0.035) ** 2))
-        if cut: body = mix('#c9cd88', '#e0d79f', clamp(0.5 + n))
-        wing = mix(mix('#d9dfa4', '#f2ecca', smooth(0.2, 0.6, p)), '#dcc07c', 0.45 * smooth(0.80, 1, p) + 0.35 * straw); c = np.where(m['wing'][..., None], wing, body); g = np.where(m['wing'], 1 - smooth(0.24, 0.46, p), smooth(0.62, 0.82, q)) * smooth(0.06, 0.34, x) * smooth(1.0, 0.97, x) * (1 - 0.35 * straw); c = mix(c, mix('#23560f', '#4b7d22', 0.6 * straw), g); return c * (1 + 0.05 * np.sin(m['qs'] * 40 + n * 5) * ~m['wing'])[..., None]
-    front = surface(fn, 60, 50, col, tag=tag, gloss=0.22, sss=0.02); back = {**front, 'v': front['v'] - [0, 0, 0.006] if cut else front['v'] * [1, 1, -1] - [0, 0, 0.004]}
-    if not cut: return [front, back]
+        x, q, p, d, b = m['x'], m['q'], m['p'], m['d'], m['b']; n = fbm(P + k * 1.7, 4, 3); straw = clamp(ripe + 0.5 * n); body = mix(mix('#dce0ab', '#ece2b6', clamp(0.5 + n)), '#dfc07c', 0.55 * straw)
+        if cut: body = mix('#d3d796', '#e8dfac', clamp(0.5 + n))
+        body = mix(body, '#a8894a', 0.40 * np.exp(-((m['qs'] - 0.09) / 0.030) ** 2)); wing = mix(mix('#e3e8bd', '#fbf7e4', smooth(0.05, 0.5, p)), '#dfc88c', 0.40 * smooth(0.84, 1, p) + 0.22 * straw); c = np.where(m['wing'][..., None], wing, body); long = smooth(0.03, 0.22, x) * smooth(1.0, 0.985, x)
+        fine = np.exp(-((q - 0.50) / 0.055) ** 2) * (~m['wing']) * smooth(0.10, 0.32, x) * smooth(0.97, 0.86, x); half = np.minimum(0.0175, 0.42 * b + 0.002); bold = smooth(1.25, 0.75, np.abs(d + 0.45 * half) / half); c = mix(c, mix('#4c8020', '#86a04a', straw), 0.92 * fine); return mix(c, mix('#1f550a', '#4a7a1c', 0.8 * straw), bold * long)
+    front = surface(fn, *n, col, tag=tag, gloss=0.22, sss=0.02)
+    if not cut: return [front]
     s = 0.66 * L; sterile = [surface(lambda U, V, e=e: (0.10 * L + U * 0.30 * L, e * (0.030 + 0.075 * U ** 0.7) * W / 0.40 + (V - 0.5) * 0.036 * np.sin(math.pi * U ** 0.7), 0.012 + 0.006 * np.sin(math.pi * V)), 40, 10, '#f3e9c0', tag=f'{tag}ster{e}') for e in (-1, 1)]
-    return [front, back] + sterile + place(halved(s, 0.45 * W, tag + 'fl'), np.eye(3), (0.15 * L, 0, 0.004))
+    return [front] + sterile + place(halved(s, 0.48 * W, tag + 'fl'), np.eye(3), (0.15 * L, 0, 0.004))
 
 
 # ---------------------------------------------------------------- the head
@@ -95,25 +97,24 @@ def seat(s, phi, roll=0.0):
     B = basis(d, n); return B @ rot(math.degrees(roll), 0, 0), Y * (2.52 * s - 0.02) + e * float(R_BASE(s))
 
 
-RING = [(s, -1) for s in (0.03, 0.20, 0.40, 0.60, 0.80)] + [(s, 1) for s in (0.10, 0.30, 0.50, 0.69, 0.87)] + [(1.0, -1)]  # spikelets lying in the plane of the cut
+RING = [(t, -1) for t in (0.10, 0.27, 0.44, 0.61, 0.77, 0.90)] + [(t, 1) for t in (0.02, 0.185, 0.355, 0.525, 0.69, 0.84)] + [(1.0, -1)]  # spikelets lying in the plane of the cut
 
 
 def head(cut):
-    out = []; rng = np.random.default_rng(12); N = 104; s = np.linspace(0, 1, 400); area = np.cumsum(R_BASE(s) + 0.82 * np.sin(np.radians(TILT_OUT(s))) + 0.03); area /= area[-1]
+    out = []; rng = np.random.default_rng(12); N = 150; s = np.linspace(0, 1, 400); area = np.cumsum(R_BASE(s) + 0.80 * np.sin(np.radians(TILT_OUT(s))) + 0.03); area /= area[-1]
     def flat(v): return v * np.stack([np.ones(len(v)), np.ones(len(v)), np.where(v[:, 2] > 0, FRONT, BACK)], 1)
     def add(ms, B, P, lift=0.0): out.extend([{**m, 'v': flat(m['v'] @ B.T + P) @ LEAN.T + FOOT + [0, 0, lift]} for m in ms])
     for k in range(N):
-        t = float(np.interp((k + 0.5) / N, area, s)) + rng.normal() * 0.008; phi = (k * 2.39996 + rng.normal() * 0.09 + math.pi) % TAU - math.pi; size, ripe, roll = rng.uniform(0.93, 1.05) * (0.80 + 0.20 * smooth(0, 0.12, t)), clamp(0.12 + 0.35 * t + rng.normal() * 0.16), rng.normal() * 0.09
-        if abs(abs(phi) - math.pi / 2) < 0.36 or t > 0.965: continue
-        if cut and abs(phi) < math.pi / 2: continue
-        B, P = seat(clamp(t), phi, roll); add(spikelet(0.80 * size, 0.46 * size, f'spk{k}', k, ripe), B, P, -0.035 if abs(phi) > math.pi / 2 else 0.0)
+        t = float(np.interp((k + 0.5) / N, area, s)) + rng.normal() * 0.005; phi = (k * 2.39996 + rng.normal() * 0.07 + math.pi) % TAU - math.pi; size, ripe, roll = rng.uniform(0.92, 1.06) * (0.62 + 0.38 * smooth(0, 0.16, t)), clamp(0.05 + 0.40 * t + rng.normal() * 0.14), rng.normal() * 0.12; near = abs(phi) < math.pi / 2; layer = 0.026 * (k % 3 - 1)  # neighbors sit at three depths, so they overlap like shingles
+        if abs(abs(phi) - math.pi / 2) < 0.30 or t > 0.97 or (cut and near): continue
+        B, P = seat(clamp(t), phi, roll); add(spikelet(0.80 * size, 0.41 * size, f'spk{k}', k, ripe, n=(54, 86) if near or cut else (24, 30)), B, P, layer if near else -0.03 + 0.4 * layer)
     for j, (t, side) in enumerate(RING):
-        a = math.radians(float(TILT_OUT(t)) + 3 * (t > 0.8)); P = np.array([side * float(R_BASE(t)) + 0.03 * (t == 0.87) - 0.02 * (t == 1), 2.52 * t - 0.02 - 0.03 * (t == 1), 0]); B = basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])); z = 0.86 + 0.14 * smooth(0, 0.2, t) - 0.16 * smooth(0.88, 1, t); add(spikelet(0.82 * z, 0.45 * z, f'ring{j}', 50 + j, 0.15 + 0.3 * t, cut), B, P, 0.03 - 0.03 * t)
-        if cut and t < 0.99: add([tube([(0, max(P[1] - 0.24, 0.04), 0), (P[0] * 0.55, max(P[1] - 0.15, 0.05), 0.01), tuple(P + B[:, 0] * 0.10)], lambda u: 0.034 - 0.008 * u, 50, 14, '#b4ca74', 'branch', gloss=0.2)], np.eye(3), np.zeros(3))
+        a = math.radians(float(TILT_OUT(t)) + 3 * (t > 0.8)); P = np.array([side * float(R_BASE(t)) - 0.02 * (t == 1), 2.52 * t - 0.02 - 0.03 * (t == 1), 0]); B = basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])); z = 0.70 + 0.30 * smooth(0, 0.2, t) - 0.10 * smooth(0.88, 1, t); add(spikelet(0.81 * z, 0.41 * z, f'ring{j}', 50 + j, 0.05 + 0.4 * t, cut), B, P, 0.03 - 0.03 * t)
+        if cut and t < 0.99: add([tube([(0, max(P[1] - 0.24, 0.04), 0), (P[0] * 0.55, max(P[1] - 0.15, 0.05), 0.01), tuple(P + B[:, 0] * 0.10)], lambda u: 0.028 - 0.008 * u, 50, 14, '#b4ca74', 'branch', gloss=0.2)], np.eye(3), np.zeros(3))
     if cut:
-        for j, (t, side) in enumerate([(0.16, 1), (0.10, -1), (0.36, 1), (0.30, -1), (0.56, 1), (0.50, -1), (0.74, 1), (0.69, -1)]):
-            a = math.radians(15 - 6 * t); add(spikelet(0.60, 0.33, f'inner{j}', 80 + j, 0.1, True), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * (0.15 - 0.05 * t), 2.52 * t - 0.05, 0]), -0.02)
-        def axis(U, V): k = V * 2 - 1; r = 0.058 - 0.034 * U; axis.k = k; return k * r + 0.010 * np.sin(U * 26), 0.02 + U * 2.52, 0.035 + 0.02 * (1 - k * k)
+        for j, (t, side) in enumerate([(0.16, 1), (0.10, -1), (0.33, 1), (0.27, -1), (0.50, 1), (0.44, -1), (0.66, 1), (0.60, -1), (0.80, 1), (0.75, -1)]):
+            a = math.radians(15 - 6 * t); add(spikelet(0.60, 0.31, f'inner{j}', 80 + j, 0.1, True), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * (0.15 - 0.05 * t), 2.52 * t - 0.05, 0]), -0.02)
+        def axis(U, V): k = V * 2 - 1; r = 0.050 - 0.030 * U; axis.k = k; return k * r + 0.010 * np.sin(U * 26), 0.02 + U * 2.52, 0.035 + 0.02 * (1 - k * k)
         add([surface(axis, 260, 18, lambda U, V, P: mix('#f0f2d0', '#7d9f43', smooth(0.45, 0.95, np.abs(axis.k))), tag='axis')], np.eye(3), np.zeros(3))
     return out
 
@@ -133,7 +134,7 @@ def stalk():
     foot = section_disc(lambda a: 0.078, lambda x, y, r, a: 0.004 * np.cos(r * 9), lambda x, y, r, a: ramp(r, [(0, '#e9ecc4'), (0.42, '#dfe6b2'), (0.55, '#8fae4e'), (0.62, '#e6ebc0'), (0.80, '#cddb98'), (1, '#6f9238')]), 30, 70, tag='foot'); out.append(move(foot, rot(0, 0, -14) @ rot(58, 0, 0), path(q[-1] - 0.012) + [0, 0, 0.070]))
     p = curve([0, 0.05, 0.14, 0.36, 0.62, 0.85, 1], np.array([(-0.545, -1.70, 0.235), (-0.575, -1.56, 0.245), (-0.73, -1.30, 0.30), (-1.28, -0.52, 0.42), (-1.70, 0.46, 0.42), (-1.92, 1.18, 0.32), (-2.02, 1.62, 0.22)]))
     def leaf(U, V):
-        s = V * 2 - 1; c = p(U); t = p(np.clip(U + 0.01, 0, 1)) - p(np.clip(U - 0.01, 0, 1)); nx, ny = t[..., 1], -t[..., 0]; l = np.hypot(nx, ny) + 1e-9; w = 0.215 * np.minimum(1, 0.36 + U * 5.5) * (1 - U ** 2.6) ** 0.9 + 0.004; turn = np.radians(10 + 58 * smooth(0.40, 0.95, U)); y = s * w * (1 + 0.03 * np.sin(U * 17 + s)); leaf.s, leaf.u = s, U
+        s = V * 2 - 1; c = p(U); t = p(np.clip(U + 0.01, 0, 1)) - p(np.clip(U - 0.01, 0, 1)); nx, ny = t[..., 1], -t[..., 0]; l = np.hypot(nx, ny) + 1e-9; w = 0.215 * (0.40 + 0.60 * smooth(-0.02, 0.20, U)) * (1 - U ** 2.6) ** 0.9 + 0.004; turn = np.radians(10 + 58 * smooth(0.40, 0.95, U)); y = s * w * (1 + 0.03 * np.sin(U * 17 + s)); leaf.s, leaf.u = s, U
         rib = np.cos(s * 46) * 0.0055 * smooth(1, 0.8, U) - 0.035 * np.exp(-(s / 0.06) ** 2); return c[..., 0] + nx / l * y * np.cos(turn), c[..., 1] + ny / l * y * np.cos(turn), c[..., 2] - y * np.sin(turn) * 0.8 + 0.42 * np.abs(s) ** 1.4 * w * (1 - 0.5 * U) * smooth(0, 0.12, U) + rib + 0.02 * np.sin(U * 13) * smooth(0, 0.1, U)
     def green(U, V, P): c = mix('#3f7022', '#648f31', clamp(0.45 + 0.8 * fbm(P, 1.6, 3) + 0.25 * leaf.u)); c = mix(c, '#93b058', 0.55 * smooth(0.35, 1.0, np.cos(leaf.s * 46))); c = mix(c, '#cfdc98', 0.85 * np.exp(-(leaf.s / 0.05) ** 2)); c = mix(c, '#2f5d18', 0.35 * smooth(0.90, 1.0, np.abs(leaf.s))); c = mix(c, '#d5dfa6', 0.6 * smooth(0.06, 0.02, leaf.u)); return mix(c, '#b99d55', 0.75 * smooth(0.90, 1.0, leaf.u))
     return out + [surface(leaf, 360, 64, green, tag='leaf', gloss=0.35)]

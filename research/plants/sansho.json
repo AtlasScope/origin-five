@@ -6,7 +6,7 @@
   "family": "Rutaceae",
   "foodPart": "Dried fruit peel (pericarp)",
   "hook": {
-    "text": "Sansho is known for its tingle. The extract FDA reviewed averages about 1.7 mg of tingle compounds per liter. In one test, tasters needed 38 mg per liter to feel the main one.",
+    "text": "Sansho is known for its tingle. The extract FDA reviewed averages 1.7 mg of tingle compounds per liter. In one test, tasters needed 38 mg per liter to feel the main one.",
     "claims": [
       "t-feel",
       "n-sanshool",
@@ -235,29 +235,31 @@
     },
     {
       "name": "Limonene",
-      "job": "Citrus smell. The largest part of the aroma in every farm type tested except Takahara.",
+      "job": "Citrus smell. The largest part of the aroma in three of four groups of farm peel tested.",
       "pubchemCid": 440917,
       "signature": false,
       "claims": [
-        "a-ab",
         "a-little",
-        "a-d"
+        "a-arima",
+        "a-d",
+        "a-taka"
       ]
     },
     {
       "name": "β-Phellandrene",
-      "job": "Leads the aroma of the Takahara type and comes second in the others.",
+      "job": "Leads the aroma in one group of Takahara peel. Second to limonene in the other three groups.",
       "pubchemCid": 11142,
       "signature": false,
       "claims": [
         "a-taka",
         "a-little",
+        "a-arima",
         "a-d"
       ]
     },
     {
       "name": "Geranyl acetate",
-      "job": "About 10% of the aroma in one group of Takahara and Budou peel, and about 20% in shop products.",
+      "job": "10 to 11% of the aroma in one group of Takahara and Budou peel, and 18 to 21% in shop products.",
       "pubchemCid": 1549026,
       "signature": false,
       "claims": [
@@ -267,12 +269,13 @@
     },
     {
       "name": "Citronellal",
-      "job": "High in that same Takahara and Budou group. Scarce in the Asakura type.",
+      "job": "High in one group of Takahara and Budou peel. Scarce in the Asakura and Arima types.",
       "pubchemCid": 7794,
       "signature": false,
       "claims": [
         "a-d",
-        "a-little"
+        "a-little",
+        "a-arima"
       ]
     }
   ],
@@ -646,7 +649,7 @@
         ]
       },
       {
-        "text": "The smell depends on the type. Limonene was 53 to 68% of the aroma in Asakura and Arima peel. In Takahara peel it was 22 to 29%, behind β-phellandrene.",
+        "text": "The smell depends on the type. Limonene was 53 to 68% of the aroma in Asakura and Arima peel. In one group of Takahara peel it was 22 to 29%, behind β-phellandrene.",
         "subject": "whole food",
         "level": "composition",
         "claims": [
@@ -676,7 +679,27 @@
     ],
     "stability": [
       {
-        "text": "A Wakayama team says whole dried peel keeps its bite, smell and color fairly well at room temperature. Ground peel loses taste and smell quickly. They give no rate.",
+        "text": "Reports on whole dried peel conflict. A Wakayama team calls sansho fairly stable at room temperature but gives no figures. Dried Sichuan pepper, a relative, lost 76% of its main tingle compound in 60 days in open trays at 25 °C.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "s-grind",
+          "store-76",
+          "store-ck",
+          "store-dry"
+        ]
+      },
+      {
+        "text": "Cold and nitrogen slow that loss but do not stop it. After 60 days, Sichuan pepper had lost 61% at 5 °C and 59% in nitrogen-filled pouches at room temperature.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "store-5c",
+          "store-n2"
+        ]
+      },
+      {
+        "text": "Ground sansho peel loses its taste and smell quickly, says the same Wakayama team. It gives no rate.",
         "subject": "whole food",
         "level": "process",
         "claims": [
@@ -693,15 +716,17 @@
         ]
       },
       {
-        "text": "Acid broke it down in an alcohol extract of the fruit's inner membranes held at 70 °C. The paper does not say in words at which pH the loss starts, and nobody has published the loss in a cold drink.",
+        "text": "Plain water does not. At pH 7 and room temperature, half was gone in four weeks, says an older study. Acid also breaks it down, but one test ran at 70 °C and another used 6% hydrochloric acid. We found none at drink acidity and shelf temperature.",
         "subject": "extract",
         "level": "process",
         "claims": [
-          "s-acid"
+          "water-half",
+          "s-acid",
+          "acid-hcl"
         ]
       },
       {
-        "text": "Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Without vitamin E, almost none was left after one week. The same team has a patent application and thanks a company for support.",
+        "text": "Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Without vitamin E, almost none was left after one week. The Wakayama team has a patent application and thanks a company for support.",
         "subject": "extract",
         "level": "process",
         "claims": [
@@ -722,11 +747,13 @@
         ]
       },
       {
-        "text": "Ultraviolet light destroyed 85% of it in 48 hours in Sichuan pepper oil. We found no test under store light.",
+        "text": "Light harms it. Ultraviolet light destroyed 85% in 48 hours in Sichuan pepper oil. Bright light of about 4,500 lux also broke down the bare compound. We found no test in a clear bottle.",
         "subject": "extract",
         "level": "process",
         "claims": [
-          "uv-85"
+          "uv-85",
+          "light-hi",
+          "light-hit"
         ]
       },
       {
@@ -737,6 +764,14 @@
           "wok-120",
           "wok-temp",
           "o-hour"
+        ]
+      },
+      {
+        "text": "Cooking lowered the main tingle compound in a Sichuan pepper extract. An electronic tongue also read more bitterness.",
+        "subject": "extract",
+        "level": "process",
+        "claims": [
+          "cook-down"
         ]
       },
       {
@@ -812,12 +847,13 @@
       ]
     },
     {
-      "topic": "Heavy metals",
+      "topic": "Metals and mold toxins",
       "severity": "watch",
-      "text": "A survey of 72 Chinese plantations of two relatives rated more than 60% of peel samples a high non-cancer risk on its index. We found no survey of sansho. Test lots for cadmium, lead and arsenic.",
+      "text": "A survey of 72 Chinese plantations of two relatives rated more than 60% of peel samples a high non-cancer risk on its index. In Taiwan, one Sichuan pepper sample had 23.5 parts per billion of aflatoxin, over the limit of 10. We found no survey of sansho. Test each lot.",
       "claims": [
         "metal-n",
-        "metal-risk"
+        "metal-risk",
+        "afla-one"
       ]
     },
     {
@@ -878,7 +914,7 @@
       "briefs": [
         "sparkling"
       ],
-      "text": "FDA's Substances Added to Food inventory had no record under Zanthoxylum on December 25, 2026. The flavor industry's own expert panel does list an extract, at 200 ppm in soft drinks and snacks and 400 ppm at most. That is not an FDA decision, so we hold it.",
+      "text": "FDA's Substances Added to Food inventory had no record under Zanthoxylum on December 25, 2026. The flavor industry's own panel lists \"Szechuan pepper extract\", with this plant as a source, at 200 ppm in soft drinks and snacks and 400 ppm at most. That is not an FDA decision, so we hold it.",
       "claims": [
         "inv-none",
         "fema-id",
@@ -896,9 +932,10 @@
         "smoothie",
         "snack"
       ],
-      "text": "EPA lists the plant as a spice crop, under \"anise pepper\". That does not clear it as an ingredient. FDA's lists of safe spices and extracts name black pepper and American prickly ash bark, not sansho. FDA's spice guide says to ask about any spice it leaves out.",
+      "text": "EPA lists the plant as a spice crop, under \"anise pepper\", and a few US foods contain it. Neither clears it as an ingredient. FDA's lists of safe spices and extracts name black pepper and American prickly ash bark, not sansho. FDA's spice guide says to ask about any spice it leaves out.",
       "claims": [
         "epa-crop",
+        "label-snack",
         "fda-spices",
         "fda-prickly",
         "cpg-ask"
@@ -1045,12 +1082,13 @@
         ]
       },
       "stability": {
-        "text": "Not tested in a soda or under store light. Acid broke the main tingle compound down in a plain extract at 70 °C. Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Ultraviolet light destroyed 85% of it in 48 hours in Sichuan pepper oil.",
+        "text": "Not tested in a soda or a clear bottle. In plain water at pH 7 and room temperature, half was gone in four weeks, an older study found. Oil droplets with vitamin E held it from pH 3 to 7 for two weeks at 50 °C. Bright light and ultraviolet light both break the bare compound down.",
         "grade": "B",
         "claims": [
-          "s-acid",
+          "water-half",
           "e-ph",
-          "uv-85"
+          "light-hi",
+          "light-hit"
         ]
       },
       "handling": {
@@ -1101,10 +1139,12 @@
         ]
       },
       "stability": {
-        "text": "Not tested in a cold smoothie or under high pressure. Acid broke the tingle compound down in a plain extract at 70 °C, but nobody has published the loss at 4 °C. Ground peel is reported to lose taste and smell quickly, with no rate given.",
+        "text": "Not tested in a cold smoothie or under high pressure. In plain water at pH 7 and room temperature, half was gone in four weeks. Acid broke it down in much hotter tests. Even dry at 5 °C, Sichuan pepper lost 61% in 60 days. Ground peel is reported to fade quickly.",
         "grade": "C",
         "claims": [
+          "water-half",
           "s-acid",
+          "store-5c",
           "s-grind"
         ]
       },
@@ -1151,28 +1191,34 @@
         ]
       },
       "stability": {
-        "text": "Not measured in a baked snack. In a wok at 120 °C, Sichuan pepper peel lost about a third of its tingle compounds between minutes 5 and 10. At 50 °C, a sansho oil extract on lactose lost all of its tingle in 7 days. An emulsion with vitamin E on lactose held for two weeks.",
+        "text": "Not measured in a baked snack. Dried Sichuan pepper, a relative, lost 76% of its main tingle compound in 60 days in open trays at 25 °C, and 59% in nitrogen-filled pouches. In a wok at 120 °C it fell by about a third between minutes 5 and 10. Ground peel is reported to fade quickly.",
         "grade": "C",
         "claims": [
+          "store-76",
+          "store-ck",
+          "store-dry",
+          "store-n2",
           "wok-120",
           "wok-temp",
-          "e-powder",
-          "e-empowder"
+          "s-grind"
         ]
       },
       "handling": {
-        "text": "Dust it on after baking, so it skips the oven. Buy whole dried peel and grind it close to use, because ground peel is reported to fade quickly. At 0.5% it made a chicken sausage slightly darker, so check color on pale snacks.",
+        "text": "Dust it on after baking, since cooking lowered the tingle in Sichuan pepper extract. Buy whole dried peel, keep it cold and grind it close to use. At 0.5% it made a chicken sausage slightly darker, so check color on pale snacks.",
         "grade": "C",
         "claims": [
+          "cook-down",
+          "store-5c",
           "s-grind",
           "c-light0",
           "c-light5"
         ]
       },
       "objection": {
-        "text": "The tingle fades after grinding, and a snack has to last for months. Shoppers who do not expect a buzzing mouth may think something is wrong. We found no FDA rule or letter that names the ground peel as a food ingredient.",
+        "text": "The tingle may not outlast the bag. A relative lost three quarters of it in 60 days. Shoppers who do not expect a buzzing mouth may think something is wrong. No FDA rule or letter we found names the ground peel as a food ingredient.",
         "claims": [
-          "s-grind",
+          "store-76",
+          "store-ck",
           "cpg-ask"
         ]
       },
@@ -1191,11 +1237,11 @@
       "settle": "A written answer from USDA's plant import office (APHIS) for the exact product."
     },
     {
-      "text": "How long the tingle lasts in an acidic drink on a shelf. The published acid test ran at 70 °C, and the only light tests we found used ultraviolet on a relative.",
+      "text": "How long the tingle lasts in an acidic drink on a shelf. The acid tests we found ran at 50 to 70 °C or used strong hydrochloric acid, and none used a clear bottle.",
       "settle": "Hydroxy-α-sanshool by HPLC at pH 3 and pH 4 over 8 weeks, in clear and dark bottles."
     },
     {
-      "text": "How much tingle survives baking at 150 to 180 °C, or months in a sealed snack bag. We found neither test.",
+      "text": "How much sansho tingle survives baking at 150 to 180 °C, or 12 weeks in a sealed snack bag. We found neither test, only storage and cooking tests on relatives.",
       "settle": "The same HPLC test before baking, after baking, and at 4, 8 and 12 weeks."
     },
     {
@@ -1934,7 +1980,13 @@
     },
     "a-little": {
       "source": "aroma",
-      "quote": "In group A (Asakura lineage group), limonene was the dominant component, followed by β-phellandrene. Little citronellal or geranyl acetate was detected. In group B (Arima lineage group), limonene was the dominant component",
+      "quote": "In group A (Asakura lineage group), limonene was the dominant component, followed by β-phellandrene. Little citronellal or geranyl acetate was detected.",
+      "at": "Section 2.1",
+      "level": "composition"
+    },
+    "a-arima": {
+      "source": "aroma",
+      "quote": "In group B (Arima lineage group), limonene was the dominant component, followed by β-phellandrene. Little citronellal or geranyl acetate was detected.",
       "at": "Section 2.1",
       "level": "composition"
     },
@@ -2069,6 +2121,72 @@
       "quote": "with the caveat that it must be heated to “140 degrees Fahrenheit or above for 10 minutes or longer” before importation",
       "at": "Article text",
       "level": "history"
+    },
+    "store-76": {
+      "source": "store",
+      "quote": "the total amount of OH-α-sanshool in the CK group dropped by 76.20%, from 37.15 mg/g on the 0th day to 8.84 mg/g",
+      "at": "Section 3.3, control group, day 60",
+      "level": "process"
+    },
+    "store-ck": {
+      "source": "store",
+      "quote": "CK group: A total of 300 g of Sichuan pepper was placed in 50 × 50 cm × 50 cm polypropylene (PP) trays and spread evenly for storage at room temperature (25 ± 2 °C). During the 60-day storage period",
+      "at": "Section 2.2",
+      "level": "process"
+    },
+    "store-dry": {
+      "source": "store",
+      "quote": "in this experiment, Sichuan pepper was a dried pepper that had undergone high-temperature drying",
+      "at": "Section 3.1",
+      "level": "process"
+    },
+    "store-n2": {
+      "source": "store",
+      "quote": "O2 content (%) | 0 | 37.15 | 24.60 | 22.05 | 18.59 | 15.14",
+      "at": "Table 2, nitrogen-filled pouches, days 0 to 60, mg/g",
+      "level": "process"
+    },
+    "store-5c": {
+      "source": "store",
+      "quote": "5 °C | 37.15 | 24.26 | 22.09 | 18.37 | 14.46",
+      "at": "Table 2, 5 °C, days 0 to 60, mg/g",
+      "level": "process"
+    },
+    "light-hi": {
+      "source": "nlc",
+      "quote": "exposed to the UV light (254 nm) or the high-light (4500 ± 500 Lx) at 15 cm distance from the light source at room temperature",
+      "at": "Methods, stability study",
+      "level": "process"
+    },
+    "light-hit": {
+      "source": "nlc",
+      "quote": "oxygen, high-light, ultraviolet light, and heat had great impact on HAS, owing to its instability",
+      "at": "Results, stability studies",
+      "level": "process"
+    },
+    "water-half": {
+      "source": "uvb",
+      "quote": "The content of a hydroxy-α-sanshool aqueous solution (0.2 mg/mL, pH 7.0) was reduced by 50% after it was left at room temperature for 4 weeks.",
+      "at": "Introduction, citing a 2008 study",
+      "level": "process"
+    },
+    "acid-hcl": {
+      "source": "hcl",
+      "quote": "Add 20 mL 6% hydrochloric acid and 10 g of ZBM powder into 250 mL conical flask, shake well, incubate in water bath (35 °C) for 30 min",
+      "at": "Section 2.6",
+      "level": "process"
+    },
+    "cook-down": {
+      "source": "cook",
+      "quote": "pungent substances (hydroxy-α-sanshool) were significantly reduced in SPO after cooking. And the conclusion that the degree of bitterness significantly increased was predicted by E-tongue.",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "afla-one": {
+      "source": "myco",
+      "quote": "Sichuan pepper | 20.2 | 3.3 | 23.5 | 10 | China",
+      "at": "Table 4, B1, B2, total and limit, parts per billion",
+      "level": "composition"
     }
   },
   "sources": {
@@ -2270,6 +2388,48 @@
       "title": "Degradation and transformation mechanisms of pungent substances in huajiao (Zanthoxylum bungeanum) oil during storage: Induced by ultraviolet irradiation",
       "year": 2024
     },
+    "store": {
+      "type": "journal",
+      "ref": "PMC13465729",
+      "read": "full text",
+      "title": "Effects of N2-LED Integrated Cold Storage on Postharvest Quality Retention of Sichuan Pepper",
+      "year": 2026
+    },
+    "nlc": {
+      "type": "journal",
+      "ref": "PMC8903781",
+      "read": "full text",
+      "title": "Design of hydroxy-α-sanshool loaded nanostructured lipid carriers as a potential local anesthetic",
+      "year": 2022
+    },
+    "uvb": {
+      "type": "journal",
+      "ref": "PMC10743192",
+      "read": "full text",
+      "title": "Degradation and Transformation Mechanisms of Zanthoxylum Alkylamides Exposed to UVB Light",
+      "year": 2023
+    },
+    "hcl": {
+      "type": "journal",
+      "ref": "PMC9142844",
+      "read": "full text",
+      "title": "Degradation and transformation mechanisms of numbing substances: Hydroxyl-α-sanshool & hydroxyl-β-sanshool from Zanthoxylum bungeanum exposed to acid environment",
+      "year": 2022
+    },
+    "cook": {
+      "type": "journal",
+      "ref": "37392624",
+      "read": "abstract",
+      "title": "Impact of cooking methods on the quality, sensory and flavor compounds of Sichuan pepper oleoresin",
+      "year": 2023
+    },
+    "myco": {
+      "type": "journal",
+      "ref": "PMC9345431",
+      "read": "full text",
+      "title": "Mycotoxin monitoring for commercial foodstuffs in Taiwan",
+      "year": 2016
+    },
     "wok": {
       "type": "journal",
       "ref": "PMC13697283",
@@ -2423,7 +2583,10 @@
     "PubMed: the plant names with beverage, drink, juice, soda, beer, smoothie, yogurt or milk. 21 records, none a sansho drink.",
     "PubMed: the plant names with biscuit, cookie, cracker, bread, extruded, snack, chips, popcorn or nut. 6 records, none relevant.",
     "Disconfirming, for stability. PubMed: sanshool stable in acid or heat. 4 records. None shows unprotected sanshool surviving.",
-    "Disconfirming, for the light finding. The same stability searches turned up only ultraviolet tests, on a relative.",
+    "PubMed: sanshool or the species with light or UV and stability. 9 records. Found the 4,500 lux and UVB tests on the bare compound.",
+    "PubMed: sanshool with acid or pH and degradation or stability. 12 records. Found the hydrochloric acid study. None at drink acidity and shelf temperature.",
+    "PubMed: Zanthoxylum species with storage and numbing or pungency. 13 records. Found the 60-day storage test of dried Sichuan pepper.",
+    "PubMed, widened to relatives: heat and cooking (23 records), dry snacks (4) and drinks with a taste test (2). One flatbread used a relative, but its abstract reports no test of what the pepper added.",
     "Disconfirming, for taste. PubMed: Zanthoxylum with bitter or aversion. 8 records. Rats and voles avoided sanshool.",
     "Disconfirming, for safety. PubMed: Zanthoxylum allergy. 13 records. Found two allergens in Sichuan pepper, none in sansho.",
     "Disconfirming, for safety. PubMed: toxicity (28 records) and drug interaction (8 records). None is a human case with this species.",
