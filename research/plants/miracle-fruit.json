@@ -574,13 +574,36 @@
     ]
    },
    {
-    "text": "A little is enough when it is held in the mouth. Six trained tasters found lemonade sweeter after 80 mg of powder, and the effect was gone within 30 minutes. In another study, 150 to 600 mg worked in lemonade.",
+    "text": "A little is enough when it is held in the mouth first. Six trained tasters found lemonade sweeter after 80 mg of powder, gone within 30 minutes. In 45 adults, a 175 mg tablet, about 96 mg of it dried pulp, made lime taste less sour.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
      "j-six",
      "j-lemon",
-     "an-dose"
+     "do-n",
+     "do-low",
+     "do-tab"
+    ]
+   },
+   {
+    "text": "Mixed into the drink, it takes far more. In unsweetened orange juice, acceptance rose from about 10% to about 90% of 100 people with 0.5% to 0.75% powder, then fell at 1%. Nobody scored sweetness.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "oj-mix",
+     "oj-n",
+     "oj-90",
+     "oj-up",
+     "oj-curve"
+    ]
+   },
+   {
+    "text": "Taken before unsweetened lemonade, the fruit gave a taste profile much like sucralose, with strong sweetness and less sourness.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "ro-lem",
+     "ro-suc"
     ]
    },
    {
@@ -693,13 +716,32 @@
     ]
    },
    {
-    "text": "One filing disagrees on dry heat. It says purified, dry miraculin protein tolerates 60 to 120 °C. That product is about 46% salt, added partly to protect it. The filing lists the whole powder as not tested for heat.",
+    "text": "One filing disagrees on dry heat. It says purified, dry miraculin protein tolerates 60 to 120 °C. That product is about 46% salt, which the company says helps keep it working. The filing lists the whole powder as not tested for heat.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "j-dry",
      "j-salt",
      "j-powder"
+    ]
+   },
+   {
+    "text": "The fruit's own sugar makes it hard to dry. In a 2025 test, freeze-dried juice set into a sticky, wet mass. Fermenting out part of the sugar first gave a dry powder that dissolved fully in water.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "oj-sticky",
+     "oj-solu",
+     "oj-key"
+    ]
+   },
+   {
+    "text": "It has been tried in chocolate. Among bars with 20%, 30% or 40% of the fruit, tasters in a 2023 study rated a 30% bar best. We read only the abstract.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "ch-30",
+     "ch-range"
     ]
    }
   ]
@@ -708,19 +750,60 @@
   {
    "subject": "finished serving",
    "controlled": true,
+   "design": "Consumer test of five juices tasted in turn, one without powder",
+   "n": 100,
+   "population": "Consumers in Vietnam, no further details",
+   "dose": "Powder from fermented juice at 0, 0.25, 0.5, 0.75 or 1% in unsweetened orange juice",
+   "duration": "Single tasting",
+   "outcome": "Would accept the juice, yes or no",
+   "result": "favorable",
+   "text": "About 90% accepted the juice with 0.5% to 0.75% powder, against about 10% without. At 1% acceptance fell. The effect lingers in the mouth, so one juice could change the next. The paper does not mention blinding or tasting order, and nobody scored sweetness.",
+   "claims": [
+    "oj-n",
+    "oj-mix",
+    "oj-90",
+    "oj-up",
+    "oj-curve"
+   ]
+  },
+  {
+   "subject": "finished serving",
+   "controlled": true,
    "design": "Taste panel, 0, 50 or 80 ppm powder, three sessions per level",
    "n": 14,
-   "population": "Taste panelists, details not published",
+   "population": "Taste panelists, no further details in the filing",
    "dose": "100 mL of a sour model soft drink with 50 or 80 ppm powder, about 5 to 8 mg",
    "duration": "2 hours after one drink",
    "outcome": "Taste of 0.1% citric acid afterwards",
    "result": "null",
-   "text": "The drink did not change how later sips of citric acid tasted. The company ran this unpublished test for its FDA filing. The text gives no sweetness score for the drink itself.",
+   "text": "The drink did not change how later sips of citric acid tasted. The FDA filing prints no sweetness score for the drink itself. A 2024 paper with the same levels reports the same result, and two of its six authors work at Coca-Cola.",
    "claims": [
     "fil-panel",
     "fil-100",
     "fil-2h",
-    "fil-none"
+    "fil-none",
+    "joss-drink",
+    "joss-min",
+    "joss-coke"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": true,
+   "design": "Four groups, placebo-controlled, not described as randomized",
+   "n": 88,
+   "population": "Australian adults, 40 of them with overweight or obesity",
+   "dose": "Tablet of 175, 350 or 700 mg between two servings of salad",
+   "duration": "One session",
+   "outcome": "Sourness, bitterness, liking and amount eaten",
+   "result": "mixed",
+   "text": "Every dose made a sour, bitter salad taste less sour and less bitter. The meeting report found no change in liking. Only people with overweight or obesity on 700 mg ate more, a median of 82 g against 56 g.",
+   "claims": [
+    "sa-n",
+    "sa-dose",
+    "sa-all",
+    "sa-like",
+    "sa-eat"
    ]
   },
   {
@@ -796,6 +879,43 @@
   },
   {
    "subject": "whole food",
+   "controlled": true,
+   "design": "Double-blind, randomized, placebo-controlled",
+   "n": 16,
+   "population": "Head and neck cancer patients after radiation",
+   "dose": "Miracle fruit, amount not in the abstract",
+   "duration": "1 month",
+   "outcome": "Taste tests and weight",
+   "result": "null",
+   "text": "Most patients responded better to sour tastes with the fruit, and gained slightly more weight. Neither difference from placebo was statistically significant. Sixteen people are too few to settle it.",
+   "claims": [
+    "ra-n",
+    "ra-who",
+    "ra-blind",
+    "ra-sour",
+    "ra-wt"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": false,
+   "design": "Before and after tasting at three doses, no placebo",
+   "n": 45,
+   "population": "Healthy Australian adults",
+   "dose": "Tablet of 175, 350 or 700 mg before tasting",
+   "duration": "One session",
+   "outcome": "Strength of sweet, sour and bitter tastes",
+   "result": "favorable",
+   "text": "The lowest dose already cut the sourness of lime and citric acid and raised the sweetness of a sugar solution. Tart apple needed 350 mg. One bitter test compound did not change. The team's protocol says the tablet maker donated the tablets.",
+   "claims": [
+    "do-n",
+    "do-low",
+    "do-mid",
+    "do-gift"
+   ]
+  },
+  {
+   "subject": "whole food",
    "controlled": false,
    "design": "Before and after tasting, no placebo",
    "n": 200,
@@ -812,6 +932,38 @@
     "cg-scale",
     "cg-yog",
     "cg-lem"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": false,
+   "design": "Before and after tasting, no placebo",
+   "n": 21,
+   "population": "7 patients with inborn errors of metabolism and 14 healthy adults",
+   "dose": "One 0.4 g miracle fruit tablet",
+   "duration": "Single tasting",
+   "outcome": "Liking of lemon, cider vinegar and a medical formula",
+   "result": "mixed",
+   "text": "57% of each group rated tastes better after the tablet. That was statistically significant in the healthy adults (p = 0.021) but not in the patients (p = 0.059).",
+   "claims": [
+    "fo-n",
+    "fo-57",
+    "fo-dose"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": false,
+   "design": "Two weeks with the fruit, as described in a later paper",
+   "n": 23,
+   "population": "Cancer patients",
+   "dose": "Miracle fruit, amount not given",
+   "duration": "2 weeks",
+   "outcome": "Self-rated taste",
+   "result": "mixed",
+   "text": "Taste improved in 30%, and 35% found the fruit helpful. We could not open the 2010 report itself, so these figures come from a 2020 paper that cites it.",
+   "claims": [
+    "so-23"
    ]
   },
   {
@@ -1092,15 +1244,17 @@
     ]
    },
    "function": {
-    "text": "No benefit is shown at this level. After 14 tasters drank a sour model soft drink with 50 or 80 ppm, later sips of acid tasted no sweeter. The company says the drink itself turns sweeter but prints no score. The least we found to sweeten lemonade is 80 mg held in the mouth, 4 times this serving.",
+    "text": "No benefit is shown at this level. After a sour model soft drink with 50 or 80 ppm, later sips of acid tasted no sweeter. The company says the drink itself turns sweeter but prints no score. The levels people liked in orange juice, 0.5% to 0.75%, are 100 to 150 times higher.",
     "grade": "B",
     "claims": [
      "fil-panel",
      "fil-none",
      "fil-says",
      "fda-fn1",
-     "fil-far",
-     "j-lemon"
+     "joss-min",
+     "fda-level",
+     "oj-mix",
+     "oj-up"
     ]
    },
    "stability": {
@@ -1113,9 +1267,11 @@
     ]
    },
    "handling": {
-    "text": "Miraculin clings to the pulp, and labs need salt water to free it, so some could settle with the solids. That is our inference. We found no published test of haze or sediment. In a company test, 0.5 g barely moved the pH of lemonade. FDA says the red powder may count as a color additive.",
+    "text": "Some powders leave grains. In a 2025 test, only those with much of the sugar fermented out dissolved fully in water. Miraculin clings to pulp, so some may settle. That is our inference. In a company test, 0.5 g barely moved the pH of lemonade. FDA says the red powder may count as a color additive.",
     "grade": "C",
     "claims": [
+     "oj-key",
+     "oj-solu",
      "h1-labs",
      "h1-salt",
      "j-mix-lem",
@@ -1141,25 +1297,23 @@
    "use": {
     "amount": 0.7,
     "basis": "notified use",
-    "text": "0.7 g per 240 mL, the serving level in a 2020 FDA notice that was withdrawn in 2021. It is also the EU's full daily limit for adults.",
+    "text": "0.7 g per 240 mL, the level in a 2020 FDA notice withdrawn in 2021, and the EU's daily limit for adults. The 0.5% that worked in orange juice would need 1.2 g.",
     "claims": [
      "w94-use",
      "w94-foods",
-     "ef-limit"
+     "ef-limit",
+     "oj-up"
     ]
    },
    "function": {
-    "text": "Shown only when the fruit is taken first, not blended in. After a miracle fruit product, 200 US adults liked plain yogurt 1.54 to 4.26 points more on a 9-point scale, with no placebo. They liked lemonade less. One company mixed powder into yogurt and lemonade but published only the pH.",
-    "grade": "C",
+    "text": "Shown in a close match. Mixed into unsweetened orange juice, 0.5% to 0.75% powder raised acceptance from about 10% to about 90% of 100 people. Our 0.7 g is near the lowest level they tried, 0.25%. The same people tasted every juice in turn, so a blind repeat is needed.",
+    "grade": "B",
     "claims": [
-     "cg-n",
-     "cg-scale",
-     "cg-yog",
-     "cg-lem",
-     "w27-contrary",
-     "j-mix-amt",
-     "j-mix-yog",
-     "j-mix-lem"
+     "oj-mix",
+     "oj-n",
+     "oj-90",
+     "oj-up",
+     "w94-use"
     ]
    },
    "stability": {
@@ -1193,7 +1347,7 @@
     ]
    },
    "alternative": "Ripe banana, mango or date. Each sweetens a smoothie without changing how the next food tastes.",
-   "pilot": "Does 0.7 g blended into a tart smoothie sweeten it at all, compared with the same 0.7 g held on the tongue first?"
+   "pilot": "In a blind test with new tasters for each recipe, does 0.7 g mixed into a tart smoothie make it taste sweeter?"
   },
   "snack": {
    "form": "powder",
@@ -1208,7 +1362,7 @@
     ]
    },
    "function": {
-    "text": "It needs acid. In one US test, vinegar, lemon, mustard and pickle turned sweeter, while sausage and peanuts changed little. So it could suit a sour seasoning, not a plain cracker. In a 10-person panel the loose powder worked least of four products.",
+    "text": "It works mainly with acid. In one US test, vinegar, lemon, mustard and pickle turned sweeter, while sausage and peanuts changed little. So it could suit a sour seasoning, not a plain cracker. In a 10-person panel the loose powder worked least of four products.",
     "grade": "C",
     "claims": [
      "hu-sour",
@@ -1229,13 +1383,13 @@
     ]
    },
    "handling": {
-    "text": "It must go on after the oven and stay dry. One company sets storage below 25 °C and 33% humidity. The powder is about half sugar, so it could turn sticky in damp air. That is our inference. We found no published test of dusting or caking.",
+    "text": "It must go on after the oven and stay dry. One company sets storage below 25 °C and 33% humidity. The powder is about half sugar. In a 2025 test, juice freeze-dried with its sugar left in set into a sticky, wet mass. We found no published test of dusting it on a snack.",
     "grade": "C",
     "claims": [
      "j-powder",
      "j-rh",
-     "fil-store",
-     "fil-sugar"
+     "fil-sugar",
+     "oj-sticky"
     ]
    },
    "objection": {
@@ -1255,11 +1409,11 @@
  "unknowns": [
   {
    "text": "Whether the drink itself tastes sweeter at 50 ppm. The FDA filing says so without a number. Its charts seem to show the same low score with and without the powder.",
-   "settle": "A blind test of the finished drink with and without the powder, at a stated pH."
+   "settle": "The full 2024 paper, which we could not open. Then a blind test of the finished drink with and without the powder."
   },
   {
-   "text": "Whether powder mixed into a food sweetens it. Published taste tests give the fruit first. One company blended it into yogurt and lemonade but reported only the pH.",
-   "settle": "A blind taste test of a finished food with the powder blended in."
+   "text": "How much powder a cold fruit drink needs. One orange juice test favored 0.5% to 0.75%, but the same people tasted every sample in turn and nobody scored sweetness.",
+   "settle": "A blind test with a separate group for each level, scoring sweetness, sourness and liking."
   },
   {
    "text": "Why the Florida company dropped carbonated drinks. Its 2021 notice listed them and its 2023 notice does not. No document we found says why.",
@@ -1298,7 +1452,7 @@
   "fda-soft": {
    "source": "s-water",
    "quote": "beverages labeled as containing “sparkling water,” “seltzer water,” “soda water,” “tonic water,” or “club soda” aren’t included as bottled water under the FDA’s regulations. These beverages are instead considered to be soft drinks",
-   "at": "What is bottled water",
+   "at": "Types of Bottled Water",
    "level": "regulatory"
   },
   "cfr-water": {
@@ -1379,10 +1533,22 @@
    "at": "Section 2.7.4.4",
    "level": "sensory"
   },
-  "fil-far": {
-   "source": "s-filing",
-   "quote": "these studies were conducted at concentrations that were much higher than the proposed uses of miracle fruit powder in water-based beverages",
-   "at": "Section 2.7.4",
+  "joss-drink": {
+   "source": "s-joss",
+   "quote": "served within model soft drink formulations at concentrations ethically approved for consumption in soft drink beverages (50 and 80",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "joss-min": {
+   "source": "s-joss",
+   "quote": "All results showed minimal effects of using freeze",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "joss-coke": {
+   "source": "s-joss",
+   "quote": "The Coca … Cola Company Atlanta Georgia USA",
+   "at": "Author affiliations, given for two of the six authors",
    "level": "sensory"
   },
   "fil-nm": {
@@ -1492,12 +1658,6 @@
    "quote": "did not provide sufficient safety data and information to support the proposed use levels",
    "at": "Letter, page 1",
    "level": "regulatory"
-  },
-  "w27-contrary": {
-   "source": "s-1027f",
-   "quote": "Contrary to the way miracle fruit powder was tested and evaluated in the sensory trials described above, … miracle fruit powder is intended for direct addition to various beverage and fermented",
-   "at": "Section 2.8",
-   "level": "sensory"
   },
   "w27-19": {
    "source": "s-1027f",
@@ -1997,6 +2157,120 @@
    "at": "Abstract",
    "level": "human"
   },
+  "sa-n": {
+   "source": "s-salad",
+   "quote": "placebo-controlled quasi-experimental pilot trial was conducted among 88 … adults (48 healthy-weight and 40 overweight/obese). Participants were assigned to one of four treatment groups: placebo",
+   "at": "Meeting abstract. The full paper, 10.1016/j.foodqual.2026.105998, could not be opened",
+   "level": "human"
+  },
+  "sa-dose": {
+   "source": "s-salad",
+   "quote": "175 mg, 350 mg, or 700 mg of MF",
+   "at": "Meeting abstract",
+   "level": "human"
+  },
+  "sa-all": {
+   "source": "s-salad",
+   "quote": "all MF doses significantly decreased the intensity of sourness and … bitterness of the mixed salad",
+   "at": "Meeting abstract",
+   "level": "human"
+  },
+  "sa-like": {
+   "source": "s-salad",
+   "quote": "In terms of overall salad preference, no significant changes were observed",
+   "at": "Meeting abstract",
+   "level": "human"
+  },
+  "sa-eat": {
+   "source": "s-salad",
+   "quote": "the 700 mg dose significantly increased consumption among overweight/obese … participants compared to placebo … with a higher median intake at post-test (82 g vs. 56 g)",
+   "at": "Meeting abstract",
+   "level": "human"
+  },
+  "ra-n": {
+   "source": "s-radio",
+   "quote": "Sixteen patients meeting criteria were separated into",
+   "at": "Abstract, Method",
+   "level": "human"
+  },
+  "ra-who": {
+   "source": "s-radio",
+   "quote": "neck cancer patients",
+   "at": "Abstract, Objective",
+   "level": "human"
+  },
+  "ra-blind": {
+   "source": "s-radio",
+   "quote": "blind randomized fashion, patients were assigned miracle fruit or placebo … month supply of test substance",
+   "at": "Abstract, Method",
+   "level": "human"
+  },
+  "ra-sour": {
+   "source": "s-radio",
+   "quote": "The majority of patients in both groups had a positive response to sour tastes with S dulcificum when compared to placebo (not statistically significant)",
+   "at": "Abstract, Results",
+   "level": "human"
+  },
+  "ra-wt": {
+   "source": "s-radio",
+   "quote": "Weight gain was slightly greater in both groups with S dulcificum when compared to placebo (not statistically significant)",
+   "at": "Abstract, Results",
+   "level": "human"
+  },
+  "do-n": {
+   "source": "s-dose",
+   "quote": "Forty-five healthy Australian adults",
+   "at": "Meeting abstract. The full paper, 10.1002/fft2.70268, could not be opened",
+   "level": "human"
+  },
+  "do-low": {
+   "source": "s-dose",
+   "quote": "The low dose (175 mg) was suitable to … significantly decrease the sourness of citric acid solution … lime … and bitterness of broccoli … and enhance the sweetness of sucrose solution",
+   "at": "Meeting abstract",
+   "level": "human"
+  },
+  "do-mid": {
+   "source": "s-dose",
+   "quote": "The moderate dose (350 mg) masked the tartness of tartaric acid solution … Granny Smith apple … Miracle fruit did not change the bitterness of the 6-n-propylthiouracil solution",
+   "at": "Meeting abstract",
+   "level": "human"
+  },
+  "do-tab": {
+   "source": "s-protocol",
+   "quote": "MB tablets consisted of dried MB pulp (55%) and corn starch (45%) as a binding agent. Each tablet weighs 350 mg",
+   "at": "Section 3.2, protocol for the same team and doses",
+   "level": "market"
+  },
+  "do-gift": {
+   "source": "s-protocol",
+   "quote": "donated the MB and placebo tablets",
+   "at": "Section 3.2, said of the tablet maker",
+   "level": "human"
+  },
+  "fo-n": {
+   "source": "s-formula",
+   "quote": "Seven patients with IEM and 14 healthy subjects were",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fo-57": {
+   "source": "s-formula",
+   "quote": "After miraculin intake 57% of patients … p= 0.059) and healthy adults … p= 0.021",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "fo-dose": {
+   "source": "s-formula",
+   "quote": "a miraculin fruit tablet of 0.5 cm of diameter … and 0.4 g (mberry",
+   "at": "Methods, taste evaluation",
+   "level": "human"
+  },
+  "so-23": {
+   "source": "s-formula",
+   "quote": "of Soares et al. conducted with 23 oncologic patients … supplemented with the fruit for the same amount of time … reported an improvement in taste perception in 30% and … 35% considered that miracle fruit was helpful",
+   "at": "Introduction, on Soares and others 2010",
+   "level": "human"
+  },
   "cg-n": {
    "source": "s-choi21",
    "quote": "200 healthy adults (women 55%, 18–65 years old) evaluated five sour foods (apple, goat cheese, lemonade, yogurt, pickle)",
@@ -2051,11 +2325,77 @@
    "at": "Abstract",
    "level": "sensory"
   },
-  "an-dose": {
-   "source": "s-andrade",
-   "quote": "the quantities of 150 mg, 300 mg and 600 mg of miracle fruit were effective in reducing acidity and promoting sweet perception",
-   "at": "Abstract, lemonade",
+  "oj-mix": {
+   "source": "s-oj",
+   "quote": "pure orange juice product at the ratios of 0, 0.25, 0.5, 0.75 and 1%. The consumer acceptability of … the product was evaluated",
+   "at": "English summary, page 71",
    "level": "sensory"
+  },
+  "oj-up": {
+   "source": "s-oj",
+   "quote": "The addition of 0.5 … 0.75% of miracle fruit powder significantly improved consumer acceptability",
+   "at": "English summary, page 71",
+   "level": "sensory"
+  },
+  "oj-n": {
+   "source": "s-oj",
+   "quote": "100 ng !i tiêu dùng … n l 6t các m",
+   "at": "Section 2.3, page 64. The hidden text of this PDF is garbled. The printed page says that 100 consumers (100 người tiêu dùng) tried the samples in turn (lần lượt)",
+   "level": "sensory"
+  },
+  "oj-90": {
+   "source": "s-oj",
+   "quote": "(khoLng 90%) … (khoLng 10%)",
+   "at": "Section 3.2, page 69. The hidden text of this PDF is garbled. The printed page reads khoảng 90% with powder and khoảng 10% without. Khoảng means about",
+   "level": "sensory"
+  },
+  "oj-curve": {
+   "source": "s-oj",
+   "quote": "-2,09867 + 14,1097x … 11,3204x2",
+   "at": "Section 3.2, page 69. The fitted curve, where x is percent powder. It peaks between 0.5% and 0.75% and falls by 1%",
+   "level": "sensory"
+  },
+  "oj-sticky": {
+   "source": "s-oj",
+   "quote": "Không t8o thành b&t",
+   "at": "Table 2, page 65, control row, juice not fermented. The hidden text of this PDF is garbled. The printed row says it formed no powder but a sticky, soft, wet mass",
+   "level": "process"
+  },
+  "oj-solu": {
+   "source": "s-oj",
+   "quote": "4,83 ± 0,25 | 9,95 ± 0,25cd | ++",
+   "at": "Table 3, page 66: 1.5% yeast, 30 minutes, the powder used in the juice",
+   "level": "process"
+  },
+  "oj-key": {
+   "source": "s-oj",
+   "quote": "h8t không hòa tan; (+): … (++): Hòa tan hoàn toàn",
+   "at": "Note under Table 3, page 66. The hidden text of this PDF is garbled. A minus sign means many grains left, ++ means fully dissolved, after 5 minutes of stirring in water",
+   "level": "process"
+  },
+  "ro-suc": {
+   "source": "s-lemonade",
+   "quote": "it provides high sweetness intensity and persistence, reduced product sourness and an absence of aftertastes. The miracle fruit also provided a sensory profile similar to that of sucralose",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "ro-lem": {
+   "source": "s-lemonade",
+   "quote": "unsweetened lemonade and lemonades with sugar, sucralose and previous miracle fruit ingestions were evaluated",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "ch-30": {
+   "source": "s-choc",
+   "quote": "T3 = 30 % + National cocoa, obtained the best valuation in sensory profiles",
+   "at": "Abstract, Results",
+   "level": "sensory"
+  },
+  "ch-range": {
+   "source": "s-choc",
+   "quote": "The concentration of 40 % + national cocoa … concentrations of 20 % for both national cocoa and CCN51",
+   "at": "Abstract, Results",
+   "level": "process"
   },
   "ci-citric": {
    "source": "s-citric",
@@ -2278,7 +2618,7 @@
    "ref": "https://www.fda.gov/consumers/consumer-updates/bottled-water-everywhere-keeping-it-safe",
    "read": "page",
    "title": "FDA consumer update: Bottled Water Everywhere: Keeping it Safe",
-   "year": 2026
+   "year": 2022
   },
   "s-cfrwater": {
    "type": "regulation",
@@ -2385,19 +2725,75 @@
    "title": "Consumer Likings of Different Miracle Fruit Products on Different Sour Foods",
    "year": 2021
   },
+  "s-oj": {
+   "type": "journal",
+   "ref": "https://tapchikhoahoc.nnmt.net.vn/index.php/vjae/article/download/435/803",
+   "read": "full text",
+   "title": "Studying on the fermentation using immobilized yeast in alginate gel in the drying process of miracle fruit powder (Synsepalum dulcificum), in Vietnamese",
+   "year": 2025
+  },
+  "s-joss": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.1111/joss.12910",
+   "read": "abstract",
+   "title": "Does inclusion of miracle fruit powder within a model beverage affect taste of solutions subsequently consumed?",
+   "year": 2024
+  },
+  "s-dose": {
+   "type": "journal",
+   "ref": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/615FFF03159C05D254B48948E151DD68/S0029665126103218a.pdf/div-class-title-miracle-fruit-as-a-sweetener-and-taste-modifier-in-solutions-and-foods-a-pilot-study-with-three-doses-div.pdf",
+   "read": "abstract",
+   "title": "Miracle fruit as a sweetener and taste-modifier in solutions and foods: a pilot study with three doses",
+   "year": 2026
+  },
+  "s-protocol": {
+   "type": "journal",
+   "ref": "PMC13093657",
+   "read": "full text",
+   "title": "Effect of Miracle Berry on Taste Modification Properties Among Adults Living in Australia: A Multi-Phase Study Protocol",
+   "year": 2026
+  },
+  "s-salad": {
+   "type": "journal",
+   "ref": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/1A22F45C952A5D5A71F25AA88E97BD74/S0029665126104480a.pdf/div-class-title-can-miracle-fruit-enhance-the-intake-of-a-hypo-palatable-mixed-salad-a-pilot-quasi-experimental-study-in-healthy-weight-and-overweight-obese-adults-div.pdf",
+   "read": "abstract",
+   "title": "Can miracle fruit enhance the intake of a hypo-palatable mixed salad? A pilot quasi-experimental study in healthy-weight and overweight/obese adults",
+   "year": 2026
+  },
+  "s-radio": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.1177/0194599812451426a168",
+   "read": "abstract",
+   "title": "Synsepalum dulcificum and Varied Taste Occurring Postradiation Trial",
+   "year": 2012
+  },
+  "s-formula": {
+   "type": "journal",
+   "ref": "https://www.scielo.cl/pdf/rchnut/v47n5/0717-7518-rchnut-47-05-0801.pdf",
+   "read": "full text",
+   "title": "Positive improvement in palatability of metabolic formula with the use of miraculin protein in patients with inborn errors of metabolism and healthy adults",
+   "year": 2020
+  },
+  "s-choc": {
+   "type": "journal",
+   "ref": "https://api.crossref.org/works/10.12873/432revilla",
+   "read": "abstract",
+   "title": "Determinación de la incidencia de la fruta milagrosa (Synsepalum dulcificum) en la elaboración de chocolate y su efecto en las características físico-químicas y sensoriales",
+   "year": 2023
+  },
+  "s-lemonade": {
+   "type": "journal",
+   "ref": "27637500",
+   "read": "abstract",
+   "title": "Miracle fruit: An alternative sugar substitute in sour beverages",
+   "year": 2016
+  },
   "s-choi20": {
    "type": "journal",
    "ref": "31898814",
    "read": "abstract",
    "title": "Effects of different miracle fruit products on the sensory characteristics of different types of sour foods by descriptive analysis",
    "year": 2020
-  },
-  "s-andrade": {
-   "type": "journal",
-   "ref": "10.1016/j.lwt.2018.09.054",
-   "read": "abstract",
-   "title": "Effect of different quantities of miracle fruit on sour and bitter beverages",
-   "year": 2019
   },
   "s-citric": {
    "type": "journal",
@@ -2491,7 +2887,10 @@
   "Against a blended-in effect. Europe PMC: (\"miracle fruit\" OR \"Synsepalum dulcificum\" OR miraculin) AND (yogurt OR yoghurt OR beverage OR smoothie OR juice) AND (fortified OR incorporat* OR added OR formulat*) (116 records, no taste test of powder mixed in)",
   "Against safety. Europe PMC: \"miracle berry\" AND peanut AND (cross-reactivity OR allergen*) (3 records)",
   "Against safety. PubMed: (miraculin OR \"miracle berry\" OR Synsepalum) AND (peanut OR allerg*) (7 records, one a 2026 systematic review)",
-  "Against the trials. Table 2 of a 2024 review (PMC11489218), checked for controlled studies we had missed: none",
+  "Against the trials. Table 2 of a 2024 review (PMC11489218) named no controlled study we had missed. A search of OpenAlex then found six more studies in people, two of them placebo-controlled",
+  "OpenAlex, which covers journals that PubMed lacks: the four common names in titles since 2017, then in titles and abstracts together with words for tasting, drinks, sweets, baking, processing, patients and trials. It found the orange juice, chocolate, dose, salad, radiation and formula studies and the 2024 soft drink paper",
+  "Found but not cited, because we could not open them: three student theses from one university in Ecuador that put the fruit into a passion fruit drink (2019), a gelatin and a chocolate (both 2020). By its indexed abstract, the drink turned sweet only from the second tasting",
+  "Set aside: a 2024 gummy study that calls the plant both miracle fruit and monk fruit, and a 2019 yogurt study (PMC6480275) that mixed in the pulp but measured pH, acidity and bacteria, not taste",
   "USDA Branded Foods, 466,727 US barcodes: no ingredient list names miracle fruit, miracle berry, miraculin or Synsepalum"
  ]
 }

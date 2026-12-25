@@ -64,7 +64,7 @@ export class GlobeGL {
     return t
   }
 
-  async load(base = '/geo/') {
+  async load(base = 'geo/') {
     const gl = this.gl
     const [coast, height] = await Promise.all([bitmap(base + 'coast.webp'), bitmap(base + 'height.webp')])
     this.coast = this.texture(true); gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, gl.RED, gl.UNSIGNED_BYTE, coast)

@@ -42,6 +42,10 @@ For every sheet that proposes the plant for this product, give one row for each 
 
 **Claims.** List the keys of the quotes your score rests on, exactly as printed in square brackets. A score needs at least one. A `null` may have none.
 
+## Check your rows
+
+Save your rows as a JSON list in a file outside `research` and run `node research/tools/ratings.mjs --check <brief> <file>`. It finds missing rows, unknown claims, long sentences and numbers that no cited quote contains. It names sheets by code only. Fix what it reports by going back to the sheet, not by bending a sentence until it passes.
+
 ## The third reader
 
 You see the evidence in a third order, and both readers' rows without knowing who wrote which.

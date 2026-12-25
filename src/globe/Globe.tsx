@@ -8,7 +8,7 @@ export type Frame = (w: number, h: number) => { x: number; y: number; r: number 
 type Geo = { regions: Regions; ranges: Record<string, { native: string[]; introduced: string[] }>; sheets: Record<string, { cells: Cell[] }> }
 
 let geo: Promise<Geo> | undefined
-export const loadGeo = () => (geo ??= Promise.all(['regions', 'ranges', 'gbif'].map((n) => fetch(`/geo/${n}.json`).then((r) => r.json()))).then(([regions, ranges, sheets]) => ({ regions, ranges, sheets })))
+export const loadGeo = () => (geo ??= Promise.all(['regions', 'ranges', 'gbif'].map((n) => fetch(`geo/${n}.json`).then((r) => r.json()))).then(([regions, ranges, sheets]) => ({ regions, ranges, sheets })))
 
 const hex = (h: string) => [1, 3, 5].map((i) => parseInt(h.slice(i, i + 2), 16) / 255) as [number, number, number]
 const wrap = (d: number) => ((((d + 180) % 360) + 360) % 360) - 180

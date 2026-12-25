@@ -1,14 +1,15 @@
 """Adansonia digitata L. One velvety pod hanging from its woody stalk, a palmate leaf of seven leaflets
-and three loose seeds in their dry pulp.
-Section: the front of the shell sawn away lengthwise. Chalky blocks of pulp, each around one seed, and
-the reddish strands that fed them."""
+and three loose seeds, two of them still in their dry pulp.
+Section: the front of the shell sawn away lengthwise. One chalky mass of pulp, cracked into lumps with a seed
+in each, and the reddish strands that fed them fanning out from the stalk."""
 from atelier import *
 from scipy.interpolate import CubicSpline
-from scipy.spatial import cKDTree
+from scipy.spatial import Delaunay, cKDTree
 
 FRAME = (1.95, 0.05, 23.4, 1.2)
 R0, T0 = rot(0, 0, -83), (-2.75, -3.55, 4.75)  # stalk up, tip down
 PROF = [(-8.05, 0), (-8.02, 0.75), (-7.72, 1.60), (-6.95, 2.62), (-5.50, 3.62), (-3.4, 4.32), (-0.8, 4.60), (1.9, 4.46), (4.4, 3.84), (6.3, 2.88), (7.6, 1.86), (8.30, 1.02), (8.62, 0.42), (8.68, 0)]
+FLAT = 0.80  # the near side is modeled a little flatter than life. Seen from straight above the outline is the same, and the shade keeps its color
 PAPER = np.array([0.914, 0.898, 0.847])
 
 
@@ -36,9 +37,6 @@ def bow(x): return 0.55 * (x / 8.5) ** 2 + 0.16 * np.sin(x * 0.42)  # a hanging 
 
 
 def bend(P): x = P[..., 0]; return P + np.stack([0 * x, bow(x), 0 * x], -1)
-
-
-LIGHT = R0.T @ np.array([-0.497, 0.525, 0.69])  # key light in the frame of the pod
 
 
 def knife(x, y): return 0.24 * (y - bow(x))  # the cut, tipped a little to the light so its face prints clean
@@ -73,7 +71,7 @@ def outline(n=1100):
 def pod(half=False):
     def patch(nu, nv, a0, a1):
         def fn(U, V):
-            P, N = base(U, a0 + V * (a1 - a0)); fn.P, fn.N = P, N; Q = bend(P + N * (nap(P) * smooth(0, 0.01, U) * smooth(1, 0.99, U))[..., None]); return Q[..., 0], Q[..., 1], np.minimum(Q[..., 2], knife(Q[..., 0], Q[..., 1]) - 0.16) if half else Q[..., 2]
+            P, N = base(U, a0 + V * (a1 - a0)); fn.P, fn.N = P, N; Q = bend(P + N * (nap(P) * smooth(0, 0.01, U) * smooth(1, 0.99, U))[..., None]); return Q[..., 0], Q[..., 1], np.minimum(Q[..., 2], knife(Q[..., 0], Q[..., 1]) - 0.16) if half else np.where(Q[..., 2] > 0, Q[..., 2] * FLAT, Q[..., 2])
         return surface(fn, nu, nv, lambda U, V, P: skin_color(fn.P, fn.N), tag='pod', gloss=0.05)
     return [patch(300, 300, math.pi - 0.3, TAU + 0.3)] + ([] if half else [patch(900, 560, -0.08, math.pi + 0.08)])
 
@@ -111,7 +109,7 @@ def collar(half=False):
     def fn(U, V):
         a = a0 + V * (a1 - a0); rag = 0.20 * np.sin(5 * a + 1.0) + 0.13 * np.sin(11 * a + 2) + 0.08 * np.sin(23 * a); t = U; r = 0.47 + 1.09 * smooth(0, 0.9, t) + 0.10 * np.sin(5 * a + 0.4) * t + 0.06 * noise(np.stack([t * 3, np.cos(a) * 3, np.sin(a) * 3], -1), 1.0, 3); x = -8.75 + (1.12 + rag) * t ** 1.25 - 0.18 * np.exp(-((t - 0.88) / 0.12) ** 2); P = np.stack([x, r * np.cos(a), r * np.sin(a)], -1); Q = bend(P); return Q[..., 0], Q[..., 1], Q[..., 2]
     if half:
-        def face(U, V): k = V * 2 - 1; a = np.where(k < 0, math.pi, 0.0); t = U; rag = 0.20 * np.sin(5 * a + 1.0) + 0.13 * np.sin(11 * a + 2) + 0.08 * np.sin(23 * a); r = 0.47 + 1.09 * smooth(0, 0.9, t) + 0.10 * np.sin(5 * a + 0.4) * t; x = -8.75 + (1.12 + rag) * t ** 1.25; Q = bend(np.stack([x, r * k, 0 * x], -1)); return Q[..., 0], Q[..., 1], -0.05 + 0.03 * noise(Q * 5, 1.0, 2)
+        def face(U, V): k = V * 2 - 1; a = np.where(k < 0, math.pi, 0.0); t = U; rag = 0.20 * np.sin(5 * a + 1.0) + 0.13 * np.sin(11 * a + 2) + 0.08 * np.sin(23 * a); r = 0.47 + 1.09 * smooth(0, 0.9, t) + 0.10 * np.sin(5 * a + 0.4) * t; x = -8.75 + (1.12 + rag) * t ** 1.25; Q = bend(np.stack([x, r * k, 0 * x], -1)); return Q[..., 0], Q[..., 1], -0.26 + 0.03 * noise(Q * 5, 1.0, 2)
         return [surface(face, 60, 90, lambda U, V, P: mix(dye('#cdb27a'), dye('#a98a56'), clamp(0.45 + 0.9 * noise(P * (1.5, 4, 1), 1.0, 5))), tag='calyx', gloss=0.05)]
     return [surface(fn, 70, 260, lambda U, V, P: mix(mix(dye('#b09d66'), dye('#8d7a4c'), clamp(0.4 + 0.9 * fbm(P, 1.4, 3, 6))), dye('#cdbb84'), 0.7 * smooth(0.90, 1.0, U)) * (1 + 0.14 * noise(P, 7, 1))[..., None], tag='calyx', gloss=0.05)]
 
@@ -119,23 +117,27 @@ def collar(half=False):
 # ------------------------------------------------------------ inside the pod
 
 
-def block(center, planes, rng, tint, tag, rough=1.0, n=(46, 72), soft=0.05, low=2.2):
-    """A broken lump of dry pulp: the convex body inside planes = [(unit normal, distance)], with crumbled faces."""
-    K = np.array([p[0] for p in planes]); H = np.array([p[1] for p in planes]); s = rng.random() * 40; c0 = np.array(center, float)
+def block(center, planes, rng, tint, tag, rough=1.0, n=(46, 72), soft=0.05, low=2.2, grain=0.0):
+    """A broken lump of dry pulp: the convex body inside planes = [(unit normal, distance)], with crumbled faces. grain = direction of the fibers in it, radians."""
+    K = np.array([p[0] for p in planes]); H = np.array([p[1] for p in planes]); s = rng.random() * 40; c0 = np.array(center, float); along = np.array([math.cos(grain), math.sin(grain), 0.0]); across = np.array([-along[1], along[0], 0.0])
     def fn(U, V):
-        th, ph = U * low, V * TAU; D = np.stack([np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph), np.cos(th)], -1); q = np.maximum(D @ K.T, 1e-3) / H; r = 1 / (q ** (1 / soft)).sum(-1) ** soft; P = D * r[..., None]; r = r * (1 + rough * (0.070 * fbm(P + s, 1.5, 3, 2) + 0.030 * noise(P + s, 5.0, 3) + 0.014 * noise(P + s, 11.0, 6) - 0.08 * smooth(0.25, 0.50, noise(P + s, 2.6, 5)))); fn.r = r; fn.q = np.sort(q, -1); P = D * r[..., None]; fn.P = P; return P[..., 0] + c0[0], P[..., 1] + c0[1], P[..., 2] + c0[2]
+        th, ph = U * low, V * TAU; D = np.stack([np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph), np.cos(th)], -1); q = np.maximum(D @ K.T, 1e-3) / H; r = 1 / (q ** (1 / soft)).sum(-1) ** soft; P = D * r[..., None]; r = r * (1 + rough * (0.060 * fbm(P + s, 1.5, 3, 2) + 0.026 * noise(P + s, 5.0, 3) + 0.014 * noise(P + s, 11.0, 6) - 0.07 * smooth(0.25, 0.42, noise(P + s, 2.6, 5)))); P = D * r[..., None]; fn.P = P; return P[..., 0] + c0[0], P[..., 1] + c0[1], P[..., 2] + c0[2]
     def col(U, V, P):
-        q = fn.P + s; c = mix(dye('#f8f1de'), dye('#eadcbc'), clamp(0.35 + 0.9 * fbm(q, 0.9, 3, 4) + 0.35 * (tint - 0.5))); c = mix(c, dye('#dfc39a'), 0.60 * smooth(0.10, 0.50, fbm(q, 1.7, 3, 8)) + 0.45 * smooth(0.1, -0.9, fn.P[..., 2])); c = mix(c, dye('#b98f66'), 0.62 * np.exp(-(noise(q, 1.35, 12) / 0.045) ** 2) * smooth(-0.05, 0.25, noise(q, 0.9, 14))); return mix(c, dye('#fbf6e8'), 0.5 * smooth(0.90, 0.985, fn.q[..., -2] / fn.q[..., -1]))  # rubbed, floury edges
+        q = fn.P + s; c = mix(dye('#f8f1de'), dye('#eadcbc'), clamp(0.35 + 0.9 * fbm(q, 0.9, 3, 4) + 0.35 * (tint - 0.5))); c = mix(c, dye('#dfc39a'), 0.60 * smooth(0.10, 0.50, fbm(q, 1.7, 3, 8)) + 0.45 * smooth(0.1, -0.9, fn.P[..., 2]))
+        f = np.stack([fn.P @ along * 0.7 + s, fn.P @ across * 5.0 + 0.8 * noise(q, 1.2, 9) + s, 0 * U], -1); return mix(c, dye('#b4644a'), 0.75 * smooth(0.40, 0.52, noise(f, 1.0, 6)) * smooth(-0.10, 0.20, noise(q, 0.9, 14)))  # short reddish fibers left in the pulp
     return surface(fn, n[0], n[1], col, close_v=True, tag=tag, gloss=0.03)
 
 
-def kidney(center, R, size=1.0, dust=0.0, tag='seed', n=60, up=None):
-    """Kidney-shaped seed about 1.1 cm long, dark brown. up = direction it faces: pulp clings to the side turned away."""
+THICK = 0.27  # half the thickness of a seed: it is flattened, some 11 by 9 by 5 mm
+
+
+def kidney(center, R, size=1.0, tag='seed', n=60):
+    """Kidney-shaped seed about 1.1 cm long, dark brown, with a few flecks of dry pulp on it."""
     def fn(U, V):
-        th, ph = U * math.pi, V * TAU; x, y, z = np.cos(th), np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph); X = 0.60 * x; Y = 0.41 * y * (1 - 0.10 * x) + 0.17 * x ** 2 - 0.06 - 0.13 * np.exp(-(x / 0.30) ** 2) * clamp(y); Z = 0.36 * z * (1 - 0.12 * np.abs(x)); q = np.stack([X, Y, Z], -1) * size; fn.q = q; P = q @ R.T + np.array(center); return P[..., 0], P[..., 1], P[..., 2]
+        th, ph = U * math.pi, V * TAU; x, y, z = np.cos(th), np.sin(th) * np.cos(ph), np.sin(th) * np.sin(ph); X = 0.58 * x; Y = 0.41 * y * (1 - 0.08 * x) + 0.15 * x ** 2 - 0.06 - 0.13 * np.exp(-(x / 0.30) ** 2) * clamp(y); Z = THICK * z * (1 - 0.10 * np.abs(x)); q = np.stack([X, Y, Z], -1) * size; fn.q = q; P = q @ R.T + np.array(center); return P[..., 0], P[..., 1], P[..., 2]
     def col(U, V, P):
-        q = fn.q / size; nz = (q / np.array([0.60, 0.41, 0.36]) ** 2) @ R.T; nz = nz / (np.linalg.norm(nz, axis=-1, keepdims=True) + 1e-9); c = mix(dye('#7a4a31'), dye('#553323'), clamp(0.45 + 0.9 * noise(q, 3.2, 2))); c = mix(c, dye('#c79a72'), 0.55 * smooth(0.90, 0.99, nz @ np.array([-0.50, 0.53, 0.69]))); d = np.array(up if up is not None else (0, 0, 1.0)); h = ((P - np.array(center)) @ (d / np.linalg.norm(d))) / (0.36 * size); film = h + 0.55 * fbm(P, 2.2, 3, 5); return mix(c, dye('#efe2c4'), clamp(smooth(0.42 + dust, 0.18 + dust, film)) * (0.75 + 0.25 * noise(P, 7, 3)))
-    return surface(fn, n, n, col, close_v=True, tag=tag, gloss=0.35)
+        q = fn.q / size; nz = (q / np.array([0.58, 0.41, THICK]) ** 2) @ R.T; nz = nz / (np.linalg.norm(nz, axis=-1, keepdims=True) + 1e-9); c = mix(dye('#6f412b'), dye('#4b2b1e'), clamp(0.45 + 0.9 * noise(q, 3.2, 2) + 0.35 * noise(q, 9.0, 4))); c = mix(c, dye('#c9a07c'), 0.60 * smooth(0.945, 0.985, nz @ np.array([-0.50, 0.53, 0.69]) + 0.012 * noise(q, 5, 7))); return mix(c, dye('#e6d3b0'), 0.75 * smooth(0.42, 0.56, noise(q + np.array(center), 4.5, 3)))
+    return surface(fn, n, n, col, close_v=True, tag=tag, gloss=0.40)
 
 
 def cavity(n=4000):
@@ -150,12 +152,6 @@ def shell_face(O, I):
     g = noise(q, 4.2, 3); fib = noise(np.stack([s * 160, T * 5, 0 * T], -1), 1.0, 5); z = 0.045 * g + 0.045 * fib + 0.028 * noise(q, 9, 4) - 0.05 * np.exp(-((W - 0.27) / 0.045) ** 2) - 0.16 * smooth(0.86, 1.0, T)
     c = mix(dye('#c19a64'), dye('#a3794a'), clamp(0.45 + 0.7 * g + 0.5 * fib)); c = mix(c, dye('#d6b781'), smooth(0.34, 0.62, W) * 0.55); c = mix(c, dye('#8e6a40'), 0.8 * np.exp(-((W - 0.27) / 0.05) ** 2)); c = mix(c, dye('#e3c6a0'), smooth(0.84, 0.97, T)); c = mix(c, dye('#a9553c'), 0.8 * smooth(0.30, 0.48, noise(q * (0.5, 5.5, 0), 1.0, 4)) * smooth(-7.0, -7.5, q[..., 0]) * smooth(1.0, 0.5, np.abs(q[..., 1] - 0.5))); c = mix(c, dye('#7b6b3f'), smooth(0.13, 0.05, W) * smooth(0.4, 0.8, np.abs(q[..., 1] - 0.5) + (q[..., 0] > 0))); idx = np.arange(n * m).reshape(n, m); nx = np.roll(idx, -1, 0)
     return dict(v=np.stack([P[..., 0], P[..., 1], z], -1).reshape(-1, 3), f=np.stack([idx[:, :-1], idx[:, 1:], nx[:, 1:], nx[:, :-1]], -1).reshape(-1, 4), c=c.reshape(-1, 3), tag='shell', gloss=0.06)
-
-
-def lining(I):
-    """Inner wall of the shell, felted with pale and reddish strands that run lengthwise."""
-    n = len(I); half = I.mean(0); m = 60; t = np.linspace(0, 1, m); ctr = np.stack([I[:, 0], np.interp(I[:, 0], np.linspace(-8, 8.6, 200), bend(np.stack([np.linspace(-8, 8.6, 200), np.zeros(200), np.zeros(200)], -1))[:, 1])], -1); P = I[:, None] + (ctr - I)[:, None] * t[None, :, None]; D = np.linalg.norm(ctr - I, axis=1)[:, None]; T = np.broadcast_to(t, P.shape[:2]); z = -np.sqrt(clamp(1 - (1 - T) ** 2)) * D * 0.95; q = np.stack([P[..., 0], P[..., 1], z], -1); st = noise(q * (0.30, 3.2, 3.2), 1.0, 6); z = z + 0.05 * st + 0.03 * noise(q * (0.7, 5, 5), 1.0, 7)
-    c = mix(dye('#ead2b0'), dye('#cda27a'), clamp(0.45 + 0.8 * st)); c = mix(c, dye('#a4553a'), 0.75 * smooth(0.36, 0.52, noise(q * (0.35, 4.2, 4.2), 1.0, 9))); idx = np.arange(n * m).reshape(n, m); nx = np.roll(idx, -1, 0); return dict(v=np.stack([P[..., 0], P[..., 1], z], -1).reshape(-1, 3), f=np.stack([idx[:, :-1], idx[:, 1:], nx[:, 1:], nx[:, :-1]], -1).reshape(-1, 4), c=c.reshape(-1, 3), tag='lining', gloss=0.05)
 
 
 def inside(I):
@@ -175,52 +171,58 @@ def packing(I, n, gap, seed):
     return C + rng.normal(0, 0.05, C.shape)
 
 
-def pulp(I, n=62, seed=4):
-    """Two courses of blocks. The upper one reaches the plane of the cut, some blocks broken open on their seed."""
-    rng = np.random.default_rng(seed); J = I[::60]; t = np.roll(J, -1, 0) - np.roll(J, 1, 0); M = np.stack([t[:, 1], -t[:, 0]], -1) / np.linalg.norm(t, axis=1, keepdims=True); M *= np.sign(((J - J.mean(0)) * M).sum(1, keepdims=True)); out = []
-    for course, (m, z0, lift) in enumerate(((44, -1.45, 0.20), (n, -0.72, 0.30))):
-        C = packing(I, m, 0.10, seed + course); tr = cKDTree(C); bare = []
-        for i in rng.permutation(m): bare += [i] if all(np.hypot(*(C[i] - C[j])) > 1.62 for j in bare) else []
-        for i, c in enumerate(C):
-            pl = []; dist, near = tr.query(c, k=10)
-            for d, j in zip(dist[1:], near[1:]):  # split faces shared with the neighbours, slightly out of true
-                e = (C[j] - c) / d; nrm = np.array([e[0], e[1], rng.normal(0, 0.16)]); nrm /= np.linalg.norm(nrm); pl.append((nrm, max(d / 2 - 0.03 - 0.06 * rng.random(), 0.22)))
-            near = np.linalg.norm(J - c, axis=1) < 3.2; pl += [(np.array([m[0], m[1], -0.30]) / math.hypot(1, 0.30), max(float((q - c) @ m) * 0.95 - 0.03, 0.12)) for q, m in zip(J[near], M[near])]; pl += [(np.array([math.cos(f), math.sin(f), 0.0]), rng.uniform(1.0, 1.25)) for f in np.arange(8) * TAU / 8 + rng.random()]; h = 0.62 + lift * rng.random()
-            g = LIGHT + rng.normal(0, 0.16, 3); pl.append((g / np.linalg.norm(g), h * rng.uniform(0.80, 0.98)))
-            for _ in range(3): t = rng.uniform(0.05, 0.60); f = rng.random() * TAU; pl.append((np.array([math.sin(t) * math.cos(f), math.sin(t) * math.sin(f), math.cos(t)]), h * (0.92 + 0.25 * rng.random())))
-            pl.append((np.array([0, 0, -1.0]), 0.8)); center = (c[0], c[1], z0 + 0.24 * rng.normal() * (1 if course else 0.3)); out.append(block(center, pl, rng, rng.random(), f'pulp{i % 4}' if course else 'lining', n=(48, 76) if course else (30, 48)))
-            if course and i in bare:  # a seed laid bare on the broken face
-                f = rng.random() * TAU; t = rng.uniform(0.05, 0.55); d = np.array([math.sin(t) * math.cos(f), math.sin(t) * math.sin(f), math.cos(t)]); K = np.array([p[0] for p in pl]); H = np.array([p[1] for p in pl]); r = (H / np.maximum(K @ d, 1e-3)).min(); out.append(kidney(np.array(center) + d * (r - 0.13), rot(rng.uniform(-24, 24), rng.uniform(-20, 20), rng.random() * 360), rng.uniform(0.98, 1.12), rng.uniform(-0.05, 0.12), f'seed{i}', up=d))
-    return out
+def filled(outline, step):
+    """Even triangle mesh inside a closed outline (k, 2): points, faces, distance to the outline."""
+    from PIL import Image, ImageDraw
+    from scipy.ndimage import distance_transform_edt, map_coordinates
+    p = np.concatenate([outline, outline[:1]]); s = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(p, axis=0).T))]); t = np.linspace(0, s[-1], int(s[-1] / step / 0.8))[:-1]; o = np.stack([np.interp(t, s, p[:, k]) for k in (0, 1)], -1); lo, hi = o.min(0) - 4 * step, o.max(0) + 4 * step; px = 4 / step; im = Image.new('1', tuple(int(q) for q in np.ceil((hi - lo) * px) + 1)); ImageDraw.Draw(im).polygon([tuple(q) for q in (o - lo) * px], fill=1); M = np.array(im); D = distance_transform_edt(M) / px
+    look = lambda A, q: map_coordinates(A.astype(np.float32), [(q[:, 1] - lo[1]) * px, (q[:, 0] - lo[0]) * px], order=1); gx, gy = np.meshgrid(np.arange(lo[0], hi[0], step), np.arange(lo[1], hi[1], step * 0.866)); gx[1::2] += step / 2; G = np.stack([gx.ravel(), gy.ravel()], -1); G = G[look(D, G) > 0.6 * step]
+    Q = np.concatenate([o, G]); f = Delaunay(Q).simplices; f = f[look(M, Q[f].mean(1)) > 0.5]; a, b, c = Q[f[:, 0]], Q[f[:, 1]], Q[f[:, 2]]; flip = ((b - a)[:, 0] * (c - a)[:, 1] - (b - a)[:, 1] * (c - a)[:, 0]) < 0; f[flip] = f[flip][:, ::-1]; return Q, f, np.concatenate([np.zeros(len(o)), look(D, G)])
 
 
-def ribbon(q, half_width, tone=0.5, tag='lining'):
-    """Flat fibrous strand along points (m, 3). Flat, so that it prints as color and not as two contours."""
-    q = np.asarray(q, float); m = len(q); T = np.gradient(q[:, :2], axis=0); T /= np.linalg.norm(T, axis=1, keepdims=True) + 1e-9; N = np.stack([-T[:, 1], T[:, 0], 0 * T[:, 0]], -1); w = half_width * (1 - 0.50 * np.linspace(0, 1, m)); v = np.stack([q + N * (w * a)[:, None] + (0, 0, b) for a, b in ((-1, -0.02), (-0.45, 0.018), (0.45, 0.018), (1, -0.02))], 1); idx = np.arange(m * 4).reshape(m, 4); F = np.stack([idx[:-1, :-1], idx[1:, :-1], idx[1:, 1:], idx[:-1, 1:]], -1).reshape(-1, 4)
-    return dict(v=v.reshape(-1, 3), f=F, c=np.repeat(mix(dye('#c9704f'), dye('#a04c36'), clamp(tone + noise(q, 0.8, 3))), 4, 0), tag=tag, gloss=0.1)
+ROOT = np.array([-7.9, 0.5])  # where the strands enter from the stalk
 
 
-def height_map(meshes, lo, hi, step=0.05):
-    """Highest point of the meshes over a grid, holes filled, for draping threads."""
-    from scipy.ndimage import grey_closing
-    nx, ny = [int(q) for q in np.ceil((hi - lo) / step) + 1]; Z = np.full((nx, ny), -9.0); V = np.concatenate([m['v'] for m in meshes]); i = np.clip(((V[:, 0] - lo[0]) / step).round().astype(int), 0, nx - 1); j = np.clip(((V[:, 1] - lo[1]) / step).round().astype(int), 0, ny - 1); np.maximum.at(Z, (i, j), V[:, 2]); return grey_closing(Z, (3, 3))
+def lumps(I, n, seed):
+    """Plan of the pulp. Returns the centers of the lumps and fn(points, distance to the wall) -> depth inside a lump, its number."""
+    C = packing(I, n, 0.45, seed); C = C[np.hypot(*(C - ROOT).T) > 2.3]; tree = cKDTree(C)
+    def at(Q, d):
+        q = np.concatenate([Q, 0 * Q[:, :1]], 1); w = Q + 0.085 * np.stack([fbm(q, 1.4, 3, k) for k in (1, 2)], -1) + 0.016 * np.stack([noise(q, 7.0, k) for k in (3, 4)], -1); dd, ii = tree.query(w, k=2); i, j = ii.T; b = (dd[:, 1] ** 2 - dd[:, 0] ** 2) / (2 * np.linalg.norm(C[i] - C[j], axis=1))
+        return np.minimum(np.minimum(b, d - 0.17 - 0.12 * noise(q, 1.3, 5)), 0.8 * (np.hypot(*(Q - ROOT).T) - 1.75 - 0.35 * noise(q, 1.0, 8))), i  # the lumps stop short of the wall and of the tuft of strands at the stalk
+    return C, at
 
 
-def threads(I, blocks, n=26, seed=8):
-    """Reddish strands: they leave the stalk end, slip along the joints between blocks and reach the wall."""
+def routes(I, at, n=17, seed=8):
+    """Paths of the strands: from the stalk along the cracks between the lumps, each looking for its own way."""
+    from scipy.ndimage import gaussian_filter, gaussian_filter1d
     from scipy.sparse import coo_matrix
     from scipy.sparse.csgraph import dijkstra
-    from scipy.ndimage import gaussian_filter, gaussian_filter1d, map_coordinates
-    rng = np.random.default_rng(seed); lo, hi = I.min(0) - 0.1, I.max(0) + 0.1; Z = height_map(blocks, lo, hi); st = 0.15; gx = np.arange(lo[0], hi[0], st); gy = np.arange(lo[1], hi[1], st); G = np.stack(np.meshgrid(gx, gy, indexing='ij'), -1); ok = inside(I[::8])(G.reshape(-1, 2)).reshape(G.shape[:2]); zz = map_coordinates(Z, [(G[..., 0] - lo[0]) / 0.05, (G[..., 1] - lo[1]) / 0.05], order=1); out = []; ids = np.arange(G[..., 0].size).reshape(G.shape[:2]); used = np.zeros(G.shape[:2])
+    rng = np.random.default_rng(seed); st = 0.12; lo, hi = I.min(0), I.max(0); gx = np.arange(lo[0], hi[0], st); gy = np.arange(lo[1], hi[1], st); G = np.stack(np.meshgrid(gx, gy, indexing='ij'), -1).reshape(-1, 2); ok = inside(I[::8])(G); d = cKDTree(I[::6]).query(G)[0]; b = at(G, d)[0]; shape = (len(gx), len(gy)); ids = np.arange(len(G)).reshape(shape); used = np.zeros(shape); out = []; near = lambda q: ids[np.clip(int((q[0] - lo[0]) / st), 0, shape[0] - 1), np.clip(int((q[1] - lo[1]) / st), 0, shape[1] - 1)]
     for k in range(n):
-        cost = 0.45 + clamp(zz + 1.1, 0, 2) ** 1.6 * rng.uniform(0.6, 1.8) + 0.9 * rng.random(zz.shape) + 0.8 * clamp(noise(np.stack([G[..., 0], G[..., 1], 0 * zz + k * 3.1], -1), 0.9, 2)); cost = cost + 2.6 * used; cost[~ok] = 60; r, c, w = [], [], []
-        for dx, dy in ((1, 0), (0, 1), (1, 1), (1, -1)): A = ids[:ids.shape[0] - dx, max(0, -dy):ids.shape[1] - max(0, dy)]; B = ids[dx:, max(0, dy):ids.shape[1] + min(0, dy)]; r += [A.ravel(), B.ravel()]; c += [B.ravel(), A.ravel()]; e = (cost.ravel()[A.ravel()] + cost.ravel()[B.ravel()]) / 2 * math.hypot(dx, dy); w += [e, e]
-        M = coo_matrix((np.concatenate(w), (np.concatenate(r), np.concatenate(c))), shape=(ids.size,) * 2).tocsr(); t = (k + 0.5) / n; side = 2 * t - 1; x0 = -6.75 if k % 3 else rng.uniform(-5.5, 1.5); x1 = min(x0 + rng.uniform(4.0, 11.0), 7.2); span = lambda x: 0.88 * math.sqrt(max(1 - (x / 7.6) ** 2, 0.02)) * 3.7; mid = lambda x: 0.55 * (x / 8.5) ** 2 + 0.16 * math.sin(x * 0.42); a = np.array([x0, mid(x0) + side * span(x0)]); b = np.array([x1, mid(x1) + (side + rng.normal(0, 0.12)) * span(x1)]); near = lambda q: ids[np.clip(int((q[0] - lo[0]) / st), 0, len(gx) - 1), np.clip(int((q[1] - lo[1]) / st), 0, len(gy) - 1)]; s, e = near(a), near(b); pr = dijkstra(M, indices=s, return_predecessors=True)[1]; path = [e]
+        cost = 0.30 + 1.5 * smooth(0.02, 0.30, b) * rng.uniform(0.5, 1.3) + 0.7 * rng.random(len(G)) + 3.0 * used.ravel(); cost[~ok] = 80; r, c, w = [], [], []
+        for dx, dy in ((1, 0), (0, 1), (1, 1), (1, -1)): A = ids[:shape[0] - dx, max(0, -dy):shape[1] - max(0, dy)].ravel(); B = ids[dx:, max(0, dy):shape[1] + min(0, dy)].ravel(); e = (cost[A] + cost[B]) / 2 * math.hypot(dx, dy); r += [A, B]; c += [B, A]; w += [e, e]
+        side = 2 * (k + 0.5) / n - 1; x1 = rng.uniform(-3.0, 7.0); y1 = float(bow(x1)) + side * 3.5 * math.sqrt(max(1 - (x1 / 7.7) ** 2, 0.02)); s, e = near(ROOT + (0.75, side * 0.55)), near((x1, y1)); pr = dijkstra(coo_matrix((np.concatenate(w), (np.concatenate(r), np.concatenate(c))), shape=(len(G),) * 2).tocsr(), indices=s, return_predecessors=True)[1]; path = [e]
         while path[-1] != s and pr[path[-1]] >= 0: path.append(pr[path[-1]])
-        mark = np.zeros(ids.size); mark[path] = 1; used = np.maximum(used, clamp(gaussian_filter(mark.reshape(ids.shape), 1.6) * 5)); p = G.reshape(-1, 2)[path[::-1]]
+        mark = np.zeros(len(G)); mark[path] = 1; used = np.maximum(used, clamp(gaussian_filter(mark.reshape(shape), 1.8) * 5) * smooth(-6.4, -5.0, gx)[:, None]); p = G[path[::-1]]
         if len(p) < 12: continue
-        p = np.stack([gaussian_filter1d(p[:, j], 1.6, mode='nearest') for j in (0, 1)], -1); p = p + 0.05 * np.stack([noise(np.stack([p[:, 0], p[:, 1], 0 * p[:, 0] + k], -1), 1.6, j) for j in (1, 2)], -1); s1 = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(p, axis=0).T))]); f = CubicSpline(s1, p); m = int(s1[-1] / 0.035); t = np.linspace(0, s1[-1], m); q = f(t); z = map_coordinates(Z, [(q[:, 0] - lo[0]) / 0.05, (q[:, 1] - lo[1]) / 0.05], order=1); z = np.maximum(z, -1.6); z = gaussian_filter1d(np.maximum(z, gaussian_filter1d(z, 7)), 2.5) + 0.02 + 0.10 * np.sin(t * 1.3 + k * 1.7); out.append(ribbon(np.concatenate([q, z[:, None]], 1), rng.uniform(0.030, 0.058), 0.5))
+        p = np.stack([gaussian_filter1d(p[:, j], 2.0, mode='nearest') for j in (0, 1)], -1); p = p + 0.05 * np.stack([noise(np.stack([p[:, 0], p[:, 1], 0 * p[:, 0] + k], -1), 1.6, j) for j in (1, 2)], -1); s1 = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(p, axis=0).T))]); out.append((CubicSpline(s1, p)(np.arange(0, s1[-1], 0.02)), rng.uniform(0.030, 0.052)))
     return out
+
+
+def pulp(I, n=44, seed=4):
+    """The pulp as one crumbling mass: broken faces on every lump, narrow cracks lined with fibers, seeds sitting in it to different depths."""
+    rng = np.random.default_rng(seed); C, at = lumps(I, n, seed); n = len(C); Q, F, d = filled(I, 0.026); q = np.concatenate([Q, 0 * Q[:, :1]], 1); b, i = at(Q, d); x, y = Q.T
+    turn = rng.uniform(0, TAU, (n, 1)) + np.arange(4) * TAU / 4 + rng.normal(0, 0.35, (n, 4)); steep = rng.uniform(0.10, 0.60, (n, 4)); off = rng.uniform(-0.05, 0.42, (n, 4)); top = rng.uniform(-0.24, 0.0, n); e = Q - C[i]
+    z = top[i] - np.stack([np.maximum(steep[i, k] * (e[:, 0] * np.cos(turn[i, k]) + e[:, 1] * np.sin(turn[i, k]) - off[i, k]), 0) for k in range(4)], -1).max(-1); seeds = []
+    for k in np.nonzero(rng.random(n) < 0.66)[0]:  # the lump has broken open on its seed
+        c = C[k] + rng.normal(0, 0.05, 2); th = rng.uniform(0, 360); size = rng.uniform(0.96, 1.12); zc = top[k] - 0.05; a = math.radians(th); X, Y = (Q - c) @ (math.cos(a), math.sin(a)), (Q - c) @ (-math.sin(a), math.cos(a)); far = np.hypot(X / 0.58, Y / 0.42) / size; f = rng.uniform(0, TAU)
+        lip = zc + 0.04 + rng.uniform(0.14, 0.34) * ((Q - c) @ (math.cos(f), math.sin(f))) / 0.55 + 0.085 * noise(q + k, 2.6, 2) + 0.035 * noise(q, 7.0, 3); z = lerp(z, lip, smooth(1.95, 1.20, far)); seeds.append(kidney((c[0], c[1], zc), rot(0, 0, th) @ rot(rng.uniform(-30, 30), rng.uniform(-22, 22), 0), size, f'seed{k}'))
+    fiber = noise(np.stack([x * 0.45, (y - bow(x)) * 5.0 + 0.9 * noise(q, 0.8, 9), 0 * x], -1), 1.0, 6); rad = np.hypot(*(Q - ROOT).T); fan = noise(np.stack([rad * 0.55, np.arctan2(y - ROOT[1], x - ROOT[0]) * 6.5 + 0.5 * noise(q, 1.1, 3), 0 * x], -1), 1.0, 11); tuft = smooth(2.6, 1.5, rad); fiber = lerp(fiber, fan, tuft)
+    gap = 0.012 + 0.070 * smooth(-0.05, 0.55, noise(q, 0.8, 6)); whole = smooth(gap, gap + 0.13, b); crumb = 0.034 * fbm(q, 2.4, 3, 2) + 0.014 * noise(q, 6.5, 3) + 0.009 * noise(q, 14.0, 6) - 0.050 * smooth(0.25, 0.40, noise(q, 2.7, 9)); level = z + crumb
+    z = level - (0.27 + 0.10 * noise(q, 0.9, 7)) * (1 - whole) ** 1.2 + 0.05 * fiber * (1 - whole); wall = smooth(0.42, 0.10, d); z = lerp(z, -0.34 + 0.06 * fiber, wall * (1 - whole))
+    paths = routes(I, at); T = cKDTree(np.concatenate([p for p, _ in paths])); W = np.concatenate([np.linspace(w, 0.55 * w, len(p)) for p, w in paths]); dt, it = T.query(Q); near = dt / W[it]; strand = smooth(1.25, 0.75, near) * (0.55 + 0.45 * smooth(-0.35, 0.15, noise(q, 1.7, 13))); z = lerp(z, np.maximum(z, level - 0.10) + 0.035 * np.sqrt(clamp(1 - near ** 2)), smooth(1.25, 0.75, near))
+    tint = rng.uniform(-0.18, 0.18, n)[i]; c = mix(dye('#f8f2e0'), dye('#ebddbf'), clamp(0.30 + 0.8 * fbm(q, 0.9, 3, 4) + tint)); c = mix(c, dye('#dcc39b'), 0.55 * smooth(0.25, 0.42, noise(q, 2.7, 9)) + 0.30 * smooth(0.15, 0.5, fbm(q, 1.7, 3, 8))); c = mix(c, dye('#e2c3a0'), 0.65 * smooth(0.22, 0.03, b - gap))
+    c = mix(c, mix(dye('#dcae8a'), dye('#b5694c'), clamp(0.34 + 0.95 * fiber)), 1 - whole); c = mix(c, dye('#ad5a40'), 0.90 * strand); return [dict(v=np.stack([x, y, z], -1), f=F, c=c, tag='pulp', gloss=0.03)] + seeds
 
 
 # ------------------------------------------------------------ leaf and loose seeds
@@ -253,20 +255,20 @@ def leaf():
     return out
 
 
-SPOTS = [(6.45, -5.75), (8.95, -8.05), (6.35, -9.75)]  # where the loose seeds lie, clear of the shadow of the pod
+SPOTS = [(6.35, -5.80), (8.80, -8.00), (6.15, -9.70)]  # where the loose seeds lie, clear of the shadow of the pod
 
 
 def loose():
-    """Three seeds that fell out: one still a block of pulp, one split open, one rubbed nearly clean."""
-    out = []
-    for k, (x, y, r, turn) in enumerate([(*SPOTS[0], 1.02, 20), (*SPOTS[1], 1.10, 75)]):
+    """Three seeds that fell out: one still hidden in its lump of pulp, one lump broken open, one seed rubbed clean, with crumbs and torn strands."""
+    def lump(x, y, r, turn, k, tag, n=(90, 140), tall=1.0):
         rng = np.random.default_rng(31 + k); pl = []
-        for j in range(15): f = TAU * (j * 0.618 % 1) + rng.normal(0, 0.10); t = (0.95, 1.50, 0.40)[j % 3] + rng.normal(0, 0.10); pl.append((np.array([math.sin(t) * math.cos(f), math.sin(t) * math.sin(f), math.cos(t)]), r * rng.uniform(0.80, 0.98) * (0.80 if j % 3 == 2 else 1)))
-        g = rot(0, 0, -turn) @ np.array([-0.42, 0.46, 0.78]); pl += [(np.array([0, 0, -1.0]), 0.62), (g / np.linalg.norm(g), r * 0.66)]; out.append(move(block((0, 0, 0), pl, rng, 0.35 + 0.2 * k, f'loose{k}', 1.5, (90, 140), 0.06, 2.6), rot(0, 0, turn), (x, y, 0.60)))
-    out.append(kidney((SPOTS[1][0] - 0.05, SPOTS[1][1] + 0.13, 1.16), rot(10, -14, 40), 1.12, 0.02, 'loose seed', 80)); out.append(kidney((*SPOTS[2], 0.40), rot(14, 8, -28), 1.22, -0.06, 'loose seed 2', 90))
-    from scipy.ndimage import gaussian_filter1d, map_coordinates
-    for k, (f, d, off) in enumerate([(2.5, 0.25, 0.30), (2.9, -0.35, -0.25), (-0.5, 0.3, 0.42), (0.9, -0.25, -0.52)]):  # strands still clinging to the two blocks
-        j = k // 2; c = np.array(SPOTS[j]); body = [m for m in out if m['tag'] == f'loose{j}'][:1]; Z = height_map(body, c - 2.5, c + 2.5); u = np.array([math.cos(f), math.sin(f)]); w = np.array([-u[1], u[0]]); q = CubicSpline([0, 0.45, 0.8, 1], [c - u * 0.90 + w * off, c + w * (off + 0.12), c + u * 0.72 + w * (off + d * 0.4), c + u * 0.92 + w * (off + d * 0.7)])(np.linspace(0, 1, 110)); z = map_coordinates(Z, ((q - c + 2.5) / 0.05).T, order=1); out.append(ribbon(np.concatenate([q, (gaussian_filter1d(np.maximum(z, 0.02), 3.5) + 0.035)[:, None]], 1), 0.048, 0.4, f'loose{j}'))
+        for j in range(12): f = TAU * (j * 0.618 % 1) + rng.normal(0, 0.16); t = (0.95, 1.48, 0.45)[j % 3] + rng.normal(0, 0.12); pl.append((np.array([math.sin(t) * math.cos(f), math.sin(t) * math.sin(f), math.cos(t)]), r * rng.uniform(0.74, 1.0) * (0.80 if j % 3 == 2 else 1)))
+        g = rot(0, 0, -turn) @ np.array([-0.42, 0.46, 0.78]); pl += [(np.array([0, 0, -1.0]), 0.58 * r), (g / np.linalg.norm(g), r * 0.66)]; return move(block((0, 0, 0), pl, rng, 0.35 + 0.2 * (k % 2), tag, 1.5, n, 0.035, 2.6, 0.5 + k), rot(0, 0, turn), (x, y, 0.55 * r))
+    out = [lump(*SPOTS[0], 1.02, 20, 0, 'loose0'), lump(*SPOTS[1], 1.12, 75, 1, 'loose1')]; body = out[1]['v']; at = np.array(SPOTS[1]) + (-0.06, 0.10); top = body[np.hypot(*(body[:, :2] - at).T) < 0.12][:, 2].max()
+    out.append(kidney((*at, top - 0.05), rot(16, -16, 40), 1.10, 'loose seed', 80)); out.append(kidney((*SPOTS[2], 0.31), rot(8, 6, -28), 1.12, 'loose seed 2', 90))
+    for k, (x, y, r) in enumerate([(7.86, -6.62, 0.20), (7.42, -7.02, 0.12), (5.02, -6.78, 0.15), (7.30, -8.92, 0.17), (10.08, -9.05, 0.13), (7.70, -9.60, 0.10)]): out.append(lump(x, y, r, 40 * k, 2 + k, f'crumb{k}', (26, 40)))
+    for k, (j, f, d) in enumerate([(0, 2.75, 0.45), (0, 2.45, -0.30), (0, -0.62, 0.35), (1, -0.25, -0.40), (1, 0.20, 0.42), (1, 2.62, 0.30)]):  # torn strands, curling onto the paper
+        c = np.array(SPOTS[j]); u = np.array([math.cos(f), math.sin(f)]); w = np.array([-u[1], u[0]]) * d; r = (1.02, 1.12)[j]; P = [(*(c + u * r * 0.62 + w * 0.1), 0.62), (*(c + u * r * 0.98), 0.30), (*(c + u * r * 1.24 + w * 0.35), 0.06), (*(c + u * r * (1.40 + 0.08 * (k % 3)) + w), 0.035)]; out.append(tube(P, lambda t: 0.028 * (1 - 0.55 * t), 70, 8, '#8a3f28', f'strand{k}', gloss=0.1))
     return out
 
 
@@ -279,4 +281,4 @@ def whole(): return [catch(m, PALM) for m in leaf()] + [catch(m, min(SPOTS, key=
 
 
 def section():
-    O, I = cavity(); blocks = pulp(I); cut = [shell_face(O, I), lining(I)] + blocks + threads(I, blocks); return leaf() + loose() + [move(m, R0, T0) for m in pod(True) + stalk(True) + [tip(m) for m in collar(True) + cut]], FRAME
+    O, I = cavity(); return leaf() + loose() + [move(m, R0, T0) for m in pod(True) + stalk(True) + [tip(m) for m in collar(True) + [shell_face(O, I)] + pulp(I)]], FRAME

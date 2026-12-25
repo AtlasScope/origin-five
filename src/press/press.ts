@@ -99,7 +99,7 @@ export class Press {
 
   private async fetchMaps(key: string, name: string, small: boolean): Promise<Maps> {
     const opt: ImageBitmapOptions = { premultiplyAlpha: 'none', colorSpaceConversion: 'none' }
-    const res = await fetch(`/plates/${key}.webp`)
+    const res = await fetch(`plates/${key}.webp`)
     if (!res.ok) throw new Error(`plate ${key}: ${res.status}`)
     const sheet = await createImageBitmap(await res.blob(), opt), i = plateInfo(name)
     const w = small ? 380 : i.w, h = small ? Math.round((i.h * 380) / i.w) : i.h, H = sheet.height / i.tiles

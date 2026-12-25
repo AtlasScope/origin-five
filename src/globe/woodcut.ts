@@ -4,7 +4,7 @@ const RAD = Math.PI / 180, W = 1440, H = 720
 let land: Promise<Uint8Array> | undefined
 /** 1 where there is land, on a quarter-degree grid. */
 export const loadLand = () => (land ??= (async () => {
-  const b = await createImageBitmap(await (await fetch('/geo/coast.webp')).blob()), c = Object.assign(document.createElement('canvas'), { width: W, height: H }), x = c.getContext('2d', { willReadFrequently: true })!
+  const b = await createImageBitmap(await (await fetch('geo/coast.webp')).blob()), c = Object.assign(document.createElement('canvas'), { width: W, height: H }), x = c.getContext('2d', { willReadFrequently: true })!
   x.drawImage(b, 0, 0, W, H); const d = x.getImageData(0, 0, W, H).data, out = new Uint8Array(W * H); for (let i = 0; i < out.length; i++) out[i] = d[i * 4] > 127 ? 1 : 0
   return out
 })())

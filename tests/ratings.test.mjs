@@ -2,7 +2,7 @@ import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
 import { aliases, codes, hider, shuffled } from '../research/tools/dossier.mjs'
-import { agreement, merge, resolve } from '../research/tools/ratings.mjs'
+import { agreement, check, merge, resolve } from '../research/tools/ratings.mjs'
 
 const ids = ['aaa', 'bbb', 'ccc']
 const rec = (id) => ({ id, common: `Plant ${id}`, scientific: `${id} species`, otherNames: [], places: [], briefs: { sparkling: {}, smoothie: null, snack: null }, claims: { c1: {}, c2: {} } })
@@ -59,4 +59,13 @@ test('the merge refuses a third reader who overrules agreement, unknown claims, 
   assert.match(faults(ok.slice(1), ok, ok), /no row/)
   assert.match(faults(ok, ok, bad(2, row('aaa', 'handling', 3, 'B', ['c1'], 'P07 dissolves in cold water.'))), /not fit to print/)
   assert.match(faults(ok, ok, bad(2, row('aaa', 'handling', 3, 'B', ['c1'], 'x'.repeat(191)))), /not fit to print/)
+})
+
+test('a reader can check their own rows by code', () => {
+  const r = { ...rec('aaa'), briefs: { sparkling: { use: { amount: 0.9 } } }, sources: { s: { year: 2020 } }, claims: { c1: { quote: 'retained 84.2% after 12 weeks', source: 's' } } }, code = codes(['aaa']).aaa
+  const good = [['function', 2, 'C', 'At 0.9 g it tints the drink.'], ['stability', 3, 'B', 'Kept 84% of its color after 12 weeks.'], ['handling', null, null, 'Nobody reports how it dissolves.']].map(([criterion, points, grade, why]) => ({ code, criterion, points, grade, why, claims: points === null ? [] : ['c1'] }))
+  assert.deepEqual(check(good, 'sparkling', [r]), [])
+  const bad = structuredClone(good); bad[1].why = 'Kept 71% of its color.'; bad[0].claims = ['c9']; bad[0].points = null; bad.push({ ...good[0], code: 'P24' })
+  const out = check(bad, 'sparkling', [r]).join('\n'); for (const m of [/71 is not in any quote/, /no such claim on this sheet: c9/, /function always gets a number/, /P24 function: this sheet/]) assert.match(out, m)
+  assert.match(check(good.slice(1), 'sparkling', [r]).join(), /0 rows, expected 1/)
 })

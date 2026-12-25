@@ -57,6 +57,6 @@ export function Plate({ id, view = 'whole', alt, eager = false, still = false, c
 
 /** Without WebGL the four tiles are composed with CSS: a softer print, but the same specimen. */
 export function FlatPlate({ name, info, dye }: { name: string; info: PlateInfo; dye?: { hex: string; depth: number } }) {
-  const tile = (i: number) => ({ backgroundImage: `url(/plates/${name}.webp)`, backgroundSize: `100% ${info.tiles * 100}%`, backgroundPosition: `0 ${(i / (info.tiles - 1)) * 100}%` })
-  return <div className="flat" aria-hidden="true"><i style={tile(0)} />{dye && info.tiles > 4 && <i style={{ background: dye.hex, opacity: dye.depth, maskImage: `url(/plates/${name}.webp)`, maskSize: `100% ${info.tiles * 100}%`, maskPosition: '0 100%', maskMode: 'luminance', mixBlendMode: 'multiply' }} />}<i style={{ ...tile(3), mixBlendMode: 'lighten', filter: 'invert(1)' }} /><i style={{ ...tile(2), mixBlendMode: 'multiply', filter: 'invert(1)' }} /></div>
+  const tile = (i: number) => ({ backgroundImage: `url(plates/${name}.webp)`, backgroundSize: `100% ${info.tiles * 100}%`, backgroundPosition: `0 ${(i / (info.tiles - 1)) * 100}%` })
+  return <div className="flat" aria-hidden="true"><i style={tile(0)} />{dye && info.tiles > 4 && <i style={{ background: dye.hex, opacity: dye.depth, maskImage: `url(plates/${name}.webp)`, maskSize: `100% ${info.tiles * 100}%`, maskPosition: '0 100%', maskMode: 'luminance', mixBlendMode: 'multiply' }} />}<i style={{ ...tile(3), mixBlendMode: 'lighten', filter: 'invert(1)' }} /><i style={{ ...tile(2), mixBlendMode: 'multiply', filter: 'invert(1)' }} /></div>
 }
