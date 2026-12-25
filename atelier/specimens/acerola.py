@@ -47,7 +47,7 @@ def leaf(base, az, length, width, el=(30, -20), sweep=0, roll=0, twist=0, fold=0
     x0 = x - yy * 0.70 - 0.42 * yy ** 2 / width * 2 - 0.50 * smooth(0.66, 1.0, a) ** 2 * length / (pairs + 2); k = (x0 / length - 0.06) / 0.84 * (pairs + 0.5) + 0.45 * (s < 0) + 0.12 * noise(L3(U * 4, sd * 3, 3)); inr = smooth(0.0, 0.5, k) * smooth(pairs + 1.3, pairs + 0.5, k)
     d = np.abs(k - np.round(k)) * length * 0.84 / (pairs + 0.5) * 0.82; vein = gauss(d, 0.020) * inr * smooth(0.98, 0.70, a); quilt = (0.5 - 0.5 * np.cos(k * TAU)) * inr * smooth(0.02, 0.22, a) * smooth(1.0, 0.70, a)
     f1, f2, _ = worley(L3(x, y, 0.3), 6.5, seed); net = smooth(0.12, 0.02, f2 - f1) * smooth(0.02, 0.10, a); rib = gauss(yy, 0.020 + 0.026 * (1 - U))
-    h = fold * yy * (1 - 0.42 * a) + 0.075 * width * np.sin(U * 10 + seed * 2.1 + sd * 0.9) * a ** 2.4 + 0.024 * quilt - 0.008 * vein - 0.034 * rib - 0.003 * net + 0.045 * noise(L3(x * 0.7, y * 0.7, 5))
+    h = fold * yy * (1 - 0.42 * a) + 0.070 * width * np.sin(U * 8 + seed * 2.1 + sd * 0.9) * a ** 2.4 * smooth(0.0, 0.72, w / width * 2) + 0.024 * quilt - 0.008 * vein - 0.034 * rib - 0.003 * net + 0.045 * noise(L3(x * 0.7, y * 0.7, 5))
     P = C[:, None] + S[:, None] * y[..., None] + N[:, None] * h[..., None] - T[:, None] * (notch * length * gauss(s, 0.20) * smooth(0.80, 1.0, U))[..., None]; n = normals(P)
     g = 0.5 + 0.9 * fbm(L3(x * 0.7, y * 0.7, 7), 1.0, 3) + tone; top = mix(mix('#1b4a22', '#3a6c26', clamp(g)), '#7f8a35', 0.8 * young * np.ones_like(g)); top = over(top, '#8a4a30', 0.55 * young * smooth(0.55, 1.0, a)); top = over(top, '#739040', 0.26 * smooth(0.90, 1.0, a) + 0.14 * smooth(0.35, 0.0, U)); top = over(top, '#86a657', 0.15 * net + 0.45 * vein); top = over(top, '#bccd8e', 0.84 * rib)
     top = over(top, '#b2cbb0', 0.60 * smooth(0.945, 0.999, shine(n) + 0.010 * noise(L3(x * 2.4, y * 2.4, 9))) * (1 - 0.6 * rib)); under = over(over(mix('#87a35f', '#9fb676', clamp(g)), '#bccb94', 0.35 * net + 0.75 * vein), '#cdd5a2', 0.9 * rib); c = np.where((n[..., 2] >= 0)[..., None], top, under)
@@ -92,7 +92,7 @@ def stone(put, L=1.0, size=1.0, seed=0, juice=0.0, tag='stone', nu=200, nv=360):
 def sawn(put, size=1.0, seed=0, tag='stone', nr=110, na=480):
     """The stone sawn across at its middle, level with the flesh: a pale horny wall drawn out into wings and crest, and one seed filling the
     chamber, two seed leaves in a thin brown coat. Local axes as in `stone`; the cut face looks toward +X."""
-    ph = np.linspace(0, TAU, na, endpoint=False); Q, PH = np.meshgrid(np.linspace(0, 1, nr), ph, indexing='ij'); R = stone_r(np.full_like(PH, math.pi / 2), PH, seed) * size; r = Q * R; y, z = r * np.cos(PH), r * np.sin(PH)
+    ph = np.linspace(0, TAU, na, endpoint=False); Q, PH = np.meshgrid(np.linspace(0, 1, nr), ph, indexing='ij'); R = np.mean([stone_r(np.full(na, th), ph, seed) for th in np.linspace(1.42, 1.72, 9)], 0); R = np.fft.irfft(np.fft.rfft(R) * np.exp(-(np.arange(na // 2 + 1) * 0.062) ** 2 / 2), na)[None] * size * 1.03; r = Q * R; y, z = r * np.cos(PH), r * np.sin(PH)
     hole = size * 0.122 * (1 + 0.13 * np.cos(3 * PH) * -1 + 0.05 * np.sin(PH + seed) + 0.03 * np.sin(5 * PH + seed * 2)); d = r - hole; q = np.stack([y, z, 0 * y + seed], -1); lay = noise(np.stack([d * 34, np.cos(PH) * 1.6, np.sin(PH) * 1.6 + seed], -1), 1.0, 2)
     c = ramp(clamp((R - r) / 0.10), [(0, '#e0b750'), (0.35, '#f0d892'), (1, '#f7e9bb')]); c = over(c, '#dfb863', 0.40 * smooth(0.15, 0.6, lay) * smooth(0.02, 0.05, d)); fold = z - 0.030 * size * np.sin(y / size * 13 + seed) - 0.012 * size; ker = over(mix('#fdf8e6', '#f5e8c4', smooth(-0.6, 0.6, fbm(q, 5.0, 3))), '#c9a56a', 0.85 * gauss(fold, 0.0075) * smooth(-0.012, -0.035, d))
     c = np.where((d < 0)[..., None], ker, c); c = over(c, '#8a5526', 0.95 * gauss(d + 0.004, 0.0105)); h = 0.012 * smooth(0.0, 0.035, R - r) - 0.020 * gauss(d, 0.014) + 0.030 * np.sqrt(clamp(-d / 0.10)) * (d < 0); return grid(put(np.stack([h, y, z], -1)), c, tag, True, gloss=0.15)
@@ -128,13 +128,13 @@ class Fruit:
 
     def stones(s, keep=lambda a: True):
         """(placer, seed) for each stone; the three stand around the core, backs outward."""
-        out = []; rs = 0.355 * s.D / 2
+        out = []; rs = 0.365 * s.D / 2
         for k in range(3):
             a = s.a0 + k * TAU / 3
             if keep(a): out.append((k, a, rs, s.seed + k * 1.9))
         return out
 
-    def stone_size(s): return 0.90 * s.D / 2, 0.86 * s.D / 2
+    def stone_size(s): return 0.92 * s.D / 2, 0.94 * s.D / 2
 
     def bed(s, loc, st):
         """Distance in cm from flesh points to the nearest stone outline (negative inside)."""
@@ -179,11 +179,11 @@ class Fruit:
 
 def petal(put, k, flag=False):
     """Slender claw and a round, spoon-shaped limb with a crimped, fringed edge."""
-    big = 1.06 if flag else 1.0; xc = 0.64; q, ps = np.meshgrid(np.linspace(0, 1, 70) ** 0.85, np.linspace(-math.pi, math.pi, 420, endpoint=False), indexing='ij'); ap = np.abs(ps); R = 0.425 * big * (1 + 0.04 * np.cos(2 * ps + 0.4 * k) + 0.03 * np.sin(3 * ps + k * 1.3) - 0.40 * smooth(1.6, 3.0, ap))
+    big = 1.08 if flag else 1.0; xc = 0.745; q, ps = np.meshgrid(np.linspace(0, 1, 70) ** 0.85, np.linspace(-math.pi, math.pi, 420, endpoint=False), indexing='ij'); ap = np.abs(ps); R = 0.365 * big * (1 + 0.04 * np.cos(2 * ps + 0.4 * k) + 0.03 * np.sin(3 * ps + k * 1.3) - 0.40 * smooth(1.6, 3.0, ap))
     t = ps * 31 / TAU + 0.35 * np.sin(ps * 3 + k) + k * 0.37; fr = (1 - np.abs(2 * (t % 1) - 1)) ** 1.2 * (0.62 + 0.38 * np.sin(ps * 9 + k * 2.3)) * smooth(2.5, 1.9, ap); rr = R * q * (1 + 0.17 * fr * smooth(0.80, 1.0, q)); x = xc + rr * np.cos(ps); y = rr * np.sin(ps) * 1.03
-    z = 0.13 * q ** 2 + q ** 2.6 * (0.075 * np.sin(5 * ps + k * 1.7) + 0.045 * np.sin(11 * ps + k * 2.9)) + 0.030 * noise(np.stack([x * 4.5, y * 4.5, 0 * x + k], -1)) * q + (0.10 if flag else 0.0) * smooth(0.4, 1.0, x); be = np.arctan2(y, x - 0.22); vn = be * 9 + 0.15 * np.sin(x * 9 + k); vein = gauss(vn - np.round(vn), 0.14) * smooth(1.0, 0.70, q) * smooth(0.05, 0.2, np.hypot(x - 0.22, y))
-    P = put(np.stack([x, y, z - 0.010 * vein], -1)); loc = np.stack([x, y, 0 * x + k], -1); far = smooth(0.24, 0.50, x); c = mix('#f8e6e4', '#df82aa', far); c = over(c, '#cc5f92', 0.40 * clamp(0.25 + 1.4 * fbm(loc, 2.4, 3)) * far); c = over(c, '#b34a7e', 0.50 * vein * far); c = over(c, '#f7d3e0', 0.70 * smooth(0.74, 1.0, q)); limb_ = grid(P, c, f'petal{k}', True, gloss=0.05)
-    u, w = np.meshgrid(np.linspace(0, 1, 30), np.linspace(-1, 1, 13), indexing='ij'); xx = 0.06 + u * 0.36; wd = 0.038 + 0.075 * smooth(0.62, 1.0, u); claw = grid(put(np.stack([xx, w * wd, 0.0 + 0.09 * u + 0.03 * w ** 2], -1)), np.broadcast_to(mix('#eee3c4', '#f3cdd6', u), u.shape + (3,)), f'petal{k}'); return [limb_, claw]
+    z = 0.13 * q ** 2 + q ** 2.6 * (0.075 * np.sin(5 * ps + k * 1.7) + 0.045 * np.sin(11 * ps + k * 2.9)) + 0.030 * noise(np.stack([x * 4.5, y * 4.5, 0 * x + k], -1)) * q + (0.10 if flag else 0.0) * smooth(0.4, 1.0, x); be = np.arctan2(y, x - 0.40); vn = be * 9 + 0.15 * np.sin(x * 9 + k); vein = gauss(vn - np.round(vn), 0.14) * smooth(1.0, 0.70, q) * smooth(0.05, 0.2, np.hypot(x - 0.40, y))
+    P = put(np.stack([x, y, z - 0.010 * vein], -1)); loc = np.stack([x, y, 0 * x + k], -1); far = smooth(0.42, 0.64, x); c = mix('#f8e6e4', '#df82aa', far); c = over(c, '#cc5f92', 0.40 * clamp(0.25 + 1.4 * fbm(loc, 2.4, 3)) * far); c = over(c, '#b34a7e', 0.50 * vein * far); c = over(c, '#f7d3e0', 0.70 * smooth(0.74, 1.0, q)); limb_ = grid(P, c, f'petal{k}', True, gloss=0.05)
+    u, w = np.meshgrid(np.linspace(0, 1, 30), np.linspace(-1, 1, 13), indexing='ij'); xx = 0.06 + u * 0.52; wd = 0.036 + 0.060 * smooth(0.62, 1.0, u); claw = grid(put(np.stack([xx, w * wd, 0.0 + 0.09 * u + 0.03 * w ** 2], -1)), np.broadcast_to(mix('#eee3c4', '#f1c3d2', u), u.shape + (3,)), f'petal{k}'); return [limb_, claw]
 
 
 def flower(c, R, size=1.0, tag='fl'):
@@ -231,14 +231,14 @@ def plant():
 def stalks():
     """Short common stalks in the leaf axils, then a jointed pedicel to each fruit."""
     out = []; B, C = at(NODE['b']), at(NODE['c']); jb, jc = B + (0.06, -0.42, 0.34), C + (0.12, -0.36, 0.30)
-    for n, (p, j) in enumerate(((B, jb), (C, jc))): out.append(tube([p, (p + j) / 2 + (0.03, 0, 0.03), j], 0.066, 40, 16, '#97984f', f'peduncle{n}'))
+    for n, (p, j) in enumerate(((B, jb), (C, jc))): d = (j - p) * (1, 1, 0); out.append(tube([p - (0, 0, 0.03), p + d * 0.42 + (0, 0, 0.03), p + d * 0.75 + (0, 0, 0.17), j], lambda q: 0.062 + 0.030 * smooth(0.55, 0.15, q), 50, 16, lambda U, V, P: mix('#7f7a46', '#97984f', smooth(0.2, 0.6, U)), f'peduncle{n}'))
     for k, (F, j, bow) in enumerate(((F1, jb, (0.05, 0.05, -0.15)), (F2, jc, (0.10, 0.16, 0.12)), (F3, jb, (-0.16, 0.34, 0.12)))):
         x, _ = F.form(np.array(0.001), np.array(0.0)); e = F.put([float(x) + 0.02, 0, 0]); m = (j + e) / 2 + bow; out.append(tube([j, m, e + (e - F.c) * 0.12, e], lambda q: 0.058 + 0.022 * smooth(0.85, 1, q) + 0.020 * gauss(q - 0.10, 0.03), 120, 16, lambda U, V, P: mix('#a4aa56', '#b98a50', smooth(0.2, 1.0, U)), f'pedicel{k}'))
     return out
 
 
 def blossom():
-    b = at(NODE['d']); c = np.array([3.08, 0.94, 1.05]); R = rot(-12, 10, 0); d = np.array([1.90, 1.22, 0.84]); back = lambda k: c - R @ np.array([0, 0, k]); return flower(c, R, 0.90) + [tube([b, (b[0] + 0.30, b[1] - 0.50, 0.66), back(0.55), back(0.12)], 0.042, 90, 14, '#a3a656', 'pedf'), tube([b, (b[0] + 0.04, b[1] - 0.6, 0.66), d + (0.01, 0.10, 0)], 0.036, 60, 12, '#a3a656', 'pedb')] + bud(d, rot(0, -10, -82), 0.92)
+    b = at(NODE['d']); c = np.array([3.08, 0.94, 1.05]); R = rot(-12, 10, 0); d = np.array([1.66, 1.27, 0.84]); back = lambda k: c - R @ np.array([0, 0, k]); return flower(c, R, 0.90) + [tube([b, (b[0] + 0.30, b[1] - 0.50, 0.66), back(0.55), back(0.12)], 0.042, 90, 14, '#a3a656', 'pedf'), tube([b, (b[0] + 0.04, b[1] - 0.6, 0.66), d + (0.01, 0.10, 0)], 0.036, 60, 12, '#a3a656', 'pedb')] + bud(d, rot(0, -10, -82), 0.92)
 
 
 def loose():

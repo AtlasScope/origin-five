@@ -38,8 +38,8 @@ def base(u, a):
     x, r, nx, nr = MER(u); c, s = np.cos(a), np.sin(a); P = np.stack(np.broadcast_arrays(x, r * c, r * s), -1); N = np.stack(np.broadcast_arrays(nx, nr * c, nr * s), -1); return P + N * lumpy(P)[..., None], N
 
 
-def flowers(n=1150, seed=3):
-    """Centers of the faces: one per flower, spread evenly over the rind by Lloyd relaxation."""
+def flowers(n=1500, seed=3):
+    """Centers of the faces: one per flower (a fruit has some 1500 to 2000), spread evenly over the rind by Lloyd relaxation."""
     rng = np.random.default_rng(seed); u = np.linspace(0, 1, 2000); x, r, _, _ = MER(u); w = np.cumsum(r); w /= w[-1]; m = 90000; S, _ = base(np.interp(rng.random(m), w, u), rng.random(m) * TAU); C = S[rng.choice(m, n, False)]
     for _ in range(14):
         i = cKDTree(C).query(S)[1]; k = np.maximum(np.bincount(i, minlength=n), 1); C = np.stack([np.bincount(i, S[:, j], n) / k for j in range(3)], -1)
@@ -55,9 +55,9 @@ def face_field(P):
     q = P + 0.05 * np.stack([noise(P, 1.3, s) for s in (1, 2, 3)], -1); d, i = TREE.query(q, k=2); b = (d[..., 1] ** 2 - d[..., 0] ** 2) / (2 * np.linalg.norm(C0[i[..., 0]] - C0[i[..., 1]], axis=-1)); return b, d[..., 0], i[..., 0]
 
 
-def relief(P, calm=1):
-    """Each face is a low dome with a small point, the withered tip of one flower. calm < 1 flattens the domes but not the seams."""
-    b, d, i = face_field(P); h = (i * 0.61803) % 1; e = d / (d + b + 1e-6); return calm * (0.17 + 0.07 * h) * (1 - e ** 2.2) - 0.05 * np.exp(-b / 0.05) + (0.35 + 0.65 * calm) * 0.085 * np.exp(-(d / 0.085) ** 2) + 0.012 * noise(P, 3.0, 5)
+def relief(P, low=1):
+    """Each face is a low cushion with a small point, the withered tip of one flower. low < 1 flattens the cushions but not the seams or the points."""
+    b, d, i = face_field(P); h = (i * 0.61803) % 1; e = d / (d + b + 1e-6); return low * (0.15 + 0.06 * h) * (1 - e ** 2.4) - 0.045 * np.exp(-b / 0.045) + 0.075 * np.exp(-(d / 0.080) ** 2) + 0.012 * noise(P, 3.0, 5)
 
 
 def rind_color(P):
@@ -67,22 +67,17 @@ def rind_color(P):
     c = mix(c, dye('#7c8636'), 0.62 * np.exp(-(b / 0.085) ** 2)); return mix(c, dye('#5f4526'), 0.9 * np.exp(-(d / 0.085) ** 4))
 
 
-LIGHT = R0.T @ (np.array([-0.9, 0.95, 1.25]) / 1.811)  # the key light, in the axes of the fruit
+FLAT = 0.62  # the near side is modeled a little flatter than life. Seen from straight above the outline is the same, and the shade keeps its color
 
 
-def calm(N):
-    """Lower domes where the rind turns from the light, so the strokes there follow the round form. The outline keeps its bumps."""
-    return 1 - 0.68 * smooth(0.52, 0.10, N @ LIGHT) * smooth(0.12, 0.40, N[..., 2])
-
-
-def outlined(m, P, N):
-    """Faces in the shade as separate pieces in alternating tags, so their borders print as drawn lines. Lit faces stay open."""
-    i = face_field(P)[2].reshape(-1); n = len(C0); s = np.bincount(i, (N @ LIGHT).reshape(-1), n) / np.maximum(np.bincount(i, minlength=n), 1); a, b = i[m['f'][:, 0]], i[m['f'][:, 2]]; near = [set() for _ in range(n)]
+def outlined(m, P):
+    """The faces as separate pieces in alternating tags, so the border of every face prints as one fine drawn line."""
+    i = face_field(P)[2].reshape(-1); n = len(C0); a, b = i[m['f'][:, 0]], i[m['f'][:, 2]]; near = [set() for _ in range(n)]
     for x, y in np.unique(np.stack([a, b], -1)[a != b], axis=0): near[x].add(y); near[y].add(x)
     c = np.zeros(n, int)
-    for k in np.nonzero(s < 0.27 + 0.12 * ((np.arange(n) * 0.618) % 1 - 0.5))[0]: c[k] = min(set(range(1, 12)) - {c[j] for j in near[k]})
+    for k in np.unique(a): c[k] = min(set(range(1, 12)) - {c[j] for j in near[k]})
     out = []
-    for t in np.unique(c): f = m['f'][c[a] == t]; used, inv = np.unique(f, return_inverse=True); out.append(dict(m, v=m['v'][used], f=inv.reshape(f.shape), c=m['c'][used], tag=f'fruit {t}' if t else 'fruit'))
+    for t in np.unique(c[a]): f = m['f'][c[a] == t]; used, inv = np.unique(f, return_inverse=True); out.append(dict(m, v=m['v'][used], f=inv.reshape(f.shape), c=m['c'][used], tag=f'face {t}'))
     return out
 
 
@@ -96,10 +91,10 @@ def rind(half=False):
     """Fine mesh where the light falls, a coarse shell underneath to cast the shadow."""
     def patch(nu, nv, a0, a1):
         def fn(U, V):
-            a = a0 + V * (a1 - a0); P, N = base(U, a); fn.P, fn.N = P, N; h = relief(P, 1 if half else calm(N))
+            a = a0 + V * (a1 - a0); P, N = base(U, a); fn.P = P; h = relief(P, 1 if half else lerp(1, 0.62, smooth(0.10, 0.45, N[..., 2])))
             if half: e = np.where(V < 0.5, a0, a1); h = lerp(relief(base(U, e)[0]), h, smooth(0.02, 0.3, np.minimum(a - a0, a1 - a)))  # nothing juts past the knife edge
-            Q = P + N * (h * smooth(0, 0.01, U))[..., None]; return Q[..., 0], Q[..., 1], Q[..., 2]
-        m = surface(fn, nu, nv, lambda U, V, P: rind_color(fn.P), tag='fruit', gloss=0.30); return [m] if half else outlined(m, fn.P, fn.N)
+            Q = P + N * (h * smooth(0, 0.01, U))[..., None]; z = Q[..., 2]; return Q[..., 0], Q[..., 1], z if half else np.where(z > 0, z * FLAT, z)
+        m = surface(fn, nu, nv, lambda U, V, P: rind_color(fn.P), tag='fruit', gloss=0.30); return [m] if half else outlined(m, fn.P)
     return patch(420, 420, math.pi, TAU) if half else [surface_shell()] + patch(800, 820, -0.12, math.pi + 0.12)
 
 
@@ -142,11 +137,11 @@ def cut_face(nq=2100, nt=230, rays=68):
     # rays: one per flower along the cut, each slit open near the core and closed toward the rind
     rng = np.random.default_rng(12); edge = (np.arange(rays) + 0.5 + rng.uniform(-0.24, 0.24, rays)) / rays; i = np.clip(np.searchsorted(edge, Q), 1, rays - 1); i = np.where(np.abs(Q - edge[i - 1]) < np.abs(Q - edge[i]), i - 1, i); wob = 0.045 * noise(np.stack([Q * rays * 0.6, T * 4, 0 * T], -1), 1.0, 6)
     h = rng.random((rays, 4)); off = (Q - edge[i]) * rays + wob; W = np.linalg.norm(np.diff(P, axis=0, append=P[-1:]), axis=-1) * nq / rays; x = off * W  # cm across the ray
-    t0, t1 = 0.03 + 0.10 * h[i, 0], 0.50 + 0.34 * h[i, 1]; lens = smooth(t0, t0 + 0.12, T) * smooth(t1, t1 - 0.30, T) * (0.35 + 0.65 * h[i, 2]); w = 0.035 + 0.075 * lens; slit = np.exp(-(x / w) ** 2) * lens; seam = np.exp(-(x / 0.05) ** 2) * smooth(0.02, 0.12, T) * smooth(1.0, 0.86, T)
+    t0, t1 = 0.03 + 0.10 * h[i, 0], 0.50 + 0.34 * h[i, 1]; lens = smooth(t0, t0 + 0.12, T) * smooth(t1, t1 - 0.30, T) * (0.35 + 0.65 * h[i, 2]); w = 0.045 + 0.070 * lens; slit = np.exp(-(x / w) ** 2) * lens; seam = np.exp(-(x / 0.05) ** 2) * smooth(0.02, 0.12, T) * smooth(1.0, 0.86, T)
     cush = np.cos(clamp(off, -0.5, 0.5) * TAU) * 0.5 - 0.5; grain = noise(np.stack([Q * rays * 3, T * 5, 0 * T], -1), 1.0, 8); depth = T * L; skin = (1 - T) * L
-    z = 0.10 * np.exp(-(depth / 0.8) ** 2) - 0.30 * slit - 0.035 * seam + 0.05 * (1 + cush) * smooth(1, 0.75, T) * smooth(0, 0.1, T) + 0.022 * grain + 0.05 * fbm(np.stack([P[..., 0], P[..., 1], 0 * T], -1), 0.45, 3, 3) - 0.10 * smooth(0.40, 0, skin)
+    z = 0.10 * np.exp(-(depth / 0.8) ** 2) - 0.13 * slit - 0.030 * seam + 0.05 * (1 + cush) * smooth(1, 0.75, T) * smooth(0, 0.1, T) + 0.022 * grain + 0.05 * fbm(np.stack([P[..., 0], P[..., 1], 0 * T], -1), 0.45, 3, 3) - 0.10 * smooth(0.40, 0, skin)
     xyz = np.stack([P[..., 0], P[..., 1], 0 * T], -1); c = mix(dye('#f7f0cf'), dye('#f1e2ab'), clamp(0.45 + 0.9 * fbm(xyz, 0.28, 3, 5) - 0.35 * T)); c = mix(c, dye('#f3efc6'), 0.5 * smooth(0.7, 1, T))
-    c = mix(c, dye('#d8bd7c'), clamp(0.85 * slit + 0.22 * seam)); c = mix(c, dye('#e3d49a'), 0.40 * np.exp(-(depth / 0.55) ** 2))
+    c = mix(c, dye('#d3ab62'), clamp(0.95 * slit + 0.22 * seam)); c = mix(c, dye('#e3d49a'), 0.40 * np.exp(-(depth / 0.55) ** 2))
     fl = np.exp(-(((off * W) / (0.095 + 0.03 * h[i, 3])) ** 2 + ((depth - 0.20 - 0.22 * h[i, 0]) / (0.15 + 0.07 * h[i, 1])) ** 2) ** 2) * (h[i, 3] > 0.10); c = mix(c, dye('#7a5530'), clamp(1.1 * fl)); z = z + 0.05 * fl  # shrunken, seedless ovaries
     c = mix(c, dye('#e6e49a'), smooth(0.85, 0.42, skin)); c = mix(c, dye('#b7c257'), smooth(0.44, 0.30, skin)); c = mix(c, dye('#86993a'), smooth(0.24, 0.10, skin))
     idx = np.arange(nq * nt).reshape(nq, nt); F = np.stack([idx[:-1, :-1], idx[1:, :-1], idx[1:, 1:], idx[:-1, 1:]], -1).reshape(-1, 4); flesh = dict(v=np.stack([P[..., 0], P[..., 1], z], -1).reshape(-1, 3), f=F, c=c.reshape(-1, 3), tag='cut', gloss=0.22)

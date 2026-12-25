@@ -27,6 +27,7 @@ LIST = [('ternatin-a1',       80436, 'Ternatin A1'), ('delphinidin-3-glucoside',
         ('theobromine', 28946, 'Theobromine'), ('melatonin', 16796, 'Melatonin'),
         ('cyanidin-3-glucosylrutinoside', 169588, 'Cyanidin 3-glucosylrutinoside'), ('peonidin-caffeoyl-hydroxybenzoyl', 178047, 'Peonidin 3-caffeoyl-p-hydroxybenzoyl sophoroside-5-glucoside'),
         ('corilagin', 3884, 'Corilagin'), ('procyanidin-b2', 75632, 'Procyanidin B2'), ('malic-acid', 30797, 'Malic acid'), ('globulol', 167415, 'Globulol'), ('2-phenylethanol', 49000, '2-Phenylethanol'), ('chlorogenic-acid', 16112, 'Chlorogenic acid'),
+        ('tryptophan', 16828, 'Tryptophan'), ('lutein', 28838, 'Lutein'), ('linoleic-acid', 17351, 'Linoleic acid'), ('phytic-acid', 17401, 'Phytic acid'), ('cyanidin-3-sambubioside', 74811, 'Cyanidin 3-sambubioside'),
         ('6-gingerol', 10136, '6-Gingerol'), ('quercitrin', 17558, 'Quercitrin'), ('furfural', 34768, 'Furfural'), ('cyanidin-3-rhamnoside', 176110, 'Cyanidin 3-rhamnoside'), ('sweroside', 80907, 'Sweroside'), ('loganin', 15771, 'Loganin'),
         ('phylloquinone', 18067, 'Vitamin K1'), ('rosmarinic-acid', 50371, 'Rosmarinic acid'), ('geniposide', 5299, 'Geniposide'), ('beta-caryophyllene', 10357, 'Beta-caryophyllene'),
         # ChEBI has the black carrot pigment without its acid. Ferulic acid joins the free CH2OH of the glucose, which gives the published ion at m/z 919.

@@ -116,7 +116,7 @@ function Verdict({ x, brief }: { x: Exhibit; brief: BriefId }) {
 /** Lets a long chemical name break at its brackets instead of pushing the page sideways. */
 const chem = (n: string) => (n.length > 26 ? n.replace(/([)(])(?=[a-z])/g, (b) => (b === ')' ? ')\u200b' : '\u200b(')) : n)
 /** Which color is which atom, naming only the atoms this molecule has. */
-const atoms = (s: Shape) => (s.kind === 'protein' ? 'One bead per amino acid; gold marks sulfur.' : ['Gray carbon', s.el.includes('O') && 'red oxygen', s.el.includes('N') && 'blue nitrogen', s.el.includes('S') && 'gold sulfur'].filter(Boolean).join(', ') + '.')
+const atoms = (s: Shape) => (s.kind === 'protein' ? 'One bead per amino acid; gold marks sulfur.' : ['Gray carbon', s.el.includes('O') && 'red oxygen', s.el.includes('N') && 'blue nitrogen', s.el.includes('S') && 'gold sulfur', s.el.includes('P') && 'orange phosphorus'].filter(Boolean).join(', ') + '.')
 
 function Inside({ x }: { x: Exhibit }) {
   const drawn = x.compounds.filter((c) => c.shape && SHAPES[c.shape]), others = x.compounds.filter((c) => !drawn.includes(c))

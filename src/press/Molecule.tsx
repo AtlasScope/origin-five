@@ -4,9 +4,9 @@ import { dpr, reducedMotion, useSize } from '../ui/useSize'
 
 export type Shape = { label: string; kind: 'molecule' | 'protein'; source: string; formula: string; mass: number | null; el: string; xyz: number[]; bonds: number[] }
 
-const RADIUS: Record<string, number> = { C: 0.36, O: 0.39, N: 0.39, S: 0.52 }
+const RADIUS: Record<string, number> = { C: 0.36, O: 0.39, N: 0.39, S: 0.52, P: 0.5 }
 const rgb = (h: string) => parseInt(h.slice(1), 16)
-const COLOR: Record<string, number> = { C: rgb('#a39a86'), O: rgb('#c8472c'), N: rgb('#3f6fae'), S: rgb('#d9a72c') }
+const COLOR: Record<string, number> = { C: rgb('#a39a86'), O: rgb('#c8472c'), N: rgb('#3f6fae'), S: rgb('#d9a72c'), P: rgb('#e08f2e') }
 
 export function ball(s: Shape): Ball {
   const n = s.el.length / 2, big = s.kind === 'protein'

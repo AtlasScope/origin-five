@@ -6,7 +6,7 @@
   "family": "Poaceae",
   "foodPart": "Dehulled grain (groat) and flour",
   "hook": {
-    "text": "Canary seed grown for birds is covered in silica needles. On the skin of mice primed with a carcinogen, they promoted tumors. This type was bred without them.",
+    "text": "Ordinary canary seed carries tiny silica needles. On the skin of mice primed with a carcinogen, they promoted tumors. This type was bred without them.",
     "claims": [
       "hair-size",
       "hair-tumor",
@@ -15,10 +15,11 @@
     ]
   },
   "summary": {
-    "text": "The dehulled grain of a grass long grown for caged birds. It mills into a flour with about 22% protein and no gluten proteins. A quarter of the flour in bread or corn puffs worked well. The protein is low in lysine, so a lab test scored it no better than wheat’s.",
+    "text": "The dehulled grain of a grass grown mostly for bird seed. It mills into a flour with 19 to 24% protein and no gluten proteins. At a quarter of the flour, it worked well in bread and corn puffs. The protein is low in lysine, so a lab test scored it no better than wheat’s.",
     "claims": [
       "birdseed",
-      "pdc-prot",
+      "ab97-prot",
+      "mal-prot-hi",
       "hcw-gluten",
       "car-b25",
       "puff-25",
@@ -139,7 +140,7 @@
     },
     {
       "place": "Mexico",
-      "text": "People soak the seeds for 12 to 14 hours, grind them with water and use the liquid like milk. It is also a common folk remedy for diabetes, which is not evidence that it works.",
+      "text": "A team in Hidalgo writes that canary seed often stands in for milk: the seeds are soaked for 12 to 14 hours and ground with water. It is also a common folk remedy for diabetes, which is not evidence that it works.",
       "claims": [
         "t-milk",
         "t-mexico"
@@ -168,23 +169,25 @@
     },
     {
       "name": "Linoleic acid",
-      "job": "Just over half of the oil. The flour holds 9 to 10% oil, more than wheat, so freshness matters.",
+      "job": "Just over half of the oil. The flour holds 8 to 10% oil, more than wheat flour does, so freshness matters.",
       "pubchemCid": 5280450,
       "signature": false,
       "claims": [
         "oil-lin",
-        "mal-oil-lo",
-        "mal-oil-hi"
+        "oil-lip",
+        "mal-oil-hi",
+        "mal-oil-cmp"
       ]
     },
     {
       "name": "Phytic acid",
-      "job": "An antinutrient that can slow protein digestion. One lab found almost four times as much as in wheat.",
+      "job": "An antinutrient that can slow protein digestion. Reports range from the same as wheat to almost four times as much.",
       "pubchemCid": 890,
       "signature": false,
       "claims": [
         "pdc-phy",
-        "pdc-anti"
+        "pdc-anti",
+        "ab11-phy"
       ]
     },
     {
@@ -252,6 +255,23 @@
       "year": 2026,
       "claims": [
         "oil-prot"
+      ]
+    },
+    {
+      "id": "protein-1997",
+      "what": "Protein",
+      "nutrient": "protein",
+      "form": "Dehulled groats, hair type not stated",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 18.7,
+      "unit": "g/100 g",
+      "basis": "not stated",
+      "method": "Not given in the abstract",
+      "year": 1997,
+      "claims": [
+        "ab97-prot"
       ]
     },
     {
@@ -360,7 +380,8 @@
       "year": 2024,
       "claims": [
         "min-mnlo",
-        "min-calvi18"
+        "min-calvi18",
+        "min-agree"
       ]
     },
     {
@@ -496,6 +517,23 @@
       ]
     },
     {
+      "id": "oil-spain",
+      "what": "Oil",
+      "form": "Whole flour, hairless CDC Maria",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 8.1,
+      "unit": "g/100 g",
+      "basis": "dry",
+      "n": "1 lot, tested 3 times",
+      "method": "Solvent extraction, AACC 30-25.01",
+      "year": 2026,
+      "claims": [
+        "oil-lip"
+      ]
+    },
+    {
       "id": "ala-2026",
       "what": "Linolenic acid (omega-3) in the oil",
       "form": "Oil from hairless CDC Maria flour",
@@ -596,6 +634,22 @@
       ]
     },
     {
+      "id": "muffin-fiber",
+      "what": "Total dietary fiber in a finished muffin",
+      "form": "Muffin with canary seed as its only flour",
+      "subject": "finished serving",
+      "min": null,
+      "max": null,
+      "typical": 12.8,
+      "unit": "g/100 g",
+      "basis": "dry",
+      "method": "AACC 32-21.01",
+      "year": 2022,
+      "claims": [
+        "car-hcs"
+      ]
+    },
+    {
       "id": "yield",
       "what": "Milling yield after dehulling",
       "form": "Hairless seed, 4 varieties",
@@ -605,8 +659,8 @@
       "typical": null,
       "unit": "%",
       "basis": "not stated",
-      "n": "4 varieties, 2 harvests",
-      "method": "Compressed-air and abrasive dehulling trials",
+      "n": "4 varieties, 2 harvests, 1 site",
+      "method": "Optimized lab dehulling test",
       "year": 2024,
       "claims": [
         "hull-yield"
@@ -636,7 +690,7 @@
     ],
     "taste": [
       {
-        "text": "Eighty tasters liked wheat pancakes with 30% canary seed flour best, at 6.67 out of 7. At 50% the score was lowest, at 5.6, and the paper reports a slightly bitter aftertaste.",
+        "text": "Eighty tasters liked wheat pancakes with 30% canary seed flour best, at 6.67 out of 7. At 50% the score was lowest, at 5.6, and tasters noted a slightly bitter aftertaste.",
         "subject": "finished serving",
         "level": "sensory",
         "claims": [
@@ -667,7 +721,7 @@
     ],
     "solubility": [
       {
-        "text": "The flour does not thicken cold. Its starch needed about 95 °C to cook. Even then oat flour gave 3.2 times the peak thickness.",
+        "text": "Its starch needed about 95 °C to cook, so the flour should not thicken a cold drink. Even when hot, oat flour peaked 3.2 times as thick.",
         "subject": "whole food",
         "level": "process",
         "claims": [
@@ -786,6 +840,7 @@
       "text": "Both rashes cleared. This rash can clear without treatment, and there was no comparison group. The authors say controlled trials are needed. We cite it because it records an amount people drink.",
       "claims": [
         "case-dose",
+        "case-res",
         "case-end"
       ]
     }
@@ -801,6 +856,15 @@
         "hair-gut",
         "hair-benign",
         "hc-noobj"
+      ]
+    },
+    {
+      "topic": "Drink powder made from soaked seed",
+      "severity": "watch",
+      "text": "A 2025 review says canary seed drink powder is made by soaking the grain and draining it to remove the hairs. It gives no count of the hairs left behind. Buy a named hairless variety instead.",
+      "claims": [
+        "milk-pow",
+        "types"
       ]
     },
     {
@@ -827,11 +891,12 @@
     {
       "topic": "Phytate",
       "severity": "note",
-      "text": "An antinutrient that can slow protein digestion. One lab found 12.0 to 12.4 mg/g, almost four times its wheat sample. Data filed with Health Canada showed 14.1 to 23.2 mg/g, against 10.7 in wheat.",
+      "text": "Phytate can slow protein digestion, and studies disagree on how much there is. One lab found almost four times as much as in wheat. Data filed with Health Canada showed 1.3 to 2.2 times. A 2011 study found about the same.",
       "claims": [
         "pdc-phy",
         "pdc-anti",
-        "hc-phytate"
+        "hc-phytate",
+        "ab11-phy"
       ]
     },
     {
@@ -896,9 +961,10 @@
         "sparkling",
         "smoothie"
       ],
-      "text": "Drinks are not among the uses on FDA’s list. Canary seed milk powder is sold in the US as a dietary supplement, which follows different rules. A 2022 FDA warning letter faulted one such label, not the seed.",
+      "text": "Drinks are not among the uses on FDA’s list. Canary seed milk is sold in the US as a dietary supplement, which follows different rules. A 2022 FDA warning letter faulted one such product for its label, not for the seed.",
       "claims": [
         "grn-use",
+        "wl-prod",
         "wl-claim"
       ]
     },
@@ -907,7 +973,7 @@
       "form": "flour",
       "use": "Cereal grain for food, from hairless brown and yellow varieties (Canada)",
       "status": "no-questions",
-      "cite": "Health Canada novel food decision, posted 11 Jan 2016",
+      "cite": "Health Canada novel food information, page dated 11 Jan 2016",
       "briefs": [],
       "text": "Health Canada had no objection. Labels must say the food may not be suitable for consumers with a wheat allergy.",
       "claims": [
@@ -934,7 +1000,7 @@
       ]
     },
     {
-      "text": "Growers have a reason to plant the hairy type. In 2022 farm trials it out-yielded hairless seed by 301 to 480 kg per hectare at three of four sites, and buyers paid no reward for hairless.",
+      "text": "In 2022 trials a hairy variety out-yielded a hairless one by 301 to 480 kg per hectare at three of four sites. At the fourth, after hail, hairless won. The report sees no market advantage in growing hairless seed.",
       "claims": [
         "adopt-kg",
         "adopt-why"
@@ -971,7 +1037,7 @@
       "use": {
         "amount": 6,
         "basis": "published formulation",
-        "text": "6 g of seed per 240 mL. The yogurt drink used 25% strained liquid, made with 1 part seed to 10 parts water: 240 mL × 25% ÷ 10.",
+        "text": "6 g of seed per 240 mL. The yogurt drink used 25% strained liquid, made with 1 part seed to 10 parts water: 240 mL × 25% ÷ 10. Straining removes part of the seed.",
         "claims": [
           "yog-25",
           "yog-ratio"
@@ -998,7 +1064,7 @@
         ]
       },
       "handling": {
-        "text": "The seed must be ground in water, strained and pasteurized first. Stirring in whole flour is simpler, but it will not thicken a cold drink: its starch cooks at about 95 °C. Raw flour also needs a kill step.",
+        "text": "The seed must be ground in water, strained and pasteurized first. Stirring in whole flour is simpler, but it should not thicken a cold drink: its starch cooks at about 95 °C. Raw flour also needs a kill step.",
         "grade": "C",
         "claims": [
           "yog-ratio",
@@ -1014,7 +1080,7 @@
           "wl-five"
         ]
       },
-      "alternative": "Oat base. It does the same creamy job, its protein scored higher in the same lab test, and US shoppers already know it.",
+      "alternative": "Oat base. Its protein scored higher in the same lab test, its flour thickens about three times as much, and US shoppers already know it.",
       "pilot": "Does a smoothie with 6 g of hairless canary seed per 240 mL stay smooth and free of sediment for 30 days at 4 °C after high-pressure treatment?"
     },
     "snack": {
@@ -1041,11 +1107,11 @@
         ]
       },
       "stability": {
-        "text": "Shelf life is the gap. Corn snacks with 25% canary seed flour were stored for 6 months, but the abstract gives no figures. The flour holds 9 to 10% oil, which can go rancid. In baking, muffins lost 48 to 53% of their yellow pigment.",
+        "text": "Shelf life is the gap. Corn snacks with 25% canary seed flour were stored for 6 months, but the abstract gives no figures. The flour holds 8 to 10% oil, which can go rancid. In baking, muffins lost 48 to 53% of their yellow pigment.",
         "grade": "C",
         "claims": [
           "store-6",
-          "mal-oil-lo",
+          "oil-lip",
           "mal-oil-hi",
           "car-muf"
         ]
@@ -1061,7 +1127,7 @@
         ]
       },
       "objection": {
-        "text": "It is sold on protein, but the protein scored the same as wheat’s and about half of oat’s. FDA counts protein after that correction, so 7.5 g of flour adds about half a gram. Canada also requires a wheat allergy warning.",
+        "text": "Protein is the selling point, but it scored the same as wheat’s and about half of oat’s. The Daily Value share must use that score, so 7.5 g of flour counts as about half a gram. Canada also requires a wheat allergy warning.",
         "claims": [
           "pdc-adult",
           "pdc-prot",
@@ -1073,7 +1139,7 @@
       "pilot": "After 12 weeks at room temperature, can tasters tell a corn puff with 25% hairless canary seed flour from a plain one by bitter or rancid notes?"
     },
     "notes": {
-      "sparkling": "We do not propose canary seed for a clear citrus soda. It is a starchy grain with 9 to 10% oil, so it would cloud the drink and settle. Drinks are not on FDA’s list of uses, and we found no published carbonated drink made with it."
+      "sparkling": "We do not propose canary seed for a clear citrus soda. It is a starchy grain with 8 to 10% oil, so it would cloud the drink and settle. Drinks are not on FDA’s list of uses, and we found no published carbonated drink made with it."
     }
   },
   "unknowns": [
@@ -1090,8 +1156,8 @@
       "settle": "Supervised food challenges in people with confirmed wheat allergy."
     },
     {
-      "text": "How much fiber the flour holds. One lab found 7.5 to 8.1%. Another found 2.4% with an older method.",
-      "settle": "The same lots tested by both methods in one lab."
+      "text": "How much fiber the flour holds. One lab found 2.4%, another 7.5 to 8.1%, and a muffin made with no other flour tested at 12.8%. Each lab used a different method.",
+      "settle": "The same lots tested by one current method in two labs."
     },
     {
       "text": "How much hairless grain is cleaned, dehulled and sold as food. Acres are published by variety. Food-grade tonnes are not.",
@@ -1209,6 +1275,12 @@
       "at": "Celiac disease",
       "level": "regulatory"
     },
+    "wl-prod": {
+      "source": "wl",
+      "quote": "our investigators collected labeling for your “Yerbas Finas Leche de Alpiste con Guanabana y Omega-3” dietary supplement.",
+      "at": "Opening paragraph",
+      "level": "regulatory"
+    },
     "wl-claim": {
       "source": "wl",
       "quote": "FDA considers the claim “Canary Seed . . . is high in protein content” to be an implied claim about the food itself.",
@@ -1277,8 +1349,8 @@
     },
     "adopt-kg": {
       "source": "adopt",
-      "quote": "The average yield increase across these locations ranged from 301 to 480 kg/ha.",
-      "at": "Results",
+      "quote": "three of the four sites where the hairy variety was significantly higher yielding than the hairless variety … The average yield increase across these locations ranged from 301 to 480 kg/ha. … the hairless variety was significantly higher yielding than the hairy variety",
+      "at": "Grain yield",
       "level": "market"
     },
     "adopt-why": {
@@ -1317,6 +1389,12 @@
       "at": "Section 5",
       "level": "history"
     },
+    "milk-pow": {
+      "source": "rev",
+      "quote": "The grains are soaked in water, drained to remove the hairs, and then dried to obtain the powder product.",
+      "at": "Section 5",
+      "level": "process"
+    },
     "t-latin": {
       "source": "case",
       "quote": "has gained interest for its nutritional benefit for humans, especially in Latin America",
@@ -1351,6 +1429,12 @@
       "source": "mal",
       "quote": "CDC Lumio | Brown | 10.2 ± 0.8 a",
       "at": "Table 1, oil, % dry basis",
+      "level": "composition"
+    },
+    "mal-oil-cmp": {
+      "source": "mal",
+      "quote": "Canary seed oil content is within the range of oat … higher than that of wheat, barley, maize, millet, rye, sorghum, and rice",
+      "at": "Section 3.1",
       "level": "composition"
     },
     "mal-fib-lo": {
@@ -1405,6 +1489,12 @@
       "source": "mal",
       "quote": "2019 | CDC Calvi | Zinc | 8.4 ± 1.7 a",
       "at": "Table 4, mg/100 g",
+      "level": "composition"
+    },
+    "min-agree": {
+      "source": "mal",
+      "quote": "Our results for manganese, magnesium, calcium, and potassium are similar to those reported in the literature",
+      "at": "Section 3.3",
       "level": "composition"
     },
     "mal-yellow": {
@@ -1479,6 +1569,12 @@
       "at": "Table 2, whole flour, g/100 g dry basis",
       "level": "composition"
     },
+    "oil-lip": {
+      "source": "oil",
+      "quote": "Lipid | 6.1 ± 0.6b | 8.1 ± 1.6c",
+      "at": "Table 2, refined then whole flour, g/100 g dry basis",
+      "level": "composition"
+    },
     "oil-fib": {
       "source": "oil",
       "quote": "Fiber | 2.4 ± 0.5b",
@@ -1500,6 +1596,18 @@
     "ab97-oil": {
       "source": "ab97",
       "quote": "containing 55% linoleic, 29% oleic, 11% palmitic, and 2.5% linolenic acids",
+      "at": "Abstract",
+      "level": "composition"
+    },
+    "ab97-prot": {
+      "source": "ab97",
+      "quote": "The groats averaged 18.7% protein compared to 15.0% in wheat",
+      "at": "Abstract",
+      "level": "composition"
+    },
+    "ab11-phy": {
+      "source": "ab11",
+      "quote": "The levels of bound and unbound phenolic acids, phytate, trypsin and amylase inhibitors tended to be similar in the three grains at a given level of processing.",
       "at": "Abstract",
       "level": "composition"
     },
@@ -1755,6 +1863,12 @@
       "at": "Case report 1",
       "level": "human"
     },
+    "case-res": {
+      "source": "case",
+      "quote": "for two months and her disseminated GA resolved … per day for three months until his granuloma annulare resolved",
+      "at": "Case reports 1 and 2",
+      "level": "human"
+    },
     "case-end": {
       "source": "case",
       "quote": "to distinguish its true effect on GA from a spontaneous resolution in the inflammatory dermatosis or a placebo effect, larger clinical trials of a standardized amount of alpiste milk product with blinding and controls are needed",
@@ -1775,21 +1889,21 @@
       "ref": "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/origin-development.html",
       "read": "page",
       "title": "Canary seed: a novel cereal from the Canadian Prairies. Origin and development (Canadian Grain Commission)",
-      "year": 2023
+      "year": 2026
     },
     "cgcp": {
       "type": "agency",
       "ref": "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/production.html",
       "read": "page",
-      "title": "Canary seed: a novel cereal from the Canadian Prairies. Production (Canadian Grain Commission)",
-      "year": 2023
+      "title": "Canary seed: a novel cereal from the Canadian Prairies. Production and other metrics (Canadian Grain Commission)",
+      "year": 2026
     },
     "cgct": {
       "type": "agency",
       "ref": "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/trends-outlooks.html",
       "read": "page",
       "title": "Canary seed: a novel cereal from the Canadian Prairies. Trends and outlooks (Canadian Grain Commission)",
-      "year": 2023
+      "year": 2026
     },
     "grn": {
       "type": "agency",
@@ -1797,7 +1911,7 @@
       "read": "page",
       "title": "FDA GRAS notice inventory, GRN 529: Seed of Phalaris canariensis L. (canary seed)",
       "year": 2015,
-      "why": "Inventory entry only. The archive that holds the FDA letter refused every request, so the letter was not read."
+      "why": "Inventory entry only. The archive that holds the FDA letter answered every request with a rate-limit page, so the letter was not read."
     },
     "hc": {
       "type": "agency",
@@ -1831,7 +1945,7 @@
       "type": "dataset",
       "ref": "https://www.canada.ca/content/dam/cgc-ccg/documents/statistiques-statistics/grain-varieties-acreage-insured/varieties-OMP-2026.csv",
       "read": "full text",
-      "title": "Canadian Grain Commission, Grain varieties by acreage insured, oilseed, pulse and minor grain, 2026",
+      "title": "Canadian Grain Commission, Grain varieties by acreage insured, 2026 (data file varieties-OMP-2026)",
       "year": 2026
     },
     "stat": {
@@ -1962,14 +2076,14 @@
       "type": "journal",
       "ref": "38198039",
       "read": "abstract",
-      "title": "Pancakes with canary seed flour: acceptability and glycemic index (Plant Foods for Human Nutrition, 10.1007/s11130-023-01138-7)",
+      "title": "Development of Low Glycemic Index Pancakes Formulated with Canary Seed (Phalaris Canariensis) Flour",
       "year": 2024
     },
     "panp": {
-      "type": "journal",
+      "type": "web",
       "ref": "https://www.researchsquare.com/article/rs-3611739/latest.pdf",
       "read": "full text",
-      "title": "Preprint of the pancake study (Research Square rs-3611739)",
+      "title": "Development of low glycemic index pancakes formulated with canary seed (Phalaris canariensis) flour (preprint, Research Square rs-3611739)",
       "year": 2023,
       "why": "The published paper is not open. The authors’ preprint gives the panel, the test meal and the 50% result."
     },
@@ -1992,11 +2106,11 @@
       "type": "journal",
       "ref": "PMC10312104",
       "read": "full text",
-      "title": "Two cases of generalized granuloma annulare in patients who drank canary seed milk (case report)",
+      "title": "Effects of canary seed on two patients with disseminated granuloma annulare",
       "year": 2023
     },
     "ige": {
-      "type": "journal",
+      "type": "web",
       "ref": "https://api.crossref.org/works/10.21748/hyzq5376",
       "read": "abstract",
       "title": "Allergenicity risk assessment of glabrous canaryseed as novel food protein source (2022 AOCS Annual Meeting, 10.21748/hyzq5376)",
@@ -2019,21 +2133,26 @@
     }
   },
   "searches": [
-    "lit.py range \"Phalaris canariensis\" (Kew: native to Morocco and the Canary Islands)",
-    "lit.py grn 529 (entry read; the archived FDA letter was refused as \"rate limit reached\" on five tries)",
-    "PubMed: \"Phalaris canariensis\"[tiab] OR \"canary seed\"[tiab] OR canaryseed[tiab] OR \"canary seeds\"[tiab] (77 records)",
-    "PubMed: the same names AND (randomized controlled trial[pt] OR clinical trial[pt]) (1 record, a chick feeding study, so no human trial)",
-    "PubMed: names plus alpiste AND human terms (14 records)",
-    "Europe PMC: \"canary seed\" AND extrusion (23 records); AND snack, cookie or pasta (21 records); AND beverage or milk (63 records)",
-    "OpenAlex: canary seed extrusion; canary seed snack; canary seed cookies; canary seed glycemic index; canary seed milk; hairless canary seed; alpiste bebida; alpiste glucosa; alpiste ensayo clínico",
-    "USDA analytical foods: canary seed (none)",
-    "Disconfirming: \"canary seed\" AND (rancid* OR oxidation OR \"shelf life\" OR storage) AND (flour OR oil) (1 record, the 2025 review)",
-    "Disconfirming: (\"canary seed\" OR \"Phalaris canariensis\") AND (allerg* OR anaphylaxis) (2 records)",
-    "Disconfirming: (\"canary seed\" OR \"Phalaris canariensis\") AND (alkaloid* OR ergot OR mycotoxin* OR cadmium) (0 records)",
-    "Disconfirming: (\"canary seed\" OR \"Phalaris canariensis\") AND (esophageal OR oesophageal) AND silica (2 records)",
-    "Disconfirming: protein quality of canary seed against wheat and oat",
-    "Disconfirming: FDA warning letter, import alert or recall for canary seed or alpiste (two warning letters on labels, 2019 and 2022)",
-    "Europe PMC and PubMed: \"canary seed\" AND (carbonated OR \"soft drink\" OR soda OR sparkling OR beverage) (no carbonated drink)",
-    "Web: Phalaris canariensis in the EU novel food catalogue (nothing found)"
+    "lit.py range \"Phalaris canariensis\" (Kew: native to Morocco and the Canary Islands only)",
+    "lit.py grn 529 (entry read; the archive answered every request for the FDA letter with a rate-limit page)",
+    "lit.py sr \"canary\" (USDA analytical foods: none)",
+    "PubMed: \"Phalaris canariensis\"[tiab] OR \"canary seed\"[tiab] OR \"canaryseed\"[tiab] OR \"canary seeds\"[tiab] OR \"canary grass seed\"[tiab] (77 records)",
+    "PubMed: (\"Phalaris canariensis\"[tiab] OR \"canary seed\"[tiab] OR canaryseed[tiab] OR \"canary seeds\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]) (1 record, a chick feeding study, so no human trial)",
+    "PubMed: (\"Phalaris canariensis\"[tiab] OR \"canary seed\"[tiab] OR canaryseed[tiab] OR alpiste[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR humans[mh] OR volunteers[tiab] OR participants[tiab] OR patients[tiab]) (14 records)",
+    "Europe PMC: (\"canary seed\" OR canaryseed OR \"Phalaris canariensis\") AND (extrusion OR extruded OR extrudate OR puffed) (23 records)",
+    "Europe PMC: (\"canary seed\" OR canaryseed OR \"Phalaris canariensis\") AND (cookie OR cracker OR biscuit OR snack OR tortilla OR pasta) (21 records)",
+    "Europe PMC: (\"canary seed\" OR canaryseed OR alpiste) AND (beverage OR milk OR drink OR smoothie) (63 records)",
+    "Europe PMC: (\"canary seed\" OR \"canaryseed\" OR \"Phalaris canariensis\") AND (manganese OR minerals) AND (groat OR flour OR composition) (54 records, no second open mineral table found)",
+    "Europe PMC: \"canary seed\" AND (carbonated OR \"soft drink\" OR soda OR \"sparkling\") (12 records, no carbonated canary seed drink)",
+    "OpenAlex: canary seed extrusion; canaryseed extruded; canary seed snack; canary seed cookies; canaryseed food; hairless canary seed; canary seed clinical trial; canary seed glycemic index; canary seed milk; canary seed milk substitute; Phalaris canariensis bebida; alpiste bebida; alpiste glucosa; alpiste pacientes; alpiste ensayo clínico; canary seed flour hydrothermal; canary seed flour storage; Phalaris canariensis oil oxidative stability",
+    "Disconfirming, PubMed: (\"canary seed\" OR canaryseed OR \"Phalaris canariensis\") AND (lysine OR PDCAAS OR \"protein quality\" OR \"amino acid score\") (4 records; the 2023 study scored it level with wheat)",
+    "Disconfirming, PubMed: (\"canary seed\" OR canaryseed OR \"Phalaris canariensis\") AND (bitter OR \"loaf volume\" OR \"off-flavor\" OR unacceptable) (0 records; the bitter note came from the pancake preprint)",
+    "Disconfirming, PubMed: (\"canary seed\" OR canaryseed OR \"Phalaris canariensis\") AND (phytate OR \"phytic acid\" OR \"mineral bioavailability\") (1 record)",
+    "Disconfirming, PubMed: \"canary seed\" AND (rancid* OR oxidation OR \"shelf life\" OR storage) AND (flour OR oil) (1 record, the 2025 review)",
+    "Disconfirming, PubMed: (\"canary seed\" OR \"Phalaris canariensis\") AND (allerg* OR anaphylaxis) (2 records)",
+    "Disconfirming, PubMed: (\"canary seed\" OR \"Phalaris canariensis\") AND (alkaloid* OR ergot OR mycotoxin* OR cadmium) (0 records)",
+    "Disconfirming, PubMed: (\"canary seed\" OR \"Phalaris canariensis\") AND (esophageal OR oesophageal) AND silica (2 records)",
+    "Disconfirming, web: FDA warning letter OR import alert OR recall \"canary seed\" OR \"alpiste\" milk powder human consumption claims diabetes (two warning letters on labels, 2019 and 2022)",
+    "Web: EU novel food catalogue \"Phalaris canariensis\" canary seed status novel food authorisation EFSA glabrous canary seed (no EU decision found)"
   ]
 }
