@@ -225,6 +225,6 @@ def snug(parts, guide, res=0.005):
     return out
 
 
-def halved(): return [move(m, R0, (*C0, ZC)) for m in [shell(math.pi, TAU, 260, 0.92, 0.02)] + cut_tube() + base(True)] + cut_pod()
-def whole(): return leaf() + scatter() + snug([move(m, R0, (*C0, ZC)) for m in [shell()] + base()], halved()), FRAME
-def section(): return leaf() + scatter() + halved(), FRAME
+def back(): return [move(m, R0, (*C0, ZC)) for m in [shell(math.pi, TAU, 260, 0.92, 0.02)] + cut_tube() + base(True)]          # what stays on the paper behind the cut face
+def whole(): O = outline(6000); return leaf() + scatter() + snug([move(m, R0, (*C0, ZC)) for m in [shell()] + base()], back() + [dict(v=np.append(O @ R0[:2, :2].T + C0, 0 * O[:, :1], 1))]), FRAME
+def section(): return leaf() + scatter() + back() + cut_pod(), FRAME

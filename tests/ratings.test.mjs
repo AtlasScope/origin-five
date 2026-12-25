@@ -1,0 +1,55 @@
+import assert from 'node:assert/strict'
+import { readdirSync, readFileSync } from 'node:fs'
+import { test } from 'node:test'
+import { codes, hider, shuffled } from '../research/tools/dossier.mjs'
+import { agreement, merge } from '../research/tools/ratings.mjs'
+
+const ids = ['aaa', 'bbb', 'ccc']
+const rec = (id) => ({ id, briefs: { sparkling: {}, smoothie: null, snack: null }, claims: { c1: {}, c2: {} } })
+const row = (id, criterion, points, grade, claims = ['c1'], why = 'Kept most of its color for a month in the dark.') => ({ code: codes(ids)[id], criterion, points, grade, why, claims })
+const full = (points, grade) => ids.flatMap((id) => ['function', 'stability', 'handling'].map((c) => row(id, c, points, grade)))
+const raw = (first, second, third) => ({ date: '2026-12-25', sparkling: { first, second, third }, smoothie: {}, snack: {} })
+
+test('a dossier hides the plant’s names, Latin and places, and keeps the numbers', () => {
+  const hide = hider({ id: 'butterfly-pea', common: 'Butterfly pea', scientific: 'Clitoria ternatea L.', otherNames: [{ name: 'Telang, bunga telang' }, { name: 'Cunhã (cunha)' }], places: [{ place: 'Chiang Mai, Thailand', iso3: 'THA' }] })
+  const out = hide('Butterfly pea (C. ternatea, or bunga telang) from Chiang Mai kept 84% at pH 3.5. Clitoria lost 2.5 mg. The appease test ran in Thailand.')
+  assert.doesNotMatch(out, /butterfly|ternatea|telang|chiang|thailand|clitoria/i); assert.match(out, /84% at pH 3\.5/); assert.match(out, /2\.5 mg/); assert.match(out, /appease/)
+})
+
+test('no published dossier gives a plant away by name', () => {
+  const dir = new URL('../research/plants/', import.meta.url)
+  for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
+    const r = JSON.parse(readFileSync(new URL(f, dir), 'utf8')), hide = hider(r), genus = r.scientific.split(' ')[0], said = JSON.stringify([r.briefs, r.behavior, r.unknowns, Object.values(r.claims).map((c) => [c.quote, c.at])])
+    const plain = said.replace(/"form":"[^"]*"/g, ''), out = hide(plain)
+    for (const w of [r.common, genus]) assert.doesNotMatch(out, new RegExp(`(?<!\\p{L})${w}(?!\\p{L})`, 'iu'), `${r.id}: ${w}`)
+  }
+})
+
+test('codes stay put and orders repeat for a seed', () => {
+  assert.deepEqual(codes(ids), codes([...ids].reverse())); assert.equal(new Set(Object.values(codes(ids))).size, 3)
+  const many = Array.from({ length: 24 }, (_, i) => i); assert.deepEqual(shuffled(many, 11), shuffled(many, 11)); assert.notDeepEqual(shuffled(many, 11), shuffled(many, 12)); assert.deepEqual([...shuffled(many, 5)].sort((a, b) => a - b), many)
+})
+
+test('agreement counts matches, near misses and splits over what is known', () => {
+  const a = agreement([[4, 4], [3, 2], [0, 0], [null, null], [2, null], [1, 3]])
+  assert.deepEqual([a.cells, a.exact, a.scored, a.withinOne, a.knownSplit], [6, 3, 4, 3, 1])
+  assert.equal(a.table[4][4], 1); assert.equal(a.table[3][2], 1); assert.equal(a.table[5][5], 1); assert.equal(a.table[2][5], 1); assert.equal(a.table.flat().reduce((x, y) => x + y), 6)
+  assert.equal(agreement([[0, 0], [2, 2], [4, 4]]).kappa, 1); assert.ok(agreement([[0, 4], [4, 0], [0, 4]]).kappa < 0)
+})
+
+test('where two readers match the score stands, where they differ the third decides', () => {
+  const second = full(3, 'B'); second[0] = row('aaa', 'function', 2, 'C'); const third = full(3, 'B'); third[0] = row('aaa', 'function', 2, 'C')
+  const out = merge(raw(full(3, 'B'), second, third), ids.map(rec))
+  assert.deepEqual(out.faults, []); assert.equal(out.open.length, 1); assert.deepEqual(out.cells.aaa.sparkling.function.raters, [3, 2]); assert.equal(out.cells.aaa.sparkling.function.points, 2); assert.equal(out.cells.bbb.sparkling.stability.points, 3)
+})
+
+test('the merge refuses a third reader who overrules agreement, unknown claims, bare scores, gaps and unprintable sentences', () => {
+  const ok = full(3, 'B'), bad = (i, r) => { const x = full(3, 'B'); x[i] = r; return x }, faults = (a, b, c) => merge(raw(a, b, c), ids.map(rec)).faults.join('\n')
+  assert.match(faults(ok, ok, bad(0, row('aaa', 'function', 4, 'A'))), /may not change/)
+  assert.match(faults(bad(1, row('aaa', 'stability', 3, 'B', ['zz'])), ok, ok), /unknown claim zz/)
+  assert.match(faults(bad(1, row('aaa', 'stability', 3, 'B', [])), ok, ok), /cites nothing/)
+  assert.match(faults(bad(1, row('aaa', 'stability', null, 'B')), ok, ok), /grade B with points null/)
+  assert.match(faults(ok.slice(1), ok, ok), /no row/)
+  assert.match(faults(ok, ok, bad(2, row('aaa', 'handling', 3, 'B', ['c1'], 'P07 dissolves in cold water.'))), /not fit to print/)
+  assert.match(faults(ok, ok, bad(2, row('aaa', 'handling', 3, 'B', ['c1'], 'x'.repeat(191)))), /not fit to print/)
+})

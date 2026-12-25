@@ -107,11 +107,11 @@
  "tradition": [
   {
    "place": "Western Australia",
-   "text": "We found no record of Aboriginal food use. The breeder of the kitchen variety had found none by 2020. Warndu, now an Indigenous-owned food company, says the same. The food agency for Australia and New Zealand lists no tradition of use.",
+   "text": "We found no record of Aboriginal food use. The breeder and Warndu found none, but both wrote of the flowers. Warndu says the leaves have flavored food, without saying by whom. Australia's food agency records no tradition for leaf and stem.",
    "claims": [
     "no-indigenous",
     "no-evidence-too",
-    "shop-closed",
+    "leaves-flavored",
     "no-tradition"
    ]
   },
@@ -422,7 +422,7 @@
     ]
    },
    {
-    "text": "Limonene does not add up. Three test gins held 198 to 471 µg/L, but the leaf could supply only about 2. The same gins held myrcene, which the leaf tests do not list. The notice explains neither.",
+    "text": "Limonene does not add up. Three test gins held 198 to 471 µg/L, but the leaf could supply only about 2. The same gins held myrcene, which the leaf tests do not list. A blank control spirit was run, and the notice does not report what it held.",
     "subject": "finished serving",
     "level": "composition",
     "claims": [
@@ -430,7 +430,8 @@
      "limonene",
      "gin-level",
      "gin-strength",
-     "gin-myrcene"
+     "gin-myrcene",
+     "blank-control"
     ]
    },
    {
@@ -480,9 +481,11 @@
   {
    "topic": "Florist stems are not food",
    "severity": "limit",
-   "text": "Cut waxflower can be dipped in insecticide after harvest. A 1996 study tried 13 on this flower to see if they harmed the stems or shortened vase life. Buy only leaf grown and tested for food. We read the abstract only.",
+   "text": "Cut waxflower is dipped after harvest. A 1996 study tried 13 insecticides on this flower, and papers on the crop call iprodione a fungicide commonly used against its gray mold. That is the residue found in every food lot. Buy only leaf grown and tested for food.",
    "claims": [
-    "dipped"
+    "dipped",
+    "iprodione-flower",
+    "iprodione"
    ]
   },
   {
@@ -497,9 +500,11 @@
   {
    "topic": "Newly found compounds",
    "severity": "watch",
-   "text": "In 2025 chemists reported nine new compounds from the plant’s above-ground parts. Two strongly held back drug-resistant bacteria in lab dishes. The FDA notice does not mention them. We read the abstract only.",
+   "text": "In 2025 chemists reported new compounds from the plant's shoots. Two held back drug-resistant bacteria in dishes. In a second paper one lowered blood sugar in animals. FDA had asked the gin maker to confirm no such effects. We read both abstracts only.",
    "claims": [
-    "new-compounds"
+    "new-compounds",
+    "hypoglycemic",
+    "no-effects"
    ]
   },
   {
@@ -581,12 +586,20 @@
    ]
   },
   {
-   "text": "An Australian flavor house sells an extract of Australian leaf. In 2023 its page promised year-round supply. Warndu, which sold the dried, ground leaf, closed its shop in 2025.",
+   "text": "An Australian flavor house lists an extract of Australian leaf. In 2023 its page promised year-round supply, which we could not confirm. Warndu, which sold the dried, ground leaf, closed its shop in 2025.",
    "claims": [
     "extract-supply",
     "extract-ratio",
     "sold-ground",
     "shop-closed"
+   ]
+  },
+  {
+   "text": "Retail packs still exist. A garden centre sells the kitchen variety, Jambinu Zest, as a 25 g dried herb. The FDA notice tested another variety, Raspberry ripple.",
+   "claims": [
+    "jambinu-name",
+    "jambinu-pack",
+    "lots"
    ]
   },
   {
@@ -614,10 +627,10 @@
   "countries": 1,
   "tonnes": null,
   "tonnesYear": null,
-  "usGrown": true,
+  "usGrown": false,
   "commercial": true,
   "scarcity": false,
-  "basis": "Counts only leaf sold as food, which we traced to Australia alone. The US, Israel and South Africa grow the plant, but for bouquets. No agency tracks the leaf, so this rests on the FDA notice and a seller’s page.",
+  "basis": "Counts only leaf sold as food, which we traced to Australia alone. The US, Israel and South Africa grow the plant, but for bouquets, so we do not count it as US grown. No agency tracks the leaf.",
   "claims": [
    "lots",
    "harvest",
@@ -712,10 +725,11 @@
     ]
    },
    "objection": {
-    "text": "It would bring scent and nothing else, and fruit already does that. The buyer would take on an ingredient with no toxicology study, no shelf test and no US clearance for this use.",
+    "text": "It would bring scent and nothing else, and fruit already does that. The cookbook that uses the leaf offers shredded makrut lime leaf as the substitute. The buyer would take on an ingredient with no toxicology study and no US clearance for this use.",
     "claims": [
      "no-tox",
-     "gin-use"
+     "gin-use",
+     "recipe-swap"
     ]
    },
    "alternative": "Lime zest, ginger or mint. All are ordinary US foods that give a smoothie a bright top note.",
@@ -727,9 +741,9 @@
    "use": {
     "amount": null,
     "basis": "unknown",
-    "text": "No amount is published. The breeder says the powder has gone into some baking, and a 2020 report suggests pancake and biscuit batter. Neither gives a weight.",
+    "text": "No weight is published. One chef's recipe uses 4 teaspoons of the leaf in a citrus caramel for a shared main. The breeder suggests pancake and biscuit batter.",
     "claims": [
-     "uses",
+     "recipe-dose",
      "batter"
     ]
    },
@@ -789,7 +803,7 @@
   },
   {
    "text": "Why three test gins held roughly 80 to 200 times more limonene than the leaf could supply.",
-   "settle": "Distill the leaf in a clean still beside a blank run, and measure limonene and myrcene in both."
+   "settle": "Publish the blank control spirit FDA was told about, with its limonene and myrcene, beside a fresh run of the leaf."
   },
   {
    "text": "How much food-grade leaf can be bought, and whether it can be grown without fungicide residue.",
@@ -1294,6 +1308,60 @@
    "quote": "nine undescribed dimeric acylphloroglucinol derivatives, were isolated from the aerial parts of Chamelaucium uncinatum … Compounds 3 and 4 exhibited potent inhibitory effects against methicillin-resistant Staphylococcus aureus",
    "at": "abstract",
    "level": "in vitro"
+  },
+  "recipe-dose": {
+   "source": "recipe",
+   "at": "Native citrus caramel, ingredient list",
+   "quote": "4 tsp Geraldton wax",
+   "level": "market"
+  },
+  "recipe-swap": {
+   "source": "recipe",
+   "at": "Note, under the method",
+   "quote": "Consider finely shredded makrut lime leaf in place of the Geraldton wax",
+   "level": "sensory"
+  },
+  "jambinu-name": {
+   "source": "garden",
+   "at": "product description",
+   "quote": "Jambinu Zest (Chamelaucium) is a type of Geraldton Wax",
+   "level": "market"
+  },
+  "jambinu-pack": {
+   "source": "garden",
+   "at": "product title",
+   "quote": "Dried Native Australian Herb 25g Pack",
+   "level": "market"
+  },
+  "iprodione-flower": {
+   "source": "rovral",
+   "at": "abstract",
+   "quote": "such as benomyl (Benlate) or iprodione (Rovral)",
+   "level": "process"
+  },
+  "hypoglycemic": {
+   "source": "sugar",
+   "at": "abstract. The abstract does not name the animal",
+   "quote": "compound 4 demonstrated significant hypoglycemic activity both in vitro and in vivo by inhibiting α-glycosidase",
+   "level": "animal"
+  },
+  "no-effects": {
+   "source": "amend",
+   "at": "FDA question 6, which the notifier confirmed",
+   "quote": "is not expected to cause non-nutritive physiological effects in consumers as seen with other species of Chamelaucium",
+   "level": "regulatory"
+  },
+  "blank-control": {
+   "source": "amend",
+   "at": "Reply to question 1. No blank result appears in the notice",
+   "quote": "A blank control distilled cane spirit",
+   "level": "process"
+  },
+  "leaves-flavored": {
+   "source": "warndu",
+   "at": "Traditional Aboriginal Food and Uses, same sentence",
+   "quote": "While the leaves of the plant have been used to flavour food",
+   "level": "history"
   }
  },
  "sources": {
@@ -1444,21 +1512,54 @@
    "read": "abstract",
    "title": "Dimeric Acylphloroglucinol Derivatives with Anti-MRSA Activities from Chamelaucium uncinatum",
    "year": 2025
+  },
+  "recipe": {
+   "type": "web",
+   "ref": "https://www.sbs.com.au/food/recipe/crispy-pork-belly-with-native-citrus-caramel/r951zb51y",
+   "read": "page",
+   "title": "Crispy pork belly with native citrus caramel, from Karkalla at Home by Mindy Woods (SBS Food)",
+   "year": 2023,
+   "why": "A chef's published recipe. It is the only use of the leaf we found with a measured amount."
+  },
+  "garden": {
+   "type": "web",
+   "ref": "https://guildfordgardencentre.com.au/product/dried-native-australian-herb-jambinu-zest",
+   "read": "page",
+   "title": "Dried Native Australian Herb, Jambinu Zest (Guildford Garden Centre)",
+   "year": 2024,
+   "why": "A retail listing. No agency or journal records who sells the leaf as food."
+  },
+  "rovral": {
+   "type": "journal",
+   "ref": "10.1071/ea98142",
+   "read": "abstract",
+   "title": "Evaluation of pyrimethanil (Scala) for the control of Botrytis cinerea on harvested Geraldton waxflower",
+   "year": 1999
+  },
+  "sugar": {
+   "type": "journal",
+   "ref": "40491060",
+   "read": "abstract",
+   "title": "Discovery and Biomimetic Syntheses of Phloroglucinol-Monoterpene-Triketone Hybrids from Chamelaucium uncinatum with Hypoglycemic Activity",
+   "year": 2025
   }
  },
  "searches": [
   "PubMed: the human study search given under human evidence. One hit, about a different plant.",
-  "PubMed: Chamelaucium, Geraldton wax, waxflower. 16 records, on plant disease, flowering and chemistry. None on food.",
-  "PubMed: the same names with toxicity, toxicology, dermatitis, allergy or allergen. Disconfirming, for safety. No record.",
-  "Europe PMC: Chamelaucium, all 74 records. No food, taste or toxicology study.",
-  "Europe PMC: Geraldton wax with allergy, dermatitis or toxicity. Disconfirming, for safety. No record.",
-  "Europe PMC: Geraldton wax with beverage, gin, tea, sensory, flavour or culinary. No record.",
-  "Europe PMC: Chamelaucium uncinatum with Aboriginal, Noongar, Indigenous or ethnobotany. Three records, none about use.",
+  "PubMed: Chamelaucium OR \"Geraldton wax\" OR waxflower. 16 records, on plant disease, flowering and chemistry. None on food.",
+  "PubMed: (Chamelaucium OR \"Geraldton wax\" OR waxflower) AND (toxicity OR toxicology OR dermatitis OR allergy OR allergen). No records, so nothing disconfirming on safety.",
+  "Europe PMC: \"Chamelaucium\". 74 records, read as titles. No food, taste or toxicology study.",
+  "Europe PMC: \"Geraldton wax\" AND (allergy OR dermatitis OR toxicity). No records, disconfirming, for safety.",
+  "Europe PMC: \"Geraldton wax\" AND (beverage OR gin OR tea OR sensory OR flavour OR culinary). No records.",
+  "Europe PMC: \"Chamelaucium uncinatum\" AND (Aboriginal OR Noongar OR Indigenous OR ethnobotany). Three records, none about use.",
+  "Europe PMC: Chamelaucium AND (glucosidase OR hypoglycemic OR \"blood glucose\"). Six records, one the 2025 blood sugar paper the FDA notice does not cite.",
+  "OpenAlex: Geraldton waxflower Botrytis iprodione postharvest. 15 works. Three describe fungicide dips on this crop.",
   "Web: Geraldton wax with Noongar, Yamatji or Aboriginal food and medicine. Two shop blogs claim traditional use without naming a people or a source, so we did not use them.",
   "Europe PMC and web: citronellal, isopulegol, limonene and linalool in acidic drinks. Disconfirming, for stability. Nothing we could apply to this leaf.",
   "Europe PMC: loss of herb or citrus aroma in baking and extrusion. Disconfirming, for the snack. Nothing we could apply to this leaf.",
   "Web: Geraldton wax soda, sparkling water, tonic, kombucha, cordial. Disconfirming, for our statement that none exists. Only gin, vodka, beer and one tea were found.",
-  "Web: Geraldton wax recipes for crackers, shortbread, damper or scones. No recipe with a weight for a baked food.",
+  "Web: Geraldton wax recipes with a measured amount. One found, a chef's citrus caramel at 4 teaspoons. No baked recipe gives a weight.",
+  "Web: Geraldton wax leaf sold as food. Australian retail packs only, including the kitchen variety. No US seller found.",
   "Web: Geraldton wax leaf oil for sale. No seller confirmed.",
   "FDA GRAS notice inventory and Substances Added to Food. GRN 1321 is the only entry.",
   "21 CFR parts 73, 74, 101, 145, 146, 170, 172, 180, 182, 184 and 189, and 40 CFR 180.41. No mention of the plant.",

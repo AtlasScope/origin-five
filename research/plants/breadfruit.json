@@ -6,7 +6,7 @@
  "family": "Moraceae",
  "foodPart": "Fruit flesh, dried and milled",
  "hook": {
-  "text": "In one lab test, raw breadfruit flour did not thicken cold water at all. The same flour, cooked once in an extruder, thickened at room temperature.",
+  "text": "In one lab test, raw breadfruit flour did not thicken room-temperature water at all. The same flour did, once an extruder had cooked it.",
   "claims": [
    "ex-cold",
    "ex-25"
@@ -365,7 +365,8 @@
    "year": 2011,
    "converted": "Printed as 7.5 to 16.2 mg/g. Multiply by 100 for mg per 100 g.",
    "claims": [
-    "jo-min"
+    "jo-min",
+    "jo-n"
    ]
   },
   {
@@ -495,7 +496,8 @@
    "year": 2019,
    "converted": "Wheat flour in the same test gave 1768.00 cP.",
    "claims": [
-    "hu-paste"
+    "hu-paste",
+    "hu-rva"
    ]
   },
   {
@@ -507,14 +509,15 @@
    "max": 3.32,
    "typical": null,
    "unit": "other",
-   "basis": "as sold",
+   "basis": "not stated",
    "unitText": "g water per g flour",
    "n": "2 flours",
    "method": "Mix with water, then spin",
    "year": 2019,
-   "converted": "Wheat flour in the same test held 1.25 g.",
+   "converted": "Reported per gram of “dried flour sample”. Wheat flour in the same test held 1.25 g.",
    "claims": [
-    "hu-water"
+    "hu-water",
+    "hu-dry"
    ]
   },
   {
@@ -778,11 +781,14 @@
     ]
    },
    {
-    "text": "A food bar with about 25% breadfruit flour was acceptable to 81% of 62 tasters, and 19% disliked it. No bar without breadfruit was tasted beside it.",
+    "text": "A food bar made of equal parts breadfruit flour, papaya, honey and puffed rice was acceptable to 81% of 62 tasters, and 19% disliked it. No bar without breadfruit was tasted beside it.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
      "ba-mix",
+     "ba-pap",
+     "ba-honey",
+     "ba-rice",
      "ba-like",
      "ba-panel"
     ]
@@ -862,11 +868,13 @@
     ]
    },
    {
-    "text": "Cooked paste sets as it cools. Paste from raw flour ended a heating and cooling test at 6,850 cP. Paste from extruded flour ended between 222 and 583 cP.",
+    "text": "Cooked paste thickens as it cools. Paste from raw flour gained about 4,500 cP on the way from 95 to 25 °C and ended at 6,850 cP. Paste from extruded flour ended between 222 and 583 cP.",
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "ex-final"
+     "ex-final",
+     "ex-set",
+     "ex-rva"
     ]
    },
    {
@@ -1003,12 +1011,14 @@
    "duration": "3 days",
    "outcome": "Blood sugar and glycemic index",
    "result": "mixed",
-   "text": "The authors report lower blood sugar two hours after eating, but nothing was compared with it and the units are wrong (mol/L). Their glycemic index was 65.30 for breadfruit flour and 62.22 for wheat flour, so breadfruit did not come out lower.",
+   "text": "The authors report lower blood sugar two hours after eating, but nothing was compared with it and the units are wrong (mol/L). They put breadfruit flour at 65.30 and wheat flour at 62.22, both intermediate on their scale. So breadfruit did not come out lower.",
    "claims": [
     "ud-n",
     "ud-food",
     "ud-unit",
-    "ud-65"
+    "ud-65",
+    "ud-where",
+    "ud-key"
    ]
   }
  ],
@@ -1187,7 +1197,7 @@
    ]
   },
   {
-   "text": "That figure is a projection from unpruned trees on good land. A 2026 study did measure soil under breadfruit in Hawaii, at 98 to 103 t of carbon per hectare. It sampled once, so it shows a stock, not a gain.",
+   "text": "That figure is a projection from unpruned trees in near-ideal spots. A 2026 study did measure soil under breadfruit in Hawaii, at 98 to 103 t of carbon per hectare. It sampled once, so it shows a stock, not a gain.",
    "claims": [
     "ca-high",
     "so-stock",
@@ -1234,23 +1244,25 @@
     ]
    },
    "function": {
-    "text": "It thickens only after cooking. Heated to 95 °C and cooled, two flours made pastes of 4,189 and 4,310 cP, against 1,768 for wheat. Raw flour gave no reading at 25 °C. Those pastes were not acidic, held no fruit and were probably far stronger than 2%.",
+    "text": "In lab tests it thickened only after cooking. Heated to 95 °C and cooled, two flours made pastes of 4,189 and 4,310 cP, against 1,768 for wheat. Raw flour gave no reading at 25 °C. Those pastes were not acidic, held no fruit and were probably far stronger than 2%.",
     "grade": "C",
     "claims": [
      "hu-paste",
+     "hu-rva",
      "ex-cold",
      "ex-25"
     ]
    },
    "stability": {
-    "text": "Not measured. We found no storage test of whole breadfruit flour in a chilled, acidic drink. Paste from raw flour sets hard as it cools, so the drink could thicken or separate in the fridge. That is our inference.",
+    "text": "Not measured. We found no storage test of whole breadfruit flour in a chilled, acidic drink. Cooked paste keeps thickening as it cools, so the drink could turn thick or separate in the fridge. That is our inference.",
     "grade": null,
     "claims": [
-     "ex-final"
+     "ex-final",
+     "ex-set"
     ]
    },
    "handling": {
-    "text": "Plan a cooking step before blending. The starch starts to cook near 71 °C and finishes near 88 °C, so check that your heat step gets there. High pressure was not tested. Pre-cooked flour avoids this, but FDA’s letter does not mention it.",
+    "text": "Plan to cook the flour in water before blending. The starch starts to cook near 71 °C and finishes near 88 °C, so check that your heat step gets there. High pressure was not tested. Pre-cooked flour avoids this, but FDA’s letter does not mention it.",
     "grade": "B",
     "claims": [
      "hu-start",
@@ -1276,11 +1288,14 @@
    "use": {
     "amount": 6.2,
     "basis": "published formulation",
-    "text": "20.7% of 30 g, the share in an extruded corn flake made in Ecuador. A food bar made with Kauai flour held about 25%, or 7.4 g.",
+    "text": "20.7% of 30 g, the share in an extruded corn flake made in Ecuador. A food bar made with Kauai flour used about 25%, one of four equal parts.",
     "claims": [
      "fk-share",
      "fk-corn",
-     "ba-mix"
+     "ba-mix",
+     "ba-pap",
+     "ba-honey",
+     "ba-rice"
     ]
    },
    "function": {
@@ -1569,7 +1584,13 @@
   },
   "jo-min": {
    "source": "jones",
-   "quote": "Depending on the cultivar, the fruit contained on a dry weight basis … 6.2–21.2μg/g Fe, 7.5–16.2mg/g K, 630–2281μg/g Mg",
+   "quote": "Depending on the cultivar, the fruit contained on a dry weight basis 283–1491μg/g Ca, 3.6–31ng/g Co, 1.1–5.6μg/g Cu, 6.2–21.2μg/g Fe, 7.5–16.2mg/g K, 630–2281μg/g Mg",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "jo-n": {
+   "source": "jones",
+   "quote": "evaluated protein and mineral content, fruit morphology and flour production in 94 cultivars of breadfruit",
    "at": "Abstract",
    "level": "composition"
   },
@@ -1619,6 +1640,18 @@
    "source": "huang19",
    "quote": "Final Viscosity 9, cP | 4188.67 a | 4310.00 a | 2063.33 b | 1768.00 c",
    "at": "Table 4, breadfruit A, breadfruit B, banana, wheat",
+   "level": "process"
+  },
+  "hu-rva": {
+   "source": "huang19",
+   "quote": "increased to 95 °C, held at 95 °C for 2.5 min, lowered to 50 °C, and held at 50 °C for 2 min",
+   "at": "Methods 2.8, first method",
+   "level": "process"
+  },
+  "hu-dry": {
+   "source": "huang19",
+   "quote": "weight (in g) of water bound by 1 g of dried flour sample",
+   "at": "Methods 2.3",
    "level": "process"
   },
   "hu-from-b": {
@@ -1685,6 +1718,18 @@
    "source": "extr",
    "quote": "Final Viscosity, cP | 6850.00 a | 583.00 b | 542.00 b | 260.67 c | 222.33 c",
    "at": "Table 3, raw flour then four extruded flours",
+   "level": "process"
+  },
+  "ex-set": {
+   "source": "extr",
+   "quote": "Setback, cP | 4499.33 a | 388.33 b | 378.00 b | 169.33 c | 144.67 c",
+   "at": "Table 3, raw flour then four extruded flours. Setback is the rise in thickness on cooling",
+   "level": "process"
+  },
+  "ex-rva": {
+   "source": "extr",
+   "quote": "initially held at 25 °C for 6 min, increased to 95 °C with a heating rate set to 14.0 °C/min, maintained at 95 °C for 6.5 min, decreased to 25 °C with a cooling rate set to 14.0 °C/min",
+   "at": "Methods 2.2.4",
    "level": "process"
   },
   "ex-sol": {
@@ -1849,6 +1894,24 @@
    "at": "Table 1. All ingredients add up to 505 g",
    "level": "process"
   },
+  "ba-pap": {
+   "source": "bar",
+   "quote": "Ground dried papaya | 125",
+   "at": "Table 1",
+   "level": "process"
+  },
+  "ba-honey": {
+   "source": "bar",
+   "quote": "Honey | 125 | Harvest Foods, West Michigan",
+   "at": "Table 1",
+   "level": "process"
+  },
+  "ba-rice": {
+   "source": "bar",
+   "quote": "Puffed rice cereal | 125 | Kellogg Co.",
+   "at": "Table 1",
+   "level": "process"
+  },
   "ba-like": {
    "source": "bar",
    "quote": "81% of the panelists found the bar acceptable while 19% disliked the bar",
@@ -1983,7 +2046,7 @@
   },
   "g6-n": {
    "source": "gi06",
-   "quote": "were determined using ten healthy subjects",
+   "quote": "Glycaemic index (GI) values for fourteen commonly eaten carbohydrate-rich foods processed by various methods were determined using ten healthy subjects. … Pure glucose was used as the standard with a GI value of 100.",
    "at": "Abstract",
    "level": "human"
   },
@@ -2007,14 +2070,26 @@
   },
   "g9-64": {
    "source": "gi09",
-   "quote": "categorized as low-GI foods (relative to white bread; Prima Crust Top), and the corresponding GI (+/- standard error of the mean) values were 70+/-8, 69+/-7, 67+/-9, 64+/-7",
-   "at": "Abstract. Breadfruit is the fourth food in the list",
+   "quote": "Kurakkan (Eleusine coracana) flour roti, rice flour roti, atta flour roti, boiled breadfruit (Artocarpus altilis/Artocarpus communis) and boiled legumes (mungbean, cowpea and chickpea) were categorized as low-GI foods (relative to white bread; Prima Crust Top), and the corresponding GI (+/- standard error of the mean) values were 70+/-8, 69+/-7, 67+/-9, 64+/-7, 57+/-6, 49+/-8 and 29+/-5, respectively.",
+   "at": "Abstract. Breadfruit is the fourth food and 64 the fourth value",
    "level": "human"
   },
   "ud-n": {
    "source": "udo",
    "quote": "Ten (10) diabetic patients were involved in the",
    "at": "Abstract",
+   "level": "human"
+  },
+  "ud-where": {
+   "source": "udo",
+   "quote": "The study was conducted in the University of Uyo Health Centre (UUHC).",
+   "at": "Methods",
+   "level": "human"
+  },
+  "ud-key": {
+   "source": "udo",
+   "quote": "GI key: High = >70, Intermediate = >55 to < 70, low = <55",
+   "at": "Results, note to the glycemic index table",
    "level": "human"
   },
   "ud-food": {
@@ -2193,7 +2268,7 @@
   },
   "ca-high": {
    "source": "carbon",
-   "quote": "represent the higher end of carbon sequestration. This is unlikely to represent true orchard conditions, where trees would be pruned",
+   "quote": "these trees selected represent relatively optimal growing conditions and therefore represent the higher end of carbon sequestration. This is unlikely to represent true orchard conditions, where trees would be pruned",
    "at": "Discussion",
    "level": "market"
   },
@@ -2606,22 +2681,22 @@
  },
  "searches": [
   "PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt]). One record.",
-  "PubMed: the same names AND (glycemic[tiab] OR glycaemic[tiab]). 11 records. Disconfirming, for the low-glycemic claim.",
-  "PubMed: the same names AND flour AND (extru* OR bak* OR bread OR snack OR gluten-free). 15 records.",
-  "PubMed: the same names AND (human* OR volunteers OR participants OR subjects) AND (diet OR consumption OR meal OR satiety OR glucose). 7 records.",
-  "PubMed: the same names AND (allerg* OR anaphylaxis OR latex). 4 records. Disconfirming, for safety.",
-  "PubMed: the same names AND (protein OR amino acid* OR mineral* OR potassium OR fiber OR fibre OR carotenoid*). 53 records.",
-  "PubMed: the same names AND (beverage* OR drink* OR juice OR smoothie* OR milk). 8 records, none a smoothie.",
-  "PubMed: the same names AND (hyperkal* OR potassium OR kidney OR renal OR \"drug interaction\"). 9 records, none on the fruit with kidney disease or a drug.",
-  "PubMed: the same names AND (domesticat* OR camansi OR origin*). 20 records.",
-  "PubMed: acrylamide AND (Caribbean OR Jamaica*). 12 records. Disconfirming, for baked and fried snacks.",
-  "PubMed: breadfruit AND (cesium OR caesium OR 137Cs OR plutonium). No records.",
-  "Europe PMC: breadfruit in the title AND (acrylamide OR cadmium OR arsenic OR \"heavy metals\" OR cesium). 4 records.",
-  "Europe PMC: breadfruit in the title AND (beverage OR drink OR juice OR smoothie OR milk). 13 records, none a whole-flour smoothie.",
-  "Europe PMC: breadfruit cookie, biscuit or cracker with sensory tests, without African breadfruit (Treculia). 10 records. Disconfirming, for taste.",
-  "OpenAlex: breadfruit extruded snack; extrusion breadfruit; breadfruit chips; breadfruit cracker. 7, 8, 10 and 0 records. Most snack hits are African breadfruit, a different plant.",
-  "OpenAlex: breadfruit smoothie; breadfruit beverage Artocarpus altilis. 0 and 8 records, mostly leaf teas.",
-  "OpenAlex: breadfruit agroforestry; breadfruit agroforestry carbon sequestration. 2 and 3 records. Disconfirming, for regenerative claims.",
+  "Against the low-glycemic claim. PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (glycemic[tiab] OR glycaemic[tiab]). 11 records.",
+  "PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND flour[tiab] AND (extru*[tiab] OR bak*[tiab] OR bread[tiab] OR snack[tiab] OR gluten-free[tiab]). 15 records.",
+  "PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (human*[tiab] OR volunteers[tiab] OR participants[tiab] OR subjects[tiab]) AND (diet[tiab] OR consumption[tiab] OR meal[tiab] OR satiety[tiab] OR glucose[tiab]). 7 records. The same search without field tags gave 17. The 10 extra titles held no breadfruit trial. One is a Pohnpei program that promoted breadfruit with other local foods.",
+  "Against safety. PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (allerg*[tiab] OR anaphylaxis[tiab] OR latex[tiab]). 4 records.",
+  "PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (protein[tiab] OR amino acid*[tiab] OR mineral*[tiab] OR potassium[tiab] OR fiber[tiab] OR fibre[tiab] OR carotenoid*[tiab]). 53 records.",
+  "PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (beverage*[tiab] OR drink*[tiab] OR juice[tiab] OR smoothie*[tiab] OR milk[tiab]). 8 records, none a smoothie.",
+  "Against safety. PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (hyperkal*[tiab] OR potassium[tiab] OR kidney[tiab] OR renal[tiab] OR \"drug interaction\"[tiab]). 9 records, none on the fruit with kidney disease or a drug.",
+  "PubMed: (breadfruit[tiab] OR \"Artocarpus altilis\"[tiab]) AND (domesticat*[tiab] OR camansi[tiab] OR origin*[tiab]). 20 records.",
+  "Against baked and fried snacks. PubMed: acrylamide AND (Caribbean[tiab] OR Jamaica*[tiab]). 12 records.",
+  "Against safety. PubMed: breadfruit[tiab] AND (cesium OR caesium OR \"137Cs\" OR plutonium). No records.",
+  "Against safety. Europe PMC: (TITLE:\"breadfruit\" OR TITLE:\"Artocarpus altilis\") AND (acrylamide OR cadmium OR arsenic OR \"heavy metals\" OR cesium OR caesium). 4 records.",
+  "Europe PMC: TITLE:breadfruit AND (beverage OR drink OR juice OR smoothie OR milk). 13 records, none a whole-flour smoothie.",
+  "Against taste. Europe PMC: (ABSTRACT:breadfruit OR TITLE:breadfruit) AND (cookie OR cookies OR biscuit OR cracker OR muffin OR cake) AND (sensory OR panel) NOT Treculia. 10 records.",
+  "OpenAlex titles: breadfruit extruded snack (7), extrusion breadfruit (8), breadfruit chips (10), breadfruit cracker (0). Most snack hits are African breadfruit, a different plant.",
+  "OpenAlex titles and abstracts: breadfruit smoothie (0), breadfruit beverage Artocarpus altilis (8). Mostly leaf teas.",
+  "Against regenerative claims. OpenAlex: breadfruit agroforestry in titles (2), breadfruit agroforestry carbon sequestration in titles and abstracts (3).",
   "EU Novel Food status Catalogue data, 1,005 entries. Breadfruit is POL-NF-00153.",
   "USDA FoodData Central branded labels, release 2026-10-29. 4 of 466,727 barcodes name breadfruit, and 2 of those name the flour.",
   "Kew plant names list: Artocarpus altilis, A. camansi, A. mariannensis."

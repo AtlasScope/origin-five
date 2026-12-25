@@ -80,9 +80,9 @@ def calyx(half=False):
         a0 = math.pi + TAU * k / 5; m = math.cos(a0)
         if half and math.sin(a0) > 0.05: continue
         def fn(U, V, a0=a0, m=m):
-            w = 0.66 * np.sqrt(clamp(1 - (U * 0.985) ** 3.0)) * (0.74 + 0.30 * U) * (1 + 0.04 * np.sin(U * 9 + m * 5)); v = (V * 2 - 1) * w; r = 0.26 + (0.62 - 0.05 * m) * U ** 0.8 + (0.17 + 0.05 * m) * U ** 3 + 0.05 * (np.abs(m) < 0.5) * U; a = a0 + v / np.maximum(r, 0.42)
-            up = 0.02 + (0.60 + 0.06 * m) * U ** 1.35 - 0.13 * (v / 0.6) ** 2 * U + 0.018 * np.sin(U * 8 + m * 4); q = np.stack([-4.86 - up, r * np.cos(a), r * np.sin(a)], -1); return q[..., 0], q[..., 1], np.minimum(q[..., 2], 0.02) + sink if half else flat(q[..., 2])
-        out.append(surface(fn, 60, 48, lambda U, V, P: mix(mix(dye('#b38c5a'), dye('#80593a'), clamp(0.35 + 0.8 * noise(P, 3.0, 5) + 0.35 * np.exp(-((V - 0.5) / 0.06) ** 2))), dye('#cfae78'), 0.6 * smooth(0.90, 1.0, U)), tag=f'sepal{k}', gloss=0.12))
+            w = 0.66 * np.sqrt(clamp(1 - (U * 0.985) ** 3.0)) * (0.74 + 0.30 * U) * (1 + 0.04 * np.sin(U * 9 + m * 5)); v = (V * 2 - 1) * w; r = 0.27 + (0.62 if m > -0.9 else 0.30) * U ** 0.75 + 0.05 * U ** 3; a = a0 + v / np.maximum(r, 0.42)
+            up = 0.02 + (0.63 if m > -0.9 else 0.34) * U ** 1.25 - 0.26 * (v / 0.6) ** 2 * U + 0.018 * np.sin(U * 8 + m * 4); q = np.stack([-4.86 - up, r * np.cos(a), r * np.sin(a)], -1); return q[..., 0], q[..., 1], np.minimum(q[..., 2], 0.02) + sink if half else flat(q[..., 2])
+        out.append(surface(fn, 60, 48, lambda U, V, P: mix(mix(dye('#c9a470'), dye('#9c734c'), clamp(0.35 + 0.8 * noise(P, 3.0, 5) + 0.35 * np.exp(-((V - 0.5) / 0.06) ** 2))), dye('#cfae78'), 0.6 * smooth(0.90, 1.0, U)), tag=f'sepal{k}', gloss=0.12))
     return out
 
 

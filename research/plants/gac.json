@@ -13,7 +13,7 @@
   ]
  },
  "summary": {
-  "text": "The oily red coating around the seeds of a Southeast Asian vine fruit. Cooks in Vietnam use it to color festive rice. It brings orange to red color and beta-carotene. The pigment does not mix with water, fades in storage and varies widely by source. FDA stopped reviewing the one US notice in 2010 at the maker’s request.",
+  "text": "The oily red coating around the seeds of a Southeast Asian vine fruit. Cooks in Vietnam use it to color festive rice. It brings orange to red color and beta-carotene. The pigment does not mix with water, fades in storage and varies widely by source. FDA stopped reviewing the one US notice in 2010 at the maker's request.",
   "claims": [
    "xoi",
    "ish-fat",
@@ -163,7 +163,7 @@
   },
   {
    "place": "Thailand",
-   "text": "The fruit is traditionally eaten raw. The ripe aril also goes into drinks, foods and desserts.",
+   "text": "The fruit is traditionally eaten raw, a Thai food science paper says. The ripe aril also goes into drinks, foods and desserts.",
    "claims": [
     "thai-eat"
    ]
@@ -1050,7 +1050,7 @@
   {
    "id": "keep-vial",
    "what": "Beta-carotene left after 42 days at 30 °C",
-   "form": "spray-dried powder in closed vials",
+   "form": "spray-dried powder, 10 mg in closed vials",
    "subject": "whole food",
    "min": null,
    "max": null,
@@ -1061,7 +1061,8 @@
    "method": "HPLC",
    "year": 2021,
    "claims": [
-    "sp-loss"
+    "sp-loss",
+    "sp-vial"
    ]
   },
   {
@@ -1132,7 +1133,7 @@
   },
   {
    "id": "bio-bc",
-   "what": "Beta-carotene released in a digestion test",
+   "what": "Beta-carotene ready for uptake in a digestion test",
    "form": "ripe aril",
    "subject": "whole food",
    "min": null,
@@ -1140,7 +1141,23 @@
    "typical": 22.6,
    "unit": "%",
    "basis": "not stated",
-   "method": "Simulated digestion",
+   "method": "Simulated digestion (bioaccessible share)",
+   "year": 2017,
+   "claims": [
+    "bioacc"
+   ]
+  },
+  {
+   "id": "bio-lyc",
+   "what": "Lycopene ready for uptake in a digestion test",
+   "form": "ripe aril",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 33.2,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "Simulated digestion (bioaccessible share)",
    "year": 2017,
    "claims": [
     "bioacc"
@@ -1158,6 +1175,17 @@
      "nec-a",
      "nec-b",
      "nec-l"
+    ]
+   },
+   {
+    "text": "Acid did not remove the tint. The yellow reading was 7.2 in the drink at pH 2.7 and 5.3 in the one at pH 4.6. The two also differ in sweetener.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "nec-b",
+     "nec-ph",
+     "nec-t1",
+     "nec-t3"
     ]
    },
    {
@@ -1179,7 +1207,7 @@
     ]
    },
    {
-    "text": "It stains. Singapore’s parks agency says the pulp dyes lips and tongue bright orange for a while.",
+    "text": "It stains. Singapore's parks agency says the pulp dyes lips and tongue bright orange for a while.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
@@ -1189,7 +1217,7 @@
   ],
   "taste": [
    {
-    "text": "Mild, according to an Australian government report. Singapore’s parks agency notes a nutty aftertaste.",
+    "text": "Mild, according to an Australian government report. Singapore's parks agency notes a nutty aftertaste.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
@@ -1276,6 +1304,7 @@
     "subject": "finished serving",
     "level": "process",
     "claims": [
+     "nec-heat",
      "nec-bc0",
      "nec-bc-c3",
      "nec-ly0",
@@ -1288,7 +1317,9 @@
     "subject": "finished serving",
     "level": "process",
     "claims": [
+     "nec-t3",
      "nec-ph",
+     "nec-heat",
      "nec-bc0",
      "nec-bc-c1",
      "nec-ly0",
@@ -1300,6 +1331,8 @@
     "subject": "finished serving",
     "level": "process",
     "claims": [
+     "nec-heat",
+     "nec-t3",
      "nec-b",
      "nec-b-w3",
      "nec-b-c3"
@@ -1310,6 +1343,7 @@
     "subject": "finished serving",
     "level": "process",
     "claims": [
+     "nec-heat",
      "nec-grow",
      "nec-ph",
      "nec-ph-w3",
@@ -1319,14 +1353,23 @@
     ]
    },
    {
-    "text": "Powder results disagree, and the pack is a likely reason. At 30 °C, vacuum foil bags kept 89% of the beta-carotene for 8 weeks. Closed vials kept 8% for 42 days. The powders also differed.",
+    "text": "Powder results disagree, and the pack is a likely reason. At 30 °C, vacuum foil bags kept 89% of the beta-carotene for 8 weeks. Closed vials with 10 mg of powder kept 8% for 42 days. The powders also differed.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "vac-pack",
      "vac-0",
      "vac-8",
-     "sp-loss"
+     "sp-loss",
+     "sp-vial"
+    ]
+   },
+   {
+    "text": "Air and light matter. Encapsulated gac oil broke down much less when it was kept cold and away from both. We could read only the abstract.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "fort-air"
     ]
    },
    {
@@ -1396,9 +1439,10 @@
    "duration": "30 days",
    "outcome": "Beta-carotene and vitamin A (retinol) in blood",
    "result": "favorable",
-   "text": "Blood beta-carotene rose more with gac rice, and with synthetic beta-carotene in rice, than with plain rice. Blood vitamin A ended highest with gac. Abstract only. The lead author shares a name with the inventor on a US gac oil patent filed that August.",
+   "text": "Blood beta-carotene rose more with gac rice, and with synthetic beta-carotene in rice, than with plain rice. Blood vitamin A ended highest with gac. Abstract only. The lead author shares a name with the inventor on a US gac oil patent filed in August 2002.",
    "claims": [
     "vu-n",
+    "vu-where",
     "vu-low",
     "vu-gac",
     "vu-powder",
@@ -1419,7 +1463,7 @@
    "duration": "8 weeks",
    "outcome": "Carotenoid score of the skin by light scanner",
    "result": "mixed",
-   "text": "Scores rose by 10,300 with the gac blend and by 10,267 with the other supplement. The maker counts that as a win, since its blend held 40% less. Some readings in the larger group are missing. The patent’s blends hold other fruits too, and patents are not peer reviewed.",
+   "text": "Scores rose by 10,300 with the gac blend and by 10,267 with the other supplement. The maker counts that as a win, since its blend held 40% less. Some readings in the larger group are missing. The patent's blends hold other fruits too, and patents are not peer reviewed.",
    "claims": [
     "pt-n",
     "pt-who",
@@ -1621,7 +1665,7 @@
    ]
   },
   {
-   "text": "Cheaper powders can include skin and yellow pulp and are air dried. Ask which parts of the fruit went in.",
+   "text": "Cheaper powders can include skin and pulp and are air dried. Ask which parts of the fruit went in.",
    "claims": [
     "cheap"
    ]
@@ -1861,7 +1905,7 @@
    "settle": "Read FDA's letter of 10 Sep 2010 and the notice for GRN 346, or ask FDA or the company for copies."
   },
   {
-   "text": "Whether the lowest beta-carotene report, 0.009 mg per gram, is real or a weak extraction. It is 11 times below the next lowest average for fresh aril.",
+   "text": "Whether the two lowest beta-carotene reports, near 0.01 mg per gram, are real or weak extractions. The next lowest average for fresh aril is 0.1 mg per gram.",
    "settle": "HPLC of beta-carotene, with a full extraction, on at least five commercial lots of frozen aril."
   },
   {
@@ -2316,6 +2360,12 @@
    "at": "Results",
    "level": "process"
   },
+  "sp-vial": {
+   "source": "s-spray",
+   "quote": "Gac aril powder (10 mg) produced with an inlet temperature of 160 °C was kept in closed vials",
+   "at": "Methods, shelf life",
+   "level": "process"
+  },
   "sp-half": {
    "source": "s-spray",
    "quote": "9.9, 48.4, and 91.6 days at 25 °C, 10 °C, and 4 °C",
@@ -2628,6 +2678,12 @@
    "at": "Abstract",
    "level": "process"
   },
+  "fort-air": {
+   "source": "s-fortify",
+   "quote": "the degradation was much less when the encapsulated powder was stored at low temperature in the absence of air and light",
+   "at": "Abstract",
+   "level": "process"
+  },
   "na-water": {
    "source": "s-nano",
    "quote": "limited by poor aqueous dispersibility and susceptibility to degradation",
@@ -2662,6 +2718,12 @@
    "source": "s-vuong",
    "quote": "Preschoolers (n = 185) participated in a 30-d controlled supplementation trial",
    "at": "Abstract",
+   "level": "human"
+  },
+  "vu-where": {
+   "source": "s-vuongrec",
+   "quote": "preparation as a source of provitamin A for children in rural Vietnam",
+   "at": "Objective",
    "level": "human"
   },
   "vu-low": {
@@ -3310,7 +3372,7 @@
  },
  "searches": [
   "PubMed: gac, gac fruit, gac aril, xoi gac or Momordica cochinchinensis. 147 records, titles read.",
-  "PubMed: the gac names AND clinical trial publication types. 4 records: the children’s trial, a skin cream trial and two poultry vaccine trials. The cream’s final formula left gac out, and it was not a food, so it is not listed.",
+  "PubMed: the gac names AND clinical trial publication types. 4 records: the children's trial, a skin cream trial and two poultry vaccine trials. The cream's final formula left gac out, and it was not a food, so it is not listed.",
   "ClinicalTrials.gov: gac fruit. 1 record, NCT07623070, one group, no results.",
   "PubMed: the gac names AND (allergy OR anaphylaxis OR poisoning OR toxicity). Disconfirming, for safety. 10 records, none on allergy in people.",
   "PubMed: the gac names AND (high pressure OR extrusion OR cracker OR snack). Disconfirming, for the smoothie and snack. 0 records.",
@@ -3321,6 +3383,7 @@
   "OpenAlex and Europe PMC: gac aril vitamin C and minerals. One vitamin C value found, no mineral values.",
   "Europe PMC: gac AND zeaxanthin. The high reports could not be opened or quoted.",
   "FDA GRAS notice inventory: gac. One notice, GRN 346. The archived letter and notice were tried many times and never opened.",
+  "US federal rules (eCFR search): Momordica, gac fruit, cochinchinensis, Chinese cucumber. Only pesticide, plant import, seed and weed rules came up. Nothing in FDA title 21 names gac.",
   "EU Novel Food status Catalogue, full list of 1,005 entries: Momordica, gac, cochinchinensis. No entry for gac.",
   "USDA FoodData Central branded labels, release 2026-10-29. 1 of 466,727 barcodes names gac.",
   "Web: gac area and output in Vietnam and Thailand, in Vietnamese and English. Local areas only, no national total."

@@ -107,6 +107,17 @@ test('pilot briefs: each of the five prints on one page, saves a sheet and share
   const csv = readFileSync(await file.path(), 'utf8'); expect(csv).toContain('Pilot question'); expect(csv).toContain('https://'); expect(csv.split('\n').length).toBeGreaterThan(18)
 })
 
+test('going back returns to the same place, and every room has its own title', async ({ page }) => {
+  await open(page, ''); await expect(page).toHaveTitle('Origin Five')
+  const card = page.locator('.cabinet li a').nth(9); await card.scrollIntoViewIfNeeded(); await page.mouse.wheel(0, 120); await page.waitForTimeout(300)
+  const name = await card.locator('h3').innerText(); await page.evaluate(() => addEventListener('click', () => { document.documentElement.dataset.y = String(scrollY) }, { capture: true, once: true }))
+  await card.click(); const y = Number(await page.locator('html').getAttribute('data-y')); expect(y).toBeGreaterThan(400)
+  await expect(page).toHaveTitle(`${name} | Origin Five`); await expect.poll(() => page.evaluate(() => scrollY)).toBe(0)
+  await page.goBack(); await expect(page).toHaveTitle('Origin Five')
+  await expect.poll(async () => Math.abs((await page.evaluate(() => scrollY)) - y)).toBeLessThan(4)
+  await page.goForward(); await expect(page.locator('main h1')).toHaveText(name)
+})
+
 test('sharing hands over a link with the product and the priorities in it', async ({ page, context }) => {
   // Phones get the share sheet. Everything else gets the link on the clipboard.
   await page.addInitScript(() => { Object.assign(navigator, { share: (d: { url: string }) => { (window as unknown as { sent: string }).sent = d.url; return Promise.resolve() } }) })

@@ -8,14 +8,14 @@
    "field": "hook, places[0], compounds[0], measurements.vitc-trees",
    "was": "Six trees gave 85 to 25,667 mg of vitamin C per 100 g dry, a 300-fold spread",
    "now": "Hook is now the fake-powder study. The six trees are given as an average of 11,133, and the tree-to-tree spread as fivefold, from a 2024 study",
-   "why": "The paper's stated method cannot detect 85. By our arithmetic its limit is about 2,900 mg per 100 g, so the 300-fold spread is not real.",
+   "why": "The paper's stated method cannot detect 85. By our arithmetic its limit is about 2,900 mg per 100 g, so the low value and the spread built on it cannot be relied on.",
    "severity": "wrong"
   },
   {
    "field": "briefs.sparkling, behavior.taste, unknowns",
    "was": "No published soda recipe and no taste test in a drink",
-   "now": "A carbonated plum drink measured 34.8 mg of vitamin C per 100 mL. 142 people liked its 5.9% sugar version almost as much as a regular soda",
-   "why": "University of Queensland researchers made and tested such a drink. Their paper gives no plum level and no storage test.",
+   "now": "A soda made with the plum held 34.8 mg of vitamin C per 100 mL. At 5.9% sugar, 142 tasters put it close behind a regular soda with 11.5%",
+   "why": "University of Queensland researchers made it and tested it. They give no plum level and no storage test, and the soda also holds Davidson plum.",
    "severity": "wrong"
   },
   {
@@ -36,7 +36,7 @@
    "field": "safety[3]",
    "was": "Fake powder is in circulation, on the word of Swiss reviewers",
    "now": "An Australian study tested 13 powders bought online. Every one supplied from overseas was fake",
-   "why": "The record cited this study second hand and left out its result. It is the biggest buying risk for a US company.",
+   "why": "The record had this study second hand and left out its result. We read the account of the research agency behind it, because the paper would not open. It does not say how many of the 13 came from overseas.",
    "severity": "missing"
   },
   {
@@ -61,6 +61,20 @@
    "severity": "overstated"
   },
   {
+   "field": "briefs.snack.objection",
+   "was": "Dusted on, it puts a sour, bitter taste first",
+   "now": "Not recommended for children, and no baking test found",
+   "why": "The taste point was a guess. The Swiss file calls the powder only slightly sour, and we found no one who has tasted it on a snack.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.pilot, briefs.snack.pilot",
+   "was": "How much vitamin C is left after 12 weeks?",
+   "now": "Is 80% left, is the drink clear, and do people like the snack?",
+   "why": "No answer to the old questions would have stopped the project. US label rules set 80% of the declared amount as the floor for a vitamin that occurs naturally in an ingredient.",
+   "severity": "minor"
+  },
+  {
    "field": "supply[1]",
    "was": "About 50 to 67 tonnes a year in all, by our arithmetic",
    "now": "Published totals conflict, from about 15 tonnes for all of Australia to more than 20 for one alliance",
@@ -76,9 +90,9 @@
   },
   {
    "field": "regulatory[3]",
-   "was": "Australia clears the plum for general food use, filed under frozen puree",
-   "now": "The entry covers the fruit, names no form, and does not settle the status of a powder",
-   "why": "The Australian record has one line for the fruit and says nothing about form.",
+   "was": "Australia and New Zealand treat the plum as a traditional food, listed here as general food use",
+   "now": "They treat the fruit that way. The entry names no form, so it does not settle the status of a powder",
+   "why": "A buyer could have read the old line as covering powder. The entry does not say so.",
    "severity": "overstated"
   },
   {
@@ -97,9 +111,9 @@
   },
   {
    "field": "noHumanEvidence, safety[7]",
-   "was": "No clinical trial of the fruit, powder or extract",
-   "now": "No trial of eating or drinking it. One small trial tested a skin cream",
-   "why": "A 17-person cream trial exists outside PubMed. It says nothing about food.",
+   "was": "PubMed lists no clinical trial of the fruit, powder or extract",
+   "now": "We found no trial of eating or drinking it. One small trial tested a skin cream",
+   "why": "The search had stopped at PubMed. A 17-person cream trial exists outside it, and says nothing about food.",
    "severity": "missing"
   },
   {
@@ -118,7 +132,7 @@
   },
   {
    "field": "measurements.oxalate, measurements.fiber",
-   "was": "Oxalate up to 2,638. Fiber basis not stated",
+   "was": "Oxalate up to 2,638 mg per 100 g dry. Fiber basis not stated",
    "now": "Oxalate up to 2,717, the six-tree average. Fiber is on a dry basis",
    "why": "Both facts are in tables of papers the record already cited.",
    "severity": "minor"
@@ -126,10 +140,11 @@
  ],
  "missed": [
   {
-   "text": "A filtered, carbonated plum drink held 34.8 mg of vitamin C per 100 mL. The paper gives no plum level and no storage test.",
+   "text": "A soda made with this plum held 34.8 mg of vitamin C per 100 mL. It also holds Davidson plum. The paper gives no plum level and no storage test.",
    "claims": [
     "drink-c",
-    "drink-made"
+    "drink-made",
+    "drink-davidson"
    ]
   },
   {
@@ -169,13 +184,13 @@
    ]
   },
   {
-   "text": "Three commercial powders had a water activity of 0.14 to 0.17. Swiss reviewers lacked that figure for the product they assessed.",
+   "text": "Commercial plum powders and blends were very dry, with water activity reported at 0.14 to 0.17. Swiss reviewers lacked that figure for the product they assessed.",
    "claims": [
     "aw",
     "ch-micro"
    ]
   }
  ],
- "doubt": "A US buyer cannot assume a powder is Kakadu plum. In the one study we found, every powder supplied from overseas was fake. Genuine powder still does nothing here that ascorbic acid does not do at an exact dose, and nobody has published a storage test in any of the three products.",
+ "doubt": "A US buyer cannot assume a powder is Kakadu plum. In the one test we found, every powder supplied from overseas was fake, though the account we could open does not say how many that was. Plain ascorbic acid gives the same vitamin C at an exact dose, and we found no storage test in any of the three products.",
  "verdict": "weaker than claimed"
 }

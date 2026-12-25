@@ -1,7 +1,7 @@
 """Citrus australasica F.Muell. One pink-fleshed fruit on its thorny twig, with spilled vesicles.
 Section: lengthwise cut through the axis, vesicles in place."""
 from atelier import *
-FRAME = (0.0, 0.72, 10.6, 1.2)
+FRAME = (-0.06, 0.72, 11.0, 1.2)
 PROF = [(-4.3, 0), (-4.18, 0.30), (-3.6, 0.80), (-2.2, 1.08), (0, 1.17), (2.0, 1.07), (3.3, 0.80), (3.95, 0.46), (4.25, 0.20), (4.38, 0)]
 R0, T0 = rot(0, 0, -40), (0.25, -0.55, 1.16)  # hangs from its stalk, upper left
 

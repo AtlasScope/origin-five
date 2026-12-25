@@ -11,6 +11,7 @@ import { Shell } from './ui/Shell'
 import { Atlas } from './pages/Atlas'
 import type { BriefId } from './engine/types.ts'
 import { useRoute } from './router'
+import { remember } from './ui/place'
 
 const load = { plant: () => import('./pages/Exhibit'), ranking: () => import('./pages/Ranking'), draft: () => import('./pages/Draft'), pilot: () => import('./pages/Pilot'), method: () => import('./pages/Method') }
 const ExhibitPage = lazy(() => load.plant().then((m) => ({ default: m.ExhibitPage }))), Ranking = lazy(() => load.ranking().then((m) => ({ default: m.Ranking })))
@@ -30,4 +31,5 @@ function Page() {
     default: return <div className="wrap"><h1>Nothing hangs here</h1><p><a href="#/">Back to the atlas</a></p></div>
   }
 }
+remember()
 createRoot(document.getElementById('root')!).render(<StrictMode><Shell><Suspense fallback={<div className="wait" />}><Page /></Suspense></Shell></StrictMode>)

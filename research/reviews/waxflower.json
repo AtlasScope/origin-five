@@ -1,0 +1,102 @@
+{
+  "id": "waxflower",
+  "date": "2026-12-25",
+  "claimsChecked": 83,
+  "sourcesOpened": 34,
+  "changes": [
+    {
+      "field": "tradition[0]",
+      "was": "Warndu, now an Indigenous-owned food company, says the same",
+      "now": "The breeder and Warndu found none, but both wrote of the flowers. Warndu says the leaves have flavored food, without saying by whom",
+      "why": "Warndu's sentence is about the flowers, and in the same breath it says the leaves have been used to flavor food. Reading it as a second, independent 'no' overstated it. The food agency, which does cover leaves and stems, carries the point.",
+      "severity": "overstated"
+    },
+    {
+      "field": "safety: Newly found compounds",
+      "was": "Two strongly held back drug-resistant bacteria in lab dishes",
+      "now": "Adds a second 2025 paper where one compound lowered blood sugar in animals, and FDA's question about such effects",
+      "why": "FDA asked the gin maker to confirm the leaf causes no non-nutritive physiological effects. Its literature review reported none, but a paper published a year earlier reports one in vivo. The record had only the antibacterial paper.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety: Florist stems are not food",
+      "was": "A 1996 study tried 13 insecticides on this flower to see if they harmed the stems",
+      "now": "Adds that papers on this crop call iprodione a fungicide commonly used against its gray mold, which is the residue found in every food lot",
+      "why": "The record kept the fungicide residue and the florist trade in separate entries. A 1999 paper on this exact crop names iprodione as the standard treatment, which is the likely source of the 15 and 31 mg/kg found in the 2022 lots.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.processing[1], unknowns[3].settle",
+      "was": "The notice explains neither. Settle it by distilling the leaf beside a blank run",
+      "now": "A blank control spirit was run, and the notice does not report what it held. Settle it by publishing that blank",
+      "why": "The notice and the amendment both say a blank control cane spirit was analyzed. Its numbers were never published, so the limonene gap may already be answered in data FDA did not receive.",
+      "severity": "missing"
+    },
+    {
+      "field": "supplyFacts.usGrown",
+      "was": "true",
+      "now": "false",
+      "why": "The record counts only leaf sold as food, which it traces to Australia alone, and says it found no US grower selling the leaf as food. The 568 US acres are a bouquet crop. Points do not change today, but the flag would have raised Supply to 4 the moment a tonnage was added.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.snack.use",
+      "was": "No amount is published",
+      "now": "No weight is published. One chef's recipe uses 4 teaspoons of the leaf in a citrus caramel",
+      "why": "A published cookbook recipe gives a culinary amount. It is spoons, not grams, and a sauce, not a snack, so the serving stays null, but the flat claim was wrong.",
+      "severity": "overstated"
+    },
+    {
+      "field": "supply[1] and a new supply[2]",
+      "was": "In 2023 its page promised year-round supply. Warndu closed its shop in 2025",
+      "now": "Adds that we could not confirm the year-round supply, and that a garden centre still sells the kitchen variety as a 25 g dried herb",
+      "why": "The record left the impression that food-grade retail ended with Warndu. Retail packs of the named kitchen variety still exist, and they are a different variety from the one FDA's data describes.",
+      "severity": "missing"
+    },
+    {
+      "field": "searches",
+      "was": "Prose summaries, of which one could be rerun by the search checker",
+      "now": "The same searches written as queries, of which seven rerun",
+      "why": "Every count reproduced exactly, so nothing was overstated, but only one of them could be checked by machine. No search was deleted.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "A June 2025 paper reports that a compound from the plant's shoots lowered blood sugar in vitro and in vivo by blocking an enzyme. The gin maker's July 2026 answer to FDA said no non-nutritive physiological effects of this species were reported in the literature.",
+      "claims": [
+        "hypoglycemic",
+        "no-effects"
+      ]
+    },
+    {
+      "text": "Iprodione is not an incidental residue. A 1999 trial on harvested Geraldton waxflower names it as the fungicide commonly used against gray mold on this crop, so the residue comes with the way the flower is grown and shipped.",
+      "claims": [
+        "iprodione-flower",
+        "iprodione"
+      ]
+    },
+    {
+      "text": "A chef's cookbook recipe uses 4 teaspoons of the leaf in a citrus caramel, and its own note offers shredded makrut lime leaf as the substitute. That is the first published amount outside gin, and the plainest statement that a common leaf can replace it.",
+      "claims": [
+        "recipe-dose",
+        "recipe-swap"
+      ]
+    },
+    {
+      "text": "A blank control cane spirit was distilled and analyzed alongside the five test gins. The notice reports no result for it, which is why the limonene and myrcene gap stays open.",
+      "claims": [
+        "blank-control"
+      ]
+    },
+    {
+      "text": "The kitchen variety has a name and is sold at retail as Jambinu Zest. The five lots FDA reviewed were Raspberry ripple, an ornamental variety, so the published composition is not the plant a food buyer would be sold.",
+      "claims": [
+        "jambinu-name",
+        "lots"
+      ]
+    }
+  ],
+  "doubt": "Every number in this record comes from one company's file for a use in which the leaf never reaches the glass: it is steeped, distilled off and left in the still. A soda, smoothie or snack would feed people the leaf itself, at dozens of times the gin level, with no toxicology study of any part of this plant and no published composition for the variety a food buyer would actually be sold.",
+  "verdict": "stands after correction"
+}

@@ -352,7 +352,7 @@
   {
    "id": "vitc-drink",
    "what": "Vitamin C in a carbonated plum drink",
-   "form": "filtered prototype with 5.9% added sugar; plum level not given",
+   "form": "filtered prototype, 5.9% added sugar, also holds Davidson plum",
    "subject": "finished serving",
    "min": null,
    "max": null,
@@ -365,7 +365,8 @@
    "claims": [
     "drink-c",
     "drink-made",
-    "drink-sugar"
+    "drink-sugar",
+    "drink-davidson"
    ]
   },
   {
@@ -500,7 +501,7 @@
   {
    "id": "aw",
    "what": "Water activity",
-   "form": "three commercial plum powders",
+   "form": "commercial plum powders, read as a group with blends",
    "subject": "whole food",
    "min": 0.14,
    "max": 0.17,
@@ -508,7 +509,7 @@
    "unit": "other",
    "unitText": "aw, on a scale of 0 to 1",
    "basis": "as sold",
-   "n": "3 powders",
+   "n": "3 powders and 4 blends",
    "method": "Water activity meter at 25 °C",
    "year": 2023,
    "claims": [
@@ -764,7 +765,7 @@
   {
    "topic": "Oxalate and kidney stones",
    "severity": "limit",
-   "text": "Half a gram holds about 7 to 13 mg of oxalate. Swiss reviewers say usual portions of spinach or rhubarb give more. A 2020 paper cites advice to keep people with kidney stones under 40 to 50 mg a day. High vitamin C intake can also raise oxalate in urine.",
+   "text": "Half a gram holds about 7 to 14 mg of oxalate. Swiss reviewers say usual portions of spinach or rhubarb give more. A 2020 paper cites advice to keep people with kidney stones under 40 to 50 mg a day. High vitamin C intake can also raise oxalate in urine.",
    "claims": [
     "ox-half",
     "ox-less",
@@ -796,7 +797,7 @@
   {
    "topic": "Fake powder",
    "severity": "watch",
-   "text": "An Australian study tested 13 powders bought online. Every one supplied from overseas was fake. A growers' alliance gave the genuine samples, so it has a stake. Buy from a named harvest, and have the lot tested for isotopes, elements and added synthetic vitamin C.",
+   "text": "An Australian study tested 13 powders bought online. Every one supplied from overseas was fake. The account we could open does not say how many that was. A growers' alliance supplied the genuine samples. Buy from a named harvest. Test each lot for origin and added vitamin C.",
    "claims": [
     "fake-13",
     "fake-all",
@@ -818,7 +819,7 @@
   {
    "topic": "Cell tests",
    "severity": "note",
-   "text": "In dish tests, three plum powders halved liver cell survival at 1.1 to 8.5 mg per mL, against 55.4 for blueberry. In gut cells the two fruits scored alike. The authors advise blends for children, middle-aged and elderly people. Dish tests do not show harm in people.",
+   "text": "In dish tests, three plum powders halved liver cell survival at 1.1 to 8.5 mg per mL, against 55.4 for blueberry. In gut cells, blueberry fell within the plum range. The authors advise blends for children, middle-aged and elderly people. Dish tests do not show harm in people.",
    "claims": [
     "cell-what",
     "cell-1",
@@ -917,7 +918,7 @@
    ]
   },
   {
-   "text": "Published totals conflict. A 2018 news report put all of Australia at about 15 tonnes a year. A federal research body says the alliance alone picked more than 20 tonnes in 2018-19 and makes up 30 to 40% of national output.",
+   "text": "Published totals conflict. A 2018 news report put the whole Australian wild harvest at about 15 tonnes a year. A federal research body says one alliance picked more than 20 tonnes in 2018-19 and makes up 30 to 40% of national output.",
    "claims": [
     "news-15",
     "crop-1819",
@@ -1021,10 +1022,11 @@
    },
    "function": {
     "grade": "B",
-    "text": "A carbonated plum drink measured 34.8 mg of vitamin C per 100 mL, about 125 mg in 360 mL. Its plum level is not given. Half a gram of commercial powder holds 59 to 150 mg, or 65 to 167% of the Daily Value. Powder milled with the seed held about 32 mg. It adds no useful color.",
+    "text": "A soda made with this plum and Davidson plum held 34.8 mg of vitamin C per 100 mL, about 125 mg in 360 mL. Neither fruit level is given. Half a gram of commercial powder holds 59 to 150 mg, or 65 to 167% of the Daily Value. Powder milled with the seed held about 32 mg. It adds no useful color.",
     "claims": [
      "drink-c",
      "drink-made",
+     "drink-davidson",
      "ch-old",
      "ch-spec",
      "ch-half",
@@ -1058,12 +1060,13 @@
     ]
    },
    "objection": {
-    "text": "Plain ascorbic acid gives a clear drink the same vitamin C at an exact dose, with no oxalate, grit or bitterness of its own. The plum's edge is its origin, and every powder supplied from overseas in an Australian study was fake.",
+    "text": "Plain ascorbic acid gives a clear drink the same vitamin C at an exact dose, with no oxalate, grit or bitterness of its own. The plum's edge is its origin. That fails if the powder is fake, or if Aboriginal owners are not paid and credited.",
     "claims": [
      "ox-serve",
      "ch-sieve",
      "tart-bitter",
-     "fake-all"
+     "fake-all",
+     "failed"
     ]
    },
    "alternative": "Ascorbic acid for an exact dose in a clear drink. Acerola if the vitamin C has to come from fruit.",
@@ -1220,7 +1223,7 @@
    "settle": "A triangle test at 0.25, 0.5 and 1 g per serving."
   },
   {
-   "text": "Whether plum powder on sale in the US is genuine. No US sample was tested in anything we found.",
+   "text": "Whether plum powder on sale in the US is genuine. The account we could open of the 13-powder test does not say how many came from overseas, or from which countries.",
    "settle": "Isotope and element tests on the lot, against samples from a named grower group."
   }
  ],
@@ -2112,7 +2115,7 @@
   },
   "taste-142": {
    "source": "tasting",
-   "quote": "The results from 142 consumers reveal the full sugar soft drink (11.5% sugar) had the highest acceptability, closely followed by the low sugar novel formulation (5.9% sugar)",
+   "quote": "consumer acceptability of five carbonated beverages … The results from 142 consumers reveal the full sugar soft drink (11.5% sugar) had the highest acceptability, closely followed by the low sugar novel formulation (5.9% sugar)",
    "at": "Abstract",
    "level": "sensory"
   },

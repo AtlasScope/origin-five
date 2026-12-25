@@ -100,7 +100,7 @@ def berry(c, az, L=2.7, D=1.56, cut=False, tilt=0, seed=0, scar=-48, ripe=1.0, t
     loc = at(TH, AN); P = put(loc); n = normals(P, wrap_v=not cut); n = n * np.sign((n * (P - c)).sum(-1).mean()); mott = fbm(loc + seed * 3.1, 0.9, 3)
     k = mix('#b00a0f', '#8a0713', clamp(0.45 + 1.0 * mott)); k = over(k, '#c8310f', 0.55 * smooth(0.55, 0.12, TH) + 0.20 * smooth(0.2, 0.6, mott)); f1, _, i = worley(loc + seed, 8.0, 3); k = over(k, '#e8786a', 0.50 * smooth(0.17, 0.07, f1))
     if ripe < 1: g = mix('#4f7029', '#7d9440', clamp(0.5 + mott)); g = over(g, '#a8b765', 0.6 * smooth(0.13, 0.05, f1)); t = clamp(ripe * 1.30 - 0.30 + (ripe > 0) * (0.45 * mott + 0.10 * np.cos(TH))); k = over(over(g, '#c4570f', smooth(0.15, 0.55, t)), k, smooth(0.45, 1.0, t))
-    ns = normals(put(at(TH, AN, 0.0, 0.0)), wrap_v=not cut); ns = ns * np.sign((ns * (P - c)).sum(-1).mean()); sp = np.einsum('ijk,k->ij', ns, HALF) + 0.004 * noise(loc, 1.6, 6) + 0.005 * noise(loc * (0.7, 6, 6), 1.0, 7); k = over(k, '#d2352b' if ripe > 0.5 else '#9db35a', 0.55 * smooth(0.80, 0.97, sp)); k = over(k, '#fce9df', 0.90 * smooth(0.976, 0.996, sp)); back = smooth(0.42, 0.10, n[..., 2]) * smooth(0.35, 0.95, n[..., 0] * 0.66 - n[..., 1] * 0.75); k = over(k, '#d0555a' if ripe > 0.5 else '#a3b368', 0.30 * back)
+    ns = normals(put(at(TH, AN, 0.0, 0.0)), wrap_v=not cut); ns = ns * np.sign((ns * (P - c)).sum(-1).mean()); sp = np.einsum('ijk,k->ij', ns, HALF) + 0.004 * noise(loc, 1.6, 6) + 0.008 * noise(loc * (0.8, 7, 7), 1.0, 7) + 0.005 * noise(loc, 13.0, 8); k = over(k, '#d2352b' if ripe > 0.5 else '#9db35a', 0.55 * smooth(0.80, 0.97, sp)); k = over(k, '#fce9df', 0.90 * smooth(0.976, 0.996, sp)); back = smooth(0.42, 0.10, n[..., 2]) * smooth(0.35, 0.95, n[..., 0] * 0.66 - n[..., 1] * 0.75); k = over(k, '#d0555a' if ripe > 0.5 else '#a3b368', 0.30 * back)
     out = [surface(lambda A, B: (P[..., 0], P[..., 1], P[..., 2]), nu, m, lambda A, B, _: k, close_v=not cut, tag=tag, gloss=0.74)]
     # calyx: a small brown cup with five blunt lobes, hugging the very base
     reach = lambda a: 0.23 + 0.13 * sepal(a, seed); lift = lambda t: 0.050 * (1 - t) ** 0.6 + 0.016
@@ -121,9 +121,9 @@ def halfface(put, L, D, seed, tag, nu):
     def col(U, V, P):
         d, q = fn.d, fn.q; fib = noise(np.stack([np.cos(fn.an) * 9, np.sin(fn.an) * 9, fn.e * 1.6 + seed], -1), 1.0, 2) * 0.6 + noise(np.stack([np.cos(fn.an) * 22, np.sin(fn.an) * 22, fn.e * 2.4 + seed], -1), 1.0, 4) * 0.4
         f1, f2, _ = worley(q + 0.08 * fbm(q, 3.0, 2)[..., None], 6.0, 5); cell = smooth(0.20, 0.02, f2 - f1); w = d + 0.018 * noise(q, 2.2, 9)
-        k = ramp(w, [(0, '#960a10'), (SKIN, '#a40e13'), (SKIN * 1.35, '#c9504a'), (SKIN * 1.35 + 0.035, '#e2a497'), (SKIN * 1.35 + 0.085, '#eccfc0'), (0.18, '#f0e2d3'), (0.24, '#e9dac9'), (0.30, '#d3b9a5'), (0.36, '#a98672')]); k = over(k, '#d3b09c', 0.42 * clamp(0.20 + 1.3 * fib) * smooth(0.06, 0.13, d)); k = over(k, '#fffaf0', 0.30 * cell * smooth(0.08, 0.14, d) * smooth(0.32, 0.26, d))
+        k = ramp(w, [(0, '#960a10'), (SKIN, '#a40e13'), (SKIN * 1.35, '#c64a45'), (SKIN * 1.35 + 0.035, '#dc988b'), (SKIN * 1.35 + 0.085, '#e6c3b4'), (0.18, '#ead5c6'), (0.24, '#e2cbbb'), (0.30, '#c6a593'), (0.36, '#8f6a57')]); k = over(k, '#c99f8c', 0.55 * clamp(0.15 + 1.5 * fib) * smooth(0.06, 0.13, d)); k = over(k, '#fff6ea', (0.42 * cell + 0.55 * smooth(0.15, 0.65, noise(q, 3.4, 15))) * smooth(0.08, 0.14, d) * smooth(0.32, 0.24, d))
         g = 0 * d
-        for c0, wd, dd in ((118, 0.30, 0.125), (146, 0.12, 0.150), (-52, 0.22, 0.130), (-24, 0.10, 0.160), (62, 0.10, 0.135)): t = (np.arctan2(q[..., 1] / D, q[..., 0] / L) - rad(c0) + math.pi) % TAU - math.pi; g = np.maximum(g, gauss(t, wd) * gauss(d - dd - 0.02 * noise(q, 3.0, 13), 0.017))
+        for c0, wd, dd in ((118, 0.30, 0.125), (146, 0.12, 0.150), (-52, 0.22, 0.130), (-24, 0.10, 0.160), (62, 0.10, 0.135)): t = (np.arctan2(q[..., 1] / D, q[..., 0] / L) - rad(c0) + math.pi) % TAU - math.pi; g = np.maximum(g, gauss(t, wd) * gauss(d - dd - 0.02 * noise(q, 3.0, 13), 0.021))
         k = over(k, '#ffffff', 0.90 * smooth(0.40, 0.95, g + 0.25 * noise(q, 7.0, 3))); return over(k, '#b98f6a', 0.55 * gauss(q[..., 1] + 0.02 * np.sin(q[..., 0] * 9), 0.030) * smooth(-0.36 * L, -0.42 * L, q[..., 0]) * smooth(0.02, 0.06, d))
     return surface(fn, nu, 260, col, tag=tag + 'cut', gloss=0.45)
 
@@ -170,10 +170,10 @@ FRUIT = [  # center x y z, azimuth, length, diameter, tilt, ripeness, cut in the
 def fruit(cut):
     out = []
     for k, (x, y, z, az, L, D, tilt, ripe, can, sc, u) in enumerate(FRUIT):
-        out += berry((x, y, z), az, L, D, cut and can, tilt, k * 0.7 + 1, sc, ripe, f'berry{k}'); a = rad(az); b = np.array([x - math.cos(a) * L / 2, y - math.sin(a) * L / 2, z]); m = at(u); w = 0.6 + 0.4 * D / 1.7; d = (b - m) * (1, 1, 0); e = b + 0.10 * np.array([math.cos(a), math.sin(a), 0])
+        out += berry((x, y, z), az, L, D, cut and can, tilt, k * 0.7 + 1, sc, ripe, f'berry{k}'); a = rad(az); b = np.array([x - math.cos(a) * L / 2, y - math.sin(a) * L / 2, z]); m = at(u); w = 0.6 + 0.4 * D / 1.7; d = (b - m) * (1, 1, 0); e = b + (0.02 if cut and can else 0.10) * np.array([math.cos(a), math.sin(a), 0])
         def col(U, V, P): c = over(mix('#7d6442', '#9a7a4c', smooth(0.1, 0.5, U)), '#c0a271', 0.45 * smooth(0.05, 0.5, fbm(P, 6.0, 3))); return c if ripe > 0.5 else over(c, '#8f9350', 0.6)
         s = tube([m - (0, 0, 0.05), m + d * 0.38 + (0, 0, (z - m[2]) * 0.10), m + d * 0.72 + (0, 0, (z - m[2]) * 0.55), b, e], lambda q, w=w: (0.092 + 0.040 * smooth(0.45, 0.10, q) + 0.028 * smooth(0.6, 0.9, q)) * w, 70, 24, col, f'stalk{k}')
-        if cut and can: lid = s['v'][:, 2] > z; s = clamp_to_plane(s, z); s['c'] = np.where(lid[:, None], hexrgb('#d9c79a'), s['c'])         # the knife went through the end of the stalk too
+        if cut and can: lid = s['v'][:, 2] > z; s = clamp_to_plane(s, z); s['c'] = np.where(lid[:, None], hexrgb('#ccb283'), s['c'])         # the knife went through the end of the stalk too
         out.append(s)
     return out
 
