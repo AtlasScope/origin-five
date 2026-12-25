@@ -36,16 +36,17 @@ export function Knife({ id, whole, section, className = '' }: { id: string; whol
   useEffect(() => { const f = () => again((n) => n + 1); addEventListener('press-restart', f); return () => removeEventListener('press-restart', f) }, [])
   useEffect(() => {
     const press = Press.get(); let live = true; if (!press) { setFailed(true); return }
-    const q = s.current; q.a = q.b = null; q.p = reducedMotion() ? 1 : 0
-    press.maps(`${id}-whole`).then((a) => {
+    const q = s.current, whole = press.hold(`${id}-whole`); let inside = { drop: () => {} }; q.a = q.b = null; q.p = reducedMotion() ? 1 : 0
+    whole.ready.then((a) => {
       if (!live) return; q.a = a; q.t0 = performance.now(); wake()
-      return press.maps(`${id}-section`).then((b) => {
+      const h = press.hold(`${id}-section`); inside = h
+      return h.ready.then((b) => {
         if (!live) return; q.b = b; wake()
         // A short first cut shows what the plate can do, then the hand takes over.
         if (!reducedMotion() && q.hint) setTimeout(() => { if (live && q.hint && q.to === 0) to(0.36) }, 1500)
       })
     }).catch(() => live && setFailed(true))
-    return () => { live = false; cancelAnimationFrame(q.raf); q.raf = 0 }
+    return () => { live = false; whole.drop(); inside.drop(); q.a = q.b = null; cancelAnimationFrame(q.raf); q.raf = 0 }
   }, [id, round]) // eslint-disable-line
   useEffect(() => { if (size) wake() }, [size?.w]) // eslint-disable-line
 

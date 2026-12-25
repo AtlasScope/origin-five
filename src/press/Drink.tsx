@@ -24,10 +24,10 @@ export function Drink({ brief, hex, depth, alt }: { brief: BriefId; hex: string;
   useEffect(() => { const f = () => again((n) => n + 1); addEventListener('press-restart', f); return () => removeEventListener('press-restart', f) }, [])
   useEffect(() => {
     const press = Press.get(), q = s.current; let live = true; if (!press) { setFailed(true); return }
-    q.maps = null
+    q.maps = null; let drop = () => {}
     // The print develops when the reader reaches it, not while it is off screen.
-    const o = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { o.disconnect(); press.maps(name).then((m) => { if (live) { q.maps = m; q.t0 = performance.now(); q.p = 0; wake() } }).catch(() => live && setFailed(true)) } }, { rootMargin: '80px 0px' })
-    o.observe(box.current!); return () => { live = false; o.disconnect(); cancelAnimationFrame(q.raf); q.raf = 0 }
+    const o = new IntersectionObserver((e) => { if (e.some((x) => x.isIntersecting)) { o.disconnect(); const w = box.current?.clientWidth ?? 999, h = press.hold(name, w < 260 && w * dpr() < 900); drop = h.drop; h.ready.then((m) => { if (live) { q.maps = m; q.t0 = performance.now(); q.p = 0; wake() } }).catch(() => live && setFailed(true)) } }, { rootMargin: '80px 0px' })
+    o.observe(box.current!); return () => { live = false; drop(); q.maps = null; o.disconnect(); cancelAnimationFrame(q.raf); q.raf = 0 }
   }, [name, round]) // eslint-disable-line
   useEffect(() => { wake() }, [hex, depth, size?.w]) // eslint-disable-line
   return <div ref={box} className="plate drink" style={{ aspectRatio: `${info.w} / ${info.h}` }} role="img" aria-label={alt}>{failed ? <FlatPlate name={name} info={info} dye={{ hex, depth }} /> : <canvas ref={cv} />}</div>

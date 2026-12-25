@@ -209,7 +209,7 @@
  "compounds": [
   {
    "name": "Cyanidin 3-glucoside",
-   "job": "The red to purple pigment. It made up 83% to 93% of the red pigment in 30 Polish-grown varieties.",
+   "job": "The red to purple pigment. It made up 83% to 93% of the red pigment in 30 varieties and breeding lines.",
    "pubchemCid": 441667,
    "signature": true,
    "claims": [
@@ -219,7 +219,7 @@
   },
   {
    "name": "Loganic acid",
-   "job": "The largest of its iridoids in most samples, 35 to 182 mg per 100 g fresh. Not one of the three named as bitter.",
+   "job": "An iridoid, at 35 to 182 mg per 100 g fresh. It is not one of the three named as bitter.",
    "pubchemCid": 89640,
    "signature": false,
    "claims": [
@@ -351,7 +351,7 @@
    "typical": null,
    "unit": "mg/100 g",
    "basis": "fresh",
-   "n": "30 varieties and breeding lines",
+   "n": "29 varieties and breeding lines",
    "method": "HPLC-PDA",
    "year": 2017,
    "claims": [
@@ -375,6 +375,7 @@
    "claims": [
     "bit-3",
     "bit-scale",
+    "bit-panel",
     "bit-orchard"
    ]
   },
@@ -465,11 +466,10 @@
    "unit": "mg/100 g",
    "basis": "fresh",
    "n": "Lowest of 11 varieties, highest of 3 others",
-   "method": "Three labs, by HPLC or a color test",
+   "method": "HPLC (low end) and a color test (high end)",
    "year": 2023,
    "claims": [
     "vc-low",
-    "vc-cz",
     "vc-high"
    ]
   },
@@ -854,7 +854,7 @@
     ]
    },
    {
-    "text": "Baked goods turn dark. Cookies made with haskap or chokeberry extract were the darkest of their set, with a blue-violet shade.",
+    "text": "Baking gives a dark result. Cookies made with haskap or chokeberry extract were the darkest of their set, with a blue-violet shade.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -869,12 +869,14 @@
     "level": "sensory",
     "claims": [
      "bit-3",
+     "bit-names",
+     "bit-panel",
      "bit-orchard",
      "bit-scale"
     ]
    },
    {
-    "text": "One team traced the bitterness to three iridoids: 7-ketologanin, sweroside and loganin. Another pointed to flavonoids and amino acids. Wild types were the most bitter of 16.",
+    "text": "One team traced the bitterness to three iridoids: 7-ketologanin, sweroside and loganin. Another listed flavonoids and amino acids as likely causes. Wild types were the most bitter of 16.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
@@ -1059,10 +1061,12 @@
    "duration": "6 days, plus doses on test day",
    "outcome": "5 km run time and time to exhaustion on a treadmill",
    "result": "favorable",
-   "text": "Compared with placebo, the haskap group cut 20.9 seconds from its 5 km time and ran 20 seconds longer in a test to exhaustion (both p < 0.05). No stomach trouble was reported. Haskapa, the company that sold the powder, was a partner in the study.",
+   "text": "Compared with placebo, the haskap group cut 20.9 seconds from its 5 km time and ran 20 seconds longer in a test to exhaustion (both p < 0.05). No stomach trouble was reported. Haskapa, which sells this powder, helped fund the study.",
    "claims": [
     "run-n",
     "run-design",
+    "run-random",
+    "run-powder",
     "run-days",
     "run-dose",
     "run-antho",
@@ -1128,8 +1132,9 @@
   {
    "topic": "Poisonous look-alikes",
    "severity": "limit",
-   "text": "Other honeysuckles are not food. A Finnish study of plant poisonings in children ties honeysuckle to heavy stomach symptoms and muscle cramps. It does not name the species. Buy named haskap varieties from a farm, never foraged berries.",
+   "text": "Berries of other honeysuckles can make people ill. A Finnish study of plant poisonings in children lists honeysuckle among the worst, with heavy stomach symptoms and muscle cramps. It does not name the species. Buy named haskap varieties, never foraged berries.",
    "claims": [
+    "lookalike2",
     "lookalike"
    ]
   },
@@ -1216,15 +1221,16 @@
   {
    "market": "EU",
    "form": "frozen",
-   "use": "Fresh and frozen berries, no maximum level",
+   "use": "Fresh and frozen berries, conditions of use not specified",
    "status": "listed",
    "cite": "Commission Implementing Regulation (EU) 2018/1991",
    "briefs": [],
-   "text": "Authorized in December 2018 as a traditional food from Japan. No EU country or food safety agency raised a safety objection. It covers fresh and frozen berries. It does not describe juice, powder or extract.",
+   "text": "Authorized in December 2018 as a traditional food from Japan. Neither the EU countries nor its food safety agency raised a safety objection. It covers fresh and frozen berries. It does not describe juice, powder or extract.",
    "claims": [
     "eu-history",
     "eu-safe",
-    "eu-form"
+    "eu-form",
+    "eu-use"
    ]
   }
  ],
@@ -1237,7 +1243,7 @@
    ]
   },
   {
-   "text": "China plants the most. Experts there put it near 5,000 hectares by 2022, and over 90% of the fruit is frozen or processed. We found no official harvest figure.",
+   "text": "China has the largest area we found. Experts put it near 5,000 hectares by 2022, and over 90% of the fruit is frozen or processed. We found no official harvest figure.",
    "claims": [
     "cn-area",
     "cn-frozen"
@@ -1269,12 +1275,12 @@
    "text": "Fresh berries do not keep. In one study, shelf life at 4 °C ran from 5 to 26 days, and later picking shortened it. Plan on frozen fruit, juice or powder.",
    "claims": [
     "shelf-long",
-    "shelf-early",
-    "shelf-short"
+    "shelf-short",
+    "shelf-rule"
    ]
   },
   {
-   "text": "Picking is slow. By hand it ran at 1.45 kg an hour in a Japanese test, and new tools raised it to 10.36 kg at most. US growers who shake the bushes get softer fruit that suits freezing.",
+   "text": "Picking is slow. By hand it ran at 1.45 kg an hour in a Japanese test, and new tools raised it to 10.36 kg at most. US growers who shake the bushes get less intact fruit, which suits frozen sales.",
    "claims": [
     "pick-rate",
     "us-shake"
@@ -1455,18 +1461,18 @@
     ]
    },
    "handling": {
-    "text": "It sours dough. With 10% whole dried berries, sourdough had a pH of 3.62 against 4.36 for plain. Another team says dried pomace should not pass 2% of the flour, because crumb and liking suffer. We found no extruded haskap snack.",
+    "text": "It sours dough. With 10% whole dried berries, sourdough had a pH of 3.62 against 4.36 for plain. Another team says dried pomace should not pass 2% of the flour, because more made the bread firmer and less liked. We found no extruded haskap snack.",
     "grade": "C",
     "claims": [
      "bread-ph",
      "bread-ph0",
      "bread-level",
      "pomace-2",
-     "pomace-3"
+     "pomace-why"
     ]
    },
    "objection": {
-    "text": "Heat takes most of the red, which is the reason to buy it. What stays is sourness, and citric acid gives that more simply.",
+    "text": "In drying tests heat took most of the red, which is the main reason to buy it. What stays is sourness, and citric acid gives that more simply.",
     "claims": [
      "dry-loss",
      "dry-hours",
@@ -1696,7 +1702,7 @@
   "jp-loss": {
    "source": "iburi",
    "quote": "１９６０年代から、苫小牧港と … 臨海工業地帯の建設で、ハスカップの … 自生地の多くが消えていきました",
-   "at": "First page",
+   "at": "First page. The quote starts with the 1960s",
    "level": "history"
   },
   "pl-farm": {
@@ -1726,12 +1732,12 @@
   "jp-farm": {
    "source": "jf",
    "quote": "昭和52年に美唄市において、昭和53年に千歳市において始まった",
-   "at": "Section 1.2",
+   "at": "Section 1.2. Showa 52 and 53 are 1977 and 1978",
    "level": "history"
   },
   "jp-move": {
    "source": "iburi",
-   "quote": "苫小牧市民は、ハスカップの保護 … 活動を行い、多くのハスカップが他の場",
+   "quote": "苫小牧市民は、ハスカップの保護 … 活動を行い、多くのハスカップが他の場 … 所へ移植されていきました",
    "at": "First page",
    "level": "history"
   },
@@ -1819,6 +1825,12 @@
    "at": "Table 2",
    "level": "composition"
   },
+  "bit-panel": {
+   "source": "bitter3",
+   "quote": "The sensory panel was composed of 15 members (8 females and 7 males, aged 25–45 years) and underwent specialized bitterness recognition training",
+   "at": "Sensory evaluation of bitter taste levels",
+   "level": "sensory"
+  },
   "dm-low": {
    "source": "eleven",
    "quote": "‘Kalinka’ | 3.24 ± 0.01 a | 12.89 ± 0.07 a",
@@ -1859,12 +1871,6 @@
    "source": "eleven",
    "quote": "the contents of ascorbic acid varied from 14.55 ± 0.30 to 53.58 ± 0.45 mg/100 g with an average of 34.26 ± 0.25 mg/100 g",
    "at": "Section 2.4",
-   "level": "composition"
-  },
-  "vc-cz": {
-   "source": "minerals",
-   "quote": "L-KL-20 | ascorbic Acid (mg/100 g) | 186.61 ± 8.7",
-   "at": "Table 1",
    "level": "composition"
   },
   "vc-high": {
@@ -1917,7 +1923,7 @@
   },
   "shop-juice": {
    "source": "shopjuice",
-   "quote": "The total anthocyanins content in fruit juice was none detected-1664 mg/L, with the highest content in blue honeysuckle juice.",
+   "quote": "the 11 not from concentrated fruit juices on the market … The total anthocyanins content in fruit juice was none detected-1664 mg/L, with the highest content in blue honeysuckle juice.",
    "at": "Abstract",
    "level": "composition"
   },
@@ -1954,7 +1960,7 @@
   "eu-comp": {
    "source": "eu",
    "quote": "Carbohydrates: 12,8 % Fibre: 2,1 % Lipids: 0,6 % Proteins: 0,7 % Ash: 0,4 % Water: 85,5 %",
-   "at": "Annex, typical composition",
+   "at": "Annex, typical composition. 85.5% water leaves 14.5% dry",
    "level": "composition"
   },
   "k-low": {
@@ -2077,6 +2083,12 @@
    "at": "Section 3.3",
    "level": "process"
   },
+  "bit-names": {
+   "source": "bitter3",
+   "quote": "three different varieties of blue honeysuckle (Chaoxian, Luohuotan, and Lanjingling)",
+   "at": "Introduction",
+   "level": "sensory"
+  },
   "bit-why": {
    "source": "bitter3",
    "quote": "Flavonoids, amino acids and derivatives, phenolic acids, and lipids constituted the most abundant classes of potential bitterness-associated metabolites identified in blue honeysuckle.",
@@ -2091,7 +2103,7 @@
   },
   "home-like": {
    "source": "tasters",
-   "quote": "The fresh and 2-week stored haskap received significantly higher OL, PI, and WTP scores (7.7 ± 1.0",
+   "quote": "The fresh and 2-week stored haskap received significantly higher OL … (7.7 ± 1.0",
    "at": "Abstract",
    "level": "sensory"
   },
@@ -2193,7 +2205,7 @@
   },
   "light-best": {
    "source": "light",
-   "quote": "yielding rates of 38.62 ± 2.32 % and 38.43 ± 1.50 %, respectively",
+   "quote": "the highest anthocyanin retention rates were observed with higher concentrations of quercetin (1:20) and catechin (1:10) added to BHJ, yielding rates of 38.62 ± 2.32 %",
    "at": "Effect of co-pigments on TAC in BHJ during storage",
    "level": "process"
   },
@@ -2305,6 +2317,18 @@
    "at": "Abstract",
    "level": "human"
   },
+  "run-random": {
+   "source": "runners",
+   "quote": "Participants were then randomly assigned to either Haskap berry (HB) or an isocaloric placebo (PLA) group, 1:1 allocation.",
+   "at": "Section 2.2",
+   "level": "human"
+  },
+  "run-powder": {
+   "source": "runners",
+   "quote": "The HB intervention was a commercially available Haskap berry powder (Haskapa, Oxford, UK).",
+   "at": "Section 2.5",
+   "level": "human"
+  },
   "run-days": {
    "source": "runners",
    "quote": "participants took PL or HB mixed with yoghurt each morning for a total of 6 consecutive days before Trial 2",
@@ -2407,6 +2431,12 @@
    "at": "Introduction",
    "level": "composition"
   },
+  "lookalike2": {
+   "source": "poison",
+   "quote": "Mezereon, snowberry, cotoneaster plant, honeysuckle, and woody nightshade caused the most serious symptoms.",
+   "at": "Abstract",
+   "level": "human"
+  },
   "lookalike": {
    "source": "poison",
    "quote": "honeysuckle abudant gastrointestinal symptoms and muscle cramps",
@@ -2467,6 +2497,12 @@
    "at": "Recital 5",
    "level": "regulatory"
   },
+  "eu-use": {
+   "source": "eu",
+   "quote": "Conditions under which the novel food may be used … Not specified … shall be “haskap (Lonicera caerulea) berries”",
+   "at": "Annex, conditions of use",
+   "level": "regulatory"
+  },
   "ca-area": {
    "source": "aafc",
    "quote": "Haskaps| 1,172| 1,125| 1,127| 1,128| 1,126",
@@ -2503,10 +2539,10 @@
    "at": "Haskap page",
    "level": "market"
   },
-  "shelf-early": {
+  "shelf-rule": {
    "source": "harvest",
-   "quote": "Wulan | 46DAF | 2.23 ± 0.06 a | 80.74 ± 2.87 a | 11.33 ± 3.21 a | 21.00 ± 1.00 a",
-   "at": "Table 2",
+   "quote": "the fruits harvested at the initial dates exhibited the highest Ff, Ri, 25 °C-Sl, and 4 °C-Sl values, and the values gradually decreased along with the delay in harvesting",
+   "at": "Section 3.2",
    "level": "process"
   },
   "pick-rate": {
@@ -2571,13 +2607,13 @@
   },
   "kefir-who": {
    "source": "goat",
-   "quote": "The sensory evaluation was performed after 21 days of storage … Twelve trained panelists",
+   "quote": "The sensory evaluation was performed after 21 days of storage … Twelve trained panelists … based on 5-point hedonic scale ranging from 1 (extremely dislike) to 5 (extremely like)",
    "at": "Section 2.7",
    "level": "sensory"
   },
   "cook-color": {
    "source": "cookie",
-   "quote": "The lowest scores were given to cookies with haskap berry (5.0) and cookies with chokeberry (5.2)",
+   "quote": "The most acceptable and attractive colour in the cookie evaluation … The lowest scores were given to cookies with haskap berry (5.0) and cookies with chokeberry (5.2)",
    "at": "Section 3.4",
    "level": "sensory"
   },
@@ -2602,6 +2638,12 @@
   "pomace-2": {
    "source": "pomace",
    "quote": "its proportion in wheat flour should not exceed 2%",
+   "at": "Abstract",
+   "level": "sensory"
+  },
+  "pomace-why": {
+   "source": "pomace",
+   "quote": "With increasing pomace levels in the formulation, reductions in bread volume and crumb porosity, as well as an increase in crumb firmness, were observed, which consequently lowered consumer acceptability.",
    "at": "Abstract",
    "level": "sensory"
   }
@@ -2785,13 +2827,6 @@
    "title": "Phenolic Profiles, Antioxidant Activity and Phenotypic Characterization of Lonicera caerulea L. Berries, Cultivated in Lithuania",
    "year": 2021
   },
-  "minerals": {
-   "type": "journal",
-   "ref": "PMC6269070",
-   "read": "full text",
-   "title": "Evaluation of polyphenolic profile and nutritional value of non-traditional fruit species in the Czech Republic--a comparative study",
-   "year": 2012
-  },
   "czech": {
    "type": "journal",
    "ref": "PMC8869307",
@@ -2812,6 +2847,13 @@
    "read": "abstract",
    "title": "[Characteristics and nutritional analysis of the polyphenols and multi-elements in the not from concentrated fruit juices]",
    "year": 2025
+  },
+  "minerals": {
+   "type": "journal",
+   "ref": "PMC6269070",
+   "read": "full text",
+   "title": "Evaluation of polyphenolic profile and nutritional value of non-traditional fruit species in the Czech Republic--a comparative study",
+   "year": 2012
   },
   "cookie": {
    "type": "journal",

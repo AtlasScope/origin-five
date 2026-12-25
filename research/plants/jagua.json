@@ -870,13 +870,14 @@
    "use": "Coloring non-alcoholic fruit-based or fruit-flavored drinks, at good manufacturing practice levels",
    "status": "listed",
    "cite": "21 CFR 73.225(c); 88 FR 75490, Nov 3, 2023",
-   "text": "The rule names fruit-based and fruit-flavored drinks. It does not name soda. FDA's intake estimate counted carbonated citrus juice drinks. The maker dropped soft drinks from its JECFA request. We read the listing as open for a sparkling drink made with juice.",
+   "text": "The rule names fruit-based and fruit-flavored drinks, not soda. The maker's 2026 petition asks only to add pet food. FDA's intake estimate counted carbonated citrus juice drinks. The maker dropped soft drinks from its JECFA request. We read the listing as open for a sparkling drink made with juice.",
    "briefs": [
     "sparkling"
    ],
    "claims": [
     "cfr-drinks",
     "cfr-gmp",
+    "fr-pet26",
     "ex-carb",
     "jf-withdrew"
    ]
@@ -904,7 +905,7 @@
    "use": "Coloring flavored potato chips, tortilla, corn and other chips, and multicolored cereals, at good manufacturing practice levels",
    "status": "listed",
    "cite": "21 CFR 73.225(c); 88 FR 75490, Nov 3, 2023",
-   "text": "Chips and multicolored cereals are named. Crackers and pretzels are not, although FDA's file includes a cracker test. FDA received no objections, and the rule took effect on December 4, 2023.",
+   "text": "Chips and multicolored cereals are named. Crackers and pretzels are not, although FDA's file includes a cracker test. FDA received no objections, the rule took effect on December 4, 2023, and its text has not changed since.",
    "briefs": [
     "snack"
    ],
@@ -913,7 +914,8 @@
     "cfr-gmp",
     "ch-crack",
     "fr-none",
-    "fr-eff"
+    "fr-eff",
+    "cfr-hist"
    ]
   },
   {
@@ -1053,12 +1055,14 @@
     ]
    },
    "function": {
-    "text": "It stays blue in acid. In FDA's photos, 0.02% turns a clear soft drink slate blue, a pale yellow fruit drink grayer and a yellow energy drink green, so the base should be nearly colorless. A Sunkist lemonade concentrate already lists it, beside a vegetable juice color. It is there for color alone.",
+    "text": "It stays blue in acid. In FDA's photos, 0.02% turns a clear soft drink slate blue, a pale yellow fruit drink grayer and a yellow energy drink green, so the base should be nearly colorless. Three Sunkist drink concentrates list it, each beside a vegetable juice color. It is there for color alone.",
     "grade": "B",
     "claims": [
      "ch-fig",
      "br-hue",
-     "lb-sunkist"
+     "lb-sunkist",
+     "lb-wblue",
+     "lb-wgrape"
     ]
    },
    "stability": {
@@ -2119,6 +2123,30 @@
    "at": "Abstract",
    "level": "in vitro"
   },
+  "fr-pet26": {
+   "source": "fr26",
+   "quote": "to provide for the safe use of jagua (genipin-glycine) blue as a color additive in pet foods at levels consistent with good manufacturing practice",
+   "at": "Summary",
+   "level": "regulatory"
+  },
+  "cfr-hist": {
+   "source": "cfr",
+   "quote": "[88 FR 75494, Nov. 3, 2023]",
+   "at": "Source note",
+   "level": "regulatory"
+  },
+  "lb-wblue": {
+   "source": "sunkwb",
+   "quote": "CITRIC ACID, MALIC ACID … VEGETABLE JUICE (COLOR) … JAGUA BLUE (COLOR)",
+   "at": "ingredients",
+   "level": "market"
+  },
+  "lb-wgrape": {
+   "source": "sunkwg",
+   "quote": "CITRIC ACID, MALIC ACID … VEGETABLE JUICE (COLOR) … JAGUA BLUE (COLOR)",
+   "at": "ingredients",
+   "level": "market"
+  },
   "ef-48": {
    "source": "efsa",
    "quote": "There was no detectable loss in colour and no new HPLC peaks formed after 48 months storage at room temperature",
@@ -2199,6 +2227,27 @@
    "read": "full text",
    "title": "21 CFR 73.225, Jagua (genipin-glycine) blue",
    "year": 2023
+  },
+  "fr26": {
+   "type": "regulation",
+   "ref": "https://www.govinfo.gov/content/pkg/FR-2026-03-04/html/2026-04288.htm",
+   "read": "full text",
+   "title": "Ecoflora Cares; Filing of Color Additive Petition. 91 FR 10524",
+   "year": 2026
+  },
+  "sunkwb": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2758342",
+   "read": "full text",
+   "title": "USDA FoodData Central, Branded Foods: SUNKIST Blueberry Pomegranate Acai Flavor Infused Water Beverage, Ambient Concentrate, FDC ID 2758342",
+   "year": 2026
+  },
+  "sunkwg": {
+   "type": "dataset",
+   "ref": "https://fdc.nal.usda.gov/portal-data/external/2758343",
+   "read": "full text",
+   "title": "USDA FoodData Central, Branded Foods: SUNKIST Grape Raspberry Flavor Infused Water Beverage, Ambient Concentrate, FDC ID 2758343",
+   "year": 2026
   },
   "fr23": {
    "type": "regulation",
@@ -2534,15 +2583,19 @@
   }
  },
  "searches": [
-  "PubMed: jagua blue OR genipin-glycine (48 hits); Genipa americana (76 hits)",
-  "PubMed: genipin colorant AND (stability OR light OR beverage) (72 hits); genipap OR genipin in foods (45 hits)",
-  "PubMed, to disprove acid stability: genipin AND blue AND (acid OR pH 3 OR ascorbic acid OR fading) (30 hits); the same for genipin, genipap or jagua AND (stability OR fading OR degradation) AND (acid OR pH OR light) (43 hits)",
-  "PubMed, to disprove safety: Genipa americana AND (genotoxic OR genotoxicity OR mutagenic OR allergy OR dermatitis OR pregnancy OR toxicity) (15 hits)",
-  "PubMed: Genipa americana AND (aroma OR sensory OR taste) (5 hits, none on the blue)",
-  "PubMed human trials: the broad string in noHumanEvidence (24 hits: 2 juice studies, 1 allergy case, 21 others, none a trial of the fruit, mostly the place name Jagua in Cuba)",
-  "PubMed human trials: \"jagua blue\" OR \"genipin-glycine\" OR \"gardenia blue\" AND (volunteers OR randomized OR participants) (1 hit, a rat study)",
-  "Europe PMC: jagua blue OR huito blue (11 hits); sensory AND genipap (59 hits)",
-  "Federal Register API: jagua (6 documents); fruit juice color guidance (2 documents)",
+  "PubMed: \"jagua blue\" OR \"genipin-glycine\" (2 records)",
+  "PubMed: \"Genipa americana\" AND (color OR colorant OR fruit OR genipin) (49 records)",
+  "PubMed: genipin AND colorant AND (stability OR light OR beverage) (42 records)",
+  "PubMed: (genipap OR genipin) AND food AND (color OR colorant) (59 records)",
+  "PubMed, to disprove acid stability: genipin AND blue AND (acid OR \"pH 3\" OR \"ascorbic acid\" OR fading) (30 records)",
+  "PubMed, to disprove light stability: (genipin OR \"Genipa americana\" OR genipap OR jagua) AND blue AND (stability OR fading OR degradation) AND (acid OR pH OR \"ascorbic acid\" OR light) (43 records)",
+  "PubMed, to disprove safety: \"Genipa americana\" AND (genotoxic OR genotoxicity OR mutagenic OR allergy OR dermatitis OR pregnancy OR toxicity) (15 records)",
+  "PubMed, for taste: (genipap OR jagua OR huito OR \"Genipa americana\" OR \"gardenia blue\") AND (sensory OR taste OR flavor OR flavour OR aroma) (6 records, none a taste test of the blue)",
+  "PubMed human trials: the broad string in noHumanEvidence (24 records: 2 juice studies, 1 allergy case, 21 others, none a trial of the fruit, mostly the place name Jagua in Cuba)",
+  "PubMed, for people: (\"jagua blue\" OR \"genipin-glycine\" OR \"gardenia blue\") AND (volunteers OR randomized OR participants) (1 record, a rat study)",
+  "Europe PMC: \"jagua blue\" OR \"huito blue\" (6 records)",
+  "Europe PMC, for taste: (genipap OR jenipapo OR \"Genipa americana\" OR \"jagua blue\" OR huito) AND (TITLE:sensory OR ABSTRACT:sensory OR ABSTRACT:\"taste panel\" OR ABSTRACT:hedonic) (7 records, none on the blue)",
+  "Federal Register: jagua (6 documents: the 2020 and 2026 petition notices, the 2023 rule, its 2024 confirmation, and two lists of hotels in Cuba); fruit and vegetable juice color draft guidance (2 notices, 2016 and 2017)",
   "Regulations.gov docket FDA-2020-C-2131 (7 documents, three FDA review memos read)",
   "eCFR: 21 CFR 73.225, 73.250, 73.167, 73.168, 73.69 and 73.530; 40 CFR 180.41 for Genipa",
   "USDA FoodData Central labels: jagua, huito, genipa, genipin (98 barcodes; 4 name jagua blue, 92 name huito; no carbonated drink)",

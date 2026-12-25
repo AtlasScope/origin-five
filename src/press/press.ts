@@ -5,7 +5,7 @@ import { MOL_F, MOL_PRINT, MOL_V, PLATE, VERT } from './shader'
 
 type GL = WebGL2RenderingContext
 type Program = { p: WebGLProgram; u: (n: string) => WebGLUniformLocation | null }
-export type Maps = { name: string; w: number; h: number; wash: WebGLTexture; relief: WebGLTexture; line: WebGLTexture; cover: WebGLTexture; mask: WebGLTexture | null; bytes: number; used: number }
+export type Maps = { name: string; w: number; h: number; wash: WebGLTexture; relief: WebGLTexture; line: WebGLTexture; cover: WebGLTexture; mask: WebGLTexture | null; bytes: number; used: number; /** Drawings that redraw from this plate. It stays in memory until they let go. */ holds: number }
 export type PlateInfo = { w: number; h: number; tiles: number }
 export const plateInfo = (name: string): PlateInfo => (plates as Record<string, PlateInfo>)[name] ?? { w: 1000, h: 1100, tiles: 4 }
 export type Atom = { x: number; y: number; z: number; r: number; color: number }
@@ -91,6 +91,12 @@ export class Press {
     return p
   }
 
+  /** Load a plate and keep it until `drop` is called. Anything that redraws from saved maps must hold them, or it would print freed memory. */
+  hold(name: string, small = false): { ready: Promise<Maps>; drop: () => void } {
+    let held: Maps | null = null, gone = false
+    return { ready: this.maps(name, small).then((m) => { if (!gone) { m.holds++; held = m } return m }), drop: () => { gone = true; if (held) { held.holds--; held = null } } }
+  }
+
   private async fetchMaps(key: string, name: string, small: boolean): Promise<Maps> {
     const opt: ImageBitmapOptions = { premultiplyAlpha: 'none', colorSpaceConversion: 'none' }
     const res = await fetch(`/plates/${key}.webp`)
@@ -104,7 +110,7 @@ export class Press {
       if (gray) gl.texImage2D(gl.TEXTURE_2D, 0, gl.R8, gl.RED, gl.UNSIGNED_BYTE, b); else gl.texImage2D(gl.TEXTURE_2D, 0, gl.RGBA, gl.RGBA, gl.UNSIGNED_BYTE, b)
       gl.generateMipmap(gl.TEXTURE_2D); b.close(); return t
     }
-    const m: Maps = { name: key, w, h, wash: up(tiles[0], false), relief: up(tiles[1], false), line: up(tiles[2], true), cover: up(tiles[3], true), mask: tiles[4] ? up(tiles[4], true) : null, bytes: w * h * 13.4, used: ++this.tick }
+    const m: Maps = { name: key, w, h, wash: up(tiles[0], false), relief: up(tiles[1], false), line: up(tiles[2], true), cover: up(tiles[3], true), mask: tiles[4] ? up(tiles[4], true) : null, bytes: w * h * 13.4, used: ++this.tick, holds: 0 }
     this.store.set(key, m); this.evict(key); return m
   }
 
@@ -112,7 +118,7 @@ export class Press {
     let total = 0; for (const m of this.store.values()) total += m.bytes
     for (const m of [...this.store.values()].sort((a, b) => a.used - b.used)) {
       if (total <= BUDGET) break
-      if (m.name === keep || this.tick - m.used < 3) continue
+      if (m.name === keep || m.holds > 0 || this.tick - m.used < 3) continue
       for (const t of [m.wash, m.relief, m.line, m.cover, m.mask]) if (t) this.gl.deleteTexture(t)
       this.store.delete(m.name); total -= m.bytes
     }

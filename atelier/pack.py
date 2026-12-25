@@ -11,7 +11,7 @@ Sheets go to public/plates and their true sizes to src/data/plates.json.
 """
 import json, os, sys
 import numpy as np
-from PIL import Image
+from PIL import Image, ImageFilter
 
 root = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); src, dst = sys.argv[1], os.path.join(root, 'public/plates'); only = set(sys.argv[2:]); os.makedirs(dst, exist_ok=True)
 man_path = os.path.join(root, 'src/data/plates.json'); man = json.load(open(man_path)) if os.path.exists(man_path) else {}
@@ -31,6 +31,7 @@ for f in sorted(os.listdir(src)):
     for tag, width, q in (('', wash.width, 82), ('.s', 380, 66)):
         w, h = width, round(wash.height * width / wash.width); W, H = -(-w // 16) * 16, -(-h // 16) * 16; sheet = Image.new('RGB', (W, H * len(tiles)))
         for i, t in enumerate(tiles):
+            if tag and i == 2 and pid in ('sparkling', 'smoothie', 'snack'): t = t.filter(ImageFilter.MaxFilter(5))  # keep fine glass and cracker outlines at thumbnail size
             a = np.asarray(t.resize((w, h), Image.LANCZOS) if t.width != w else t); a = np.pad(a, ((0, H - h), (0, W - w), (0, 0)), mode='edge'); sheet.paste(Image.fromarray(a), (0, i * H))
         sheet.save(os.path.join(dst, f'{name}{tag}.webp'), quality=q, method=6)
     man[name] = {'w': wash.width, 'h': wash.height, 'tiles': len(tiles)}
