@@ -78,15 +78,16 @@ def base(cut=False):
         side = (math.pi, 0.0, None)[k]
         def rad(U, a, q): x = x0 + U * L; return np.maximum(np.interp(x, fx, fr, left=0), 0.285) + lift * smooth(0, 0.16, U) * (1 - 0.35 * U) + 0.10 * U ** 4 + 0.012 * np.cos(q * 24) + 0.018 * noise(np.stack([x * 1.4, q * 1.5, 0 * x + k], -1), 1.0, 4)
         def turn(U, q): t = np.clip((U - 0.20) / 0.80, 0, 1); w = np.clip(1 - t ** 2.0, 0, 1) ** 1.75 * (1 + 0.05 * np.sin(U * 19 + 2 * (q > 0) + k)); return a0 + q * span * w + (0.10 if k == 2 else 0.05) * np.sin(U * 5.2 + k), w
+        top = 1.0
+        if cut: u = np.linspace(0, 1, 400); reach = u[(turn(u, 0 * u + 1)[0] > side) if k == 0 else (turn(u, 0 * u - 1)[0] < side)]; top = float(reach.max())          # how far up the scale reaches round the side
         def fn(U, V):
-            q = V * 2 - 1; a, _ = turn(U, q)
+            U = U * top; q = V * 2 - 1; a, _ = turn(U, q)
             if cut: a = np.maximum(a, side) if k == 0 else np.minimum(a, side)
             r = rad(U, a, q); return x0 + U * L, r * np.cos(a), r * np.sin(a) * 0.95 - (0.02 if cut else 0)
         def col(U, V, P, k=k): q = V * 2 - 1; st = 0.6 * np.cos(q * 24) + 0.6 * noise(np.stack([U * 2, q * 9, 0 * U + k], -1), 1.0, 2); c = mix('#e2a570', '#b5623a', clamp(0.42 + 0.6 * st)); c = mix(c, '#c9502c', 0.45 * smooth(0.25, 0.7, U)); c = mix(c, '#f7dfb8', 0.75 * smooth(0.78, 0.98, np.abs(q))); return mix(c, '#7d4526', 0.65 * smooth(0.88, 1.0, U))
         out.append(surface(fn, n_(130), n_(90), col, tag=f'scale{k}', gloss=0.2))
-        if cut:                             # the sliced edge of the scale, as far up as it reaches round the side
-            u = np.linspace(0, 1, 400); reach = u[(turn(u, 0 * u + 1)[0] > side) if k == 0 else (turn(u, 0 * u - 1)[0] < side)]; top = float(reach.max()) if len(reach) else 0.0
-            def edge(U, V): w = U * top; q = 0 * w + (side - a0) / span; r = rad(w, side, q); return x0 + w * L, math.cos(side) * (r - 0.045 * (1 - V) * np.sqrt(clamp((1 - U) * 6))), 0 * w - 0.012
+        if cut:                             # its sliced edge
+            def edge(U, V): w = U * top; r = rad(w, side, 0 * w + (side - a0) / span); return x0 + w * L, math.cos(side) * (r - 0.045 * (1 - V) * np.sqrt(clamp((1 - U) * 6))), 0 * w - 0.012
             out.append(surface(edge, n_(120), 8, '#e9cda0', tag=f'scale{k}', gloss=0.1))
     return out
 

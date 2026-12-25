@@ -150,7 +150,7 @@ def cut_berry(b):
     out = [skin(b, math.pi, TAU, 130), surface(face_xy, 300, 280, face_c, tag=f'berry{k % 2}', gloss=0.92)]; done = []
     for tries in range(900):  # flat lens-shaped seeds, most of them near the central strand, half sunk in the juice
         side = rng.choice([-1, 1]); x = x0 + sx * rng.uniform(-0.74, 0.72); y = side * (0.095 + 0.42 * rng.beta(1.5, 1.9)) * r + wave(x)
-        if len(done) >= 19 or egg(np.array(x), np.array(y)) > 0.82 or any(math.hypot((x - p) * 0.80, y - q) < 0.172 for p, q in done): continue
+        if len(done) >= 12 or egg(np.array(x), np.array(y)) > 0.82 or any(math.hypot((x - p) * 0.72, y - q) < 0.215 for p, q in done): continue
         q = rng.random(); done.append((x, y)); out.append(ellipsoid((x, y + yb(x), -0.026 + 0.012 * q), (0.083 + 0.012 * q, 0.055 + 0.007 * q, 0.030), rot(16 * rng.normal(), 16 * rng.normal(), rng.normal() * 34), lambda U, V, P, q=q: mix(mix(ink('#94683c'), ink('#c59a5e'), clamp(q + 0.8 * noise(P, 9))), ink('#7a4a34'), 0.55 * smooth(0.55, 1.0, np.abs(np.cos(U * math.pi)))), n=30, tag='seed', gloss=0.6))
     return [move(m, R, c) for m in out]
 

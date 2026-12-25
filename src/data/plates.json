@@ -19,14 +19,24 @@
 "h": 1200,
 "tiles": 4
 },
+"black-carrot-section": {
+"w": 1000,
+"h": 1160,
+"tiles": 4
+},
+"black-carrot-whole": {
+"w": 1000,
+"h": 1160,
+"tiles": 4
+},
 "breadfruit-section": {
-"w": 520,
-"h": 603,
+"w": 1000,
+"h": 1160,
 "tiles": 4
 },
 "breadfruit-whole": {
-"w": 520,
-"h": 603,
+"w": 1000,
+"h": 1160,
 "tiles": 4
 },
 "butterfly-pea-section": {
@@ -79,6 +89,16 @@
 "h": 1090,
 "tiles": 4
 },
+"grains-of-paradise-section": {
+"w": 1000,
+"h": 1140,
+"tiles": 4
+},
+"grains-of-paradise-whole": {
+"w": 1000,
+"h": 1140,
+"tiles": 4
+},
 "haskap-section": {
 "w": 1000,
 "h": 1120,
@@ -87,6 +107,11 @@
 "haskap-whole": {
 "w": 1000,
 "h": 1120,
+"tiles": 4
+},
+"jagua-section": {
+"w": 1000,
+"h": 1142,
 "tiles": 4
 },
 "jagua-whole": {
@@ -114,6 +139,11 @@
 "h": 1000,
 "tiles": 4
 },
+"lucuma-section": {
+"w": 1000,
+"h": 1190,
+"tiles": 4
+},
 "lucuma-whole": {
 "w": 1000,
 "h": 1190,
@@ -137,6 +167,11 @@
 "purple-sweet-potato-whole": {
 "w": 1000,
 "h": 1170,
+"tiles": 4
+},
+"roxburgh-rose-section": {
+"w": 1000,
+"h": 1080,
 "tiles": 4
 },
 "roxburgh-rose-whole": {
@@ -210,13 +245,13 @@
 "tiles": 4
 },
 "yerba-santa-section": {
-"w": 520,
-"h": 624,
+"w": 1000,
+"h": 1200,
 "tiles": 4
 },
 "yerba-santa-whole": {
-"w": 520,
-"h": 624,
+"w": 1000,
+"h": 1200,
 "tiles": 4
 }
 }

@@ -75,13 +75,13 @@ export function Atlas() {
       <section className="cabinet wrap" aria-labelledby="cab">
         <h2 id="cab">The cabinet</h2>
         <p>Every plate, best first for {BRIEF[brief].long}{custom ? ', using your priorities' : ''}.</p>
-        <ul ref={cabinet as never}>
+        <ul ref={cabinet as never} className="shelf">
           {pins.map((p) => (
             <li key={p.id} data-flip={p.id}>
               <a href={href(`plant/${p.id}`)}>
                 <Plate id={p.id} alt={`Engraving of ${p.name}`} />
                 <span className="data cab-rank">{p.tag}</span>
-                <h3>{p.name}</h3><p className="latin">{BY_ID[p.id].latin}</p>
+                <span className="cab-name"><h3>{p.name}</h3><span className="latin">{BY_ID[p.id].latin}</span></span>
               </a>
             </li>
           ))}

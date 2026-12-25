@@ -690,12 +690,13 @@
     ],
     "taste": [
       {
-        "text": "Eighty tasters liked wheat pancakes with 30% canary seed flour best, at 6.67 out of 7. At 50% the score was lowest, at 5.6, and tasters noted a slightly bitter aftertaste.",
+        "text": "Of three canary seed pancakes, 80 tasters liked the one with 30% best, at 6.67 out of 7. The one with 50% scored lowest, at 5.6, with a slightly bitter aftertaste. The abstract gives no score for the plain control.",
         "subject": "finished serving",
         "level": "sensory",
         "claims": [
           "panp-80",
           "pan-like",
+          "pan-ctrl",
           "panp-bitter"
         ]
       },
@@ -820,9 +821,11 @@
       "duration": "Single meals",
       "outcome": "Glycemic index",
       "result": "favorable",
-      "text": "The three pancakes had a glycemic index of 34 to 39. The preprint gives no result for a plain pancake, so the part played by canary seed is unknown. It does not say whether the seed was hairless.",
+      "text": "The pancakes had a glycemic index of 34 to 39, lower with more canary seed. The published abstract lists a plain whole-wheat control but gives no separate figure for it. The preprint does not say whether the seed was hairless.",
       "claims": [
         "pan-gi",
+        "pan-ctrl",
+        "panp-drop",
         "panp-10",
         "panp-50"
       ]
@@ -902,7 +905,7 @@
     {
       "topic": "Feeding studies in rats",
       "severity": "note",
-      "text": "Rats ate hairless groats for 90 days with no harm at about 5.2 g per kg of body weight a day, the top dose in that study. No study has looked at fertility or pregnancy.",
+      "text": "Rats ate hairless groats for 90 days with no harm at about 5.2 g per kg of body weight a day, the top dose in that study. Health Canada’s file had no study of fertility or pregnancy.",
       "claims": [
         "rat-dose",
         "hc-repro"
@@ -1000,7 +1003,7 @@
       ]
     },
     {
-      "text": "In 2022 trials a hairy variety out-yielded a hairless one by 301 to 480 kg per hectare at three of four sites. At the fourth, after hail, hairless won. The report sees no market advantage in growing hairless seed.",
+      "text": "In 2022 trials a hairy variety out-yielded a hairless one by 301 to 480 kg per hectare at three of four sites. At the fourth, after hail, hairless won. The report saw no market advantage in hairless seed at the time.",
       "claims": [
         "adopt-kg",
         "adopt-why"
@@ -1021,7 +1024,7 @@
     "usGrown": null,
     "commercial": true,
     "scarcity": false,
-    "basis": "Our estimate for hairless grain in Canada: 43% of insured acres (47,537 of 111,689) times the 149,000 t crop. It assumes equal yields. We found no hairless figure for other countries.",
+    "basis": "Our estimate for hairless grain in Canada: 43% of insured acres (47,537 of 111,689) times the 149,000 t crop. It assumes equal yields and leaves out acres of unknown variety. We found no figure for other countries.",
     "claims": [
       "stat-crop",
       "csv-sk",
@@ -1096,8 +1099,8 @@
         ]
       },
       "function": {
-        "text": "At 25%, canary seed flour made corn puffs expand more, and blends like it held more protein and fiber than plain corn. We could read only those abstracts. In the full bread study, 25% matched wheat bread and 50% gave smaller loaves that scored lower.",
-        "grade": "B",
+        "text": "At 25%, canary seed flour made corn puffs expand more, and blends like it held more protein and fiber than plain corn. We read only the abstracts of those trials. In a full bread study, 25% matched wheat bread and 50% gave smaller loaves that scored lower.",
+        "grade": "C",
         "claims": [
           "puff-25",
           "puff-up",
@@ -1745,8 +1748,20 @@
     },
     "pan-gi": {
       "source": "pan",
-      "quote": "All formulations presented a low glycemic index (34-39%)",
+      "quote": "All formulations presented a low glycemic index (34-39%) that was significantly influenced (p < 0.05) as the level of substitution increased.",
       "at": "Abstract",
+      "level": "human"
+    },
+    "pan-ctrl": {
+      "source": "pan",
+      "quote": "Pancakes based on whole-wheat flour mixed with canary seed flour were developed at four substitution levels (control 0, 10, 30, and 50%).",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "panp-drop": {
+      "source": "panp",
+      "quote": "a decrease in value as the amount of canary seed flour in the formulation increased",
+      "at": "Results, glycemic index",
       "level": "human"
     },
     "panp-bitter": {
@@ -1835,7 +1850,7 @@
     },
     "ige-bind": {
       "source": "ige",
-      "quote": "The results demonstrated extensive serological cross-reactivity between wheat, oat and canaryseed proteins",
+      "quote": "using wheat-allergic sera IgE based … The results demonstrated extensive serological cross-reactivity between wheat, oat and canaryseed proteins",
       "at": "Abstract",
       "level": "in vitro"
     },
