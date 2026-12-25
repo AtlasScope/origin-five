@@ -1,6 +1,6 @@
 import type { CriterionId, Status } from '../engine/types.ts'
 
-/** The published anchors, best first. Kept word for word in step with research/PROTOCOL.md (tested). */
+/** The published anchors in shorter words, best first. tests/protocol.test.mjs keeps every number and gate in step with research/PROTOCOL.md. */
 export const RULES: Record<CriterionId, { how: 'rated' | 'computed'; note: string; steps: [4 | 3 | 2 | 1 | 0, string][] }> = {
   function: { how: 'rated', note: 'What the ingredient does in this product: color, tartness, texture, flavor or a processing job.', steps: [
     [4, 'Does a job the base recipe cannot easily do otherwise, shown in this product type or written into its rules, at a practical level.'],
@@ -56,6 +56,7 @@ export const CREDITS: Credit[] = [
   { what: 'US food labels', who: 'USDA FoodData Central, Branded Foods, release of October 29, 2026', license: 'Public domain (CC0)', url: 'https://fdc.nal.usda.gov/' },
   { what: 'US food rules', who: 'Electronic Code of Federal Regulations and FDA inventories', license: 'Public domain', url: 'https://www.ecfr.gov/current/title-21' },
   { what: 'Small molecules', who: 'ChEBI, EMBL-EBI', license: 'CC BY 4.0', url: 'https://www.ebi.ac.uk/chebi/' },
-  { what: 'Miraculin', who: 'AlphaFold Protein Structure Database, P13087, Google DeepMind and EMBL-EBI', license: 'CC BY 4.0', url: 'https://alphafold.ebi.ac.uk/entry/P13087' },
+  { what: 'Miraculin and RuBisCO', who: 'AlphaFold Protein Structure Database, entries P13087 and A9L9A4, Google DeepMind and EMBL-EBI', license: 'CC BY 4.0', url: 'https://alphafold.ebi.ac.uk/entry/P13087' },
+  { what: 'Starch coil', who: 'Gessler K and others, 1999, entry 1C58, RCSB Protein Data Bank', license: 'CC0', url: 'https://www.rcsb.org/structure/1C58' },
   { what: 'Typefaces', who: 'Ibarra Real Nova by José María Ribagorda and Octavio Pardo. Archivo by Omnibus-Type', license: 'SIL Open Font License 1.1', url: 'https://openfontlicense.org/' },
 ]
