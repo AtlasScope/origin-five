@@ -3,7 +3,7 @@ import type { BriefId, CriterionId, Grade, Status } from '../engine/types.ts'
 
 export type Said = { text: string; claims: string[] }
 export type Level = 'composition' | 'process' | 'in vitro' | 'animal' | 'human' | 'regulatory' | 'market' | 'history' | 'sensory'
-export type Claim = { source: string; quote: string; at: string; level: Level }
+export type Claim = { source: string; quote: string; at: string; level: Level; note?: string }
 export type Source = { type: string; ref: string; read: 'full text' | 'abstract' | 'page'; title: string; year: number | null; url: string; by?: string; where?: string; doi?: string; retracted?: boolean }
 export type Measurement = { id: string; what: string; nutrient?: string; form: string; subject: 'whole food' | 'extract' | 'finished serving'; min: number | null; max: number | null; typical: number | null; unit: string; basis: string; as?: string; n?: string; method: string | null; year: number | null; converted?: string; claims: string[] }
 export type Note = Said & { subject: string; level: string }

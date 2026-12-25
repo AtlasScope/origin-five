@@ -3872,7 +3872,7 @@
    "year": 2002
   },
   "s-patent": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US8067045B2/en",
    "read": "full text",
    "title": "US 8,067,045 B2: Nutritional formulations and associated methods",
@@ -3880,7 +3880,7 @@
    "why": "The only adult comparison we found was published in this patent, not in a journal."
   },
   "s-oilpatent": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US6770585B2/en",
    "read": "page",
    "title": "US 6,770,585 B2: Momordica cochinchinensis (Spreng.) beta-carotene and method",

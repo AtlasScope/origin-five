@@ -115,7 +115,7 @@ export function validate(r, file = '') {
     const p = `claims.${id}`; if (!sources[c.source]) bad(p, `unknown source ${c.source}`); str(`${p}.quote`, c.quote?.replace(/\u2014/g, '-').replace(BANNED, 'x'), 420, 8); one(`${p}.level`, c.level, LEVELS); if (!used.has(id)) warn.push(`${p}: never used`)
   }
   for (const [id, x] of Object.entries(sources)) {
-    const p = `sources.${id}`; one(`${p}.type`, x.type, ['journal', 'review', 'regulation', 'agency', 'dataset', 'book', 'web']); one(`${p}.read`, x.read, ['full text', 'abstract', 'page'])
+    const p = `sources.${id}`; one(`${p}.type`, x.type, ['journal', 'review', 'regulation', 'agency', 'dataset', 'patent', 'book', 'web']); one(`${p}.read`, x.read, ['full text', 'abstract', 'page'])
     if (!/^(PMC\d+|\d{5,9}|10\.\d{4,}\/\S+|https?:\/\/\S+|cfr:\d+\/[\d.]+|grn:\d+)$/.test(x.ref ?? '')) bad(`${p}.ref`, 'PMCID, PMID, DOI, URL, cfr:21/73.69 or grn:273'); str(`${p}.title`, x.title?.replace(BANNED, 'x'), 400)
     if (x.type === 'web' || x.type === 'book') if (!x.why) warn.push(`${p}: say why a better source was not available ("why")`)
   }

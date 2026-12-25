@@ -111,6 +111,7 @@ Added on 2026-12-25, after eight records were drafted and before anything was sc
 7. **What counts as a trial.** Single-dose studies, sugar-response tests, studies without a control and studies too small to show an effect count as acute or uncontrolled, whatever they found.
 8. **Conditions travel with the number.** A stability result keeps its pH, light, temperature, time and package. A result from much gentler conditions than the brief cannot earn 4.
 9. **From two raters to one score.** The raters read the evidence with plant and place names hidden, each in a different order. Each gives points, a grade and one sentence. Where points and grade match, that is the score. Where they differ, a third reader sees the evidence and both reasons, without knowing who wrote which, and decides. We publish how often the first two agreed.
+10. **A maker's own test is still a test.** A patent, a petition to an agency or a supplier's sheet reports the maker's own numbers. They count, the sentence says whose they are, and the grade stops at B. (Added when all 24 records were drafted, before anything was scored.)
 
 ## Record format
 

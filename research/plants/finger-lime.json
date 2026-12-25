@@ -2007,7 +2007,7 @@
    "year": 2006
   },
   "pearlpat": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US10893696B2/en",
    "read": "full text",
    "title": "System and method for processing agricultural products (US patent 10,893,696 B2)",
@@ -2124,7 +2124,7 @@
    "why": "It carries the words of the paper’s lead author, Dr Luke Williams, a Gumbaynggirr man and University of Queensland researcher."
   },
   "oilpat": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US6444253B1/en",
    "read": "full text",
    "title": "Flavor delivery system (US patent 6,444,253 B1)",

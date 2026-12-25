@@ -18,9 +18,9 @@ export function Citations({ claims, sources, children }: { claims: Record<string
           <div className="sheet-head"><h2>Where this comes from</h2><button className="data" onClick={() => dlg.current!.close()}>Close</button></div>
           {shown.map((c) => { const q = claims[c], s = q && sources[q.source]; return s && (
             <figure key={c}>
-              <blockquote>{q.quote}</blockquote>
+              <blockquote>{q.quote}</blockquote>{q.note && <p className="small">{q.note}</p>}
               <figcaption className="data"><b>{s.title}</b>{[s.by, s.where, s.year].filter(Boolean).join(', ')}
-                <span className="small">{LEVEL[q.level]}. {q.at}. {s.read === 'full text' ? 'We read the full paper.' : s.read === 'abstract' ? 'We could only read the abstract.' : s.type === 'journal' || s.type === 'review' ? 'We read the section quoted here.' : 'We read this page.'}{s.retracted ? ' This paper has been retracted.' : ''}</span>
+                <span className="small">{LEVEL[q.level]}. {q.at}. {s.read === 'full text' ? 'We read the full paper.' : s.read === 'abstract' ? 'We could only read the abstract.' : s.type === 'journal' || s.type === 'review' ? 'We read the section quoted here.' : 'We read this page.'}{s.type === 'patent' ? ' A patent reports the maker’s own tests.' : ''}{s.retracted ? ' This paper has been retracted.' : ''}</span>
                 <a href={s.url} target="_blank" rel="noreferrer">Open source {no.get(q.source)}</a></figcaption>
             </figure>) })}
         </div>

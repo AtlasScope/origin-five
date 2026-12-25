@@ -1950,7 +1950,7 @@
    "year": 2026
   },
   "s-pat-use": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US8685436B2/en",
    "read": "page",
    "title": "US8685436B2, Use of hydroxyflavanones for masking bitter taste",
@@ -1958,7 +1958,7 @@
    "why": "Patent text. It is the primary record of who claims this use in food."
   },
   "s-pat-sol": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US9198451B2/en",
    "read": "page",
    "title": "US9198451B2, Aroma composition to reduce or suppress undesirable bitter and astringent taste impressions of sweeteners",
@@ -1966,7 +1966,7 @@
    "why": "Patent text. It holds the only measured solubility of the salt that we found."
   },
   "s-pat-proc": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/WO2004041804A2/en",
    "read": "page",
    "title": "WO2004041804A2, Technical process for isolating homoeriodictyol",

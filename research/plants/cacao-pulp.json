@@ -3580,7 +3580,7 @@
       "why": "The company's own words. We found no published price for the pulp."
     },
     "patent": {
-      "type": "web",
+      "type": "patent",
       "ref": "https://patents.google.com/patent/US11369122B2/en",
       "read": "page",
       "title": "US patent 11369122 B2: Chocolate products, ingredients, processes and uses (Nestlé)",
@@ -3588,7 +3588,7 @@
       "why": "A company patent. We found no journal paper on this powder."
     },
     "patent2": {
-      "type": "web",
+      "type": "patent",
       "ref": "https://patents.google.com/patent/CA3135952A1/en",
       "read": "page",
       "title": "Canadian patent application 3135952 A1: Foodstuff and beverage products, ingredients, processes and uses (Nestlé)",

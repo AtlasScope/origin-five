@@ -2760,7 +2760,7 @@
    "year": 2020
   },
   "pat": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US9376569B2/en",
    "read": "full text",
    "title": "US 9,376,569 B2, Colorant compounds derived from genipin or genipin containing materials (Ecoflora SAS)",
@@ -2768,7 +2768,7 @@
    "why": "The maker's own patent, and the only half-lives published for this blue at pH 3. No journal has any."
   },
   "wild": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US8557319B2/en",
    "read": "full text",
    "title": "US 8,557,319 B2, Stable natural color process, products and use thereof (Wild Flavors)",
@@ -2896,7 +2896,7 @@
    "year": 2024
   },
   "pat11": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US7927637B2/en",
    "read": "full text",
    "title": "US 7,927,637 B2, Blue colorant derived from Genipa americana fruit (Ecoflora SA)",

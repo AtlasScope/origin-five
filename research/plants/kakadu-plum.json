@@ -2474,7 +2474,7 @@
    "year": 2026
   },
   "aupat": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/AU2007205838A1/en",
    "read": "page",
    "title": "AU2007205838A1 Compositions comprising kakadu plum extract or acai berry extract, legal events",
@@ -2490,7 +2490,7 @@
    "why": "A university law project's account of the dispute. We found no court or tribunal decision to cite instead."
   },
   "uspat": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US7175862B2/en",
    "read": "page",
    "title": "US7175862B2 Method of preparing kakadu plum powder",
@@ -2577,7 +2577,7 @@
    "year": 2022
   },
   "usnew": {
-   "type": "web",
+   "type": "patent",
    "ref": "https://patents.google.com/patent/US12186357B2/en",
    "read": "page",
    "title": "US12186357B2 Compositions comprising kakadu plum extract or acai berry extract",

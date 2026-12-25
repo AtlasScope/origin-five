@@ -2789,7 +2789,7 @@
       "why": "A maker’s own data on a related species. We found no journal test of an hour of heat at 120 °C."
     },
     "patent": {
-      "type": "web",
+      "type": "patent",
       "ref": "https://patents.google.com/patent/CN106793817A/zh",
       "read": "full text",
       "title": "Carbonation sensation enhancer (Chinese patent application CN106793817A, Inabata Koryo)",
