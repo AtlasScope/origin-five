@@ -77,7 +77,7 @@ def glint(m, size=9.0, soft=8.0, color='#fbf8e4', amt=0.8, ragged=2.5, freq=2.2)
 
 # ---------------------------------------------------------------- fruit
 # c center, h heading and e tilt of the beak toward the reader, s scale, at on the spike, cut: None, 'stone' whole or 'sawn'
-FRUITS = [dict(c=(-1.17, -0.56, 1.02), h=-114, e=7, s=1.06, at=0.57, k=1, cut='stone'), dict(c=(1.84, -0.70, 0.98), h=-61, e=11, s=1.03, at=0.66, k=2, cut=None), dict(c=(0.19, -2.46, 0.92), h=-99, e=6, s=1.09, at=1.0, k=3, cut='sawn')]
+FRUITS = [dict(c=(-1.17, -0.56, 1.02), h=-114, e=7, s=1.06, at=0.57, k=1, cut='stone'), dict(c=(1.82, -0.86, 0.98), h=-61, e=11, s=1.03, at=0.66, k=2, cut=None), dict(c=(0.19, -2.46, 0.92), h=-99, e=6, s=1.09, at=1.0, k=3, cut='sawn')]
 BASE = -1.05  # where the stalk meets the fruit
 BODY = [(-1.05, 0), (-1.035, 0.165), (-0.965, 0.365), (-0.79, 0.585), (-0.51, 0.735), (-0.13, 0.790), (0.26, 0.760), (0.56, 0.655), (0.76, 0.505), (0.885, 0.340), (0.955, 0.215), (1.035, 0.142), (1.145, 0.092), (1.245, 0.052), (1.297, 0.026), (1.31, 0)]
 STONE = [(-0.74, 0), (-0.72, 0.105), (-0.63, 0.245), (-0.41, 0.400), (-0.08, 0.485), (0.22, 0.460), (0.48, 0.350), (0.67, 0.200), (0.79, 0.080), (0.83, 0)]
@@ -181,7 +181,7 @@ def branch():
     def color(s, a, t, P): q = f(s, a); c = pins(clamp(0.5 + 0.8 * q), [(0, '#7d6150'), (0.5, '#a08672'), (1, '#c9b8a0')]); L, _, i = worley(np.stack([np.cos(a) * 1.0, np.sin(a) * 1.0, s * 2.4], -1), 1.6, 6); c = mix(c, ink('#e0d3ba'), 0.8 * smooth(0.24, 0.14, L) * (i > 0.45)); c = mix(c, ink('#6a4b3a'), 0.6 * sum(np.exp(-((t - w) / 0.007) ** 2) for w in (0.18, 0.34, 0.52, 0.66, 0.76, 0.84))); return mix(c, ink('#a98a5a'), 0.6 * smooth(0.80, 0.97, t))
     wood = lambda u, a, P: pins(clamp(u + 0.04 * np.sin(a * 7)), [(0, '#a5784c'), (0.18, '#caa36e'), (0.26, '#ecdcb6'), (0.80, '#dfca9b'), (0.87, '#94724e'), (1, '#6f5341')])
     tip = np.array(TWIG[-1]); d = unit(tip - np.array(TWIG[-2])); scales = lambda U, V, P: mix(pins(clamp(0.75 * U + 0.4 * smooth(-0.2, 0.2, np.cos(V * TAU * 2 + U * 8))), [(0, '#a88d5e'), (0.5, '#b7a469'), (1, '#8f9a58')]), ink('#7c5a3c'), 0.45 * smooth(0.12, 0.0, U))
-    bud = move(lathe([(-0.06, 0), (-0.05, 0.085), (0.03, 0.118), (0.13, 0.112), (0.24, 0.078), (0.33, 0.034), (0.37, 0)], 80, 60, scales, lambda P, a, t: 0.007 * np.sign(np.cos(a * 2 + t * 8)), tag='bud', gloss=0.3), axes(d), tip)
+    bud = move(lathe([(-0.06, 0), (-0.05, 0.085), (0.03, 0.118), (0.13, 0.112), (0.24, 0.078), (0.33, 0.034), (0.37, 0)], 80, 60, scales, lambda P, a, t: 0.006 * np.tanh(2.5 * np.cos(a * 2 + t * 7)), tag='bud', gloss=0.3), axes(d), tip)
     return stem(TWIG, rad, color, lambda s, a, t: 0.020 * f(s, a), 420, 60, 0.24, wood, tag='twig', gloss=0.15) + [bud]
 
 

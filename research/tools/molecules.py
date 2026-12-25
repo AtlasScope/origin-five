@@ -4,8 +4,9 @@
 Structures come from ChEBI (EMBL-EBI, CC BY 4.0) by accession. Each shape is one
 computed low-energy conformer (RDKit ETKDGv3, then MMFF94 or UFF), turned so its
 broadest face looks at the reader. A real molecule bends and turns: the app says so.
-Miraculin is a protein, so it is drawn as its backbone: one bead per amino acid from
-the AlphaFold model of UniProt P13087 (CC BY 4.0), without the signal peptide.
+Miraculin and RuBisCO are proteins, so they are drawn as backbones: one bead per amino acid
+from AlphaFold models (CC BY 4.0). Miraculin is shown without its signal peptide. RuBisCO is
+built from eight large and eight small chains; one large chain of common duckweed is shown.
 
 Usage: molecules.py [--fresh]    needs rdkit, numpy. Shapes already built are kept unless --fresh.
 """
@@ -26,6 +27,8 @@ LIST = [('ternatin-a1',       80436, 'Ternatin A1'), ('delphinidin-3-glucoside',
         ('theobromine', 28946, 'Theobromine'), ('melatonin', 16796, 'Melatonin'),
         ('cyanidin-3-glucosylrutinoside', 169588, 'Cyanidin 3-glucosylrutinoside'), ('peonidin-caffeoyl-hydroxybenzoyl', 178047, 'Peonidin 3-caffeoyl-p-hydroxybenzoyl sophoroside-5-glucoside'),
         ('corilagin', 3884, 'Corilagin'), ('procyanidin-b2', 75632, 'Procyanidin B2'), ('malic-acid', 30797, 'Malic acid'), ('globulol', 167415, 'Globulol'), ('2-phenylethanol', 49000, '2-Phenylethanol'), ('chlorogenic-acid', 16112, 'Chlorogenic acid'),
+        ('6-gingerol', 10136, '6-Gingerol'), ('quercitrin', 17558, 'Quercitrin'), ('furfural', 34768, 'Furfural'), ('cyanidin-3-rhamnoside', 176110, 'Cyanidin 3-rhamnoside'), ('sweroside', 80907, 'Sweroside'), ('loganin', 15771, 'Loganin'),
+        ('phylloquinone', 18067, 'Vitamin K1'), ('rosmarinic-acid', 50371, 'Rosmarinic acid'), ('geniposide', 5299, 'Geniposide'), ('beta-caryophyllene', 10357, 'Beta-caryophyllene'),
         # ChEBI has the black carrot pigment without its acid. Ferulic acid joins the free CH2OH of the glucose, which gives the published ion at m/z 919.
         ('cyanidin-3-feruloyl', 27898, 'Cyanidin 3-xylosyl(feruloylglucosyl)galactoside')]
 JOIN = {'cyanidin-3-feruloyl': ('[CH2:1][OX2H:2]', 'OC(=O)/C=C/c1ccc(O)c(OC)c1', 'C42H47O23', 'CHEBI:27898 with ferulic acid joined to its glucose')}
@@ -73,21 +76,25 @@ def small(row):
                 [(b.GetBeginAtomIdx(), b.GetEndAtomIdx(), int(b.GetBondTypeAsDouble())) for b in k.GetBonds()])
 
 
-def protein():
-    meta = json.loads(get('https://alphafold.ebi.ac.uk/api/prediction/P13087'))[0]; pdb = get(meta['pdbUrl']).decode()
+PROTEINS = [('miraculin', 'Miraculin', 'P13087', 30, ''), ('rubisco', 'RuBisCO, one large chain', 'A9L9A4', 1, ', one of its sixteen chains')]
+
+
+def protein(key, label, acc, first, note):
+    meta = json.loads(get(f'https://alphafold.ebi.ac.uk/api/prediction/{acc}'))[0]; pdb = get(meta['pdbUrl']).decode()
     ca, sg = {}, {}
     for l in pdb.splitlines():
         if l.startswith('ATOM') and l[12:16].strip() in ('CA', 'SG'): (ca if l[12:16].strip() == 'CA' else sg)[int(l[22:26])] = (np.array([float(l[30:38]), float(l[38:46]), float(l[46:54])]), l[17:20], float(l[60:66]))
-    keep = [i for i in sorted(ca) if i > 29]; at = {i: k for k, i in enumerate(keep)}; P = face(np.array([ca[i][0] for i in keep]))
+    keep = [i for i in sorted(ca) if i >= first]; at = {i: k for k, i in enumerate(keep)}; P = face(np.array([ca[i][0] for i in keep]))
     bonds = [(k, k + 1, 1) for k in range(len(keep) - 1)] + [(at[i], at[j], 1) for i in sg for j in sg if i < j and i in at and j in at and np.linalg.norm(sg[i][0] - sg[j][0]) < 2.6]
-    print('miraculin', len(keep), 'residues,', len(bonds) - len(keep) + 1, 'disulfide bridges, mean pLDDT', round(float(np.mean([ca[i][2] for i in keep])), 1))
-    return pack('miraculin', 'Miraculin', 'UniProt P13087, AlphaFold DB', '191 amino acids', None, ['S' if ca[i][1] == 'CYS' else 'N' if ca[i][1] in ('HIS',) else 'C' for i in keep], P, bonds, 'protein')
+    print(key, len(keep), 'residues,', len(bonds) - len(keep) + 1, 'disulfide bridges, mean pLDDT', round(float(np.mean([ca[i][2] for i in keep])), 1))
+    return pack(key, label, f'UniProt {acc}, AlphaFold DB', f'{len(keep)} amino acids{note}', None, ['S' if ca[i][1] == 'CYS' else 'N' if ca[i][1] in ('HIS',) else 'C' for i in keep], P, bonds, 'protein')
 
 
 if __name__ == '__main__':
     dst = os.path.join(ROOT, 'src/data/molecules.json'); have = {} if '--fresh' in sys.argv or not os.path.exists(dst) else json.load(open(dst))
     with ProcessPoolExecutor(3) as ex: new = dict(ex.map(small, [r for r in LIST if r[0] not in have]))
-    if 'miraculin' not in have: k, v = protein(); new[k] = v
-    out = {k: new.get(k) or have[k] for k in [r[0] for r in LIST] + ['miraculin']}
+    for row in PROTEINS:
+        if row[0] not in have: k, v = protein(*row); new[k] = v
+    out = {k: new.get(k) or have[k] for k in [r[0] for r in LIST + PROTEINS]}
     json.dump(out, open(dst, 'w'), separators=(',', ':'))
     print(len(out), 'molecules', os.path.getsize(dst), 'bytes'); print({k: v['formula'] for k, v in out.items()})

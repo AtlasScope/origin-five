@@ -61,7 +61,8 @@ if (process.argv[1] === import.meta.filename) {
     const rec = read(`plants/${id}.json`), map = existsSync(join(R, `serving/${id}.json`)) ? read(`serving/${id}.json`) : null
     for (const s of sentences(rec, map)) {
       const cited = s.claims.map((k) => rec.claims[k]).filter(Boolean), from = [...numbers(cited.map((c) => `${c.quote} ${c.at ?? ''} ${c.note ?? ''}`).join(' | '), true), ...cited.map((c) => rec.sources[c.source]?.year).filter(Boolean), ...s.also, ...cited.flatMap((c) => numbers(`${rec.sources[c.source]?.title ?? ''} ${rec.sources[c.source]?.ref ?? ''}`, true)), 360, 240, 30, 100, ...OURS]
-      for (const n of numbers(s.text)) { if (Number.isInteger(n) && n <= 3) continue; const o = origin(n, from); tally[o ?? 'none'] = (tally[o ?? 'none'] ?? 0) + 1; if (!o) open++; if (!o || (show && o !== 'quoted')) { console.log(`${o ? o : 'NO ORIGIN'}  ${id}  ${s.path}\n   ${n} in “${s.text}”\n   cites ${s.claims.join(', ')}`) } }
+      for (const n of numbers(s.text.replace(/\b(?:CFR(?: part)?|sections?|parts?)\s+\d[\d.]*(?:\([a-z0-9]+\))*(?:(?:,| and| or)+\s+\d+\.\d+(?:\([a-z0-9]+\))*)*/g, ''))) {  // the number of a rule is an address, not a measurement
+        if (Number.isInteger(n) && n <= 3) continue; const o = origin(n, from); tally[o ?? 'none'] = (tally[o ?? 'none'] ?? 0) + 1; if (!o) open++; if (!o || (show && o !== 'quoted')) { console.log(`${o ? o : 'NO ORIGIN'}  ${id}  ${s.path}\n   ${n} in “${s.text}”\n   cites ${s.claims.join(', ')}`) } }
     }
   }
   console.log(Object.entries(tally).map(([k, v]) => `${v} ${k}`).join(', ')); process.exit(open ? 1 : 0)

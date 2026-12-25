@@ -76,31 +76,31 @@ def glint(m, size=9.0, soft=8.0, color='#dfe5f2', amt=0.8, ragged=3.0, freq=4.0)
 # ---------------------------------------------------------------- berries
 # c center, h heading and e tilt of the tip toward the reader in degrees, a half length, r radius, taper toward the tip,
 # bow sideways bend in cm, at where the peduncle leaves the shoot, k seed, cut = opened in the section
-BERRIES = [dict(c=(-2.20, 0.02, 1.06), h=-101, e=15, a=1.34, r=0.68, taper=0.03, bow=0.05, at=0.352, k=1, cut=True), dict(c=(-0.66, -0.36, 1.12), h=-84, e=19, a=1.24, r=0.70, taper=-0.07, bow=-0.04, at=0.376, k=2, cut=False),
-           dict(c=(1.02, -1.52, 1.12), h=-97, e=17, a=1.42, r=0.65, taper=0.09, bow=0.10, at=0.735, k=3, cut=False), dict(c=(2.60, -1.72, 1.06), h=-76, e=14, a=1.28, r=0.69, taper=0.00, bow=-0.05, at=0.755, k=4, cut=True), dict(c=(-1.98, -4.02, 0.72), h=197, e=9, a=1.36, r=0.68, taper=0.06, bow=0.06, at=None, k=5, cut=True)]
+BERRIES = [dict(c=(-2.24, 0.30, 1.04), h=-101, e=15, a=1.34, r=0.68, taper=0.03, bow=0.05, at=0.352, k=1, cut=True), dict(c=(-0.68, 0.02, 1.10), h=-83, e=26, a=1.24, r=0.70, taper=-0.05, bow=-0.04, at=0.376, k=2, cut=False),
+           dict(c=(0.96, -1.16, 1.12), h=-98, e=23, a=1.40, r=0.66, taper=0.07, bow=0.08, at=0.735, k=3, cut=False), dict(c=(2.58, -1.36, 1.02), h=-76, e=14, a=1.28, r=0.69, taper=0.00, bow=-0.05, at=0.755, k=4, cut=True), dict(c=(-1.72, -3.42, 0.72), h=197, e=9, a=1.36, r=0.68, taper=0.05, bow=0.06, at=None, k=5, cut=True)]
 
 
 def profile(a, r, taper=0.0):
-    """Oblong and blunt, ending in a small raised rim around the scar of the flower pair."""
-    th = np.linspace(0, math.pi / 2, 14); base = [(-a + 0.62 * r * (1 - math.cos(q)) * 1.25, r * 0.985 * math.sin(q) ** 0.82) for q in th[:-1]]
-    p = base + [(-a * 0.10, r), (a * 0.30, r * 0.98), (a - 0.56, r * 0.90), (a - 0.30, r * 0.73), (a - 0.13, r * 0.54), (a - 0.05, r * 0.445), (a - 0.005, r * 0.400), (a, r * 0.370), (a - 0.006, r * 0.335), (a - 0.05, r * 0.285), (a - 0.12, r * 0.215), (a - 0.145, r * 0.10), (a - 0.15, 0)]; return [(x, q * (1 - taper * x / a)) for x, q in p]
+    """Oblong and blunt, ending in a rolled rim around the small pit that held the flower pair."""
+    th = np.linspace(0, math.pi / 2, 14); base = [(-a + 0.70 * r * (1 - math.cos(q)) * 1.25, r * 0.985 * math.sin(q) ** 0.88) for q in th[:-1]]
+    p = base + [(-a * 0.06, r), (a * 0.30, r * 0.985), (a - 0.62, r * 0.925), (a - 0.36, r * 0.795), (a - 0.17, r * 0.620), (a - 0.055, r * 0.485), (a - 0.008, r * 0.400), (a, r * 0.345), (a - 0.010, r * 0.295), (a - 0.045, r * 0.255), (a - 0.105, r * 0.205), (a - 0.135, r * 0.10), (a - 0.14, 0)]; return [(x, q * (1 - taper * x / a)) for x, q in p]
 
 
 def lumps(k):
     """Boxy in cross section, faintly creased, seeds showing as slight swellings."""
     r = np.random.default_rng(k); p = r.random(4) * TAU
     def f(P, a, t):
-        mid = smooth(0.02, 0.25, t) * smooth(0.86, 0.6, t); return mid * (0.030 * np.cos(4 * a + p[0]) + 0.024 * np.cos(2 * a + p[1]) + 0.012 * np.cos(7 * a + p[2] + 1.2 * P[..., 0])) + 0.060 * fbm(P + k * 9, 0.9, 2) + 0.013 * fbm(P + k * 5, 3.2, 2) - 0.022 * np.exp(-(np.sin((a - p[3]) / 2) / 0.05) ** 2) * mid + 0.012 * np.cos(9 * a + p[0]) * smooth(0.70, 0.80, t) * smooth(0.90, 0.84, t)
+        mid = smooth(0.02, 0.25, t) * smooth(0.86, 0.6, t); return mid * (0.030 * np.cos(4 * a + p[0]) + 0.024 * np.cos(2 * a + p[1]) + 0.012 * np.cos(7 * a + p[2] + 1.2 * P[..., 0])) + 0.050 * fbm(P + k * 9, 0.8, 2) * smooth(0, 0.22, t) + 0.012 * fbm(P + k * 5, 3.2, 2) - 0.022 * np.exp(-(np.sin((a - p[3]) / 2) / 0.05) ** 2) * mid + 0.012 * np.cos(9 * a + p[0]) * smooth(0.70, 0.80, t) * smooth(0.90, 0.84, t)
     return f
 
 
-def bloom(k):
-    """Blue-black skin under pale wax. The wax lies thick in the hollows and is rubbed off where berries touched."""
+def bloom(k, RIM):
+    """Blue-black skin under pale wax. The wax lies thick in the hollows and is rubbed off where berries touched. RIM = arc position of the rim crest."""
     o = np.random.default_rng(k + 50).random(3) * 40; bump = lumps(k)
     def c(U, V, P):
-        a = V * TAU; q = P + o; w = 0.66 + 0.50 * fbm(q, 0.9, 3) + 0.30 * noise(np.stack([P[..., 0] * 0.6, np.cos(a) * 3.0, np.sin(a) * 3.0], -1), 1.5, k) - 2.4 * (bump(P, a, U) - 0.01) + 0.10 * noise(q, 11); r1 = smooth(0.02, 0.42, fbm(q, 1.0, 4, 6)); r2 = smooth(0.24, 0.55, noise(np.stack([P[..., 0] * 0.9, np.cos(a) * 5.0, np.sin(a) * 5.0], -1), 1.7, k + 4)); w = clamp(w - 0.55 * r1 - 0.28 * r2)
-        c = pins(w, [(0, '#474c82'), (0.30, '#575e92'), (0.65, '#7c87b0'), (1, '#b2bdd3')]); c = mix(c, ink('#604a86'), 0.55 * smooth(-0.05, 0.45, fbm(q, 0.8, 3, 9))); f, _, i = worley(q, 8, 3); c = mix(c, ink('#474b82'), 0.55 * smooth(0.20, 0.10, f) * (i > 0.74))
-        c = mix(c, ink('#a99ab8'), 0.75 * np.exp(-((U - 0.905) / 0.011) ** 2)); c = mix(c, ink('#6f5070'), 0.85 * smooth(0.910, 0.932, U)); c = mix(c, ink('#b08c6c'), 0.8 * smooth(0.965, 0.985, U)); return mix(c, ink('#8a5f86'), 0.6 * smooth(0.05, 0.0, U))
+        a = V * TAU; q = P + o; w = 0.62 + 0.55 * fbm(q, 0.9, 3) + 0.16 * noise(np.stack([P[..., 0] * 0.6, np.cos(a) * 3.0, np.sin(a) * 3.0], -1), 1.5, k) - 2.4 * (bump(P, a, U) - 0.01) + 0.13 * noise(q, 10) + 0.10 * noise(q, 23, 5); r1 = smooth(0.02, 0.42, fbm(q, 1.0, 4, 6)); r2 = smooth(0.24, 0.55, noise(np.stack([P[..., 0] * 0.9, np.cos(a) * 5.0, np.sin(a) * 5.0], -1), 1.7, k + 4)); w = clamp(w - 0.50 * r1 - 0.14 * r2)
+        c = pins(w, [(0, '#41467c'), (0.30, '#525990'), (0.65, '#7681ad'), (1, '#aab6cf')]); c = mix(c, ink('#604a86'), 0.55 * smooth(-0.05, 0.45, fbm(q, 0.8, 3, 9))); f, _, i = worley(q, 8, 3); c = mix(c, ink('#474b82'), 0.55 * smooth(0.20, 0.10, f) * (i > 0.74))
+        c = mix(c, ink('#a99ab8'), 0.75 * np.exp(-((U - RIM) / 0.012) ** 2)); c = mix(c, ink('#6a4c74'), 0.85 * smooth(RIM + 0.004, RIM + 0.026, U)); c = mix(c, ink('#a77f78'), 0.7 * smooth(0.970, 0.990, U)); return mix(c, ink('#8a5f86'), 0.6 * smooth(0.05, 0.0, U))
     return c
 
 
@@ -116,47 +116,52 @@ def outline(b):
 
 def skin(b, a0=0.0, a1=TAU, nv=260):
     """The outside, between two angles around the axis (pi..2 pi is the half that lies on the paper)."""
-    fx, fr, _ = outline(b); bump, y0 = lumps(b['k']), bow(b)
+    fx, fr, rim = outline(b); bump, y0 = lumps(b['k']), bow(b)
     def fn(U, V):
         x, q, t = fx(U), np.maximum(fr(U), 0), a0 + V * (a1 - a0); y, z = np.cos(t), np.sin(t) * 0.95; q = q + bump(np.stack([x, q * y, q * z], -1), t, U) * smooth(0, 0.03, U) * smooth(0.97, 0.90, U); return x, q * y + y0(x), q * z
-    paint = bloom(b['k']); return surface(fn, 300, nv, lambda U, V, P: paint(U, (a0 + V * (a1 - a0)) / TAU, P), close_v=a1 - a0 > 6.2, tag=f"berry{b['k'] % 2}", gloss=0.18)
+    paint = bloom(b['k'], rim); return surface(fn, 300, nv, lambda U, V, P: paint(U, (a0 + V * (a1 - a0)) / TAU, P), close_v=a1 - a0 > 6.2, tag=f"berry{b['k'] % 2}", gloss=0.18)
 
 
-def whole_berry(b): R, c = place(b); return glint(move(skin(b), R, c), 5, 20, '#cfd7e8', 0.55, 6.0, 2.6)
+def whole_berry(b): R, c = place(b); return glint(move(skin(b), R, c), 4, 22, '#cdd6e7', 0.52, 7.0, 2.2)
+
+
+def scars(b):
+    """The withered calyces of the two flowers, side by side in the pit at the tip."""
+    R, c = place(b); a, r = b['a'], b['r']; brown = lambda U, V, P: mix(pins(clamp(0.5 + 0.8 * noise(P, 9)), [(0, '#8f6a62'), (1, '#c9a295')]), ink('#6b4a50'), 0.6 * smooth(0.25, 0.0, U))
+    return [move(ellipsoid((a - 0.105, q * r * 0.085, 0.012 * q), (0.055, r * 0.080, r * 0.070), rot(0, 0, 14 * q), brown, lambda D: 0.16 * noise(D * 1.0 + b['k'], 3.0), 30, 'scar', gloss=0.15), R, c) for q in (-1, 1)]
 
 
 def cut_berry(b):
-    """Lower half with its cut face: skin, juicy cup, pale walls of the two ovaries, seeds along the inner side of each."""
+    """Lower half with its cut face: skin, juicy cup, the two ovaries side by side, seeds along the inner side of each."""
     from scipy.interpolate import PchipInterpolator
     a, r, k = b['a'], b['r'], b['k']; R, c = place(b); bump, yb = lumps(k), bow(b); fx, fr, top = outline(b); rng = np.random.default_rng(k + 70); ts = np.linspace(top, 1, 60); hole = PchipInterpolator(fx(ts)[::-1] + np.arange(60) * 1e-9, fr(ts)[::-1])
-    x0, sx, y0, sy = -0.09 * a, 0.75 * a, 0.325 * r, 0.290 * r
-    def egg(x, y): u = (x - x0) / sx; return np.sqrt(np.abs(u) ** 2.4 + ((np.abs(y - 0.025 * np.sin(x * 2 + k)) - y0 * (1 - 0.34 * np.abs(u) ** 2)) / (sy * (1 - 0.22 * u))) ** 2)
+    x0, sx, y0, sy = -0.06 * a, 0.80 * a, 0.362 * r, 0.335 * r
+    def wave(x): return 0.030 * np.sin(x * 1.9 + k)  # the septum wanders a little
+    def egg(x, y):
+        u = (x - x0) / sx; q = np.stack([x, y, 0 * x + k * 5.3], -1); return np.sqrt(np.abs(u) ** 2.6 + ((np.abs(y - wave(x)) - y0 * (1 - 0.30 * np.abs(u) ** 2)) / (sy * (1 - 0.16 * u))) ** 2) + 0.075 * noise(q, 2.6) + 0.030 * noise(q, 8)
     def face_xy(U, V):
         t = U * top; e = V * 2 - 1; x, q = fx(t), np.maximum(fr(t), 0); q = q + bump(np.stack([x, q * np.sign(e), 0 * x], -1), np.where(e < 0, math.pi, 0), t) * smooth(0, 0.03, t) * smooth(0.97, 0.90, t); y = e * q; k_ = np.abs(e)
-        P = np.stack([x, y, 0 * x + k * 3.1], -1); d = egg(x, y) + 0.05 * noise(P, 3); st = noise(np.stack([x * 1.3, y * 8, 0 * x + k], -1)) * 0.6 + noise(np.stack([x * 3, y * 17, 0 * x + k], -1)) * 0.4; f, g, i = worley(P, 13, 4); inside = smooth(1.02, 0.92, d); void = np.where(x > a - 0.149, hole(np.minimum(x, a)), 0); bowl = np.sqrt(np.maximum(void ** 2 - y ** 2, 0))
-        z = (0.006 * (0.45 - f) + 0.004 * st + 0.012 * fbm(P, 2.0, 2)) * smooth(1.0, 0.92, k_) - 0.022 * inside + 0.010 * np.exp(-((d - 0.98) / 0.05) ** 2) - 0.030 * smooth(0.93, 1.0, k_) - bowl; face_xy.q = P, d, st, f, g, k_, bowl, inside; return x, y + yb(x), z
+        P = np.stack([x, y, 0 * x + k * 3.1], -1); d = egg(x, y); st = noise(np.stack([x * 1.3, y * 8, 0 * x + k], -1)) * 0.6 + noise(np.stack([x * 3, y * 17, 0 * x + k], -1)) * 0.4; f, g, i = worley(np.stack([x * 0.75, y, 0 * x + k], -1), 9.5, 4); inside = smooth(1.05, 0.90, d); void = np.where(x > a - 0.139, hole(np.minimum(x, a)), 0); bowl = np.sqrt(np.maximum(void ** 2 - y ** 2, 0))
+        z = (0.007 * (0.45 - f) + 0.004 * st + 0.012 * fbm(P, 2.0, 2)) * smooth(1.0, 0.92, k_) + (0.026 * (0.42 - f) - 0.020) * inside + 0.007 * np.exp(-((d - 1.0) / 0.06) ** 2) - 0.030 * smooth(0.93, 1.0, k_) - bowl; face_xy.q = P, d, st, f, g, k_, bowl, inside, np.abs(y - wave(x)) / r; return x, y + yb(x), z
     def face_c(U, V, W):
-        P, d, st, f, g, e, bowl, inside = face_xy.q; m = fbm(P, 1.5, 3)
-        cup = pins(clamp(0.45 + 0.6 * m + 0.45 * st), [(0, '#8c3a6c'), (0.5, '#a04076'), (1, '#ba5e8a')]); ov = pins(clamp(0.5 + 0.6 * m + 0.5 * st), [(0, '#a03458'), (0.5, '#b63f60'), (1, '#d47684')]); c = cup * (1 - inside[..., None]) + ov * inside[..., None]
-        c = mix(c, ink('#e6a0ad'), 0.30 * smooth(0.30, 0.10, f) * smooth(0.95, 0.88, e)); c = mix(c, ink('#efc3c0'), (0.55 + 0.25 * noise(P, 3.5)) * np.exp(-((d - 0.98) / 0.032) ** 2)); c = mix(c, ink('#904c8a'), 0.8 * smooth(0.880, 0.950, e)); c = mix(c, ink('#565b96'), smooth(0.952, 0.972, e)); return mix(c, ink('#7d6480'), smooth(0.0, 0.02, bowl))
-    out = [skin(b, math.pi, TAU, 130), surface(face_xy, 260, 240, face_c, tag=f'berry{k % 2}', gloss=0.90)]
-    for side in (-1, 1):  # flat lens-shaped seeds hang in two rows in each ovary
-        for row in (0, 1):
-            n = 3
-            for j in range(n):
-                x = x0 + sx * (-0.64 + 1.28 * (j + 0.5 * row + 0.45 * rng.random()) / n); y = side * (y0 + (0.46 if row else -0.40) * sy * (0.75 + 0.5 * rng.random())) + 0.025 * math.sin(x * 2 + k)
-                if egg(np.array(x), np.array(y)) > 0.78: continue
-                q = rng.random(); g = rng.normal() * 24 + (30 if row else -30) * side; out.append(ellipsoid((x, y + yb(x), -0.010), (0.092 + 0.016 * q, 0.062 + 0.010 * q, 0.026), rot(14 * rng.normal(), 14 * rng.normal(), g), lambda U, V, P, q=q: mix(ink('#a87f4e'), ink('#d3ae76'), clamp(q + 0.8 * noise(P, 9))), n=28, tag=f'berry{k % 2}', gloss=0.5))
+        P, d, st, f, g, e, bowl, inside, mid = face_xy.q; m = fbm(P, 1.5, 3)
+        cup = pins(clamp(0.45 + 0.6 * m + 0.45 * st), [(0, '#7a2a56'), (0.5, '#923a68'), (1, '#ad5a82')]); ov = pins(clamp(0.46 + 0.55 * m + 0.35 * st + 0.35 * smooth(0.42, 0.10, f) - 0.25 * smooth(0.10, 0.0, g - f)), [(0, '#7f1c3c'), (0.45, '#a02c4c'), (0.8, '#ba4a60'), (1, '#d27c82')]); c = cup * (1 - inside[..., None]) + ov * inside[..., None]
+        c = mix(c, ink('#dc9aa0'), 0.42 * smooth(0.19, 0.05, mid) * smooth(1.0, 0.75, d) * clamp(0.6 + st)); c = mix(c, ink('#d596a4'), clamp(0.40 + 0.55 * noise(P, 3.5)) * 0.62 * np.exp(-((d - 1.0) / 0.045) ** 2)); c = mix(c, ink('#5f3570'), 0.80 * smooth(0.870, 0.950, e)); c = mix(c, ink('#4c5290'), smooth(0.952, 0.972, e)); return mix(c, ink('#6d5474'), smooth(0.0, 0.02, bowl))
+    out = [skin(b, math.pi, TAU, 130), surface(face_xy, 300, 280, face_c, tag=f'berry{k % 2}', gloss=0.92)]; done = []
+    for tries in range(900):  # flat lens-shaped seeds, most of them near the central strand, half sunk in the juice
+        side = rng.choice([-1, 1]); x = x0 + sx * rng.uniform(-0.74, 0.72); y = side * (0.095 + 0.42 * rng.beta(1.5, 1.9)) * r + wave(x)
+        if len(done) >= 17 or egg(np.array(x), np.array(y)) > 0.80 or any(math.hypot((x - p) * 0.80, y - q) < 0.200 for p, q in done): continue
+        q = rng.random(); done.append((x, y)); out.append(ellipsoid((x, y + yb(x), -0.026 + 0.012 * q), (0.098 + 0.014 * q, 0.064 + 0.008 * q, 0.034), rot(16 * rng.normal(), 16 * rng.normal(), rng.normal() * 34), lambda U, V, P, q=q: mix(mix(ink('#94683c'), ink('#c59a5e'), clamp(q + 0.8 * noise(P, 9))), ink('#7a4a34'), 0.55 * smooth(0.55, 1.0, np.abs(np.cos(U * math.pi)))), n=30, tag='seed', gloss=0.6))
     return [move(m, R, c) for m in out]
 
 
 def stalks():
-    cs = spl(SHOOT); out = []
+    cs = spl(SHOOT); out = []; dry = lambda n, P: mix(pins(clamp(n['u'] + 0.2 * noise(P, 5)), [(0, '#9aa864'), (0.6, '#aea264'), (1, '#a07a50')]), ink('#cfcf98'), 0.5 * n['rib'])
     for b in BERRIES:
-        R, c = place(b); base = c - R[:, 0] * (b['a'] - 0.02); d = R[:, 0]
-        at = np.array(cs(b['at'])) + np.array([0, -0.05, 0.02]) if b['at'] else base - d * 0.62 + np.array([0.05, 0.16, 0.0]); mid = (at + base) / 2 + np.array([0.06 * (1 if b['k'] % 2 else -1), 0.05, 0.05]); at[2] = max(at[2], 0.09)
-        out += stem([at, mid, base + d * 0.05], lambda t: 0.050 + 0.030 * smooth(0.75, 1, t) + 0.025 * smooth(0.12, 0, t), lambda s, a, t, P: mix(pins(clamp(t + 0.3 * noise(P, 4)), [(0, '#a8875a'), (0.5, '#a9a766'), (1, '#9a8a6a')]), ink('#b0685e'), 0.35 * smooth(0.0, 0.5, noise(P, 3))), None, 60, 18, tag='stalk')
-        for q in (-1, 1): p = R @ np.array([0, q, 0.25]); out.append(leaf([base - d * 0.02 + p * 0.04, base + d * 0.12 + p * 0.20, base + d * 0.40 + p * (0.36 + 0.05 * q)], 0.11, [(0, 0.5), (0.2, 1), (0.6, 0.7), (1, 0.02)], lambda n, P: pins(clamp(n['u']), [(0, '#a3b06c'), (1, '#b79a62')]), lambda n, P: pins(clamp(n['u']), [(0, '#a3b06c'), (1, '#b79a62')]), quilt=0, n=(40, 12), tag='bract'))
+        R, c = place(b); base = c - R[:, 0] * (b['a'] - 0.015); d = R[:, 0]; a, r, y0 = b['a'], b['r'], float(bow(b)(-b['a'] * 0.96)); at = np.array(cs(b['at'])) + np.array([0, -0.05, 0.02]) if b['at'] else base - d * 0.62 + np.array([0.05, 0.16, 0.0]); mid = (at + base) / 2 + np.array([0.05 * (1 if b['k'] % 2 else -1), 0.03, 0.05]); at[2] = max(at[2], 0.09)
+        out += stem([at, mid, base], lambda t: 0.054 + 0.034 * smooth(0.70, 1, t) + 0.028 * smooth(0.14, 0, t), lambda s, a, t, P: mix(pins(clamp(t + 0.3 * noise(P, 4)), [(0, '#a8875a'), (0.5, '#a9a766'), (1, '#9a9a6a')]), ink('#b0685e'), 0.35 * smooth(0.0, 0.5, noise(P, 3))), None, 60, 18, tag='stalk')
+        for q, k in ((-1, 1.0), (1, 0.82)):  # awl-shaped, arching over the shoulder of the berry
+            p = np.array([(-a - 0.030, 0.03, 0.02), (-a - 0.060, 0.17 * k, 0.05), (-a - 0.030, 0.34 * k, 0.05), (-a + 0.075, 0.52 * k, 0.03), (-a + 0.23, 0.635 * k, 0.02)]) * [1, q * r / 0.68, 1] + [0, y0, 0]; out.append(leaf(p @ R.T + c, 0.105, [(0, 0.55), (0.2, 1), (0.6, 0.72), (0.9, 0.25), (1, 0.03)], dry, dry, quilt=0, n=(60, 14), tag='bract'))
     return out
 
 
@@ -165,7 +170,7 @@ NODES = [0.085, 0.358, 0.712, 0.985]
 
 
 def shoot():
-    rad = lambda t: 0.150 - 0.062 * smooth(0.05, 1.0, t) + sum(0.036 * np.exp(-((t - k) / 0.011) ** 2) for k in NODES[:3]) + 0.018 * smooth(0.10, 0.0, t)
+    rad = lambda t: 0.150 - 0.070 * smooth(0.05, 1.0, t) - 0.030 * smooth(0.985, 1.0, t) + sum(0.036 * np.exp(-((t - k) / 0.011) ** 2) for k in NODES[:3]) + 0.018 * smooth(0.10, 0.0, t)
     def relief(s, a, t): return (0.016 * smooth(0.0, 0.35, fbm(np.stack([np.cos(a) * 2.4, np.sin(a) * 2.4, s * 0.35], -1), 1.5, 3)) + 0.004 * noise(np.stack([np.cos(a) * 5, np.sin(a) * 5, s], -1), 1.5)) * smooth(0.55, 0.05, t)
     def color(s, a, t, P):
         f = fbm(np.stack([np.cos(a) * 2.4, np.sin(a) * 2.4, s * 0.35], -1), 1.5, 3); old = mix(pins(clamp(0.5 + f), [(0, '#8b6448'), (0.5, '#a67e5a'), (1, '#cdb08a')]), ink('#dcc7a4'), 0.5 * smooth(0.25, 0.45, f)); new = pins(clamp(0.5 + 0.7 * noise(P, 2.2) + 0.25 * np.cos(a - 0.8)), [(0, '#a8694e'), (0.5, '#b08d5c'), (1, '#aeb070')]); k = smooth(0.10, 0.42, t)[..., None]; c = old * (1 - k) + new * k
@@ -175,15 +180,16 @@ def shoot():
 
 
 def buds():
-    """Opposite scaly buds, plump on the older wood, just starting in the axils of this year's leaves."""
-    cs = spl(SHOOT); out = []
+    """Opposite scaly buds, plump on the older wood, just starting in the axils of this year's leaves, and one at the tip."""
+    cs = spl(SHOOT); C, T, N, B = [q[0] for q in frame_at(cs, np.array([1.0]))]
+    out = [move(lathe([(-0.05, 0), (-0.04, 0.050), (0.03, 0.074), (0.12, 0.066), (0.21, 0.036), (0.26, 0)], 50, 36, lambda U, V, P: pins(clamp(0.9 * U + 0.3 * np.cos(V * TAU * 2)), [(0, '#a9ae6a'), (0.5, '#bb8f60'), (1, '#9c6048')]), tag='bud', gloss=0.3), axes(T), C)]
     for t, k in ((NODES[0], 1.0), (NODES[1], 0.55), (NODES[2], 0.50)):
         C, T, N, B = [q[0] for q in frame_at(cs, np.array([t]))]
         for s in (-1, 1): d = unit(T * 1.0 + B * s * 0.62 + N * 0.25); out.append(move(lathe([(0, 0.07), (0.05, 0.115), (0.14, 0.135), (0.25, 0.115), (0.34, 0.070), (0.40, 0.030), (0.42, 0)], 60, 40, lambda U, V, P: pins(clamp(0.8 * U + 0.35 * smooth(-0.2, 0.2, np.cos(V * TAU * 2 + U * 9))), [(0, '#a9b06c'), (0.45, '#b99a64'), (1, '#96704c')]), lambda P, a, t: 0.007 * np.sign(np.cos(a * 2 + t * 9)), tag='bud', gloss=0.3), axes(d), C + B * s * 0.09 + T * 0.03 + N * 0.03, k))
     return out
 
 
-OVAL = [(0, 0.05), (0.02, 0.16), (0.07, 0.46), (0.16, 0.74), (0.30, 0.94), (0.44, 1.0), (0.60, 0.93), (0.75, 0.74), (0.88, 0.45), (0.95, 0.24), (0.985, 0.11), (1, 0.0)]
+OVAL = [(0, 0.05), (0.015, 0.20), (0.05, 0.47), (0.12, 0.74), (0.25, 0.95), (0.38, 1.0), (0.54, 0.94), (0.69, 0.77), (0.82, 0.52), (0.91, 0.29), (0.965, 0.125), (0.99, 0.045), (1, 0.0)]
 
 
 def green(k):
@@ -195,20 +201,29 @@ def green(k):
     return top, under
 
 
+def petiole(c, blade, n, tag, r=0.050):
+    """The short leaf stalk: half sunk at the leaf base, then diving into the midrib."""
+    mid = blade['v'].reshape(n[0], n[1], 3)[:, n[1] // 2]; a = mid[0]; k = [int(n[0] * q) for q in (0.05, 0.13, 0.24)]; pts = np.array([c, (c + a) / 2 + [0, 0, 0.02], a - [0, 0, 0.2 * r], mid[k[0]] - [0, 0, 0.5 * r], mid[k[1]] - [0, 0, 0.8 * r], mid[k[2]] - [0, 0, 1.15 * r]]); s = np.r_[0, np.cumsum(np.linalg.norm(np.diff(pts, axis=0), axis=1))]; ta = s[2] / s[-1]
+    return tube(pts, lambda t: r * (1 + 0.5 * np.exp(-(t / (0.3 * ta)) ** 2)) * (1 - 0.6 * smooth(ta * 0.9, 1, t)), 120, 16, lambda U, V, P: mix(ink('#b0b277'), ink('#bccb9e'), smooth(ta * 0.9, ta + 0.15, U)), tag, gloss=0.3)
+
+
 def leaves():
-    """(node, heading, length, width, bend, z at base, middle and tip, roll at base and tip, seed)"""
-    cs = spl(SHOOT); out = []
-    rows = [(0.358, 100, 3.05, 1.72, -34, 1.20, 1.45, 0.95, 6, -12), (0.366, 196, 3.05, 1.68, 40, 0.95, 0.60, 0.16, -8, 6), (0.738, 66, 3.45, 1.85, -34, 1.20, 1.35, 0.60, -8, 10), (0.750, -50, 3.00, 1.60, -22, 0.86, 0.52, 0.12, -18, -12), (0.985, 58, 1.50, 0.78, -34, 1.02, 1.16, 0.80, -10, 10), (0.985, 2, 1.30, 0.66, -40, 1.00, 1.08, 0.72, 10, -8), (0.092, 104, 1.60, 0.88, -40, 1.12, 1.28, 0.95, 8, -14)]
+    """(node, heading, length, width, bend, z at base, middle and tip, roll at base and tip)"""
+    cs = spl(SHOOT); out = []; n = (250, 131)
+    rows = [(0.358, 101, 3.45, 1.66, -30, 1.20, 1.42, 1.00, 6, -12), (0.366, 199, 3.35, 1.56, 34, 0.95, 0.62, 0.24, -8, 6), (0.712, 64, 3.70, 1.74, -30, 1.20, 1.36, 0.76, -8, 10), (0.722, -48, 3.30, 1.56, -20, 0.90, 0.60, 0.16, -14, -10), (0.965, 47, 1.95, 0.88, -34, 1.02, 1.18, 0.84, -10, 10), (0.965, -10, 1.75, 0.78, -34, 1.00, 1.08, 0.70, 10, -8), (0.092, 106, 1.75, 0.84, -36, 1.12, 1.28, 0.98, 8, -14)]
     for k, (t, h, L, w, bend, z0, z1, z2, r0, r1) in enumerate(rows):
-        c = np.array(cs(t)); pet = 0.32 if L > 2.5 else 0.20; u = np.linspace(0, 1, 9); g = np.radians(h + bend * (u - 0.35)); d = np.stack([np.cos(g), np.sin(g)], 1); start = c[:2] + d[0] * (0.10 + pet); xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 8, axis=0)]) + start; z = np.where(u <= 0.5, z0 + (z1 - z0) * np.sin(clamp(u * 2) * math.pi / 2), z1 + (z2 - z1) * (1 - np.cos(clamp(u * 2 - 1) * math.pi / 2)))
-        top, under = green(k); out.append(leaf(np.column_stack([xy, z]), w, OVAL, top, under, (r0, r1), 0.16, 0.13, 6 if L > 2.5 else 5, 52, 0.026, 0.012, seed=k * 3.7, tag=f'leaf{k % 3}', gloss=0.22)); q = np.array([*start, z0]); out.append(tube([c, (c + q) / 2 + np.array([0, 0, 0.02]), q + np.array([*d[0], 0]) * 0.10], 0.042, 40, 12, ink('#b0b277'), 'petiole'))
+        c = np.array(cs(t)); u = np.linspace(0, 1, 9); g = np.radians(h + bend * (u - 0.35)); d = np.stack([np.cos(g), np.sin(g)], 1); start = c[:2] + d[0] * (0.10 + (0.17 if L > 2.5 else 0.12)); xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 8, axis=0)]) + start; z = np.where(u <= 0.5, z0 + (z1 - z0) * np.sin(clamp(u * 2) * math.pi / 2), z1 + (z2 - z1) * (1 - np.cos(clamp(u * 2 - 1) * math.pi / 2)))
+        top, under = green(k); m = leaf(np.column_stack([xy, z]), w, OVAL, top, under, (r0, r1), 0.16, 0.13, 7 if L > 2.5 else 6, 50, 0.026, 0.016, n, seed=k * 3.7, tag=f'leaf{k}', gloss=0.22); out += [m, petiole(c, m, n, f'leaf{k}', 0.050 if L > 2.5 else 0.040)]
+    tip = np.array(cs(1.0)); T = unit(cs(1.0, 1)); h0 = math.degrees(math.atan2(T[1], T[0])); fresh = lambda q, P: mix(mix(pins(clamp(0.5 + 0.6 * fbm(P, 1.6, 3) + 0.2 * q['panel']), [(0, '#92ab68'), (0.5, '#a9bd7e'), (1, '#c3cf9a')]), ink('#b07c5c'), 0.45 * smooth(0.6, 1.0, np.abs(q['s']))), ink('#cbd3a4'), clamp(0.7 * q['side'] + q['rib']))
+    for k, (dh, L, w, bend, roll) in enumerate([(24, 0.80, 0.27, 30, 24), (-26, 0.68, 0.24, -34, -26)]):  # the next pair, just unfolding
+        u = np.linspace(0, 1, 7); g = np.radians(h0 + dh + bend * (u - 0.2)); d = np.stack([np.cos(g), np.sin(g)], 1); xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 6, axis=0)]) + tip[:2]; out.append(leaf(np.column_stack([xy, tip[2] + 0.10 * np.sin(u * 2.2)]), w, OVAL, fresh, fresh, (roll * 0.4, roll), 0.32, 0.06, 5, 48, 0.008, 0.02, (120, 60), seed=k * 5.1 + 40, tag=f'young{k}', gloss=0.3))
     return out
 
 
-def whole(): return [whole_berry(b) for b in BERRIES] + stalks() + leaves() + shoot(), FRAME
+def whole(): return [m for b in BERRIES for m in [whole_berry(b)] + scars(b)] + stalks() + leaves() + shoot(), FRAME
 
 
 def section():
     out = []
-    for b in BERRIES: out += cut_berry(b) if b['cut'] else [whole_berry(b)]
+    for b in BERRIES: out += cut_berry(b) if b['cut'] else [whole_berry(b)] + scars(b)
     return out + stalks() + leaves() + shoot(), FRAME
