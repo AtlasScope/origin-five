@@ -28,6 +28,7 @@ void main(){
  vec3 col=PAPER;float ink=0.;vec3 L=normalize(vec3(-.56,.60,.57));
  // Cast shadow on the paper, stippled.
  if(r>1.-2./uR){vec2 sc=(px-uC)/uR-vec2(.075,.10);float sh=smoothstep(1.13,.90,length(sc))*.40*smoothstep(-.35,.55,dot(normalize(px-uC+1e-4),vec2(.6,.75)));
+  vec2 wh=uRes/uDpr;sh*=smoothstep(0.,uR*.09,wh.y-px.y)*(uR<230.?smoothstep(0.,uR*.09,wh.x-px.x):1.);  // never end in a straight line
   if(sh>.004){float c=2.;vec2 ci=floor(px/c);for(int j=-1;j<=1;j++)for(int i=-1;i<=1;i++){vec2 k=ci+vec2(i,j);vec2 cc=(k+.5+(h2(k)-.5)*.64)*c;float rad=c*(.11+.42*sh)*step(h(k+5.7),smoothstep(.0,.30,sh));ink=max(ink,smoothstep(rad+aa,rad-aa,length(px-cc))*step(.01,rad)*.72);}}
  }
  float disk=smoothstep(1.+aa/uR,1.-aa/uR,r);
