@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict'
 import { readdirSync, readFileSync } from 'node:fs'
 import { test } from 'node:test'
-import { aliases, codes, hider, shuffled } from '../research/tools/dossier.mjs'
+import { aliases, codes, hider, sheet, shuffled } from '../research/tools/dossier.mjs'
 import { agreement, check, merge, resolve } from '../research/tools/ratings.mjs'
 
 const ids = ['aaa', 'bbb', 'ccc']
@@ -19,7 +19,7 @@ test('a dossier hides the plant’s names, Latin and places, and keeps the numbe
 test('no published dossier gives a plant away by name', () => {
   const dir = new URL('../research/plants/', import.meta.url)
   for (const f of readdirSync(dir).filter((f) => f.endsWith('.json'))) {
-    const r = JSON.parse(readFileSync(new URL(f, dir), 'utf8')), hide = hider(r), genus = r.scientific.split(' ')[0], said = JSON.stringify([r.briefs, r.behavior, r.unknowns, Object.values(r.claims).map((c) => [c.quote, c.at])])
+    const r = JSON.parse(readFileSync(new URL(f, dir), 'utf8')), hide = hider(r), genus = r.scientific.split(' ')[0], said = JSON.stringify([r.briefs, r.behavior, r.unknowns, Object.values(r.claims).map((c) => [c.quote, c.at, c.note])])
     const plain = said.replace(/"form":"[^"]*"/g, ''), out = hide(plain), shown = Object.values(aliases(r))
     assert.equal(new Set(shown).size, shown.length, `${r.id}: two claims share a label`); for (const k of shown) assert.equal(hide(k), k, `${r.id}: label ${k}`)
     for (const w of [r.common, genus]) assert.doesNotMatch(out, new RegExp(`(?<!\\p{L})${w}(?!\\p{L})`, 'iu'), `${r.id}: ${w}`)
@@ -59,6 +59,14 @@ test('the merge refuses a third reader who overrules agreement, unknown claims, 
   assert.match(faults(ok.slice(1), ok, ok), /no row/)
   assert.match(faults(ok, ok, bad(2, row('aaa', 'handling', 3, 'B', ['c1'], 'P07 dissolves in cold water.'))), /not fit to print/)
   assert.match(faults(ok, ok, bad(2, row('aaa', 'handling', 3, 'B', ['c1'], 'x'.repeat(191)))), /not fit to print/)
+})
+
+test('values read off a table picture reach the raters, with the name hidden, and count as evidence', () => {
+  const x = { id: 'acerola', common: 'Acerola', scientific: 'Malpighia emarginata', otherNames: [], places: [], forms: [], unknowns: [], behavior: {}, sources: { s: { year: 2023, type: 'patent', read: 'full text' } },
+    claims: { c1: { quote: 'the results are shown in Table 2', source: 's', note: 'Read from the table picture: acerola juice kept 92% of its color.' } }, briefs: { sparkling: { job: 'color', form: 'juice', use: { amount: 2, basis: 'per serving', text: '', claims: [] }, stability: { text: 'It kept most of its color.', claims: ['c1'] } } } }
+  const code = codes(['acerola']).acerola, page = sheet(x, 'sparkling', code); assert.match(page, /Note: Read from the table picture: \[plant\] juice kept 92% of its color/); assert.doesNotMatch(page, /acerola/i)
+  const rows = [['function', 2, 'B'], ['stability', 3, 'B'], ['handling', null, null]].map(([criterion, points, grade]) => ({ code, criterion, points, grade, why: criterion === 'stability' ? 'The maker’s own test kept 92% of the color.' : 'Fine.', claims: points === null ? [] : ['c1'] }))
+  assert.deepEqual(check(rows, 'sparkling', [x]), [])
 })
 
 test('a reader can check their own rows by code', () => {

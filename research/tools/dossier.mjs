@@ -46,10 +46,10 @@ const load = () => readdirSync(join(R, 'plants')).filter((f) => f.endsWith('.jso
 /** Codes come from one fixed shuffle of the alphabet, so they carry no order and no name. */
 export const codes = (ids) => Object.fromEntries(shuffled([...ids].sort(), 2026).map((id, i) => [id, `P${String(i + 1).padStart(2, '0')}`]))
 
-function sheet(rec, brief, code, full) {
+export function sheet(rec, brief, code, full) {
   const hide = hider(rec), shown = aliases(rec), b = rec.briefs[brief], out = [`## ${code}`]
   if (!b) return [...out, `Not proposed for this product: ${hide(rec.briefs.notes?.[brief])}`, ''].join('\n')
-  const quote = (ids = []) => ids.map((k) => { const c = rec.claims[k], s = rec.sources[c.source]; return `   - [${shown[k]}] “${hide(c.quote)}” (${s.type ?? 'source'} ${s.year ?? 'no year'}, read: ${s.read ?? 'not stated'}${c.at ? `, ${hide(c.at)}` : ''})` }), used = new Set()
+  const quote = (ids = []) => ids.map((k) => { const c = rec.claims[k], s = rec.sources[c.source]; return `   - [${shown[k]}] “${hide(c.quote)}” (${s.type ?? 'source'} ${s.year ?? 'no year'}, read: ${s.read ?? 'not stated'}${c.at ? `, ${hide(c.at)}` : ''})${c.note ? ` Note: ${hide(c.note)}` : ''}` }), used = new Set()
   const block = (title, x) => { if (!x?.text) return; out.push(`**${title}.** ${hide(x.text)}`, ...quote(x.claims)); x.claims?.forEach((k) => used.add(k)) }
   out.push(`**Form.** ${hide(rec.forms.find((f) => f.id === b.form)?.label ?? b.form)}`, `**Job in this product.** ${hide(b.job)}`)
   block(`Amount per serving${b.use.amount === null ? '' : `, ${b.use.amount} g`} (${b.use.basis})`, b.use)
