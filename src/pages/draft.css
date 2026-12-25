@@ -11,7 +11,7 @@
 .pips i { width: 11px; height: 11px; border: 1px solid var(--ink); background: var(--paper); display: block; overflow: hidden }
 .pips b { display: block; width: 100%; height: 100%; background: var(--ink); transform-origin: 0 50%; transition: transform 0.4s var(--ease) }
 .pips.none { font: 600 16px/1 var(--data); color: var(--ink-2); align-items: end }
-.pips.gate { font-size: 13px; font-weight: 600; align-items: end }
+.pips.basis { font-size: 13px; font-weight: 600; align-items: end }
 .pips.no { color: var(--ink-3); font-weight: 500 }
 .board-rows { position: absolute; inset: 0; display: grid; grid-template-rows: 47px repeat(8, var(--row)); pointer-events: none }
 .board-rows span + span { border-top: 1px solid var(--rule); padding: 3px 0 0 5px; font-weight: 600; color: var(--ink); font-size: 12.5px }
@@ -36,10 +36,14 @@
 }
 @media (min-width: 620px) and (max-height: 520px) { .draft h1 { font-size: 31px } .draft header p { max-width: none; font-size: 17px } .draft-act { padding: 6px var(--pad) calc(6px + var(--bottom)) } .cards { --row: 30px } .board-rows, .cards label { grid-template-rows: 36px repeat(8, var(--row)) } .pips { padding-bottom: 5px; height: 18px } .board-rows span + span { padding-bottom: 5px } }
 @media (min-width: 1000px) and (min-height: 521px) {
-  .draft { max-width: 1180px; margin: 0 auto; padding-top: 3vh }
-  .draft h1 { font-size: clamp(48px, 4.4vw, 66px) } .draft header p { font-size: 20px }
-  .board { margin-top: 26px } .cards { --row: 48px; padding-left: 170px; column-gap: 18px }
-  .pips i { width: 22px; height: 15px }
-  .draft-act { position: static; margin: 18px 0 0; padding: 0 0 0 170px; border: 0 } .draft-key { padding-left: 170px }
-  .shown { gap: 28px; margin-top: 28px } .shift { max-width: 560px }
+  .draft { padding-top: 3.2vh }
+  .draft h1 { font-size: clamp(48px, 4.4vw, 70px) } .draft header p { font-size: 20px }
+  .draft:not(.reveal) { display: grid; grid-template-columns: minmax(300px, 0.5fr) 1fr; grid-template-rows: auto auto 1fr; column-gap: clamp(36px, 4.4vw, 84px); align-items: start }
+  .draft:not(.reveal) header { padding-top: 0; gap: 16px }
+  .board { grid-area: 1 / 2 / 4 / 3; margin: 4px 0 0 } .cards { --row: clamp(48px, 8.2vh, 84px); padding-left: 138px; column-gap: clamp(10px, 1.1vw, 20px) }
+  .cards label, .board-rows { grid-template-rows: 58px repeat(8, var(--row)) } .card-letter { font-size: 36px }
+  .board-rows span + span { font-size: 15.5px; padding-bottom: 11px } .pips { padding-bottom: 12px; height: 28px } .pips i { width: clamp(17px, 1.75vw, 28px); height: 16px } .pips.basis { font-size: 15px }
+  .draft-act { grid-area: 2 / 1; position: static; margin: 28px 0 0; padding: 16px 0 0; border-top: 1px solid var(--ink); grid-template-columns: 1fr; gap: 18px } .draft-act p { min-height: 3.9em; font-size: 16px } .draft-act .act { justify-self: start; min-width: 200px }
+  .draft-key { grid-area: 3 / 1; margin-top: 20px; max-width: 30em }
+  .shown { gap: 28px; margin-top: 28px } .shift { max-width: 640px }
 }

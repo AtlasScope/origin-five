@@ -3,7 +3,7 @@ import type { BriefId, Entry, Gate, Cells } from '../engine/types.ts'
 import { BY_ID, ROSTER } from './roster.ts'
 
 export type Use = { form: string; amount: number | null; basis: string; job: string }
-export type Summary = { id: string; hook: string; labels: number; use: Record<BriefId, Use | null>; gate: Record<BriefId, Gate>; cells: Record<BriefId, Cells | null>; counts: { claims: number; sources: number; trials: number; changes: number } }
+export type Summary = { id: string; hook: string; tease: string; labels: number; use: Record<BriefId, Use | null>; gate: Record<BriefId, Gate>; cells: Record<BriefId, Cells | null>; counts: { claims: number; sources: number; trials: number; changes: number } }
 
 export const SUMMARIES = raw.plants as unknown as Summary[]
 export const SUMMARY = Object.fromEntries(SUMMARIES.map((s) => [s.id, s])) as Record<string, Summary>

@@ -73,17 +73,20 @@ def limb(pts, r0, r1, nodes=(), tag='twig', seed=0, cut=True, nu=420, nv=64):
 # ---------------------------------------------------------------- stones
 
 def stone_r(th, ph, seed):
-    """Radius of one stone around its own long axis. ph = 0 is its outer back, 180 degrees faces the core.
-    Two large side wings, one small dorsal crest, all unevenly toothed, with wrinkled flanks between them."""
-    th, ph = np.broadcast_arrays(np.asarray(th, float), np.asarray(ph, float)); p = (ph + math.pi) % TAU - math.pi; ap = np.abs(p); e = np.sin(th); L3 = lambda x, y, k: np.stack([x, y, 0 * x + k + seed * 1.7], -1); d = lambda c, s: gauss((p - c + math.pi) % TAU - math.pi, s)
-    wob = 0.11 * noise(L3(th * 1.6, 0 * th, 1)); teeth = noise(L3(th * 4.6, np.sign(p) * (ap > 0.8), 2)) * 1.5 + 0.5 * np.sin(th * 17 + seed); body = 0.245 * e ** 0.86; wing = 0.190 * e ** 0.90 * (1 + 0.20 * teeth) * (d(rad(100) + wob, 0.17) + d(-rad(100) + wob, 0.17)); crest = 0.130 * e ** 0.9 * (1 + 0.22 * teeth) * d(wob, 0.15); keel = 0.090 * e ** 0.8 * d(math.pi, 0.24)
-    flank = smooth(0.16, 0.50, ap) * smooth(1.66, 1.30, ap) + 0.8 * smooth(1.85, 2.2, ap) * smooth(3.0, 2.7, ap); rug = 1 - 2.2 * np.abs(noise(L3(th * 4.2, p * 1.5, 5))); stone_r.rug = flank * rug; return body + wing + crest + keel + 0.014 * e * flank * rug
+    """Radius of one stone around its own long axis. A wedge, like a segment of an orange: ph = 0 is its outer back, 180 degrees the keel
+    that faces the core. Two smooth flat sides, two large fluted wings at the outer corners, one small fluted crest down a deeply pitted back."""
+    th, ph = np.broadcast_arrays(np.asarray(th, float), np.asarray(ph, float)); p = (ph + math.pi) % TAU - math.pi; ap = np.abs(p); sd = np.where(p < 0, -1.0, 1.0); x = -np.cos(th) / 2; t = x + 0.5; L3 = lambda x, y, k: np.stack([x, y, 0 * x + k + seed * 1.7], -1)
+    e = clamp(4 * t * (1 - t)) ** 0.40 * (1.08 - 0.32 * t ** 1.4) * (1 + 0.05 * noise(L3(x * 2.2, sd, 9)))        # blunt at the stalk end, narrower at the other
+    aw = rad(70) + 0.12 * noise(L3(x * 3.2, sd, 1)); flute = 1 + 0.20 * noise(L3(x * 6.0, sd, 2)) + 0.10 * noise(L3(x * 13, sd, 3)); f1, f2, _ = worley(L3(x * 1.15, p * 0.23, 4), 4.3, int(seed * 3) % 50); net = smooth(0.30, 0.03, f2 - f1)
+    side = 0.209 / np.maximum(-0.697 * np.cos(np.maximum(ap, aw)) + 0.717 * np.sin(np.maximum(ap, aw)), 0.2); side = side / (1 + (side / 0.31) ** 10) ** 0.1; side = side * np.where(ap > aw, 1 + (flute - 1) * smooth(0.34, 0.0, ap - aw), flute)
+    floor = 0.140 + 0.110 * net * smooth(0.0, 0.25, e); crest = 0.185 * gauss(p + 0.14 * noise(L3(x * 3.0, 0 * x, 6)), 0.11) * (1 + 1.5 * (flute - 1)); fin = gauss(np.minimum(ap - aw, 0), 0.15); back = np.maximum(floor + crest, floor * (1 - fin) + side * fin)
+    r = np.where(ap > aw, side + 0.004 * noise(L3(x * 3, ap * 6, 7)), back); stone_r.back = ap <= aw; stone_r.high = np.where(ap <= aw, smooth(0.145, 0.33, back), 0.50 + 0.50 * np.maximum(smooth(0.22, 0.0, ap - aw), 0.7 * smooth(2.80, 3.05, ap))); stone_r.net = net; return r * e
 
 
-def stone(put, L=1.0, size=1.0, seed=0, juice=0.0, tag='stone', nu=160, nv=280):
-    """Local axes: X the long axis, +Y the back of the stone, Z sideways."""
-    th = np.linspace(0, math.pi, nu); ph = np.linspace(0, TAU, nv, endpoint=False); TH, PH = np.meshgrid(th, ph, indexing='ij'); r = stone_r(TH, PH, seed) * size; rug = stone_r.rug; x = -np.cos(TH) * L / 2; ring = np.stack([0 * x, np.cos(PH), np.sin(PH)], -1); loc = np.stack([x, 0 * x, 0 * x], -1) + ring * (r + 0.003 * fbm(np.stack([x, 0 * x, 0 * x], -1) + ring * r[..., None] + seed, 5.0, 3))[..., None]; P = put(loc)
-    hi = smooth(0.255, 0.40, r / size / np.maximum(np.sin(TH), 0.2) ** 0.8); c = mix('#a9742f', '#f8ecca', hi); c = over(c, '#74441a', 0.72 * smooth(0.25, -0.45, rug) * (1 - hi)); c = over(c, '#dcb574', 0.60 * smooth(0.45, 0.95, rug) * (1 - hi)); c = over(c, '#7d4c1e', 0.45 * gauss(hi - 0.22, 0.14)); c = over(c, '#dd9a3e', juice * (1 - hi)); return grid(P, c, tag, True, gloss=0.10)
+def stone(put, L=1.0, size=1.0, seed=0, juice=0.0, tag='stone', nu=200, nv=360):
+    """Local axes: X the long axis, stalk end at -X, +Y the back of the stone, Z sideways."""
+    th = np.linspace(0, math.pi, nu); ph = np.linspace(0, TAU, nv, endpoint=False); TH, PH = np.meshgrid(th, ph, indexing='ij'); r = stone_r(TH, PH, seed) * size; hi, back = stone_r.high, stone_r.back; x = -np.cos(TH) * L / 2; ring = np.stack([0 * x, np.cos(PH), np.sin(PH)], -1); q = np.stack([x, 0 * x, 0 * x], -1) + ring * r[..., None]; P = put(q + ring * (0.0035 * fbm(q + seed, 5.0, 3))[..., None])
+    c = ramp(hi, [(0, '#9a6826'), (0.30, '#c1913f'), (0.55, '#dcba72'), (0.80, '#eedda6'), (1, '#f9f0cd')]); c = over(c, '#f1e2b0', 0.45 * smooth(0.1, 0.7, noise(np.stack([x * 2.2, r * 14, 0 * x + seed], -1))) * ~back); c = c * (1 + 0.10 * fbm(q + seed, 2.4, 3))[..., None]; return grid(P, over(c, '#e3a13a', juice * (1 - hi)), tag, True, gloss=0.10)
 
 
 # ---------------------------------------------------------------- fruit
@@ -225,8 +228,9 @@ def blossom():
 
 
 def loose():
+    """Three stones at rest: two on a flat side, showing the pitted back, and one on its back, showing the keel between two smooth sides."""
     out = []
-    for k, (x, y, Q) in enumerate([(-3.05, -3.20, rot(0, 0, -28) @ rot(0, 20, 0) @ rot(72, 0, 0)), (-1.75, -3.78, rot(0, 0, 74) @ rot(0, -34, 0) @ rot(128, 0, 0)), (-0.42, -3.98, rot(0, 0, 8) @ rot(0, 16, 0) @ rot(104, 0, 0))]): out += [stone(lambda P, Q=Q, x=x, y=y: P @ Q.T + (x, y, 0.40), 1.12, 1.02, k * 2.0 + 5, 0.0, f'loose{k}')]
+    for k, (x, y, z, Q) in enumerate([(-3.05, -3.22, 0.33, rot(0, 0, -34) @ rot(108, 0, 0)), (-1.72, -3.80, 0.34, rot(0, 0, 70) @ rot(-98, 0, 0)), (-0.36, -3.96, 0.33, rot(0, 0, 14) @ rot(66, 0, 0))]): out += [stone(lambda P, Q=Q, x=x, y=y, z=z: P @ Q.T + (x, y, z), 1.14, 1.10, k * 2.0 + 5, 0.0, f'loose{k}')]
     return out
 
 

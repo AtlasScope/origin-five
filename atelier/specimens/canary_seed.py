@@ -99,23 +99,28 @@ def seat(s, phi, roll=0.0):
 
 RING = [(t, -1) for t in (0.0, 0.12, 0.28, 0.45, 0.615, 0.77, 0.90)] + [(t, 1) for t in (0.02, 0.185, 0.355, 0.525, 0.69, 0.84, 1.0)]  # spikelets lying in the plane of the cut, from the foot up on either side
 
-ORDER = '122223223122123223123224123123122123223123123223123102123223123123223123102123323123123223123123123343422023223123123123123122123223124123123323122122'  # depth of each spikelet, 0 to 4, solved so that no scale cuts through its neighbor
+ORDER = '422223223122113223123224123123142123223123124223123102123223123123223123102123323123123223123123123343422023223123123123123122123223124123123323122122'  # depth of each spikelet, 0 to 4, solved so that no scale cuts through its neighbor
+NUDGE = {31: (0.028, 0.009), 65: (0.024, -0.005), 99: (0.009, 0), 100: (-0.005, -0.094), 134: (-0.038, 0.009), 147: (-0.014, -0.009)}  # front scales moved so that both views share one outline
 
 
 def head(cut):
     out = []; rng = np.random.default_rng(13); N = 150; s = np.linspace(0, 1, 400); area = np.cumsum(R_BASE(s) + 0.80 * np.sin(np.radians(TILT_OUT(s))) + 0.03); area /= area[-1]
     def flat(v): return v * np.stack([np.ones(len(v)), np.ones(len(v)), np.where(v[:, 2] > 0, FRONT, BACK)], 1)
-    def add(ms, B, P, lift=0.0): out.extend([{**m, 'v': flat(m['v'] @ B.T + P) @ LEAN.T + FOOT + [0, 0, lift]} for m in ms])
+    def add(ms, B, P, lift=0.0, by=(0, 0)): out.extend([{**m, 'v': flat(m['v'] @ B.T + P) @ LEAN.T + FOOT + [*by, lift]} for m in ms])
     for k in range(N):
         t = float(np.interp((k + 0.5) / N, area, s)) + rng.normal() * 0.005; phi = (k * 2.39996 + rng.normal() * 0.07 + math.pi) % TAU - math.pi; size, ripe, roll = rng.uniform(0.92, 1.06) * (0.62 + 0.38 * smooth(0, 0.16, t)), clamp(0.05 + 0.40 * t + rng.normal() * 0.14), rng.normal() * 0.12; near = abs(phi) < math.pi / 2; layer = 0.024 * (int(ORDER[k]) - 2)
         if abs(abs(phi) - math.pi / 2) < 0.30 or t > 0.97 or k == 23 or (cut and near): continue
-        B, P = seat(clamp(t), phi, roll); add(spikelet(0.80 * size, 0.41 * size, f'spk{k}', k, ripe, n=(54, 86) if near or cut else (24, 30)), B, P, layer if near else -0.022 + 0.2 * layer)
+        B, P = seat(clamp(t), phi, roll); P[0] -= 0.055 * math.sin(phi) ** 7  # the ring alone draws the outline, the same in both views
+        add(spikelet(0.80 * size, 0.41 * size, f'spk{k}', k, ripe, n=(54, 86) if near or cut else (24, 30)), B, P, layer if near else -0.022 + 0.2 * layer, NUDGE.get(k, (0, 0)))
     for j, (t, side) in enumerate(RING):
         a = math.radians(float(TILT_OUT(t)) + 3 * (t > 0.8)) * (t < 1); P = np.array([side * float(R_BASE(t)), 2.52 * t - 0.02 - 0.03 * (t == 1), 0]); B = basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])); z = 0.66 + 0.34 * smooth(0, 0.2, t) - 0.10 * smooth(0.88, 1, t); add(spikelet(0.81 * z, 0.41 * z, f'ring{j}', 50 + j, 0.05 + 0.4 * t, cut), B, P, 0.018 + 0.030 * (1 - t))  # each tip lies over the foot of the next one up
         if cut and t < 0.99: add([tube([(0, max(P[1] - 0.24, 0.04), 0), (P[0] * 0.55, max(P[1] - 0.15, 0.05), 0.01), tuple(P + B[:, 0] * 0.10)], lambda u: 0.028 - 0.008 * u, 50, 14, '#b4ca74', 'branch', gloss=0.2)], np.eye(3), np.zeros(3), -0.020)
+    for j, (t, side) in enumerate(((0.045, -1), (0.09, 1))):  # one whole scale behind each side of the foot, where the cut ones stand apart
+        a = math.radians(float(TILT_OUT(t))); add(spikelet(0.68, 0.40, f'skirt{j}', 90 + j, 0.1), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * float(R_BASE(t)), 2.52 * t - 0.02, 0]), -0.012)
+    add([ellipsoid((-0.02, 0.105, -0.05), (0.20, 0.145, 0.05), None, '#a9bf66', tag='receptacle', gloss=0.2)], np.eye(3), np.zeros(3))  # the short base that every branch leaves from
     if cut:
         for j, (t, side) in enumerate([(0.16, 1), (0.10, -1), (0.33, 1), (0.27, -1), (0.50, 1), (0.44, -1), (0.66, 1), (0.60, -1), (0.80, 1), (0.75, -1)]):
-            a = math.radians(15 - 6 * t); add(spikelet(0.60, 0.31, f'inner{j}', 80 + j, 0.1, True), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * (0.15 - 0.05 * t), 2.52 * t - 0.05, 0]), 0.004 + 0.010 * (1 - t))
+            a = math.radians(15 - 6 * t); add(spikelet(0.60, 0.31, f'inner{j}', 80 + j, 0.1, True), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * (0.15 - 0.05 * t + 0.045 * (t > 0.78)), 2.52 * t - 0.05, 0]), 0.004 + 0.010 * (1 - t))
         def axis(U, V): k = V * 2 - 1; r = 0.050 - 0.030 * U; axis.k = k; return k * r + 0.010 * np.sin(U * 26), 0.02 + U * 2.52, 0.035 + 0.02 * (1 - k * k)
         add([surface(axis, 260, 18, lambda U, V, P: mix('#f0f2d0', '#7d9f43', smooth(0.45, 0.95, np.abs(axis.k))), tag='axis')], np.eye(3), np.zeros(3))
     return out
@@ -134,10 +139,10 @@ def stalk():
     ribs = lambda U, V, P: mix(mix('#98b04f', '#cbbf78', clamp(0.35 + 0.6 * fbm(P, 1.2, 2) + 0.4 * U)), '#6c8a35', 0.4 * smooth(0.2, 0.9, np.cos(V * TAU * 9)))
     out = [tube([*c[:-1], (-0.685, -2.44, 0.135)], 0.052, 220, 30, ribs, 'stalk', gloss=0.35), surface(sheath, 150, 72, lambda U, V, P: mix(mix('#6f9238', '#8dab4a', clamp(0.4 + U + fbm(P, 2, 2))), mix('#c4d28c', '#eceac4', np.exp(-U / 0.02)), clamp(0.55 * smooth(0.4, 1.0, np.cos(V * TAU * 16)) + np.exp(-U / 0.025))), close_v=True, tag='sheath', gloss=0.3), surface(ligule, 40, 90, lambda U, V, P: mix('#e6e6bd', '#fbf6e2', smooth(0.1, 0.6, U)), close_v=True, tag='ligule', gloss=0.2)]
     foot = section_disc(lambda a: 0.078, lambda x, y, r, a: 0.004 * np.cos(r * 9), lambda x, y, r, a: ramp(r, [(0, '#e9ecc4'), (0.42, '#dfe6b2'), (0.55, '#8fae4e'), (0.62, '#e6ebc0'), (0.80, '#cddb98'), (1, '#6f9238')]), 30, 70, tag='foot'); out.append(move(foot, rot(0, 0, -14) @ rot(58, 0, 0), path(q[-1] - 0.012) + [0, 0, 0.070]))
-    p = curve([0, 0.05, 0.14, 0.36, 0.62, 0.85, 1], np.array([(-0.545, -1.70, 0.235), (-0.575, -1.56, 0.245), (-0.73, -1.30, 0.30), (-1.28, -0.52, 0.42), (-1.70, 0.46, 0.42), (-1.92, 1.18, 0.32), (-2.02, 1.62, 0.22)]))
+    p = curve([0, 0.05, 0.14, 0.36, 0.62, 0.85, 1], np.array([(-0.545, -1.70, 0.235), (-0.575, -1.56, 0.235), (-0.73, -1.30, 0.24), (-1.28, -0.52, 0.30), (-1.70, 0.46, 0.38), (-1.92, 1.18, 0.32), (-2.02, 1.62, 0.22)]))
     def leaf(U, V):
         s = V * 2 - 1; c = p(U); t = p(np.clip(U + 0.01, 0, 1)) - p(np.clip(U - 0.01, 0, 1)); nx, ny = t[..., 1], -t[..., 0]; l = np.hypot(nx, ny) + 1e-9; w = 0.215 * (0.40 + 0.60 * smooth(-0.02, 0.20, U)) * (1 - U ** 2.6) ** 0.9 + 0.004; turn = np.radians(10 + 58 * smooth(0.40, 0.95, U)); y = s * w * (1 + 0.03 * np.sin(U * 17 + s)); leaf.s, leaf.u = s, U
-        rib = np.cos(s * 46) * 0.0055 * smooth(1, 0.8, U) - 0.035 * np.exp(-(s / 0.06) ** 2); return c[..., 0] + nx / l * y * np.cos(turn), c[..., 1] + ny / l * y * np.cos(turn), c[..., 2] - y * np.sin(turn) * 0.8 + 0.42 * np.abs(s) ** 1.4 * w * (1 - 0.5 * U) * smooth(0, 0.12, U) + rib + 0.02 * np.sin(U * 13) * smooth(0, 0.1, U)
+        rib = np.cos(s * 46) * 0.0055 * smooth(1, 0.8, U) - 0.014 * np.exp(-(s / 0.07) ** 2); return c[..., 0] + nx / l * y * np.cos(turn), c[..., 1] + ny / l * y * np.cos(turn), c[..., 2] - y * np.sin(turn) * 0.8 + 0.42 * np.abs(s) ** 1.4 * w * (1 - 0.5 * U) * smooth(0, 0.12, U) + rib + 0.02 * np.sin(U * 13) * smooth(0, 0.1, U)
     def green(U, V, P): c = mix('#3f7022', '#648f31', clamp(0.45 + 0.8 * fbm(P, 1.6, 3) + 0.25 * leaf.u)); c = mix(c, '#93b058', 0.55 * smooth(0.35, 1.0, np.cos(leaf.s * 46))); c = mix(c, '#cfdc98', 0.85 * np.exp(-(leaf.s / 0.05) ** 2)); c = mix(c, '#2f5d18', 0.35 * smooth(0.90, 1.0, np.abs(leaf.s))); c = mix(c, '#d5dfa6', 0.6 * smooth(0.06, 0.02, leaf.u)); return mix(c, '#b99d55', 0.75 * smooth(0.90, 1.0, leaf.u))
     return out + [surface(leaf, 360, 64, green, tag='leaf', gloss=0.35)]
 

@@ -91,6 +91,7 @@
    "claims": [
     "tr-17",
     "tr-ha",
+    "tr-akan",
     "ef-ghana"
    ]
   },
@@ -103,7 +104,8 @@
    "text": "Single trees kept in home gardens and on farms. A 2021 survey found no plantations here.",
    "claims": [
     "tr-benin",
-    "tr-zone"
+    "tr-zone",
+    "tr-akan"
    ]
   },
   {
@@ -135,9 +137,10 @@
    "lat": 23.7,
    "lon": 120.9,
    "kind": "cultivated",
-   "text": "Named with China as a main growing area by the company that applied to the EU. No official tonnage was found.",
+   "text": "Named with China as a main growing area by the company that applied to the EU. One tablet brand sold in the US is labeled a product of Taiwan.",
    "claims": [
-    "ef-where"
+    "ef-where",
+    "cg-taiwan"
    ]
   }
  ],
@@ -548,7 +551,8 @@
      "h2-score",
      "h2-scale",
      "h2-panel",
-     "h2-half"
+     "h2-half",
+     "h2-def"
     ]
    },
    {
@@ -560,12 +564,13 @@
     ]
    },
    {
-    "text": "It needs acid. Sausage and peanuts changed little in a US test. A 2026 panel did find faint sweetness in bitter and salty solutions, 1.5 and 1.9 out of 10, against 5.1 for sour.",
+    "text": "Acid matters most, but it is not the only trigger. In a 2026 panel, sour water went from 0 to 5.1 out of 10 for sweetness. Bitter and salty water also rose, from 0 to 1.5 and 1.9. In a US test, sausage and peanuts changed little.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
-     "hu-ctrl",
-     "h2-other"
+     "h2-before",
+     "h2-other",
+     "hu-ctrl"
     ]
    },
    {
@@ -639,11 +644,12 @@
   ],
   "processing": [
    {
-    "text": "The fresh berry spoils fast and its protein cannot take heat, so growers freeze or freeze-dry it. The authors of the 2026 taste study conclude that pasteurizing cannot preserve the pulp.",
+    "text": "The fresh berry spoils fast and its protein cannot take heat, so it is frozen or freeze-dried. The authors of the 2026 taste study rule out pasteurizing and suggest drying at 40 to 50 °C.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "fl-keep",
+     "fl-freeze",
      "h2-past"
     ]
    },
@@ -669,7 +675,7 @@
    "duration": "2 hours after one drink",
    "outcome": "Taste of 0.1% citric acid afterwards",
    "result": "null",
-   "text": "The drink did not change how later sips of citric acid tasted. The company ran this unpublished test for its FDA filing and expected no after-effect. The text gives no sweetness score for the drink itself.",
+   "text": "The drink did not change how later sips of citric acid tasted. The company ran this unpublished test for its FDA filing. The text gives no sweetness score for the drink itself.",
    "claims": [
     "fil-panel",
     "fil-none"
@@ -685,12 +691,14 @@
    "duration": "3 months",
    "outcome": "Electrical taste threshold, diet, quality of life",
    "result": "mixed",
-   "text": "The abstract reports better taste over time on the low dose. The results section finds no significant effect of treatment on the same test. Ten people dropped out, six because sour foods tasted wrong. The maker supplied the powder and the placebo.",
+   "text": "The abstract reports better taste over time on the low dose. The results section finds no significant effect of treatment on the same test. Ten people dropped out, six because sour foods tasted wrong. The tablet's maker funded it with Spanish state support.",
    "claims": [
     "cl-arms",
+    "cl-abs",
     "cl-null",
     "cl-drop",
-    "cl-maker"
+    "cl-maker",
+    "cl-paid"
    ]
   },
   {
@@ -705,6 +713,7 @@
    "result": "favorable",
    "text": "Liking rose more after the fruit than after the candy for every sour food, lemonade included. People also ate fewer calories at each meal. These were single meals, not a weight-loss trial.",
    "claims": [
+    "c23-who",
     "c23-design",
     "c23-like",
     "c23-kcal"
@@ -755,6 +764,7 @@
    "text": "Liking for plain yogurt rose by 1.54 to 4.26 points on a 9-point scale, the largest gain. Liking for lemonade and pickles fell with every product.",
    "claims": [
     "cg-n",
+    "cg-scale",
     "cg-yog",
     "cg-lem"
    ]
@@ -764,13 +774,13 @@
  "safety": [
   {
    "topic": "Peanut allergy",
-   "text": "The dried fruit tested positive in a peanut allergen test, and EFSA says cross-reactivity exists. The EU still asked for no peanut label, judging a reaction unlikely in real life. A blood test with 4 peanut-allergic people found no significant response.",
+   "text": "The dried fruit tested positive in a peanut allergen test, and EFSA says cross-reactivity exists. The EU still asked for no peanut label, judging a reaction unlikely in real life. Blood from 4 peanut-allergic people showed no significant response to it. Tests in people are rare.",
    "severity": "watch",
    "claims": [
     "ef-peanut",
     "eu-peanut",
-    "fil-serum",
-    "fil-serum-n"
+    "al-serum",
+    "al-rare"
    ]
   },
   {
@@ -818,12 +828,12 @@
   },
   {
    "topic": "Gut cells in a dish",
-   "text": "In a 2025 lab test, 10 µM miraculin made a layer of human gut cells leak. FDA's file expects 0.4 to 4 nM in a drink, at least 2,500 times less. By our arithmetic a 0.7 g smoothie comes much closer. Another lab test found that pepsin, a stomach enzyme, breaks miraculin down fast.",
+   "text": "In a 2025 lab test, 10 µM miraculin made a layer of human gut cells leak. The drink in FDA's letter holds at least 2,500 times less, but a 0.7 g serving has 39 times as much powder as that drink. In another lab test, pepsin, a stomach enzyme, broke miraculin down fast.",
    "severity": "note",
    "claims": [
     "gut-hit",
     "fil-nm",
-    "ta-pepsin"
+    "ef-pepsin"
    ]
   }
  ],
@@ -876,7 +886,9 @@
    ],
    "claims": [
     "w27-use",
+    "w27-who",
     "w27-why",
+    "w27-stop",
     "fda-level"
    ]
   },
@@ -894,7 +906,8 @@
    "claims": [
     "w94-use",
     "w94-foods",
-    "w94-why"
+    "w94-why",
+    "w94-stop"
    ]
   },
   {
@@ -928,10 +941,11 @@
  ],
  "supply": [
   {
-   "text": "Ghana has real plantations. A 2021 survey counted 17, from 0.16 to 89 hectares. One EU applicant buys from smallholder farms there.",
+   "text": "Ghana has real plantations. A 2021 survey counted 17, from 0.16 to 89 hectares, all held by Akan growers. One EU applicant buys from smallholder farms there.",
    "claims": [
     "tr-17",
     "tr-ha",
+    "tr-akan",
     "ef-ghana"
    ]
   },
@@ -957,9 +971,10 @@
    ]
   },
   {
-   "text": "Strength varies by tree. Juice from Florida trees held 0.07 to 1.30 mg of miraculin per gram, so each lot needs a taste test.",
+   "text": "Strength varies by tree. Juice from Florida trees held 0.07 to 1.30 mg of miraculin per gram, and some samples had none the lab could detect. Each lot needs a taste test.",
    "claims": [
-    "fl-range"
+    "fl-range",
+    "fl-mean"
    ]
   },
   {
@@ -981,6 +996,7 @@
   "basis": "Ghana plantations counted in a 2021 survey, and a Florida farm's own sales in its FDA filing. Taiwan, China, Ecuador, Colombia and Puerto Rico rest on one applicant's word. No tonnage is published.",
   "claims": [
    "tr-17",
+   "tr-akan",
    "fil-sales",
    "fl-farm",
    "ef-where"
@@ -1000,12 +1016,14 @@
     ]
    },
    "function": {
-    "text": "No benefit is shown at this level. After 14 tasters drank a sour model soft drink with 50 or 80 ppm, later sips of acid tasted no sweeter. The company says the drink itself turns sweeter but prints no score. A panel got sweet lemonade from 150 mg taken first, 8 times this serving.",
+    "text": "No benefit is shown at this level. After 14 tasters drank a sour model soft drink with 50 or 80 ppm, later sips of acid tasted no sweeter. The company says the drink itself turns sweeter but prints no score. In a published lemonade test 150 mg worked, 8 times this serving.",
     "grade": "B",
     "claims": [
      "fil-panel",
      "fil-none",
      "fil-says",
+     "fda-fn1",
+     "fil-far",
      "an-dose"
     ]
    },
@@ -1035,7 +1053,7 @@
      "h2-score"
     ]
    },
-   "alternative": "Stevia leaf extract with a little sugar. It is common in US soft drinks and does not depend on a fragile protein.",
+   "alternative": "Stevia leaf extract with a little sugar. It sweetens the drink itself and does not depend on a fragile protein.",
    "pilot": "In a blind test, can people tell a cold-filled citrus drink with 50 ppm powder from the same drink without it?"
   },
   "smoothie": {
@@ -1056,6 +1074,7 @@
     "grade": "C",
     "claims": [
      "cg-n",
+     "cg-scale",
      "cg-yog",
      "cg-lem"
     ]
@@ -1074,6 +1093,7 @@
     "grade": "C",
     "claims": [
      "h2-half",
+     "h2-def",
      "h2-wash",
      "h1-salt"
     ]
@@ -1107,6 +1127,7 @@
     "claims": [
      "hu-sour",
      "hu-ctrl",
+     "c20-n",
      "c20-powder"
     ]
    },
@@ -1122,7 +1143,7 @@
    },
    "handling": {
     "text": "It must go on after the oven and stay dry. The one-year test used sealed barrier pouches. The powder is about half sugar, so it could turn sticky in damp air. That is our inference. We found no published test of dusting or caking.",
-    "grade": "C",
+    "grade": "D",
     "claims": [
      "fil-store",
      "fil-sugar"
@@ -1160,7 +1181,7 @@
    "settle": "Taste panels on a tart smoothie before and after pressure treatment, then weekly at 4 °C."
   },
   {
-   "text": "Whether people with peanut allergy react to it. EFSA's test and a four-patient blood test point different ways.",
+   "text": "Whether people with peanut allergy react to it. EFSA's test and a four-patient blood test point different ways, and we found no test in people.",
    "settle": "A larger blood study, then a supervised food challenge."
   },
   {
@@ -1185,6 +1206,12 @@
    "source": "s-letter",
    "quote": "we have no questions at this time regarding Miracle Fruit Farm’s conclusion that miracle fruit powder is GRAS under its intended conditions of use",
    "at": "Conclusions",
+   "level": "regulatory"
+  },
+  "fda-fn1": {
+   "source": "s-letter",
+   "quote": "under the intended conditions of use, miracle fruit powder imparts sweetness by modifying taste perception from sour to sweet",
+   "at": "Footnote 1, the company's statement",
    "level": "regulatory"
   },
   "fda-1977": {
@@ -1239,6 +1266,12 @@
    "source": "s-filing",
    "quote": "uses of miracle fruit powder in water-based beverages will have a sweetening effect, but has a little to no taste-modifying effects on foods and beverages that are subsequently consumed",
    "at": "Section 2.7.4.4",
+   "level": "sensory"
+  },
+  "fil-far": {
+   "source": "s-filing",
+   "quote": "these studies were conducted at concentrations that were much higher than the proposed uses of miracle fruit powder in water-based beverages",
+   "at": "Section 2.7.4",
    "level": "sensory"
   },
   "fil-nm": {
@@ -1319,22 +1352,22 @@
    "at": "Section 2.2",
    "level": "market"
   },
-  "fil-serum": {
-   "source": "s-filing",
-   "quote": "The authors reported no significant responses in the miracle berry protein extract compared to the negative control",
-   "at": "Section 6.6, on Menendez-Rey 2022",
-   "level": "in vitro"
-  },
-  "fil-serum-n": {
-   "source": "s-filing",
-   "quote": "patients allergic to peanuts and 3 patients that were non-allergic to peanuts",
-   "at": "Section 6.6, on Menendez-Rey 2022",
-   "level": "in vitro"
-  },
   "w27-use": {
    "source": "s-1027",
    "quote": "at levels up to 6% in water-based beverages, carbonated beverages, fruit juices and nectars, fruit-based smoothies",
    "at": "Intended use",
+   "level": "regulatory"
+  },
+  "w27-who": {
+   "source": "s-1027",
+   "quote": "Miracle Fruit Farm, LLC",
+   "at": "Notifier",
+   "level": "regulatory"
+  },
+  "w27-stop": {
+   "source": "s-1027",
+   "quote": "At the notifier's request, FDA ceased to evaluate this notice",
+   "at": "Inventory entry, closed Dec 22, 2021",
    "level": "regulatory"
   },
   "w27-why": {
@@ -1355,6 +1388,12 @@
    "at": "Intended use",
    "level": "regulatory"
   },
+  "w94-stop": {
+   "source": "s-994",
+   "quote": "At the notifier's request, FDA ceased to evaluate this notice",
+   "at": "Inventory entry, closed Oct 26, 2021",
+   "level": "regulatory"
+  },
   "w94-why": {
    "source": "s-994",
    "quote": "sufficient safety data and information to support the proposed use levels of the notified … have the potential to adversely affect the sweet taste receptors",
@@ -1363,7 +1402,7 @@
   },
   "j-wet": {
    "source": "s-994f",
-   "quote": "The taste modification effect was not present after heating above 50°C for 1 hour, while retaining approximately 50% of its activity after heating at 30°C for 1 hour",
+   "quote": "The taste modification effect was not present after heating above 50°C for 1 hour … miracle fruit protein is denatured at temperatures greater than 50°C in aqueous conditions",
    "at": "GRAS panel summary, page 2",
    "level": "process"
   },
@@ -1456,6 +1495,24 @@
    "quote": "The results indicated a loss of taste-modifying properties of the NF at 60°C, which could not be restored anymore. A pH stability assay suggested that miraculin is stable and functional at pH 2-10",
    "at": "Stability",
    "level": "process"
+  },
+  "ef-pepsin": {
+   "source": "s-efsa",
+   "quote": "miraculin was shown to be rapidly and completely digested under simulated physiological gastric conditions (pepsin)",
+   "at": "Section 3.11, allergenicity",
+   "level": "in vitro"
+  },
+  "al-serum": {
+   "source": "s-allergy",
+   "quote": "Sera from peanut-allergic patients (4) & non-allergic individuals (3) | Absorbance from miracle berry extract was not significantly different from the negative control in all the analyzed sera.",
+   "at": "Table 4",
+   "level": "in vitro"
+  },
+  "al-rare": {
+   "source": "s-allergy",
+   "quote": "clinical evaluations (skin prick tests, oral food challenges) were rarely reported",
+   "at": "Abstract",
+   "level": "human"
   },
   "ef-long": {
    "source": "s-efsa",
@@ -1573,9 +1630,21 @@
   },
   "h2-past": {
    "source": "s-heat2",
-   "quote": "the pulp of Sisrè cannot be stabilized by thermal pasteurization",
+   "quote": "the pulp of Sisrè cannot be stabilized by thermal pasteurization and that drying at low temperatures between 40 and 50 ◦ C could be a good technological option",
    "at": "Abstract",
    "level": "process"
+  },
+  "h2-def": {
+   "source": "s-heat2",
+   "quote": "To determine the remanence time, defined as the time required to … reach 50 % loss of the induced sweet taste intensity",
+   "at": "Section 2.3.4",
+   "level": "sensory"
+  },
+  "h2-before": {
+   "source": "s-heat2",
+   "quote": "Before fresh pulp | 0.0 ± 0.0 b* | 0.0 ± 0.0 b | 3.5 ± 1.9 a | 0.0 ± 0.0 b",
+   "at": "Table 1: sour, bitter, sweet and salty solutions",
+   "level": "sensory"
   },
   "h2-panel": {
    "source": "s-heat2",
@@ -1637,6 +1706,18 @@
    "at": "Section 3",
    "level": "human"
   },
+  "cl-abs": {
+   "source": "s-clinmir",
+   "quote": "Patients consuming a standard dose of DMB exhibited improved taste acuity over time",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "cl-paid": {
+   "source": "s-clinfund",
+   "quote": "This study is funded by Medicinal Gardens S.L. with funds from the Center for Industrial Technological Development",
+   "at": "Funding statement",
+   "level": "human"
+  },
   "cl-maker": {
    "source": "s-clinmir",
    "quote": "were provided by Baïa Food (Medicinal Gardens SL)",
@@ -1646,6 +1727,12 @@
   "c23-design": {
    "source": "s-choi23",
    "quote": "randomized placebo-controlled crossover trial where they took the assigned tablet (either an MF tablet or a placebo-sugar candy) 10 min before consuming food",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "c23-who": {
+   "source": "s-choi23",
+   "quote": "Fifty Korean-American men and women (25 participants each) aged 45-75 years with diabetes or prediabetes",
    "at": "Abstract",
    "level": "human"
   },
@@ -1691,6 +1778,18 @@
    "at": "Section 2.1",
    "level": "sensory"
   },
+  "cg-taiwan": {
+   "source": "s-choi21",
+   "quote": "M | Mberry | Product of Taiwan, MY M FRUIT LLC, Gilbert AZ | 400 mg/tablet",
+   "at": "Table 1",
+   "level": "market"
+  },
+  "cg-scale": {
+   "source": "s-choi21",
+   "quote": "by using a nine-point hedonic scale (1 = dislike extremely, 9 = like extremely)",
+   "at": "Section 2.4",
+   "level": "sensory"
+  },
   "cg-yog": {
    "source": "s-choi21",
    "quote": "yogurt exhibited the largest increase (difference ranging from 1.54-4.26)",
@@ -1701,6 +1800,12 @@
    "source": "s-choi21",
    "quote": "All of the post likings for lemonade and pickles decreased",
    "at": "Results",
+   "level": "sensory"
+  },
+  "c20-n": {
+   "source": "s-choi20",
+   "quote": "10 trained subjects (80% female, 50% white",
+   "at": "Abstract",
    "level": "sensory"
   },
   "c20-powder": {
@@ -1745,12 +1850,6 @@
    "at": "Results, barrier function",
    "level": "in vitro"
   },
-  "ta-pepsin": {
-   "source": "s-tafazoli",
-   "quote": "Miraculin was shown to be fully and rapidly digested by pepsin in an in vitro digestibility assay",
-   "at": "Abstract",
-   "level": "in vitro"
-  },
   "fl-names": {
    "source": "s-florida",
    "quote": "miracle fruit, miracle berry",
@@ -1767,6 +1866,12 @@
    "source": "s-florida",
    "quote": "The miracle fruit berry has a short shelf … life, and the miraculin protein itself is not heat stable",
    "at": "Flowers and fruit",
+   "level": "process"
+  },
+  "fl-freeze": {
+   "source": "s-florida",
+   "quote": "Miracle fruit and miraculin must therefore be … processed by freeze-drying or freezing of fresh berries to … preserve the taste-modifying properties",
+   "at": "Maintenance",
    "level": "process"
   },
   "fl-farm": {
@@ -1795,7 +1900,7 @@
   },
   "fl-yield": {
    "source": "s-florida",
-   "quote": "was 2.10 kg/tree/year (fresh weight)",
+   "quote": "The average total fruit yield from all trees … was 2.10 kg/tree/year (fresh weight)",
    "at": "Miracle fruit yield",
    "level": "market"
   },
@@ -1807,7 +1912,7 @@
   },
   "fl-mean": {
    "source": "s-florida",
-   "quote": "content was 0.29 mg/gram of fruit juice",
+   "quote": "content was 0.29 mg/gram of fruit juice, and the lowest … included samples with undetectable levels of miraculin",
    "at": "Miraculin content",
    "level": "composition"
   },
@@ -1862,6 +1967,12 @@
   "tr-17": {
    "source": "s-traits",
    "quote": "We recorded a total of 17 plantations in this study",
+   "at": "Results, holding systems",
+   "level": "market"
+  },
+  "tr-akan": {
+   "source": "s-traits",
+   "quote": "with the Akan being the only group owning plantations of S. dulcificum",
    "at": "Results, holding systems",
    "level": "market"
   },
@@ -2079,12 +2190,19 @@
    "title": "Developing improvement strategies for management of the Sisrè berry plant [Synsepalum dulcificum (Schumach & Thonn.) Daniell] based on end-users’ preferences in Southern Nigeria",
    "year": 2023
   },
-  "s-tafazoli": {
+  "s-allergy": {
    "type": "journal",
-   "ref": "31421212",
-   "read": "abstract",
-   "title": "Safety assessment of miraculin using in silico and in vitro digestibility analyses",
-   "year": 2019
+   "ref": "PMC13164861",
+   "read": "full text",
+   "title": "Allergenicity Assessment of Plant-Derived Sweet Proteins-In Silico, In Vitro, In Vivo, and Clinical Approach: A Systematic Review",
+   "year": 2026
+  },
+  "s-clinfund": {
+   "type": "journal",
+   "ref": "https://www.mdpi.com/2072-6643/16/12/1905",
+   "read": "page",
+   "title": "Efficacy and Safety of Habitual Consumption of a Food Supplement Containing Miraculin in Malnourished Cancer Patients: The CLINMIR Pilot Study",
+   "year": 2024
   },
   "s-gut": {
    "type": "journal",
@@ -2112,6 +2230,7 @@
   "Against the smoothie. Europe PMC: miraculin or the fruit AND (\"high pressure\" OR \"pulsed electric\") (4 records, none on miraculin)",
   "Against a blended-in effect. Europe PMC: (\"miracle fruit\" OR \"Synsepalum dulcificum\" OR miraculin) AND (yogurt OR beverage OR smoothie OR juice) AND (fortified OR added OR formulat*) (116 records, no taste test of powder mixed in)",
   "Against safety. Europe PMC: \"miracle berry\" AND peanut AND (cross-reactivity OR allergen*) (3 records)",
+  "Against safety. PubMed: (miraculin OR \"miracle berry\" OR Synsepalum) AND (peanut OR allerg*) (7 records, one a 2026 systematic review)",
   "Against the trials. Table 2 of a 2024 review (PMC11489218), checked for controlled studies we had missed: none",
   "USDA Branded Foods, 466,727 US barcodes: no ingredient list names miracle fruit, miracle berry, miraculin or Synsepalum"
  ]

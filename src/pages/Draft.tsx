@@ -62,7 +62,7 @@ export function Draft() {
                   aria-label={`Plant ${LETTERS[i]}. ${CRITERIA.map((c) => `${CRITERION[c].name} ${cells[c].points === null ? 'unknown' : `${+cells[c].points!.toFixed(1)} of 4`}`).join(', ')}. ${open ? 'Cleared for this use' : 'Not cleared for this use'}. ${use?.job ?? ''}`} />
                 <span className="card-letter" aria-hidden="true">{LETTERS[i]}</span>
                 {CRITERIA.map((c) => <Pips key={c} cell={cells[c]} />)}
-                <span className={`pips gate data${open ? '' : ' no'}`} aria-hidden="true">{open ? 'Yes' : 'Held'}</span>
+                <span className={`pips basis data${open ? '' : ' no'}`} aria-hidden="true">{open ? 'Yes' : 'Held'}</span>
               </label>
             )
           })}

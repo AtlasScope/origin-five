@@ -31,36 +31,37 @@ def skin(P, a, t):
 
 
 def skin_color(U, V, P):
-    n = fbm(P, 0.42, 4, 2); f, _, i = worley(P, 2.6, 4); c = mix('#96222f', '#5c1f3d', clamp(0.40 + 1.25 * n + 0.34 * (U - 0.4)))
-    c = mix(c, '#b8472c', 0.62 * smooth(0.26, 0.03, U + 0.12 * n)); c = mix(c, '#a87389', 0.22 * smooth(-0.05, 0.55, fbm(P, 1.1, 4, 9)))
-    g = fbm(P * (0.5, 3, 3), 1.4, 3, 12); c = mix(c, '#b99350', 0.38 * smooth(0.30, 0.55, g) * smooth(0.45, 0.10, U))   # dried latex stains near the stalk
-    return mix(c, '#cf8d76', 0.70 * smooth(0.10, 0.045, f))
+    n = fbm(P, 0.42, 4, 2); f, _, i = worley(P, 2.6, 4); c = mix('#96202c', '#5b1d3a', clamp(0.40 + 1.25 * n + 0.34 * (U - 0.4)))
+    c = mix(c, '#b0402b', 0.55 * smooth(0.26, 0.03, U + 0.12 * n)); c = mix(c, '#a87389', 0.13 * smooth(-0.05, 0.55, fbm(P, 1.1, 4, 9)))
+    g = fbm(P * (0.5, 3, 3), 1.4, 3, 12); c = mix(c, '#b99350', 0.34 * smooth(0.30, 0.55, g) * smooth(0.45, 0.10, U))   # dried latex stains near the stalk
+    f2, _, j = worley(P, 4.4, 15); c = mix(c, '#dba08c', 0.55 * smooth(0.13, 0.07, f2) * (j > 0.35)); return mix(c, '#d3957c', 0.70 * smooth(0.10, 0.045, f))   # fine pale lenticels
 
 
 # ---------------------------------------------------------------- calyx, stalk, tip
 
 
 def sepal(sk, az, L, W, lift, under, seed, tag):
-    """Thick, hooded little sepal lying in the stalk pit."""
+    """Small, thick, hooded sepal lying in the stalk pit, plump as a grain of corn."""
+    wf = PchipInterpolator([0, 0.18, 0.45, 0.66, 0.84, 0.95, 1], [0.56, 0.78, 0.98, 1.0, 0.80, 0.46, 0.0])
     def shape(p, q):
-        w = W / 2 * np.where(p > 0.50, np.sqrt(clamp(1 - ((p - 0.50) / 0.50) ** 2)) ** 0.85, 0.62 + 0.38 * np.sin(clamp(p / 0.50) * math.pi / 2)) * (1 + 0.05 * np.sin(p * 9 + seed)); x, r, nx, nr = sk.at(0.10 + p * L)
-        th = 0.092 * np.sqrt(clamp(1 - np.abs(q) ** 3)) * np.sqrt(clamp(1 - p ** 7)) * (1 - 0.25 * p); off = 0.095 + under + lift * p ** 1.8 - 0.05 * q * q * (1 - 0.5 * p) + 0.02 * np.sin(q * 5 + seed) * p - 0.022 * np.exp(-(q / 0.16) ** 2) * smooth(0.95, 0.4, p); return w, x, r, nx, nr, th, off
+        w = W / 2 * wf(p) * (1 + 0.04 * np.sin(p * 9 + seed)); x, r, nx, nr = sk.at(0.12 + p * L)
+        th = 0.085 * clamp(1 - np.abs(q) ** 2.4) ** 0.5 * clamp(1 - np.abs(2 * p - 1) ** 5) ** 0.5 + 0.004; off = 0.085 + under + lift * p ** 1.8 - 0.07 * q * q + 0.02 * np.sin(q * 4 + seed) * p - 0.014 * np.exp(-(q / 0.18) ** 2) * smooth(0.95, 0.4, p); return w, x, r, nx, nr, th, off
     def fn(U, V):
         a = V * TAU; q = np.cos(a); w, x, r, nx, nr, th, off = shape(U, q); off = off + np.sin(a) * th; y = r + nr * off; fn.q = q; z = q * w; return x + nx * off, y * math.cos(az) - z * math.sin(az), y * math.sin(az) + z * math.cos(az)
     def col(U, V, P):
-        c = mix('#adb25a', '#c9a252', clamp(0.20 + 0.6 * U ** 2 + 0.9 * fbm(P + seed, 2.6, 3))); return mix(c, '#94603c', 0.55 * smooth(0.82, 1.0, np.maximum(np.abs(fn.q) ** 4, U ** 1.5)))
-    return surface(fn, 70, 72, col, close_v=True, tag=tag, gloss=0.3)
+        c = mix('#a39a43', '#cda048', clamp(0.18 + 0.75 * U + 0.9 * fbm(P + seed, 2.6, 3))); return mix(c, '#8d5a36', 0.62 * smooth(0.74, 1.0, np.maximum(np.abs(fn.q) ** 4, U ** 1.3)))
+    return surface(fn, 60, 60, col, close_v=True, tag=tag, gloss=0.35)
 
 
 def calyx(p, turn=0.0, keep=(0, 1, 2, 3)):
-    """Two pairs of sepals set crosswise; the outer pair (0, 1) overlaps the inner."""
-    sk = Skin(p); G = [(0, 0.62, 0.60, 0.13, 0.05), (180, 0.58, 0.58, 0.11, 0.05), (90, 0.64, 0.64, 0.09, 0.0), (270, 0.62, 0.62, 0.09, 0.0)]; return [sepal(sk, math.radians(G[k][0] + turn), *G[k][1:], k * 2.1, f'sepal{k}') for k in keep]
+    """Two pairs of small sepals set crosswise with bare skin between them. Together they span a third of the fruit."""
+    sk = Skin(p); G = [(4, 0.52, 0.42, 0.09, 0.02), (176, 0.47, 0.40, 0.08, 0.02), (85, 0.50, 0.43, 0.10, 0.0), (273, 0.54, 0.41, 0.08, 0.0)]; return [sepal(sk, math.radians(G[k][0] + turn), *G[k][1:], k * 2.1, f'sepal{k}') for k in keep]
 
 
 def button(p):
     """Dried remains of the stigma: a little lobed disc on the tip."""
     x = p[-1][0]; lob = lambda D: 0.14 * np.cos(np.arctan2(D[..., 2], D[..., 1]) * 6) * smooth(0.95, 0.4, np.abs(D[..., 0])) - 0.25 * smooth(0.9, 1.0, D[..., 0])
-    return [ellipsoid((x + 0.05, 0, 0), (0.12, 0.20, 0.20), None, lambda U, V, P: mix('#9a7048', '#62403a', smooth(0.04, 0.17, np.hypot(P[..., 1], P[..., 2]))), lob, 50, 'button')]
+    return [ellipsoid((x + 0.03, 0, 0), (0.11, 0.17, 0.17), None, lambda U, V, P: mix('#c79a63', '#96684a', smooth(0.03, 0.15, np.hypot(P[..., 1], P[..., 2]))), lob, 50, 'button')]
 
 
 def stub(p):
@@ -89,50 +90,45 @@ def stalk(cut=False):
     return [m]
 
 
-def leaf(L=6.75, W=2.72):
-    """Leathery, glossy, smooth-edged; the side veins are fine and arch forward before the margin."""
-    NV = 11.0; peak = 0.53 ** 1.0 * 0.47 ** 0.86
+def leaf(L=6.9, W=2.78):
+    """Leathery, glossy, smooth-edged, tapered to a point; the side veins are fine and arch forward before the margin."""
+    NV = 11.0; out = PchipInterpolator([0, 0.05, 0.14, 0.27, 0.40, 0.50, 0.62, 0.74, 0.84, 0.91, 0.965, 1], [0.030, 0.13, 0.40, 0.74, 0.95, 1.0, 0.95, 0.77, 0.51, 0.28, 0.095, 0.0]); slope = lambda x: 0.46 * (x - 0.10) - 0.16
     def fn(U, V):
-        x, s = U, V * 2 - 1; k = np.abs(s); o = clamp(x) ** 1.0 * clamp(1 - x) ** 0.86 / peak; o = np.minimum(o, 1.02) * (1 - 0.20 * smooth(0.86, 0.985, x)) + 0.028 * (1 - x) ** 8
-        w = W / 2 * o * (1 + 0.012 * np.sin(x * 19 + 2 * np.sign(s)) + 0.03 * np.sign(s) * np.sin(x * math.pi)); y = s * w; phi = 0.62 * (x - 0.10) - 0.20; X = L * (x - 0.07 * (x - 0.1) ** 2); Y = 0.62 * L * 0.5 * (x - 0.10) ** 2 - 0.20 * L * x; phi = np.arctan(0.62 * (x - 0.10) - 0.20)
-        q = (x - (0.42 * k + 0.50 * k ** 3) * w / L) * NV + 0.5 * (s > 0) + 0.06 * np.sin(x * 14 + s); ph = np.abs(q - np.round(q)); fade = smooth(0.03, 0.10, k) * smooth(0.99, 0.78, k); fn.vein = np.exp(-(ph / 0.040) ** 2) * fade; q3 = q * 4; fn.fine = np.exp(-((q3 - np.round(q3)) / 0.13) ** 2) * fade; fn.mid = np.exp(-(y / (0.070 * (1 - 0.60 * x))) ** 2); fn.k = k
-        z = 0.14 + 1.30 * clamp(1 - x * 1.7) ** 1.7 + 0.34 * k ** 1.2 * o * (1 - 0.25 * (s > 0)) + 0.06 * np.sin(x * 9 + 1.3 * s) * k ** 2 + 0.020 * np.sin(ph * math.pi) * fade - 0.050 * fn.mid - 0.010 * fn.vein + 0.22 * smooth(0.80, 1, x) + 0.04 * noise(np.stack([X, y, 0 * X], -1), 0.7, 5)
+        x, s = U, V * 2 - 1; k = np.abs(s); o = out(x)
+        w = W / 2 * o * (1 + 0.012 * np.sin(x * 19 + 2 * np.sign(s)) + 0.03 * np.sign(s) * np.sin(x * math.pi)); y = s * w; phi = np.arctan(slope(x)); X = L * (x - 0.04 * (x - 0.1) ** 2); Y = L * (0.23 * (x - 0.10) ** 2 - 0.16 * x)
+        q = (x - (0.42 * k + 0.50 * k ** 3) * w / L) * NV + 0.5 * (s > 0) + 0.06 * np.sin(x * 14 + s); ph = np.abs(q - np.round(q)); fade = smooth(0.03, 0.10, k) * smooth(0.99, 0.78, k) * smooth(0.98, 0.90, x); fn.vein = np.exp(-(ph / 0.040) ** 2) * fade; q3 = q * 4; fn.fine = np.exp(-((q3 - np.round(q3)) / 0.13) ** 2) * fade; fn.mid = np.exp(-(y / (0.070 * (1 - 0.72 * x))) ** 2); fn.k = k
+        z = 0.14 + 1.30 * clamp(1 - x * 1.7) ** 1.7 + 0.34 * k ** 1.2 * o * (1 - 0.25 * (s > 0)) + 0.06 * np.sin(x * 9 + 1.3 * s) * k ** 2 * o + 0.020 * np.sin(ph * math.pi) * fade - 0.050 * fn.mid - 0.010 * fn.vein + 0.20 * smooth(0.80, 1, x) + 0.04 * noise(np.stack([X, y, 0 * X], -1), 0.7, 5)
         return X - np.sin(phi) * y, Y + np.cos(phi) * y, z
     def col(U, V, P):
         n = fbm(P, 0.8, 4, 6); c = mix('#3c7236', '#629546', clamp(0.40 + 1.2 * n)); c = mix(c, '#93a94e', 0.55 * smooth(0.93, 1.0, fn.k)); c = mix(c, '#8db062', clamp(0.62 * fn.vein + 0.12 * fn.fine)); return mix(c, '#cfd58f', 0.92 * fn.mid)
-    m = surface(fn, 520, 300, col, tag='leaf', gloss=0.62); m = move(m, rot(0, 0, 9), (-1.62, 3.66, 0.0)); b = m['v'].reshape(520, 300, 3)[2].mean(0)
+    m = surface(fn, 520, 300, col, tag='leaf', gloss=0.66); m = move(m, rot(0, 0, 11), (-1.62, 3.62, 0.0)); b = m['v'].reshape(520, 300, 3)[2].mean(0)
     return [m, tube([NODE + (0.02, 0.0, 0.0), NODE + (0.42, 0.22, 0.03), b + (0.14, 0.0, -0.01)], lambda t: 0.115 - 0.040 * t, 80, 18, lambda U, V, P: mix('#8c9650', '#b4bb6c', U), 'petiole', gloss=0.3)]
 
 
 # ---------------------------------------------------------------- dried rind
 
 
-def leather(mid, seed, tag, thick=0.075, power=0.7):
-    """Close a sheet mid(p, q) -> (point, relief, ridge) into a shell with a real rim, and color it like dried rind."""
+def husk(size, deep, warp, seed, tag, thick=0.07):
+    """Half a rind, shrunk as it dried: puckers run from the stalk end to a rim that curls inward. Opens toward +z."""
+    def mid(p, q):
+        rho = np.hypot(p, q); a = np.arctan2(q, p); S = np.stack([np.cos(a), np.sin(a), 0 * a + seed], -1); ph = rho * (1 + 0.13 * noise(S, 1.6, 1) + 0.045 * noise(S, 4.0, 2)) * np.radians(deep + 15 * np.sin(2 * a + seed)); D = np.stack([np.sin(ph) * np.cos(a), np.sin(ph) * np.sin(a), 1 - np.cos(ph)], -1) * size
+        D[..., 2] += warp * np.sin(2 * a + 1.3 * seed) * rho ** 2; grow = smooth(0.08, 0.45, rho); b = a + 0.30 * noise(D, 0.9, 5) + 0.10 * noise(D, 2.6, 7)
+        def crest(f, g, w0, k): return clamp(1 - np.abs(noise(np.stack([np.cos(b) * f, np.sin(b) * f, rho * g + seed], -1), 1.0, k)) * w0) ** 1.6
+        r1, r2 = crest(3.3, 1.5, 3.2, 3), crest(7.0, 4.0, 2.6, 4); return D, (0.16 * r1 + 0.055 * r2) * grow + 0.10 * noise(D + seed, 1.1, 6), clamp(0.85 * r1 + 0.40 * r2) * grow
     def fn(U, V):
-        a = V * TAU; side = np.where(U < 0.5, 1.0, -1.0); rho = clamp(1 - np.abs(2 * U - 1), 0, 1) ** power; p, q = rho * np.cos(a), rho * np.sin(a); e = 3e-3; M, h, rid = mid(p, q); du = (mid(p + e, q)[0] - M) / e; dv = (mid(p, q + e)[0] - M) / e; N = np.cross(du, dv); N /= np.linalg.norm(N, axis=-1, keepdims=True) + 1e-9
-        P = M + N * (h + side * thick * np.sqrt(clamp(1 - rho ** 16)))[..., None]; fn.side, fn.rid, fn.rho = side, rid, rho; return P[..., 0], P[..., 1], P[..., 2]
+        a = V * TAU; side = np.where(U < 0.5, 1.0, -1.0); rho = clamp(1 - np.abs(2 * U - 1)) ** 0.75; p, q = rho * np.cos(a), rho * np.sin(a); e = 3e-3; M, h, rid = mid(p, q); N = np.cross(mid(p + e, q)[0] - M, mid(p, q + e)[0] - M); N /= np.linalg.norm(N, axis=-1, keepdims=True) + 1e-12
+        P = M - N * (h - side * thick * np.sqrt(clamp(1 - rho ** 16)))[..., None]; fn.side, fn.rid, fn.rho = side, rid, rho; return P[..., 0], P[..., 1], P[..., 2]
     def col(U, V, P):
-        n = fbm(P + seed, 1.4, 4); inner = mix('#a23a40', '#d07a5c', clamp(0.35 + 1.5 * n)); outer = mix('#5a2c42', '#7e4150', clamp(0.5 + 1.2 * n)); c = np.where((fn.side > 0)[..., None], inner, outer); c = mix(c, '#44243a', 0.45 * smooth(0.70, 0.15, fn.rid)); c = mix(c, '#b98380', 0.30 * smooth(0.86, 1.0, fn.rid)); return mix(c, '#6a323c', 0.7 * smooth(0.93, 1.0, fn.rho))
-    return surface(fn, 300, 380, col, close_v=True, tag=tag, gloss=0.45)
-
-
-def cup(p, q, size=1.12, seed=1.0):
-    """Half a rind dried into a shallow dish with its rim rolling in."""
-    rho = np.hypot(p, q); a = np.arctan2(q, p); S = np.stack([np.cos(a), np.sin(a), 0 * a + seed], -1); edge = 1 + 0.11 * noise(S, 1.6, 1) + 0.025 * noise(S, 5.0, 2); ph = rho * edge * np.radians(84 + 26 * np.abs(np.sin(a + 0.3)) ** 1.5)
-    D = np.stack([size * 1.22 * np.sin(ph) * np.cos(a), size * 0.98 * np.sin(ph) * np.sin(a), size * 0.62 * (1 - np.cos(ph)) + 0.12 * np.sin(2 * a + seed) * rho ** 2], -1); wr = fbm(D * (0.8, 1.1, 1) + seed, 1.4, 4, 3); rid = 1 - clamp(np.abs(wr) * 2.6); fold = np.sin(a * 7 + 3 * noise(S, 1.2, 4) + seed) * smooth(0.45, 1, rho); return D, 0.09 * rid + 0.040 * fold + 0.10 * noise(D + seed, 0.9, 6), rid
-
-
-def scroll(p, q, L=2.75, W=3.1, roll=0.64, seed=5.0):
-    """A strip of rind rolled up along its length as it dried, open along the top."""
-    S = np.stack([p, q, 0 * p + seed], -1); r = np.hypot(p, q); f = (np.abs(p) ** 3.2 + np.abs(q) ** 3.2) ** (1 / 3.2) / (r + 1e-6); f = np.where(r < 1e-4, 1, f); p, q = p / f * L / 2 * (1 + 0.08 * noise(S, 1.5, 1)), q / f * W / 2 * (1 + 0.12 * noise(S * (1, 0.2, 1), 1.8, 2) + 0.03 * noise(S, 5, 3)); rc = roll * (1 + 0.16 * np.sin(p * 1.5 + 0.6) + 0.10 * (q > 0)); a = q / rc
-    D = np.stack([p + 0.10 * np.sin(a * 1.2), rc * np.sin(a) * 1.12 + 0.12 * np.sin(p * 1.6), rc * (1 - np.cos(a)) * 0.92 + 0.10 * np.sin(p * 1.4 + 2)], -1); wr = fbm(np.stack([p * 0.55 + 0.35 * q, q * 1.8, 0 * p + seed], -1), 1.7, 4, 3); rid = 1 - clamp(np.abs(wr) * 2.6); return D, 0.10 * rid + 0.05 * fbm(D + seed, 1.2, 3, 6), rid
+        n = fbm(P + seed, 1.3, 4); inner = mix('#8a2538', '#c44e50', clamp(0.42 + 1.4 * n)); outer = mix('#5e2a41', '#86384b', clamp(0.45 + 1.3 * n)); out = fn.side < 0; c = np.where(out[..., None], outer, inner); g = np.where(out, fn.rid, 1 - fn.rid); c = mix(c, '#53263d', 0.60 * smooth(0.40, 0.04, g) * smooth(0.2, 0.5, fn.rho)); c = mix(c, '#cc8084', 0.45 * smooth(0.55, 1.0, g) * smooth(0.1, 0.4, fn.rho))
+        return mix(c, '#cf5a5e', 0.55 * smooth(0.90, 0.985, fn.rho))   # the thin rim lets the light through
+    return surface(fn, 340, 520, col, close_v=True, tag=tag, gloss=0.62)
 
 
 def rinds():
+    """One piece lies open and shows its red lining, the other lies on its side, so that the wrinkled skin and the hollow both show."""
     out = []
-    for m, tilt, turn, x, y in ((leather(cup, 1.0, 'rindA'), (-27, -22, 0), 20, -1.75, -2.72), (leather(scroll, 5.0, 'rindB', 0.07, 1.0), (44, 10, 0), -18, 1.82, -2.74)):
-        m = move(m, rot(0, 0, turn) @ rot(*tilt)); m['v'][:, 2] -= m['v'][:, 2].min() - 0.01; out.append(move(m, None, (x, y, 0)))
+    for m, R, x, y in ((husk((1.34, 1.12, 0.62), 100, 0.14, 1.0, 'rindA'), rot(0, 0, 24) @ rot(-16, -14, 0), -1.72, -2.70), (husk((1.58, 1.02, 0.92), 112, 0.10, 4.0, 'rindB'), rot(0, 0, -14) @ rot(118, 0, 0), 1.80, -2.72)):
+        m = move(m, R); m['v'][:, 2] -= m['v'][:, 2].min() - 0.01; c = (m['v'].max(0) + m['v'].min(0)) / 2; out.append(move(m, None, (x - c[0], y - c[1], 0)))
     return out
 
 

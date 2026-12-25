@@ -65,7 +65,7 @@ export function Atlas() {
                 <span className="card-plate"><Plate id={p.id} alt="" /></span>
                 <span className="card-no data">{p.tag}</span>
                 <span className="card-name">{p.name}</span>
-                <span className="card-hook">{SUMMARY[p.id].hook}</span>
+                <span className="card-hook">{SUMMARY[p.id].tease}</span>
               </a>
             </li>
           ))}

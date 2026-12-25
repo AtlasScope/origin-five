@@ -13,7 +13,7 @@
   ]
  },
  "summary": {
-  "text": "A sour red fruit sold mostly as juice, frozen pulp and dried powder. Undiluted pulps in this record held 873 to 3,636 mg of vitamin C per 100 g, so about 10 g covers a Daily Value. Heat breaks down its red faster than its vitamin C. It is already on US labels, so it serves here as a benchmark.",
+  "text": "A sour red fruit sold mostly as juice, frozen pulp and dried powder. Pulps in this record held 873 to 3,636 mg of vitamin C per 100 g, so about 10 g brings a Daily Value. Heat breaks down its red faster than its vitamin C. It is already on US labels, so it serves here as a benchmark.",
   "claims": [
    "br-red",
    "pulp-low",
@@ -79,7 +79,7 @@
    "lat": -9.15,
    "lon": -40.37,
    "kind": "cultivated",
-   "text": "Irrigated orchards here can fruit all year. Pernambuco state grew about a third of Brazil's crop in the 2017 farm census.",
+   "text": "Irrigated orchards here can fruit all year. Pernambuco state grew 35% of Brazil's crop in the 2017 farm census.",
    "claims": [
     "br-season",
     "ibge-t"
@@ -103,7 +103,7 @@
    "lat": 10.36,
    "lon": 106.67,
    "kind": "cultivated",
-   "text": "Fruit goes to export plants and fresh markets. Plantings fell from about 800 hectares in 2000 to 270 in 2007, then recovered to about 500.",
+   "text": "Fruit goes to export plants and fresh markets. Plantings fell from about 800 hectares in 2000 to 270 in 2007. A 2014 article puts the recovery at about 500.",
    "claims": [
     "vn-for",
     "vn-fall",
@@ -128,7 +128,7 @@
    "lat": 25.51,
    "lon": -80.5,
    "kind": "cultivated",
-   "text": "The University of Florida is running three field trials around the state. We found no US crop statistics.",
+   "text": "One of three University of Florida field trials is here. We found no US crop statistics.",
    "claims": [
     "fl-trials"
    ]
@@ -137,7 +137,7 @@
  "tradition": [
   {
    "place": "Puerto Rico",
-   "text": "The modern crop began here in 1945, when a laboratory assistant brought in cherries that local people already ate. Later, several thousand trees went to school yards, and the juice was dried into powder for about ten years.",
+   "text": "Local people already ate the fruit. In 1945 a laboratory assistant brought some in for testing, and its vitamin C set off a boom. Several thousand trees went to school yards. The juice was dried into powder for about ten years.",
    "claims": [
     "m-1945",
     "m-school",
@@ -146,7 +146,7 @@
   },
   {
    "place": "Home cooking, from a 1987 handbook",
-   "text": "Children eat the fruit straight from the tree. Cooks stew it with sugar, or make syrup, jelly and jam.",
+   "text": "Children eat the fruit fresh, out of hand. Cooks stew it with sugar, or make syrup, jelly and jam.",
    "claims": [
     "m-eat",
     "m-jelly"
@@ -162,11 +162,21 @@
   },
   {
    "place": "Gò Công, Vietnam",
-   "text": "Many families once kept a tree for snacking. Villagers still make jam from the fruit now and then, and one grower learned to turn it into syrup, steeped liquor and candy.",
+   "text": "Many people once grew the sour local type as a garden tree, for snacking. Country people still make jam from it now and then. One grower learned to turn it into syrup, steeped liquor and candy.",
    "claims": [
     "vn-yard",
     "vn-jam",
     "vn-syrup"
+   ]
+  },
+  {
+   "place": "Where the tree comes from",
+   "text": "Sources disagree. Kew lists it as native from Mexico to northern Colombia, and as introduced in Puerto Rico. Morton's 1987 handbook says the Lesser Antilles and northern South America.",
+   "claims": [
+    "kew-range",
+    "kew-native",
+    "kew-intro",
+    "m-native"
    ]
   }
  ],
@@ -184,7 +194,7 @@
   },
   {
    "name": "Malic acid",
-   "job": "A main acid besides vitamin C. It helps make the juice sour, at a pH near 3.5.",
+   "job": "The other acid present at high levels. It helps make the juice sour, at a pH near 3.5.",
    "pubchemCid": 525,
    "signature": false,
    "claims": [
@@ -213,7 +223,7 @@
   },
   {
    "name": "Quercitrin",
-   "job": "A pale plant phenol. One of the two most plentiful in the pulp used in a 2025 trial.",
+   "job": "A plant phenol, one of the two most plentiful in the pulp used in a 2025 trial.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
@@ -222,7 +232,7 @@
   },
   {
    "name": "Furfural",
-   "job": "One of the main aroma compounds found in the fruit, along with limonene.",
+   "job": "One of four main aroma compounds in a steam-distilled sample of the fruit.",
    "pubchemCid": null,
    "signature": false,
    "claims": [
@@ -235,7 +245,7 @@
    "id": "vitc-juice",
    "what": "Vitamin C",
    "nutrient": "vitaminC",
-   "form": "undiluted juice and pulp, lowest to highest of five sources",
+   "form": "pulp and juice, lowest to highest of five sources",
    "subject": "whole food",
    "min": 873,
    "max": 3636.43,
@@ -243,7 +253,7 @@
    "unit": "mg/100 g",
    "basis": "as sold",
    "n": "5 sources",
-   "method": "HPLC and titration, by source",
+   "method": "Varies by source",
    "year": 2025,
    "converted": "USDA prints the typical value as 1.60E+3 mg.",
    "claims": [
@@ -268,7 +278,7 @@
    "n": "40 varieties",
    "method": "Titration",
    "year": 2023,
-   "converted": "The thesis prints 384,61 and 1570,51, with decimal commas. The juice is one third water, so whole pulp would read higher.",
+   "converted": "The thesis prints 384,61 and 1570,51. The juice is about one third water, so whole pulp would read higher.",
    "claims": [
     "geno-lo0",
     "geno-hi0",
@@ -279,7 +289,7 @@
    "id": "vitc-powder",
    "what": "Vitamin C",
    "nutrient": "vitaminC",
-   "form": "dried juice powders, weakest to strongest of five sources",
+   "form": "dried powders, weakest to strongest of five sources",
    "subject": "whole food",
    "min": 1593.2,
    "max": 25860,
@@ -287,7 +297,7 @@
    "unit": "mg/100 g",
    "basis": "as sold",
    "n": "5 sources",
-   "method": "HPLC and titration, by source",
+   "method": "Varies by source",
    "year": 2026,
    "converted": "25.86 g per 100 g is 25,860 mg per 100 g.",
    "claims": [
@@ -352,6 +362,25 @@
    ]
   },
   {
+   "id": "two-methods",
+   "what": "Vitamin C, one juice read by two lab methods",
+   "form": "fresh juice, four samples",
+   "subject": "whole food",
+   "min": 858,
+   "max": 1562,
+   "typical": null,
+   "unit": "mg/100 mL",
+   "basis": "solution",
+   "n": "4 samples",
+   "method": "Iodate titration (low), dye titration (high)",
+   "year": 2002,
+   "converted": "Printed as 858 and 1.562, where 1.562 means 1,562.",
+   "claims": [
+    "two-reads",
+    "two-tests"
+   ]
+  },
+  {
    "id": "anthocyanin",
    "what": "Red pigment (anthocyanins)",
    "form": "fresh purée of ripe fruit, six clones",
@@ -405,7 +434,7 @@
   },
   {
    "id": "acid",
-   "what": "Total acid, as citric acid",
+   "what": "Total acid",
    "form": "ripe fruit and pulp, two studies",
    "subject": "whole food",
    "min": 0.61,
@@ -413,6 +442,7 @@
    "typical": null,
    "unit": "g/100 g",
    "basis": "fresh",
+   "as": "citric acid",
    "n": "2 studies",
    "method": "Titration",
    "year": 2023,
@@ -449,9 +479,9 @@
    "unit": "mg/100 mL",
    "basis": "solution",
    "n": "6 recipes",
-   "method": "Titration",
+   "method": "Titration with a dye",
    "year": 2002,
-   "converted": "Printed as 253,60 and 307,84. Its own juice (1.918 mg/100 mL) could supply only about 235, so read these as rough.",
+   "converted": "Printed as 253,60 and 307,84. The juice used (1,918 mg/100 mL) could supply only about 235, so read these as rough.",
    "claims": [
     "soda-hi",
     "soda-lo",
@@ -470,7 +500,7 @@
    "unit": "mg/100 mL",
    "basis": "solution",
    "n": "3 recipes",
-   "method": "Titration",
+   "method": "Titration with a dye",
    "year": 2002,
    "converted": "Printed as 215,75 and 233,49, with decimal commas.",
    "claims": [
@@ -584,14 +614,14 @@
   {
    "id": "pw-keep",
    "what": "Vitamin C kept after 30 days",
-   "form": "foam-dried powder, at 40 °C (low) or in the fridge (high)",
+   "form": "foam-dried powder, at 40 °C (low) or 4 to 6 °C (high)",
    "subject": "whole food",
    "min": 60.47,
    "max": 71.32,
-   "typical": 62.79,
+   "typical": null,
    "unit": "%",
    "basis": "dry",
-   "method": "Fitted storage model",
+   "method": "Iodine titration",
    "year": 2025,
    "claims": [
     "pw-store"
@@ -637,7 +667,18 @@
     ]
    },
    {
-    "text": "Process and package decide how the red lasts. Over 350 days, sweetened juice filled hot into glass lost no red pigment. The same juice in cartons lost 87%.",
+    "text": "A pasteurized soda with 12% acerola did not change color in 30 days. It also held two dyes, so this does not show that the juice's own red lasts.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "soda-12",
+     "soda-kept-color",
+     "soda-dye",
+     "soda-stop"
+    ]
+   },
+   {
+    "text": "Process and package decide how the red lasts. Over 350 days, sweetened juice filled hot into glass lost no red pigment. The same kind of juice in cartons lost 87%.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
@@ -646,7 +687,7 @@
     ]
    },
    {
-    "text": "Cold does not stop the change. In juice from 40 varieties held at 9 °C, most of the color shift came in the first 15 days.",
+    "text": "Cold does not stop the change. In juice from 40 varieties held at 9 °C, the biggest color shift came in the first 15 days.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -711,11 +752,12 @@
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "soda-sink"
+     "soda-sink",
+     "soda-stop"
     ]
    },
    {
-    "text": "Powders do not all dissolve fully. A foam-dried one reached 75.89% at best.",
+    "text": "Powders do not all dissolve fully. The best foam-dried sample in a 2025 study reached 75.89%.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -733,6 +775,18 @@
      "heat-temp",
      "heat-air",
      "air"
+    ]
+   },
+   {
+    "text": "Air seems to matter more than heat. A mango and acerola drink lost 15% of its vitamin C at 70 °C for 25 minutes, and 41.6% under ultrasound. Sterilized at 121 °C in sealed pouches, it showed no clear loss.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "drink-loss",
+     "drink-heat",
+     "drink-ultra",
+     "drink-steril",
+     "drink-pouch"
     ]
    },
    {
@@ -772,33 +826,49 @@
     ]
    },
    {
-    "text": "Studies disagree on warm storage. Sweetened juice lost 23.61 to 35.95% in 350 days in one test. An older handbook reports 53 to 80% lost from canned fruit and juice in one month.",
+    "text": "Studies disagree on warm storage. Canned juice lost 53 to 80% in one month at 29 °C, a 1987 handbook says, and the cans swelled. Bottled juice lost 32% in four months in one test. Sweetened juice lost 24 to 36% in 350 days in another.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
+     "m-month",
+     "bottle-end",
+     "four-months",
      "shelf-c",
-     "shelf-how",
-     "m-month"
+     "shelf-how"
     ]
    },
    {
-    "text": "Cold results are noisy. In untreated juice at 9 °C, vitamin C fell until day 45, then read higher at day 60. In fermented milk at 5 °C, acerola and ascorbic acid both kept over 90% for 21 days.",
+    "text": "Cold results vary. A 1987 handbook says juice in a home fridge loses 20% in 18 days. Fermented milk with acerola kept about 94% for 21 days at 5 °C. Fresh juice at 9 °C fell until day 45, then read higher at day 60, so that test was noisy.",
     "subject": "finished serving",
     "level": "process",
     "claims": [
-     "geno-cold",
-     "geno-fall",
+     "m-fridge",
      "milk-0",
-     "milk-21"
+     "milk-21",
+     "milk-cold",
+     "geno-cold",
+     "geno-fall"
     ]
    },
    {
-    "text": "Freezing helps, but it is not a full stop. Frozen pulp lost about 3% in four months in one study. The worst of six clones lost 39% in ten months in another.",
+    "text": "Freezing worked best after a heat step. Pasteurized pulp lost about 3% in four months. Whole raw fruit lost 19% at −18 °C and 43% at −12 °C. The worst of six frozen purées lost 39% in ten months.",
     "subject": "whole food",
     "level": "process",
     "claims": [
      "bottle-end",
+     "four-months",
+     "fruit-frozen",
      "clone-freeze"
+    ]
+   },
+   {
+    "text": "Powder fades in warm, damp air. One foam-dried powder kept 63% of its vitamin C after 30 days at room temperature. A spray-dried one, stored at 75% humidity, lost 78 to 91% in 30 days, a later paper reports.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pw-store",
+     "spray-loss",
+     "spray-damp"
     ]
    }
   ],
@@ -814,7 +884,16 @@
     ]
    },
    {
-    "text": "Spray drying at 150, 170 or 190 °C left the same vitamin C in the powder, about 11.4 to 11.6 g per 100 g.",
+    "text": "Agree on the lab method before you buy. One thesis read the same juice at 858 mg of vitamin C per 100 mL with one titration and 1,562 mg with another.",
+    "subject": "whole food",
+    "level": "composition",
+    "claims": [
+     "two-reads",
+     "two-tests"
+    ]
+   },
+   {
+    "text": "Spray drying at 150, 170 or 190 °C made no clear difference. The powders held 11.4 to 11.6 g of vitamin C per 100 g.",
     "subject": "whole food",
     "level": "process",
     "claims": [
@@ -871,18 +950,17 @@
    "population": "Elite endurance athletes at a Slovak army sports center",
    "dose": "300 g of pulp a day in three servings, about 2,600 mg of vitamin C",
    "duration": "Three weeks",
-   "outcome": "Blood cells and antioxidant markers",
+   "outcome": "Immune, blood and oxidative stress markers",
    "result": "mixed",
-   "text": "Hemoglobin fell from 149.3 to 144.5 g/L (p = 0.001), and red and white cell counts dipped slightly. Two antioxidant markers did not change. The dose was above the 2,000 mg adult limit for vitamin C.",
+   "text": "Oxidative stress markers did not change. Antibodies, blood sugar and some inflammation markers fell, and so did hemoglobin, from 149.3 to 144.5 g/L. With no comparison group, the cause is unproven. The dose was above the 2,000 mg adult limit for vitamin C.",
    "claims": [
+    "ath-main",
     "ath-n",
     "ath-who",
     "ath-dose",
     "pulp-low",
     "ath-control",
     "ath-hb",
-    "ath-cells",
-    "ath-null",
     "limit-c"
    ]
   },
@@ -923,7 +1001,7 @@
   },
   {
    "topic": "Latex and apple allergy",
-   "text": "One report describes a severe allergic reaction to apple juice with added acerola, traced to a latex-like protein. We could read only the title, so we do not know how common this is.",
+   "text": "One published case links latex allergy to a severe reaction to apple juice that contained acerola. We could read only its title, and we found no data on how common this is.",
    "severity": "watch",
    "claims": [
     "latex-case"
@@ -931,10 +1009,11 @@
   },
   {
    "topic": "Raw juice from home-picked fruit",
-   "text": "In Bahia, Brazil, four of five family members caught acute Chagas disease. All four had drunk acerola juice made from fruit on their land. The fifth had not, and tested negative. Buy pasteurized juice.",
+   "text": "In rural Bahia, Brazil, four of five family members caught acute Chagas disease. All four had drunk acerola juice from their own land. The fifth had not, and tested negative. The report calls the juice route a hypothesis. Buy pasteurized juice.",
    "severity": "watch",
    "claims": [
-    "chagas-4"
+    "chagas-4",
+    "chagas-link"
    ]
   },
   {
@@ -944,6 +1023,15 @@
    "claims": [
     "benz-how",
     "benz-low"
+   ]
+  },
+  {
+   "topic": "Whole fruit with seeds",
+   "text": "Doctors in Curaçao reported children who needed treatment for gut inflammation and blockage after eating many whole wild fruits, seeds included. Ask whether a fruit powder contains milled seeds.",
+   "severity": "note",
+   "claims": [
+    "m-seeds",
+    "bars-like"
    ]
   },
   {
@@ -957,10 +1045,11 @@
   },
   {
    "topic": "Long-term feeding test in rodents",
-   "text": "Rodents given a dried pulp extract for 180 days showed no clear toxic effect at the top dose, 1,000 mg per kg of body weight a day. This is an animal test of an extract, not a safe level for people.",
+   "text": "Rodents given fruit extract by mouth for 180 days showed no clear harm at the top dose, 1,000 mg per kg of body weight. Cholesterol and white blood cell counts did shift in male rats. This does not set a safe level for people.",
    "severity": "note",
    "claims": [
-    "tox-rat"
+    "tox-rat",
+    "tox-shift"
    ]
   }
  ],
@@ -1015,7 +1104,7 @@
    "status": "listed",
    "cite": "Codex CXS 247-2005, annex",
    "briefs": [],
-   "text": "The Codex juice standard names it as West Indian cherry, Malpighia sp. It sets at least 6.5 °Brix for juice, and 25% juice or puree for a nectar.",
+   "text": "The Codex juice standard lists acerola, or West Indian cherry, as Malpighia sp. It sets at least 6.5 °Brix for juice, and 25% juice or puree for a nectar.",
    "claims": [
     "codex-row"
    ]
@@ -1023,10 +1112,11 @@
  ],
  "supply": [
   {
-   "text": "Brazil's 2017 farm census counted 60,966 tonnes from 5,753 hectares. It covered farms with 50 or more trees. One paper calls Brazil the world's largest producer and exporter.",
+   "text": "Brazil's 2017 farm census counted 60,966 tonnes from 5,753 hectares, on farms with 50 or more trees. A 2021 paper calls Brazil the world's largest producer and exporter.",
    "claims": [
     "ibge-t",
     "ibge-ha",
+    "ibge-50",
     "br-top"
    ]
   },
@@ -1037,28 +1127,29 @@
    ]
   },
   {
-   "text": "The fruit spoils fast. The same thesis puts losses after harvest at 15 to 40%, so buyers see frozen pulp, concentrate or powder, not fresh fruit.",
+   "text": "The fruit spoils fast. Processors hold ripe fruit no more than three days at 7 °C, a 1987 handbook says. A 2023 thesis puts losses after harvest at 15 to 40%. Red fruit mostly becomes juice or frozen pulp.",
    "claims": [
+    "m-perish",
     "br-loss",
-    "br-red",
-    "pw-farm"
+    "br-red"
    ]
   },
   {
-   "text": "Drink makers compete with vitamin makers for the crop. Fruit is commonly sold green for vitamin C extraction.",
+   "text": "Part of the crop never becomes juice. Fruit is commonly sold green, to drug makers who extract the vitamin C.",
    "claims": [
     "br-green"
    ]
   },
   {
-   "text": "Vietnam's main district shows the risk of one big buyer. Plantings fell by two thirds from 2000 to 2007, then grew again after a Japanese company invested and agreed to buy.",
+   "text": "Growers in Vietnam's main district planted when prices rose and cut trees when they fell, a 2014 article says. Plantings dropped by two thirds from 2000 to 2007, then grew after a Japanese company invested and agreed to buy.",
    "claims": [
+    "vn-cut",
     "vn-fall",
     "vn-japan"
    ]
   },
   {
-   "text": "An earlier boom ended when natural vitamin C could not compete with the synthetic kind. That pressure has not gone away.",
+   "text": "An earlier boom ended because natural vitamin C could not compete with the cheaper synthetic kind, a 1987 handbook says.",
    "claims": [
     "m-cheap"
    ]
@@ -1087,7 +1178,7 @@
    "use": {
     "amount": 43,
     "basis": "published formulation",
-    "text": "12% of the drink, the level in a Brazilian soda test. That is far more vitamin C than anyone needs: roughly 850 to 1,100 mg. A tenth as much juice still brings about a Daily Value.",
+    "text": "12% of the drink, the level in a Brazilian soda test. That brings roughly 850 to 1,100 mg of vitamin C, far more than anyone needs. A tenth as much of that juice still brings about a Daily Value.",
     "claims": [
      "soda-12",
      "soda-hi",
@@ -1096,7 +1187,7 @@
     ]
    },
    "function": {
-    "text": "A fresh 360 mL serving held roughly 9 to 12 Daily Values of vitamin C, at pH 3.23 to 3.40 with gas. Tasters gave it between 6 and 7 of 9. The recipe also had two dyes and added acerola flavor, so the juice was not shown to carry color or taste alone.",
+    "text": "A fresh 360 mL serving held roughly 9 to 12 Daily Values of vitamin C. Its acid, 0.12%, is what the juice would bring, at pH 3.23 to 3.40. Tasters gave it between 6 and 7 of 9. The recipe also had two dyes and added acerola flavor, so color and taste were not shown for the juice alone.",
     "grade": "A",
     "claims": [
      "soda-hi",
@@ -1124,11 +1215,13 @@
     ]
    },
    "handling": {
-    "text": "Pasteurized soda kept its look but tasted cooked. Soda with benzoate tasted fine, but pulp and dye sank within 30 days. Plan on filtered juice and a short heat step. Skip benzoate, which can form benzene with vitamin C.",
+    "text": "Pasteurized soda kept its color but tasted cooked. Soda with benzoate had no odd taste, but pulp and dye sank within 30 days. Filter the juice and keep the heat step short. Skip benzoate, which can form benzene with vitamin C.",
     "grade": "B",
     "claims": [
      "soda-cooked",
+     "soda-kept-color",
      "soda-sink",
+     "soda-stop",
      "benz-how"
     ]
    },
@@ -1137,12 +1230,13 @@
     "claims": [
      "apple-aa",
      "apple-acerola",
+     "apple-store",
      "soda-hi",
      "soda-juice",
      "limit-c"
     ]
    },
-   "alternative": "Ascorbic acid with lemon juice. It is colorless, dissolves fully and comes at a known strength.",
+   "alternative": "Plain ascorbic acid with lemon juice.",
    "pilot": "In a clear bottle with 1 to 2% filtered acerola juice, how much vitamin C and color are left after 12 weeks on a lit shelf at 25 °C?"
   },
   "smoothie": {
@@ -1151,7 +1245,7 @@
    "use": {
     "amount": 48,
     "basis": "published formulation",
-    "text": "19.9% of a mango and pineapple drink tested in 2026, scaled to 240 mL. A papaya nectar with 5% also passed its taste test. That is 12 g, still about a Daily Value.",
+    "text": "19.9% of a mango and pineapple drink tested in 2026, scaled to 240 mL. A papaya nectar with 5% also passed its taste test. That is 12 g, which still covers a Daily Value.",
     "claims": [
      "drink-mix",
      "nectar-5",
@@ -1160,7 +1254,7 @@
     ]
    },
    "function": {
-    "text": "The fresh drink held 175.62 mg of vitamin C per 100 g, so about 420 mg in 240 mL. That is over four Daily Values. It scored 8.11 of 9 with 73 adults aged 60 to 89 and had no added sugar. Nobody tested the same drink without acerola.",
+    "text": "The fresh drink held 175.62 mg of vitamin C per 100 g, so about 420 mg in 240 mL. That is over four Daily Values. It scored 8.11 of 9 with 73 adults aged 60 to 89 and had no added sugar. The paper did not test the drink without acerola.",
     "grade": "A",
     "claims": [
      "drink-loss",
@@ -1171,19 +1265,19 @@
     ]
    },
    "stability": {
-    "text": "Holding this drink at 70 °C for 25 minutes cost 15% of its vitamin C. In fermented milk at 5 °C, acerola kept about 94% for 21 days. Juice at 9 °C fell until day 45 in a noisy test. We found no open test after high pressure and cold storage.",
+    "text": "Held at 70 °C for 25 minutes, this drink lost 15% of its vitamin C. Cold storage is less sure. Fermented milk with acerola kept about 94% for 21 days at 5 °C, but a 1987 handbook says juice in a home fridge loses 20% in 18 days. We found no open test of vitamin C after high pressure.",
     "grade": "B",
     "claims": [
      "drink-heat",
      "drink-loss",
      "milk-0",
      "milk-21",
-     "geno-cold",
-     "geno-fall"
+     "milk-cold",
+     "m-fridge"
     ]
    },
    "handling": {
-    "text": "Pulp comes frozen, so it needs a freezer and a thaw step. Heat shows: a cashew apple, acerola and melon juice held at 90 °C for one minute turned yellow and tasted cooked and stale. Pressure-treated samples stayed orange and fresh.",
+    "text": "Pulp comes frozen, so it needs a freezer and a thaw step. Heat shows: a cashew apple, acerola and melon juice held at 90 °C for one minute turned yellow and tasted cooked and stale. Pressure-treated samples stayed orange and tasted fresh.",
     "grade": "C",
     "claims": [
      "br-red",
@@ -1193,7 +1287,7 @@
     ]
    },
    "objection": {
-    "text": "At this level a serving brings about 420 mg of vitamin C. That is above the 400 mg daily limit for the youngest children, and far past what an adult needs. Heat then dulls the red that would have sold the drink.",
+    "text": "At this level a serving brings about 420 mg of vitamin C. That is above the 400 mg daily limit for the youngest children, and far past what an adult needs. Heat also dulls the red, so the pulp may add little color.",
     "claims": [
      "drink-loss",
      "limit-c",
@@ -1207,7 +1301,7 @@
   },
   "snack": {
    "form": "powder",
-   "job": "Vitamin C and softer dough",
+   "job": "Vitamin C; softer crumb in bread",
    "use": {
     "amount": 0.9,
     "basis": "published formulation",
@@ -1231,28 +1325,31 @@
     ]
    },
    "stability": {
-    "text": "Not measured for acerola in a dry snack. Bread with plain ascorbic acid kept half after baking, and extruded berry snacks kept 37 to 68%. Sweet bread made with acerola pulp in place of water held 33.67 mg per 100 g, and that fell over five days.",
+    "text": "Not measured for acerola in a dry snack. Bread with plain ascorbic acid kept half after baking. Extruded berry snacks kept an estimated 37 to 68%. Sweet bread made with acerola pulp in place of water held 33.67 mg per 100 g, and that fell over five days.",
     "grade": "C",
     "claims": [
      "bake-half",
      "extrude-keep",
+     "extrude-est",
      "sweet-c",
      "sweet-how",
      "sweet-fade"
     ]
    },
    "handling": {
-    "text": "A dry powder that goes into the flour. It takes up water from damp air, and its strength varied 16-fold between sources, so buy by vitamin C content. One foam-dried powder kept only 63% of its vitamin C after 30 days at room temperature.",
+    "text": "A dry powder that goes into the flour. It takes up water from damp air. Its strength varied 16-fold between sources, so buy by vitamin C content. One powder kept 63% of its vitamin C for 30 days at room temperature. Another reportedly lost 78% in warm, damp air.",
     "grade": "B",
     "claims": [
      "pw-hygro",
      "pw-low",
      "pw-top",
-     "pw-store"
+     "pw-store",
+     "spray-loss",
+     "spray-damp"
     ]
    },
    "objection": {
-    "text": "No US rule we found covers the powder in a snack, and the oven could destroy half its vitamin C. Bakers already get the same softening from 0.01% ascorbic acid, at a known strength.",
+    "text": "No US rule we found covers the powder in a snack, and baking could destroy half its vitamin C. In the same bread test, 0.01% ascorbic acid softened the bread as well, at a known strength.",
     "claims": [
      "fda-juice",
      "bake-half",
@@ -1436,19 +1533,19 @@
   },
   "fl-trials": {
    "source": "ufl",
-   "quote": "scientists are trying to grow acerola in three major field trials around Florida",
+   "quote": "scientists are trying to grow acerola in three major field trials around Florida … Tropical Research and Education Center (TREC) in Homestead",
    "at": "Paragraph 4",
    "level": "market"
   },
   "m-1945": {
    "source": "morton",
-   "quote": "University of Puerto Rico, in Rio Piedras in 1945 … This inspired one of the laboratory assistants to bring in some Barbados cherries which the local people were accustomed to eating",
+   "quote": "An explosion of interest occurred as a result of some food analyses … University of Puerto Rico, in Rio Piedras in 1945 … one of the laboratory assistants to bring in some Barbados cherries which the local people were accustomed to eating … These fruits were found to contain far more ascorbic acid",
    "at": "Origin and Distribution",
    "level": "history"
   },
   "m-school": {
    "source": "morton",
-   "quote": "In Puerto Rico, just prior to that war … Later, several thousand trees were provided for planting in school yards",
+   "quote": "In Puerto Rico, just prior to that war … Later, several thousand trees were provided for planting in school yards to increase the vitamin intake of children",
    "at": "Origin and Distribution",
    "level": "history"
   },
@@ -1492,6 +1589,30 @@
    "source": "tuoitre",
    "quote": "cũng học cách chế biến sơ ri thành nước xirô, rượu ngâm, kẹo",
    "at": "Paragraph on the cooperative",
+   "level": "history"
+  },
+  "kew-range": {
+   "source": "kew",
+   "quote": "\"scientificName\":\"Malpighia emarginata DC.\"",
+   "at": "Accepted name",
+   "level": "history"
+  },
+  "kew-native": {
+   "source": "kew",
+   "quote": "\"remarks\":\"Mexico to N. Colombia\"",
+   "at": "Native range",
+   "level": "history"
+  },
+  "kew-intro": {
+   "source": "kewdist",
+   "quote": "\"locality\":\"Puerto Rico\",\"establishmentMeans\":\"INTRODUCED\"",
+   "at": "Distribution list",
+   "level": "history"
+  },
+  "m-native": {
+   "source": "morton",
+   "quote": "The Barbados cherry is native to the Lesser Antilles from St. Croix to Trinidad, also Curacao and Margarita and neighboring northern South America",
+   "at": "Origin and Distribution",
    "level": "history"
   },
   "air": {
@@ -1538,7 +1659,7 @@
   },
   "aroma-4": {
    "source": "aroma",
-   "quote": "from which furfural, hexadecanoic acid, 3-methyl-3-butenol, and limonene were found to be the major constituents",
+   "quote": "isolated from acerola fruit by simultaneous steam distillation-solvent extraction … furfural, hexadecanoic acid, 3-methyl-3-butenol, and limonene were found to be the major constituents",
    "at": "Abstract",
    "level": "composition"
   },
@@ -1618,6 +1739,18 @@
    "source": "puree",
    "quote": "238, BRS 236 and II 47/1 had the highest vitamin C contents … (1,667, 1,664 and 1,653 mg. 100 FW g-1, respectively,",
    "at": "Results, vitamin C",
+   "level": "composition"
+  },
+  "two-reads": {
+   "source": "soda",
+   "quote": "Média 858 1.562",
+   "at": "Table 40, same juice by iodate and by dye titration, mg/100 mL",
+   "level": "composition"
+  },
+  "two-tests": {
+   "source": "soda",
+   "quote": "resultados apresentados pelos dois métodos de análise são muito diferentes para uma mesma … amostra de suco de acerola.",
+   "at": "Section 9.8",
    "level": "composition"
   },
   "clone-red-lo": {
@@ -1776,6 +1909,30 @@
    "at": "Abstract",
    "level": "sensory"
   },
+  "soda-12": {
+   "source": "soda",
+   "quote": "A proporção de suco de acerola usada foi de 12% em relação à massa final de refrigerante",
+   "at": "Methods, formulation",
+   "level": "process"
+  },
+  "soda-kept-color": {
+   "source": "soda",
+   "quote": "Nos refrigerantes tratados por pasteurização não ocorreram alterações … de cor, porém seu sabor alterou-se",
+   "at": "Results, shelf life",
+   "level": "sensory"
+  },
+  "soda-dye": {
+   "source": "soda",
+   "quote": "Foi usado aromatizante de acerola e os corantes amarelo crepúsculo e",
+   "at": "Methods, ingredients",
+   "level": "process"
+  },
+  "soda-stop": {
+   "source": "soda",
+   "quote": "de sódio apresentaram instabilidade físico-química ou sensorial em 30 dias de armazenamento, … suspendeu-se a continuidade dos testes de vida de prateleira.",
+   "at": "Results, shelf life",
+   "level": "process"
+  },
   "shelf-red": {
    "source": "shelf",
    "quote": "It was observed that there were not losses of total anthocyanins for the process Hot Fill, however for the aseptic process a reduction of 86.89% of the initial values was observed.",
@@ -1818,23 +1975,11 @@
    "at": "Section 3.1",
    "level": "sensory"
   },
-  "soda-12": {
-   "source": "soda",
-   "quote": "A proporção de suco de acerola usada foi de 12% em relação à massa final de refrigerante",
-   "at": "Methods, formulation",
-   "level": "process"
-  },
   "soda-like": {
    "source": "soda",
    "quote": "between 6 (I liked lightly) and 7 (I liked regularly)",
    "at": "Summary",
    "level": "sensory"
-  },
-  "soda-dye": {
-   "source": "soda",
-   "quote": "Foi usado aromatizante de acerola e os corantes amarelo crepúsculo e",
-   "at": "Methods, ingredients",
-   "level": "process"
   },
   "smooth-27": {
    "source": "smooth",
@@ -1850,7 +1995,7 @@
   },
   "soda-cooked": {
    "source": "soda",
-   "quote": "os refrigerantes pasteurizados apresentaram sabor e odor de … cozido",
+   "quote": "painel sensorial, os refrigerantes conservados quimicamente não apresentaram sabores ou … odores estranhos, enquanto que os refrigerantes pasteurizados apresentaram sabor e odor de … cozido",
    "at": "Results, shelf life",
    "level": "sensory"
   },
@@ -1876,6 +2021,30 @@
    "source": "ohmic",
    "quote": "It is likely that the oxygen dissolved in the medium is the limiting reactant because the vitamin C content in acerola is very high",
    "at": "Results and discussion",
+   "level": "process"
+  },
+  "drink-heat": {
+   "source": "drink",
+   "quote": "Pasteurization was conducted in a water bath … at 70 ± 2 °C for 25 min",
+   "at": "Section 2.3",
+   "level": "process"
+  },
+  "drink-ultra": {
+   "source": "drink",
+   "quote": "Ultrasound treatment led to the most pronounced reduction in vitamin C among all samples, with losses reaching 41.6%.",
+   "at": "Section 3.2",
+   "level": "process"
+  },
+  "drink-steril": {
+   "source": "drink",
+   "quote": "In contrast, sterilization did not significantly affect vitamin C content … The use of metallic packaging may have further contributed to vitamin C retention by promoting uniform heat transfer and limiting light and oxygen exposure",
+   "at": "Section 3.2",
+   "level": "process"
+  },
+  "drink-pouch": {
+   "source": "drink",
+   "quote": "Sterilization was performed in 100 mL pouches, thermally sealed and subjected to an autoclave … equivalent to exposure to 121 °C for 5.7 min",
+   "at": "Section 2.3",
    "level": "process"
   },
   "soda-pb11": {
@@ -1916,14 +2085,26 @@
   },
   "m-month": {
    "source": "morton",
-   "quote": "canned Barbados cherries and also the juice lose color and fresh flavor and 53% to 80% of their ascorbic acid content in one month",
+   "quote": "At room temperature–85º F (29.44º C) in Puerto Rico–canned Barbados cherries and also the juice lose color and fresh flavor and 53% to 80% of their ascorbic acid content in one month, and metal cans swell because of the development of CO2",
    "at": "Keeping Quality",
    "level": "process"
   },
-  "geno-fall": {
-   "source": "diss",
-   "quote": "teor de ácido ascórbico apresentou uma diminuição até 45 dias, seguindo de … aumento até 60 dias de armazenamento refrigerado dos sucos",
-   "at": "Chapter 1, results",
+  "bottle-end": {
+   "source": "yam",
+   "quote": "representing approx. 3% losses and the juice … showed 32% loss, corresponding to a final content of 673±17 mg vit.C/100g.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "four-months": {
+   "source": "yam",
+   "quote": "stability in pasteurized pulp and west indian cherry in natura, both frozen and stored at -12oC e -18oC and of the pasteurized juice … stored at room temperature, were determined during four months",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "m-fridge": {
+   "source": "morton",
+   "quote": "Juice in the home refrigerator will lose 20% of its ascorbic acid in 18 days.",
+   "at": "Keeping Quality",
    "level": "process"
   },
   "milk-0": {
@@ -1935,12 +2116,24 @@
   "milk-21": {
    "source": "milk",
    "quote": "21 | 5.10 aA ± 0.51 | 40.72 bA ± 0.11 | 40.30 bA ± 0.21 | 40.22 bA ± 0.10",
-   "at": "Table 1, vitamin C, day 21",
+   "at": "Table 1, vitamin C, day 21 (control, rosehip, acerola, ascorbic acid)",
    "level": "process"
   },
-  "bottle-end": {
+  "milk-cold": {
+   "source": "milk",
+   "quote": "Fermented milk was evaluated after the first and twenty-one days of cold storage (5 °C).",
+   "at": "Section 3.2",
+   "level": "process"
+  },
+  "geno-fall": {
+   "source": "diss",
+   "quote": "teor de ácido ascórbico apresentou uma diminuição até 45 dias, seguindo de … aumento até 60 dias de armazenamento refrigerado dos sucos",
+   "at": "Chapter 1, results",
+   "level": "process"
+  },
+  "fruit-frozen": {
    "source": "yam",
-   "quote": "representing approx. 3% losses and the juice … showed 32% loss, corresponding to a final content of 673±17 mg vit.C/100g.",
+   "quote": "fruits stored at -12oC and -18oC showed 869±12 and 1.223±148 mg vit.C/100g, representing losses of 43% and 19%, respectively",
    "at": "Abstract",
    "level": "process"
   },
@@ -1948,6 +2141,18 @@
    "source": "puree",
    "quote": "The greatest total vitamin C loss was … observed for clone II47/1, 39% over 10 months of storage",
    "at": "Results, vitamin C",
+   "level": "process"
+  },
+  "spray-loss": {
+   "source": "foam",
+   "quote": "spray-dried acerola powder exhibited reductions in vitamin C content of 77.8 and 91.3% after 30 days of storage",
+   "at": "Results, storage, citing the 2020 spray-drying study",
+   "level": "process"
+  },
+  "spray-damp": {
+   "source": "spray",
+   "quote": "vitamin C concentration and stability under different storage conditions … 75% relative humidity",
+   "at": "Abstract",
    "level": "process"
   },
   "br-green": {
@@ -2016,6 +2221,12 @@
    "at": "Abstract",
    "level": "human"
   },
+  "ath-main": {
+   "source": "athletes",
+   "quote": "Acerola supplementation did not change any tested parameters of oxidative stress but decreased serum immunoglobulin concentrations and some inflammatory markers. Simultaneously, acerola significantly decreased serum glucose, urea, and liver enzymes ALT and AST",
+   "at": "Abstract",
+   "level": "human"
+  },
   "ath-n": {
    "source": "athletes",
    "quote": "a total of 22 consecutive elite endurance athletes",
@@ -2044,18 +2255,6 @@
    "source": "athletes",
    "quote": "Hemoglobin (120–175 g/L) | 149.3 ± 13.1 | 144.5 ± 10.9 | 0.001",
    "at": "Table 3, before and after",
-   "level": "human"
-  },
-  "ath-cells": {
-   "source": "athletes",
-   "quote": "Acerola supplementation led to a slight but significant decrease in quantitative markers of red blood cells, as well as neutrophil and white blood counts (Table 3).",
-   "at": "Results",
-   "level": "human"
-  },
-  "ath-null": {
-   "source": "athletes",
-   "quote": "No differences in GR activity and TAS were detected in the subjects examined",
-   "at": "Results",
    "level": "human"
   },
   "limit-c": {
@@ -2112,6 +2311,12 @@
    "at": "Abstract",
    "level": "human"
   },
+  "chagas-link": {
+   "source": "chagas",
+   "quote": "reinforcing the vector/oral transmission hypothesis",
+   "at": "Abstract",
+   "level": "human"
+  },
   "benz-how": {
    "source": "benzene",
    "quote": "Exposure to heat and light can stimulate the formation of benzene in some beverages that contain benzoate salts and ascorbic acid (vitamin C).",
@@ -2123,6 +2328,12 @@
    "quote": "The vast majority of the beverages sampled to date (including those containing both benzoate salts and ascorbic acid) contained either no detectable benzene or levels well below the 5 ppb EPA MCL",
    "at": "How was the problem identified?",
    "level": "regulatory"
+  },
+  "m-seeds": {
+   "source": "morton",
+   "quote": "children often require treatment for intestinal inflammation and obstruction caused by eating quantities of the entire fruits, including seeds, from the wild Barbados cherries",
+   "at": "Harmful Effects, reported by physicians in Curaçao",
+   "level": "human"
   },
   "dna-swap": {
    "source": "dna",
@@ -2139,6 +2350,12 @@
   "tox-rat": {
    "source": "tox",
    "quote": "the repeated dose toxicity test was administered orally for 180 days at doses of 50, 300 or 1000 mg/kg … Therefore, the Level of Unobserved Adverse Effects (NOAEL) was 1000 mg/kg.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "tox-shift": {
+   "source": "tox",
+   "quote": "hematological and biochemical evaluations pointed out some nonconformities in the levels of cholesterol, leukocytes, and neutrophils of the male rats",
    "at": "Abstract",
    "level": "animal"
   },
@@ -2160,10 +2377,22 @@
    "at": "Variable 10078, harvested area",
    "level": "market"
   },
+  "ibge-50": {
+   "source": "ibgemeta",
+   "quote": "\"id\":9506,\"nome\":\"Quantidade produzida nas lavouras permanentes nos estabelecimentos agropecuários com 50 pés e mais existentes\"",
+   "at": "Variable 9506",
+   "level": "market"
+  },
   "br-top": {
    "source": "phen",
    "quote": "Brazil is the world's largest producer, consumer and exporter of acerola, with commercial orchards distributed all over the country.",
    "at": "Abstract",
+   "level": "market"
+  },
+  "m-perish": {
+   "source": "morton",
+   "quote": "Ripe Barbados cherries bruise easily and are highly perishable. Processors store them for no more than 3 days at 45º F (7.22º C).",
+   "at": "Keeping Quality",
    "level": "market"
   },
   "br-loss": {
@@ -2172,29 +2401,23 @@
    "at": "Chapter 1",
    "level": "market"
   },
+  "vn-cut": {
+   "source": "vnmoit",
+   "quote": "được giá thì trồng, rớt giá lại chặt",
+   "at": "Paragraph on demand",
+   "level": "market"
+  },
   "m-cheap": {
    "source": "morton",
    "quote": "ascorbic acid from a natural source could not economically compete with the much cheaper synthetic product",
    "at": "Origin and Distribution",
    "level": "history"
   },
-  "soda-stop": {
-   "source": "soda",
-   "quote": "de sódio apresentaram instabilidade físico-química ou sensorial em 30 dias de armazenamento, … suspendeu-se a continuidade dos testes de vida de prateleira.",
-   "at": "Results, shelf life",
-   "level": "process"
-  },
   "nectar-5": {
    "source": "nectar",
    "quote": "like the nectar produced with 37.5% papaya pulp, 7.5% passion fruit juice, and 5.0% acerola pulp, added of 15% sucrose",
    "at": "Abstract",
    "level": "sensory"
-  },
-  "drink-heat": {
-   "source": "drink",
-   "quote": "Pasteurization was conducted in a water bath … at 70 ± 2 °C for 25 min",
-   "at": "Section 2.3",
-   "level": "process"
   },
   "gf-3": {
    "source": "gfbread",
@@ -2217,6 +2440,12 @@
   "extrude-keep": {
    "source": "extrude",
    "quote": "This demonstrates a significant vitamin retention rate ranging from 37.4% to 67.5%, depending on the formulation.",
+   "at": "Section 3.2",
+   "level": "process"
+  },
+  "extrude-est": {
+   "source": "extrude",
+   "quote": "absolute retention rates cannot be definitively calculated in this study due to the absence of pre-extrusion vitamin quantification in the raw blends",
    "at": "Section 3.2",
    "level": "process"
   },
@@ -2365,6 +2594,20 @@
    "title": "Kể chuyện cây trái miền Tây - Kỳ 7: Chuyện lạ sơ ri Gò Công",
    "year": 2019,
    "why": "A newspaper report from the growing district. We found no scholarly source on how people there eat the fruit."
+  },
+  "kew": {
+   "type": "dataset",
+   "ref": "https://api.gbif.org/v1/species/207264893",
+   "read": "page",
+   "title": "Malpighia emarginata DC. in the World Checklist of Vascular Plants, Royal Botanic Gardens, Kew (served by GBIF)",
+   "year": 2026
+  },
+  "kewdist": {
+   "type": "dataset",
+   "ref": "https://api.gbif.org/v1/species/207264893/distributions?limit=60",
+   "read": "page",
+   "title": "Distribution of Malpighia emarginata DC. in the World Checklist of Vascular Plants, Kew (served by GBIF)",
+   "year": 2026
   },
   "oxygen": {
    "type": "journal",
@@ -2586,6 +2829,13 @@
    "title": "Council Directive 2001/112/EC relating to fruit juices and certain similar products intended for human consumption, Annex IV",
    "year": 2001
   },
+  "ibgemeta": {
+   "type": "dataset",
+   "ref": "https://servicodados.ibge.gov.br/api/v3/agregados/6955/metadados",
+   "read": "page",
+   "title": "IBGE, Censo Agropecuário 2017, table 6955, definitions of the variables",
+   "year": 2017
+  },
   "nectar": {
    "type": "journal",
    "ref": "https://doaj.org/api/search/articles/title%3A%22Sensory%20acceptance%20of%20mixed%20nectar%20of%20papaya%22",
@@ -2616,23 +2866,33 @@
   }
  },
  "searches": [
-  "PubMed: acerola (249 records); \"Malpighia emarginata\" (104)",
-  "PubMed: acerola AND vitamin C AND (stability OR degradation OR storage). 48 records.",
-  "PubMed: acerola names AND trial filter. Five records. One tested acerola juice alone. Four tested mixed products (PMID 31627309, 34791771, 32017646, 18625073) and were left out.",
-  "PubMed: acerola names AND (randomized OR crossover OR volunteers OR participants OR patients). 28 records.",
-  "PubMed: acerola AND (children OR elderly OR anemia), 14 records; AND bioavailability, 8; AND iron absorption, none",
-  "PubMed: acerola AND (latex OR allergy OR anaphylaxis). Disconfirming, for safety. Three records.",
-  "PubMed: acerola AND (oxalate OR nephropathy OR kidney stone). Disconfirming, for safety. None.",
-  "PubMed: acerola AND (toxicity OR genotoxic OR mutagenic), 12 records; AND (cadmium OR lead OR heavy metals), 2, neither a survey; AND (pesticide OR residue), 20, none on pesticide levels in products",
-  "PubMed: acerola AND (light OR photodegradation OR transparent bottle), 23 records; AND (high pressure OR HPP), 8. Disconfirming, for stability.",
-  "PubMed: acerola AND (bread OR biscuit OR cookie OR bar OR extruded). Four records, none a dry snack with juice powder.",
-  "PubMed: (ascorbic acid OR vitamin C) AND (extrusion OR baking) AND (retention OR loss). Used for the snack brief because no acerola test exists.",
-  "PubMed: acerola AND (taste OR sensory OR consumer acceptance), 30 records; AND (volatile OR aroma), 17",
-  "Europe PMC: acerola in EFSA Journal. Eleven records, none about acerola as a food.",
-  "DOAJ: acerola with storage, vitamin C, sensory, nectar, smoothie and carbonated. No carbonated paper.",
-  "OpenAlex: carbonated acerola drink. One dissertation (UNESP, 2002), read in full.",
-  "OpenAlex: acerola high pressure, light, extruded snack, cereal bar. A 2020 UFRRJ thesis on pressure-treated cashew apple, acerola and melon juice could not be opened.",
-  "21 CFR 101.30, 101.9 and 73.250; 40 CFR 180.41. The fruit juice color rule, 73.250, covers use as a color only.",
+  "PubMed: acerola (249 records)",
+  "PubMed: \"Malpighia emarginata\" (102 records)",
+  "PubMed: (acerola OR \"Malpighia emarginata\" OR \"Malpighia glabra\" OR \"Barbados cherry\" OR \"West Indian cherry\") AND (randomized controlled trial[pt] OR clinical trial[pt]) (5 records. One tested acerola juice alone. Four tested mixed products and were left out, PMID 31627309, 34791771, 32017646 and 18625073)",
+  "PubMed: acerola AND (randomized OR crossover OR volunteers OR participants OR patients) (20 records)",
+  "PubMed: acerola AND (children OR elderly OR anemia) (13 records)",
+  "PubMed: acerola AND bioavailability (6 records)",
+  "PubMed: acerola AND \"iron absorption\" (0 records)",
+  "A 2026 review with a structured search (PMC13258599) lists the same two adult studies used here",
+  "PubMed: acerola AND (\"vitamin C\" OR \"ascorbic acid\") AND (stability OR degradation OR storage) (55 records)",
+  "PubMed, disconfirming for stability: acerola AND (light OR photodegradation OR \"transparent bottle\") (23 records)",
+  "PubMed, disconfirming for stability: acerola AND (\"high pressure\" OR HPP OR HHP) (7 records, one on pressure-treated juice)",
+  "PubMed: acerola AND (soda OR carbonated OR \"soft drink\") (5 records, none a soda test)",
+  "PubMed: acerola AND (bread OR biscuit OR cookie OR bar OR extruded) (4 records, none a dry snack made with juice powder)",
+  "PubMed: (\"ascorbic acid\" OR \"vitamin C\") AND extrusion AND retention AND (snack OR extrudate OR cereal) (7 records, read because no acerola snack test exists)",
+  "PubMed: (\"ascorbic acid\" OR \"vitamin C\") AND (bread OR biscuit OR cookie OR cracker) AND baking AND retention (3 records)",
+  "PubMed: acerola AND (taste OR sensory OR \"consumer acceptance\") (30 records)",
+  "PubMed: acerola AND (volatile OR aroma) (17 records)",
+  "PubMed, disconfirming for safety: acerola AND (latex OR allergy OR anaphylaxis) (3 records)",
+  "PubMed, disconfirming for safety: acerola AND (oxalate OR nephropathy OR \"kidney stone\") (0 records)",
+  "PubMed, disconfirming for safety: acerola AND (toxicity OR genotoxic OR mutagenic) (18 records)",
+  "PubMed, disconfirming for safety: acerola AND (cadmium OR \"heavy metals\") (2 records, neither a survey of products)",
+  "PubMed, disconfirming for safety: acerola AND (pesticide OR residue) (20 records, none on pesticide levels in products)",
+  "Europe PMC: acerola AND JOURNAL:\"EFSA Journal\" (11 records, none about acerola as a food)",
+  "DOAJ: acerola with storage, vitamin C, sensory, nectar, smoothie and carbonated. No paper on a carbonated drink.",
+  "OpenAlex: carbonated acerola drink. One dissertation (UNESP, 2002).",
+  "OpenAlex: acerola with high pressure, light, extruded snack and cereal bar. A 2020 UFRRJ thesis on pressure-treated cashew apple, acerola and melon juice could not be opened.",
+  "21 CFR 101.30, 101.9 and 73.250, and 40 CFR 180.41. The fruit juice color rule, 73.250, covers use as a color only.",
   "FDA GRAS notices (17 Dec 2026) and Substances Added to Food: no acerola entry",
   "EU novel food catalogue: could not be opened",
   "IBGE Agricultural Census 2017, table 6955, acerola, Brazil and Pernambuco",

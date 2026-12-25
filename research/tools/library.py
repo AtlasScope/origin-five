@@ -5,7 +5,7 @@ Papers are looked up in Europe PMC and Crossref, which also report retractions, 
 and expressions of concern. Everything else keeps the title the researcher wrote.
 Run after the records change: LIT_CACHE=... library.py
 """
-import glob, json, os, re, sys, time
+import glob, json, os, re, sys, time, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lit
@@ -13,11 +13,22 @@ import lit
 HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
 
+RELINK = json.load(open(os.path.join(HERE, 'relinks.json'), encoding='utf8'))
+
+
+def secure(url):
+    """Prefer the encrypted page when the site has one."""
+    if not url.startswith('http://'): return url
+    try: urllib.request.urlopen(urllib.request.Request('https' + url[4:], headers={'User-Agent': 'Mozilla/5.0 (compatible; literature-tool)'}), timeout=25).close(); return 'https' + url[4:]
+    except Exception: return url
+
+
 def link(ref, m=None):
     """The page a reader should land on."""
+    if ref in RELINK: return RELINK[ref]
     if ref.startswith('cfr:'): t, s = ref[4:].split('/'); return f'https://www.ecfr.gov/current/title-{t}/section-{s}'
     if ref.startswith('grn:'): return f'https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id={ref[4:]}'
-    if ref.startswith('http'): return ref
+    if ref.startswith('http'): return secure(ref)
     m = m or {}
     if m.get('pmcid'): return f"https://pmc.ncbi.nlm.nih.gov/articles/{m['pmcid']}/"
     if m.get('doi'): return f"https://doi.org/{m['doi']}"

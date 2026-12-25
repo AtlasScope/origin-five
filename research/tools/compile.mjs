@@ -172,7 +172,7 @@ function methodFor(reviews) {
 }
 
 export function compile() {
-  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), color = read(join(R, 'color.json'), {})
+  const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), teases = read(join(R, 'teases.json'), {}), color = read(join(R, 'color.json'), {})
   const files = {}, plants = [], seen = new Set(), reviews = [], more = {}; let claims = 0
   for (const { id } of ROSTER) {
     const p = join(R, 'plants', `${id}.json`); if (!existsSync(p)) continue
@@ -188,7 +188,7 @@ export function compile() {
     more[id] = Object.fromEntries(BRIEFS.map((b) => [b, rec.briefs[b] && { objection: curl(rec.briefs[b].objection.text), pilot: curl(rec.briefs[b].pilot), look: x.bench[b]?.look ? { hex: x.bench[b].look.hex, word: x.bench[b].look.word, basis: x.bench[b].look.basis } : null }]))
     if (review) reviews.push(review)
     files[`plants/${id}.json`] = typeset(x); claims += Object.keys(x.claims).length; Object.values(x.sources).forEach((s) => seen.add(s.ref))
-    plants.push({ id, hook: curl(rec.hook.text), labels, gate: Object.fromEntries(BRIEFS.map((b) => [b, gateFor(rec, b)])), cells: by,
+    plants.push({ id, hook: curl(rec.hook.text), tease: curl(teases[id] ?? rec.hook.text), labels, gate: Object.fromEntries(BRIEFS.map((b) => [b, gateFor(rec, b)])), cells: by,
       use: Object.fromEntries(BRIEFS.map((b) => { const u = rec.briefs[b]; return [b, u ? { form: rec.forms.find((f) => f.id === u.form)?.label ?? u.form, amount: u.use.amount, basis: u.use.basis, job: curl(u.job) } : null] })),
       counts: { claims: Object.keys(x.claims).length, sources: Object.keys(x.sources).length, trials: rec.human.length, changes: review?.changes.length ?? 0 } })
   }
@@ -219,6 +219,7 @@ if (import.meta.url === pathToFileURL(process.argv[1] ?? '').href) {
   const files = compile(), check = process.argv.includes('--check'); let stale = 0
   mkdirSync(join(OUT, 'plants'), { recursive: true })
   for (const [name, data] of Object.entries(files)) { const text = JSON.stringify(data) + '\n', p = join(OUT, name); if (check) { if (!existsSync(p) || readFileSync(p, 'utf8') !== text) { stale++; console.log('stale:', name) } } else writeFileSync(p, text) }
+  const blank = Object.entries(files).filter(([n]) => n.startsWith('plants/')).flatMap(([n, x]) => Object.values(x.sources).filter((s) => !s.url).map((s) => `${n.slice(7, -5)} ${s.ref}`)); if (blank.length) console.log(`${blank.length} sources have no link yet. Run research/tools/library.py: ${blank.slice(0, 4).join(', ')}${blank.length > 4 ? ' ...' : ''}`)
   const extra = readdirSync(join(OUT, 'plants')).filter((f) => !files[`plants/${f}`]); if (extra.length) console.log('not from a record:', extra.join(', '))
   console.log(`${files['index.json'].plants.length} exhibits, ${files['index.json'].totals.claims} cited statements, ${files['index.json'].totals.sources} sources${check ? `, ${stale} stale` : ''}`)
   if (check && (stale || extra.length)) process.exit(1)

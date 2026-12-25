@@ -71,11 +71,11 @@ def leaf(pts, width, prof, top, under, roll=lambda t: 0 * t, fold=0.10, wave=0.0
 GLINT = unit(unit([-0.9, 0.95, 1.25]) + np.array([0, 0, 1.0]))
 
 
-def glint(m, size=9.0, soft=6.0, color='#fff4e0', amt=0.9, spare=False):
-    """Leave the paper almost bare where a polished surface faces the light, as a colorist would."""
+def glint(m, size=9.0, soft=6.0, color='#fff4e0', amt=0.9, spare=False, lit=None):
+    """Leave the paper almost bare where a polished surface faces the light, as a colorist would. lit(points) is 1 in light, 0 in shade."""
     m = dict(m); v, f = m['v'], m['f']; n = np.zeros_like(v); q = np.cross(v[f[:, 2]] - v[f[:, 0]], v[f[:, 3]] - v[f[:, 1]])
     for k in range(4): np.add.at(n, f[:, k], q)
-    n = unit(n); n = n * np.sign(((v - v.mean(0)) * n).sum(1).mean()); d = np.degrees(np.arccos(clamp(n @ GLINT, -1, 1))) + 2.2 * noise(v, 5.0); m['c'] = mix(m['c'], ink(color), amt * smooth(size + soft, size, d) * (smooth(0.03, 0.12, m['c'].mean(-1)) if spare else 1)); return m
+    n = unit(n); n = n * np.sign(((v - v.mean(0)) * n).sum(1).mean()); d = np.degrees(np.arccos(clamp(n @ GLINT, -1, 1))) + 2.2 * noise(v, 5.0); m['c'] = mix(m['c'], ink(color), amt * smooth(size + soft, size, d) * (smooth(0.03, 0.12, m['c'].mean(-1)) if spare else 1) * (lit(v) if lit else 1)); return m
 
 
 # ---------------------------------------------------------------- berries
@@ -100,15 +100,26 @@ def layout():
         d = X[:, None] - line[None]; m = np.linalg.norm(d, axis=-1); k = m.argmin(1); near = d[np.arange(n), k]; md = m.min(1)[:, None]; u = near / md; X = X + u * np.maximum(0.195 + sup(u, np.arange(n))[:, None] - md, 0) * 0.6
         d = X[:, None] - near_[None]; along = (d * ax[:, None]).sum(-1); q = np.sqrt((along / (H[:, :1] + 0.03)) ** 2 + np.maximum((d ** 2).sum(-1) - along ** 2, 0) / (H[:, 1:] + 0.03) ** 2); w = np.maximum(1 - q, 0); X = X + (unit(d) * w[..., None]).sum(1) / (w.sum(1)[:, None] + 1e-9) * w.max(1)[:, None] * H[:, 1:] * 0.5
         pull = X - A; far = np.linalg.norm(pull, axis=1, keepdims=True); X = X - pull / far * np.maximum(far - H[:, :1] - S[:, None], 0) * 0.10; X[:, 2] += np.maximum(sup(np.tile([0, 0, 1.0], (n, 1)), np.arange(n)) + 0.01 - X[:, 2], 0)
-    loose = [((2.50, -3.10), 160), ((1.55, -3.74), 28), ((2.92, -3.96), -58)]
+    loose = [((2.52, -2.98), 160), ((1.36, -4.02), 24), ((2.96, -3.88), -58)]
     out = [dict(x=X[i], ax=ax[i], a=H[i, 0], b=H[i, 1], at=A[i], k=i) for i in range(n)]
     for j, (p, g) in enumerate(loose): g = math.radians(g); out.append(dict(x=np.array([p[0], p[1], 0.350]), ax=np.array([math.cos(g), math.sin(g), 0.10]), a=0.46, b=0.352, at=None, k=n + j))
     for i, b in enumerate(out):  # neighbors on the page never share a tag, so every berry keeps its contour
         used = {c['tag'] for c in out[:i] if np.linalg.norm(c['x'][:2] - b['x'][:2]) < c['a'] + b['a'] + 0.05}; b['tag'] = next(q for q in range(12) if q not in used)
-    top = np.array([b['x'] + GLINT * b['b'] for b in out]); L = unit([-0.9, 0.95, 1.25])
-    for i, b in enumerate(out):  # no highlight where another berry stands in the light
-        d = np.array([c['x'] for c in out]) - top[i]; s = d @ L; miss = np.linalg.norm(d - s[:, None] * L, axis=1); e = wall - top[i]; q = e @ L; b['lit'] = not (any((s > 0.05) & (miss < 0.37) & (np.arange(len(out)) != i)) or any((q > 0.1) & (np.linalg.norm(e - q[:, None] * L, axis=1) < 0.16)))
+    for b in out:  # a highlight belongs only where nothing else stands in the light
+        M = b['a'] ** 2 * np.outer(b['ax'], b['ax']) + b['b'] ** 2 * (np.eye(3) - np.outer(b['ax'], b['ax'])); e1 = unit(np.cross(GLINT, [0, 1.0, 0])); e2 = np.cross(GLINT, e1); N = np.array([GLINT] + [unit(GLINT + g * (math.cos(q) * e1 + math.sin(q) * e2)) for g in (0.12, 0.24) for q in np.arange(8) * TAU / 8])
+        b['walls'] = wall; b['lit'] = sunlit(b['x'] + (N @ M) / np.sqrt(((N @ M) * N).sum(1))[:, None], b['k'], out).mean() > 0.62
     return out
+
+
+def sunlit(P, k, bs):
+    """1 where a ray from P toward the light clears every berry but k, every leaf and every thorn."""
+    L = unit([-0.9, 0.95, 1.25]); ok = np.ones(len(P))
+    for c in bs:
+        if c['k'] == k: continue
+        A = np.eye(3) / c['b'] ** 2 - (1 / c['b'] ** 2 - 1 / c['a'] ** 2) * np.outer(c['ax'], c['ax']); o = P - c['x']; qa = L @ A @ L; qb = o @ A @ L; qc = ((o @ A) * o).sum(1) - 1; D = qb ** 2 - qa * qc; ok[(D > 0) & (-qb + np.sqrt(np.maximum(D, 0)) > 0.02 * qa)] = 0
+    near = bs[0]['walls'] if 'walls' in bs[0] else np.zeros((0, 3))
+    for w in range(0, len(P), 4000): e = near[None] - P[w:w + 4000, None]; q = e @ L; ok[w:w + 4000] *= ~((q > 0.12) & (np.linalg.norm(e - q[..., None] * L, axis=-1) < 0.11)).any(1)
+    return ok
 
 
 def skin_color(k):
@@ -125,7 +136,7 @@ def dimple(a):
     return lambda P, ang, t: 0.010 * fbm(P + a * 31, 3.0, 2) - 0.018 * np.exp(-((t - 0.935) / 0.022) ** 2) + 0.004 * np.cos(ang * 7) * smooth(0.80, 0.93, t)
 
 
-def whole_berry(b, n=112): m = move(lathe(egg(b['a'], b['b'], 0.09), n, n, skin_color(b['k']), dimple(b['a']), tag=f"berry{b['tag']}", gloss=0.72), axes(b['ax']), b['x']); return glint(m, spare=True) if b['lit'] else m
+def whole_berry(b, n=112): m = move(lathe(egg(b['a'], b['b'], 0.09), n, n, skin_color(b['k']), dimple(b['a']), tag=f"berry{b['tag']}", gloss=0.72), axes(b['ax']), b['x']); return glint(m, spare=True, lit=lambda P: sunlit(P, b['k'], layout())) if b['lit'] else m
 
 
 def seed(L=0.44, W=0.245, H=0.20, tag='seed'):
@@ -140,14 +151,13 @@ def cut_berry(b, with_seed=True):
     a, w, k = b['a'], b['b'], b['k']; r = np.random.default_rng(k + 400); o = r.random(3) * 30; sa, sb, sx = 0.50 * a, 0.375 * w, 0.02 * r.normal() * a
     def pit(x, y): return np.sqrt(((x - sx) / sa) ** 2 + (y / sb) ** 2)
     def parts(x, y):
-        P = np.stack([x, y, 0 * x], -1) + o; ang = np.arctan2(y / w, (x - sx) / a); d = pit(x, y); rho = np.sqrt((x / a) ** 2 + (y / w) ** 2); c, q = np.cos(ang), np.sin(ang)
-        return P, d, rho, noise(np.stack([c * 5.5, q * 5.5, d * 0.45 + k], -1)), noise(np.stack([c * 13, q * 13, d * 0.8 + k], -1), 1, 4)
+        P = np.stack([x, y, 0 * x], -1) + o; rho = np.sqrt((x / a) ** 2 + (y / w) ** 2); return P, pit(x, y) + 0.035 * noise(P, 7), rho, fbm(P, 3.2, 3), worley(P, 15, 5)
     def face(x, y, q, t):
-        P, d, rho, s1, s2 = parts(x, y); f, g, i = worley(P, 17, 5)
-        c = pins(clamp(rho + 0.10 * s1), [(0, '#ffd672'), (0.55, '#fdc04a'), (0.80, '#fba62c'), (0.92, '#f38a16'), (0.97, '#e0700c'), (1, '#c95b08')]); c = mix(c, ink('#ffe9a8'), clamp(0.42 * smooth(0.10, 0.60, s1) + 0.30 * smooth(0.25, 0.6, s2)) * smooth(0.93, 0.70, rho)); c = mix(c, ink('#f0901f'), 0.30 * smooth(0.0, -0.5, s1) * smooth(0.96, 0.8, rho)); c = mix(c, ink('#ffe7a0'), 0.35 * smooth(0.30, 0.12, f) * smooth(0.95, 0.85, rho))
-        c = mix(c, ink('#fff3d2'), 0.9 * np.exp(-((d - 1.07) / 0.055) ** 2)); return mix(c, ink('#c07a2e'), smooth(1.0, 0.92, d))
+        P, d, rho, m, (f, g, i) = parts(x, y); sac = smooth(0.40, 0.10, f)
+        c = pins(clamp(rho + 0.16 * m), [(0, '#ffcf62'), (0.50, '#feba44'), (0.78, '#fa9f28'), (0.91, '#f28514'), (0.97, '#e0700c'), (1, '#c95b08')]); c = mix(c, ink('#ffe3a0'), 0.38 * sac * (0.35 + 0.65 * i) * smooth(0.97, 0.80, rho)); c = mix(c, ink('#ee8c1c'), 0.42 * smooth(0.10, 0.0, g - f) * smooth(0.98, 0.85, rho) * smooth(1.05, 1.3, d))
+        c = mix(c, ink('#fff0cc'), 0.85 * np.exp(-((d - 1.07) / 0.055) ** 2)); return mix(c, ink('#c07a2e'), smooth(1.0, 0.92, d))
     def height(x, y, q, t):
-        P, d, rho, s1, s2 = parts(x, y); f, g, i = worley(P, 17, 5); return (0.020 * (0.5 - f) + 0.007 * s1 + 0.004 * s2) * smooth(1.0, 0.88, rho) * smooth(1.02, 1.25, d) - 0.026 * smooth(0.88, 1.0, rho) - (0.045 if with_seed else 0.11) * smooth(1.03, 0.72, d) + 0.010 * np.exp(-((d - 1.07) / 0.06) ** 2)
+        P, d, rho, m, (f, g, i) = parts(x, y); return (0.026 * (0.5 - f) + 0.012 * m) * smooth(1.0, 0.88, rho) * smooth(1.02, 1.25, d) - 0.026 * smooth(0.88, 1.0, rho) - (0.045 if with_seed else 0.11) * smooth(1.03, 0.72, d) + 0.010 * np.exp(-((d - 1.07) / 0.06) ** 2)
     m = half_lathe(egg(a, w, 0.09), face, height, 130, 80, skin_color(k), dimple(a), tag=f"berry{b['tag']}", face_tag=f"berry{b['tag']}", nr=140, gloss=0.66); R = axes(b['ax']); out = [move(q, R, b['x']) for q in m]
     if with_seed: out.append(glint(move(seed(1.94 * sa, 1.90 * sb, 1.5 * sb), R @ rot(20 + 50 * r.random(), 0, 0), b['x'] + R @ np.array([sx, 0, 0.022])), 4, 5, '#e2c39a', 0.7))
     return out
@@ -179,9 +189,9 @@ def twig():
     rad = lambda t: (0.178 - 0.066 * smooth(0.1, 0.85, t)) * clamp((1.0 - t) / 0.20) ** 0.80 + 0.007 + sum(0.022 * np.exp(-((t - k) / 0.010) ** 2) for k in kn)
     def relief(s, a, t): f, g = bark(s, a, t); return (0.010 * f - 0.014 * smooth(0.22, 0.52, g)) * smooth(1.0, 0.85, t)
     def wood(u, a, P): return mix(pins(clamp(u + 0.05 * np.sin(a * 9)), [(0, '#a8794c'), (0.14, '#c79d68'), (0.22, '#ecdcb4'), (0.55, '#e3cf9f'), (0.86, '#d9c08c'), (0.92, '#8e7a55'), (1, '#6b5a48')]), ink('#c3a874'), 0.35 * smooth(0.6, 1, np.cos(u * 40)))
-    out = stem(TWIG, rad, bark_color, relief, 460, 56, slant=0.24, wood=wood, tag='twig', gloss=0.15)
+    out = stem(TWIG, rad, bark_color, relief, 460, 56, slant=0.40, wood=wood, tag='twig', gloss=0.15)
     cs = spl(TWIG)
-    for k, (t, ang, L, r) in enumerate([(0.362, 152, 2.00, 0.095), (0.728, -6, 1.75, 0.085), (0.800, 141, 1.35, 0.072), (0.052, 160, 1.15, 0.075)]):
+    for k, (t, ang, L, r) in enumerate([(0.362, 152, 2.00, 0.095), (0.728, 13, 1.80, 0.085), (0.800, 141, 1.35, 0.072), (0.052, 160, 1.15, 0.075)]):
         c = cs(t); d = np.array([math.cos(math.radians(ang)), math.sin(math.radians(ang)), 0.06]); q = np.array([-d[1], d[0], 0]); p = [c, c + d * L * 0.45 + q * 0.035, c + d * L + q * -0.05]
         out += stem(p, lambda t, r=r, L=L: r * (1 - t) ** 0.75 + 0.007 + 0.055 * np.exp(-(t * L / 0.12) ** 2), lambda s, a, t, P: mix(pins(clamp(t + 0.2 * fbm(P, 4, 3)), [(0, '#a79a8a'), (0.55, '#bda685'), (0.85, '#93694a'), (1, '#5a4030')]), ink('#e0d6c4'), 0.35 * smooth(0.1, 0.5, noise(P, 7))), None, 130, 26, tag=f'thorn{k % 2}', gloss=0.3)
     return out
@@ -202,9 +212,9 @@ def silver(k):
 def leaves():
     """(t on the twig, heading, length, width, bend in degrees, z at base, middle and tip, roll at base and tip)"""
     cs = spl(TWIG); out = []
-    rows = [(0.075, 10, 2.95, 0.46, -30, 0.50, 0.62, 0.26, -8, 22), (0.13, 170, 2.70, 0.45, -36, 0.45, 0.60, 0.30, 8, -24), (0.25, -2, 3.45, 0.48, 46, 0.40, 0.58, 0.34, -8, 30), (0.28, 157, 3.05, 0.48, -26, 0.45, 0.66, 0.42, 8, 128), (0.395, 126, 3.25, 0.48, 36, 0.70, 0.80, 0.34, 8, 30), (0.375, 2, 3.20, 0.50, 34, 0.80, 1.00, 0.44, -12, -26),
-            (0.50, 166, 3.20, 0.50, -46, 0.40, 0.64, 0.40, 10, -18), (0.55, 32, 3.85, 0.50, -30, 0.42, 0.60, 0.42, -6, 142), (0.62, 110, 3.75, 0.49, 40, 0.45, 0.62, 0.34, 10, 34), (0.665, 60, 2.75, 0.47, -52, 0.40, 0.60, 0.34, -12, -28), (0.725, 152, 2.80, 0.44, -36, 0.95, 1.10, 0.60, 10, 24),
-            (0.765, 24, 1.95, 0.38, 44, 0.80, 1.00, 0.62, -8, -30), (0.835, 96, 1.65, 0.34, 34, 0.86, 1.00, 0.78, 8, 36), (0.385, -54, 2.95, 0.46, 36, 1.06, 2.05, 1.10, -12, 20)]
+    rows = [(0.13, 170, 2.80, 0.45, -36, 0.45, 0.60, 0.30, 8, -24), (0.25, -2, 3.45, 0.48, 46, 0.40, 0.58, 0.34, -8, 30), (0.28, 158, 3.20, 0.46, -28, 0.45, 0.66, 0.42, 158, 196), (0.395, 126, 3.35, 0.48, 36, 0.70, 0.80, 0.34, 8, 30), (0.375, 2, 3.30, 0.50, 34, 0.80, 1.00, 0.44, -12, -26),
+            (0.50, 166, 3.20, 0.50, -46, 0.40, 0.64, 0.40, 10, -18), (0.55, 32, 3.85, 0.48, -30, 0.42, 0.60, 0.42, 200, 168), (0.62, 110, 3.75, 0.49, 40, 0.45, 0.62, 0.34, 10, 34), (0.665, 60, 2.75, 0.47, -52, 0.40, 0.60, 0.34, -12, -28), (0.725, 152, 2.80, 0.44, -36, 0.95, 1.10, 0.60, 10, 24),
+            (0.765, 24, 1.95, 0.38, 44, 0.80, 1.00, 0.62, -8, -30), (0.835, 96, 1.65, 0.34, 34, 0.86, 1.00, 0.78, 8, 36), (0.385, -52, 3.15, 0.47, 34, 1.06, 1.66, 0.50, -12, 18)]
     for k, (t, h, L, w, bend, z0, z1, z2, r0, r1) in enumerate(rows):
         c = cs(t); u = np.linspace(0, 1, 9); g = np.radians(h + bend * (u - 0.35)); d = np.stack([np.cos(g), np.sin(g)], 1); xy = np.concatenate([[[0, 0]], np.cumsum((d[1:] + d[:-1]) / 2 * L / 8, axis=0)]) + c[:2]; z = np.where(u <= 0.5, z0 + (z1 - z0) * np.sin(clamp(u * 2) * math.pi / 2), z1 + (z2 - z1) * (1 - np.cos(clamp(u * 2 - 1) * math.pi / 2)))
         top, under = silver(k); out.append(leaf(np.column_stack([xy, z]), w, LANCE, top, under, lambda t, a=r0, b=r1: a + (b - a) * smooth(0.05, 1.0, t), 0.15, 0.02, seed=k * 3.7, tag=f'leaf{k % 5}', gloss=0.30))

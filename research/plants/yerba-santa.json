@@ -3,7 +3,7 @@
  "id": "yerba-santa",
  "common": "Yerba santa",
  "scientific": "Eriodictyon californicum (Hook. & Arn.) Torr.",
- "family": "Namaceae",
+ "family": "Boraginaceae",
  "foodPart": "Leaf extract",
  "hook": {
   "text": "In 1887 a syrup of this sticky leaf was widely used to hide the bitterness of quinine. FDA still lists the plant as a natural flavor, with no numeric limit.",
@@ -15,6 +15,7 @@
  "summary": {
   "text": "A sticky evergreen shrub of California and Oregon. Its leaf holds flavanones that blunt some bitter tastes, caffeine among them. The proof is for purified compounds at about 100 mg per liter of water. Flavor chemists found that crude leaf extracts had off-flavors and lacked the effect.",
   "claims": [
+   "us-shrub",
    "ley-caf",
    "fle",
    "rei-lack"
@@ -92,9 +93,9 @@
    "lat": 44.03,
    "lon": -116.96,
    "kind": "cultivated",
-   "text": "A research planting, not a farm. Ten seed lots from wild California plants went into the field in June 2024 and were cut in October.",
+   "text": "A research planting, not a farm. Ten seed lots from wild California plants went into the field in June 2024 and were cut that October.",
    "claims": [
-    "sh-hide",
+    "sh-lots",
     "sh-field"
    ]
   }
@@ -125,7 +126,7 @@
   },
   {
    "place": "US pharmacies, 1887 to 1970",
-   "text": "Pharmacists mixed the leaf into a syrup that hid the taste of quinine. The National Formulary of 1906 gave the recipe. The 1970 edition still listed the extract as a flavor.",
+   "text": "Pharmacists mixed the leaf into a syrup that hid the taste of quinine. The National Formulary of 1906 gave the recipe, and the 1970 edition still listed the extract as a flavor.",
    "claims": [
     "ro-syrup",
     "nf-syrup",
@@ -134,7 +135,7 @@
   },
   {
    "place": "Chumash, southern California",
-   "text": "Chumash healers use yerba santa too, but the source names other species, E. crassifolium and E. trichocalyx. FDA does not list those two.",
+   "text": "Chumash healers used yerba santa too, for breathing. The source names other species, E. crassifolium and E. trichocalyx. FDA's flavor list names only E. californicum.",
    "claims": [
     "chum",
     "cfr-row"
@@ -144,7 +145,7 @@
  "compounds": [
   {
    "name": "Homoeriodictyol",
-   "job": "The main bitter masker. All ten seed lots tested held 26 to 61 mg per gram of dry leaf.",
+   "job": "The main bitter masker. All ten seed lots tested held 26 to 61 mg per gram of dry leafy tops.",
    "pubchemCid": 73635,
    "signature": true,
    "claims": [
@@ -164,7 +165,7 @@
   },
   {
    "name": "Eriodictyol",
-   "job": "Softens caffeine. It also masked guaifenesin, where homoeriodictyol failed.",
+   "job": "Softens caffeine. It also masked guaifenesin, a cough medicine, where homoeriodictyol failed.",
    "pubchemCid": 440735,
    "signature": true,
    "claims": [
@@ -175,7 +176,7 @@
   },
   {
    "name": "Eriolic acid C",
-   "job": "Can reach 15% of the dry leaf. It takes sterubin's place in one plant type. Its own taste was not reported.",
+   "job": "Reached 15% of the dry leafy tops. It takes sterubin's place in one plant type. We found no report of its own taste.",
    "pubchemCid": null,
    "signature": true,
    "claims": [
@@ -194,8 +195,18 @@
    ]
   },
   {
+   "name": "Hesperetin",
+   "job": "Better known from citrus. It masked guaifenesin too. The leafy tops held 9 to 26 mg per gram.",
+   "pubchemCid": 72281,
+   "signature": false,
+   "claims": [
+    "bel-alt",
+    "sh-hesp"
+   ]
+  },
+  {
    "name": "Rosmarinic acid",
-   "job": "Another large phenolic in the leaf, at 22 to 53 mg per gram. Its effect on taste here was not reported.",
+   "job": "A large share of the leaf, at 22 to 53 mg per gram. We found no test of its effect on taste here.",
    "pubchemCid": 5281792,
    "signature": false,
    "claims": [
@@ -209,12 +220,12 @@
    "what": "Homoeriodictyol",
    "min": 25.92,
    "max": 61.47,
-   "form": "dried leaf and tops, first field harvest",
+   "form": "leafy tops, first field harvest",
    "subject": "whole food",
    "typical": null,
    "unit": "mg/g",
    "basis": "dry",
-   "n": "10 seed lots",
+   "n": "10 seed lots, 5 of each plant type",
    "method": "Methanol extract, UHPLC with diode array",
    "year": 2026,
    "claims": [
@@ -226,12 +237,12 @@
    "what": "Sterubin",
    "min": 0,
    "max": 71.8,
-   "form": "dried leaf and tops, first field harvest",
+   "form": "leafy tops, first field harvest",
    "subject": "whole food",
    "typical": null,
    "unit": "mg/g",
    "basis": "dry",
-   "n": "10 seed lots",
+   "n": "10 seed lots, 5 of each plant type",
    "method": "Methanol extract, UHPLC with diode array",
    "year": 2026,
    "claims": [
@@ -243,12 +254,12 @@
    "what": "Eriolic acid C",
    "min": 0.67,
    "max": 151.96,
-   "form": "dried leaf and tops, first field harvest",
+   "form": "leafy tops, first field harvest",
    "subject": "whole food",
    "typical": null,
    "unit": "mg/g",
    "basis": "dry",
-   "n": "10 seed lots",
+   "n": "10 seed lots, 5 of each plant type",
    "method": "Methanol extract, UHPLC with diode array",
    "year": 2026,
    "claims": [
@@ -260,12 +271,12 @@
    "what": "Eriodictyol",
    "min": 7.92,
    "max": 18.82,
-   "form": "dried leaf and tops, first field harvest",
+   "form": "leafy tops, first field harvest",
    "subject": "whole food",
    "typical": null,
    "unit": "mg/g",
    "basis": "dry",
-   "n": "10 seed lots",
+   "n": "10 seed lots, 5 of each plant type",
    "method": "Methanol extract, UHPLC with diode array",
    "year": 2026,
    "claims": [
@@ -277,12 +288,12 @@
    "what": "Rosmarinic acid",
    "min": 21.99,
    "max": 52.94,
-   "form": "dried leaf and tops, first field harvest",
+   "form": "leafy tops, first field harvest",
    "subject": "whole food",
    "typical": null,
    "unit": "mg/g",
    "basis": "dry",
-   "n": "10 seed lots",
+   "n": "10 seed lots, 5 of each plant type",
    "method": "Methanol extract, UHPLC with diode array",
    "year": 2026,
    "claims": [
@@ -302,7 +313,8 @@
    "method": "Ethyl acetate extraction, alkali precipitation (patent)",
    "year": 2004,
    "claims": [
-    "pat-yield"
+    "pat-lo",
+    "pat-hi"
    ]
   },
   {
@@ -351,7 +363,8 @@
    "year": 1965,
    "claims": [
     "fema-65",
-    "fema-how"
+    "fema-one",
+    "fema-soda"
    ]
   },
   {
@@ -368,7 +381,7 @@
    "year": 1965,
    "claims": [
     "fema-65",
-    "fema-how"
+    "fema-one"
    ]
   },
   {
@@ -391,7 +404,7 @@
  "behavior": {
   "color": [
    {
-    "text": "Water and alkali pull a dark brown color from the leaf. The 1887 paper called this coloring power its \"most remarkable property.\" A crude extract could tint a clear drink.",
+    "text": "In 1887, water run through the leaves came out dark brown and somewhat bitter. A crude extract could tint a clear drink. We found no color readings.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -400,6 +413,14 @@
    }
   ],
   "taste": [
+   {
+    "text": "The leaf itself is bitter. The 1970 National Formulary describes \"a balsamic, bitter taste which becomes sweetish and slightly acrid.\"",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "nf-taste"
+    ]
+   },
    {
     "text": "Crude extract: flavor chemists described extracts of two yerba santa species as bitter, herbal, medicinal, phenolic or astringent, and lacking in bitter masking.",
     "subject": "extract",
@@ -425,13 +446,15 @@
     ]
    },
    {
-    "text": "It is not a general blocker. The salt did nothing for bitter linoleic acid emulsions. At 100 ppm, homoeriodictyol also failed to mask guaifenesin, a cough medicine, in 25 to 31 trained tasters.",
+    "text": "It is not a general blocker. The salt did nothing for bitter linoleic acid emulsions. At 100 ppm, homoeriodictyol also failed to mask guaifenesin, a cough medicine. That panel of 25 to 31 worked at Symrise, which holds a masking patent.",
     "subject": "extract",
     "level": "sensory",
     "claims": [
      "ley-range",
      "bel-null",
-     "bel-alt"
+     "bel-n",
+     "bel-own",
+     "pat-own"
     ]
    },
    {
@@ -444,7 +467,7 @@
     ]
    },
    {
-    "text": "When California yerba santa extract was split into fractions, its masking compounds still worked. The active parts are present, but the whole extract hides them.",
+    "text": "When California yerba santa extract was split into fractions, its masking compounds still worked. So the active parts are in the leaf, even though whole extracts were reported to lack the effect.",
     "subject": "extract",
     "level": "sensory",
     "claims": [
@@ -500,7 +523,7 @@
   ],
   "processing": [
    {
-    "text": "Alcohol is the traditional solvent. The official 1970 extract used four parts alcohol to one part water.",
+    "text": "Alcohol is the traditional solvent. The official 1970 extract used four parts alcohol to one part water, by volume.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -508,7 +531,16 @@
     ]
    },
    {
-    "text": "The old quinine trick may have been chemistry, not taste. Rother reported that the leaf resin bound quinine into an insoluble salt. That may not carry over to other bitter compounds.",
+    "text": "The old quinine syrup was not leaf alone. The 1906 recipe held 32 mL of leaf extract and 800 g of sugar per liter, plus an alkali and spice oils. That is over 1,000 times the 25 ppm reported for drinks in 1965.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "nf-recipe",
+     "fema-65"
+    ]
+   },
+   {
+    "text": "Part of the old trick may be chemistry, not taste. Rother reported that the leaf resin bound quinine into an insoluble salt, and that stronger acids broke it apart. It may not carry over to an acidic drink.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -525,14 +557,16 @@
    "design": "Randomized, triple-masked, placebo-controlled, parallel groups",
    "n": 49,
    "population": "24 overweight and 25 obese women, mean age 47.5",
-   "dose": "400 mg a day of dry leaf extract, in two capsules",
+   "dose": "400 mg a day of dry extract, in two capsules",
    "duration": "12 weeks",
-   "outcome": "Body weight, body fat, leptin",
+   "outcome": "Body weight and body fat",
    "result": "mixed",
    "text": "Body weight, the registered main outcome, and body fat fell against placebo in the obese women (P = .042 and .044). The abstract gives no result for the whole group. The company Mibelle sponsored the trial. We read only the abstract and registry entry.",
    "claims": [
     "mod-res",
-    "nct"
+    "nct-who",
+    "nct-design",
+    "nct-dose"
    ]
   },
   {
@@ -557,13 +591,15 @@
    "n": 15,
    "population": "Women with gynecological cancer receiving carboplatin",
    "dose": "30 mg homoeriodictyol sodium salt in 20 mL water, rinsed",
-   "duration": "Single rinse",
+   "duration": "One 30-second rinse",
    "outcome": "Bitterness of a caffeine solution",
    "result": "favorable",
-   "text": "Caffeine tasted about 58% less bitter after the rinse. The patients had no placebo rinse, though an earlier test in healthy volunteers did. The rinse held 1.5 g per liter, 15 times the level used in earlier taste tests.",
+   "text": "Caffeine tasted about 58% less bitter after the rinse (95% range, 36 to 80%). The patients had no placebo rinse, though an earlier test in healthy volunteers did. The rinse held 1.5 g per liter, about 15 times the level in earlier taste tests.",
    "claims": [
     "zeh-res",
+    "zeh-n",
     "zeh-dose",
+    "zeh-plac",
     "fle"
    ]
   }
@@ -572,7 +608,7 @@
  "safety": [
   {
    "topic": "Reviewed only at tiny doses",
-   "text": "In 2022 the WHO and FAO expert committee JECFA had no safety concern about the purified salt at its estimated intake, 360 micrograms a day. A 360 mL drink at the tested 100 mg per liter would hold 36 mg, which is 100 times more.",
+   "text": "JECFA, a WHO and FAO expert committee, had no safety concern about the purified salt at an estimated 360 micrograms a day. Its screening limit was 540. A 360 mL drink at the tested 100 mg per liter would hold 36,000 micrograms.",
    "severity": "limit",
    "claims": [
     "jec-safe",
@@ -589,8 +625,8 @@
    ]
   },
   {
-   "topic": "Medicines",
-   "text": "In a test tube, homoeriodictyol blocked the human enzyme CYP1B1 at a low concentration (half blocked at 0.24 micromolar). We found no study of interactions in people.",
+   "topic": "Enzyme effect in a test tube",
+   "text": "Homoeriodictyol blocked the human enzyme CYP1B1 at a low concentration (half blocked at 0.24 micromolar). We found no study of interactions with medicines in people.",
    "severity": "watch",
    "claims": [
     "doo"
@@ -605,8 +641,8 @@
    ]
   },
   {
-   "topic": "Related flavanone in rats",
-   "text": "In a 90-day rat study of eriodictyol, the highest doses fed, 968 and 983 mg per kg of body weight a day, caused no harm. JECFA leaned on this study for related flavanones.",
+   "topic": "Eriodictyol in rats",
+   "text": "In a 90-day rat study of eriodictyol, JECFA found no adverse effect at the highest doses, 968 and 983 mg per kg of body weight a day. This is one compound from the leaf, not the leaf extract.",
    "severity": "note",
    "claims": [
     "jec-rat"
@@ -620,7 +656,7 @@
    "use": "Natural flavor in food. The rule names no food types and sets no number for this plant. The flavor must be used at the lowest amount that works.",
    "status": "listed",
    "cite": "21 CFR 172.510",
-   "text": "The table lists Eriodictyon californicum by name and leaves its limitations cell blank. Fluid and solid extracts are allowed forms. This covers flavor use only. As we read it, it is not clearance for a functional dose, and it does not name other yerba santa species.",
+   "text": "The table lists Eriodictyon californicum and leaves its limitations cell blank. Fluid and solid extracts are allowed forms. It covers flavor use. FDA defines a substance that changes taste without adding its own as a flavor enhancer, so ask counsel before claiming a masking use.",
    "briefs": [
     "sparkling",
     "smoothie",
@@ -628,7 +664,8 @@
    ],
    "claims": [
     "cfr-row",
-    "cfr-use"
+    "cfr-use",
+    "cfr-enh"
    ]
   },
   {
@@ -674,7 +711,8 @@
    "text": "The EU list includes the purified sodium salt and shows no restriction of use. Good manufacturing practice applies. This entry covers the pure compound, not the leaf extract.",
    "briefs": [],
    "claims": [
-    "eu-hed"
+    "eu-hed",
+    "eu-note"
    ]
   }
  ],
@@ -699,7 +737,7 @@
    ]
   },
   {
-   "text": "Chemistry depends on the plant. One type averages 58 mg of sterubin per gram of dry leaf. The other averages 0.2 mg and is loaded with eriolic acid C instead. Plants kept their type when grown from seed at a new site.",
+   "text": "Chemistry depends on the plant. One type averaged 58 mg of sterubin per gram of dry tops. The other averaged 0.2 mg and was loaded with eriolic acid C instead. Plants kept their type when grown from seed at a new site.",
    "claims": [
     "sh-type",
     "sh-keep"
@@ -715,12 +753,13 @@
   {
    "text": "The masking dose needs real leaf. The patent recovers salt equal to 1.8 to 2.5% of the dry herb. At that yield, 36 mg for one 360 mL drink takes about 1.4 to 2 g of dry leaf.",
    "claims": [
-    "pat-yield",
+    "pat-lo",
+    "pat-hi",
     "fle"
    ]
   },
   {
-   "text": "The purified salt barely registers in trade data. JECFA's table shows 0.1 kg a year for the USA and none for Europe.",
+   "text": "The purified salt barely registers in trade data. JECFA's table shows 0.1 kg a year for the USA and none for Europe. At 36 mg a can, that is about 2,800 cans.",
    "claims": [
     "jec-table"
    ]
@@ -728,7 +767,8 @@
   {
    "text": "Symrise, a flavor company, holds a US patent that claims drinks, milk products and snacks with these maskers. Google Patents shows it active until January 30, 2027. Ask a patent lawyer before launch.",
    "claims": [
-    "pat-own"
+    "pat-own",
+    "pat-claim"
    ]
   },
   {
@@ -763,7 +803,7 @@
     "text": "25 ppm was the maximum one flavor firm reported for drinks in a 1965 trade survey. That is 9 mg a can. FDA sets no number. We found no recipe that uses it to mask bitterness.",
     "claims": [
      "fema-65",
-     "fema-how"
+     "fema-one"
     ]
    },
    "function": {
@@ -811,7 +851,8 @@
     "text": "The same 25 ppm drink level, which gives 6 mg in 240 mL. The 1965 survey covered mainly soft drinks. We found no smoothie recipe.",
     "claims": [
      "fema-65",
-     "fema-how"
+     "fema-one",
+     "fema-soda"
     ]
    },
    "function": {
@@ -828,7 +869,7 @@
     "claims": []
    },
    "handling": {
-    "text": "Likely the easiest of the three, since a thick, cloudy drink hides haze. The resin still needs to be dissolved in alcohol or another carrier first, because water alone turned it milky. This is our inference from old extract work.",
+    "text": "Likely the easiest of the three, since a thick, cloudy drink hides haze. The resin still has to arrive dissolved, in alcohol for example, because water turned an alcohol extract milky. This is our inference from old extract work.",
     "grade": "D",
     "claims": [
      "ro-milk",
@@ -854,7 +895,7 @@
     "text": "400 ppm was the maximum one flavor firm reported for baked goods in a 1965 trade survey. That is 12 mg in 30 g, before any baking loss. FDA sets no number.",
     "claims": [
      "fema-65",
-     "fema-how"
+     "fema-one"
     ]
    },
    "function": {
@@ -878,18 +919,23 @@
     ]
    },
    "objection": {
-    "text": "Salt, sugar and seasoning are already on the line and already hide bitterness. This adds a wild-harvested leaf with a medicinal taste to do the same job.",
+    "text": "Food makers already cut bitterness with sugar and salt, and both are on the line. This adds a wild-harvested leaf with a medicinal taste to do the same job.",
     "claims": [
+     "jff-usual",
      "mrh-wild",
      "rei-lack"
     ]
    },
-   "alternative": "Salt, a little sugar, or a cocoa or spice seasoning.",
+   "alternative": "Salt, a little sugar, or a cocoa or spice seasoning. Salt failed on olive leaf bitterness in a smoothie test, so taste it first.",
    "pilot": "After baking at 160 °C, do tasters rate a chickpea cracker with 400 ppm leaf extract as less bitter than the same cracker without it?"
   },
   "notes": {}
  },
  "unknowns": [
+  {
+   "text": "Whether FDA would count bitterness masking by this extract as flavor use.",
+   "settle": "A written opinion from a food lawyer, or FDA's answer to a direct question."
+  },
   {
    "text": "Whether any yerba santa leaf extract sold today masks bitterness in a finished food or drink.",
    "settle": "A blind panel on the finished product, with the extract dosed by its measured homoeriodictyol content."
@@ -934,6 +980,12 @@
    "at": "101.22(a)(3)",
    "level": "regulatory"
   },
+  "cfr-enh": {
+   "source": "s-cfr170",
+   "quote": "Flavor enhancers : Substances added to supplement, enhance, or modify the original taste and/or aroma of a food, without imparting a characteristic taste or aroma of its own",
+   "at": "170.3(o)(11)",
+   "level": "regulatory"
+  },
   "fda-hed": {
    "source": "s-fda-hed",
    "quote": "HOMOERIODICTYOL, SODIUM SALT … FLAVOR ENHANCER",
@@ -946,39 +998,51 @@
    "at": "Entry 3118; the columns are beverages, ices, candy and baked goods, in ppm",
    "level": "market"
   },
-  "fema-how": {
+  "fema-soda": {
    "source": "s-fema3",
-   "quote": "\"Beverages\"-- includes … primarily soft drinks, but also some … one report, the figure \"1\" in paren … theses appears with the reported maxi",
+   "quote": "\"Beverages\"-- includes … primarily soft drinks, but also some",
+   "at": "General interpretations",
+   "level": "market"
+  },
+  "fema-one": {
+   "source": "s-fema3",
+   "quote": "one report, the figure \"1\" in paren … theses appears with the reported maxi … mum use level",
    "at": "General interpretations",
    "level": "market"
   },
   "fema-05": {
    "source": "s-fema22",
-   "quote": "Average usual use levels (ppm)/average maximum use levels (ppm) for new FEMA GRAS … Homoeriodictyol, … 4228 … Baked goods … 200/500 … Beverages … 100/800 … (nonalcoholic) … Snack foods … 100/500",
-   "at": "Table 2, column 4228",
+   "quote": "Average Usual Use Levels/Average Maximum Use Levels … Homoeriodictyol, … 4228 … Baked goods … 200/500 … Beverages … 100/800 … (nonalcoholic) … Snack foods … 100/500",
+   "at": "Table 2, page 58, column 4228, in ppm. Checked on the page image",
    "level": "market"
   },
   "eu-hed": {
    "source": "s-eu",
-   "quote": "The use of flavouring substances is permitted in accordance with good manufacturing practices unless specific restriction is given in this column … 16.083 … sodium salt … 462631-45-4 … EFSA",
-   "at": "Annex I, Part A: note on column 7, and entry 16.083",
+   "quote": "16.083 … sodium salt … 462631-45-4 … EFSA",
+   "at": "Annex I, Part A, Table 1, entry 16.083. The restrictions column is empty",
+   "level": "regulatory"
+  },
+  "eu-note": {
+   "source": "s-eu",
+   "quote": "The use of flavouring substances is permitted in accordance with good manufacturing practices unless specific restriction is given in this column",
+   "at": "Annex I, Part A, note on column 7",
    "level": "regulatory"
   },
   "jec-table": {
    "source": "s-jecfa",
-   "quote": "(±)-Homoeriodictyol, sodium salt (2256) … 360 … USA 0.1 0.01 0.000 2 … (±)-Naringenin (2257)",
-   "at": "Table 2: exposure of 360 micrograms a day; latest annual volume of 0.1 kg for the USA",
+   "quote": "(±)-Homoeriodictyol, sodium salt (2256) 360 6 +e Europe 0 0 0 Japan ND ND ND Latin America 0 0 0 USA 0.1 0.01 0.000 2",
+   "at": "Table 2: 360 micrograms a day by the SPET method; the first number after each region is kilograms a year",
    "level": "regulatory"
   },
   "jec-safe": {
    "source": "s-jecfa",
-   "quote": "flavouring agent No. 2256 would not pose a safety concern at the currently estimated level of dietary exposure",
-   "at": "Conclusion on No. 2256",
+   "quote": "is below the threshold of toxicological concern (i.e. 540 μg/person per day). The Committee therefore concluded that flavouring agent No. 2256 would not pose a safety concern at the currently estimated level of dietary exposure",
+   "at": "Step 4, conclusion on No. 2256",
    "level": "regulatory"
   },
   "jec-rat": {
    "source": "s-jecfa",
-   "quote": "90 days as 968 mg/kg bw per day for males and 983 mg/kg bw per day for females",
+   "quote": "The Committee identified NOAELs for eriodictyol in the diet for 90 days as 968 mg/kg bw per day for males and 983 mg/kg bw per day for females, corresponding to the highest levels tested",
    "at": "Eriodictyol, 90-day study",
    "level": "animal"
   },
@@ -1030,6 +1094,12 @@
    "at": "Abstract",
    "level": "sensory"
   },
+  "jff-usual": {
+   "source": "s-gau-jff",
+   "quote": "Current strategies for decreasing the bitterness of conventional foods often involve the addition of sucrose and sodium chloride",
+   "at": "Abstract",
+   "level": "sensory"
+  },
   "jfs": {
    "source": "s-gau-jfs",
    "quote": "bitterness and astringency were most effectively reduced by ternary solutions containing CYCLO + REB or CYCLO + SUC",
@@ -1050,8 +1120,20 @@
   },
   "bel-null": {
    "source": "s-bel",
-   "quote": "to a panel of 25–31 trained volunteers … homoeriodictyol did not mask the bitter response induced by guaifenesin, neither in the HGT-1 cell model, nor in the sensory trial",
-   "at": "Figure 10 and Discussion",
+   "quote": "homoeriodictyol did not mask the bitter response induced by guaifenesin, neither in the HGT-1 cell model, nor in the sensory trial",
+   "at": "Discussion",
+   "level": "sensory"
+  },
+  "bel-n": {
+   "source": "s-bel",
+   "quote": "homoeriodictyol (100 ppm), phyllodulcin (7 ppm) and hesperitin (100 ppm)) and their mixtures to a panel of 25–31 trained volunteers",
+   "at": "Figure 10",
+   "level": "sensory"
+  },
+  "bel-own": {
+   "source": "s-bel",
+   "quote": "The sensory trials were performed by the employees of Symrise AG",
+   "at": "Conflicts of interest",
    "level": "sensory"
   },
   "fle": {
@@ -1074,8 +1156,14 @@
   },
   "sh-erio": {
    "source": "s-shock",
-   "quote": "Eriodictyol | 7.92 | 18.82 | 11.55",
-   "at": "Table 3, mg per g dry plant material",
+   "quote": "Eriodictyol | 7.92 | 18.82",
+   "at": "Table 3, mg per g dry plant material, lowest and highest of ten",
+   "level": "composition"
+  },
+  "sh-hesp": {
+   "source": "s-shock",
+   "quote": "Hesperetin | 9.26 | 26.32",
+   "at": "Table 3, mg per g dry plant material, lowest and highest of ten",
    "level": "composition"
   },
   "sh-type": {
@@ -1090,16 +1178,22 @@
    "at": "Conclusions",
    "level": "composition"
   },
+  "sh-lots": {
+   "source": "s-shock",
+   "quote": "seeds from five distinct accessions known to be rich in eriolic acid C (A1–A5) and seeds from five distinct accessions … sterubin (B1–B5) were obtained from chapparal habitats in western California",
+   "at": "Section 4.2",
+   "level": "process"
+  },
   "sh-hide": {
    "source": "s-shock",
-   "quote": "were obtained from chapparal habitats in western California; the precise locations of these plants are not revealed in order to protect the critical populations from overexploitation",
-   "at": "Section 4.1",
+   "quote": "the precise locations of these plants are not revealed in order to protect the critical populations from overexploitation",
+   "at": "Section 4.2",
    "level": "market"
   },
   "sh-field": {
    "source": "s-shock",
-   "quote": "transplanted in early June 2024 to a silt loam field in Ontario, Oregon … were harvested from cultivated plants on 24 and 28 October 2024",
-   "at": "Section 4.1",
+   "quote": "transplanted in early June 2024 to a silt loam field in Ontario, Oregon … The plant tops (up to 20 cm foliage, post-flowering) were harvested from cultivated plants on 24 and 28 October 2024",
+   "at": "Section 4.2",
    "level": "process"
   },
   "sh-tox": {
@@ -1114,10 +1208,16 @@
    "at": "Example 3",
    "level": "process"
   },
-  "pat-yield": {
+  "pat-lo": {
    "source": "s-pat-proc",
-   "quote": "1.8% mass yield, based on the plant material … this corresponds to a mass yield of 2.5%, based on the plant material",
-   "at": "Examples 4 and 5",
+   "quote": "Yield: 3.64 g, 1.8% mass yield, based on the plant material (HPLC 100%)",
+   "at": "Example 4",
+   "level": "process"
+  },
+  "pat-hi": {
+   "source": "s-pat-proc",
+   "quote": "Extrapolated, this corresponds to a mass yield of 2.5%, based on the plant material",
+   "at": "Example 5",
    "level": "process"
   },
   "pat-spp": {
@@ -1134,13 +1234,19 @@
   },
   "pat-own": {
    "source": "s-pat-use",
-   "quote": "Active, expires 2027-01-30 … Symrise AG … 0.000001% by weight to 10% by weight … non-alcoholic beverages, instant drinks, meat products, cereal products, milk products, snack items",
-   "at": "Status line, assignee and claim 1",
+   "quote": "Active, expires 2027-01-30 … Current Assignee … Symrise AG",
+   "at": "Status shown by Google Patents, which calls it an assumption",
+   "level": "market"
+  },
+  "pat-claim": {
+   "source": "s-pat-use",
+   "quote": "wherein said preparation comprises 0.000001% by weight to 10% by weight … non-alcoholic beverages, instant drinks, meat products, cereal products, milk products, snack items",
+   "at": "Claim 1",
    "level": "market"
   },
   "mod-res": {
    "source": "s-mod",
-   "quote": "obtained from 24 overweight and 25 obese women (mean: 47.5 years), demonstrated a reduced body weight (P = .042) and body fat (P = .044), and by trend reduced leptin levels (P = .065) in women with obesity after Santa herba consumption compared to placebo",
+   "quote": "obtained from 24 overweight and 25 obese women (mean: 47.5 years), demonstrated a reduced body weight (P = .042) and body fat (P = .044) … in women with obesity after Santa herba consumption compared to placebo",
    "at": "Abstract",
    "level": "human"
   },
@@ -1150,10 +1256,22 @@
    "at": "Abstract",
    "level": "composition"
   },
-  "nct": {
+  "nct-who": {
    "source": "s-nct",
-   "quote": "Mibelle AG … INDUSTRY … 400 mg/day. 2 capsules/day … \"primaryOutcomes\":[{\"measure\":\"Body weight\"",
-   "at": "Sponsor, intervention and primary outcome fields",
+   "quote": "\"leadSponsor\":{\"name\":\"Mibelle AG\",\"class\":\"INDUSTRY\"}",
+   "at": "Sponsor field",
+   "level": "human"
+  },
+  "nct-design": {
+   "source": "s-nct",
+   "quote": "\"allocation\":\"RANDOMIZED\",\"interventionModel\":\"PARALLEL\",\"primaryPurpose\":\"BASIC_SCIENCE\",\"maskingInfo\":{\"masking\":\"TRIPLE\"",
+   "at": "Design fields",
+   "level": "human"
+  },
+  "nct-dose": {
+   "source": "s-nct",
+   "quote": "Santa herba dry extract; 400 mg/day. 2 capsules/day … \"primaryOutcomes\":[{\"measure\":\"Body weight\",\"description\":\"electronic scale\",\"timeFrame\":\"day 85\"}]",
+   "at": "Intervention and primary outcome fields",
    "level": "human"
   },
   "hoch": {
@@ -1162,15 +1280,27 @@
    "at": "Abstract",
    "level": "human"
   },
+  "zeh-n": {
+   "source": "s-zeh",
+   "quote": "gynecological cancer treated with carboplatin (1–6 doses; 3-week interval regimen",
+   "at": "Results; the group was 15 people",
+   "level": "human"
+  },
   "zeh-res": {
    "source": "s-zeh",
-   "quote": "in patients receiving carboplatin (n = 15) … about 58.3% less intense … a placebo control was included only in the pre-testing with healthy participants",
-   "at": "Abstract, Results and Discussion",
+   "quote": "patients perceived the bitterness of caffeine solution (0.5 g/L) to be about 58.3% less intense (95% CI of mean: − 80.2 to − 36.4%)",
+   "at": "Results",
+   "level": "human"
+  },
+  "zeh-plac": {
+   "source": "s-zeh",
+   "quote": "a placebo control was included only in the pre-testing with healthy participants, but not in the single-blind evaluation of the Na-HED solution in patients",
+   "at": "Discussion",
    "level": "human"
   },
   "zeh-dose": {
    "source": "s-zeh",
-   "quote": "30 mg Na-HED in 20 mL water",
+   "quote": "Non-chemo-naïve patients (n = 15) … rinsing the mouth for 30 s with a Na-HED solution (30 mg Na-HED in 20 mL water",
    "at": "Methods",
    "level": "human"
   },
@@ -1194,7 +1324,7 @@
   },
   "ro-bind": {
    "source": "s-rother",
-   "quote": "These, when merged with quinium salts generate by double decomposition an ordinarily insoluble quinium-resin salt",
+   "quote": "These, when merged with quinium salts generate by double decomposition an ordinarily insoluble quinium-resin salt. This compound is promptly decomposed by the stronger acids",
    "at": "Page 225",
    "level": "process"
   },
@@ -1206,8 +1336,8 @@
   },
   "ro-color": {
    "source": "s-rother",
-   "quote": "tinctorial power of this body is its most remarkable property",
-   "at": "Page 226",
+   "quote": "a moderately dark brown colored and somewhat bitter percolate",
+   "at": "Page 225, leaves run through with water",
    "level": "process"
   },
   "nf-syrup": {
@@ -1215,6 +1345,12 @@
    "quote": "This preparation is chiefly intended as a vehicle, for disguising the taste of quinine or of other bitter substances",
    "at": "Aromatic Syrup of Eriodictyon",
    "level": "history"
+  },
+  "nf-recipe": {
+   "source": "s-nf06",
+   "quote": "Aromatic Syrup of Yerba Santa … Fluidextract of Eriodictyon … Solution of Potassium Hydroxide … Oil of Lemon … Oil of Cloves … Sugar … 32 Cc. … 800 Gm. … 1000 Cc.",
+   "at": "Aromatic Syrup of Eriodictyon. The 1970 edition, page 272, gives the same 32 mL and 800 g per liter",
+   "level": "process"
   },
   "nf-ext": {
    "source": "s-nf13",
@@ -1236,9 +1372,15 @@
   },
   "us-padres": {
    "source": "s-usda",
-   "quote": "that they gave it the name Yerba Santa, meaning holy … plant. Yerba Santa was introduced to the Spanish … Padres at Mission San Antonio de Padua by the … Salinan tribe and it became one of three major … medicinal herbs used at the mission",
+   "quote": "name Yerba Santa, meaning holy … plant. Yerba Santa was introduced to the Spanish … Padres at Mission San Antonio de Padua by the … Salinan tribe and it became one of three major … medicinal herbs used at the mission",
    "at": "Uses, ethnobotanic",
    "level": "history"
+  },
+  "us-shrub": {
+   "source": "s-usda",
+   "quote": "Santa is a perennial evergreen shrub (5 to 22 dm) … native to California and Oregon. The stems are black … glutinous upper surface. The leaves are dark green",
+   "at": "Description",
+   "level": "composition"
   },
   "us-range": {
    "source": "s-usda",
@@ -1290,6 +1432,13 @@
    "ref": "cfr:21/101.22",
    "read": "full text",
    "title": "21 CFR 101.22 Foods; labeling of spices, flavorings, colorings and chemical preservatives",
+   "year": 2026
+  },
+  "s-cfr170": {
+   "type": "regulation",
+   "ref": "cfr:21/170.3",
+   "read": "page",
+   "title": "21 CFR 170.3 Definitions",
    "year": 2026
   },
   "s-fda-hed": {
