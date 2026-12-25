@@ -4,7 +4,7 @@ from atelier import *
 from scipy.interpolate import PchipInterpolator as curve
 FRAME = (0.0, -0.06, 4.7, 1.15)
 LEAN, FOOT = rot(0, 0, -8), np.array([-0.42, -0.95, 0.44])  # the head leans to the right; FOOT is where the stalk enters it
-FRONT, BACK = 0.75, 0.05  # depth of the head is flattened toward the paper, the far side more
+FRONT, BACK = 0.75, 0.025  # depth of the head is flattened toward the paper, the far side more
 WING = curve([0, 0.10, 0.25, 0.45, 0.60, 0.71, 0.81, 0.89, 0.95, 1], [0.13, 0.25, 0.52, 0.88, 1.0, 0.93, 0.69, 0.41, 0.18, 0.01])  # outer edge of the winged keel, base to tip
 KEEL = curve([0, 0.08, 0.25, 0.46, 0.60, 0.74, 0.86, 0.94, 1], [0.11, 0.20, 0.43, 0.63, 0.65, 0.52, 0.29, 0.12, 0.0])  # the fold where the wing leaves the body, marked by a green line
 SEED = curve([0, 0.05, 0.14, 0.28, 0.46, 0.64, 0.80, 0.92, 1], [0.10, 0.42, 0.72, 0.94, 1.0, 0.86, 0.55, 0.22, 0.02])
@@ -99,7 +99,7 @@ def seat(s, phi, roll=0.0):
 
 RING = [(t, -1) for t in (0.0, 0.12, 0.28, 0.45, 0.615, 0.77, 0.90)] + [(t, 1) for t in (0.02, 0.185, 0.355, 0.525, 0.69, 0.84, 1.0)]  # spikelets lying in the plane of the cut, from the foot up on either side
 
-ORDER = '422223223122113223123224123123142123223123124223123102123223123123223123102123323123123223123123123343422023223123123123123122123223124123123323122122'  # depth of each spikelet, 0 to 4, solved so that no scale cuts through its neighbor
+ORDER = '422223223122113223123224123123142123223123124223123102123223123123223123102123323123123223123123123343422023223123123123123122123223124123123323122222'  # depth of each spikelet, 0 to 4, solved so that no scale cuts through its neighbor
 NUDGE = {31: (0.028, 0.009), 65: (0.024, -0.005), 99: (0.009, 0), 100: (-0.005, -0.094), 134: (-0.038, 0.009), 147: (-0.014, -0.009)}  # front scales moved so that both views share one outline
 
 
@@ -111,17 +111,17 @@ def head(cut):
         t = float(np.interp((k + 0.5) / N, area, s)) + rng.normal() * 0.005; phi = (k * 2.39996 + rng.normal() * 0.07 + math.pi) % TAU - math.pi; size, ripe, roll = rng.uniform(0.92, 1.06) * (0.62 + 0.38 * smooth(0, 0.16, t)), clamp(0.05 + 0.40 * t + rng.normal() * 0.14), rng.normal() * 0.12; near = abs(phi) < math.pi / 2; layer = 0.024 * (int(ORDER[k]) - 2)
         if abs(abs(phi) - math.pi / 2) < 0.30 or t > 0.97 or k == 23 or (cut and near): continue
         B, P = seat(clamp(t), phi, roll); P[0] -= 0.055 * math.sin(phi) ** 7  # the ring alone draws the outline, the same in both views
-        add(spikelet(0.80 * size, 0.41 * size, f'spk{k}', k, ripe, n=(54, 86) if near or cut else (24, 30)), B, P, layer if near else -0.022 + 0.2 * layer, NUDGE.get(k, (0, 0)))
+        add(spikelet(0.80 * size, 0.41 * size, f'spk{k}', k, ripe, n=(54, 86) if near or cut else (24, 30)), B, P, layer if near else -0.018 + 0.15 * layer, NUDGE.get(k, (0, 0)))
     for j, (t, side) in enumerate(RING):
-        a = math.radians(float(TILT_OUT(t)) + 3 * (t > 0.8)) * (t < 1); P = np.array([side * float(R_BASE(t)), 2.52 * t - 0.02 - 0.03 * (t == 1), 0]); B = basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])); z = 0.66 + 0.34 * smooth(0, 0.2, t) - 0.10 * smooth(0.88, 1, t); add(spikelet(0.81 * z, 0.41 * z, f'ring{j}', 50 + j, 0.05 + 0.4 * t, cut), B, P, 0.018 + 0.030 * (1 - t))  # each tip lies over the foot of the next one up
+        a = math.radians(float(TILT_OUT(t)) + 3 * (t > 0.8)) * (t < 1); P = np.array([side * float(R_BASE(t)), 2.52 * t - 0.02 - 0.03 * (t == 1), 0]); B = basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])); z = 0.66 + 0.34 * smooth(0, 0.2, t) - 0.10 * smooth(0.88, 1, t); add(spikelet(0.81 * z, 0.41 * z, f'ring{j}', 50 + j, 0.05 + 0.4 * t, cut), B, P, 0.018 + 0.016 * (1 - t))  # each tip lies over the foot of the next one up
         if cut and t < 0.99: add([tube([(0, max(P[1] - 0.24, 0.04), 0), (P[0] * 0.55, max(P[1] - 0.15, 0.05), 0.01), tuple(P + B[:, 0] * 0.10)], lambda u: 0.028 - 0.008 * u, 50, 14, '#b4ca74', 'branch', gloss=0.2)], np.eye(3), np.zeros(3), -0.020)
     for j, (t, side) in enumerate(((0.045, -1), (0.09, 1))):  # one whole scale behind each side of the foot, where the cut ones stand apart
-        a = math.radians(float(TILT_OUT(t))); add(spikelet(0.68, 0.40, f'skirt{j}', 90 + j, 0.1), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * float(R_BASE(t)), 2.52 * t - 0.02, 0]), -0.012)
-    add([ellipsoid((-0.02, 0.105, -0.05), (0.20, 0.145, 0.05), None, '#a9bf66', tag='receptacle', gloss=0.2)], np.eye(3), np.zeros(3))  # the short base that every branch leaves from
+        a = math.radians(float(TILT_OUT(t))); add(spikelet(0.68, 0.40, f'skirt{j}', 90 + j, 0.1), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * float(R_BASE(t)), 2.52 * t - 0.02, 0]), 0.004)
+    add([ellipsoid((-0.02, 0.13, -0.05), (0.27, 0.17, 0.05), None, '#a9bf66', tag='receptacle', gloss=0.2)], np.eye(3), np.zeros(3))  # the short base that every branch leaves from
     if cut:
         for j, (t, side) in enumerate([(0.16, 1), (0.10, -1), (0.33, 1), (0.27, -1), (0.50, 1), (0.44, -1), (0.66, 1), (0.60, -1), (0.80, 1), (0.75, -1)]):
             a = math.radians(15 - 6 * t); add(spikelet(0.60, 0.31, f'inner{j}', 80 + j, 0.1, True), basis(np.array([side * math.sin(a), math.cos(a), 0]), np.array([0, 0, 1.0])), np.array([side * (0.15 - 0.05 * t + 0.045 * (t > 0.78)), 2.52 * t - 0.05, 0]), 0.004 + 0.010 * (1 - t))
-        def axis(U, V): k = V * 2 - 1; r = 0.050 - 0.030 * U; axis.k = k; return k * r + 0.010 * np.sin(U * 26), 0.02 + U * 2.52, 0.035 + 0.02 * (1 - k * k)
+        def axis(U, V): k = V * 2 - 1; r = 0.050 - 0.030 * U; axis.k = k; return k * r + 0.010 * np.sin(U * 26), 0.02 + U * 2.52, 0.016 + 0.018 * (1 - k * k)
         add([surface(axis, 260, 18, lambda U, V, P: mix('#f0f2d0', '#7d9f43', smooth(0.45, 0.95, np.abs(axis.k))), tag='axis')], np.eye(3), np.zeros(3))
     return out
 

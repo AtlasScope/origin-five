@@ -45,6 +45,8 @@ export type Exhibit = {
   claims: Record<string, Claim>; sources: Record<string, Source>
   /** One sentence per score, from the raters or from the published rule that computed it. */
   why: Partial<Record<BriefId, Partial<Record<CriterionId, string>>>>
+  /** The claims behind each of those sentences. */
+  cites: Partial<Record<BriefId, Partial<Record<CriterionId, string[]>>>>
   /** Nutrients per serving, doses the evidence speaks about, and the look of the product. */
   bench: Partial<Record<BriefId, BenchData>>
   review: { date: string; claimsChecked: number; sourcesOpened: number; changes: { field: string; was: string; now: string; why: string; severity: string }[]; missed: Said[]; doubt: string; verdict: string } | null

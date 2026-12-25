@@ -219,6 +219,22 @@
    "n": "9 lots"
   },
   {
+   "id": "miraculin-us2",
+   "what": "Miraculin, share of total protein",
+   "form": "Pulp and freeze-dried powder, a second US company",
+   "subject": "whole food",
+   "min": 0.2,
+   "max": 1.2,
+   "typical": null,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "HPLC, averages in the FDA filing",
+   "year": 2020,
+   "claims": [
+    "j-share"
+   ]
+  },
+  {
    "id": "miraculin-eu",
    "what": "Miraculin",
    "form": "Freeze-dried fruit, EU applicant",
@@ -529,7 +545,8 @@
     "subject": "whole food",
     "level": "process",
     "claims": [
-     "h2-brown"
+     "h2-brown",
+     "h2-score"
     ]
    },
    {
@@ -551,8 +568,19 @@
      "h2-score",
      "h2-scale",
      "h2-panel",
+     "h2-dose",
      "h2-half",
      "h2-def"
+    ]
+   },
+   {
+    "text": "A little is enough when it is held in the mouth. Six trained tasters found lemonade sweeter after 80 mg of powder, and the effect was gone within 30 minutes. In another study, 150 to 600 mg worked in lemonade.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "j-six",
+     "j-lemon",
+     "an-dose"
     ]
    },
    {
@@ -564,13 +592,14 @@
     ]
    },
    {
-    "text": "Acid matters most, but it is not the only trigger. In a 2026 panel, sour water went from 0 to 5.1 out of 10 for sweetness. Bitter and salty water also rose, from 0 to 1.5 and 1.9. In a US test, sausage and peanuts changed little.",
+    "text": "Acid is the main trigger, and tests disagree on whether it is the only one. A 2026 panel tasted faint sweetness in bitter and salty water too, 1.5 and 1.9 out of 10, against 5.1 for sour. A US class of 19 found no change in salty or bitter foods.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
      "h2-before",
      "h2-other",
-     "hu-ctrl"
+     "w27-19",
+     "w27-class"
     ]
    },
    {
@@ -586,10 +615,11 @@
   ],
   "solubility": [
    {
-    "text": "Miraculin clings to the pulp. A Benin and France team rinsed dried pulp with plain water, threw the water away, then used 0.5 M salt water to free the protein. At 0.1 M salt the protein did not show up.",
+    "text": "Miraculin clings to the pulp. Most published methods rinse the pulp with plain water first, then use 0.5 M salt water to free the protein. In one test with 0.1 M salt, the protein did not show up.",
     "subject": "whole food",
     "level": "process",
     "claims": [
+     "h1-labs",
      "h2-wash",
      "h1-salt"
     ]
@@ -597,11 +627,12 @@
   ],
   "stability": [
    {
-    "text": "Five minutes of heat is enough. Induced sweetness was 7.1 out of 10 for raw pulp, 5.8 after 45 °C, 3.3 after 50 °C and 0.1 after 60 °C.",
+    "text": "Five minutes of heat can end the effect. Induced sweetness was 7.1 out of 10 for raw pulp, 5.8 after 45 °C, 3.3 after 50 °C and 0.1 after 60 °C. A US company also reports a significant loss in pulp after 30 minutes at 65 °C.",
     "subject": "whole food",
     "level": "sensory",
     "claims": [
-     "h2-score"
+     "h2-score",
+     "j-pulp65"
     ]
    },
    {
@@ -640,6 +671,14 @@
      "fil-week52",
      "fil-store"
     ]
+   },
+   {
+    "text": "Light and warmth did little to the dry powder. A second US company found it stable after 63 days at 40 °C, with no significant change between light and dark storage.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "j-40"
+    ]
    }
   ],
   "processing": [
@@ -654,11 +693,12 @@
     ]
    },
    {
-    "text": "One filing disagrees on dry heat. It says purified, dry miraculin protein tolerates 60 to 120 °C. The same filing lists the whole powder as not tested.",
+    "text": "One filing disagrees on dry heat. It says purified, dry miraculin protein tolerates 60 to 120 °C. That product is about 46% salt, added partly to protect it. The filing lists the whole powder as not tested for heat.",
     "subject": "extract",
     "level": "process",
     "claims": [
      "j-dry",
+     "j-salt",
      "j-powder"
     ]
    }
@@ -678,6 +718,8 @@
    "text": "The drink did not change how later sips of citric acid tasted. The company ran this unpublished test for its FDA filing. The text gives no sweetness score for the drink itself.",
    "claims": [
     "fil-panel",
+    "fil-100",
+    "fil-2h",
     "fil-none"
    ]
   },
@@ -741,14 +783,15 @@
    "design": "Placebo-controlled crossover pilot",
    "n": 8,
    "population": "Cancer patients on chemotherapy with taste changes",
-   "dose": "Miracle fruit supplement, amount not in the abstract",
+   "dose": "Six miracle fruits a day, before meals",
    "duration": "2 weeks on each product",
    "outcome": "Self-rated taste of foods",
    "result": "favorable",
-   "text": "All eight reported better taste with the supplement. The abstract does not say what they reported on placebo, and eight people is too few to settle anything.",
+   "text": "All eight reported better taste with the fruit. The abstract does not say what they reported on placebo. An FDA filing says the placebo was dried cranberries, so people could have guessed which was which. Eight is too few to settle anything.",
    "claims": [
     "wi-arms",
-    "wi-all"
+    "wi-all",
+    "w27-cran"
    ]
   },
   {
@@ -764,9 +807,27 @@
    "text": "Liking for plain yogurt rose by 1.54 to 4.26 points on a 9-point scale, the largest gain. Liking for lemonade and pickles fell with every product.",
    "claims": [
     "cg-n",
+    "cg-300",
+    "cg-600",
     "cg-scale",
     "cg-yog",
     "cg-lem"
+   ]
+  },
+  {
+   "subject": "whole food",
+   "controlled": false,
+   "design": "Baseline, then repeat tasting, no placebo",
+   "n": 6,
+   "population": "Trained panelists",
+   "dose": "0.08 g powder held in the mouth for 1 minute, then swallowed",
+   "duration": "30 minutes",
+   "outcome": "Sweetness of lemonade",
+   "result": "favorable",
+   "text": "Lemonade tasted sweeter after the powder and was back to its starting sweetness by 30 minutes. This is the smallest dose we found that worked. The test had six tasters and no placebo.",
+   "claims": [
+    "j-six",
+    "j-lemon"
    ]
   }
  ],
@@ -774,7 +835,7 @@
  "safety": [
   {
    "topic": "Peanut allergy",
-   "text": "The dried fruit tested positive in a peanut allergen test, and EFSA says cross-reactivity exists. The EU still asked for no peanut label, judging a reaction unlikely in real life. Blood from 4 peanut-allergic people showed no significant response to it. Tests in people are rare.",
+   "text": "The dried fruit tested positive in a peanut allergen test, and EFSA says cross-reactivity exists. The EU still asked for no peanut label, judging a reaction unlikely in real life. Blood from 4 peanut-allergic people showed no significant response. We found no test in people.",
    "severity": "watch",
    "claims": [
     "ef-peanut",
@@ -793,10 +854,11 @@
   },
   {
    "topic": "Daily limit",
-   "text": "EFSA set 0.7 g of dried fruit a day as the most for adults, as a supplement. One smoothie at the level once proposed to FDA would use all of it.",
+   "text": "EFSA set 0.7 g of dried fruit a day as the most for adults, as a supplement. For body weight, that is 200 times below a dose that did no harm to rats over 90 days. One smoothie at the level once proposed to FDA would use all of it.",
    "severity": "limit",
    "claims": [
     "ef-limit",
+    "ef-rat",
     "w94-use"
    ]
   },
@@ -819,6 +881,15 @@
    ]
   },
   {
+   "topic": "No reports of harm found",
+   "text": "The Florida company told FDA in 2023 that FDA's complaint system held no reports of harm from miracle fruit. EFSA saw no concern in tests for DNA damage.",
+   "severity": "note",
+   "claims": [
+    "fil-faers",
+    "ef-geno"
+   ]
+  },
+  {
    "topic": "Long-term use",
    "text": "EFSA noted a lack of data on whether long use changes taste preference.",
    "severity": "note",
@@ -833,6 +904,8 @@
    "claims": [
     "gut-hit",
     "fil-nm",
+    "fda-level",
+    "w94-use",
     "ef-pepsin"
    ]
   }
@@ -844,7 +917,7 @@
    "use": "Taste modifier in flavored or sweetened bottled water, coconut water and sugar cane drinks, up to 0.005%",
    "status": "other-use",
    "cite": "GRN 1144, Dec 20, 2023, corrected Jan 17, 2024",
-   "text": "FDA had no questions about this powder in these drinks only. A footnote excludes soft drinks. The file never mentions carbonation, and its added limits for heat-treated drinks name still ones. A sparkling citrus drink may count as a soft drink, so we hold it.",
+   "text": "FDA had no questions about this powder in these drinks only. A footnote excludes soft drinks. FDA also says that drinks labeled as containing sparkling water, seltzer or soda water count as soft drinks. So a sparkling citrus drink falls outside this letter.",
    "briefs": [
     "sparkling"
    ],
@@ -853,7 +926,8 @@
     "fda-level",
     "fda-scope",
     "fil-cat",
-    "fil-still"
+    "fda-soft",
+    "cfr-water"
    ]
   },
   {
@@ -862,8 +936,9 @@
    "use": "Any food use of miracle fruit berries, concentrates or extracts",
    "status": "not-permitted",
    "cite": "42 FR 26467, May 24, 1977",
-   "text": "FDA refused GRAS status and ruled the fruit an unapproved food additive. In 2023 it said that ruling does not reach the GRN 1144 powder in its stated drinks. We found nothing that lifts it for smoothies or snacks. This is our reading, not legal advice.",
+   "text": "FDA refused GRAS status and ruled the fruit an unapproved food additive. In 2023 it said that ruling does not reach the GRN 1144 powder in its stated drinks. We found nothing that lifts it for soft drinks, smoothies or snacks. This is our reading, not legal advice.",
    "briefs": [
+    "sparkling",
     "smoothie",
     "snack"
    ],
@@ -879,7 +954,7 @@
    "use": "Up to 6% in water-based drinks, carbonated drinks, juices and fruit smoothies",
    "status": "withdrawn",
    "cite": "GRN 1027, evaluation ceased Dec 2021",
-   "text": "The same Florida company asked for up to 6%, 1,200 times the level in its later notice. FDA said the safety data did not support it. The company asked FDA to stop.",
+   "text": "The same Florida company asked for up to 6%, 1,200 times the level in its later notice. FDA said the safety data did not support it, and the company asked FDA to stop. Its 2023 notice no longer lists carbonated drinks.",
    "briefs": [
     "sparkling",
     "smoothie"
@@ -889,7 +964,8 @@
     "w27-who",
     "w27-why",
     "w27-stop",
-    "fda-level"
+    "fda-level",
+    "fil-cat"
    ]
   },
   {
@@ -1016,7 +1092,7 @@
     ]
    },
    "function": {
-    "text": "No benefit is shown at this level. After 14 tasters drank a sour model soft drink with 50 or 80 ppm, later sips of acid tasted no sweeter. The company says the drink itself turns sweeter but prints no score. In a published lemonade test 150 mg worked, 8 times this serving.",
+    "text": "No benefit is shown at this level. After 14 tasters drank a sour model soft drink with 50 or 80 ppm, later sips of acid tasted no sweeter. The company says the drink itself turns sweeter but prints no score. The least we found to sweeten lemonade is 80 mg held in the mouth, 4 times this serving.",
     "grade": "B",
     "claims": [
      "fil-panel",
@@ -1024,7 +1100,7 @@
      "fil-says",
      "fda-fn1",
      "fil-far",
-     "an-dose"
+     "j-lemon"
     ]
    },
    "stability": {
@@ -1037,19 +1113,22 @@
     ]
    },
    "handling": {
-    "text": "Miraculin clings to the pulp, and labs need salt water to free it. In a drink, some could settle with the solids. That is our inference. We found no published test of haze or sediment. The powder is also red to pink, and FDA says it may count as a color additive.",
+    "text": "Miraculin clings to the pulp, and labs need salt water to free it, so some could settle with the solids. That is our inference. We found no published test of haze or sediment. In a company test, 0.5 g barely moved the pH of lemonade. FDA says the red powder may count as a color additive.",
     "grade": "C",
     "claims": [
-     "h2-wash",
+     "h1-labs",
      "h1-salt",
+     "j-mix-lem",
+     "j-mix-amt",
      "fda-color"
     ]
    },
    "objection": {
-    "text": "At the only level in FDA's letter, the company's own tasters noticed no after-effect. The heat step in this brief would destroy the protein anyway.",
+    "text": "FDA's letter excludes soft drinks, and FDA counts drinks made with sparkling water as soft drinks. So the 1977 ruling against the fruit still applies here. The heat step in this brief would also destroy the protein.",
     "claims": [
-     "fda-level",
-     "fil-none",
+     "fda-scope",
+     "fda-soft",
+     "fda-1977",
      "h2-score"
     ]
    },
@@ -1070,13 +1149,17 @@
     ]
    },
    "function": {
-    "text": "Shown only when the fruit is taken first, not blended in. After a miracle fruit product, 200 US adults liked plain yogurt 1.54 to 4.26 points more on a 9-point scale, with no placebo. They liked lemonade less. We found no test of powder mixed into a smoothie.",
+    "text": "Shown only when the fruit is taken first, not blended in. After a miracle fruit product, 200 US adults liked plain yogurt 1.54 to 4.26 points more on a 9-point scale, with no placebo. They liked lemonade less. One company mixed powder into yogurt and lemonade but published only the pH.",
     "grade": "C",
     "claims": [
      "cg-n",
      "cg-scale",
      "cg-yog",
-     "cg-lem"
+     "cg-lem",
+     "w27-contrary",
+     "j-mix-amt",
+     "j-mix-yog",
+     "j-mix-lem"
     ]
    },
    "stability": {
@@ -1089,12 +1172,15 @@
     ]
    },
    "handling": {
-    "text": "The effect outlasts the drink. Half of it was still there 90 minutes after tasters chewed 2.5 g of pulp, so the next sour food changes too. Labs also need salt water to free the protein from the pulp. We found no test in a thick drink.",
+    "text": "The effect outlasts the drink. Half of it was still there 90 minutes after tasters chewed 2.5 g of pulp, so the next sour food changes too. In a company test, 0.3 g did not change the pH of yogurt. Labs need salt water to free the protein from the pulp. We found no test in a thick drink.",
     "grade": "C",
     "claims": [
      "h2-half",
      "h2-def",
-     "h2-wash",
+     "h2-dose",
+     "j-mix-yog",
+     "j-mix-amt",
+     "h1-labs",
      "h1-salt"
     ]
    },
@@ -1115,7 +1201,7 @@
    "use": {
     "amount": 0.7,
     "basis": "notified use",
-    "text": "0.7 g per serving, from the same withdrawn notice, which named snack bars and granola. We would dust it on after baking. That step is our idea.",
+    "text": "0.7 g per serving, the level in a 2020 FDA notice that was withdrawn in 2021. It named snack bars and granola. We would dust it on after baking. That step is our idea.",
     "claims": [
      "w94-use",
      "w94-foods"
@@ -1132,19 +1218,22 @@
     ]
    },
    "stability": {
-    "text": "Baking would destroy it. Freeze-dried pulp kept 33% of its miraculin after 5 minutes at 70 °C and 23% at 80 °C, far below oven heat. Added later and kept dry it holds up: 89% to 96% was left after a year at 25 °C in sealed pouches.",
+    "text": "Baking would destroy it. Freeze-dried pulp kept 33% of its miraculin after 5 minutes at 70 °C and 23% at 80 °C, far below oven heat. Added later and kept dry it holds up: 89% to 96% was left after a year at 25 °C in sealed pouches. A second company calls it stable after 63 days at 40 °C.",
     "grade": "B",
     "claims": [
      "h1-table",
      "fil-week0",
      "fil-week52",
-     "fil-store"
+     "fil-store",
+     "j-40"
     ]
    },
    "handling": {
-    "text": "It must go on after the oven and stay dry. The one-year test used sealed barrier pouches. The powder is about half sugar, so it could turn sticky in damp air. That is our inference. We found no published test of dusting or caking.",
-    "grade": "D",
+    "text": "It must go on after the oven and stay dry. One company sets storage below 25 °C and 33% humidity. The powder is about half sugar, so it could turn sticky in damp air. That is our inference. We found no published test of dusting or caking.",
+    "grade": "C",
     "claims": [
+     "j-powder",
+     "j-rh",
      "fil-store",
      "fil-sugar"
     ]
@@ -1169,8 +1258,12 @@
    "settle": "A blind test of the finished drink with and without the powder, at a stated pH."
   },
   {
-   "text": "Whether carbonated flavored water counts as a flavored bottled water under FDA's letter. The filing never mentions carbonation.",
-   "settle": "A written answer from FDA, or advice from a food lawyer."
+   "text": "Whether powder mixed into a food sweetens it. Published taste tests give the fruit first. One company blended it into yogurt and lemonade but reported only the pH.",
+   "settle": "A blind taste test of a finished food with the powder blended in."
+  },
+  {
+   "text": "Why the Florida company dropped carbonated drinks. Its 2021 notice listed them and its 2023 notice does not. No document we found says why.",
+   "settle": "Ask the company, or ask FDA in a meeting before filing."
   },
   {
    "text": "How much miraculin a powder really holds. Reports run from 0.05% to 2.1% by three methods, and UK reviewers doubted the method behind the top figure.",
@@ -1193,13 +1286,25 @@
   "fda-level": {
    "source": "s-letter",
    "quote": "at a maximum level of 0.005% in water-based beverages",
-   "at": "Intended use",
+   "at": "Opening paragraph",
    "level": "regulatory"
   },
   "fda-scope": {
    "source": "s-letter",
    "quote": "the intended use in water-based beverages includes products such as sweetened or flavored bottled waters, coconut water, and sugar cane beverage; however, the intended uses exclude soft drinks, sports drinks, and “energy” drinks",
    "at": "Footnote 2",
+   "level": "regulatory"
+  },
+  "fda-soft": {
+   "source": "s-water",
+   "quote": "beverages labeled as containing “sparkling water,” “seltzer water,” “soda water,” “tonic water,” or “club soda” aren’t included as bottled water under the FDA’s regulations. These beverages are instead considered to be soft drinks",
+   "at": "What is bottled water",
+   "level": "regulatory"
+  },
+  "cfr-water": {
+   "source": "s-cfrwater",
+   "quote": "It does not include those food ingredients that are declared in ingredient labeling as “water,” “carbonated water,” “disinfected water,” “filtered water,” “seltzer water,” “soda water,” “sparkling water,” and “tonic water.”",
+   "at": "(a)(1)",
    "level": "regulatory"
   },
   "fda-noq": {
@@ -1235,24 +1340,30 @@
   "fda-made": {
    "source": "s-letter",
    "quote": "The deseeded fruit is pulped and macerated, and the product is then freeze-dried",
-   "at": "Method of manufacture",
+   "at": "Paragraph on manufacture",
    "level": "process"
   },
   "fil-cat": {
    "source": "s-filing",
    "quote": "excludes other beverage products that could be interpreted as water-based beverages, such as soft drinks and sports/energy drinks",
-   "at": "Answer to FDA question 1",
+   "at": "Reply to FDA question 1",
    "level": "regulatory"
-  },
-  "fil-still": {
-   "source": "s-filing",
-   "quote": "heat-resistant mold for high acidic still beverages that are subject to heat treatment",
-   "at": "Section 2.3",
-   "level": "process"
   },
   "fil-panel": {
    "source": "s-filing",
    "quote": "panelists (N=14)",
+   "at": "Section 2.7.4.1",
+   "level": "sensory"
+  },
+  "fil-100": {
+   "source": "s-filing",
+   "quote": "The panelists then consumed 100 ml of the miracle fruit powder … beverage over 2 minutes to approximate typical soft drink consumption behavior",
+   "at": "Section 2.7.4.1",
+   "level": "sensory"
+  },
+  "fil-2h": {
+   "source": "s-filing",
+   "quote": "ratings of citric acid solutions tested immediately and up to 2 hours after tasting",
    "at": "Section 2.7.4.1",
    "level": "sensory"
   },
@@ -1301,13 +1412,13 @@
   "fil-sugar": {
    "source": "s-filing",
    "quote": "Mono-/di-saccharide (%, dry basis) | 51.30 | 51.40",
-   "at": "Section 2.4, % dry basis",
+   "at": "Table 2.4.2.1-2, % dry basis",
    "level": "composition"
   },
   "fil-citric": {
    "source": "s-filing",
    "quote": "Citric acid | 12.8 | 13.8 | 13",
-   "at": "Section 2.4, % dry basis",
+   "at": "Table 2.4.2.1-2, % dry basis",
    "level": "composition"
   },
   "fil-antho": {
@@ -1336,15 +1447,21 @@
   },
   "fil-store": {
    "source": "s-filing",
-   "quote": "60% relative humidity in metalized barrier pouches for 52 weeks",
-   "at": "Section 2.6",
+   "quote": "stored at 25±2°C and 60% relative humidity in metalized barrier pouches for 52 weeks",
+   "at": "Section 2.6 and GRAS panel summary",
    "level": "process"
   },
   "fil-sales": {
    "source": "s-filing",
    "quote": "Historical sales data from Miracle Fruit Farm over 10 years … 19,839,600 fresh fruit, 3,636,000 uses in the powder form",
-   "at": "Section 6.3",
+   "at": "Section 6.1",
    "level": "market"
+  },
+  "fil-faers": {
+   "source": "s-filing",
+   "quote": "there have been no adverse events resulting from consumption of miracle berry, miracle fruit, or miraculin products reported through the U.S. FDA Adverse Event Reporting System",
+   "at": "Section 6.1",
+   "level": "regulatory"
   },
   "fil-pick": {
    "source": "s-filing",
@@ -1376,6 +1493,30 @@
    "at": "Letter, page 1",
    "level": "regulatory"
   },
+  "w27-contrary": {
+   "source": "s-1027f",
+   "quote": "Contrary to the way miracle fruit powder was tested and evaluated in the sensory trials described above, … miracle fruit powder is intended for direct addition to various beverage and fermented",
+   "at": "Section 2.8",
+   "level": "sensory"
+  },
+  "w27-19": {
+   "source": "s-1027f",
+   "quote": "Authors … reported the findings from one semester involving 19 students",
+   "at": "Section 2.8, on Lipatova and Campolattaro 2016",
+   "level": "sensory"
+  },
+  "w27-class": {
+   "source": "s-1027f",
+   "quote": "miracle fruit did not significantly alter the perception … of salty or bitter tastes",
+   "at": "Section 2.8, on Lipatova and Campolattaro 2016",
+   "level": "sensory"
+  },
+  "w27-cran": {
+   "source": "s-1027f",
+   "quote": "Cancer patients (N=8) were provided either control … (dried cranberries) or treatment (6 miracle fruits/day) for 14 days",
+   "at": "Section 2.8, on Wilken and Satiroff 2012",
+   "level": "human"
+  },
   "w94-use": {
    "source": "s-994",
    "quote": "at levels up to 5 g pulp/serving, 0.7 g powder/serving",
@@ -1403,31 +1544,91 @@
   "j-wet": {
    "source": "s-994f",
    "quote": "The taste modification effect was not present after heating above 50°C for 1 hour … miracle fruit protein is denatured at temperatures greater than 50°C in aqueous conditions",
-   "at": "GRAS panel summary, page 2",
+   "at": "Appendix A, stability",
+   "level": "process"
+  },
+  "j-pulp65": {
+   "source": "s-994f",
+   "quote": "effect of miracle fruit pulp was significantly decreased when heated at 65°C for 30 minutes",
+   "at": "Appendix A, stability",
+   "level": "sensory"
+  },
+  "j-40": {
+   "source": "s-994f",
+   "quote": "Miracle fruit powder was demonstrated to be stable after storage … at 40°C for 63 days, and no significant changes in the taste modification effect of miracle fruit powder were … observed following storage in light or dark conditions",
+   "at": "Appendix A, stability",
+   "level": "sensory"
+  },
+  "j-salt": {
+   "source": "s-994f",
+   "quote": "The calculated sodium chloride content was approximately 46% on average … functionality as a bulking agent and a … stabilizer to maintain miraculin function",
+   "at": "Section 2.5.2.3",
+   "level": "composition"
+  },
+  "j-share": {
+   "source": "s-994f",
+   "quote": "average levels of miraculin varies from 0.2 to 1.2% of the total protein in miracle fruit pulp and powder",
+   "at": "Appendix A, composition",
+   "level": "composition"
+  },
+  "j-six": {
+   "source": "s-994f",
+   "quote": "a sensory panel test involving … 6 trained panelists",
+   "at": "Appendix A, technical effect, on Tafazoli 2019",
+   "level": "sensory"
+  },
+  "j-lemon": {
+   "source": "s-994f",
+   "quote": "Miracle fruit powder (0.08 g) was consumed by each panelist and held in the mouth for … 1 minute then swallowed … A significant increase was observed in the perceived sweetness of … lemonade juice, with the effect returning to baseline after 30 minutes",
+   "at": "Appendix A, technical effect, on Tafazoli 2019",
+   "level": "sensory"
+  },
+  "j-mix-amt": {
+   "source": "s-994f",
+   "quote": "The levels of miracle fruit powder ranged from 0.3 g in yogurt and 0.5 g in lemonade samples",
+   "at": "Table 2.7-1, note d",
+   "level": "composition"
+  },
+  "j-mix-lem": {
+   "source": "s-994f",
+   "quote": "Lemonade | 2.77±0.01 | 2.89±0.01 | 2.77±0.01 | 2.76±0.01",
+   "at": "Table 2.7-1, pH: control, protein, pulp, powder",
+   "level": "composition"
+  },
+  "j-mix-yog": {
+   "source": "s-994f",
+   "quote": "Cherry Lemon Yogurt | 4.40±0.01 | 4.41±0.01 | 4.40±0.01 | 4.39±0.01",
+   "at": "Table 2.7-1, pH: control, protein, pulp, powder",
+   "level": "composition"
+  },
+  "j-rh": {
+   "source": "s-994f",
+   "quote": "<33% RH | humidity",
+   "at": "Appendix A, Table 2, powder row, second line",
    "level": "process"
   },
   "j-cold-text": {
    "source": "s-994f",
    "quote": "Miracle fruit protein in aqueous solution was demonstrated to be stable at lower temperatures (4°C) for up to 63 days",
-   "at": "GRAS panel summary, page 2",
+   "at": "Appendix A, stability",
    "level": "process"
   },
   "j-cold-table": {
    "source": "s-994f",
    "quote": "Miraculin Fruit Protein | <5°C | 17",
-   "at": "GRAS panel summary, Table 2, shelf life in days",
+   "at": "Appendix A, Table 2, shelf life in days",
    "level": "process"
   },
   "j-powder": {
    "source": "s-994f",
-   "quote": "Miracle Fruit Powder | 210a,b | NT",
-   "at": "GRAS panel summary, Table 2: heat shock not tested",
+   "quote": "Miracle Fruit Powder | <25°C, | 210a,b | NT | Yes | Yes | Maintain at low relative",
+   "at": "Appendix A, Table 2: storage, days, heat shock (not tested), freeze and thaw, light",
    "level": "process"
   },
   "j-dry": {
    "source": "s-994f",
    "quote": "Miracle fruit protein was demonstrated to be tolerant of heat shock from 60 to 120°C",
-   "at": "GRAS panel summary, page 2",
+   "at": "Appendix A, stability",
    "level": "process"
   },
   "fr77": {
@@ -1484,10 +1685,22 @@
    "at": "Conclusions",
    "level": "regulatory"
   },
+  "ef-rat": {
+   "source": "s-efsa",
+   "quote": "the only dose tested in a 90-day oral toxicity study of 2,000 mg/kg body weight (bw) per day was not associated with adverse effects. By applying an uncertainty factor of 200",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "ef-geno": {
+   "source": "s-efsa",
+   "quote": "The provided genotoxicity studies do not raise concerns for genotoxicity of the NF",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
   "ef-peanut": {
    "source": "s-efsa",
    "quote": "The results showed that the NF tested positive for peanut allergens. By combining all these results, the Panel considers that cross-reactivity exists between the NF and peanut allergens",
-   "at": "Section 3.11, allergenicity",
+   "at": "Allergenicity",
    "level": "in vitro"
   },
   "ef-heat": {
@@ -1499,7 +1712,7 @@
   "ef-pepsin": {
    "source": "s-efsa",
    "quote": "miraculin was shown to be rapidly and completely digested under simulated physiological gastric conditions (pepsin)",
-   "at": "Section 3.11, allergenicity",
+   "at": "Allergenicity",
    "level": "in vitro"
   },
   "al-serum": {
@@ -1517,7 +1730,7 @@
   "ef-long": {
    "source": "s-efsa",
    "quote": "The Panel notes a lack of data addressing to possible change in taste preference after long-term use",
-   "at": "Nutritional information",
+   "at": "Toxicological information, human data",
    "level": "human"
   },
   "ef-last": {
@@ -1529,19 +1742,19 @@
   "ef-mirac": {
    "source": "s-efsa",
    "quote": "% of miraculin in the NF (w/w) | 1.7 | 1.7 | 2.1 | 1.8 | 2.0",
-   "at": "Batch table, 1H-NMR",
+   "at": "Table 4, 1H-NMR",
    "level": "composition"
   },
   "ef-sugar": {
    "source": "s-efsa",
    "quote": "Sugarsb | 72.5 | 66.0 | 64.9 | 56.5 | 67.2",
-   "at": "Batch table, g/100 g",
+   "at": "Table 1, g/100 g",
    "level": "composition"
   },
   "ef-fibre": {
    "source": "s-efsa",
    "quote": "Fibre | 1.9 | 5.6 | 5.1 | 2.8",
-   "at": "Batch table, g/100 g",
+   "at": "Table 1, g/100 g",
    "level": "composition"
   },
   "ef-ghana": {
@@ -1565,19 +1778,19 @@
   "uk-nmr": {
    "source": "s-uk",
    "quote": "while the method was qualitative, its ability to quantify miraculin had not been demonstrated",
-   "at": "Identity",
+   "at": "Section 2.1",
    "level": "composition"
   },
   "uk-allergy": {
    "source": "s-uk",
    "quote": "The potential for miraculin to be allergenic could not be ruled out from the data presented",
-   "at": "Section 2.11, allergenicity",
+   "at": "Section 2.11",
    "level": "regulatory"
   },
   "uk-daniell": {
    "source": "s-uk",
    "quote": "written by a British surgeon, F.W. Daniell (Daniell, 1852), noting that West Africans consumed it before eating a number of acidic native foods",
-   "at": "History of use, on Daniell 1852",
+   "at": "Section 2.6",
    "level": "history"
   },
   "h1-wet": {
@@ -1616,6 +1829,12 @@
    "at": "Section 3.5",
    "level": "process"
   },
+  "h1-labs": {
+   "source": "s-heat1",
+   "quote": "The extraction methods in the various publications … involve one to three washing operations with distilled water, and most … use 0.5 M NaCl as the extraction solvent",
+   "at": "Section 1",
+   "level": "process"
+  },
   "h2-score": {
    "source": "s-heat2",
    "quote": "Induced sweetness intensity at t0* | 7.1 ± 1.6** | 6.7 ± 1.5 | 5.8 ± 2.1 | 3.3 ± 2.1 | 0.1 ± 0.3 | 0.1 ± 0.2",
@@ -1650,6 +1869,12 @@
    "source": "s-heat2",
    "quote": "only 9 panelists",
    "at": "Section 2.3.2",
+   "level": "sensory"
+  },
+  "h2-dose": {
+   "source": "s-heat2",
+   "quote": "2.5 g of unheated fresh pulp was served to panelist in order … to chew and spread over their entire",
+   "at": "Section 2.3.4",
    "level": "sensory"
   },
   "h2-half": {
@@ -1774,9 +1999,21 @@
   },
   "cg-n": {
    "source": "s-choi21",
-   "quote": "A total of 200 healthy volunteers",
-   "at": "Section 2.1",
+   "quote": "200 healthy adults (women 55%, 18–65 years old) evaluated five sour foods (apple, goat cheese, lemonade, yogurt, pickle)",
+   "at": "Abstract",
    "level": "sensory"
+  },
+  "cg-600": {
+   "source": "s-choi21",
+   "quote": "Y | Large Miracle Frooties | Ruby Forest LLC, Wilmington, DE | 600 mg (0.21 oz.)/tablet",
+   "at": "Table 1",
+   "level": "market"
+  },
+  "cg-300": {
+   "source": "s-choi21",
+   "quote": "P | Sweet Freaks, Miracle Berry Powder | 300 mg powder",
+   "at": "Table 1",
+   "level": "market"
   },
   "cg-taiwan": {
    "source": "s-choi21",
@@ -1787,19 +2024,19 @@
   "cg-scale": {
    "source": "s-choi21",
    "quote": "by using a nine-point hedonic scale (1 = dislike extremely, 9 = like extremely)",
-   "at": "Section 2.4",
+   "at": "Section 2.3.3",
    "level": "sensory"
   },
   "cg-yog": {
    "source": "s-choi21",
    "quote": "yogurt exhibited the largest increase (difference ranging from 1.54-4.26)",
-   "at": "Results",
+   "at": "Section 3.2",
    "level": "sensory"
   },
   "cg-lem": {
    "source": "s-choi21",
    "quote": "All of the post likings for lemonade and pickles decreased",
-   "at": "Results",
+   "at": "Section 3.2",
    "level": "sensory"
   },
   "c20-n": {
@@ -1853,7 +2090,7 @@
   "fl-names": {
    "source": "s-florida",
    "quote": "miracle fruit, miracle berry",
-   "at": "Heading",
+   "at": "Page 1",
    "level": "market"
   },
   "fl-plain": {
@@ -1871,7 +2108,7 @@
   "fl-freeze": {
    "source": "s-florida",
    "quote": "Miracle fruit and miraculin must therefore be … processed by freeze-drying or freezing of fresh berries to … preserve the taste-modifying properties",
-   "at": "Maintenance",
+   "at": "Flowers and fruit",
    "level": "process"
   },
   "fl-farm": {
@@ -1919,13 +2156,13 @@
   "us-names": {
    "source": "s-uses",
    "quote": "Fon | Sislè, Sisrè | A naturally sweet fruit",
-   "at": "Table of local names",
+   "at": "Table 2, local names",
    "level": "history"
   },
   "us-akan": {
    "source": "s-uses",
    "quote": "Akan | Etimea, Asaaba, Aswan | Something sweet",
-   "at": "Table of local names",
+   "at": "Table 2, local names",
    "level": "history"
   },
   "us-n": {
@@ -1937,7 +2174,7 @@
   "us-497": {
    "source": "s-uses",
    "quote": "Food | Sweetener | Sweetener | 497 | Fruits | 1.00",
-   "at": "Table of uses",
+   "at": "Table 3, uses",
    "level": "history"
   },
   "us-drinks": {
@@ -1949,13 +2186,13 @@
   "us-saying": {
    "source": "s-uses",
    "quote": "was confirmed as one of the threats factors for the species. An example of such superstition is that “Someone who plants a miracle plant will die or one of his parents will die before the tree starts bearing fruits”",
-   "at": "Discussion",
+   "at": "Section 3.1",
    "level": "history"
   },
   "us-fewer": {
    "source": "s-uses",
    "quote": "most of the respondents confirmed the number of miracle plants stands in their environment has been sharply decreasing",
-   "at": "Discussion",
+   "at": "Section 3.3",
    "level": "market"
   },
   "tr-ha": {
@@ -2028,6 +2265,27 @@
    "read": "full text",
    "title": "FDA letter, GRAS Notice 1027, miracle fruit powder, evaluation ceased",
    "year": 2021
+  },
+  "s-1027f": {
+   "type": "agency",
+   "ref": "https://www.fda.gov/media/156660/download",
+   "read": "page",
+   "title": "GRAS Notice 1027 as filed: Miracle fruit powder, Miracle Fruit Farm, LLC",
+   "year": 2021
+  },
+  "s-water": {
+   "type": "agency",
+   "ref": "https://www.fda.gov/consumers/consumer-updates/bottled-water-everywhere-keeping-it-safe",
+   "read": "page",
+   "title": "FDA consumer update: Bottled Water Everywhere: Keeping it Safe",
+   "year": 2026
+  },
+  "s-cfrwater": {
+   "type": "regulation",
+   "ref": "cfr:21/165.110",
+   "read": "full text",
+   "title": "21 CFR 165.110 Bottled water",
+   "year": 2026
   },
   "s-994": {
    "type": "agency",
@@ -2223,6 +2481,7 @@
   "Kew Plants of the World Online: Synsepalum dulcificum (native from Ivory Coast to DR Congo)",
   "PubMed: \"Synsepalum dulcificum\" OR miraculin OR \"miracle fruit\" OR \"miracle berry\" (193 records)",
   "FDA GRAS notices 994, 1027 and 1144: letters and filings. Web search for any newer notice, 2025 or 2026: none found",
+  "FDA consumer page on bottled water, and 21 CFR 165.110, read to see whether sparkling drinks count as bottled water (FDA calls them soft drinks)",
   "Federal Register, May 24, 1977, read as page images because the scan's text is broken",
   "FDA Import Alerts 99-45, 54-18 and 99-47, searched for miracle, miraculin and Synsepalum: one firm on 99-45",
   "EU: Regulation 2021/1974, then a search for any later extension to foods or drinks: none found",

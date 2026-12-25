@@ -42,7 +42,7 @@ export function Pilot({ brief, id }: { brief: BriefId; id: string }) {
     const src = (list: string[] = []) => [...new Set(list.map((c) => x.sources[x.claims[c]?.source]?.url).filter(Boolean))].join(' ')
     const out: unknown[][] = [['Origin Five pilot brief'], ['Product', BRIEF[brief].name], ['Ingredient', p.name, x.scientific], ['Form', SUMMARY[id].use[brief]?.form], ['Amount per serving (g)', b.use.amount, b.use.basis], ['US food-use basis', STATUS[SUMMARY[id].gate[brief].status], SUMMARY[id].gate[brief].cite], ['Score', +row.score.toFixed(1)], ['Rank', row.open ? row.rank : 'held'], ['Priorities code', encodeWeights(settings.weights)], [],
       ['Criterion', 'Points (0 to 4)', 'Evidence grade', 'Priority', 'Adds to score', 'Reason', 'Sources'],
-      ...CRITERIA.map((c) => { const k = row.parts.find((z) => z.id === c)!; return [CRITERION[c].name, k.off ? 'switched off' : cells[c].points ?? 'unknown', cells[c].grade ?? '', settings.weights[c], +k.share.toFixed(2), x.why[brief]?.[c] ?? '', c === 'function' || c === 'stability' || c === 'handling' ? src(b[c].claims) : ''] }), [],
+      ...CRITERIA.map((c) => { const k = row.parts.find((z) => z.id === c)!; return [CRITERION[c].name, k.off ? 'switched off' : cells[c].points ?? 'unknown', cells[c].grade ?? '', settings.weights[c], +k.share.toFixed(2), x.why[brief]?.[c] ?? '', src(x.cites[brief]?.[c])] }), [],
       ['Strongest objection', b.objection.text, src(b.objection.claims)], ['Alternative', b.alternative], ['Pilot question', b.pilot], ['Runner-up', rival ? BY_ID[rival.id].name : '', rival ? +rival.score.toFixed(1) : ''], [], ['Still unknown', 'What would settle it'], ...x.unknowns.map((u) => [u.text, u.settle])]
     download(`origin-five-${brief}-${id}.csv`, toCSV(out))
   }

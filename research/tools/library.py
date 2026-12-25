@@ -5,7 +5,7 @@ Papers are looked up in Europe PMC and Crossref, which also report retractions, 
 and expressions of concern. Everything else keeps the title the researcher wrote.
 Run after the records change: LIT_CACHE=... library.py
 """
-import glob, json, os, re, sys, time, urllib.request
+import glob, json, os, re, sys, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import lit
@@ -21,6 +21,22 @@ def secure(url):
     if not url.startswith('http://'): return url
     try: urllib.request.urlopen(urllib.request.Request('https' + url[4:], headers={'User-Agent': 'Mozilla/5.0 (compatible; literature-tool)'}), timeout=25).close(); return 'https' + url[4:]
     except Exception: return url
+
+
+def canon(ref):
+    """A researcher may have read a record through a data service. Point at the paper or the page behind it."""
+    u = urllib.parse.unquote(ref)
+    for pattern in (r'https://api\.crossref\.org/works/(10\.\S+)', r'https://api\.semanticscholar\.org/graph/v1/paper/DOI:(10\.[^?\s]+)'):
+        m = re.match(pattern, u)
+        if m: return m.group(1)
+    m = re.search(r'eutils\.ncbi\.nlm\.nih\.gov/.*[?&]db=(pubmed|pmc)\b', u); n = re.search(r'[?&]id=(?:PMC)?(\d+)', u)
+    if m and n: return n.group(1) if m.group(1) == 'pubmed' else f'PMC{n.group(1)}'
+    for pattern, page in ((r'https://api\.gbif\.org/v1/species/(\d+)', 'https://www.gbif.org/species/{}'), (r'https://api\.gbif\.org/v1/species\?name=([^&]+)', 'https://www.gbif.org/species/search?q={}'),
+                          (r'https://api\.figshare\.com/v2/articles/(\d+)', 'https://figshare.com/articles/{}'), (r'https://api\.ods\.od\.nih\.gov/dsld/v\d+/label/(\d+)', 'https://dsld.od.nih.gov/label/{}'),
+                          (r'https://www\.ebi\.ac\.uk/europepmc/webservices/rest/search\?.*ext_id:(IND\d+)', 'https://europepmc.org/article/AGR/{}')):
+        m = re.match(pattern, u)
+        if m: return page.format(urllib.parse.quote(m.group(1)))
+    return ref
 
 
 def link(ref, m=None):
@@ -42,7 +58,10 @@ def authors(text):
 
 
 def one(item):
-    ref, s = item
+    given, s = item; ref = given if given in RELINK else canon(given); key, row = look(ref, s); return given, row
+
+
+def look(ref, s):
     paper = ref.startswith(('PMC', '10.')) or ref.isdigit()
     if not paper: return ref, {'title': s['title'], 'by': '', 'where': '', 'year': s.get('year'), 'url': link(ref), 'type': s['type']}
     try: m = lit.cite(ref)

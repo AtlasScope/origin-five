@@ -1,6 +1,15 @@
 {
  "checked": "2026-12-25",
  "sources": {
+  "10.1002/cche.10745": {
+   "title": "Factors affecting dehulling of hairless canary seed (Phalaris canariensis L.)",
+   "by": "Malunga LN and others",
+   "where": "Cereal chemistry",
+   "year": 2024,
+   "url": "https://doi.org/10.1002/cche.10745",
+   "type": "journal",
+   "doi": "10.1002/cche.10745"
+  },
   "10.1016/j.foodchem.2005.05.036": {
    "title": "Stability of black carrot anthocyanins in various fruit juices and nectars",
    "by": "Kirca A and others",
@@ -55,6 +64,24 @@
    "type": "journal",
    "doi": "10.1016/j.jaridenv.2012.12.010"
   },
+  "10.1016/j.jcs.2021.103186": {
+   "title": "Components interactions and changes at molecular level in maize flour-based blends as affected by the extrusion process. A multi-analytical approach",
+   "by": "Rolandelli G and others",
+   "where": "Journal of Cereal Science.",
+   "year": 2022,
+   "url": "https://doi.org/10.1016/j.jcs.2021.103186",
+   "type": "journal",
+   "doi": "10.1016/j.jcs.2021.103186"
+  },
+  "10.1016/j.lwt.2010.10.019": {
+   "title": "Phytochemicals and heavy metals content of hairless canary seed: A variety developed for food use",
+   "by": "Abdel-Aal ESM and others",
+   "where": "Lebensmittel-Wissenschaft + [i.e. und] Technologie. Food science + technology. Science + technologie alimentaire",
+   "year": 2011,
+   "url": "https://doi.org/10.1016/j.lwt.2010.10.019",
+   "type": "journal",
+   "doi": "10.1016/j.lwt.2010.10.019"
+  },
   "10.1016/j.lwt.2018.09.054": {
    "title": "Effect of different quantities of miracle fruit on sour and bitter beverages",
    "by": "Andrade AC and others",
@@ -63,6 +90,15 @@
    "url": "https://doi.org/10.1016/j.lwt.2018.09.054",
    "type": "journal",
    "doi": "10.1016/j.lwt.2018.09.054"
+  },
+  "10.1021/jf970100x": {
+   "title": "Structural and compositional characteristics of canaryseed (Phalaris canariensis L.)",
+   "by": "Abdel-Aal ESM and others",
+   "where": "Journal of agricultural and food chemistry",
+   "year": 1997,
+   "url": "https://doi.org/10.1021/jf970100x",
+   "type": "journal",
+   "doi": "10.1021/jf970100x"
   },
   "10.1071/ea9960373": {
    "title": "Effect of postharvest dipping in insecticides on the vase life of Geraldton waxflower",
@@ -182,6 +218,16 @@
    "type": "journal",
    "doi": "10.1021/jf010369n",
    "pmid": "11754553"
+  },
+  "11929682": {
+   "title": "Determination of organic acids in leaves and rinds of Garcinia indica (Desr.) by LC",
+   "by": "Jayaprakasha GK and Sakariah KK",
+   "where": "Journal of pharmaceutical and biomedical analysis",
+   "year": 2002,
+   "url": "https://doi.org/10.1016/s0731-7085(01)00623-9",
+   "type": "journal",
+   "doi": "10.1016/s0731-7085(01)00623-9",
+   "pmid": "11929682"
   },
   "11941325": {
    "title": "Anaphylactic reaction to apple juice containing acerola: cross-reactivity to latex due to prohevein",
@@ -636,6 +682,16 @@
    "doi": "10.1177/1082013212443060",
    "pmid": "23685565"
   },
+  "23706175": {
+   "title": "Analysis of glabrous canary seeds by ELISA, mass spectrometry, and Western blotting for the absence of cross-reactivity with major plant food allergens",
+   "by": "Boye JI and others",
+   "where": "Journal of agricultural and food chemistry",
+   "year": 2013,
+   "url": "https://doi.org/10.1021/jf305500t",
+   "type": "journal",
+   "doi": "10.1021/jf305500t",
+   "pmid": "23706175"
+  },
   "23727631": {
    "title": "Randomized double-blind crossover study of the efficacy of a tart cherry juice blend in treatment of osteoarthritis (OA) of the knee",
    "by": "Schumacher HR and others",
@@ -676,6 +732,16 @@
    "type": "journal",
    "doi": "10.1016/j.jep.2013.09.006",
    "pmid": "24045175"
+  },
+  "24200856": {
+   "title": "Safety assessment of consumption of glabrous canary seed (Phalaris canariensis L.) in rats",
+   "by": "Magnuson BA and others",
+   "where": "Food and chemical toxicology : an international journal published for the British Industrial Biological Research Association",
+   "year": 2014,
+   "url": "https://doi.org/10.1016/j.fct.2013.10.041",
+   "type": "journal",
+   "doi": "10.1016/j.fct.2013.10.041",
+   "pmid": "24200856"
   },
   "24290246": {
    "title": "Acute kidney injury from cherry concentrate in a patient with CKD",
@@ -1310,6 +1376,15 @@
    "doi": "10.1123/ijspp.2019-0101",
    "pmid": "31614329"
   },
+  "31643417": {
+   "title": "Garcinia Cambogia",
+   "year": 2012,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/31643417/",
+   "type": "review",
+   "pmid": "31643417",
+   "by": "",
+   "where": ""
+  },
   "31812048": {
    "title": "Effects of location, climate, soil conditions and plant species on levels of potentially toxic elements in Chinese Prickly Ash pericarps from the main cultivation regions in China",
    "by": "Ma Y and others",
@@ -1794,6 +1869,16 @@
    "doi": "10.1016/j.toxicon.2023.107550",
    "pmid": "38061671"
   },
+  "38198039": {
+   "title": "Development of Low Glycemic Index Pancakes Formulated with Canary Seed (Phalaris Canariensis) Flour",
+   "by": "Escalante-Figueroa F and others",
+   "where": "Plant foods for human nutrition (Dordrecht, Netherlands)",
+   "year": 2024,
+   "url": "https://doi.org/10.1007/s11130-023-01138-7",
+   "type": "journal",
+   "doi": "10.1007/s11130-023-01138-7",
+   "pmid": "38198039"
+  },
   "38729736": {
    "title": "Stability of individual anthocyanins from black carrots stored in light and darkness - Impact of acylation",
    "by": "Ingemann Berentzen E and others",
@@ -2054,6 +2139,16 @@
    "doi": "10.1016/j.foodchem.2026.152392",
    "pmid": "43131801"
   },
+  "6092284": {
+   "title": "Biogenic silica fibre promotes carcinogenesis in mouse skin",
+   "by": "Bhatt T and others",
+   "where": "International journal of cancer",
+   "year": 1984,
+   "url": "https://doi.org/10.1002/ijc.2910340415",
+   "type": "journal",
+   "doi": "10.1002/ijc.2910340415",
+   "pmid": "6092284"
+  },
   "8839213": {
    "title": "Plant poisonings in children",
    "by": "Lamminpää A and Kinos M",
@@ -2124,6 +2219,17 @@
    "doi": "10.3390/antiox12030565",
    "pmid": "36978813",
    "pmcid": "PMC10045819"
+  },
+  "PMC10056580": {
+   "title": "Assessment of Protein Nutritional Quality of Novel Hairless Canary Seed in Comparison to Wheat and Oat Using In Vitro Static Digestion Models",
+   "by": "L'Hocine L and others",
+   "where": "Nutrients",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10056580/",
+   "type": "journal",
+   "doi": "10.3390/nu15061347",
+   "pmid": "36986077",
+   "pmcid": "PMC10056580"
   },
   "PMC10056586": {
    "title": "Bioactive Properties of Kakadu Plum-Blended Products",
@@ -2212,6 +2318,17 @@
    "doi": "10.3390/molecules28124866",
    "pmid": "37375421",
    "pmcid": "PMC10302636"
+  },
+  "PMC10312104": {
+   "title": "Effects of canary seed on two patients with disseminated granuloma annulare",
+   "by": "Park L and others",
+   "where": "Dermatology reports",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10312104/",
+   "type": "journal",
+   "doi": "10.4081/dr.2023.9614",
+   "pmid": "37397403",
+   "pmcid": "PMC10312104"
   },
   "PMC10341204": {
    "title": "Profile of Bioactive Components of Cocoa (Theobroma cacao L.) By-Products from Ecuador and Evaluation of Their Antioxidant Activity",
@@ -2370,6 +2487,17 @@
    "pmid": "37835320",
    "pmcid": "PMC10572983"
   },
+  "PMC10606862": {
+   "title": "Extraction, Enzymatic Modification, and Anti-Cancer Potential of an Alternative Plant-Based Protein from Wolffia globosa",
+   "by": "Siriwat W and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10606862/",
+   "type": "journal",
+   "doi": "10.3390/foods12203815",
+   "pmid": "37893708",
+   "pmcid": "PMC10606862"
+  },
   "PMC10649999": {
    "title": "Evaluation of the Harvest Dates for Three Major Cultivars of Blue Honeysuckle (Lonicera caerulea L.) in China",
    "by": "Yu M and others",
@@ -2446,6 +2574,17 @@
    "doi": "10.3390/genes14122120",
    "pmid": "38136942",
    "pmcid": "PMC10743242"
+  },
+  "PMC10760641": {
+   "title": "A scientifically validated combination of garcinol, curcuminoids, and piperine for mild to moderate nonalcoholic steatohepatitis patients-results from a randomized, double-blind, placebo-controlled study",
+   "by": "Majeed M and others",
+   "where": "Frontiers in nutrition",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10760641/",
+   "type": "journal",
+   "doi": "10.3389/fnut.2023.1201186",
+   "pmid": "38170037",
+   "pmcid": "PMC10760641"
   },
   "PMC10844063": {
    "title": "Development and quality evaluation of polyphenols enriched black carrot (Daucus carota L.) powder incorporated bread",
@@ -2600,6 +2739,17 @@
    "doi": "10.1038/s43016-024-00967-2",
    "pmid": "38773278",
    "pmcid": "PMC11132982"
+  },
+  "PMC11171547": {
+   "title": "Effects of Genotype and Growing Year on the Nutritional Composition and Pasting Properties of Glabrous Canary Seed (Phalaris canariensis L.) Groat Flours",
+   "by": "Malunga LN and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11171547/",
+   "type": "journal",
+   "doi": "10.3390/foods13111786",
+   "pmid": "38891013",
+   "pmcid": "PMC11171547"
   },
   "PMC11207068": {
    "title": "Efficacy and Safety of Habitual Consumption of a Food Supplement Containing Miraculin in Malnourished Cancer Patients: The CLINMIR Pilot Study",
@@ -3140,6 +3290,17 @@
    "pmid": "40790150",
    "pmcid": "PMC12339716"
   },
+  "PMC12427837": {
+   "title": "Potential of Hairless Canary Seed as a Food-Based Remedy for Celiac Disease and Diabetes",
+   "by": "Abdel-Aal EM and Gamel TH",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2025,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12427837/",
+   "type": "review",
+   "doi": "10.3390/foods14173011",
+   "pmid": "40941128",
+   "pmcid": "PMC12427837"
+  },
   "PMC12469811": {
    "title": "Bioactive Compounds, Physical Parameters and Sensory Attributes of Purple Carrot-Enriched Maize Extrudates",
    "by": "Blanch GP and others",
@@ -3348,6 +3509,17 @@
    "doi": "10.1007/s00394-025-03847-y",
    "pmid": "41677899",
    "pmcid": "PMC12901211"
+  },
+  "PMC12962925": {
+   "title": "Valorization of canary seeds lipid fraction and defatted flour by supercritical carbon dioxide extraction",
+   "by": "Trigueros E and others",
+   "where": "Frontiers in nutrition",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12962925/",
+   "type": "journal",
+   "doi": "10.3389/fnut.2026.1770930",
+   "pmid": "41798837",
+   "pmcid": "PMC12962925"
   },
   "PMC12987243": {
    "title": "Hippophae rhamnoides L. Fruit Extract Relieves Chronic Idiopathic Constipation and Improves Bowel Function: A Monocentric, Randomized, Double-Blind, Placebo-Controlled, Clinical Trial",
@@ -3613,6 +3785,17 @@
    "doi": "10.1016/j.fochx.2026.104644",
    "pmid": "42936424",
    "pmcid": "PMC13697283"
+  },
+  "PMC13704453": {
+   "title": "Thermal Processing of Watermeal for High-Protein Gluten-Free Rice Bread: Effects on Functional and Quality Properties",
+   "by": "Juaming S and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13704453/",
+   "type": "journal",
+   "doi": "10.3390/foods15203755",
+   "pmid": "42940390",
+   "pmcid": "PMC13704453"
   },
   "PMC13719572": {
    "title": "Clitoria ternatea as a phytopharmacological resource: plant metabolites, mechanistic evidence, translational prospects, and safety considerations",
@@ -4032,6 +4215,17 @@
    "doi": "10.3390/antiox7020024",
    "pmid": "29382057",
    "pmcid": "PMC5836014"
+  },
+  "PMC6043575": {
+   "title": "Authentication of Garcinia fruits and food supplements using DNA barcoding and NMR spectroscopy",
+   "by": "Seethapathy GS and others",
+   "where": "Scientific reports",
+   "year": 2018,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6043575/",
+   "type": "journal",
+   "doi": "10.1038/s41598-018-28635-z",
+   "pmid": "30002410",
+   "pmcid": "PMC6043575"
   },
   "PMC6108391": {
    "title": "Flavor Alterations Associated with Miracle Fruit and Gymnema sylvestre",
@@ -4902,6 +5096,17 @@
    "pmid": "35204315",
    "pmcid": "PMC8869307"
   },
+  "PMC8875352": {
+   "title": "Identification of Carotenoids in Hairless Canary Seed and the Effect of Baking on Their Composition in Bread and Muffin Products",
+   "by": "Abdel-Aal EM and others",
+   "where": "Molecules (Basel, Switzerland)",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8875352/",
+   "type": "journal",
+   "doi": "10.3390/molecules27041307",
+   "pmid": "35209109",
+   "pmcid": "PMC8875352"
+  },
   "PMC8876345": {
    "title": "Poor Host Status of Australian Finger Lime, Citrus australasica, to Ceratitis capitata, Zeugodacus cucurbitae, and Bactrocera dorsalis (Diptera: Tephritidae) in Hawai'i",
    "by": "Follett PA and others",
@@ -4967,6 +5172,17 @@
    "doi": "10.1007/s11130-022-00952-9",
    "pmid": "35149907",
    "pmcid": "PMC8993727"
+  },
+  "PMC9004424": {
+   "title": "Garcinia cambogia, Either Alone or in Combination With Green Tea, Causes Moderate to Severe Liver Injury",
+   "by": "Vuppalanchi R and others",
+   "where": "Clinical gastroenterology and hepatology : the official clinical practice journal of the American Gastroenterological Association",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9004424/",
+   "type": "journal",
+   "doi": "10.1016/j.cgh.2021.08.015",
+   "pmid": "34400337",
+   "pmcid": "PMC9004424"
   },
   "PMC9033360": {
    "title": "Chemical Components, Antioxidant Activity, and Glycemic Response Values of Purple Sweet Potato Products",
@@ -5436,6 +5652,14 @@
    "url": "https://www.ecfr.gov/current/title-21/section-155.200",
    "type": "regulation"
   },
+  "cfr:21/165.110": {
+   "title": "21 CFR 165.110 Bottled water",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.ecfr.gov/current/title-21/section-165.110",
+   "type": "regulation"
+  },
   "cfr:21/170.3": {
    "title": "21 CFR 170.3 Definitions",
    "by": "",
@@ -5652,6 +5876,14 @@
    "url": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=273",
    "type": "agency"
   },
+  "grn:529": {
+   "title": "FDA GRAS notice inventory, GRN 529: Seed of Phalaris canariensis L. (canary seed)",
+   "by": "",
+   "where": "",
+   "year": 2015,
+   "url": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=529",
+   "type": "agency"
+  },
   "grn:742": {
    "title": "GRAS Notice 742: Duckweed (subfamily Lemnoideae) powder, FDA response letter",
    "by": "",
@@ -5828,44 +6060,105 @@
    "url": "https://akjournals.com/view/journals/446/18/1/article-p61.xml",
    "type": "journal"
   },
+  "https://api.crossref.org/works/10.1002/mnfr.201700459": {
+   "title": "Appetite-Inducing Effects of Homoeriodictyol: Two Randomized, Cross-Over Interventions",
+   "by": "Hochkogler CM and others",
+   "where": "Molecular nutrition & food research",
+   "year": 2017,
+   "url": "https://doi.org/10.1002/mnfr.201700459",
+   "type": "dataset",
+   "doi": "10.1002/mnfr.201700459",
+   "pmid": "28834253"
+  },
   "https://api.crossref.org/works/10.1007/s11694-022-01581-1": {
    "title": "Influence of blanching on the bioactive compounds of Terminalia ferdinandiana Exell fruit during storage",
-   "by": "",
-   "where": "",
+   "by": "Bobasa EM and others",
+   "where": "Journal of Food Measurement and Characterization",
    "year": 2022,
-   "url": "https://api.crossref.org/works/10.1007/s11694-022-01581-1",
-   "type": "journal"
+   "url": "https://doi.org/10.1007/s11694-022-01581-1",
+   "type": "journal",
+   "doi": "10.1007/s11694-022-01581-1"
+  },
+  "https://api.crossref.org/works/10.1021/jf0505170": {
+   "title": "Evaluation of bitter masking flavanones from Herba Santa (Eriodictyon californicum (H. and A.) Torr., Hydrophyllaceae)",
+   "by": "Ley JP and others",
+   "where": "Journal of agricultural and food chemistry",
+   "year": 2005,
+   "url": "https://doi.org/10.1021/jf0505170",
+   "type": "dataset",
+   "doi": "10.1021/jf0505170",
+   "pmid": "16028996"
+  },
+  "https://api.crossref.org/works/10.1021/jf903286s": {
+   "title": "Identification of bisprenylated benzoic acid derivatives from yerba santa (Eriodictyon ssp.) using sensory-guided fractionation",
+   "by": "Reichelt KV and others",
+   "where": "Journal of agricultural and food chemistry",
+   "year": 2010,
+   "url": "https://doi.org/10.1021/jf903286s",
+   "type": "dataset",
+   "doi": "10.1021/jf903286s",
+   "pmid": "20058867"
   },
   "https://api.crossref.org/works/10.1093/ijfood/vvaf249": {
    "title": "Comparative effects of thermal pasteurisation and high-pressure processing on the quality-related properties of cocoa honey under refrigerated conditions",
-   "by": "",
-   "where": "",
+   "by": "Song X and others",
+   "where": "International Journal of Food Science and Technology",
    "year": 2025,
-   "url": "https://api.crossref.org/works/10.1093/ijfood/vvaf249",
-   "type": "journal"
+   "url": "https://doi.org/10.1093/ijfood/vvaf249",
+   "type": "journal",
+   "doi": "10.1093/ijfood/vvaf249"
+  },
+  "https://api.crossref.org/works/10.1111/ijfs.17274": {
+   "title": "Exploring the properties of\n                    Garcinia indica\n                    Linn rind powder and its possible usage in food industry",
+   "by": "Awari A and others",
+   "where": "International Journal of Food Science and Technology",
+   "year": 2024,
+   "url": "https://doi.org/10.1111/ijfs.17274",
+   "type": "journal",
+   "doi": "10.1111/ijfs.17274"
   },
   "https://api.crossref.org/works/10.1111/j.1365-2621.1987.tb05927.x": {
    "title": "Stability of Anthocyanins from Sweet Potatoes in a Model Beverage",
-   "by": "",
-   "where": "",
+   "by": "BASSA L and FRANCIS F",
+   "where": "Journal of Food Science",
    "year": 1987,
-   "url": "https://api.crossref.org/works/10.1111/j.1365-2621.1987.tb05927.x",
-   "type": "journal"
+   "url": "https://doi.org/10.1111/j.1365-2621.1987.tb05927.x",
+   "type": "journal",
+   "doi": "10.1111/j.1365-2621.1987.tb05927.x"
   },
   "https://api.crossref.org/works/10.1111/j.1745-459x.2011.00367.x": {
-   "title": "Sensory Attributes and Consumer Acceptance of Sweet Potato Cultivars with Varying Flesh Colors",
-   "by": "",
-   "where": "",
+   "title": "SENSORY ATTRIBUTES AND CONSUMER ACCEPTANCE OF SWEET POTATO CULTIVARS WITH VARYING FLESH COLORS",
+   "by": "LEKSRISOMPONG P and others",
+   "where": "Journal of Sensory Studies",
    "year": 2012,
-   "url": "https://api.crossref.org/works/10.1111/j.1745-459x.2011.00367.x",
-   "type": "journal"
+   "url": "https://doi.org/10.1111/j.1745-459x.2011.00367.x",
+   "type": "journal",
+   "doi": "10.1111/j.1745-459x.2011.00367.x"
+  },
+  "https://api.crossref.org/works/10.21748/hyzq5376": {
+   "title": "Allergenicity risk assessment of glabrous canaryseed as novel food protein source",
+   "by": "L'Hocine L and others",
+   "where": "Proceedings of 2022 AOCS Annual Meeting & Expo",
+   "year": 2022,
+   "url": "https://doi.org/10.21748/hyzq5376",
+   "type": "journal",
+   "doi": "10.21748/hyzq5376"
+  },
+  "https://api.crossref.org/works/10.9734/ejnfs/2026/v18i102154": {
+   "title": "Development and Optimization of Kokum (Garcinia indica Choisy) Rind Effervescent Tablets: Physicochemical Characterization and Consumer Acceptability",
+   "by": "Deshmukh A and others",
+   "where": "European Journal of Nutrition & Food Safety",
+   "year": 2026,
+   "url": "https://doi.org/10.9734/ejnfs/2026/v18i102154",
+   "type": "journal",
+   "doi": "10.9734/ejnfs/2026/v18i102154"
   },
   "https://api.figshare.com/v2/articles/17029880": {
    "title": "Volatile compounds, phenolic acid profiles and phytochemical content of five Australian finger lime (Citrus australasica) cultivars",
    "by": "",
    "where": "",
    "year": 2022,
-   "url": "https://api.figshare.com/v2/articles/17029880",
+   "url": "https://figshare.com/articles/17029880",
    "type": "journal"
   },
   "https://api.gbif.org/v1/species/207047639": {
@@ -5873,7 +6166,7 @@
    "by": "",
    "where": "",
    "year": 2026,
-   "url": "https://api.gbif.org/v1/species/207047639",
+   "url": "https://www.gbif.org/species/207047639",
    "type": "dataset"
   },
   "https://api.gbif.org/v1/species/207264893": {
@@ -5881,7 +6174,7 @@
    "by": "",
    "where": "",
    "year": 2026,
-   "url": "https://api.gbif.org/v1/species/207264893",
+   "url": "https://www.gbif.org/species/207264893",
    "type": "dataset"
   },
   "https://api.gbif.org/v1/species/207264893/distributions?limit=60": {
@@ -5889,7 +6182,7 @@
    "by": "",
    "where": "",
    "year": 2026,
-   "url": "https://api.gbif.org/v1/species/207264893/distributions?limit=60",
+   "url": "https://www.gbif.org/species/207264893",
    "type": "dataset"
   },
   "https://api.gbif.org/v1/species/207880613": {
@@ -5897,7 +6190,7 @@
    "by": "",
    "where": "",
    "year": 2026,
-   "url": "https://api.gbif.org/v1/species/207880613",
+   "url": "https://www.gbif.org/species/207880613",
    "type": "dataset"
   },
   "https://api.gbif.org/v1/species/207880613/synonyms?limit=50": {
@@ -5905,7 +6198,7 @@
    "by": "",
    "where": "",
    "year": 2026,
-   "url": "https://api.gbif.org/v1/species/207880613/synonyms?limit=50",
+   "url": "https://www.gbif.org/species/207880613",
    "type": "dataset"
   },
   "https://api.gbif.org/v1/species?name=Hippophae%20sinensis&datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2": {
@@ -5913,7 +6206,7 @@
    "by": "",
    "where": "",
    "year": 2026,
-   "url": "https://api.gbif.org/v1/species?name=Hippophae%20sinensis&datasetKey=f382f0ce-323a-4091-bb9f-add557f3a9a2",
+   "url": "https://www.gbif.org/species/search?q=Hippophae%20sinensis",
    "type": "dataset"
   },
   "https://api.nva.unit.no/publication/file/01a2aaba20d8-aed5f492-c6e8-46b4-b701-3a0fc4ae16a7": {
@@ -5929,7 +6222,7 @@
    "by": "",
    "where": "",
    "year": 2021,
-   "url": "https://api.ods.od.nih.gov/dsld/v9/label/248861",
+   "url": "https://dsld.od.nih.gov/label/248861",
    "type": "dataset"
   },
   "https://api.parksaustralia.gov.au/sites/default/files/2022-11/document/knp-document-environmental-impact-assessment-plum-wild-harvest-2018.pdf": {
@@ -5942,19 +6235,30 @@
   },
   "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11483-024-09848-4?fields=title,abstract": {
    "title": "Physical, colour, and mechanical properties of pearls (citrus caviar) from three finger lime (Citrus australasica) varieties: Implications for economic value, quality grading, and benchmarking",
-   "by": "",
-   "where": "",
+   "by": "Nastasi JR and others",
+   "where": "Food Biophysics",
    "year": 2024,
-   "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1007/s11483-024-09848-4?fields=title,abstract",
-   "type": "journal"
+   "url": "https://doi.org/10.1007/s11483-024-09848-4",
+   "type": "journal",
+   "doi": "10.1007/s11483-024-09848-4"
   },
   "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jff.2011.10.003?fields=title,abstract": {
    "title": "The efficacy of bitter blockers on health-relevant bitterants",
-   "by": "",
-   "where": "",
+   "by": "Gaudette NJ and Pickering GJ",
+   "where": "Journal of Functional Foods",
    "year": 2012,
-   "url": "https://api.semanticscholar.org/graph/v1/paper/DOI:10.1016/j.jff.2011.10.003?fields=title,abstract",
-   "type": "journal"
+   "url": "https://doi.org/10.1016/j.jff.2011.10.003",
+   "type": "journal",
+   "doi": "10.1016/j.jff.2011.10.003"
+  },
+  "https://api.semanticscholar.org/graph/v1/paper/DOI:10.52547/nfsr.8.2.11?fields=title,abstract": {
+   "title": "Effect of Kokum (Garcinia Indica) Rind Extract With Honey on Chronic Gastritis: A Randomized Controlled Trial",
+   "by": "B S S and others",
+   "where": "Nutrition and Food Sciences Research",
+   "year": 2021,
+   "url": "https://doi.org/10.52547/nfsr.8.2.11",
+   "type": "journal",
+   "doi": "10.52547/nfsr.8.2.11"
   },
   "https://archive.org/download/americanjournal59phil/americanjournal59phil_djvu.txt": {
    "title": "Some constituents of Yerba Santa (R. Rother), American Journal of Pharmacy 59, page 225",
@@ -6036,6 +6340,14 @@
    "url": "https://baobab-supply.blogspot.com/2010_03_12_archive.html",
    "type": "web"
   },
+  "https://biblio.ugent.be/publication/01JTNB6CNG6HYB4K6V073SMSQK": {
+   "title": "Physicochemical transformations of corn-based snacks with underexploited grains addition during storage: multi-analytical assessment (Int J Food Sci Technol, 10.1111/ijfs.16210)",
+   "by": "",
+   "where": "",
+   "year": 2022,
+   "url": "https://biblio.ugent.be/publication/01JTNB6CNG6HYB4K6V073SMSQK",
+   "type": "journal"
+  },
   "https://blog-fruit-vegetable-ipm.extension.umn.edu/2026/06/honeyberries-haskap-as-u-pick-crop-for.html": {
    "title": "Honeyberries (Haskap) as a U-Pick Crop for Minnesota",
    "by": "",
@@ -6090,6 +6402,14 @@
    "where": "",
    "year": 2023,
    "url": "https://consultations.tga.gov.au/medicines-regulation-division/low-neg-risk-2023-2024/user_uploads/cmes---low-negligible-risk-annual-consultation---2023-2024---final-decisions-document.pdf",
+   "type": "agency"
+  },
+  "https://corn.agronomy.wisc.edu/Crops/Canarygrass.aspx": {
+   "title": "Alternative Field Crops Manual: Canarygrass (Universities of Minnesota and Wisconsin)",
+   "by": "",
+   "where": "",
+   "year": 1990,
+   "url": "https://corn.agronomy.wisc.edu/Crops/Canarygrass.aspx",
    "type": "agency"
   },
   "https://customextracts.com.au/geraldton-wax/": {
@@ -6170,6 +6490,14 @@
    "where": "",
    "year": 2024,
    "url": "https://doaj.org/api/articles/69e4426602354c788a4f0c6950cd4eb4",
+   "type": "journal"
+  },
+  "https://doaj.org/api/articles/94723e4a35434154aca0f15fb0be1807": {
+   "title": "Exploration of the functional properties of hydrothermally treated Canary seed (Phalaris canariensis L.) flour for food applications (Food Chemistry Advances, 10.1016/j.focha.2025.100994)",
+   "by": "",
+   "where": "",
+   "year": 2025,
+   "url": "https://doaj.org/api/articles/94723e4a35434154aca0f15fb0be1807",
    "type": "journal"
   },
   "https://doaj.org/api/articles/a903763c2b1a4652991fb7828e90a7ff": {
@@ -6501,100 +6829,144 @@
    "type": "regulation"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11354155&rettype=xml": {
-   "title": "Acknowledgments of the 2024 Ghana depulping study (PMC11354155, article XML)",
-   "by": "",
-   "where": "",
+   "title": "Influences of Depulping, Pod Storage and Fermentation Time on Fermentation Dynamics and Quality of Ghanaian Cocoa",
+   "by": "Streule S and others",
+   "where": "Foods (Basel, Switzerland)",
    "year": 2024,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11354155&rettype=xml",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11354155/",
+   "type": "journal",
+   "doi": "10.3390/foods13162590",
+   "pmid": "39200517",
+   "pmcid": "PMC11354155"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6315902&rettype=xml": {
-   "title": "Funding statement of the 2018 cacao mucilage juice trial (PMC6315902, article XML)",
-   "by": "",
-   "where": "",
+   "title": "Flavanol-Rich Cacao Mucilage Juice Enhances Recovery of Power but Not Strength from Intensive Exercise in Healthy, Young Men",
+   "by": "Morgan PT and others",
+   "where": "Sports (Basel, Switzerland)",
    "year": 2018,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6315902&rettype=xml",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6315902/",
+   "type": "journal",
+   "doi": "10.3390/sports6040159",
+   "pmid": "30487411",
+   "pmcid": "PMC6315902"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=12901211": {
-   "title": "Recovery with vistula tart cherries following a marathon (PubMed Central file, conflict of interest note)",
-   "by": "",
-   "where": "",
+   "title": "Recovery with vistula tart cherries following a marathon",
+   "by": "Squires E and others",
+   "where": "European journal of nutrition",
    "year": 2026,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=12901211",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12901211/",
+   "type": "journal",
+   "doi": "10.1007/s00394-025-03847-y",
+   "pmid": "41677899",
+   "pmcid": "PMC12901211"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=2579450": {
-   "title": "Efficacy of a tart cherry juice blend in preventing the symptoms of muscle damage (PubMed Central file, competing interests)",
-   "by": "",
-   "where": "",
+   "title": "Efficacy of a tart cherry juice blend in preventing the symptoms of muscle damage",
+   "by": "Connolly DA and others",
+   "where": "British journal of sports medicine",
    "year": 2006,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=2579450",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2579450/",
+   "type": "journal",
+   "doi": "10.1136/bjsm.2005.025429",
+   "pmid": "16790484",
+   "pmcid": "PMC2579450"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=3151016": {
-   "title": "Tart cherry juice decreases oxidative stress in healthy older men and women (PubMed Central file, funding note)",
-   "by": "",
-   "where": "",
+   "title": "Tart cherry juice decreases oxidative stress in healthy older men and women",
+   "by": "Traustadóttir T and others",
+   "where": "The Journal of nutrition",
    "year": 2009,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=3151016",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3151016/",
+   "type": "journal",
+   "doi": "10.3945/jn.109.111716",
+   "pmid": "19692530",
+   "pmcid": "PMC3151016"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=4880859": {
-   "title": "Effects of powdered Montmorency tart cherry supplementation on acute endurance exercise performance in aerobically trained individuals (PubMed Central file, funding note)",
-   "by": "",
-   "where": "",
+   "title": "Effects of powdered Montmorency tart cherry supplementation on acute endurance exercise performance in aerobically trained individuals",
+   "by": "Levers K and others",
+   "where": "Journal of the International Society of Sports Nutrition",
    "year": 2016,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=4880859",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4880859/",
+   "type": "journal",
+   "doi": "10.1186/s12970-016-0133-z",
+   "pmid": "27231439",
+   "pmcid": "PMC4880859"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=5617749": {
-   "title": "Pilot Study of the Tart Cherry Juice for the Treatment of Insomnia and Investigation of Mechanisms (PubMed Central file, funding note)",
-   "by": "",
-   "where": "",
+   "title": "Pilot Study of the Tart Cherry Juice for the Treatment of Insomnia and Investigation of Mechanisms",
+   "by": "Losso JN and others",
+   "where": "American journal of therapeutics",
    "year": 2018,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=5617749",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5617749/",
+   "type": "journal",
+   "doi": "10.1097/mjt.0000000000000584",
+   "pmid": "28901958",
+   "pmcid": "PMC5617749"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=8453453": {
-   "title": "The influence of tart cherries (Prunus Cerasus) on vascular function and the urinary metabolome: a randomised placebo-controlled pilot study (PubMed Central file, funding note)",
-   "by": "",
-   "where": "",
+   "title": "The influence of tart cherries (Prunus Cerasus) on vascular function and the urinary metabolome: a randomised placebo-controlled pilot study",
+   "by": "Kimble R and others",
+   "where": "Journal of nutritional science",
    "year": 2021,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&rettype=xml&id=8453453",
-   "type": "journal"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8453453/",
+   "type": "journal",
+   "doi": "10.1017/jns.2021.68",
+   "pmid": "34589205",
+   "pmcid": "PMC8453453"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22582876&retmode=xml": {
+   "title": "Optimizing the orosensory properties of model functional beverages: the influence of novel sweeteners, odorants, bitter blockers, and their mixtures on (+)-catechin",
+   "by": "Gaudette NJ and Pickering GJ",
+   "where": "Journal of food science",
+   "year": 2012,
+   "url": "https://doi.org/10.1111/j.1750-3841.2012.02707.x",
+   "type": "dataset",
+   "doi": "10.1111/j.1750-3841.2012.02707.x",
+   "pmid": "22582876"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27530473&retmode=xml": {
-   "title": "PubMed record 27530473, with author affiliations",
-   "by": "",
-   "where": "",
+   "title": "Double-blind, placebo-controlled pilot trial of anthocyanin-rich purple sweet potato beverage on serum hepatic biomarker levels in healthy Caucasians with borderline hepatitis",
+   "by": "Oki T and others",
+   "where": "European journal of clinical nutrition",
    "year": 2017,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=27530473&retmode=xml",
-   "type": "dataset"
+   "url": "https://doi.org/10.1038/ejcn.2016.153",
+   "type": "dataset",
+   "doi": "10.1038/ejcn.2016.153",
+   "pmid": "27530473"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39620002&rettype=medline&retmode=text": {
-   "title": "PubMed record 39620002, author affiliations for the 2024 skin drink trial",
-   "by": "",
-   "where": "",
+   "title": "Investigating the Skin Health Benefits of Rosa roxburghii, Punica granatum and Rose: A Randomized Single-Blind Controlled Clinical Trial",
+   "by": "Hao Y and others",
+   "where": "Food science & nutrition",
    "year": 2024,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=39620002&rettype=medline&retmode=text",
-   "type": "dataset"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11606898/",
+   "type": "dataset",
+   "doi": "10.1002/fsn3.4579",
+   "pmid": "39620002",
+   "pmcid": "PMC11606898"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41172034&retmode=xml": {
-   "title": "Competing interests of the 2026 glycemic index study (PubMed 41172034, record XML)",
-   "by": "",
-   "where": "",
+   "title": "Glycemic index determination of Cacao fruit pulp - an edible by-product in cocoa bean production",
+   "by": "Jenkins AL and others",
+   "where": "Nutrition and health",
    "year": 2026,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41172034&retmode=xml",
-   "type": "journal"
+   "url": "https://doi.org/10.1177/02601060251388203",
+   "type": "journal",
+   "doi": "10.1177/02601060251388203",
+   "pmid": "41172034"
   },
   "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41215693&rettype=medline&retmode=text": {
-   "title": "PubMed record 41215693, author affiliations for the 2025 skin trial",
-   "by": "",
-   "where": "",
+   "title": "Dietary Supplement With Cherry Blossom Flower and Rosa roxburghii Tratt Fruit Extract Improves Skin Aging: A Randomized, Placebo-Controlled, Blinded Clinical Study",
+   "by": "Dai D and others",
+   "where": "Journal of cosmetic dermatology",
    "year": 2025,
-   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41215693&rettype=medline&retmode=text",
-   "type": "dataset"
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12603679/",
+   "type": "dataset",
+   "doi": "10.1111/jocd.70536",
+   "pmid": "41215693",
+   "pmcid": "PMC12603679"
   },
   "https://extension.umd.edu/programs/agriculture-food-systems/program-areas/fruit-vegetable-production/alternative-crops/haskap": {
    "title": "Haskap, University of Maryland Extension",
@@ -6756,6 +7128,14 @@
    "url": "https://fdc.nal.usda.gov/portal-data/external/2772657",
    "type": "dataset"
   },
+  "https://fdc.nal.usda.gov/portal-data/external/387733": {
+   "title": "USDA FoodData Central, Branded Foods: McVitie's Digestives Biscuits, FDC ID 387733",
+   "by": "",
+   "where": "",
+   "year": 2019,
+   "url": "https://fdc.nal.usda.gov/portal-data/external/387733",
+   "type": "dataset"
+  },
   "https://food.ec.europa.eu/food-safety/novel-food/decisions-terminating-procedure_en": {
    "title": "European Commission: Decisions terminating the novel food procedure",
    "by": "",
@@ -6804,6 +7184,14 @@
    "url": "https://goodlifeaward.env.go.jp/report/480/",
    "type": "agency"
   },
+  "https://henriettes-herb.com/eclectic/sturtevant/phalaris.html": {
+   "title": "Sturtevant’s Edible Plants of the World, edited by U. P. Hedrick: Phalaris canariensis",
+   "by": "",
+   "where": "",
+   "year": 1919,
+   "url": "https://henriettes-herb.com/eclectic/sturtevant/phalaris.html",
+   "type": "book"
+  },
   "https://i.ifeng.com/c/8wg4zfcqtWy": {
    "title": "Tianyan News via ifeng: how Guizhou built a cili industry, September 2026 (in Chinese)",
    "by": "",
@@ -6818,6 +7206,14 @@
    "where": "",
    "year": 2026,
    "url": "https://idea-cp.cnfin.com/ice/2026/05/29/9732a651ec204ea3ac601434c8d3c365.pdf",
+   "type": "web"
+  },
+  "https://iharf.ca/wp-content/uploads/2024/02/Canary-seed-varietal-response-to-agronomic-inputs.pdf": {
+   "title": "Canary seed varietal response to agronomic inputs (ADOPT project report, 2022 trials)",
+   "by": "",
+   "where": "",
+   "year": 2022,
+   "url": "https://iharf.ca/wp-content/uploads/2024/02/Canary-seed-varietal-response-to-agronomic-inputs.pdf",
    "type": "web"
   },
   "https://inchem.org/documents/jecfa/jecmono/v1056je01.pdf": {
@@ -6892,6 +7288,14 @@
    "url": "https://journals.flvc.org/edis/article/download/130318/135568/238034",
    "type": "agency"
   },
+  "https://juniperpublishers.com/artoaj/pdf/ARTOAJ.MS.ID.556315.pdf": {
+   "title": "Functional Yogurt Added with Aqueous Extract of Canary Seed (Phalaris canariensis L.): Effect on the Physicochemical, Microbiological, Sensory and Rheological Characteristics",
+   "by": "",
+   "where": "",
+   "year": 2021,
+   "url": "https://juniperpublishers.com/artoaj/pdf/ARTOAJ.MS.ID.556315.pdf",
+   "type": "journal"
+  },
   "https://kobietawsadzie.pl/borowka-wygrywa-truskawka-walczy-a-malina-oto-prawdziwy-obraz-polskich-upraw-jagodowych/": {
    "title": "Report of a talk on Polish berry acreage at a 2025 growers' forum (in Polish)",
    "by": "",
@@ -6915,6 +7319,14 @@
    "year": 2022,
    "url": "https://krex.k-state.edu/server/api/core/bitstreams/a2e2ab16-b4d1-44af-9b02-adeaec426416/content",
    "type": "book"
+  },
+  "https://kujnsr.com/JNSR/article/download/119/197/896": {
+   "title": "Development of blended RTS (ready to serve) drink from pomegranate and plum fruits",
+   "by": "",
+   "where": "",
+   "year": 2024,
+   "url": "https://kujnsr.com/JNSR/article/download/119/197/896",
+   "type": "journal"
   },
   "https://lambic.info/Kriek": {
    "title": "Kriek, Lambic.info",
@@ -7178,6 +7590,14 @@
    "where": "",
    "year": 2022,
    "url": "https://repositorio.inta.gob.ar/bitstream/handle/20.500.12123/11566/INTA_CRMendoza-SanJuan_EEALaConsulta_Perez_MG_Physicochemical_properties_degradation_kinetics_and_antioxidant_capacity.pdf?sequence=1&isAllowed=y",
+   "type": "journal"
+  },
+  "https://repositorio.inta.gob.ar/handle/20.500.12123/7299?show=full": {
+   "title": "Microstructural characteristics and physical properties of corn-based extrudates affected by the addition of millet, sorghum, quinoa and canary seed flour (Food Structure, 10.1016/j.foostr.2020.100140)",
+   "by": "",
+   "where": "",
+   "year": 2020,
+   "url": "https://repositorio.inta.gob.ar/handle/20.500.12123/7299?show=full",
    "type": "journal"
   },
   "https://repositorio.lamolina.edu.pe/server/api/core/bitstreams/666292cf-1a39-4502-9a96-826cbf2b8b8f/content": {
@@ -7588,6 +8008,62 @@
    "url": "https://www.blv.admin.ch/dam/it/sd-web/v3owCO46nxVk/einstufung-als-neuartiges-lebensmittel-kakadupflaume-2025-it.pdf",
    "type": "agency"
   },
+  "https://www.canada.ca/content/dam/cgc-ccg/documents/statistiques-statistics/grain-varieties-acreage-insured/varieties-OMP-2026.csv": {
+   "title": "Canadian Grain Commission, Grain varieties by acreage insured, oilseed, pulse and minor grain, 2026",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.canada.ca/content/dam/cgc-ccg/documents/statistiques-statistics/grain-varieties-acreage-insured/varieties-OMP-2026.csv",
+   "type": "dataset"
+  },
+  "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/origin-development.html": {
+   "title": "Canary seed: a novel cereal from the Canadian Prairies. Origin and development (Canadian Grain Commission)",
+   "by": "",
+   "where": "",
+   "year": 2023,
+   "url": "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/origin-development.html",
+   "type": "agency"
+  },
+  "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/production.html": {
+   "title": "Canary seed: a novel cereal from the Canadian Prairies. Production (Canadian Grain Commission)",
+   "by": "",
+   "where": "",
+   "year": 2023,
+   "url": "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/production.html",
+   "type": "agency"
+  },
+  "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/trends-outlooks.html": {
+   "title": "Canary seed: a novel cereal from the Canadian Prairies. Trends and outlooks (Canadian Grain Commission)",
+   "by": "",
+   "where": "",
+   "year": 2023,
+   "url": "https://www.canada.ca/en/grain-commission/services/science/research-papers-reports/canary-seed-novel-cereal/trends-outlooks.html",
+   "type": "agency"
+  },
+  "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/information-wheat-allergic-individuals-canary-seed.html": {
+   "title": "Health Canada, Information for Wheat-Allergic Individuals: Canary Seed",
+   "by": "",
+   "where": "",
+   "year": 2020,
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/information-wheat-allergic-individuals-canary-seed.html",
+   "type": "agency"
+  },
+  "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/novel-food-information-glabrous-canary-seed-phalaris-canariensis.html": {
+   "title": "Health Canada, Novel Food Information: Glabrous canary seed (Phalaris canariensis L.)",
+   "by": "",
+   "where": "",
+   "year": 2016,
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/approved-products/novel-food-information-glabrous-canary-seed-phalaris-canariensis.html",
+   "type": "agency"
+  },
+  "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/requesting-novelty-determination/list-non-novel-determinations.html": {
+   "title": "List of non-novel determinations for food and food ingredients (Health Canada)",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/requesting-novelty-determination/list-non-novel-determinations.html",
+   "type": "agency"
+  },
   "https://www.canada.ca/en/health-canada/services/food-nutrition/legislation-guidelines/acts-regulations/notices-proposal-notices-modification/list-permitted-food-colours-jagua-genipin-glycine-blue.html": {
    "title": "Proposal to modify the List of Permitted Food Colours (Jagua (genipin-glycine) blue), PFAA-2603",
    "by": "",
@@ -7644,12 +8120,20 @@
    "url": "https://www.dcceew.gov.au/sites/default/files/documents/wto-application-kakadu-plum-wa-2026.pdf",
    "type": "agency"
   },
+  "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:IND607610354%20src:agr&resultType=core&format=json": {
+   "title": "Evaluation of bioactive constituents of Garcinia indica (kokum) as a potential source of hydroxycitric acid, anthocyanin, and phenolic compounds",
+   "by": "",
+   "where": "",
+   "year": 2022,
+   "url": "https://europepmc.org/article/AGR/IND607610354",
+   "type": "journal"
+  },
   "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:IND608598578%20src:agr&resultType=core&format=json": {
    "title": "Influence of variety and harvest on the sensory characteristics of chocolate made from cocoa fermented with different pulp contents",
    "by": "",
    "where": "",
    "year": 2024,
-   "url": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:IND608598578%20src:agr&resultType=core&format=json",
+   "url": "https://europepmc.org/article/AGR/IND608598578",
    "type": "journal"
   },
   "https://www.ecfr.gov/api/versioner/v1/full/2017-01-03/title-7.xml?part=319&section=319.28": {
@@ -7667,6 +8151,14 @@
    "year": 2026,
    "url": "https://www.ecfr.gov/api/versioner/v1/full/2026-12-22/title-7.xml?part=319&section=319.56-11",
    "type": "regulation"
+  },
+  "https://www.efsa.europa.eu/sites/default/files/2026-05/2026_04_23_FBOs%20meeting_HCA_final.pdf": {
+   "title": "EFSA: draft scientific opinion on the safety of hydroxycitric acid and plant preparations containing hydroxycitric acid, slides for the meeting with food business operators, 23 April 2026",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.efsa.europa.eu/sites/default/files/2026-05/2026_04_23_FBOs%20meeting_HCA_final.pdf",
+   "type": "agency"
   },
   "https://www.eurannallergyimm.com/wp-content/uploads/2019/11/Martini.pdf": {
    "title": "Anaphylaxis to baobab fruit: the paradox of \"natural healthy food\"",
@@ -7690,6 +8182,14 @@
    "where": "",
    "year": 2005,
    "url": "https://www.fao.org/input/download/standards/10154/CXS_247e.pdf",
+   "type": "agency"
+  },
+  "https://www.fda.gov/consumers/consumer-updates/bottled-water-everywhere-keeping-it-safe": {
+   "title": "FDA consumer update: Bottled Water Everywhere: Keeping it Safe",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.fda.gov/consumers/consumer-updates/bottled-water-everywhere-keeping-it-safe",
    "type": "agency"
   },
   "https://www.fda.gov/food/constituent-updates/fda-withdraws-draft-guidance-applicability-color-additive-regulations-authorizing-use-certain-fruit": {
@@ -7724,6 +8224,14 @@
    "url": "https://www.fda.gov/food/hfp-constituent-updates/fda-withdraws-draft-guidance-applicability-color-additive-regulations-authorizing-use-certain-fruit",
    "type": "agency"
   },
+  "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/evimeria-el-aztecano-inc-624797-11162022": {
+   "title": "FDA warning letter to Evimeria El Aztecano, Inc., 16 November 2022",
+   "by": "",
+   "where": "",
+   "year": 2022,
+   "url": "https://www.fda.gov/inspections-compliance-enforcement-and-criminal-investigations/warning-letters/evimeria-el-aztecano-inc-624797-11162022",
+   "type": "agency"
+  },
   "https://www.fda.gov/media/113614/download": {
    "title": "GRAS Notice 742, part 1: the maker's notice for duckweed powder (Parabel Ltd.)",
    "by": "",
@@ -7746,6 +8254,14 @@
    "where": "",
    "year": 2020,
    "url": "https://www.fda.gov/media/154680/download",
+   "type": "agency"
+  },
+  "https://www.fda.gov/media/156660/download": {
+   "title": "GRAS Notice 1027 as filed: Miracle fruit powder, Miracle Fruit Farm, LLC",
+   "by": "",
+   "where": "",
+   "year": 2021,
+   "url": "https://www.fda.gov/media/156660/download",
    "type": "agency"
   },
   "https://www.fda.gov/media/159751/download": {
@@ -7836,6 +8352,14 @@
    "url": "https://www.floraldaily.com/article/9197483/waxflower-worldwide-an-insight-into-the-past-present-and-future",
    "type": "web"
   },
+  "https://www.foodandnutritionjournal.org/volume6number1/hmf-as-a-quality-indicator-in-garcinia-indica-fruit-juice-concentrate/": {
+   "title": "HMF as a quality indicator in Garcinia indica fruit juice concentrate",
+   "by": "",
+   "where": "",
+   "year": 2018,
+   "url": "https://www.foodandnutritionjournal.org/volume6number1/hmf-as-a-quality-indicator-in-garcinia-indica-fruit-juice-concentrate/",
+   "type": "journal"
+  },
   "https://www.foodnavigator-usa.com/Article/2023/12/05/Oterra-Ecoflora-complete-the-full-spectrum-of-natural-colors-with-FDA-approval-of-Jagua-Blue": {
    "title": "Oterra, Ecoflora 'complete the full spectrum of natural colors' with FDA approval of Jagua Blue",
    "by": "",
@@ -7906,6 +8430,14 @@
    "where": "",
    "year": 1982,
    "url": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-097.pdf",
+   "type": "agency"
+  },
+  "https://www.gov.uk/government/publications/31st-march-2026-committee-on-toxicity-meeting/draft-scientific-opinion-on-the-safety-of-hydroxycitric-acid-and-plant-preparations-containing-hydroxycitric-acid-for-public-consultation": {
+   "title": "UK Committee on Toxicity, 31 March 2026 meeting: draft scientific opinion on the safety of hydroxycitric acid and plant preparations containing hydroxycitric acid, for public consultation",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.gov.uk/government/publications/31st-march-2026-committee-on-toxicity-meeting/draft-scientific-opinion-on-the-safety-of-hydroxycitric-acid-and-plant-preparations-containing-hydroxycitric-acid-for-public-consultation",
    "type": "agency"
   },
   "https://www.govinfo.gov/content/pkg/FR-1977-05-24/pdf/FR-1977-05-24.pdf": {
@@ -7994,6 +8526,14 @@
    "where": "",
    "year": 2026,
    "url": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=FoodSubstances&id=ROSEHIPSEXTRACTROSASPP",
+   "type": "agency"
+  },
+  "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=FoodSubstances&id=YERBASANTAFLUIDEXTRACTERIODICTYONCALIFORNICUMHOOKANDARNTORR": {
+   "title": "FDA Substances Added to Food: Yerba santa, fluid extract (Eriodictyon californicum)",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=FoodSubstances&id=YERBASANTAFLUIDEXTRACTERIODICTYONCALIFORNICUMHOOKANDARNTORR",
    "type": "agency"
   },
   "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=FoodSubstances&sort=Sortterm&order=ASC&startrow=1&type=basic&search=zanthoxylum": {
@@ -8324,6 +8864,22 @@
    "url": "https://www.nuffieldscholar.org/sites/default/files/2025-07/King%2C%20J%20FINAL%20WEB.pdf",
    "type": "web"
   },
+  "https://www.ofai.org/wp-content/uploads/2011/04/Resource-book-on-Kokum.pdf": {
+   "title": "Resource Book on Kokum (Garcinia indica Choisy), incorporating proceedings of three national seminars held in 2001, 2005 and 2011",
+   "by": "",
+   "where": "",
+   "year": 2012,
+   "url": "https://www.ofai.org/wp-content/uploads/2011/04/Resource-book-on-Kokum.pdf",
+   "type": "book"
+  },
+  "https://www.plantarchives.org/article/163%20STUDIES-ON-OPTIMIZATION-OF-KOKUM-BASED-ANTHOCYANIN-INFUSED-WHITE-FLESH-GUAVA-READY-TO-SERVE-BEVERAGE.pdf": {
+   "title": "Studies on optimization of kokum-based anthocyanin infused white flesh guava ready to serve beverage",
+   "by": "",
+   "where": "",
+   "year": 2025,
+   "url": "https://www.plantarchives.org/article/163%20STUDIES-ON-OPTIMIZATION-OF-KOKUM-BASED-ANTHOCYANIN-INFUSED-WHITE-FLESH-GUAVA-READY-TO-SERVE-BEVERAGE.pdf",
+   "type": "journal"
+  },
   "https://www.portafolio.co/negocios/empresas/azul-de-jagua-para-alimentos-es-registrado-por-la-fda-594197": {
    "title": "Azul de jagua para alimentos es registrado por la FDA",
    "by": "",
@@ -8372,12 +8928,36 @@
    "url": "https://www.qikan.com.cn/article/shia20230131.html",
    "type": "journal"
   },
+  "https://www.researchsquare.com/article/rs-3611739/latest.pdf": {
+   "title": "Preprint of the pancake study (Research Square rs-3611739)",
+   "by": "",
+   "where": "",
+   "year": 2023,
+   "url": "https://www.researchsquare.com/article/rs-3611739/latest.pdf",
+   "type": "journal"
+  },
+  "https://www.revistarenut.org/index.php/revista/article/download/157/215": {
+   "title": "Elaboración de una bebida de alpiste (Phalaris canariensis L.) y su aplicación en ratas con hipercolesterolemia inducida experimentalmente",
+   "by": "",
+   "where": "",
+   "year": 2011,
+   "url": "https://www.revistarenut.org/index.php/revista/article/download/157/215",
+   "type": "journal"
+  },
   "https://www.sandiegocounty.gov/content/dam/sdc/awm/docs/2025%20San%20Diego%20County%20Crop%20Report.pdf": {
    "title": "2025 San Diego County Crop Statistics and Annual Report",
    "by": "",
    "where": "",
    "year": 2026,
    "url": "https://www.sandiegocounty.gov/content/dam/sdc/awm/docs/2025%20San%20Diego%20County%20Crop%20Report.pdf",
+   "type": "agency"
+  },
+  "https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/field-crops/specialty-crops/canary-seed": {
+   "title": "Government of Saskatchewan, Canary seed",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.saskatchewan.ca/business/agriculture-natural-resources-and-industry/agribusiness-farmers-and-ranchers/crops-and-irrigation/field-crops/specialty-crops/canary-seed",
    "type": "agency"
   },
   "https://www.sayweee.com/en/product/Roxburgh-rose-Straight-Juice-King-of-Vitamin-C/2966681": {
@@ -8499,6 +9079,14 @@
    "year": 2026,
    "url": "https://www.yami.com/us/en/p/wild-rosa-roxburghii-mixed-fruit-juice-drink-8-8oz-6-6-packs/1155029951",
    "type": "web"
+  },
+  "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204b-eng.pdf": {
+   "title": "Statistics Canada, Production of principal field crops, November 2026",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www150.statcan.gc.ca/n1/daily-quotidien/261204/dq261204b-eng.pdf",
+   "type": "dataset"
   },
   "https://xdspkj.ijournals.cn/xdspkj/article/abstract/20201222?st=search": {
    "title": "Spray drying of Rosa roxburghii juice into powder, process optimization (Modern Food Science and Technology, in Chinese)",

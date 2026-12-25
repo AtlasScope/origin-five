@@ -42,6 +42,7 @@ export function origin(n, from) {
   return null
 }
 
+const ratings = existsSync(join(R, 'ratings.json')) ? read('ratings.json').cells : {}, teases = existsSync(join(R, 'teases.json')) ? read('teases.json') : {}
 function* sentences(rec, map) {
   const walk = function* (x, path) {
     if (!x || typeof x !== 'object') return
@@ -52,6 +53,8 @@ function* sentences(rec, map) {
     for (const [k, v] of Object.entries(x)) if (!['claims', 'sources', 'searches', 'unknowns'].includes(k)) yield* walk(v, path ? `${path}.${k}` : k)
   }
   yield* walk(rec, ''); if (map) yield* walk(map, 'serving')
+  if (teases[rec.id]) yield { path: 'card line', text: teases[rec.id], claims: rec.hook.claims, also: [] }
+  for (const [b, row] of Object.entries(ratings[rec.id] ?? {})) for (const [c, x] of Object.entries(row ?? {})) yield { path: `rating ${b} ${c}`, text: x.why, claims: x.claims ?? [], also: [rec.briefs[b]?.use.amount].filter((v) => typeof v === 'number') }
 }
 
 if (process.argv[1] === import.meta.filename) {
@@ -61,7 +64,7 @@ if (process.argv[1] === import.meta.filename) {
     const rec = read(`plants/${id}.json`), map = existsSync(join(R, `serving/${id}.json`)) ? read(`serving/${id}.json`) : null
     for (const s of sentences(rec, map)) {
       const cited = s.claims.map((k) => rec.claims[k]).filter(Boolean), from = [...numbers(cited.map((c) => `${c.quote} ${c.at ?? ''} ${c.note ?? ''}`).join(' | '), true), ...cited.map((c) => rec.sources[c.source]?.year).filter(Boolean), ...s.also, ...cited.flatMap((c) => numbers(`${rec.sources[c.source]?.title ?? ''} ${rec.sources[c.source]?.ref ?? ''}`, true)), 360, 240, 30, 100, ...OURS]
-      for (const n of numbers(s.text.replace(/\b(?:CFR(?: part)?|sections?|parts?)\s+\d[\d.]*(?:\([a-z0-9]+\))*(?:(?:,| and| or)+\s+\d+\.\d+(?:\([a-z0-9]+\))*)*/g, ''))) {  // the number of a rule is an address, not a measurement
+      for (const n of numbers(s.text.replace(/\b(?:CFR(?: parts?)?|sections?|parts?)\s+\d[\d.]*(?:\([a-z0-9]+\))*(?:(?:,| and| or)+\s+\d+(?:\.\d+)?(?:\([a-z0-9]+\))*(?!\s*(?:%|mg|g\b|µg|people|°)))*/g, ''))) {  // the number of a rule is an address, not a measurement
         if (Number.isInteger(n) && n <= 3) continue; const o = origin(n, from); tally[o ?? 'none'] = (tally[o ?? 'none'] ?? 0) + 1; if (!o) open++; if (!o || (show && o !== 'quoted')) { console.log(`${o ? o : 'NO ORIGIN'}  ${id}  ${s.path}\n   ${n} in “${s.text}”\n   cites ${s.claims.join(', ')}`) } }
     }
   }

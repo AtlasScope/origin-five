@@ -21,7 +21,8 @@
   ],
   "forms": [
     {"id": "leaf-protein", "label": "White purified leaf protein powder, Lemna minor", "claims": ["f1256-white", "f1256-minor"]},
-    {"id": "powder", "label": "Green whole-plant powder, Lemna or Wolffia", "claims": ["f742-green", "f742-species"]},
+    {"id": "powder", "label": "Green powder, mostly Lemna, as in FDA's 2018 letter", "claims": ["f742-green", "f742-species", "ep-mix"]},
+    {"id": "wolffia", "label": "Dried Wolffia powder, including the Mankai strain", "claims": ["ew-vitk", "ws-farm", "bact-farm"]},
     {"id": "concentrate", "label": "Green protein concentrate, sold in the EU", "claims": ["eu1048-mix", "ec-safe"]},
     {"id": "fresh", "label": "Fresh or heated whole plants", "claims": ["eu153-ok", "app-market"]}
   ],
@@ -100,13 +101,13 @@
     {
       "name": "Vitamin K1 (phylloquinone)",
       "job": "High in green powders and concentrates. It matters to people who take blood thinners such as warfarin.",
-      "pubchemCid": null,
+      "pubchemCid": 5284607,
       "signature": false,
       "claims": ["ew-vitk", "ec-vitk", "ec-150"]
     },
     {
       "name": "Manganese",
-      "job": "A mineral the plant takes up from its water. It is why European reviewers could not clear the dried powders.",
+      "job": "A mineral the plant takes up from its water. It is why European reviewers could not call the dried powders safe.",
       "pubchemCid": null,
       "signature": false,
       "claims": ["ep-mn", "ep-mn42", "ep-concl", "ew-concl"]
@@ -142,6 +143,34 @@
       "method": "Maker's five-batch release tests, sent to FDA",
       "year": 2025,
       "claims": ["n1256-protein"]
+    },
+    {
+      "id": "digested-leaf",
+      "what": "Protein digested in a lab gut model",
+      "form": "White leaf protein powder",
+      "subject": "extract",
+      "min": null,
+      "max": null,
+      "typical": 83.2,
+      "unit": "%",
+      "basis": "not stated",
+      "method": "Maker's tiny-TIMsg test, 6 hours. Casein gave 88",
+      "year": 2025,
+      "claims": ["n1256-digest"]
+    },
+    {
+      "id": "quality-leaf",
+      "what": "Protein quality score (DIAAS)",
+      "form": "White leaf protein powder",
+      "subject": "extract",
+      "min": null,
+      "max": null,
+      "typical": 109,
+      "unit": "%",
+      "basis": "not stated",
+      "method": "Worked out from the same lab gut model. Casein scored 105",
+      "year": 2025,
+      "claims": ["n1256-diaas"]
     },
     {
       "id": "fiber-leaf",
@@ -210,7 +239,6 @@
     {
       "id": "b12-leaf",
       "what": "Vitamin B12, active form not confirmed",
-      "nutrient": "vitaminB12",
       "form": "White leaf protein powder",
       "subject": "extract",
       "min": 7.46,
@@ -221,7 +249,7 @@
       "n": "3 batches",
       "method": "Outside laboratory, reported as cyanocobalamin",
       "year": 2025,
-      "converted": "The lab prints 74,6 and 95,4 µg per kg, with decimal commas. Divided by 10.",
+      "converted": "The lab prints 74,6 and 95,4 µg per kg, with decimal commas. Divided by 10. Not counted toward a Daily Value.",
       "claims": ["n1256-b12-low", "n1256-b12-high"]
     },
     {
@@ -476,7 +504,7 @@
       "unit": "µg/100 g",
       "basis": "as sold",
       "n": "7 batches",
-      "method": "AOAC 942.23, reviewed by EFSA",
+      "method": "Maker's data reviewed by EFSA",
       "year": 2021,
       "converted": "Two batches read under 0.4, the detection limit. The low end is set to 0. The maker's own study found 2.8.",
       "claims": ["ew-b12", "b12-val"]
@@ -543,6 +571,35 @@
       "claims": ["nw-denat"]
     },
     {
+      "id": "soluble-ph3",
+      "what": "Protein that dissolves at pH 3, against pH 7",
+      "form": "Lemna gibba protein concentrate",
+      "subject": "extract",
+      "min": null,
+      "max": null,
+      "typical": 30,
+      "unit": "%",
+      "basis": "solution",
+      "method": "13% mix, spun at 15,000 g. The best value, set to 100, was 70% of all protein",
+      "year": 2021,
+      "converted": "Read by us from the chart in Figure 5. It also reads about 23 at pH 3.5, 16 at pH 4 and 7 at pH 4.5.",
+      "claims": ["nw-fig", "nw-ph"]
+    },
+    {
+      "id": "soluble-wolffia",
+      "what": "Protein that dissolves at pH 3",
+      "form": "Lab-made Wolffia globosa protein concentrate",
+      "subject": "extract",
+      "min": null,
+      "max": null,
+      "typical": 1.6,
+      "unit": "%",
+      "basis": "solution",
+      "method": "1% mix, spun, protein by dye test. At pH 7 it was 57.07",
+      "year": 2023,
+      "claims": ["wp-sol", "wp-sol7"]
+    },
+    {
       "id": "foam-ph7",
       "what": "Foam volume over starting liquid, pH 7",
       "form": "Water lentil protein concentrate, 1.5% protein",
@@ -585,6 +642,22 @@
       "claims": ["ws-fiber", "ws-formula"]
     },
     {
+      "id": "bread-liking",
+      "what": "Overall liking, rice bread with 5% powder",
+      "form": "Bread with dried Wolffia powder",
+      "subject": "finished serving",
+      "min": null,
+      "max": null,
+      "typical": 7,
+      "unit": "other",
+      "unitText": "points of 9",
+      "basis": "as sold",
+      "n": "50 people",
+      "method": "9-point scale. Bread without powder also scored 7.0, and 20% scored 6.0",
+      "year": 2026,
+      "claims": ["br-like", "br-panel"]
+    },
+    {
       "id": "taste-lemna",
       "what": "Pleasantness of taste, warm dish",
       "form": "64 g freeze-dried Lemna minor in broth",
@@ -605,10 +678,10 @@
   "behavior": {
     "color": [
       {
-        "text": "The purified Lemna protein is white. The whole-plant powder is green, so it colors whatever it goes into.",
+        "text": "The purified Lemna protein is white. The whole-plant powder is green, and its maker says it colors food and drinks at normal use levels. A degreened version is beige.",
         "subject": "extract",
         "level": "composition",
-        "claims": ["f1256-white", "f742-green"]
+        "claims": ["f1256-white", "f742-green", "n742-tint", "n742-beige"]
       },
       {
         "text": "Light bleaches the green powder. In foil bags that kept light out, its color held for 18 months at 20 °C.",
@@ -637,36 +710,42 @@
         "claims": ["pea-taste", "pea-bitter"]
       },
       {
+        "text": "In rice bread, 50 tasters gave 5% Wolffia powder the same overall liking as none, 7.0 of 9. Bread with 10% and 15% scored 6.5. Only 20% was significantly lower, at 6.0.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": ["br-like", "br-panel"]
+      },
+      {
         "text": "A puffed rice snack with 26% Wolffia powder scored above 6 of 9 on every trait. The plain snack still scored higher on color, odor, taste, texture and overall liking.",
         "subject": "finished serving",
         "level": "sensory",
         "claims": ["ws-over6", "ws-liked", "ws-formula"]
       },
       {
-        "text": "Above 2.4% of a fried sweet potato dough, Wolffia powder brought an unwanted strong green odor.",
+        "text": "In fresh pasta, up to 5% Wolffia powder scored above plain pasta on every trait. A strong grassy or green odor set the ceiling: 5% in pasta and 2.4% in fried sweet potato dough.",
         "subject": "finished serving",
         "level": "sensory",
-        "claims": ["wf-odor"]
+        "claims": ["wf-pasta", "wf-grassy", "wf-odor"]
       },
       {
-        "text": "The white protein is described as odorless. No taste panel was found, and its maker left taste blank in the storage test. It still holds 6.3 to 9.4 g/kg of tannins, which can taste drying.",
+        "text": "The white protein is described as odorless. No taste panel was found, and the maker's storage test lists taste as N/A. It still holds 6.3 to 9.4 g/kg of tannins, which can taste drying.",
         "subject": "extract",
         "level": "sensory",
         "claims": ["f1256-white", "n1256-notaste", "n1256-tan-low", "n1256-tan-high"]
       },
       {
-        "text": "The idea matters before the first bite. In Dutch interviews people were mostly positive about duckweed as food, but murky ponds also came to mind.",
+        "text": "The idea matters before the first bite. Ten Dutch interviewees were mostly positive, but murky ponds came to mind. In a survey of 669 people, duckweed was easier to accept in a meal that suits greens.",
         "subject": "whole food",
         "level": "sensory",
-        "claims": ["nl-pond"]
+        "claims": ["nl-pond", "nl-survey"]
       }
     ],
     "solubility": [
       {
-        "text": "A Lemna gibba protein concentrate dissolved worst near pH 5 and well far from it. Smoothies sit at pH 3.6 to 4.4, close to that low point.",
+        "text": "Acid is the weak spot. One Lemna gibba protein was tested from pH 8 down to 3. It dissolved worst near pH 5. By our reading of the chart, only about 30% as much dissolved at pH 3 as at pH 7, and about one sixth at pH 4.",
         "subject": "extract",
         "level": "process",
-        "claims": ["nw-sol"]
+        "claims": ["nw-sol", "nw-ph", "nw-fig"]
       },
       {
         "text": "A second lab judged 1.5% protein mixes by eye. Its water lentil protein was mostly insoluble at pH 4 and highly soluble at pH 7. Whole powder was mostly insoluble at both.",
@@ -675,7 +754,13 @@
         "claims": ["mu-insol", "mu-sol7", "mu-cond"]
       },
       {
-        "text": "Leaf protein from sugar beet, the same enzyme, dissolved above 80% below pH 4.0. A soda near pH 3 could therefore work. Nobody has published that test with Lemna.",
+        "text": "A lab-made Wolffia protein did worse: 1.60% dissolved at pH 3, against 57.07% at pH 7. Cutting it with enzymes raised that to 34.47% or more, but that would be a different ingredient from the one in FDA's letter.",
+        "subject": "extract",
+        "level": "process",
+        "claims": ["wp-sol", "wp-sol7"]
+      },
+      {
+        "text": "Results disagree. Sugar beet leaf protein, which is the same enzyme, dissolved above 80% below pH 4.0. Plant source and process matter, so the exact US powder needs its own test.",
         "subject": "extract",
         "level": "process",
         "claims": ["beet-sol"]
@@ -689,13 +774,19 @@
         "claims": ["f1256-shelf"]
       },
       {
-        "text": "Acid alone unfolds the protein. It melts at 62 °C at pH 7, but at pH 4 no melting peak was left to measure.",
+        "text": "Acid alone unfolds the protein. At pH 7 it unfolds at 62 °C, but at pH 4 it had already unfolded before heating.",
         "subject": "extract",
         "level": "process",
-        "claims": ["nw-denat"]
+        "claims": ["nw-denat", "nw-acid"]
       }
     ],
     "processing": [
+      {
+        "text": "The white color comes from cleanup. The maker clumps chlorophyll out of the green juice with calcium chloride, strips polyphenols with activated carbon, then filters and dries it.",
+        "subject": "extract",
+        "level": "process",
+        "claims": ["f1256-process", "f1256-white"]
+      },
       {
         "text": "Heat turns strong mixes into a gel. Duckweed protein began to set near 40 °C and hardened toward 90 °C. At pH 7 its gels came close to egg white.",
         "subject": "extract",
@@ -721,10 +812,10 @@
         "claims": ["n742-bitter", "n742-dense"]
       },
       {
-        "text": "A second notified form is degreened. The maker washed out fat and pigments with 95% ethanol, which leaves a paler whole-plant powder.",
+        "text": "FDA's 2018 letter also covers a degreened powder. The maker washed out fat and pigments with 95% ethanol and described the result as beige.",
         "subject": "whole food",
         "level": "process",
-        "claims": ["f742-degreen", "f742-use"]
+        "claims": ["f742-degreen", "f742-use", "n742-beige"]
       }
     ]
   },
@@ -778,8 +869,8 @@
       "duration": "3 hours",
       "outcome": "Essential amino acids in blood",
       "result": "favorable",
-      "text": "Several essential amino acids rose after Mankai. The authors call it a possible high-quality substitute for animal protein. We could read only the abstract.",
-      "claims": ["mkp-design", "mkp-concl"]
+      "text": "Five essential amino acids, lysine among them, rose from baseline after Mankai. The authors call it a possible high-quality substitute for animal protein. We could read only the abstract.",
+      "claims": ["mkp-design", "mkp-eaa", "mkp-concl"]
     },
     {
       "subject": "whole food",
@@ -817,7 +908,7 @@
       "duration": "18 months. Iron was checked at 6",
       "outcome": "Iron status and blood vitamin B12",
       "result": "mixed",
-      "text": "Iron status held on the low-meat diet. Blood B12 rose 15.4%, against 5.2% in controls. The authors could not separate Mankai from the other foods. Its maker helped fund the plant analysis.",
+      "text": "Iron status held on the low-meat diet. Blood B12 rose 15.4%, against 5.2% in controls. The authors could not separate Mankai from the other foods. Mankai's maker paid for the plant B12 tests.",
       "claims": ["mki-n", "mki-design", "mki-iron", "mkg-direct", "b12-serum", "b12-sole", "b12-fund"]
     }
   ],
@@ -838,13 +929,13 @@
     {
       "topic": "Vitamin K and blood thinners",
       "severity": "watch",
-      "text": "EFSA says Wolffia powder may counter coumarin blood thinners, and notes an effect from 150 µg of vitamin K1 a day. A 1.29 g serving at the measured range holds 33 to 143 µg. Vitamin K was below detection in the white protein.",
+      "text": "EFSA says Wolffia powder may counter coumarin blood thinners, and notes an effect from 150 µg of vitamin K1 a day. By our arithmetic, 1.29 g of Wolffia holds 33 to 143 µg. The mostly Lemna powder has no published value. The white protein was below detection.",
       "claims": ["ew-coum", "ec-150", "ew-vitk", "n1256-vitk"]
     },
     {
       "topic": "Lead in the leaf protein",
       "severity": "limit",
-      "text": "Five batches held 48.5 to 62.0 ppb of lead. A 7.2 g smoothie serving then carries 0.35 to 0.45 µg. The maker's own limit, 75 ppb, would allow 0.54 µg. California sets a warning level of 0.5 µg a day, and fruit adds its own lead.",
+      "text": "Five batches held 48.5 to 62.0 ppb of lead. A 7.2 g smoothie serving then carries 0.35 to 0.45 µg. The maker's own limit, 75 ppb, would allow 0.54 µg. California sets a warning level of 0.5 µg a day, and the fruit can add more.",
       "claims": ["n1256-lead", "f1256-lead", "ca-lead", "f1256-smoothie"]
     },
     {
@@ -852,6 +943,12 @@
       "severity": "watch",
       "text": "Seven lots of dried Wolffia ran from 0.05 to 0.92 mg/kg of lead. At 1.29 g the worst lot would carry 1.2 µg. Plants take up what is in their water, so every lot needs a metals test.",
       "claims": ["ew-lead"]
+    },
+    {
+      "topic": "Daily amount",
+      "severity": "note",
+      "text": "The maker estimated that people would eat 6.6 g a day of the white protein on average, and 14.1 g at the high end. One 7.2 g smoothie is about half the high end. The safety case leans on a 90-day rat study of dried Wolffia, not of this powder.",
+      "claims": ["f1256-exposure", "f1256-rats", "f1256-smoothie"]
     },
     {
       "topic": "Allergy",
@@ -874,7 +971,7 @@
     {
       "topic": "Vitamin B12 is not dependable",
       "severity": "note",
-      "text": "Bacteria make it, not the plant. Dried Wolffia ran from under 0.4 to 4.4 µg per 100 g, and the EU concentrate from 3.14 to 17.7. The leaf protein was tested as B12 but not for how much people absorb.",
+      "text": "Bacteria make it, not the plant. Dried Wolffia ran from under 0.4 to 4.4 µg per 100 g, and the EU concentrate from 3.14 to 17.7. For the leaf protein, neither the active form nor how much people absorb was confirmed.",
       "claims": ["bact-plants", "bact-team", "ew-b12", "ec-b12", "n1256-b12-low"]
     }
   ],
@@ -916,18 +1013,18 @@
       "status": "no-questions",
       "cite": "GRN 742, 22 Aug 2018",
       "briefs": ["sparkling", "smoothie", "snack"],
-      "text": "FDA had no questions about green or degreened duckweed powder as a protein source. FDA's entry names soft drinks too. The letter warns that the green powder may count as a color additive, and that it is not an approval for coloring.",
-      "claims": ["f742-use", "f742-noq", "f742-color", "n742-chips", "n742-crackers", "f742-drinks"]
+      "text": "FDA had no questions about green or degreened duckweed powder as a protein source in food. The maker's notice names soft drinks, smoothies, chips and crackers. The letter warns that using the green powder may count as a color additive use, and says it does not approve that.",
+      "claims": ["f742-use", "f742-noq", "f742-color", "n742-soft", "n742-smoothie", "n742-chips", "n742-crackers", "f742-drinks"]
     },
     {
       "market": "US",
-      "form": "powder",
-      "use": "Dried Wolffia globosa from another maker",
+      "form": "wolffia",
+      "use": "Wolffia globosa from an Israeli maker",
       "status": "withdrawn",
       "cite": "GRN 984, 8 Oct 2021",
       "briefs": [],
-      "text": "FDA stopped its review at the maker's request. The letter gives a scope problem, a mix of whole foods and ingredients, and names no hazard.",
-      "claims": ["f984-mix"]
+      "text": "FDA stopped its review at the maker's request. The letter gives a scope problem, a mix of uses and forms, and names no hazard. FDA's 2018 letter does include Wolffia species, so a Wolffia powder would have to match that notice.",
+      "claims": ["f984-mix", "f742-species"]
     },
     {
       "market": "US",
@@ -966,7 +1063,7 @@
       "status": "listed",
       "cite": "Regulation (EU) 2025/153",
       "briefs": [],
-      "text": "Approval came after the applicant lowered manganese in the growth water. The plants then held 6 mg/kg fresh, a level like that of spinach. Fresh Wolffia has been allowed since 2021 as a traditional food.",
+      "text": "Approval came after the applicant put less manganese in the growth water. The plants then held 6 mg/kg fresh, a level like that of spinach. Fresh Wolffia has been allowed since 2021 as a traditional food.",
       "claims": ["eu153-ok", "eu153-mn", "eu2191-hist"]
     },
     {
@@ -976,8 +1073,38 @@
       "status": "none-found",
       "cite": "EFSA opinions, 2021 (PMC8591451, PMC8693246)",
       "briefs": [],
-      "text": "EFSA could not establish the safety of either powder, because of manganese. One is the same product FDA had no questions about in 2018. No EU approval was found.",
-      "claims": ["ep-concl", "ew-concl", "ep-mn42"]
+      "text": "EFSA could not establish the safety of either powder, because of manganese. One came from Parabel, the maker of the powder in FDA's 2018 letter. No EU approval was found.",
+      "claims": ["ep-concl", "ew-concl", "ep-mn42", "n1256-efsa", "f742-noq"]
+    },
+    {
+      "market": "other",
+      "form": "leaf-protein",
+      "use": "Food ingredient in Canada",
+      "status": "conventional",
+      "cite": "Health Canada non-novel list, 5 May 2026",
+      "briefs": [],
+      "text": "Canada lists Rubi Protein, the US maker's brand for this powder, as having a history of safe use as a food. The list says these items had no safety assessment there. It has no force in the US.",
+      "claims": ["hc-rubi", "hc-noreview", "agf-1000"]
+    },
+    {
+      "market": "other",
+      "form": "powder",
+      "use": "Food ingredient in Canada, Australia and New Zealand",
+      "status": "conventional",
+      "cite": "Health Canada list, 26 Nov 2018; FSANZ, 2017",
+      "briefs": [],
+      "text": "Canada lists this product, then sold as Lentein Complete, as having a history of safe use. Australia and New Zealand saw no safety concern at up to 24 g a serving. Both views came before EFSA raised manganese in 2021.",
+      "claims": ["hc-lentein", "fs-lentein", "n742-beige", "ep-concl"]
+    },
+    {
+      "market": "other",
+      "form": "wolffia",
+      "use": "Dried Wolffia globosa powder in Australia and New Zealand",
+      "status": "none-found",
+      "cite": "FSANZ Record of Views, 2026 entry",
+      "briefs": [],
+      "text": "In 2026 the food agency called this powder a novel food that needs a safety assessment. We found no permission for it.",
+      "claims": ["fs-wolffia"]
     }
   ],
   "supply": [
@@ -1006,9 +1133,9 @@
     "tonnesYear": null,
     "usGrown": true,
     "commercial": true,
-    "scarcity": false,
-    "basis": "Farms are cited in the United States, Israel and Thailand. No national tonnage is published. The form FDA cleared for smoothies has one US maker, which says it will be short of supply.",
-    "claims": ["agf-eld", "bact-farm", "ws-farm", "wf-farm", "agf-short"]
+    "scarcity": true,
+    "basis": "Farms are cited in the United States, Israel and Thailand. Marked scarce because the one US maker of the white protein says it will be short of supply, and the green powder's maker was liquidated in 2023. No tonnage is published.",
+    "claims": ["agf-eld", "bact-farm", "ws-farm", "wf-farm", "agf-short", "agf-cap", "agf-ch7"]
   },
   "briefs": {
     "sparkling": {
@@ -1022,13 +1149,13 @@
       },
       "function": {
         "grade": "C",
-        "text": "No soda with this protein has been published. Lemna protein dissolves worst near pH 5 and was mostly insoluble at pH 4 in one lab. The same enzyme from sugar beet dissolved above 80% below pH 4, so a clear drink near pH 3 is possible but unproven.",
-        "claims": ["nw-sol", "mu-insol", "beet-sol"]
+        "text": "Poor odds of a clear drink. At pH 3, a Lemna concentrate dissolved only about 30% as well as at pH 7, and just 1.60% of a Wolffia protein dissolved. Sugar beet leaf protein passed 80%, so source and process matter. No soda test of this white protein was found.",
+        "claims": ["nw-fig", "nw-ph", "wp-sol", "beet-sol"]
       },
       "stability": {
         "grade": null,
-        "text": "Not measured in any acidic, fizzy or heat-treated drink. At pH 4 the protein had already lost its folded shape. The 28-month shelf life is for the dry powder.",
-        "claims": ["nw-denat", "f1256-shelf"]
+        "text": "Not measured in any acidic, fizzy or heat-treated drink. At pH 4 a Lemna concentrate had already unfolded before any heat. The 28-month shelf life is for the dry powder.",
+        "claims": ["nw-acid", "f1256-shelf"]
       },
       "handling": {
         "grade": "C",
@@ -1036,8 +1163,8 @@
         "claims": ["mu-foam", "n1256-soda"]
       },
       "objection": {
-        "text": "FDA's letter for this protein does not list soft drinks, and the maker says they are not an intended use. The green powder's letter does reach soft drinks, but that powder is green and mostly insoluble in water.",
-        "claims": ["a1256-notin", "f1256-water", "f742-drinks", "mu-insol", "f742-green"]
+        "text": "FDA's letter for this protein does not list soft drinks, and the maker says they are not an intended use. Both duckweed proteins tested at pH 3 stayed mostly undissolved, so expect haze or sediment.",
+        "claims": ["a1256-notin", "f1256-water", "nw-fig", "wp-sol"]
       },
       "alternative": "Whey protein isolate, which drink makers already use in clear acidic protein drinks. If the drink does not need protein, leave this plant out.",
       "pilot": "At 6.2 g in 360 mL and pH 3.0, does the white protein stay clear, without sediment, after pasteurizing and eight weeks in light?"
@@ -1053,8 +1180,8 @@
       },
       "function": {
         "grade": "C",
-        "text": "It adds 5.8 g of protein and no green color. Acid is the risk. A smoothie sits at pH 3.6 to 4.4. One Lemna protein was mostly insoluble at pH 4 and another dissolved worst near pH 5. No test of this protein in a smoothie was found.",
-        "claims": ["n1256-protein", "f1256-white", "mu-insol", "nw-sol"]
+        "text": "It adds 5.8 g of protein and no green color. The maker's lab gut model digested 83.2% of it, against 88% for casein. Expect a suspended powder, not a solution: at pH 4 one Lemna concentrate dissolved about one sixth as well as at pH 7. No smoothie test of this protein was found.",
+        "claims": ["n1256-protein", "f1256-white", "n1256-digest", "nw-fig", "nw-ph"]
       },
       "stability": {
         "grade": null,
@@ -1063,7 +1190,7 @@
       },
       "handling": {
         "grade": "C",
-        "text": "A dry, odorless powder is simple to store and weigh. Acid is harder. Lemna protein mixes at 10% to 12.5% were much more viscous at pH 4 than at pH 7. At 3%, plan for high-shear mixing and a stabilizer against grit and sediment.",
+        "text": "A dry, odorless powder is simple to store and weigh. In acid, plan for high-shear mixing and a stabilizer against grit and sediment. At 10% to 12.5% protein, Lemna mixes were much more viscous at pH 4 than at pH 7. At 3% the effect should be smaller, but it was not tested.",
         "claims": ["f1256-white", "nw-visc", "mu-insol"]
       },
       "objection": {
@@ -1083,40 +1210,40 @@
         "claims": ["n742-chips", "n742-crackers", "f742-use"]
       },
       "function": {
-        "grade": "B",
-        "text": "A puffed rice snack with 26% Wolffia powder held 12.86 g of protein per 100 g against 6.28 g plain, and 9.97 g of fiber against 1.69 g. The level listed for chips is one sixth of that. It adds only about 0.5 g of protein and 0.4 g of fiber per serving.",
-        "claims": ["ws-protein", "ws-fiber", "ws-formula", "n742-chips"]
+        "grade": "C",
+        "text": "It adds real but small amounts: about 0.5 g of protein and 0.4 g of fiber per serving, plus green color. A puffed rice snack needed 26% Wolffia powder, six times as much, to go from 6.28 to 12.86 g of protein per 100 g.",
+        "claims": ["ep-protein", "ep-protein2", "ep-fiber", "ws-protein", "ws-formula", "n742-chips"]
       },
       "stability": {
-        "grade": "B",
-        "text": "Protein and fiber came through 3 minutes at 150 °C close to the recipe's arithmetic. Green color is weaker. Frying at 150 to 170 °C degraded it, and color scores fell from 8.17 to 6.13 at 2.4% powder. No storage test of a snack was found.",
+        "grade": "C",
+        "text": "Tested with Wolffia, not this powder. After 3 minutes at 150 °C, protein and fiber were close to our arithmetic from the recipe. The green is weaker: frying at 150 to 170 °C cut color scores from 8.17 to 6.13 at 2.4% powder. No storage test of a snack was found.",
         "claims": ["ws-bake", "ws-protein", "ws-fiber", "wf-temp", "wf-fry", "wf-color", "wf-odor"]
       },
       "handling": {
         "grade": "C",
-        "text": "A dry powder suits dry mixing. In one extrusion trial 2.5% Wolffia powder gave the highest expansion at low moisture. More than 2.4% weakened a sweet potato dough and smelled strongly green. Pack against light.",
-        "claims": ["dr-ext", "wf-odor", "n742-light"]
+        "text": "A dry powder suits dry mixing. In rice bread, 5% Wolffia left overall liking at 7.0 of 9, the same as none. In one extrusion trial, 2.5% gave the highest expansion at low moisture. But over 2.4% weakened a fried sweet potato dough and smelled strongly green. Pack against light.",
+        "claims": ["br-like", "br-panel", "dr-ext", "wf-odor", "n742-light"]
       },
       "objection": {
         "text": "The company behind FDA's 2018 letter went into liquidation in 2023. A new supplier must show its powder matches the notice. FDA also said the letter is no approval for color use, and this powder is green.",
-        "claims": ["agf-ch7", "agf-former", "f742-color"]
+        "claims": ["agf-ch7", "agf-former", "agf-date", "f742-color", "n742-tint"]
       },
-      "alternative": "Spinach powder for a green leaf ingredient shoppers know, or pea flour for protein. The white leaf protein at 2.5% is the other open route.",
+      "alternative": "Spinach powder for a green leaf ingredient shoppers know, or pea flour for protein. FDA's letters also cover a beige degreened powder, and the white protein at 2.5%.",
       "pilot": "At 4.3% in a baked corn chip, do tasters like the green color and leaf flavor as much as in a chip made with spinach powder?"
     },
     "notes": {}
   },
   "unknowns": [
     {
-      "text": "No one has published how the white Lemna protein behaves in a fruit drink between pH 3 and 4.4.",
+      "text": "We found no solubility test of the white US protein in acid. Two other duckweed proteins did poorly at pH 3, and sugar beet leaf protein did well.",
       "settle": "Measure sediment, thickness and clarity in the real recipe at pH 3.0, 3.6 and 4.4, before and after heat or high pressure."
     },
     {
-      "text": "No human trial of the white US protein was found. The closest product, a Lemna concentrate, reached 60.4% of whey.",
+      "text": "No human trial of the white US protein was found. Its maker's lab gut model digested 83.2% of it. In people, another Lemna concentrate reached only 60.4% of whey.",
       "settle": "Ask the maker for digestibility data in people, or run a small crossover test against pea protein."
     },
     {
-      "text": "Vitamin K is not reported for the green US powder. Dried Wolffia holds at least four times what fresh Lemna holds on a dry basis.",
+      "text": "Vitamin K is not reported for the green US powder. Dried Wolffia holds several times what fresh Lemna does once the water is counted out.",
       "settle": "Test vitamin K, manganese and lead in three lots of the exact powder before setting a serving."
     },
     {
@@ -1188,7 +1315,7 @@
     },
     "n742-shelf": {
       "source": "n742",
-      "quote": "there was no perceptible change in product color … packaging excluded light exposure, therefore, product color was stable for up to 18 months",
+      "quote": "packaging excluded light exposure, therefore, product color was stable for up to 18 months … LC samples packaged in aluminum foil zip lock bags and stored at 20 °C/50%RH remained stable",
       "at": "Shelf life, Study 1 results",
       "level": "process"
     },
@@ -1418,8 +1545,8 @@
     },
     "eu153-mn": {
       "source": "eu153",
-      "quote": "the content of manganese in Lemna gibba was reduced to a level of 6 mg/kg fresh weight (FW), which is comparable to spinach",
-      "at": "Recital on the July 2024 report",
+      "quote": "by reducing the manganese concentrations in the cultivation medium … the content of manganese in Lemna gibba was reduced to a level of 6 mg/kg fresh weight (FW), which is comparable to spinach",
+      "at": "Recitals on the new cultivation data and the July 2024 report",
       "level": "regulatory"
     },
     "eu153-micro": {"source": "eu153", "quote": "Microcystins < 23 μg/kg", "at": "Annex, specifications", "level": "regulatory"},
@@ -1686,7 +1813,7 @@
     },
     "nl-pond": {
       "source": "dutch",
-      "quote": "consumers generally responded positively towards duckweed as human food, although associations with turbid ponds also did come up",
+      "quote": "In a first interview study (N = 10), consumers generally responded positively towards duckweed as human food, although associations with turbid ponds also did come up",
       "at": "Abstract",
       "level": "sensory"
     },
@@ -1760,7 +1887,7 @@
     },
     "spin-fund": {
       "source": "spinach",
-      "quote": "This work was supported by the Wellcome Trust within the ‘Our Planet, Our Health’ program",
+      "quote": "This work was supported by the Wellcome Trust … and the Dutch Foundation Goeie Grutten",
       "at": "Funding",
       "level": "human"
     },
@@ -1838,6 +1965,148 @@
       "quote": "high water-binding properties, excessive levels can make the food product dry, dense and difficult to manufacture",
       "at": "Section IV, self-limiting levels of use",
       "level": "process"
+    },
+    "nw-ph": {
+      "source": "nieuwland",
+      "quote": "The pH of the protein solution was decreased stepwise from … 8.0 to 3.0 using 1 M HCl",
+      "at": "Methods, solubility",
+      "level": "process"
+    },
+    "nw-fig": {
+      "source": "nieuwland",
+      "quote": "The maximum solubility of the protein is 70% at … a pH over 7. The solubility of protein in Figure 5 is given … relative to the maximum solubility.",
+      "at": "Solubility section and Figure 5",
+      "level": "process"
+    },
+    "nw-acid": {
+      "source": "nieuwland",
+      "quote": "At pH 4, no peaks were … observed, indicating that the pH treatment denatured the … proteins.",
+      "at": "Denaturation section",
+      "level": "process"
+    },
+    "wp-sol": {
+      "source": "wprotein",
+      "quote": "pH 3 | 1.60 ± 0.90 | 34.47 ± 4.57 | 56.30 ± 3.14 | 56.97 ± 3.15",
+      "at": "Table 4, protein concentrate, then enzyme-treated",
+      "level": "process"
+    },
+    "wp-sol7": {"source": "wprotein", "quote": "pH 7 | 57.07 ± 6.01", "at": "Table 4, protein concentrate", "level": "process"},
+    "br-like": {
+      "source": "wbread",
+      "quote": "Overall-liking | 7.0 ± 0.65 | 7.0 ± 0.52 | 6.5 ± 0.74 | 6.5 ± 0.85 | 6.0 ± 0.79",
+      "at": "Table 4, bread with 0, 5, 10, 15 and 20% powder. The text calls 10% best, but this table does not",
+      "level": "sensory"
+    },
+    "br-panel": {
+      "source": "wbread",
+      "quote": "A sensory evaluation was conducted using a 9-point hedonic scale with 50 panelists",
+      "at": "Section 2.11",
+      "level": "sensory"
+    },
+    "n742-beige": {
+      "source": "n742",
+      "quote": "The degreened version of LENTEIN Complete, is a beige free-flowing powder",
+      "at": "General physical properties",
+      "level": "composition"
+    },
+    "n742-tint": {
+      "source": "n742",
+      "quote": "it imparts coloring properties to food or beverages under the intended conditions of use",
+      "at": "General physical properties",
+      "level": "composition"
+    },
+    "n742-soft": {
+      "source": "n742",
+      "quote": "soft drinks, coffee substitutes, and fruit- and vegetable-flavored gelatin drinks",
+      "at": "Section III, intended food uses",
+      "level": "regulatory"
+    },
+    "n742-smoothie": {"source": "n742", "quote": "Smoothie | 2 | 2 | 244", "at": "Table 19", "level": "regulatory"},
+    "n1256-efsa": {
+      "source": "n1256",
+      "quote": "A specific concern related to manganese (Mn) was raised by EFSA in their review of Parabel Ltd",
+      "at": "Section 6, minor components",
+      "level": "regulatory"
+    },
+    "mkp-eaa": {
+      "source": "mkprotein",
+      "quote": "The 3 h blood concentrations of the EAAs: histidine, phenylalanine, threonine, lysine, and tryptophan, triggered by intake of Mankai, was essentially significant as compared to baseline",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "ep-mix": {"source": "efsa-powder", "quote": "species of Lemna genus (70–100%) and the Wolffia genus (0–30%)", "at": "Discussion", "level": "composition"},
+    "hc-rubi": {
+      "source": "hc",
+      "quote": "2026-05-05|Rubi Protein™ Lemna Leaf Protein (LLP) concentrate (Lemna minor)|Protein concentrate powder from water lentil (duckweed)|Ingredient has a history of safe use as a food",
+      "at": "List entry dated 5 May 2026",
+      "level": "regulatory"
+    },
+    "hc-lentein": {
+      "source": "hc",
+      "quote": "2018-11-26|Lentein®Complete - Duckweed (Wolffia globosa and Lemna minor species only) dried powder|A powder made of plant proteins derived from duckweed|Ingredient has a history of safe use as a food",
+      "at": "List entry dated 26 Nov 2018",
+      "level": "regulatory"
+    },
+    "hc-noreview": {
+      "source": "hc",
+      "quote": "did not undergo a safety assessment by Health Canada for food use",
+      "at": "Notes for users of this list",
+      "level": "regulatory"
+    },
+    "fs-lentein": {
+      "source": "fsanz",
+      "quote": "Lentein … No safety concerns identified at … intended levels of use (as an … ingredient in a variety of food products … at up to 24 grams per serving)",
+      "at": "Lentein entry, 2017",
+      "level": "regulatory"
+    },
+    "fs-wolffia": {
+      "source": "fsanz",
+      "quote": "Dried Wolffia globosa … Novel food … Requires an assessment of public health and safety considerations",
+      "at": "Dried Wolffia globosa powder entry, 2026",
+      "level": "regulatory"
+    },
+    "f1256-process": {
+      "source": "grn1256",
+      "quote": "The remaining chlorophyll is coagulated with calcium chloride and removed by filtration. The polyphenols are then absorbed using activated carbon.",
+      "at": "FDA letter, page 3",
+      "level": "process"
+    },
+    "f1256-exposure": {
+      "source": "grn1256",
+      "quote": "6.6 g/person (p)/d at the mean and 14.1 g/p/d at the 90th percentile for the U.S. population aged 2 years and older",
+      "at": "FDA letter, page 3",
+      "level": "regulatory"
+    },
+    "f1256-rats": {
+      "source": "grn1256",
+      "quote": "rats were fed up to 20% of dry W. globosa, corresponding to 13.16 and 15.03 g/kg/d for male and female rats, respectively, for 90 days",
+      "at": "FDA letter, page 4",
+      "level": "animal"
+    },
+    "n1256-digest": {
+      "source": "n1256",
+      "quote": "Reference Protein Casein when compared to the Test Product LLP with 88% ± 6.2% and 83.2% ± 3.3%, respectively",
+      "at": "Section 6, tiny-TIMsg gut model",
+      "level": "in vitro"
+    },
+    "n1256-diaas": {"source": "n1256", "quote": "(DIAAS = 109%) compared to casein (DIAAS = 105%)", "at": "Section 2, protein quality", "level": "in vitro"},
+    "wf-pasta": {
+      "source": "wfood",
+      "quote": "For fresh pasta, increasing the concentration of dried W. globosa resulted in significant improvements in all sensory parameters compared to the control (0 g).",
+      "at": "Results, sensory evaluation",
+      "level": "sensory"
+    },
+    "wf-grassy": {
+      "source": "wfood",
+      "quote": "levels above 10 g significantly affected the pasta’s visual and olfactory attributes, resulting in an undesirable dark green–brown coloration and a strong grassy odor",
+      "at": "Methods, pasta with 0 to 10 g powder per 200 g flour (5%)",
+      "level": "sensory"
+    },
+    "nl-survey": {
+      "source": "dutch",
+      "quote": "In a larger online survey (N = 669), it was confirmed that consumers had a more positive deliberate evaluation of duckweed and were more likely to accept a meal with duckweed if duckweed was applied in a fitting meal",
+      "at": "Abstract",
+      "level": "sensory"
     }
   },
   "sources": {
@@ -1954,7 +2223,8 @@
       "ref": "PMC10529404",
       "read": "full text",
       "title": "Optimization of Water Lentil (Duckweed) Leaf Protein Purification: Identification, Structure, and Foaming Properties",
-      "year": 2023
+      "year": 2023,
+      "why": "A 2024 correction (10.3390/foods13081218) swapped the soluble and insoluble fiber values in Table 1. The solubility and foam results cited here did not change."
     },
     "beet": {
       "type": "journal",
@@ -1983,6 +2253,34 @@
       "read": "full text",
       "title": "Cultivation of Wolffia globosa and its application in functional food development",
       "year": 2025
+    },
+    "wprotein": {
+      "type": "journal",
+      "ref": "PMC10606862",
+      "read": "full text",
+      "title": "Extraction, Enzymatic Modification, and Anti-Cancer Potential of an Alternative Plant-Based Protein from Wolffia globosa",
+      "year": 2023
+    },
+    "wbread": {
+      "type": "journal",
+      "ref": "PMC13704453",
+      "read": "full text",
+      "title": "Thermal Processing of Watermeal for High-Protein Gluten-Free Rice Bread: Effects on Functional and Quality Properties",
+      "year": 2026
+    },
+    "hc": {
+      "type": "agency",
+      "ref": "https://www.canada.ca/en/health-canada/services/food-nutrition/genetically-modified-foods-other-novel-foods/requesting-novelty-determination/list-non-novel-determinations.html",
+      "read": "page",
+      "title": "List of non-novel determinations for food and food ingredients (Health Canada)",
+      "year": 2026
+    },
+    "fsanz": {
+      "type": "agency",
+      "ref": "https://www.foodstandards.gov.au/sites/default/files/2026-12/Record%20of%20Views%20as%20of%20December%202026.pdf",
+      "read": "page",
+      "title": "Record of views formed in response to enquiries, December 2026 (Food Standards Australia New Zealand)",
+      "year": 2026
     },
     "drum": {
       "type": "journal",
@@ -2112,12 +2410,13 @@
     "FDA GRAS notice inventory: lemna, duckweed, wolffia, lentil, rubisco, leaf protein, lemnaceae. Found 742, 984, 1072, 1160 and 1256. Read all five letters.",
     "PubMed: (duckweed[tiab] OR lemna[tiab] OR wolffia[tiab] OR mankai[tiab] OR \"water lentil\"[tiab] OR \"water lentils\"[tiab]) AND (randomized controlled trial[pt] OR clinical trial[pt] OR randomized[tiab] OR randomised[tiab] OR crossover[tiab]) AND (humans[mh] OR participants[tiab] OR adults[tiab] OR volunteers[tiab]). 31 hits. Other papers from the same 294-person diet trial are left out, because Mankai was one of several changes.",
     "Disconfirming, drinks: Europe PMC, duckweed names with smoothie, beverage, juice, drink or shake. 17 hits, none a drink recipe, color or storage study.",
-    "Disconfirming, acid: Europe PMC, RuBisCO with beverage and acid solubility, and with high pressure or pasteurization. No test in a drink like ours.",
-    "Disconfirming, taste: Europe PMC, duckweed with consumer, sensory or taste. 45 hits. Whole Lemna was rated below peas, and a snack with Wolffia below the plain one.",
+    "Disconfirming, acid: Europe PMC, RuBisCO with beverage and acid solubility, and with high pressure or pasteurization; Wolffia, Lemna or duckweed with protein and solubility. No test in a drink like ours. Two duckweed proteins tested at pH 3 stayed mostly undissolved (edepot.wur.nl/548062, Figure 5; PMC10606862, Table 4).",
+    "Disconfirming, taste: Europe PMC, duckweed with consumer, sensory or taste. 45 hits. Whole Lemna was rated below peas and a 26% Wolffia snack below the plain one. Rice bread with 5% Wolffia matched the plain bread.",
     "Disconfirming, nutrition: Europe PMC, duckweed with vitamin B12, cobalamin or pseudocobalamin. Bacteria make it, and lots vary from none detected to 17.7 µg per 100 g.",
     "EFSA Journal, Lemna and Wolffia, 2021 to 2026. EUR-Lex: (EU) 2021/2191, 2024/1048 and 2025/153.",
     "Web: Commission decision on dried water lentil or Wolffia powder after the 2021 opinions. No approval or refusal found.",
     "Web: US suppliers of duckweed or Wolffia powder after 2023. No food supplier with a matching FDA basis found.",
+    "Health Canada non-novel list and FSANZ record of views, December 2026: duckweed, lemna, wolffia, water lentil, Lentein, Rubi.",
     "USDA branded food labels, 466,727 barcodes: lemna, duckweed, water lentil, wolffia, lentein, mankai, rubisco. No label names it."
   ]
 }

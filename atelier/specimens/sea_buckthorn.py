@@ -100,7 +100,7 @@ def layout():
         d = X[:, None] - line[None]; m = np.linalg.norm(d, axis=-1); k = m.argmin(1); near = d[np.arange(n), k]; md = m.min(1)[:, None]; u = near / md; X = X + u * np.maximum(0.195 + sup(u, np.arange(n))[:, None] - md, 0) * 0.6
         d = X[:, None] - near_[None]; along = (d * ax[:, None]).sum(-1); q = np.sqrt((along / (H[:, :1] + 0.03)) ** 2 + np.maximum((d ** 2).sum(-1) - along ** 2, 0) / (H[:, 1:] + 0.03) ** 2); w = np.maximum(1 - q, 0); X = X + (unit(d) * w[..., None]).sum(1) / (w.sum(1)[:, None] + 1e-9) * w.max(1)[:, None] * H[:, 1:] * 0.5
         pull = X - A; far = np.linalg.norm(pull, axis=1, keepdims=True); X = X - pull / far * np.maximum(far - H[:, :1] - S[:, None], 0) * 0.10; X[:, 2] += np.maximum(sup(np.tile([0, 0, 1.0], (n, 1)), np.arange(n)) + 0.01 - X[:, 2], 0)
-    loose = [((2.52, -2.98), 160), ((1.36, -4.02), 24), ((2.96, -3.88), -58)]
+    loose = [((2.52, -2.98), 160), ((1.36, -4.02), 24), ((2.98, -3.94), 206)]
     out = [dict(x=X[i], ax=ax[i], a=H[i, 0], b=H[i, 1], at=A[i], k=i) for i in range(n)]
     for j, (p, g) in enumerate(loose): g = math.radians(g); out.append(dict(x=np.array([p[0], p[1], 0.350]), ax=np.array([math.cos(g), math.sin(g), 0.10]), a=0.46, b=0.352, at=None, k=n + j))
     for i, b in enumerate(out):  # neighbors on the page never share a tag, so every berry keeps its contour
@@ -157,7 +157,7 @@ def cut_berry(b, with_seed=True):
         c = pins(clamp(rho + 0.16 * m), [(0, '#ffcf62'), (0.50, '#feba44'), (0.78, '#fa9f28'), (0.91, '#f28514'), (0.97, '#e0700c'), (1, '#c95b08')]); c = mix(c, ink('#ffe3a0'), 0.38 * sac * (0.35 + 0.65 * i) * smooth(0.97, 0.80, rho)); c = mix(c, ink('#ee8c1c'), 0.42 * smooth(0.10, 0.0, g - f) * smooth(0.98, 0.85, rho) * smooth(1.05, 1.3, d))
         c = mix(c, ink('#fff0cc'), 0.85 * np.exp(-((d - 1.07) / 0.055) ** 2)); return mix(c, ink('#c07a2e'), smooth(1.0, 0.92, d))
     def height(x, y, q, t):
-        P, d, rho, m, (f, g, i) = parts(x, y); return (0.026 * (0.5 - f) + 0.012 * m) * smooth(1.0, 0.88, rho) * smooth(1.02, 1.25, d) - 0.026 * smooth(0.88, 1.0, rho) - (0.045 if with_seed else 0.11) * smooth(1.03, 0.72, d) + 0.010 * np.exp(-((d - 1.07) / 0.06) ** 2)
+        P, d, rho, m, (f, g, i) = parts(x, y); return (0.013 * (0.5 - f) + 0.012 * m) * smooth(1.0, 0.88, rho) * smooth(1.02, 1.25, d) - 0.026 * smooth(0.88, 1.0, rho) - (0.045 if with_seed else 0.11) * smooth(1.03, 0.72, d) + 0.010 * np.exp(-((d - 1.07) / 0.06) ** 2)
     m = half_lathe(egg(a, w, 0.09), face, height, 130, 80, skin_color(k), dimple(a), tag=f"berry{b['tag']}", face_tag=f"berry{b['tag']}", nr=140, gloss=0.66); R = axes(b['ax']); out = [move(q, R, b['x']) for q in m]
     if with_seed: out.append(glint(move(seed(1.94 * sa, 1.90 * sb, 1.5 * sb), R @ rot(20 + 50 * r.random(), 0, 0), b['x'] + R @ np.array([sx, 0, 0.022])), 4, 5, '#e2c39a', 0.7))
     return out
@@ -230,4 +230,4 @@ def section():
     bs = layout(); last = bs[-1]['k']; out = []
     for b in bs:
         cut = b['k'] in (last, last - 2) if b['at'] is None else b['lit'] and b['x'][2] > 0.98 and b['ax'][2] < 0.2; out += cut_berry(b, b['k'] != last) if cut else [whole_berry(b)]
-    return out + [glint(move(seed(), rot(0, 0, 32) @ rot(50, 0, 0), (3.50, -3.36, 0.105)), 4, 5, '#e2c39a', 0.7)] + leaves() + twig() + stalks(bs), FRAME
+    return out + [glint(move(seed(), rot(0, 0, 32) @ rot(50, 0, 0), (3.66, -3.24, 0.105)), 4, 5, '#e2c39a', 0.7)] + leaves() + twig() + stalks(bs), FRAME

@@ -91,24 +91,28 @@ export function mapFor(rec, brief, map) {
   }
   const here = map.briefs?.[brief] ?? {}
   const same = Object.entries(map.measures).map(([m, f]) => [m, typeof f === 'string' ? { form: f } : f]).filter(([, f]) => f.form === form)
+  // Cite the studies the sentence is about: this form if there were any, then a related form, then the rest.
+  const kind = (t, h) => (!h.controlled || t.kind !== 'repeated' ? 'other' : t.form === form ? 'same' : 'related'), about = s.sameForm ? 'same' : s.relatedForm ? 'related' : 'other'
+  s.claims = map.trials.filter((t) => kind(t, rec.human.find((h) => h.claims.includes(t.claim))) === about).map((t) => t.claim).slice(0, 5)
   return { same, human: s, supplyGrade: map.supplyGrade, marks: here.marks ?? [], look: here.look ?? null }
 }
 const readGrade = (rec, claims) => (claims.every((c) => rec.sources[rec.claims[c].source].read !== 'abstract') ? 'B' : 'C')
 
 export function cellsFor(rec, brief, rated, map, labels) {
-  const b = rec.briefs?.[brief]; if (!b || !rated) return { cells: null, why: {} }
-  const why = {}, cell = (k) => { why[k] = rated[k].why; return { points: rated[k].points, grade: rated[k].points === null ? null : rated[k].grade } }
+  const b = rec.briefs?.[brief]; if (!b || !rated) return { cells: null, why: {}, cites: {} }
+  const why = {}, cites = {}, cell = (k) => { why[k] = rated[k].why; cites[k] = rated[k].claims ?? b[k]?.claims ?? []; return { points: rated[k].points, grade: rated[k].points === null ? null : rated[k].grade } }
   const cells = { function: cell('function'), stability: cell('stability'), handling: cell('handling') }
   const top = best(rec, brief, map)[0], rows = top ? rec.measurements.filter((x) => top.ids.includes(x.id)) : []
   // A single published average hides the weak lots, so it cannot earn better than C.
   cells.delivery = delivery(top ? top.lowDV : null, top ? (top.mean ? 'C' : readGrade(rec, rows.flatMap((m) => m.claims))) : null, b.use.basis)
   why.delivery = !top ? (b.use.amount == null ? 'Nobody has published a workable amount, so nutrients per serving cannot be worked out.' : 'No nutrient has been measured in the form this product would use.')
     : `${fmt(b.use.amount)} g brings ${top.lowDV < 1 ? 'under 1%' : `${top.mean ? 'about' : 'at least'} ${fmt(top.lowDV)}%`} of a Daily Value of ${lower(top.what)}, using ${top.mean ? 'the only average published' : 'the lowest value measured'}.`
+  cites.delivery = [...new Set([...rows.flatMap((m) => m.claims), ...(b.use.amount == null ? [] : b.use.claims)])]
   const h = map?.human; cells.human = h ? human(h) : { points: null, grade: null }
-  why.human = h ? humanWhy(h) : 'Not searched.'
-  const f = rec.supplyFacts; cells.supply = supply(f, map?.supplyGrade ?? 'D'); why.supply = supplyWhy(f)
+  why.human = h ? humanWhy(h) : 'Not searched.'; cites.human = h?.claims ?? []
+  const f = rec.supplyFacts; cells.supply = supply(f, map?.supplyGrade ?? 'D'); why.supply = supplyWhy(f); cites.supply = f.claims
   cells.open = openField(labels); why.open = labels === 0 ? 'None of 466,727 US packaged foods names it.' : `${labels.toLocaleString('en-US')} of 466,727 US packaged foods ${labels === 1 ? 'names' : 'name'} it.`
-  return { cells, why }
+  return { cells, why, cites }
 }
 function humanWhy(h) {
   if (h.sameForm) return `${people(h.sameForm)} controlled ${h.sameForm === 1 ? 'trial' : 'trials'} of this form, ${h.sameFavorable === 0 ? 'none favorable' : h.sameFavorable === h.sameForm ? (h.sameForm === 1 ? 'favorable' : 'all favorable') : `${h.sameFavorable} favorable`}.${h.sameFavorable > 0 && h.fits === false ? ' The dose that worked does not fit in two servings.' : ''}`
@@ -123,19 +127,25 @@ function supplyWhy(f) {
 }
 
 /** Everything one exhibit page needs, with sources numbered in reading order. */
-export function exhibitFor(rec, { review = null, lib = {}, why = {}, bench = {}, extra = {} }) {
+export function exhibitFor(rec, { review = null, lib = {}, why = {}, cites = {}, bench = {}, extra = {} }) {
   const used = [], see = (list) => { for (const c of list ?? []) if (rec.claims[c] && !used.includes(c)) used.push(c) }
   see(rec.hook.claims); see(rec.summary.claims); rec.otherNames.slice(0, 4).forEach((x) => see(x.claims))
   for (const k of BRIEFS) { const b = rec.briefs[k]; if (b) for (const f of ['use', 'function', 'stability', 'handling', 'objection']) see(b[f]?.claims) }
+  for (const c of Object.values(cites)) for (const list of Object.values(c)) see(list)
   for (const k of ['compounds', 'measurements']) rec[k].forEach((x) => see(x.claims))
   for (const k of Object.keys(rec.behavior)) rec.behavior[k].forEach((x) => see(x.claims))
   for (const k of ['human', 'safety', 'regulatory', 'places', 'supply', 'tradition']) rec[k].forEach((x) => see(x.claims))
   for (const b of Object.values(bench)) { b.marks.forEach((m) => see(m.claims)); see(b.look?.claims) }
   review?.missed?.forEach((x) => see(x.claims))
-  const claims = Object.fromEntries(used.map((c) => [c, rec.claims[c]])), sources = {}
-  for (const c of used) { const id = rec.claims[c].source; sources[id] ??= sourceFor(rec.sources[id], lib) }
+  // A paper opened two ways (its page and its XML, say) is one source, read as well as the better reading.
+  const claims = {}, sources = {}, byUrl = {}, READ = ['abstract', 'page', 'full text']
+  for (const c of used) {
+    let id = rec.claims[c].source; const s = sourceFor(rec.sources[id], lib)
+    if (s.url && byUrl[s.url] && byUrl[s.url] !== id) { const kept = sources[byUrl[s.url]]; if (READ.indexOf(s.read) > READ.indexOf(kept.read)) kept.read = s.read; id = byUrl[s.url] } else { sources[id] ??= s; if (s.url) byUrl[s.url] = id }
+    claims[c] = id === rec.claims[c].source ? rec.claims[c] : { ...rec.claims[c], source: id }
+  }
   const { schema, searches, supplyFacts, claims: _c, sources: _s, ...keep } = rec
-  return { ...keep, places: rec.places.map(({ iso3, ...p }) => p), claims, sources, why, bench, review, ...extra }
+  return { ...keep, places: rec.places.map(({ iso3, ...p }) => p), claims, sources, why, cites, bench, review, ...extra }
 }
 
 /** Typographer's quotes for everything we wrote. Verbatim source quotes are never touched. */
@@ -143,7 +153,7 @@ const curl = (t) => t.replace(/(^|[\s(\[“])"/g, '$1“').replace(/"/g, '”').
 function typeset(v, key = '') {
   if (typeof v === 'string') return ['id', 'form', 'claim', 'cite', 'search', 'date', 'url', 'nutrient', 'unit', 'shape', 'pattern'].includes(key) ? v : curl(v)
   if (Array.isArray(v)) return key === 'claims' || key === 'briefs' ? v : v.map((x) => typeset(x, key))
-  return v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'claims' || k === 'sources' ? x : typeset(x, k)])) : v
+  return v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).map(([k, x]) => [k, k === 'claims' || k === 'sources' || k === 'cites' ? x : typeset(x, k)])) : v
 }
 
 /** Fold the pigment readings into an exhibit, so each one can show its own table row. */
@@ -176,13 +186,13 @@ export function compile() {
   const files = {}, plants = [], seen = new Set(), reviews = [], more = {}; let claims = 0
   for (const { id } of ROSTER) {
     const p = join(R, 'plants', `${id}.json`); if (!existsSync(p)) continue
-    const rec = JSON.parse(readFileSync(p, 'utf8')), review = read(join(R, 'reviews', `${id}.json`), null), map = read(join(R, 'serving', `${id}.json`), null), labels = market[id].labels, by = {}, why = {}, bench = {}
+    const rec = JSON.parse(readFileSync(p, 'utf8')), review = read(join(R, 'reviews', `${id}.json`), null), map = read(join(R, 'serving', `${id}.json`), null), labels = market[id].labels, by = {}, why = {}, cites = {}, bench = {}
     for (const b of BRIEFS) {
-      const m = mapFor(rec, b, map), c = cellsFor(rec, b, ratings.cells[id]?.[b], m, labels); by[b] = c.cells; why[b] = c.why
+      const m = mapFor(rec, b, map), c = cellsFor(rec, b, ratings.cells[id]?.[b], m, labels); by[b] = c.cells; why[b] = c.why; cites[b] = c.cites
       if (rec.briefs[b] && m) bench[b] = { items: best(rec, b, m).slice(0, 3), marks: m.marks.map((k) => ({ ...k, grams: +k.grams })).sort((p, q) => p.grams - q.grams), look: m.look }
     }
     rec.compounds = rec.compounds.map((c) => ({ ...c, ...(shapes[id]?.[c.name] && { shape: shapes[id][c.name] }) }))
-    const x = exhibitFor(rec, { review, lib, why, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }) } })
+    const x = exhibitFor(rec, { review, lib, why, cites, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }) } })
     if (color[id]) addColor(x, color[id], lib)
     for (const b of Object.values(x.bench)) if (b.look?.pH !== undefined) b.look = { ...b.look, hex: lch(38, 52, hueAt(color[id].points, b.look.pH).hue) }
     more[id] = Object.fromEntries(BRIEFS.map((b) => [b, rec.briefs[b] && { objection: curl(rec.briefs[b].objection.text), pilot: curl(rec.briefs[b].pilot), look: x.bench[b]?.look ? { hex: x.bench[b].look.hex, word: x.bench[b].look.word, basis: x.bench[b].look.basis } : null }]))
@@ -194,7 +204,7 @@ export function compile() {
   }
   const entries = plants.map((p) => ({ id: p.id, name: p.id, benchmark: !!ROSTER.find((r) => r.id === p.id).benchmark, cells: p.cells, gate: p.gate }))
   files['index.json'] = { compiled: ratings.date ?? null, plants, five: originFive(entries, DEFAULTS, BRIEFS).map((f) => ({ ...f, ...more[f.id][f.brief] })), totals: { sources: seen.size, claims } }
-  files['method.json'] = methodFor(reviews)
+  files['method.json'] = { ...methodFor(reviews), ...(ratings.agreement && { raters: ratings.agreement }) }
   return files
 }
 

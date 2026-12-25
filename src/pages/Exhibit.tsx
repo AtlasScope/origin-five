@@ -102,7 +102,7 @@ function Verdict({ x, brief }: { x: Exhibit; brief: BriefId }) {
         <Bar parts={row.parts} h={18} />
         <ul className="v-cells">{CRITERIA.map((c) => { const part = row.parts.find((q) => q.id === c)!, cell = cells[c]; return (
           <li key={c}><details><summary><Swatch id={c} /><b>{CRITERION[c].name}</b><span className="data">{part.off ? 'switched off' : cell.points === null ? 'unknown' : `${+cell.points.toFixed(1)} of 4`}</span><span className="v-grade data" title={cell.grade ? GRADE[cell.grade] : undefined}>{cell.grade ?? '–'}</span></summary>
-            <p>{x.why[brief]?.[c] ?? CRITERION[c].ask}{c === 'function' || c === 'stability' || c === 'handling' ? <Cite of={b[c]?.claims} /> : null}</p></details></li>) })}</ul>
+            <p>{x.why[brief]?.[c] ?? CRITERION[c].ask}<Cite of={x.cites[brief]?.[c]} /></p></details></li>) })}</ul>
         <p className="small v-key">Points out of 4, then the grade of the evidence from A to D.{sure && row.open ? ` It finishes in the top five under ${Math.round(sure.top * 100)}% of all possible priorities.` : ''}</p>
         <div className="against"><h3>The strongest objection</h3><p>{b.objection.text}<Cite of={b.objection.claims} /></p></div>
         {b.alternative && <div className="against"><h3>Consider instead</h3><p>{b.alternative}</p></div>}

@@ -40,7 +40,7 @@ test('an unmapped nutrient row or human study stops the build', () => {
 test('only repeated-dose controlled trials of the same form count in full', () => {
   const h = (c, result = 'favorable', controlled = true) => ({ claims: [c], text: 'A trial in people.', controlled, result }), t = (claim, form, kind, grams = 20) => ({ claim, form, kind, grams, why: 'Because.' })
   const count = (hs, ts, amount) => { const r = rec([], hs, amount); return mapFor(r, 'smoothie', map({}, ts)).human }
-  assert.deepEqual(count([h('t1')], [t('t1', 'powder', 'repeated')], 10), { sameForm: 1, sameFavorable: 1, relatedForm: 0, relatedFavorable: 0, other: 0, fits: true, searched: true })
+  assert.deepEqual(count([h('t1')], [t('t1', 'powder', 'repeated')], 10), { sameForm: 1, sameFavorable: 1, relatedForm: 0, relatedFavorable: 0, other: 0, fits: true, searched: true, claims: ['t1'] })
   assert.equal(count([h('t1')], [t('t1', 'powder', 'repeated')], 9).fits, false, '20 g does not fit in two servings of 9 g')
   assert.equal(count([h('t1')], [t('t1', 'powder', 'acute')]).other, 1)
   assert.equal(count([h('t1')], [t('t1', 'other', 'repeated')]).relatedForm, 1)

@@ -6,12 +6,12 @@
   "family": "Clusiaceae",
   "foodPart": "Dried fruit rind",
   "hook": {
-    "text": "Europe's 2026 draft opinion found no toxicity study of any kind on kokum rind, so no safe dose could be set for it.",
+    "text": "Europe's 2026 draft opinion retrieved no toxicological studies it could build on for kokum rind, so it set no safe dose.",
     "claims": ["efsa-no-tox", "cot-no-dose"]
   },
   "summary": {
     "text": "The sun-dried purple rind of a Western Ghats fruit, used along the Konkan coast as a souring agent and as the base of solkadhi and kokum sherbet. It carries 5 to 23 percent hydroxycitric acid and a red anthocyanin. In the US it is named only as a pesticide-tolerance crop, so the food gate is held.",
-    "claims": ["efsa-edible", "cfr-kokam", "efsa-hca-range", "book-solkadi"]
+    "claims": ["efsa-edible", "cfr-kokam", "efsa-hca-range", "lwt-hca", "book-solkadi"]
   },
   "otherNames": [
     { "name": "Amsul, amsol", "where": "Konkani and Marathi", "claims": ["book-names"] },
@@ -51,8 +51,8 @@
       "lat": 15.4,
       "lon": 74.0,
       "kind": "processing",
-      "text": "Rind is turned into syrup, squash, ready-to-serve drink and salted juice. One aseptic kokum drink in cartons reached Singapore, Dubai and a US test market.",
-      "claims": ["book-products", "book-export-us"]
+      "text": "Rind becomes syrup, squash, salted juice, cartons of juice and carbonated kokum soda. One aseptic carton drink reached Singapore, Dubai and a US test market.",
+      "claims": ["book-products", "book-soda", "book-export-us"]
     }
   ],
   "tradition": [
@@ -177,7 +177,7 @@
       "method": "Quantitative NMR",
       "year": 2018,
       "converted": "184 mg in a 400 mg capsule is 46 percent of the capsule, far above the 5 to 23 percent of plain rind, so this product is concentrated.",
-      "claims": ["nmr-capsule"]
+      "claims": ["nmr-capsule", "efsa-hca-range", "lwt-hca"]
     },
     {
       "id": "antho-drink-store",
@@ -190,10 +190,10 @@
       "unit": "mg/100 mL",
       "basis": "solution",
       "n": "1 formulation, 5 time points",
-      "method": "pH differential, pasteurised glass bottles at ambient temperature",
+      "method": "pH differential; 200 mL glass bottles held at ambient temperature",
       "year": 2025,
       "converted": "6.80 at filling, 5.92 after 120 days: a loss of 13 percent.",
-      "claims": ["guava-antho-row", "guava-method", "guava-storage"]
+      "claims": ["guava-antho-row", "guava-method", "guava-storage", "guava-bottle", "guava-ambient"]
     },
     {
       "id": "ph-extract",
@@ -240,7 +240,7 @@
     {
       "id": "hmf-syrup",
       "what": "5-hydroxymethylfurfural, a browning marker",
-      "form": "home-made kokum sugar syrup, against 147.8 in a commercial syrup and 19 in unsweetened salted juice",
+      "form": "home-made kokum sugar syrup",
       "subject": "finished serving",
       "min": null,
       "max": null,
@@ -250,6 +250,7 @@
       "n": "3 samples",
       "method": "Spectrophotometric, sugar syrup made by solar heating",
       "year": 2018,
+      "converted": "The same study measured 147.8 mg/kg in a commercial syrup and 19 mg/kg in unsweetened salted juice, which carries no added sugar.",
       "claims": ["hmf-three", "hmf-solar"]
     },
     {
@@ -338,10 +339,10 @@
     ],
     "stability": [
       {
-        "text": "Anthocyanin fell about 13 percent over four months in a pasteurised, bottled drink held at ambient temperature, from 6.80 to 5.92 mg/100 mL. Light exposure was not stated.",
+        "text": "Anthocyanin fell about 13 percent over four months in a drink bottled in 200 mL glass and held at ambient temperature, from 6.80 to 5.92 mg/100 mL. Light exposure was not stated.",
         "subject": "finished serving",
         "level": "process",
-        "claims": ["guava-antho-row", "guava-storage"]
+        "claims": ["guava-antho-row", "guava-storage", "guava-bottle", "guava-ambient"]
       },
       {
         "text": "Sugar plus heat browns the syrup. A home-made syrup held 316 mg/kg of 5-HMF against 19 mg/kg in unsweetened salted juice, which carries no added sugar.",
@@ -377,7 +378,7 @@
       "duration": "3 weeks",
       "result": "favorable",
       "text": "The kokum group improved on symptoms and on the electrogastrogram (p<0.0001); the control group, given warm water, did not. The abstract reports only within-group tests, so the two arms were never compared directly, the honey was not matched and nobody was blinded.",
-      "claims": ["gastritis-n", "gastritis-dose", "gastritis-p"]
+      "claims": ["gastritis-n", "gastritis-dose", "gastritis-control", "gastritis-p", "gastritis-egg"]
     },
     {
       "subject": "extract",
@@ -390,14 +391,14 @@
       "duration": "90 days",
       "result": "favorable",
       "text": "63 of 72 finished. Mean AST fell 9.53 U/L on the tablet against 3.16 on placebo. This tests a three-compound tablet, not kokum rind: garcinol is one of its molecules, at 100 mg a day. Read as abstract only.",
-      "claims": ["nash-dose", "nash-result"]
+      "claims": ["nash-dose", "nash-result", "nash-ast"]
     }
   ],
   "noHumanEvidence": null,
   "safety": [
     {
       "topic": "No safe dose for the rind",
-      "text": "EFSA's 2026 draft opinion found no toxicological studies at all for G. indica preparations. The UK committee publishing the same draft wrote that safe intake levels for hydroxycitric acid, G. gummi-gutta, G. indica aril or pericarp cannot be set.",
+      "text": "EFSA's 2026 draft opinion retrieved no toxicological studies for G. indica preparations beyond one uncharacterised genotoxicity test. The UK committee publishing the same draft wrote that safe intake levels for G. indica aril or pericarp cannot be set.",
       "severity": "limit",
       "claims": ["efsa-no-tox", "cot-no-dose"]
     },
@@ -409,9 +410,9 @@
     },
     {
       "topic": "Liver injury, and which species it belongs to",
-      "text": "22 high-confidence cases of liver injury from products labelled Garcinia cambogia were found in a US network, with one death and one transplant. The UK review says it is still unclear whether (-)-HCA and G. indica preparations can cause the same idiosyncratic injury.",
+      "text": "NIH's LiverTox says weight loss products labelled Garcinia cambogia have been linked to acute liver injury that can be fatal. A US network adjudicated 22 such cases, one death and one transplant. The UK review says it is unclear whether G. indica preparations share the risk.",
       "severity": "watch",
-      "claims": ["dilin-22", "dilin-death", "cot-uncertain"]
+      "claims": ["livertox-warning", "dilin-22", "dilin-death", "cot-uncertain"]
     },
     {
       "topic": "Genotoxicity not ruled out",
@@ -433,7 +434,7 @@
       "use": "Rind powder as a drink or snack ingredient. No US clearance found for this use.",
       "status": "crop-only",
       "cite": "40 CFR 180.41(c)(26), crop group 26",
-      "text": "EPA lists Kokam, Garcinia indica, in the spice crop group for pesticide tolerances. A pesticide crop listing is not a food-additive or GRAS basis, so the gate is held. A search of the GRAS inventory, Substances Added to Food and 21 CFR parts 73, 172, 182 and 184 on 25 Dec 2026 found no entry for this species.",
+      "text": "EPA lists Kokam, Garcinia indica, in the spice crop group for pesticide tolerances. That is not a food-additive or GRAS basis, so the gate is held. A search of the GRAS inventory, Substances Added to Food and 21 CFR parts 73, 172, 182 and 184 on 25 Dec 2026 found no entry for this species.",
       "briefs": ["sparkling", "smoothie", "snack"],
       "claims": ["cfr-kokam"]
     },
@@ -472,7 +473,7 @@
       "claims": ["book-month"]
     },
     {
-      "text": "Export of the rind is small next to its cousin: 2.56 tonnes of kokum dried pericarp in 2001-02, against 54.58 tonnes of G. gummi-gutta rind in the same year.",
+      "text": "Export of the rind is small next to its cousin: 2.56 tonnes of kokum dried pericarp in 2001-02, against 54.58 tonnes of G. gummi-gutta rind in the same year, a different species sold under its own name.",
       "claims": ["book-export"]
     }
   ],
@@ -503,9 +504,9 @@
         "claims": ["lwt-antho", "guava-antho-row"]
       },
       "stability": {
-        "text": "In a pasteurised glass-bottled drink at ambient temperature, anthocyanin fell 13 percent in four months, from 6.80 to 5.92 mg/100 mL, while pH fell and acidity rose. No carbonated or light-exposed test of kokum colour was found in 3 Europe PMC records.",
+        "text": "In 200 mL glass at ambient temperature, anthocyanin fell 13 percent in four months, from 6.80 to 5.92 mg/100 mL, while pH fell and acidity rose. No carbonated or light-exposed test of kokum colour was found in 3 Europe PMC records.",
         "grade": "C",
-        "claims": ["guava-antho-row", "guava-abstract-trend", "guava-storage"]
+        "claims": ["guava-antho-row", "guava-abstract-trend", "guava-bottle", "guava-ambient"]
       },
       "handling": {
         "text": "Dissolves well: a pressed tablet of the powder released 92.47 percent. The acid load is the thing to plan for, since the extract measures pH 2.62 and 5.67 percent titratable acidity, so kokum sets the pH of the pack rather than riding on it.",
@@ -513,8 +514,8 @@
         "claims": ["tablet-dissolution", "pom-ph", "pom-acidity"]
       },
       "objection": {
-        "text": "Europe could set no safe dose for this rind at all, and proposed 3.06 mg/kg bw per day for its main acid: about 214 mg a day for a 70 kg adult. At 5 to 23 percent, 0.45 g of rind carries 22 to 104 mg, so one bottle eats a quarter to half of that figure.",
-        "claims": ["efsa-no-tox", "efsa-safe-dose", "efsa-hca-range"]
+        "text": "Europe could set no safe dose for this rind at all, and proposed 3.06 mg/kg bw per day for its main acid: about 214 mg a day for a 70 kg adult. At 5 to 23 percent, 0.45 g of rind carries 22 to 104 mg, so one bottle takes a tenth to a half of that figure.",
+        "claims": ["efsa-no-tox", "efsa-safe-dose", "efsa-hca-range", "lwt-hca"]
       },
       "alternative": "Hibiscus calyx gives the same red at low pH, but the same draft opinion could not set a safe intake for it either. Tamarind for sourness plus a listed colour avoids both questions.",
       "pilot": "In clear PET at pH 3.0 with 3 volumes of carbonation, how much kokum red survives eight weeks at 25 C under store lighting, against the same drink in brown glass?"
@@ -525,8 +526,8 @@
       "use": {
         "amount": 1,
         "basis": "working assumption",
-        "text": "1 g a serving is about the ceiling the European figures allow: at 5 to 23 percent it carries 50 to 230 mg of hydroxycitric acid, against the roughly 214 mg a day that 3.06 mg/kg bw gives a 70 kg adult.",
-        "claims": ["efsa-safe-dose", "efsa-hca-range"]
+        "text": "1 g a serving is near the ceiling the European figures allow: at 5 to 23 percent it carries 50 to 230 mg of hydroxycitric acid, against about 214 mg a day that 3.06 mg/kg bw gives a 70 kg adult.",
+        "claims": ["efsa-safe-dose", "efsa-hca-range", "lwt-hca"]
       },
       "function": {
         "text": "Sourness is the job it does well, in the same role as tamarind. In a guava drink the blend with 20 percent kokum extract scored highest of eleven treatments for taste and overall acceptability, 8.27 and 8.30 of 9. No test in a dairy or banana base was found.",
@@ -557,7 +558,7 @@
         "amount": 1,
         "basis": "working assumption",
         "text": "1 g per serving on a coating, held to the same ceiling as the smoothie: 50 to 230 mg of hydroxycitric acid against about 214 mg a day for a 70 kg adult.",
-        "claims": ["efsa-safe-dose", "efsa-hca-range"]
+        "claims": ["efsa-safe-dose", "efsa-hca-range", "lwt-hca"]
       },
       "function": {
         "text": "It behaves as a dry acid powder: 5.45 percent moisture and 7.56 percent fibre in one characterisation of the rind powder. Sourness and colour are what it brings; there is no nutrition case at 1 g.",
@@ -576,7 +577,7 @@
       },
       "objection": {
         "text": "A sour coating is the format where someone eats several grams at once. The proposed 3.06 mg/kg bw per day works out near 61 mg for a 20 kg child, which 0.3 to 1.2 g of rind already reaches, and the proposal excludes pregnant and lactating women.",
-        "claims": ["efsa-safe-dose", "efsa-hca-range"]
+        "claims": ["efsa-safe-dose", "efsa-hca-range", "lwt-hca"]
       },
       "alternative": "Amchur, dried green mango powder, gives the same sour hit on a coating with no open toxicology question.",
       "pilot": "At 1 g of rind powder per 30 g serving, how do panellists rate sourness against a citric acid control, and does the red survive four weeks at 30 C?"
@@ -628,7 +629,7 @@
     "guava-taste-row": { "source": "guava", "quote": "T8: 80 % GP + 20 % KE | 8.27 a | 7.40 a | 8.30 a | 7.39 a", "at": "Table 5, taste and overall acceptability, initial and 120 days", "level": "sensory" },
     "guava-best": { "source": "guava", "quote": "The highest scores for all the sensory parameters and chemical characters were obtained by formulation (T8) from 80 per cent guava pulp + 20 per cent kokum extract.", "level": "sensory" },
     "guava-storage": { "source": "guava", "quote": "The blended ready to serve (RTS) beverages of guava kokum were analysed for physico-chemical composition and sensory quality at monthly interval for four months of storage.", "level": "process" },
-    "guava-method": { "source": "guava", "quote": "RTS was prepared by taking 10 per cent", "at": "fruit juice, TSS 13 Brix, acidity 0.3 percent", "level": "process" },
+    "guava-method": { "source": "guava", "quote": "RTS formulations showed an increasing trend in total soluble solids (TSS: 13.00-13.39 \u00b0Brix), acidity (0.30-0.38 %)", "at": "over four months", "level": "process" },
     "guava-abstract-trend": { "source": "guava", "quote": "a decreasing trend in pH (4.28-3.86), ascorbic acid content (18.80-17.53 mg/100ml), antioxidant (57.78-55.06 %) and anthocyanin (6.80-5.92 mg/100 ml)", "level": "process" },
     "pom-extract": { "source": "pomplum", "quote": "Kokum extract was prepared by soaking 100 gr of ground dehydrated kokum rind overnight with 500 ml of water.", "level": "process" },
     "pom-ph": { "source": "pomplum", "quote": "pH | 3.59 | 3.25 | 2.62", "at": "Table 2, pomegranate, plum, kokum", "level": "composition" },
@@ -642,9 +643,12 @@
     "tablet-dissolution": { "source": "tablet", "quote": "effervescence time (3.96 min), dissolution percentage (92.47 %)", "level": "process" },
     "gastritis-n": { "source": "gastritis", "quote": "60 chronic gastritis patients were randomly gategorized into two groups.", "level": "human" },
     "gastritis-dose": { "source": "gastritis", "quote": "Experimental group (n = 30) received 10 g of kokum rind extract with 18 g of honey twice a day", "level": "human" },
-    "gastritis-p": { "source": "gastritis", "quote": "and control group (n = 30) received 200 ml of warm water twice a day for three weeks.", "level": "human" },
+    "gastritis-p": { "source": "gastritis", "quote": "Significant decreases in gastrointestinal symptoms were observed in experimental group verified by gastrointestinal symptom questionnaire (p < 0.0001), compared to control group (p = 0.2879).", "level": "human" },
+    "gastritis-control": { "source": "gastritis", "quote": "and control group (n = 30) received 200 ml of warm water twice a day for three weeks.", "level": "human" },
+    "gastritis-egg": { "source": "gastritis", "quote": "The mean decreases in dominant frequency of electrogastrogram were higher in experimental group (p < 0.0001), compared to control group (p = 0.1511)", "level": "human" },
     "nash-dose": { "source": "nash", "quote": "The patients received one tablet (450 mg) of GCP containing garcinol-50 mg, curcuminoids -250 mg and piperine 5 mg or a placebo", "level": "human" },
     "nash-result": { "source": "nash", "quote": "Seventy-two patients were randomized and 63 (GCP = 32, Placebo = 31) completed the study.", "level": "human" },
+    "nash-ast": { "source": "nash", "quote": "The mean reduction in AST (U/L) was 9.53 in GCP and 3.16 in placebo", "level": "human" },
     "dilin-22": { "source": "dilin", "quote": "we identified 22 cases (adjudicated with high confidence) of liver injury from G cambogia", "level": "human" },
     "dilin-death": { "source": "dilin", "quote": "One patient died, one required liver transplantation, and 91% were hospitalized.", "level": "human" },
     "livertox-warning": { "source": "livertox", "quote": "Weight loss products labeled as containing Garcinia cambogia been linked to the development of clinically apparent acute liver injury which can be severe and even fatal.", "level": "human" },
@@ -667,10 +671,12 @@
     "book-auction": { "source": "book", "quote": "murgalu where it is more concentrated is tendered for auction by the Forest Department in the name of amsol or bhirand", "level": "market" },
     "book-area": { "source": "book", "quote": "kokum is grown on about 1000 ha area in the Konkan region with production of about 4500 MT", "level": "market" },
     "book-month": { "source": "book", "quote": "Kokum fruit is effectively available for just over a month in a limited geographical area.", "level": "market" },
-    "book-export": { "source": "book", "quote": "The total export of Garcinia indica in the 2001-2002 as Kokum (dried pericarp) was 2.56 tonnes", "at": "against 54.58 tonnes of G. gummi-gutta rind", "level": "market" },
+    "book-export": { "source": "book", "quote": "The total export of Garcinia indica in the 2001-2002 as Kokum (dried pericarp) was 2.56 tonnes \u2026 while that of G. gummi-gutta fruit rind was 54.58 tonnes", "level": "market" },
     "book-export-us": { "source": "book", "quote": "The product is also available in Singapore and Dubai and has been test marketed in the United States of America", "level": "market" },
     "book-no-added-colour": { "source": "book", "quote": "The excellent quality of dried kokum rind made it possible to retain the Anthocynin in the final drink eliminating the need for any added colour.", "level": "process" },
-    "book-soda": { "source": "book", "quote": "Tetrapaks of kokum juice and carbonate kokum soda is now readily available.", "level": "market" }
+    "book-soda": { "source": "book", "quote": "Tetrapaks of kokum juice and carbonate kokum soda is now readily available.", "level": "market" },
+    "guava-bottle": { "source": "guava", "quote": "sterilized glass bottles of 200 ml capacity", "at": "filled after pasteurising, then pasteurised again in boiling water", "level": "process" },
+    "guava-ambient": { "source": "guava", "quote": "acceptable for up to 4 months of storage under ambient", "at": "conclusion", "level": "process" }
   },
   "sources": {
     "cfr": { "type": "regulation", "ref": "cfr:40/180.41", "read": "page", "title": "40 CFR 180.41, Crop group tables: crop group 26, spice group", "year": 2026 },

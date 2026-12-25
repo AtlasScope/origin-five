@@ -13,7 +13,7 @@
   ]
  },
  "summary": {
-  "text": "A sticky evergreen shrub of California and Oregon. Its leaf holds flavanones that blunt some bitter tastes, caffeine among them. The proof is for purified compounds at about 100 mg per liter of water. Flavor chemists found that crude leaf extracts had off-flavors and lacked the effect.",
+  "text": "A sticky evergreen shrub of California and Oregon. Its leaf holds flavanones that blunt some bitter tastes, caffeine among them. The proof is for purified compounds at about 100 mg per liter of water. Flavor chemists reported that crude leaf extracts had off-flavors and lacked the effect.",
   "claims": [
    "us-shrub",
    "ley-caf",
@@ -196,11 +196,12 @@
   },
   {
    "name": "Hesperetin",
-   "job": "Better known from citrus. It masked guaifenesin too. The leafy tops held 9 to 26 mg per gram.",
+   "job": "Masked the cough medicine guaifenesin at 100 ppm, where homoeriodictyol failed. The leafy tops held 9 to 26 mg per gram.",
    "pubchemCid": 72281,
    "signature": false,
    "claims": [
     "bel-alt",
+    "bel-null",
     "sh-hesp"
    ]
   },
@@ -446,15 +447,26 @@
     ]
    },
    {
-    "text": "It is not a general blocker. The salt did nothing for bitter linoleic acid emulsions. At 100 ppm, homoeriodictyol also failed to mask guaifenesin, a cough medicine. That panel of 25 to 31 worked at Symrise, which holds a masking patent.",
+    "text": "It is not a general blocker. The salt did nothing for bitter linoleic acid emulsions. At 100 ppm, homoeriodictyol also failed to mask guaifenesin, a cough medicine. That panel had 25 to 31 trained tasters.",
     "subject": "extract",
     "level": "sensory",
     "claims": [
      "ley-range",
      "bel-null",
-     "bel-n",
+     "bel-n"
+    ]
+   },
+   {
+    "text": "Most of these tests trace back to Symrise, which patents the purified maskers. Its staff wrote the 2005 paper, co-wrote the report on crude extracts and ran the guaifenesin panel. Two Canadian university researchers ran the panel of 12.",
+    "subject": "extract",
+    "level": "sensory",
+    "claims": [
+     "own-ley",
+     "own-rei",
      "bel-own",
-     "pat-own"
+     "pat-own",
+     "jff-who",
+     "own-gau"
     ]
    },
    {
@@ -531,7 +543,7 @@
     ]
    },
    {
-    "text": "The old quinine syrup was not leaf alone. The 1906 recipe held 32 mL of leaf extract and 800 g of sugar per liter, plus an alkali and spice oils. That is over 1,000 times the 25 ppm reported for drinks in 1965.",
+    "text": "The old quinine syrup was not leaf alone. The 1906 recipe held 32 mL of leaf extract and 800 g of sugar per liter, plus an alkali and spice oils. That leaf level is over 1,000 times the 25 ppm reported for drinks in 1965.",
     "subject": "extract",
     "level": "process",
     "claims": [
@@ -579,9 +591,11 @@
    "duration": "Single doses",
    "outcome": "Hunger ratings and breakfast eaten",
    "result": "mixed",
-   "text": "Energy eaten at breakfast rose 9.5% when the pure salt was taken with glucose, but not when it was taken alone. This points the other way from the weight trial of the leaf extract.",
+   "text": "Energy eaten at breakfast rose 9.5% when the pure salt was taken with glucose, but not when it was taken alone. This points the other way from the weight trial. Symrise, which patents the salt, helped fund it. We read only the abstract.",
    "claims": [
-    "hoch"
+    "hoch",
+    "own-hoch",
+    "pat-own"
    ]
   },
   {
@@ -589,17 +603,19 @@
    "controlled": false,
    "design": "Single-blind before-and-after taste test of a mouth rinse",
    "n": 15,
-   "population": "Women with gynecological cancer receiving carboplatin",
+   "population": "Patients with gynecological cancer receiving carboplatin",
    "dose": "30 mg homoeriodictyol sodium salt in 20 mL water, rinsed",
    "duration": "One 30-second rinse",
    "outcome": "Bitterness of a caffeine solution",
    "result": "favorable",
-   "text": "Caffeine tasted about 58% less bitter after the rinse (95% range, 36 to 80%). The patients had no placebo rinse, though an earlier test in healthy volunteers did. The rinse held 1.5 g per liter, about 15 times the level in earlier taste tests.",
+   "text": "Caffeine tasted about 58% less bitter after the rinse (95% range, 36 to 80%). There was no placebo rinse for patients, only in a pretest with healthy people. The rinse was about 15 times stronger than earlier taste tests. Symrise supplied the salt. A Vienna science fund paid.",
    "claims": [
     "zeh-res",
     "zeh-n",
     "zeh-dose",
     "zeh-plac",
+    "zeh-gift",
+    "zeh-paid",
     "fle"
    ]
   }
@@ -656,7 +672,7 @@
    "use": "Natural flavor in food. The rule names no food types and sets no number for this plant. The flavor must be used at the lowest amount that works.",
    "status": "listed",
    "cite": "21 CFR 172.510",
-   "text": "The table lists Eriodictyon californicum and leaves its limitations cell blank. Fluid and solid extracts are allowed forms. It covers flavor use. FDA defines a substance that changes taste without adding its own as a flavor enhancer, so ask counsel before claiming a masking use.",
+   "text": "The table lists Eriodictyon californicum and leaves its limitations cell blank. Fluid and solid extracts are allowed. FDA's inventory files the extract as a flavoring agent. It files the purified masker as a flavor enhancer, a separate use, so ask counsel before claiming masking.",
    "briefs": [
     "sparkling",
     "smoothie",
@@ -665,6 +681,8 @@
    "claims": [
     "cfr-row",
     "cfr-use",
+    "fda-leaf",
+    "fda-hed",
     "cfr-enh"
    ]
   },
@@ -807,10 +825,11 @@
     ]
    },
    "function": {
-    "text": "Poor match. The masking proof is for purified compounds at 100 mg per liter, and the best-proven target is caffeine, which this drink lacks. At 25 ppm, a 1:1 extract carries about 1% of that dose. Crude extracts were reported to lack masking.",
+    "text": "Poor match. The masking proof is for purified compounds at 100 mg per liter, and the best-proven target is caffeine, which this drink lacks. At 25 ppm, a 1:1 extract carries about 1% of that dose. A team that included the patent holder's staff reported that crude extracts lack masking.",
     "grade": "C",
     "claims": [
      "rei-lack",
+     "own-rei",
      "fle",
      "jff",
      "fema-65",
@@ -839,7 +858,7 @@
      "rei-lack"
     ]
    },
-   "alternative": "A little more sugar. For a flavor route, look at hesperetin from citrus, which masked guaifenesin in the test where homoeriodictyol failed.",
+   "alternative": "A little more sugar. For a flavor route, look at hesperetin from citrus, which masked guaifenesin in the test where homoeriodictyol failed. Check its US status first.",
    "pilot": "At what dose, if any, does a clear leaf extract lower rated bitterness in our own pH 3.2 drink before tasters notice its medicinal flavor?"
   },
   "smoothie": {
@@ -992,6 +1011,12 @@
    "at": "Inventory entry",
    "level": "regulatory"
   },
+  "fda-leaf": {
+   "source": "s-fda-leaf",
+   "quote": "YERBA SANTA, FLUID EXTRACT (ERIODICTYON CALIFORNICUM (HOOK AND ARN) TORR) … FLAVORING AGENT OR ADJUVANT … 172.510 … 3118",
+   "at": "Inventory entry: technical effect, rule and FEMA number",
+   "level": "regulatory"
+  },
   "fema-65": {
    "source": "s-fema3",
    "quote": "YERBA SANTA, FLUID EXTRACT-Eriodictyon … (1)25. (1)200. (1)400. (1)400.",
@@ -1064,11 +1089,23 @@
    "at": "Abstract",
    "level": "sensory"
   },
+  "own-ley": {
+   "source": "s-own-ley",
+   "quote": "Research and Development, Symrise GmbH & Company, KG, P.O. Box 1253, 37601 Holzminden, Germany",
+   "at": "Author affiliation",
+   "level": "market"
+  },
   "rei-lack": {
    "source": "s-rei10",
    "quote": "Due to certain off-flavor problems and lacking bitter masking effects with Yerba Santa (Eriodictyon angustifolium and E. californicum) extracts, which are also described as bitter, herbal, medicinal, phenolic, or astringent",
    "at": "Abstract",
    "level": "sensory"
+  },
+  "own-rei": {
+   "source": "s-own-rei",
+   "quote": "Research & Innovation, Symrise GmbH & Co. KG, Holzminden, Germany",
+   "at": "Affiliation of four of the six authors",
+   "level": "market"
   },
   "rei-spp": {
    "source": "s-rei10",
@@ -1094,6 +1131,18 @@
    "at": "Abstract",
    "level": "sensory"
   },
+  "jff-who": {
+   "source": "s-gau-jff",
+   "quote": "\"name\": \"N. J. Gaudette\" … \"name\": \"G. Pickering\"",
+   "at": "Author list",
+   "level": "market"
+  },
+  "own-gau": {
+   "source": "s-own-gau",
+   "quote": "Dept of Biological Sciences, Brock Univ, St Catharines, Ontario L2S 3A1, Canada",
+   "at": "Affiliation of the same two authors on their second 2012 paper",
+   "level": "market"
+  },
   "jff-usual": {
    "source": "s-gau-jff",
    "quote": "Current strategies for decreasing the bitterness of conventional foods often involve the addition of sucrose and sodium chloride",
@@ -1108,7 +1157,7 @@
   },
   "olive": {
    "source": "s-olive",
-   "quote": "sodium cyclamate and sucrose were able to reduce bitter taste perception by 39.9% and 24.9%, respectively",
+   "quote": "sodium cyclamate and sucrose were able to reduce bitter taste perception by 39.9% and 24.9%, respectively, whereas sodium chloride could not effectively mask bitterness",
    "at": "Abstract",
    "level": "sensory"
   },
@@ -1280,10 +1329,16 @@
    "at": "Abstract",
    "level": "human"
   },
+  "own-hoch": {
+   "source": "s-own-hoch",
+   "quote": "\"funder\":[{\"name\":\"Austrian Federal Ministry of Economy, Family and Youth\"} … {\"name\":\"Symrise AG\"}]",
+   "at": "Funders",
+   "level": "human"
+  },
   "zeh-n": {
    "source": "s-zeh",
-   "quote": "gynecological cancer treated with carboplatin (1–6 doses; 3-week interval regimen",
-   "at": "Results; the group was 15 people",
+   "quote": "would decrease the perceived bitterness intensity of a caffeine solution (0.5 g/L = 2.6 mM) in individuals (n = 15) with gynecological cancer treated with carboplatin",
+   "at": "Results",
    "level": "human"
   },
   "zeh-res": {
@@ -1302,6 +1357,18 @@
    "source": "s-zeh",
    "quote": "Non-chemo-naïve patients (n = 15) … rinsing the mouth for 30 s with a Na-HED solution (30 mg Na-HED in 20 mL water",
    "at": "Methods",
+   "level": "human"
+  },
+  "zeh-gift": {
+   "source": "s-zeh",
+   "quote": "The study medication containing homoeriodictyol sodium was kindly provided by Symrise AG",
+   "at": "Acknowledgements",
+   "level": "human"
+  },
+  "zeh-paid": {
+   "source": "s-zeh",
+   "quote": "This research was kindly funded by Vienna Science and Technology Fund (WWTF)",
+   "at": "Funding",
    "level": "human"
   },
   "doo": {
@@ -1448,6 +1515,13 @@
    "title": "FDA Substances Added to Food: (-)-Homoeriodictyol, sodium salt",
    "year": 2026
   },
+  "s-fda-leaf": {
+   "type": "agency",
+   "ref": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=FoodSubstances&id=YERBASANTAFLUIDEXTRACTERIODICTYONCALIFORNICUMHOOKANDARNTORR",
+   "read": "page",
+   "title": "FDA Substances Added to Food: Yerba santa, fluid extract (Eriodictyon californicum)",
+   "year": 2026
+  },
   "s-fema3": {
    "type": "journal",
    "ref": "https://www.femaflavor.org/sites/default/files/3.%20GRAS%20Substances%282001-3124%29_0.pdf",
@@ -1485,11 +1559,25 @@
    "title": "Evaluation of bitter masking flavanones from Herba Santa (Eriodictyon californicum (H. and A.) Torr., Hydrophyllaceae)",
    "year": 2005
   },
+  "s-own-ley": {
+   "type": "dataset",
+   "ref": "https://api.crossref.org/works/10.1021/jf0505170",
+   "read": "page",
+   "title": "Crossref record for the 2005 masking paper: authors and employers",
+   "year": 2005
+  },
   "s-rei10": {
    "type": "journal",
    "ref": "20058867",
    "read": "abstract",
    "title": "Identification of bisprenylated benzoic acid derivatives from yerba santa (Eriodictyon ssp.) using sensory-guided fractionation",
+   "year": 2010
+  },
+  "s-own-rei": {
+   "type": "dataset",
+   "ref": "https://api.crossref.org/works/10.1021/jf903286s",
+   "read": "page",
+   "title": "Crossref record for the 2010 crude extract paper: authors and employers",
    "year": 2010
   },
   "s-reilc": {
@@ -1512,6 +1600,13 @@
    "ref": "22582876",
    "read": "abstract",
    "title": "Optimizing the orosensory properties of model functional beverages: the influence of novel sweeteners, odorants, bitter blockers, and their mixtures on (+)-catechin",
+   "year": 2012
+  },
+  "s-own-gau": {
+   "type": "dataset",
+   "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=22582876&retmode=xml",
+   "read": "page",
+   "title": "PubMed record 22582876: authors and employer",
    "year": 2012
   },
   "s-olive": {
@@ -1592,6 +1687,13 @@
    "ref": "28834253",
    "read": "abstract",
    "title": "Appetite-Inducing Effects of Homoeriodictyol: Two Randomized, Cross-Over Interventions",
+   "year": 2017
+  },
+  "s-own-hoch": {
+   "type": "dataset",
+   "ref": "https://api.crossref.org/works/10.1002/mnfr.201700459",
+   "read": "page",
+   "title": "Crossref record for the 2017 appetite studies: authors and funders",
    "year": 2017
   },
   "s-doo": {
