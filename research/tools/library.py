@@ -1,0 +1,59 @@
+#!/usr/bin/env python3
+"""Resolve every source used in research/plants/*.json to one citation in research/library.json.
+
+Papers are looked up in Europe PMC and Crossref, which also report retractions, corrections
+and expressions of concern. Everything else keeps the title the researcher wrote.
+Run after the records change: LIT_CACHE=... library.py
+"""
+import glob, json, os, re, sys, time
+from concurrent.futures import ThreadPoolExecutor
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import lit
+
+HERE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+
+
+def link(ref, m=None):
+    """The page a reader should land on."""
+    if ref.startswith('cfr:'): t, s = ref[4:].split('/'); return f'https://www.ecfr.gov/current/title-{t}/section-{s}'
+    if ref.startswith('grn:'): return f'https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id={ref[4:]}'
+    if ref.startswith('http'): return ref
+    m = m or {}
+    if m.get('pmcid'): return f"https://pmc.ncbi.nlm.nih.gov/articles/{m['pmcid']}/"
+    if m.get('doi'): return f"https://doi.org/{m['doi']}"
+    if m.get('pmid'): return f"https://pubmed.ncbi.nlm.nih.gov/{m['pmid']}/"
+    raise SystemExit(f'No link for {ref}')
+
+
+def authors(text):
+    a = [x.strip().rstrip('.') for x in (text or '').split(',') if x.strip()]
+    return '' if not a else a[0] if len(a) == 1 else ' and '.join(a) if len(a) == 2 else f'{a[0]} and others'
+
+
+def one(item):
+    ref, s = item
+    paper = ref.startswith(('PMC', '10.')) or ref.isdigit()
+    if not paper: return ref, {'title': s['title'], 'by': '', 'where': '', 'year': s.get('year'), 'url': link(ref), 'type': s['type']}
+    try: m = lit.cite(ref)
+    except SystemExit as e: return ref, {'title': s['title'], 'by': '', 'where': '', 'year': s.get('year'), 'url': f'https://doi.org/{ref}' if ref.startswith('10.') else link(ref, {'pmcid': ref} if ref.startswith('PMC') else {'pmid': ref}), 'type': s['type'], 'unresolved': str(e)[:120]}
+    out = {'title': m['title'] or s['title'], 'by': authors(m['authors']), 'where': m['journal'], 'year': int(m['year']) if str(m['year']).isdigit() else s.get('year'), 'url': link(ref, m), 'type': s['type'], 'doi': m['doi'], 'pmid': m['pmid'], 'pmcid': m['pmcid']}
+    bad = [u for u in m['updates'] if re.search('retract|withdraw', u, re.I)]
+    if m['updates']: out['updates'] = m['updates']
+    if bad: out['retracted'] = True
+    return ref, {k: v for k, v in out.items() if v not in (None, '')} | {'by': out['by'], 'where': out['where']}
+
+
+if __name__ == '__main__':
+    path = os.path.join(HERE, 'library.json'); old = json.load(open(path))['sources'] if os.path.exists(path) else {}
+    want = {}
+    for f in sorted(glob.glob(os.path.join(HERE, 'plants', '*.json'))):
+        for s in json.load(open(f, encoding='utf8'))['sources'].values(): want.setdefault(s['ref'], s)
+    for v in json.load(open(os.path.join(HERE, 'color.json'), encoding='utf8')).values():
+        for r, s in v['sources'].items(): want.setdefault(r, s)
+    fresh = '--fresh' in sys.argv; todo = [(r, s) for r, s in want.items() if fresh or r not in old or 'unresolved' in old[r]]
+    with ThreadPoolExecutor(5) as ex: got = dict(ex.map(one, todo))
+    lib = {r: got.get(r) or old[r] for r in sorted(want)}
+    json.dump({'checked': time.strftime('%Y-%m-%d', time.gmtime()), 'sources': lib}, open(path, 'w'), indent=1, ensure_ascii=False)
+    print(len(lib), 'sources,', len(todo), 'looked up,', sum('unresolved' in v for v in lib.values()), 'unresolved')
+    for r, v in lib.items():
+        if v.get('retracted') or v.get('updates'): print('NOTICE', r, v.get('updates'), v['title'][:90])

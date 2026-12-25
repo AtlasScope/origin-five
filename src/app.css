@@ -1,0 +1,79 @@
+@import '@fontsource-variable/ibarra-real-nova/wght.css';
+@import '@fontsource-variable/ibarra-real-nova/wght-italic.css';
+@import '@fontsource-variable/archivo/wdth.css';
+
+/* Ink on paper. The interface has no color of its own: color belongs to the plants. */
+:root {
+  --paper: #e9e5d8;
+  --leaf: #f0ece0;
+  --ink: #211d1a;
+  --ink-2: #4f4942;
+  --ink-3: #6b645a;
+  --rule: rgb(33 29 26 / 0.24);
+  --rule-2: rgb(33 29 26 / 0.12);
+  --text: 'Ibarra Real Nova Variable', 'Ibarra Real Nova', Georgia, serif;
+  --data: 'Archivo Variable', Archivo, 'Helvetica Neue', Arial, sans-serif;
+  --pad: 20px;
+  --bar: 54px;
+  --bottom: env(safe-area-inset-bottom, 0px);
+  --ease: cubic-bezier(0.2, 0.7, 0.1, 1);
+  color-scheme: light;
+}
+*, *::before, *::after { box-sizing: border-box }
+html { background: var(--paper); -webkit-text-size-adjust: 100%; scroll-padding: 72px 0 calc(var(--bar) + 24px) }
+body { margin: 0; color: var(--ink); font: 400 19.5px/1.42 var(--text); font-kerning: normal; overflow-wrap: break-word; -webkit-tap-highlight-color: transparent }
+h1, h2, h3, h4, p, ul, ol, dl, dd, figure, blockquote { margin: 0; padding: 0 }
+ul, ol { list-style: none }
+h1, h2, h3, h4 { font-weight: 600; line-height: 1.02; letter-spacing: -0.012em; text-wrap: balance }
+p { text-wrap: pretty }
+a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 0.18em; text-decoration-color: var(--ink-3) }
+button, input, select { font: inherit; color: inherit }
+button { background: none; border: 0; padding: 0; cursor: pointer; text-align: inherit; border-radius: 0 }
+canvas, img, svg { display: block }
+table { border-collapse: collapse }
+:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; border-radius: 1px }
+::selection { background: var(--ink); color: var(--paper) }
+
+.data { font-family: var(--data); font-stretch: 84%; font-size: 14.5px; line-height: 1.36; letter-spacing: 0.002em; font-variant-numeric: tabular-nums lining-nums }
+.small { font-family: var(--data); font-stretch: 86%; font-size: 13px; line-height: 1.36; color: var(--ink-2); font-variant-numeric: tabular-nums lining-nums }
+.latin { font-style: italic; font-weight: 400 }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap }
+.skip { position: fixed; left: 12px; top: -60px; z-index: 60; background: var(--ink); color: var(--paper); padding: 12px 16px }
+.skip:focus { top: 12px }
+.wrap { padding-inline: max(var(--pad), env(safe-area-inset-left, 0px)) max(var(--pad), env(safe-area-inset-right, 0px)) }
+
+/* Frame */
+.top { position: relative; z-index: 20; display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding-top: calc(14px + env(safe-area-inset-top, 0px)) }
+.mark { font: 600 23px/1 var(--text); letter-spacing: -0.015em; text-decoration: none }
+.nav { position: fixed; z-index: 40; inset: auto 0 0 0; height: calc(var(--bar) + var(--bottom)); padding: 0 max(8px, env(safe-area-inset-right, 0px)) var(--bottom) max(8px, env(safe-area-inset-left, 0px)); display: flex; background: var(--paper); border-top: 1px solid var(--ink) }
+.nav a { flex: 1; display: grid; place-items: center; text-decoration: none; font: 500 14.5px/1 var(--data); font-stretch: 86%; color: var(--ink-2); position: relative }
+.nav a[aria-current] { color: var(--ink); font-weight: 680 }
+.nav a[aria-current]::before { content: ''; position: absolute; top: -1px; left: 50%; width: 34px; height: 4px; margin-left: -17px; background: var(--ink) }
+main { padding-bottom: calc(var(--bar) + var(--bottom) + 48px) }
+main:focus, main:focus-visible { outline: 0 }
+
+/* The product switch */
+.switch { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--ink); position: relative; background: var(--paper) }
+.switch label { position: relative; display: grid; place-items: center; min-height: 48px; padding: 6px 4px; font: 560 14.5px/1.12 var(--data); font-stretch: 84%; text-align: center; cursor: pointer; border-left: 1px solid var(--ink); transition: color 0.12s, background-color 0.12s }
+.switch label:first-child { border-left: 0 }
+.switch input { position: absolute; inset: 0; opacity: 0; margin: 0; cursor: pointer }
+.switch label:has(:checked) { background: var(--ink); color: var(--paper) }
+.switch label:has(:focus-visible) { outline: 2px solid var(--ink); outline-offset: 3px; z-index: 1 }
+
+/* Buttons and links that act */
+.act { display: inline-flex; align-items: center; justify-content: center; gap: 10px; min-height: 48px; padding: 10px 18px; border: 1px solid var(--ink); font: 560 15px/1.15 var(--data); font-stretch: 86%; text-decoration: none; background: transparent; transition: background-color 0.12s, color 0.12s }
+.act:active, .act.solid { background: var(--ink); color: var(--paper) }
+.act.solid:active { background: var(--ink-2) }
+.act[disabled] { opacity: 0.4; pointer-events: none }
+@media (hover: hover) { .act:hover { background: var(--ink); color: var(--paper) } .act.solid:hover { background: var(--ink-2) } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important } }
+
+@media (min-width: 1000px) and (min-height: 521px) {
+  :root { --pad: 48px; --bar: 0px }
+  .top { padding-top: 24px }
+  .mark { font-size: 27px }
+  .nav { position: absolute; inset: 18px 40px auto auto; height: 40px; padding: 0; border: 0; background: none; gap: 6px }
+  .nav a { flex: none; padding: 0 12px; font-size: 15px }
+  .nav a[aria-current]::before { top: auto; bottom: 3px; height: 3px; left: 12px; right: 12px; width: auto; margin: 0 }
+}

@@ -22,7 +22,7 @@ separately (see research/README.md).
   lit.py sr     "sweet potato"            USDA analytic nutrient values
   lit.py range  "Clitoria ternatea"       Kew WCVP native and introduced regions
 """
-import argparse, fcntl, gzip, hashlib, html, json, os, re, subprocess, sys, time, unicodedata
+import argparse, fcntl, functools, gzip, hashlib, html, json, os, re, subprocess, sys, time, unicodedata
 import urllib.error, urllib.parse, urllib.request, zlib
 import xml.etree.ElementTree as ET
 
@@ -51,6 +51,8 @@ def fetch(url, accept='*/*', tries=4, fresh=False):
     if not fresh and os.path.exists(key + '.body'):
         meta = json.load(open(key + '.json'))
         return open(key + '.body', 'rb').read(), meta['type'], meta['final']
+    # Remember for six hours that a server has nothing at this address, so audits do not ask again for every quote.
+    if not fresh and os.path.exists(key + '.miss') and time.time() - os.path.getmtime(key + '.miss') < 21600: raise SystemExit(f"FETCH FAILED {url}: {open(key + '.miss').read()} (remembered)")
     err = None
     for i in range(tries):
         _throttle(urllib.parse.urlparse(url).netloc)
@@ -71,7 +73,9 @@ def fetch(url, accept='*/*', tries=4, fresh=False):
             if e.code in (400, 401, 403, 404, 410): break
         except Exception as e:  # network hiccup: back off and retry
             err = e
-        time.sleep(1.2 * (2 ** i))
+        if i < tries - 1: time.sleep(1.2 * (2 ** i))
+    if isinstance(err, urllib.error.HTTPError) and err.code not in (408, 429, 502, 503, 504):
+        with open(key + '.miss', 'w') as fh: fh.write(str(err))
     raise SystemExit(f'FETCH FAILED {url}: {err}')
 
 
@@ -181,8 +185,8 @@ def abstract(ref):
 def webtext(url):
     body, ctype, final = fetch(url)
     if body[:5] == b'%PDF-' or 'pdf' in ctype.lower():
-        p = os.path.join(CACHE, hashlib.sha256(url.encode()).hexdigest()[:32] + '.pdf'); open(p, 'wb').write(body)
-        try: txt = subprocess.run(['pdftotext', '-layout', p, '-'], capture_output=True, timeout=90).stdout.decode('utf8', 'replace')
+        # Threads read the same PDF at once, so the file on disk is never touched: the bytes go in through stdin.
+        try: txt = subprocess.run(['pdftotext', '-layout', '-', '-'], input=body, capture_output=True, timeout=90).stdout.decode('utf8', 'replace')
         except FileNotFoundError: raise SystemExit('pdftotext is not installed')
         return re.sub(r'(\w)-\n\s*(\w)', r'\1\2', txt)
     t = body.decode('utf8', 'replace')
@@ -219,6 +223,7 @@ def norm(s):
     return re.sub(r'\s+', '', s)
 
 
+@functools.lru_cache(maxsize=48)
 def corpus(source):
     """[(where, text)] for a source reference, plus parsed tables."""
     s = source.strip()

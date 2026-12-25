@@ -1,0 +1,85 @@
+.tx-ink { fill: var(--ink) } .tx-bg { fill: var(--leaf) } .tx-edge { stroke: var(--ink); stroke-width: 1px }
+.textures { position: absolute }
+.swatch { flex: none }
+.ranking header { padding-top: 10px; display: grid; gap: 14px }
+.ranking h1 { font-size: clamp(33px, 9.6vw, 44px); line-height: 0.97 }
+.rows { margin-top: 20px; scroll-margin-top: 0 }
+.row { border-top: 1px solid var(--rule); background: var(--paper); position: relative }
+.row:first-child { border-top-color: var(--ink) }
+.row > button { display: grid; width: 100%; grid-template-columns: 34px 52px 1fr auto; grid-template-rows: auto auto auto; column-gap: 10px; align-items: center; padding: 10px 0 12px; min-height: 48px }
+.row-no { grid-row: 1 / 4; font: 600 31px/1 var(--text); letter-spacing: -0.03em; align-self: start; padding-top: 1px }
+.row:not(.top5) .row-no { font-weight: 400; color: var(--ink-2) }
+.row-plate { grid-row: 1 / 4; width: 52px; align-self: start }
+.row-name { font-size: 22px; line-height: 1.06; font-weight: 600; letter-spacing: -0.01em }
+.row-name i { font-style: normal; margin-left: 8px; font-weight: 400; letter-spacing: 0 }
+.row-name .move { font-weight: 600; font-size: 13px }
+.row-score { font-size: 21px; font-weight: 640; line-height: 1 }
+.row-bar { grid-column: 3 / 5; margin-top: 6px }
+.row-sure { grid-column: 3 / 5; margin-top: 4px }
+.row.open > button { padding-bottom: 6px }
+.detail { padding: 2px 0 20px 44px }
+.detail table { width: 100%; margin: 10px 0 12px }
+.detail th, .detail td { text-align: right; padding: 5px 0 5px 8px; font-weight: 500; vertical-align: top }
+.detail thead th { font-weight: 500; color: var(--ink-2); font-size: 12.5px; padding-top: 0 }
+.detail tr { border-top: 1px solid var(--rule-2) }
+.detail thead tr { border: 0 }
+.detail th:first-child { text-align: left; padding-left: 0; display: flex; align-items: center; gap: 8px; font-weight: 600 }
+.detail .unknown td { color: var(--ink-3) }
+.detail .why { display: none }
+.acts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 14px }
+.held { margin-top: 40px; border-top: 1px dashed var(--ink); padding-top: 14px }
+.held h2 { font-size: 27px }
+.held > p { font-size: 17.5px; line-height: 1.3; margin-top: 4px; color: var(--ink-2) }
+.held ul { margin-top: 12px }
+.held a { display: block; text-decoration: none; padding: 9px 0; border-top: 1px solid var(--rule-2) }
+.held b { font-size: 20px; font-weight: 600; display: block; line-height: 1.15 }
+.equation { margin: 28px 0 18px; padding-top: 12px; border-top: 1px solid var(--rule) }
+
+.priorities { position: fixed; z-index: 45; left: 0; right: 0; bottom: 0; background: var(--paper); border-top: 2px solid var(--ink); padding: 0 max(var(--pad), env(safe-area-inset-right, 0px)) calc(14px + var(--bottom)) max(var(--pad), env(safe-area-inset-left, 0px)); max-height: 58svh; overflow-y: auto; overscroll-behavior: contain; transform: translateY(102%); visibility: hidden; transition: transform 0.28s var(--ease), visibility 0s 0.28s }
+.priorities.open { transform: none; visibility: visible; transition: transform 0.28s var(--ease) }
+.pr-head { position: sticky; top: 0; z-index: 2; background: var(--paper); display: flex; align-items: baseline; gap: 18px; padding: 12px 0 8px }
+.pr-head h2 { font-size: 25px; margin-right: auto }
+.pr-head button { min-height: 44px; font-weight: 600; font-size: 15px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.2em }
+.pr-head button[disabled] { opacity: 0.35 }
+.pr-group { padding: 6px 0 4px; border-top: 1px solid var(--rule) }
+.slider { display: grid; grid-template-columns: 124px 1fr 26px; align-items: center; column-gap: 12px }
+.slider-name { display: flex; align-items: center; gap: 8px; font: 600 14.5px/1.1 var(--data); font-stretch: 84%; order: 1 }
+.slider output { order: 3; text-align: right; font-weight: 640; font-size: 17px }
+.slider-track { order: 2; position: relative; display: block }
+.slider-track::before { content: ''; position: absolute; left: 0; right: 0; top: 50%; height: 9px; margin-top: -4.5px; background: linear-gradient(90deg, var(--ink) 1px, transparent 1px) 0 0 / 10% 100%; border-right: 1px solid var(--ink); opacity: 0.4 }
+.slider-track::after { content: ''; position: absolute; left: calc(var(--was) * 100%); top: calc(50% + 8px); width: 7px; height: 5px; margin-left: -3px; background: var(--ink); clip-path: polygon(50% 0, 100% 100%, 0 100%); opacity: 0.55 }
+.slider input { appearance: none; -webkit-appearance: none; display: block; width: calc(100% + 20px); margin: 0 -10px; height: 44px; position: relative; z-index: 1; cursor: pointer; background: linear-gradient(var(--ink), var(--ink)) 10px 50% / calc(var(--v) * (100% - 20px)) 3px no-repeat, linear-gradient(var(--ink), var(--ink)) 10px 50% / calc(100% - 20px) 1px no-repeat }
+.slider input::-webkit-slider-thumb { -webkit-appearance: none; width: 20px; height: 20px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink) }
+.slider input::-moz-range-thumb { width: 16px; height: 16px; border-radius: 50%; background: var(--paper); border: 2px solid var(--ink) }
+.choice { border: 0; border-top: 1px solid var(--rule); margin: 6px 0 0; padding: 8px 0 6px; min-width: 0 }
+.choice legend { float: left; width: 100%; padding: 0; margin-bottom: 6px }
+.choice div { clear: both; display: flex; border: 1px solid var(--ink) }
+.choice label { flex: 1; position: relative; cursor: pointer; border-left: 1px solid var(--ink) }
+.choice label:first-child { border-left: 0 }
+.choice input { position: absolute; inset: 0; opacity: 0; margin: 0 }
+.choice span { display: grid; place-items: center; min-height: 44px; padding: 4px 8px; font: 560 14px/1.1 var(--data); font-stretch: 84%; text-align: center }
+.choice :checked + span { background: var(--ink); color: var(--paper) }
+.choice :focus-visible + span { outline: 2px solid var(--ink); outline-offset: 3px }
+.pr-open { position: fixed; z-index: 41; right: max(16px, env(safe-area-inset-right, 0px)); bottom: calc(var(--bar) + var(--bottom) + 14px); box-shadow: 0 0 0 3px var(--paper) }
+
+@media (min-width: 620px) {
+  .row > button { grid-template-columns: 44px 66px 1fr auto; column-gap: 16px }
+  .row-plate { width: 66px }
+  .detail { padding-left: 126px }
+  .detail tr { display: grid; grid-template-columns: 1.3fr repeat(4, 0.6fr); }
+  .detail .why { display: block; grid-column: 1 / -1; text-align: left; font: 400 17px/1.3 var(--text); padding: 0 0 8px 30px; color: var(--ink-2) }
+  .priorities { left: auto; width: 400px; max-height: calc(100svh - 20px) }
+}
+@media (min-width: 1000px) and (min-height: 521px) {
+  .ranking { display: grid; grid-template-columns: 340px minmax(0, 820px); column-gap: 72px; justify-content: space-between; max-width: 1360px; margin: 0 auto; padding-top: 3vh }
+  .ranking header { grid-column: 1 / 3; grid-template-columns: 1fr 460px; align-items: end; padding-bottom: 28px }
+  .ranking h1 { font-size: clamp(48px, 4.4vw, 66px) }
+  .priorities, .priorities.open { position: sticky; top: 24px; align-self: start; width: auto; max-height: calc(100svh - 48px); transform: none; visibility: visible; border-top: 1px solid var(--ink); padding: 0; z-index: 1 }
+  .pr-open, .pr-close { display: none }
+  .rows { margin-top: 0 }
+  .row-name { font-size: 27px } .row-no { font-size: 40px } .row-score { font-size: 25px }
+  .row > button { padding: 14px 0 16px; grid-template-columns: 56px 84px 1fr auto }
+  .row-plate { width: 84px }
+  .detail { padding-left: 172px }
+}
+@media (hover: hover) { .row > button:hover .row-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em } .held a:hover b { text-decoration: underline; text-decoration-thickness: 1px } }

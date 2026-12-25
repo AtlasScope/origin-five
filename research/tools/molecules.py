@@ -1,0 +1,81 @@
+#!/usr/bin/env python3
+"""Build src/data/molecules.json: heavy-atom shapes for the engraved molecules.
+
+Structures come from ChEBI (EMBL-EBI, CC BY 4.0) by accession. Each shape is one
+computed low-energy conformer (RDKit ETKDGv3, then MMFF94 or UFF), turned so its
+broadest face looks at the reader. A real molecule bends and turns: the app says so.
+Miraculin is a protein, so it is drawn as its backbone: one bead per amino acid from
+the AlphaFold model of UniProt P13087 (CC BY 4.0), without the signal peptide.
+
+Usage: molecules.py            needs rdkit, numpy
+"""
+import json, os, re, sys, urllib.parse, urllib.request
+from concurrent.futures import ProcessPoolExecutor
+import numpy as np
+
+ROOT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..')
+#        key                 ChEBI     label
+LIST = [('ternatin-a1',       80436, 'Ternatin A1'), ('delphinidin-3-glucoside', 31463, 'Delphinidin 3-glucoside'), ('cyanidin-3-glucoside', 28426, 'Cyanidin 3-glucoside'),
+        ('cyanidin-3-rutinoside', 28064, 'Cyanidin 3-rutinoside'), ('peonidin-3-coumaroylglucoside', 75707, 'Peonidin 3-coumaroylglucoside'),
+        ('vitamin-c', 29073, 'Vitamin C'), ('citric-acid', 30769, 'Citric acid'), ('hydroxycitric-acid', 176344, 'Hydroxycitric acid'), ('oxalic-acid', 16995, 'Oxalic acid'),
+        ('citronellal', 47856, 'Citronellal'), ('isomenthone', 36492, '(+)-Isomenthone'), ('linalool', 17580, 'Linalool'), ('alpha-pinene', 36740, 'Alpha-pinene'),
+        ('palmitoleic-acid', 28716, 'Palmitoleic acid'), ('isorhamnetin', 6052, 'Isorhamnetin'), ('quercetin-3-glucoside', 68352, 'Quercetin 3-glucoside'),
+        ('genipin', 5298, 'Genipin'), ('6-paradol', 10137, '6-Paradol'), ('6-shogaol', 10138, '6-Shogaol'),
+        ('homoeriodictyol', 74960, 'Homoeriodictyol'), ('eriodictyol', 28412, 'Eriodictyol'), ('garcinol', 5276, 'Garcinol'), ('lycopene', 15948, 'Lycopene'), ('beta-carotene', 17579, 'Beta-carotene'),
+        ('loganic-acid', 30632, 'Loganic acid'), ('ellagic-acid', 4775, 'Ellagic acid'), ('hydroxy-alpha-sanshool', 172306, 'Hydroxy-alpha-sanshool'), ('violaxanthin', 35288, 'Violaxanthin'),
+        ('theobromine', 28946, 'Theobromine'), ('melatonin', 16796, 'Melatonin')]
+
+
+def get(url):
+    for i in range(4):
+        try: return urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': 'literature-tool'}), timeout=30).read()
+        except Exception as e: err = e
+    raise SystemExit(f'{url}: {err}')
+
+
+def face(P):
+    """Turn the cloud so its longest axis runs across and its thinnest points at the reader."""
+    P = P - P.mean(0); _, _, V = np.linalg.svd(P, full_matrices=False)
+    if np.linalg.det(V) < 0: V[2] *= -1
+    return P @ V.T
+
+
+def pack(key, label, src, formula, mass, el, P, bonds, kind='molecule'):
+    return key, {'label': label, 'kind': kind, 'source': src, 'formula': formula, 'mass': mass, 'el': ''.join(e.ljust(2) for e in el), 'xyz': [int(round(x * 100)) for x in P.flatten()], 'bonds': [int(x) for b in bonds for x in b]}
+
+
+def small(row):
+    key, chebi, label = row
+    from rdkit import Chem
+    from rdkit.Chem import AllChem, Descriptors, rdMolDescriptors
+    r = json.loads(get(f'https://www.ebi.ac.uk/chebi/backend/api/public/es_search/?size=5&term=CHEBI:{chebi}'))['results']
+    s = next(h['_source'] for h in r if h['_source']['chebi_accession'] == f'CHEBI:{chebi}')
+    # The search index drops the hydrogen on some ring nitrogens, so the InChI is the fallback.
+    m = Chem.MolFromSmiles(s['smiles']) or Chem.MolFromInchi(s['inchi'])
+    assert rdMolDescriptors.CalcMolFormula(m).split('+')[0] == s['formula'], (key, rdMolDescriptors.CalcMolFormula(m), s['formula'])
+    h = Chem.AddHs(m); p = AllChem.ETKDGv3(); p.randomSeed = 7; p.useRandomCoords = m.GetNumAtoms() > 60
+    ids = list(AllChem.EmbedMultipleConfs(h, 1 if m.GetNumAtoms() > 60 else 12, p)); assert ids, key
+    if AllChem.MMFFHasAllMoleculeParams(h): res = AllChem.MMFFOptimizeMoleculeConfs(h, maxIters=1500)
+    else: res = AllChem.UFFOptimizeMoleculeConfs(h, maxIters=1500)
+    best = ids[int(np.argmin([e for _, e in res]))]; k = Chem.RemoveHs(h); Chem.Kekulize(k)
+    P = face(k.GetConformer(best).GetPositions())
+    return pack(key, label, f'CHEBI:{chebi}', rdMolDescriptors.CalcMolFormula(m), round(Descriptors.MolWt(m), 1), [a.GetSymbol() for a in k.GetAtoms()], P,
+                [(b.GetBeginAtomIdx(), b.GetEndAtomIdx(), int(b.GetBondTypeAsDouble())) for b in k.GetBonds()])
+
+
+def protein():
+    meta = json.loads(get('https://alphafold.ebi.ac.uk/api/prediction/P13087'))[0]; pdb = get(meta['pdbUrl']).decode()
+    ca, sg = {}, {}
+    for l in pdb.splitlines():
+        if l.startswith('ATOM') and l[12:16].strip() in ('CA', 'SG'): (ca if l[12:16].strip() == 'CA' else sg)[int(l[22:26])] = (np.array([float(l[30:38]), float(l[38:46]), float(l[46:54])]), l[17:20], float(l[60:66]))
+    keep = [i for i in sorted(ca) if i > 29]; at = {i: k for k, i in enumerate(keep)}; P = face(np.array([ca[i][0] for i in keep]))
+    bonds = [(k, k + 1, 1) for k in range(len(keep) - 1)] + [(at[i], at[j], 1) for i in sg for j in sg if i < j and i in at and j in at and np.linalg.norm(sg[i][0] - sg[j][0]) < 2.6]
+    print('miraculin', len(keep), 'residues,', len(bonds) - len(keep) + 1, 'disulfide bridges, mean pLDDT', round(float(np.mean([ca[i][2] for i in keep])), 1))
+    return pack('miraculin', 'Miraculin', 'UniProt P13087, AlphaFold DB', '191 amino acids', None, ['S' if ca[i][1] == 'CYS' else 'N' if ca[i][1] in ('HIS',) else 'C' for i in keep], P, bonds, 'protein')
+
+
+if __name__ == '__main__':
+    with ProcessPoolExecutor(3) as ex: out = dict(ex.map(small, LIST))
+    k, v = protein(); out[k] = v
+    dst = os.path.join(ROOT, 'src/data/molecules.json'); json.dump(out, open(dst, 'w'), separators=(',', ':'))
+    print(len(out), 'molecules', os.path.getsize(dst), 'bytes'); print({k: v['formula'] for k, v in out.items()})

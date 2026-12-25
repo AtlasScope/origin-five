@@ -63,7 +63,8 @@ export function validate(r, file = '') {
     cite(p, m.claims)
     // Each number must be visible in a quote, unless the record says how it was converted.
     const q = (m.claims ?? []).map((c) => claims[c]?.quote ?? '').join(' ').replace(/(\d)[,\u2009\u202f\u00a0 ](?=\d{3}\b)/g, '$1')
-    const nums = (q.match(/\d+(?:\.\d+)?/g) ?? []).map(Number)
+    // A dash is a minus sign only when it opens the number: "-28.97" is negative, "18%-21%" and "5 – 10" are ranges.
+    const nums = [...q.matchAll(/(^|[\s|([,;:=])([-\u2212\u2013])?(\d+(?:\.\d+)?)|(\d+(?:\.\d+)?)/g)].map((g) => (g[4] !== undefined ? +g[4] : g[2] ? -g[3] : +g[3]))
     for (const x of v) if (!nums.some((n) => Math.abs(n - x) < 1e-9)) {
       if (m.converted) str(`${p}.converted`, m.converted, 160); else bad(p, `${x} does not appear in its quote. Quote the number, or explain in "converted"`)
     }

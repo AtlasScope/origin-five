@@ -23,9 +23,11 @@ def main():
     if '--write' in a: i = a.index('--write'); out = a[i + 1]; del a[i:i + 2]
     root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
     files = sorted(glob.glob(os.path.join(root, 'plants', '*.json'))) if '--all' in a or not a else a
-    total = ok = 0; report = {}
-    for f in files:
-        rec = json.load(open(f, encoding='utf8'))
+    total = ok = 0; report = {}; recs = [json.load(open(f, encoding='utf8')) for f in files]
+    if '--all' in a or not a:  # the pigment readings behind the acidity exhibit carry their own quotes
+        for k, v in json.load(open(os.path.join(root, 'color.json'), encoding='utf8')).items():
+            recs.append({'id': 'color:' + k, 'claims': {c: {**q, 'source': q['ref']} for c, q in v['claims'].items()}, 'sources': {r: {'ref': r, 'title': s['title']} for r, s in v['sources'].items()}})
+    for rec in recs:
         with ThreadPoolExecutor(6) as ex: res = dict(ex.map(lambda c: one(rec, c), rec['claims']))
         good = [c for c in res if res[c]['ok']]; total += len(res); ok += len(good)
         report[rec['id']] = {c: ({'ok': True, 'where': res[c]['where'], 'mode': res[c]['mode']} if res[c]['ok'] else {'ok': False, 'why': res[c].get('why', 'not found')}) for c in res}
@@ -38,7 +40,7 @@ def main():
                 try: m = lit.cite(s['ref'])
                 except SystemExit: print(f'   SOURCE {sid} {s["ref"]}: metadata not found'); continue
                 if m['updates']: print(f"   UPDATE NOTICE {sid} {s['ref']}: {m['updates']}")
-                if lit.norm(m['title'])[:40] != lit.norm(s['title'])[:40]: print(f"   TITLE DIFFERS {sid}: record “{s['title'][:80]}” source “{m['title'][:80]}”")
+                if s['title'] and lit.norm(m['title'])[:40] != lit.norm(s['title'])[:40]: print(f"   TITLE DIFFERS {sid}: record “{s['title'][:80]}” source “{m['title'][:80]}”")
     print(f'TOTAL {ok}/{total}')
     if out: json.dump({'checked': time.strftime('%Y-%m-%d', time.gmtime()), 'matched': ok, 'total': total, 'plants': report}, open(out, 'w'), indent=1, ensure_ascii=False)
     sys.exit(0 if ok == total else 1)

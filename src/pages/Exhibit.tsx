@@ -1,0 +1,213 @@
+import { lazy, Suspense, useCallback, useEffect, useMemo, useState, type ReactNode } from 'react'
+import { BRIEF, ENTRIES, PLATES, SUMMARY } from '../data/index.ts'
+import { CRITERION, GRADE, STATUS } from '../data/criteria.ts'
+import { loadPlant, type Exhibit, type Measurement, type Trial } from '../data/plant.ts'
+import { BY_ID } from '../data/roster.ts'
+import { rank } from '../engine/rank.ts'
+import { robustness } from '../engine/robust.ts'
+import { CRITERIA, DEFAULTS, type BriefId } from '../engine/types.ts'
+import { DAILY_VALUE, type Nutrient } from '../engine/units.ts'
+import { Bench } from './Bench'
+import { Globe, loadGeo, type Pin } from '../globe/Globe'
+import { Knife } from '../press/Knife'
+import { Molecule, type Shape } from '../press/Molecule'
+import { href } from '../router'
+import { set, useStore } from '../store'
+import { Cite, Citations } from '../ui/Cite'
+import { lower, num, span, upper } from '../ui/num'
+import { Switch } from '../ui/Switch'
+import { Bar, Swatch, Textures } from '../ui/Texture'
+import shapes from '../data/molecules.json'
+import labels from '../data/labels.json'
+
+const SHAPES = shapes as unknown as Record<string, Shape>, LABELS = labels as Record<string, { whole: string; section: string; parts?: string[] }>
+const Acid = lazy(() => import('./Acid'))
+
+export function ExhibitPage({ id }: { id: string }) {
+  const p = BY_ID[id], [x, setX] = useState<Exhibit | null>(null), [lost, setLost] = useState(false), { brief } = useStore()
+  useEffect(() => { let on = true; setX(null); setLost(false); loadPlant(id).then((d) => on && setX(d), () => on && setLost(true)); return () => { on = false } }, [id])
+  const order = useMemo(() => rank(ENTRIES, brief, DEFAULTS), [brief])
+  const seq = [...order.filter((r) => r.open), ...order.filter((r) => !r.open)].map((r) => r.id), rest = PLATES.map((r) => r.id).filter((r) => !seq.includes(r)), all = [...seq, ...rest], next = all[(all.indexOf(id) + 1) % all.length]
+  if (!p) return <div className="wrap"><h1>No such plate</h1><p><a href="#/">Back to the atlas</a></p></div>
+  const words = LABELS[id] ?? { whole: `${p.name}, whole`, section: `${p.name}, cut open` }
+  const head = (
+    <div className="ex-first">
+      <div className="ex-plate"><Knife id={id} whole={words.whole} section={words.section} /></div>
+      <div className="ex-say wrap">
+        <header><h1>{p.name}</h1><p className="latin">{x?.scientific ?? p.latin}</p></header>
+        {x && <><p className="hook">{x.hook.text}<Cite of={x.hook.claims} /></p><p>{x.summary.text}<Cite of={x.summary.claims} /></p></>}
+        {lost && <p>This record could not be loaded. Check your connection and try again.</p>}
+        {x && <Label x={x} />}
+        {x && <Verdict x={x} brief={brief} />}
+      </div>
+    </div>
+  )
+  return (
+    <article className="exhibit"><Textures />
+      {x ? <Citations claims={x.claims} sources={x.sources}>
+        {head}
+        <Inside x={x} />
+        <Bench x={x} />
+        {x.color && <Suspense fallback={<div className="acid-wait" />}><Acid id={p.id} name={p.name} data={x.color} /></Suspense>}
+        <div className="ex-rest wrap">
+          <Behavior x={x} /><People x={x} brief={brief} /><Safety x={x} /><Rules x={x} brief={brief} /><Places x={x} /><div><Tradition x={x} /><Unknown x={x} /></div><Second x={x} /><Sources x={x} />
+        </div>
+      </Citations> : head}
+      <nav className="ex-next wrap" aria-label="More plates"><a href={href(`plant/${next}`)}><span className="small">Next for {BRIEF[brief].name.toLowerCase()}</span><b>{BY_ID[next].name}</b></a><a href="#/">Back to the atlas</a></nav>
+    </article>
+  )
+}
+
+const Part = ({ title, children, id }: { title: string; children: ReactNode; id?: string }) => <section className="part" id={id}><h2>{title}</h2>{children}</section>
+
+function Label({ x }: { x: Exhibit }) {
+  const p = BY_ID[x.id], [range, setRange] = useState<{ native: number; introduced: number } | null>(null)
+  useEffect(() => { let on = true; loadGeo().then((g) => { const r = g.ranges[x.id]; if (on && r) setRange({ native: r.native.length, introduced: r.introduced.length }) }); return () => { on = false } }, [x.id])
+  const pins: Pin[] = useMemo(() => [{ id: p.id, name: p.name, home: p.home, tint: p.tint, rank: null, held: false }], [p])
+  const frame = useCallback((w: number, h: number) => ({ x: w / 2, y: h / 2, r: Math.min(w, h) * 0.47 }), [])
+  return (
+    <div className="label">
+      <Globe pins={pins} focus={p.id} frame={frame} start={[p.home[0] * 0.5, p.home[1] - 50]} label={`Where ${p.name.toLowerCase()} grows wild`} />
+      <dl>
+        <div><dt>Native range</dt><dd>{range ? `${range.native} ${range.native === 1 ? 'region' : 'regions'} on Kew’s map, shaded${range.introduced ? `. Grown or gone wild in ${range.introduced} more` : ''}` : 'Shaded on the globe'}</dd></div>
+        <div><dt>Part used</dt><dd>{x.foodPart}</dd></div>
+        <div><dt>Family</dt><dd>{x.family}</dd></div>
+        {x.otherNames.length > 0 && <div><dt>Also called</dt><dd>{x.otherNames.slice(0, 4).map((n, i) => <span key={n.name}>{i > 0 && ', '}<i>{n.name}</i> ({n.where})<Cite of={n.claims} /></span>)}</dd></div>}
+        {x.first && <div><dt>Oldest sheet found</dt><dd>{x.first.year}, {x.first.place}. Collected by {x.first.collector}. <a href={x.first.url} target="_blank" rel="noreferrer">{x.first.herbarium}</a></dd></div>}
+        <div><dt>US foods naming it</dt><dd>{SUMMARY[x.id].labels === 0 ? 'None of 466,727' : `${SUMMARY[x.id].labels.toLocaleString('en-US')} of 466,727`}</dd></div>
+      </dl>
+      <p className="label-no data">Plate {p.no}</p>
+    </div>
+  )
+}
+
+const A: Record<BriefId, string> = { sparkling: 'a sparkling drink', smoothie: 'a smoothie', snack: 'a dry snack' }
+
+function Verdict({ x, brief }: { x: Exhibit; brief: BriefId }) {
+  const { settings } = useStore(), rows = useMemo(() => rank(ENTRIES, brief, settings), [brief, settings]), row = rows.find((r) => r.id === x.id), n = rows.filter((r) => r.open).length
+  const sure = useMemo(() => robustness(ENTRIES, brief, settings, 'any', 4000).find((r) => r.id === x.id), [brief, settings.floor, settings.unknown, x.id]) // eslint-disable-line
+  const b = x.briefs[brief], cells = SUMMARY[x.id].cells[brief], gate = SUMMARY[x.id].gate[brief]
+  return (
+    <section className="verdict" aria-labelledby="verdict">
+      <h2 id="verdict">In {A[brief]}</h2>
+      <Switch value={brief} onChange={(v) => set({ brief: v })} />
+      {!row || !b || !cells ? <p className="lead">{x.briefs.notes?.[brief] ?? 'No sensible use in this product, so it is not scored.'}</p> : <>
+        <div className="v-head"><p className={`v-rank${row.open ? '' : ' held'}`}>{row.open ? <><b>{row.rank}</b><span className="small">of {n}</span></> : <b>Held</b>}</p>
+          <p>{b.job}{b.use.amount !== null ? <>, from {num(b.use.amount)} g per {BRIEF[brief].serving}</> : <>. The amount is unknown</>}.<Cite of={b.use.claims} /> {b.use.text}</p></div>
+        <p className={`v-gate${row.open ? '' : ' no'}`}><b className="data">{row.open ? 'Food use' : 'Held at the gate'}</b> {STATUS[gate.status]}. {gate.cite}.</p>
+        <Bar parts={row.parts} h={18} />
+        <ul className="v-cells">{CRITERIA.map((c) => { const part = row.parts.find((q) => q.id === c)!, cell = cells[c]; return (
+          <li key={c}><details><summary><Swatch id={c} /><b>{CRITERION[c].name}</b><span className="data">{part.off ? 'switched off' : cell.points === null ? 'unknown' : `${+cell.points.toFixed(1)} of 4`}</span><span className="v-grade data" title={cell.grade ? GRADE[cell.grade] : undefined}>{cell.grade ?? '–'}</span></summary>
+            <p>{x.why[brief]?.[c] ?? CRITERION[c].ask}{c === 'function' || c === 'stability' || c === 'handling' ? <Cite of={b[c]?.claims} /> : null}</p></details></li>) })}</ul>
+        <p className="small v-key">Points out of 4, then the grade of the evidence from A to D.{sure && row.open ? ` It finishes in the top five under ${Math.round(sure.top * 100)}% of all possible priorities.` : ''}</p>
+        <div className="against"><h3>The strongest objection</h3><p>{b.objection.text}<Cite of={b.objection.claims} /></p></div>
+        {b.alternative && <div className="against"><h3>Consider instead</h3><p>{b.alternative}</p></div>}
+        <div className="against"><h3>What one pilot would answer</h3><p>{b.pilot}</p></div>
+        <p className="acts"><a className="act solid" href={href(`pilot/${brief}/${x.id}`)}>One-page pilot brief</a><a className="act" href={href('ranking', { b: brief })}>See the ranking</a></p>
+      </>}
+    </section>
+  )
+}
+
+function Inside({ x }: { x: Exhibit }) {
+  const drawn = x.compounds.filter((c) => c.shape && SHAPES[c.shape]), others = x.compounds.filter((c) => !drawn.includes(c))
+  return (
+    <section className="inside" aria-labelledby="inside">
+      <div className="wrap"><h2 id="inside">What is inside</h2></div>
+      {drawn.length > 0 && <ul className={`molecules n${Math.min(drawn.length, 3)}`} tabIndex={0} aria-label="Molecules, turn them by dragging">{drawn.map((c) => { const s = SHAPES[c.shape!]; return (
+        <li key={c.name}><Molecule shape={s} /><h3>{c.name}<Cite of={c.claims} /></h3><p>{c.job}</p><p className="small">{s.formula}{s.mass ? `, ${num(s.mass)} g/mol` : ''}. {s.kind === 'protein' ? 'One bead per amino acid; gold marks sulfur.' : 'Gray carbon, red oxygen' + (s.el.includes('N') ? ', blue nitrogen' : '') + '.'} {s.source}</p></li>) })}</ul>}
+      <div className="wrap">
+        {drawn.length > 0 && <p className="small">Each shape is one computed pose. Real molecules bend and turn.</p>}
+        {others.length > 0 && <ul className="others">{others.map((c) => <li key={c.name}><b>{c.name}.</b> {c.job}<Cite of={c.claims} /></li>)}</ul>}
+        <Ranges all={x.measurements} />
+      </div>
+    </section>
+  )
+}
+
+/** Measured ranges. Rows share an axis only when they share a unit and a substance. */
+function Ranges({ all }: { all: Measurement[] }) {
+  const groups = useMemo(() => {
+    const g = new Map<string, Measurement[]>()
+    for (const m of all) { const k = `${m.nutrient ?? m.what.toLowerCase()}|${m.unit}`; g.set(k, [...(g.get(k) ?? []), m]) }
+    return [...g.values()].sort((a, b) => Number(!!b[0].nutrient) - Number(!!a[0].nutrient) || b.length - a.length)
+  }, [all])
+  const [more, setMore] = useState(false), shown = more ? groups : groups.slice(0, 6)
+  const hi = (m: Measurement) => m.max ?? m.typical ?? m.min ?? 0, lo = (m: Measurement) => m.min ?? m.typical ?? m.max ?? 0
+  return (
+    <div className="ranges"><h3>Measured, with the basis kept</h3>
+      <div className="range-grid">{shown.map((g) => { const top = Math.max(...g.map(hi)), axis = g.length > 1 && top > 0; return (
+        <section key={g[0].id} className="range"><h4>{g[0].nutrient ? DAILY_VALUE[g[0].nutrient as Nutrient].label : g[0].what}</h4>
+          {g.map((m) => <div key={m.id} className="range-row">
+            <p className="range-num"><b>{span(m.min, m.max, m.typical)}</b> <span className="data">{m.unit}{m.as ? ` as ${m.as}` : ''}, {m.basis === 'not stated' ? 'basis not stated' : m.basis === 'fresh' || m.basis === 'dry' ? `${m.basis} weight` : m.basis}</span><Cite of={m.claims} /></p>
+            {axis && <span className="range-line" aria-hidden="true"><i style={{ left: `${(lo(m) / top) * 100}%`, right: `${100 - (hi(m) / top) * 100}%` }} /></span>}
+            <p className="small">{m.typical !== null && (m.min !== null || m.max !== null) ? `Typical ${num(m.typical)}. ` : ''}{m.nutrient && m.what !== DAILY_VALUE[m.nutrient as Nutrient].label ? `${m.what}. ` : ''}{upper(m.form)}. {m.subject === 'whole food' ? 'Whole food' : m.subject === 'extract' ? 'Extract, not the food itself' : 'Finished serving'}{m.n ? `, ${m.n}` : ''}{m.year ? `, ${m.year}` : ''}</p>
+          </div>)}
+        </section>) })}</div>
+      {groups.length > 6 && <button className="act" onClick={() => setMore(!more)}>{more ? 'Show fewer' : `Show ${groups.length - 6} more measurements`}</button>}
+    </div>
+  )
+}
+
+function Behavior({ x }: { x: Exhibit }) {
+  const parts = ([['color', 'Color'], ['taste', 'Taste'], ['solubility', 'In water'], ['stability', 'Over time'], ['processing', 'In the factory']] as const).filter(([k]) => x.behavior[k]?.length)
+  return <Part title="How it behaves"><dl className="behave">{parts.map(([k, name]) => <div key={k}><dt>{name}</dt>{x.behavior[k].map((n) => <dd key={n.text}>{n.text}<Cite of={n.claims} /></dd>)}</div>)}</dl></Part>
+}
+
+const RESULT: Record<Trial['result'], string> = { favorable: 'Moved the measure', null: 'No difference', mixed: 'Mixed result', adverse: 'Unwanted effect' }
+function People({ x, brief }: { x: Exhibit; brief: BriefId }) {
+  const use = x.briefs[brief]?.use
+  return (
+    <Part title={x.human.length ? 'Tested in people' : 'Never tested in people'}>
+      {x.noHumanEvidence && <p>{x.noHumanEvidence.text} <span className="small">We searched PubMed for “{x.noHumanEvidence.search}” on {x.noHumanEvidence.date} and got {x.noHumanEvidence.hits} results.</span></p>}
+      <ul className="trials">{x.human.map((t) => (
+        <li key={t.text}>{t.n !== null && <Crowd n={t.n} />}
+          <p className="trial-head"><b>{RESULT[t.result]}</b> <span className="data">{t.n === null ? 'Group size not reported' : `${t.n.toLocaleString('en-US')} people`}, {t.duration}</span></p>
+          <p>{t.text}<Cite of={t.claims} /></p>
+          <p className="small">{t.design}. {t.subject === 'extract' ? 'They took an extract' : t.subject === 'whole food' ? 'They ate the food' : 'They had a finished product'}: {t.dose}. {t.controlled ? '' : 'No control group.'}</p></li>))}</ul>
+      {x.human.length > 0 && use?.amount != null && <p className="small">For comparison, our {BRIEF[brief].name.toLowerCase()} would hold {num(use.amount)} g per {BRIEF[brief].serving}. None of these results is a claim about that product.</p>}
+    </Part>
+  )
+}
+/** One dot per person, so a trial of twelve looks like a trial of twelve. */
+function Crowd({ n }: { n: number }) {
+  const m = Math.min(n, 400), per = 40, rows = Math.ceil(m / per)
+  return <svg className="crowd" viewBox={`0 0 ${per * 6} ${rows * 6}`} style={{ width: `${Math.min(100, (Math.min(m, per) / per) * 100)}%`, maxWidth: Math.min(m, per) * 8 }} preserveAspectRatio="xMinYMin meet" aria-hidden="true"><g transform={`scale(${per / Math.min(m, per)})`}>{Array.from({ length: m }, (_, i) => <circle key={i} cx={(i % per) * 6 + 3 + ((i * 37) % 7) * 0.12} cy={Math.floor(i / per) * 6 + 3 + ((i * 53) % 9) * 0.1} r={2} />)}</g></svg>
+}
+
+const SEVERITY = { note: 'Note', watch: 'Watch', limit: 'Limit', stop: 'Stop' } as const
+const Safety = ({ x }: { x: Exhibit }) => <Part title="Safety"><ul className="lines">{x.safety.map((s) => <li key={s.text}><b className="data">{SEVERITY[s.severity]}</b><p><strong>{s.topic}.</strong> {s.text}<Cite of={s.claims} /></p></li>)}</ul></Part>
+
+const SHORT: Record<string, string> = { listed: 'Listed', 'no-questions': 'No questions from FDA', conventional: 'A common food', 'other-use': 'Cleared, but not for this', withdrawn: 'Notice dropped', 'crop-only': 'A crop, with no public basis', 'none-found': 'Nothing found', 'not-permitted': 'Not permitted' }
+function Rules({ x, brief }: { x: Exhibit; brief: BriefId }) {
+  const rules = [...x.regulatory].sort((a, b) => Number(b.briefs.includes(brief)) - Number(a.briefs.includes(brief)) || (a.market === 'US' ? 0 : 1) - (b.market === 'US' ? 0 : 1))
+  return (
+    <Part title="What the rules say"><ul className="lines">{rules.map((r) => <li key={r.market + r.form + r.use + r.cite}><b className="data">{r.market === 'other' ? 'Other' : r.market}</b>
+      <p><strong>{SHORT[r.status]}{r.market === 'US' && r.briefs.length > 0 && r.briefs.length < 3 ? ` for ${r.briefs.map((b) => BRIEF[b].short.toLowerCase()).join(' and ')}` : ''}.</strong> {r.text}<Cite of={r.claims} /> <span className="small">{r.cite}</span></p></li>)}</ul>
+      <p className="small">This is a reading of public documents, not legal advice.</p></Part>
+  )
+}
+
+const KIND: Record<string, string> = { 'wild harvest': 'Wild', cultivated: 'Farmed', mixed: 'Both', processing: 'Made' }
+const Places = ({ x }: { x: Exhibit }) => (
+  <Part title="Where it comes from now"><ul className="lines">{x.places.map((p) => <li key={p.place + p.text}><b className="data">{KIND[p.kind]}</b><p><strong>{p.place}.</strong> {p.text}<Cite of={p.claims} /></p></li>)}</ul>
+    {x.supply.map((s) => <p key={s.text}>{s.text}<Cite of={s.claims} /></p>)}</Part>
+)
+const Tradition = ({ x }: { x: Exhibit }) => (x.tradition.length ? <Part title="Long-standing food use">{x.tradition.map((t) => <p key={t.text}><strong>{t.place}.</strong> {t.text}<Cite of={t.claims} /></p>)}</Part> : null)
+const Unknown = ({ x }: { x: Exhibit }) => <Part title="What nobody knows yet"><ul className="unknowns">{x.unknowns.map((u) => <li key={u.text}><p>{u.text}</p><p className="small">What would settle it: {lower(u.settle)}</p></li>)}</ul></Part>
+
+function Second({ x }: { x: Exhibit }) {
+  const r = x.review; if (!r) return null
+  const real = r.changes.filter((c) => c.severity !== 'minor'), minor = r.changes.length - real.length
+  return (
+    <Part title="What the second reader changed">
+      <p>A second researcher tried to break this record. They opened {r.sourcesOpened} sources and checked {r.claimsChecked} statements. Verdict: {r.verdict}.</p>
+      <blockquote className="doubt">{r.doubt}</blockquote>
+      {real.length > 0 && <ul className="changes">{real.map((c) => <li key={c.field + c.why}><p><s>{c.was}</s> <span>{c.now}</span></p><p className="small">{c.why}</p></li>)}</ul>}
+      {minor > 0 && <p className="small">{minor} smaller {minor === 1 ? 'correction' : 'corrections'} are in the repository.</p>}
+      {(x.redTeam ?? []).map((t) => <p key={t.text}><strong>After the ranking.</strong> {t.text} {t.answer}</p>)}
+    </Part>
+  )
+}
+const READ = { 'full text': 'read in full', abstract: 'abstract only', page: 'page read' }
+const Sources = ({ x }: { x: Exhibit }) => <Part title="Sources" id="sources"><ol className="sources">{Object.entries(x.sources).map(([k, s]) => <li key={k}><a href={s.url} target="_blank" rel="noreferrer">{s.title}</a> <span className="small">{[s.by, s.where, s.year].filter(Boolean).join(', ')}{s.by || s.where || s.year ? '; ' : ''}{READ[s.read]}{s.retracted ? '; retracted' : ''}</span></li>)}</ol></Part>

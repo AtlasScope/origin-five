@@ -1,0 +1,181 @@
+"""Eriodictyon californicum (Hook. & Arn.) Torr. Flowering shoot, life size, with one flower drawn 2.6 times larger.
+Section: front flowers and the large flower cut lengthwise (tube, five stamens on its wall, ovary with two styles);
+the front leaf folded over to show the white felt and vein net beneath."""
+from atelier import *
+from scipy.interpolate import PchipInterpolator
+FRAME = (0.1, -0.05, 11.8, 1.2)
+HALF = np.array([-0.27, 0.285, 0.919])  # half vector between key light and eye, for painted highlights
+
+
+# ---------------------------------------------------------------- helpers
+
+def shine(m, amt=0.5, power=30, color='#ffffff', breakup=0.0, seed=0):
+    """Paint a highlight into the pigment where the surface faces the key light."""
+    v, f = m['v'], m['f']; n = np.cross(v[f[:, 2]] - v[f[:, 0]], v[f[:, 3]] - v[f[:, 1]]); N = np.stack([np.bincount(f.ravel(), np.repeat(n[:, k], 4), len(v)) for k in range(3)], -1)
+    N /= np.linalg.norm(N, axis=1, keepdims=True) + 1e-12; N = N * np.where(N[:, 2:] < 0, -1, 1); s = clamp(N @ HALF) ** power
+    if breakup: s = s * smooth(-0.25, 0.35, fbm(v, breakup, 3, seed))
+    return {**m, 'c': mix(m['c'], color, amt * s)}
+
+
+def aim(d, up=(0, 0, 1), roll=0):
+    """Rotation taking +X to d, with +Z as close to `up` as it can be."""
+    x = np.array(d, float); x /= np.linalg.norm(x); z = np.array(up, float) - x * np.dot(up, x); z /= np.linalg.norm(z); return np.stack([x, np.cross(z, x), z], 1) @ rot(roll, 0, 0)
+
+
+def polar(az, el=0): a, e = np.radians([az, el]); return np.array([math.cos(a) * math.cos(e), math.sin(a) * math.cos(e), math.sin(e)])
+
+
+# ---------------------------------------------------------------- leaf
+
+OUTLINE = PchipInterpolator([0, 0.035, 0.09, 0.17, 0.29, 0.43, 0.59, 0.75, 0.88, 0.96, 1], [0.085, 0.09, 0.17, 0.42, 0.80, 1, 0.92, 0.66, 0.34, 0.13, 0.0])
+
+
+def leaf(L, W, R, t, tag, seed=0, teeth=24, side=0.0, rise=0.25, droop=0.5, fold=None, nu=430, nv=112, tone=0.0):
+    """Lance-shaped leaf in two skins: glossy above, white felt with a raised net beneath.
+    fold = (distance from base, crease angle, radius, total turn) rolls the far part back over a cylinder."""
+    def build(under):
+        def fn(U, V):
+            x = U; s = V * 2 - 1; a = np.abs(s); h0 = W / 2 * OUTLINE(x); ph = x * teeth + 0.22 * np.sin(x * teeth * 0.83 + seed) + 0.45 * (s > 0); f = ph % 1.0; env = smooth(0.16, 0.27, x) * smooth(1.0, 0.95, x) * a ** 7
+            y = s * h0 * (1 - 0.15 * env * (1 - f) ** 1.3); X = x * L + env * f * 0.42 * L / teeth; ay = np.abs(y); y = y + 0.02 * L * noise(np.stack([x * 2.4, 0 * x + seed, 0 * x], -1)) * x
+            q = (X - ay * 0.78 - 0.30 * ay * a ** 2) / (L / 15.0) + 0.45 * (s > 0) + 0.10 * np.sin(x * 9 + seed); d = np.abs(q - np.round(q)) * L / 15.0; vein = np.exp(-(d / 0.040) ** 2) * smooth(0.0, 0.10, a) * smooth(1.0, 0.84, a) * smooth(0.05, 0.14, x)
+            w = np.stack([X - ay * 0.6, y * 1.1, 0 * X + seed * 3.1], -1); w = w + 0.05 * noise(w, 3.0, 5)[..., None]; f1, f2, _ = worley(w, 3.5, seed % 7, 0.85); net = np.exp(-((f2 - f1) / 0.12) ** 2) * smooth(0.03, 0.12, a); mid = np.exp(-(y / (0.075 * (1.25 - x))) ** 2)
+            z = 0.13 * W * a ** 1.3 - 0.20 * W * smooth(0.74, 1.0, a) ** 2 + 0.030 * W * np.sin(x * 17 + seed) * a ** 3 * np.sign(s); blister = 0.030 * (1 - net) * smooth(0.02, 0.15, a) * smooth(1.0, 0.9, a)
+            if under: z = z - 0.045 * (1 - a ** 6) - 0.050 * vein - 0.022 * net - 0.085 * mid * (1 - 0.7 * x)
+            else: z = z + blister - 0.030 * vein - 0.045 * mid
+            if fold:
+                q0, ang, r, turn = fold; n0, n1 = math.cos(math.radians(ang)), math.sin(math.radians(ang)); T = math.radians(turn); Q = X * n0 + y * n1 - q0; c = -X * n1 + y * n0; th = np.clip(Q / r, 0, T); over = np.maximum(Q - r * T, 0)
+                qq = np.where(Q < 0, Q, r * np.sin(th) + over * math.cos(T)) - z * np.sin(th); zz = np.where(Q < 0, 0, r * (1 - np.cos(th)) + over * math.sin(T)) + z * np.cos(th); X, y, z = (qq + q0) * n0 - c * n1, (qq + q0) * n1 + c * n0, zz
+                base = np.minimum(X / L, 1.0); z = z + rise * L * 0.25 * np.sin(np.clip(base, 0, 1) * math.pi) - droop * L * 0.22 * np.clip(base, 0, 1) ** 2
+            else: z = z + rise * L * 0.25 * np.sin(x * math.pi * 0.8) - droop * L * 0.22 * x ** 2
+            fn.d = dict(x=x, s=s, a=a, vein=vein, net=net, mid=mid); return X, y + side * L * (X / L) ** 2, z
+        def col(U, V, P):
+            d = fn.d; big = fbm(np.stack([U * L, d['s'] * W / 2, 0 * U + seed], -1), 0.75, 3, 2)
+            if under:
+                c = mix('#f1eee3', '#dcdccb', clamp(0.45 + 0.9 * fbm(P, 5.0, 3, 4))); c = mix(c, '#8b945a', clamp(0.66 * d['net'] + 0.85 * d['vein'])); c = mix(c, '#a5aa60', clamp(1.05 * d['mid'])); return mix(c, '#5b7d43', smooth(0.90, 0.985, d['a']))
+            c = mix(mix('#1d4723', '#2e5e2d', clamp(0.5 + 0.9 * big + tone)), '#587a34', clamp(0.30 * smooth(0.35, -0.6, big) + 0.35 * smooth(0.16, 0.02, U))); c = mix(c, '#173616', 0.50 * d['net'] * (1 - d['mid'])); c = mix(c, '#8aa85c', clamp(0.72 * d['vein'])); c = mix(c, '#c3cb7c', clamp(1.1 * d['mid'])); return mix(c, '#8a5a3c', 0.55 * smooth(0.965, 1.0, d['a']) * smooth(0.2, 0.3, U))
+        return surface(fn, nu, nv, col, tag=f'{tag}-{"felt" if under else "blade"}', gloss=0.15 if under else 0.55)
+    up, dn = move(build(False), R, t), move(build(True), R, t); return [shine(shine(up, 0.20, 9, '#9dbb96', 0.5, seed + 2), 0.74, 30, '#f2f7ea', 2.0, seed), dn]
+
+
+# ---------------------------------------------------------------- flower, built at life size along +X, cut plane = local XY
+
+_P = np.array([(0, 0.105), (0.05, 0.13), (0.20, 0.125), (0.42, 0.145), (0.66, 0.185), (0.90, 0.245), (1.12, 0.315), (1.28, 0.39), (1.375, 0.475), (1.395, 0.56), (1.36, 0.63)]); _S = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(_P, axis=0).T))]); PX, PR = PchipInterpolator(_S, _P[:, 0]), PchipInterpolator(_S, _P[:, 1]); S1 = _S[-1]; S0 = 1.20
+
+
+def corolla(tag, cut=False, seed=0, nu=70, nv=150, skin=0.0, inside=True, tint=0.0):
+    """Trumpet of five rounded lobes. The lobes are cut from one flaring bell, so tube and limb stay continuous."""
+    def build(off, inner):
+        def fn(U, V):
+            a = math.pi + V * math.pi if cut else V * TAU; k = (a / TAU * 5 + 0.25) % 1.0 * 2 - 1; lb = (1 - np.abs(k) ** 2.7) ** 0.50; s = U ** 0.85 * (S0 + (S1 - S0) * lb); x, r = PX(s), PR(s); out = smooth(S0 * 0.93, S1, s)
+            ruff = 0.050 * np.sin(k * 5.1 + seed + np.floor(a / TAU * 5 + 0.25) * 2.1) * out + 0.05 * out * noise(np.stack([np.cos(a) * 2, np.sin(a) * 2, s * 2 + seed], -1)); x = x - 0.075 * k ** 2 * out + ruff; r = r * (1 + 0.018 * np.cos(a * 5 + math.pi / 2) * smooth(0.2, 0.7, s)) + off + 0.02 * out * np.cos(k * 3); fn.k, fn.s, fn.a, fn.out = k, s, a, out; return x, r * np.cos(a), r * np.sin(a)
+        def col(U, V, P):
+            k, s, out = fn.k, fn.s, fn.out; vein = np.exp(-(((k * 3.5) - np.round(k * 3.5)) / 0.13) ** 2) * smooth(0.25, 0.7, s) * (1 - 0.6 * out ** 2); n = fbm(P + seed, 2.6, 3); limb = clamp(out * 1.15 + 0.22 * n + tint)
+            if inner: c = mix(mix('#f3efdf', '#f1ecf2', smooth(0.3, 0.9, s)), '#bfade0', limb * 0.78); return mix(c, '#9478c4', vein * (0.30 + 0.25 * out))
+            c = mix(ramp(s / S1, [(0, '#d3d6aa'), (0.16, '#e6e1d8'), (0.45, '#e9dfec'), (0.75, '#d9caea')]), '#b39ddb', limb * 0.70); return mix(c, '#8f74bf', vein * 0.42)
+        return surface(fn, nu, nv, col, close_v=not cut, tag=tag, gloss=0.2, sss=0.03)
+    if not skin: return [build(0, False)] if not cut else [build(0, True)]
+    o, i = build(skin / 2, False), build(-skin / 2, True); out = [o, i]
+    if cut:  # the cut edge of the wall, one strip on each side
+        for col_i in (0, nv - 1):
+            A = o['v'].reshape(nu, nv, 3)[:, col_i]; B = i['v'].reshape(nu, nv, 3)[:, col_i]; T = np.linspace(0, 1, 5)[None, :, None]; Q = A[:, None] * (1 - T) + B[:, None] * T; Q = Q + [0, 0, 0.006]; idx = np.arange(nu * 5).reshape(nu, 5); F = np.stack([idx[:-1, :-1], idx[1:, :-1], idx[1:, 1:], idx[:-1, 1:]], -1).reshape(-1, 4); out.append(dict(v=Q.reshape(-1, 3), f=F, c=np.broadcast_to(hexrgb('#f6f2e2'), (nu * 5, 3)).copy(), tag='edge'))
+    return out
+
+
+def sepals(tag, cut=False, size=1.0, spread=0.0, seed=0, n=(26, 9), hug=0.13):
+    out = []
+    for k in range(5):
+        a0 = TAU * k / 5 + math.pi / 2
+        if cut and math.sin(a0) > 0.5: continue
+        def fn(U, V, a0=a0, k=k):
+            tp = (1 - U ** 1.7) ** 0.8; w = 0.078 * size * tp + 0.003; r = hug + 0.022 + 0.02 * U + (0.10 + 0.05 * math.sin(k * 2.2 + seed) + spread) * U ** 2; a = a0 + (V * 2 - 1) * w / r; x = -0.05 + 0.50 * size * U; q = r + 0.026 * (1 - (V * 2 - 1) ** 2) * (0.06 + 0.94 * tp); return x, q * np.cos(a), q * np.sin(a)
+        out.append(surface(fn, n[0], n[1], lambda U, V, P: mix(mix('#97a95a', '#7d6d62', smooth(0.3, 1.0, U) * 0.6), '#b4c078', 0.6 * np.exp(-((V - 0.5) / 0.14) ** 2)), tag=tag))
+    e = ellipsoid((-0.05, 0, 0), (0.11, hug + 0.035, hug + 0.035), None, '#7d8d45', n=30, tag=tag)
+    if cut: up = e['v'][:, 2] > 0; e['c'] = np.where(up[:, None], hexrgb('#dbe0b0'), e['c']); e = clamp_to_plane(e)
+    return out + [e, tube([(-0.55, 0.02, -0.05), (-0.30, 0, -0.02), (-0.10, 0, 0)], 0.045, 16, 10, '#7f7a48', tag)]
+
+
+def stamen(k, a0, x0, x1, tag, size=1.0, n=(40, 10)):
+    """Filament joined to the tube wall up to x0, then free. a0 = position around the tube."""
+    def wall(x): return float(np.interp(x, _P[:9, 0], _P[:9, 1]))
+    c, s = math.cos(a0), math.sin(a0); p = [(0.42, (wall(0.42) - 0.012) * c, (wall(0.42) - 0.012) * s), (x0, (wall(x0) - 0.025) * c, (wall(x0) - 0.025) * s), ((x0 + x1) / 2, wall((x0 + x1) / 2) * 0.72 * c, wall((x0 + x1) / 2) * 0.72 * s), (x1, wall(x1) * 0.60 * c, wall(x1) * 0.60 * s)]
+    e = np.array(p[-1]); d = np.array([0.8, 0.55 * c, 0.25]); R = aim(d); g = lambda D: -0.16 * np.exp(-(D[..., 1] / 0.22) ** 2) * (D[..., 2] > -0.2)
+    return [tube(p, 0.021 * size, n[0], n[1], '#fbf6ea', tag), ellipsoid(e + R[:, 0] * 0.03, (0.072 * size, 0.040 * size, 0.034 * size), R, lambda U, V, P: mix('#c99a52', '#8c5b6d', clamp(0.35 + 0.8 * noise(P, 14))), bump=g, n=26, tag=tag + 'a')]
+
+
+def pistil(tag, cut=False, big=False):
+    out = []
+    if big:  # ovary opened: two chambers, each with a fat placenta crowded with ovules
+        prof = [(0.0, 0.0), (0.012, 0.055), (0.07, 0.098), (0.15, 0.100), (0.235, 0.066), (0.29, 0.03), (0.30, 0.0)]
+        def face(x, y, k, t): a = np.abs(k); c = ramp(a, [(0, '#cfd59a'), (0.13, '#cfd59a'), (0.17, '#f3efd2'), (0.76, '#f0ecc9'), (0.82, '#8fa455'), (1, '#6f8a42')]); return mix(c, '#a9b86a', 0.8 * (1 - smooth(0.02, 0.10, t)) + 0.8 * smooth(0.80, 0.9, t))
+        out += half_lathe(prof, face, lambda x, y, k, t: -0.016 * smooth(0.80, 0.70, np.abs(k)) * smooth(0.14, 0.2, np.abs(k)) * smooth(0.04, 0.14, t) * smooth(0.9, 0.76, t), nu=90, nv=50, nr=90, color='#8ba452', tag='ovary', face_tag='ovary')
+        for sg in (-1, 1):
+            for j in range(4):
+                for i in range(2): x = 0.062 + 0.040 * j + 0.018 * i; out.append(ellipsoid((x, sg * (0.029 + 0.026 * i), 0.002), (0.0165, 0.0135, 0.012), None, '#e9d9a0', n=12, tag=f'ovule{(j + i) % 2}{sg}'))
+    else: out.append(ellipsoid((0.12, 0, 0), (0.15, 0.088, 0.088), None, lambda U, V, P: mix('#7f9a48', '#b7c27c', smooth(0.05, 0.24, P[..., 0])), n=30, tag='ovary'))
+    for sg, L in ((-1, 0.98), (1, 0.90)): out += [tube([(0.26, sg * 0.018, 0.01), (0.5, sg * 0.020, 0.02), (L, sg * 0.060, 0.03)], 0.017, 50, 9, '#e3e0b4', 'style'), ellipsoid((L + 0.01, sg * 0.062, 0.03), (0.024, 0.028, 0.026), None, '#b9ad6a', n=14, tag='stigma')]
+    return out
+
+
+def flower(R, t, s=1.0, tag='flower', cut=False, seed=0, big=False, tint=0.0):
+    q = dict(nu=150, nv=230, skin=0.035) if big else dict(nu=64, nv=130); m = corolla(tag, cut, seed, tint=tint, **q) + sepals('calyx' + tag, cut, 1.0, 0, seed, (50, 15) if big else (22, 8))
+    if cut:
+        for k, (a, x0, x1) in enumerate([(math.pi + 0.30, 0.56, 0.94), (math.pi * 1.30, 0.68, 1.06), (math.pi * 1.5, 0.50, 0.86), (math.pi * 1.71, 0.64, 1.02), (TAU - 0.30, 0.54, 0.92)]): m += stamen(k, a, x0, x1, f'stamen{k % 2}', 1.0 if big else 1.35)
+        m = [{**x, 'v': x['v'] * [1, 1, 0.42]} for x in m] + [move(x, None, (0, 0, 0.012)) for x in pistil('pistil', True, big)]  # a cut flower laid flat: press the trough so light reaches it
+    else:
+        m.append(surface(lambda U, V: (0.80 - 0.22 * (1 - U), 0.196 * U * np.cos(V * TAU), 0.196 * U * np.sin(V * TAU)), 12, 40, lambda U, V, P: mix('#d9cf9c', '#efe6ee', U), close_v=True, tag=tag))  # pale throat
+        for k in range(5): a = TAU * (k + 0.5) / 5; m.append(ellipsoid((0.98, 0.13 * math.cos(a), 0.13 * math.sin(a)), (0.075, 0.045, 0.045), None, '#b8854e', n=14, tag=tag + 'a'))
+    return [move(shine(x, 0.35, 14, '#ffffff') if x['tag'] == tag else x, R, t, s) for x in m]
+
+
+def bud(R, t, L, tag, seed=0):
+    """Closed corolla: a purple club above its calyx. The smallest are all calyx."""
+    g = smooth(0.25, 1.1, L); r = 0.066 + 0.062 * g; body = lathe([(0, 0.0), (0.02, r * 0.75), (L * 0.35, r * 0.85), (L * 0.72, r * 1.15), (L * 0.90, r * 1.08), (L * 0.98, r * 0.55), (L, 0)], 40, 28, lambda U, V, P: mix(mix('#cdbcd8', mix('#8f74bd', '#8d8a55', 0.75 * (1 - g)), smooth(0.35, 0.85, U)), '#efe6f2', 0.35 * np.exp(-((V * 5 % 1 - 0.5) / 0.12) ** 2) * smooth(0.5, 0.8, U)), tag=tag, gloss=0.2)
+    k = min(1.0, 0.45 + 0.55 * g); return [move(m, R, t) for m in [body] + sepals('calyx' + tag, False, 0.95 * k, -0.07, seed, (14, 6), r * 0.8)]
+
+
+# ---------------------------------------------------------------- cluster
+
+def coil(p0, az, turn, length, start, n_buds, big, z0, name, seed=0):
+    """Scorpioid cyme: the axis winds tighter toward its tip; buds stand in two ranks on the outer side, youngest inside."""
+    n = 220; s = np.linspace(0, 1, n); th = np.radians(az) + turn * (0.5 * s + 4.6 * s ** 3.0); ds = length / n; x = p0[0] + np.cumsum(np.cos(th)) * ds; y = p0[1] + np.cumsum(np.sin(th)) * ds; z = z0 + 0.22 * np.sin(s * math.pi * 0.7); P = np.stack([x, y, z], -1); T = np.stack([np.cos(th), np.sin(th), 0 * th], -1); O = np.stack([np.sin(th), -np.cos(th), 0 * th], -1) * np.sign(turn)
+    out = [tube(P[::11], lambda q: 0.082 - 0.040 * q, 160, 14, lambda U, V, Q: mix('#8a5a43', '#7f8a4a', smooth(0.0, 0.5, U)) * (1 + 0.25 * noise(Q, 9))[..., None], 'axis' + name)]; rng = np.random.default_rng(seed)
+    for k in range(n_buds):
+        w = k / max(n_buds - 1, 1); q = lerp(start, 0.97, w ** 0.9); i = int(q * (n - 1)); L = lerp(big, 0.20, w ** 0.6) * rng.uniform(0.92, 1.08); d = O[i] + T[i] * rng.uniform(0.25, 0.7) + np.array([0, 0, 0.75 if k % 2 else -0.05]); out += bud(aim(d), P[i] + O[i] * 0.05, L, f'{name}b{k}', seed + k)
+    return out
+
+
+# base of each open flower, direction (azimuth, elevation), size, turned about its axis, cut in the section view
+OPEN = [((-0.50, 4.40, 0.60), 156, 10, 0.98, 30, 0), ((0.34, 4.60, 0.66), 47, 16, 1.0, 20, 0), ((0.02, 4.74, 0.76), 88, 28, 1.0, 15, 0), ((-0.36, 4.40, 0.92), 121, 57, 1.04, 5, 0), ((0.44, 3.96, 0.98), -34, 60, 1.02, 33, 0),
+        ((-0.42, 3.98, 1.00), 193, 3, 1.10, 10, 1), ((0.48, 4.24, 1.06), 17, 3, 1.12, 0, 1), ((-0.22, 3.76, 0.72), 233, 30, 0.96, 60, 0)]
+
+
+def cluster(cut):
+    out = coil((0.02, 3.74), 142, 1, 4.25, 0.62, 6, 0.95, 0.54, 'L', 3) + coil((0.12, 3.78), 61, -1, 4.3, 0.58, 8, 1.0, 0.56, 'R', 8) + coil((0.06, 3.9), 101, 1, 3.9, 0.70, 5, 0.80, 0.46, 'C', 15)
+    for k, (p, az, el, s, roll, c) in enumerate(OPEN):
+        d = polar(az, el); out += flower(aim(d, roll=0 if c and cut else roll), p, s, f'open{k}', bool(c and cut), k * 1.7, tint=0.12 * math.sin(k * 2.3))
+        q = np.array(p) - d * 0.10; out.append(tube([(0.08 + 0.25 * (p[0] - 0.08), 3.85 + 0.35 * (p[1] - 3.85), 0.58), tuple(lerp(np.array([0.08, 3.85, 0.58]), q, 0.72) - [0, 0, 0.03]), tuple(q)], 0.05, 30, 10, '#b0a86a', 'axisL'))
+    return out
+
+
+# ---------------------------------------------------------------- shoot
+
+def stem():
+    p = np.array([(-0.55, -6.75, 0.24), (-0.50, -5.0, 0.28), (-0.22, -2.6, 0.32), (-0.06, -0.2, 0.36), (-0.10, 2.0, 0.42), (0.08, 4.15, 0.60)])
+    def col(U, V, P): c = mix('#6e3a2a', '#8f5236', clamp(0.5 + 0.9 * fbm(P * [1, 0.35, 1], 3.0, 3))); return mix(c, '#87804a', smooth(0.62, 1.0, U) * 0.65)
+    m = tube(p, lambda t: 0.185 - 0.09 * t + 0.012 * np.sin(t * 60), 320, 40, col, 'stem', caps=False, gloss=0.5); T = p[1] - p[0]; T /= np.linalg.norm(T); n = -T + [0.25, 0, 1.0]; n /= np.linalg.norm(n); v = m['v'].reshape(320, 40, 3); h = (v - p[0]) @ n; v = v + np.where(h > 0, -h / T.dot(n), 0)[..., None] * T; m['v'] = v.reshape(-1, 3); ring = v[0]
+    q = ring.mean(0); face = surface(lambda U, V: tuple(np.moveaxis(q + U[..., None] * (np.concatenate([ring, ring[:1]])[(V * 40).round().astype(int)] - q), -1, 0)), 14, 41, lambda U, V, P: ramp(U, [(0, '#b89a6a'), (0.16, '#a98455'), (0.2, '#ecdcb0'), (0.78, '#e3cf9c'), (0.86, '#93683f'), (1, '#6e3a2a')]), tag='wood')
+    return [shine(m, 0.5, 22, '#f3e6d8', 4), face]
+
+
+def foliage(cut):
+    out = []; T = lambda az, tilt=0, roll=0: rot(0, 0, az) @ rot(0, -tilt, 0) @ rot(roll, 0, 0)
+    for k, (x, y, z, az, L, W, tilt, roll, side, rise, droop) in enumerate([
+            (-0.34, -3.45, 0.24, 189, 5.0, 1.36, 2, 12, 0.07, 0.22, 0.20), (-0.18, -1.55, 0.28, -7, 5.5, 1.50, 3, -16, -0.05, 0.35, 0.40), (-0.10, -0.35, 0.32, 158, 5.5, 1.50, 4, 20, 0.12, 0.42, 0.46), (-0.06, 0.70, 0.36, 21, 5.7, 1.44, 4, -24, -0.10, 0.42, 0.50),
+            (-0.10, 1.55, 0.36, 149, 4.7, 1.22, 3, 18, 0.08, 0.35, 0.40), (-0.06, 2.20, 0.36, 41, 4.5, 1.18, 2, -14, -0.07, 0.3, 0.34), (-0.04, 2.95, 0.40, 174, 2.5, 0.68, 4, 12, 0.10, 0.3, 0.3), (0.02, 3.2, 0.40, 0, 2.3, 0.62, 4, -10, -0.10, 0.3, 0.3)]):
+        out += leaf(L, W, T(az, tilt, roll), (x, y, z), f'leaf{k}', seed=k * 1.7 + 1, teeth=int(3.4 * L) + 3, side=side, rise=rise, droop=droop, nu=int(56 * L) + 60, nv=88, tone=0.12 * (-1) ** k)
+    out += leaf(6.6, 1.80, T(-117, 3, 0), (-0.12, -0.25, 0.66), 'front', seed=5, teeth=25, side=-0.03, rise=0.22, droop=0.40, fold=(3.02, 23, 0.17, 177) if cut else None, nu=520, nv=130); return out
+
+
+def specimen(cut): return [*stem(), *foliage(cut), *cluster(cut), *flower(rot(0, 0, -5), (1.42, -4.92, 0.72 if cut else 1.0), 2.6, 'large', cut, 2.0, True)], FRAME
+def whole(): return specimen(False)
+def section(): return specimen(True)

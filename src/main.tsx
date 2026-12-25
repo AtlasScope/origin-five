@@ -1,59 +1,33 @@
-import { useState } from 'react'
+import { lazy, StrictMode, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
-import { rank, briefs } from './engine'
-import './style.css'
-function App() {
-  const [brief, set] = useState(0),
-    [weight, adjust] = useState(80)
-  const results = rank(brief, weight)
-  return (
-    <main>
-      <header>
-        <b>✳　Origin Five</b>
-        <small>Botanical studies / 01</small>
-      </header>
-      <section>
-        <small>Concept study · illustrative data</small>
-        <h1>Which five make the cut?</h1>
-        <p>
-          Change the product or the priorities. These invented scores
-          demonstrate the ranking method. They are not food research or
-          recommendations.
-        </p>
-      </section>
-      <nav>
-        {briefs.map((name, i) => (
-          <button aria-pressed={brief === i} key={name} onClick={() => set(i)}>
-            {name}
-          </button>
-        ))}
-      </nav>
-      <article>
-        <div className="flex justify-between">
-          <b>Product fit {weight}%</b>
-          <b>Supply {100 - weight}%</b>
-        </div>
-        <input
-          aria-label="Product fit weight"
-          type="range"
-          value={weight}
-          onChange={(e) => adjust(+e.target.value)}
-        />
-        {results.map((p, i) => (
-          <details key={p.name}>
-            <summary>
-              <small>{i === 5 ? 'OUT' : '0' + (i + 1)}</small>
-              <b>{p.name}</b>
-              <span>{p.score.toFixed(1)}　+</span>
-            </summary>
-            <p>
-              {p.part} · Product fit {p.fit[brief]} × {weight}% + supply{' '}
-              {p.supply} × {100 - weight}% = {p.score.toFixed(1)}.
-            </p>
-          </details>
-        ))}
-      </article>
-    </main>
-  )
+import './app.css'
+import './pages/atlas.css'
+import './pages/ranking.css'
+import './pages/exhibit.css'
+import './pages/draft.css'
+import './pages/pilot.css'
+import './pages/method.css'
+import { Shell } from './ui/Shell'
+import { Atlas } from './pages/Atlas'
+import type { BriefId } from './engine/types.ts'
+import { useRoute } from './router'
+
+const load = { plant: () => import('./pages/Exhibit'), ranking: () => import('./pages/Ranking'), draft: () => import('./pages/Draft'), pilot: () => import('./pages/Pilot'), method: () => import('./pages/Method') }
+const ExhibitPage = lazy(() => load.plant().then((m) => ({ default: m.ExhibitPage }))), Ranking = lazy(() => load.ranking().then((m) => ({ default: m.Ranking })))
+const Draft = lazy(() => load.draft().then((m) => ({ default: m.Draft }))), Pilot = lazy(() => load.pilot().then((m) => ({ default: m.Pilot }))), Method = lazy(() => load.method().then((m) => ({ default: m.Method })))
+// The other rooms are small. Fetch them once the first one has settled, so moving between rooms never waits.
+addEventListener('load', () => setTimeout(() => Object.values(load).forEach((f) => void f().catch(() => {})), 2500))
+
+function Page() {
+  const { path } = useRoute()
+  switch (path[0]) {
+    case undefined: return <Atlas />
+    case 'plant': return <ExhibitPage key={path[1]} id={path[1] ?? ''} />
+    case 'ranking': return <Ranking />
+    case 'draft': return <Draft />
+    case 'pilot': return <Pilot key={path.join()} brief={path[1] as BriefId} id={path[2] ?? ''} />
+    case 'method': return <Method />
+    default: return <div className="wrap"><h1>Nothing hangs here</h1><p><a href="#/">Back to the atlas</a></p></div>
+  }
 }
-createRoot(document.getElementById('root')!).render(<App />)
+createRoot(document.getElementById('root')!).render(<StrictMode><Shell><Suspense fallback={<div className="wait" />}><Page /></Suspense></Shell></StrictMode>)

@@ -1,0 +1,524 @@
+{
+ "butterfly-pea": {
+  "title": "What acid does to the blue",
+  "lead": "The flower is blue. A citrus drink is not a place blue survives. Slide the acidity and watch.",
+  "from": 2,
+  "to": 6,
+  "start": 5.69,
+  "land": 3.27,
+  "media": {
+   "lime": {
+    "label": "a lime and stevia drink",
+    "detail": "Peradeniya, Sri Lanka, 2019. Fourteen acidity levels, five samples each"
+   },
+   "soda": {
+    "label": "a clear soda with 5 mL of extract in 250 mL",
+    "detail": "Madura, Indonesia, 2022"
+   },
+   "brew": {
+    "label": "a flower brew sweetened with apple juice concentrate",
+    "detail": "Turkey, 2025. Four brews with different steeping"
+   }
+  },
+  "points": [
+   {
+    "pH": 2.06,
+    "lab": [
+     4.02,
+     8.04,
+     3.19
+    ],
+    "in": "lime",
+    "claim": "hue-206"
+   },
+   {
+    "pH": 2.14,
+    "lab": [
+     4.59,
+     7.62,
+     2.89
+    ],
+    "in": "lime",
+    "claim": "hue-214"
+   },
+   {
+    "pH": 2.27,
+    "lab": [
+     4.36,
+     6.97,
+     2.47
+    ],
+    "in": "lime",
+    "claim": "hue-227"
+   },
+   {
+    "pH": 2.33,
+    "lab": [
+     4.5,
+     6.92,
+     2.01
+    ],
+    "in": "lime",
+    "claim": "hue-233"
+   },
+   {
+    "pH": 2.53,
+    "lab": [
+     4.21,
+     5.81,
+     1.75
+    ],
+    "in": "lime",
+    "claim": "hue-253"
+   },
+   {
+    "pH": 2.65,
+    "lab": [
+     4.18,
+     5.43,
+     1.55
+    ],
+    "in": "lime",
+    "claim": "hue-265"
+   },
+   {
+    "pH": 2.77,
+    "lab": [
+     3.31,
+     5.36,
+     1.04
+    ],
+    "in": "lime",
+    "claim": "hue-277"
+   },
+   {
+    "pH": 2.86,
+    "lab": [
+     4.06,
+     5.01,
+     0.86
+    ],
+    "in": "lime",
+    "claim": "hue-286"
+   },
+   {
+    "pH": 3.08,
+    "lab": [
+     3.9,
+     4.11,
+     1.56
+    ],
+    "in": "lime",
+    "claim": "hue-308"
+   },
+   {
+    "pH": 3.12,
+    "lab": [
+     3.72,
+     4.78,
+     0.27
+    ],
+    "in": "lime",
+    "claim": "hue-312"
+   },
+   {
+    "pH": 3.24,
+    "lab": [
+     1.95,
+     4.58,
+     0.06
+    ],
+    "in": "lime",
+    "claim": "hue-324"
+   },
+   {
+    "pH": 3.54,
+    "lab": [
+     1.66,
+     4.33,
+     -0.41
+    ],
+    "in": "lime",
+    "claim": "hue-354"
+   },
+   {
+    "pH": 3.75,
+    "lab": [
+     1.84,
+     4.39,
+     -0.93
+    ],
+    "in": "lime",
+    "claim": "hue-375"
+   },
+   {
+    "pH": 3.98,
+    "lab": [
+     1.92,
+     4.47,
+     -1.2
+    ],
+    "in": "lime",
+    "claim": "hue-398"
+   },
+   {
+    "pH": 4.8,
+    "lab": [
+     16.42,
+     25.77,
+     -41.59
+    ],
+    "in": "soda",
+    "claim": "hue-soda"
+   },
+   {
+    "pH": 5.36,
+    "lab": [
+     56.54,
+     -11.17,
+     -40.51
+    ],
+    "in": "brew",
+    "claim": "hue-b7uae"
+   },
+   {
+    "pH": 5.48,
+    "lab": [
+     66.51,
+     -15.46,
+     -32.7
+    ],
+    "in": "brew",
+    "claim": "hue-b3uae"
+   },
+   {
+    "pH": 5.62,
+    "lab": [
+     68.1,
+     -18.49,
+     -28.97
+    ],
+    "in": "brew",
+    "claim": "hue-b3im"
+   },
+   {
+    "pH": 5.69,
+    "lab": [
+     51.33,
+     -11.75,
+     -41.58
+    ],
+    "in": "brew",
+    "claim": "hue-b7im"
+   }
+  ],
+  "drinks": [
+   {
+    "label": "Cola",
+    "pH": 2.37,
+    "claim": "drink-cola"
+   },
+   {
+    "label": "Lemonade",
+    "pH": 2.61,
+    "claim": "drink-lemonade"
+   },
+   {
+    "label": "Clementine soda",
+    "pH": 3.27,
+    "claim": "drink-clementine"
+   },
+   {
+    "label": "Mango smoothie",
+    "pH": 3.75,
+    "claim": "drink-mango"
+   },
+   {
+    "label": "Protein smoothie",
+    "pH": 4.69,
+    "claim": "drink-protein"
+   },
+   {
+    "label": "Club soda",
+    "pH": 5.24,
+    "claim": "drink-club"
+   }
+  ],
+  "odd": [
+   {
+    "pH": 3.08,
+    "text": "This reading breaks the pattern. We left it in."
+   }
+  ],
+  "agree": {
+   "text": "Three more labs watched plain extracts and named what they saw. The order is the same: red or pink, then purple, then blue. They disagree on where blue starts. One says pH 5, two say pH 6.",
+   "claims": [
+    "ph-words",
+    "ph-words-2",
+    "ph-words-3"
+   ]
+  },
+  "light": {
+   "pH": 3.6,
+   "covered": 90.1,
+   "lit": 34.4,
+   "claims": [
+    "light-36"
+   ],
+   "text": "A review reports two samples of one extract at pH 3.6, one in light and one covered, for the same length of time. It does not say how long. This is how much pigment was left."
+  },
+  "life": {
+   "lo": 11,
+   "hi": 1945,
+   "text": "days. That is the 95% range one lab gave for the time it takes to lose half the color at pH 4, in light.",
+   "claims": [
+    "life-95"
+   ]
+  },
+  "warning": "We found no test of the FDA-listed extract in a carbonated citrus drink. Nothing here predicts how long your drink would keep its color.",
+  "sources": {
+   "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627": {
+    "title": "Investigation of the Bioactive Properties and In vitro Bioaccessibility of Functional Butterfly Pea Flower (Clitoria ternatea L.) Beverages Produced by Ultrasound-Assisted Extraction and Infusion Methods",
+    "year": 2025,
+    "type": "journal",
+    "read": "page"
+   },
+   "https://journal.trunojoyo.ac.id/agrointek/article/download/13033/pdf": {
+    "title": "Pemanfaatan ekstrak bunga telang (Clitoria ternatea Linn) sebagai pewarna alami pada minuman bersoda",
+    "year": 2022,
+    "type": "journal",
+    "read": "full text"
+   },
+   "https://static1.squarespace.com/static/6a4f6517555a6432af412c10/t/6a5c83650a13915c9c719de3/1784447845917/%2811%29+FR-2024-087+Marpaung.pdf": {
+    "title": "Unpredictable half-life of color in butterfly pea (Clitoria ternatea L.) flower extract",
+    "year": 2026,
+    "type": "journal",
+    "read": "full text"
+   },
+   "PMC6545798": {
+    "title": "",
+    "year": 2019,
+    "type": "journal",
+    "read": "full text"
+   },
+   "PMC8622631": {
+    "title": "",
+    "year": 2021,
+    "type": "journal",
+    "read": "full text"
+   },
+   "PMC8718764": {
+    "title": "",
+    "year": 2021,
+    "type": "journal",
+    "read": "full text"
+   },
+   "PMC4808596": {
+    "title": "",
+    "year": 2016,
+    "type": "journal",
+    "read": "full text"
+   },
+   "PMC13762604": {
+    "title": "",
+    "year": 2026,
+    "type": "journal",
+    "read": "full text"
+   },
+   "PMC13030622": {
+    "title": "",
+    "year": 2026,
+    "type": "journal",
+    "read": "full text"
+   }
+  },
+  "claims": {
+   "hue-206": {
+    "ref": "PMC6545798",
+    "quote": "2.06 | 4.02±0.03 | 8.04±0.20 | 3.19±0.13",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-214": {
+    "ref": "PMC6545798",
+    "quote": "2.14 | 4.59±0.06 | 7.62±0.11 | 2.89±0.1",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-227": {
+    "ref": "PMC6545798",
+    "quote": "2.27 | 4.36±0.15 | 6.97±0.10 | 2.47±0.11",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-233": {
+    "ref": "PMC6545798",
+    "quote": "2.33 | 4.50±0.33 | 6.92±0.16 | 2.01±0.07",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-253": {
+    "ref": "PMC6545798",
+    "quote": "2.53 | 4.21±0.30 | 5.81±0.10 | 1.75±0.05",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-265": {
+    "ref": "PMC6545798",
+    "quote": "2.65 | 4.18±0.11 | 5.43±0.12 | 1.55±0.18",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-277": {
+    "ref": "PMC6545798",
+    "quote": "2.77 | 3.31±0.07 | 5.36±0.06 | 1.04±0.09",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-286": {
+    "ref": "PMC6545798",
+    "quote": "2.86 | 4.06±0.12 | 5.01±0.12 | 0.86±0.13",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-308": {
+    "ref": "PMC6545798",
+    "quote": "3.08 | 3.90±0.07 | 4.11±0.15 | 1.56±0.2",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-312": {
+    "ref": "PMC6545798",
+    "quote": "3.12 | 3.72±0.07 | 4.78±0.07 | 0.27±0.07",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-324": {
+    "ref": "PMC6545798",
+    "quote": "3.24 | 1.95±0.25 | 4.58±0.11 | 0.06±0.11",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-354": {
+    "ref": "PMC6545798",
+    "quote": "3.54 | 1.66±0.30 | 4.33±0.08 | -0.41±0.07",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-375": {
+    "ref": "PMC6545798",
+    "quote": "3.75 | 1.84±0.23 | 4.39±0.04 | -0.93±0.11",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-398": {
+    "ref": "PMC6545798",
+    "quote": "3.98 | 1.92±0.22 | 4.47±0.07 | -1.2±0.07",
+    "at": "Table 8: pH, L*, a*, b*",
+    "level": "process"
+   },
+   "hue-soda": {
+    "ref": "https://journal.trunojoyo.ac.id/agrointek/article/download/13033/pdf",
+    "quote": "namely blue-purple, with a lightness of L* 16.42; redness color intensity a* 25.77; yellowness color intensity b* -41.59; chroma 48.93; and the pH value 4.8",
+    "at": "Abstract",
+    "level": "process"
+   },
+   "hue-b7uae": {
+    "ref": "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627",
+    "quote": "B7UAE | 56.54 | -11.17 | -40.51",
+    "at": "Table 5, L*, a*, b*. Table 1 gives pH 5.36",
+    "level": "process"
+   },
+   "hue-b3uae": {
+    "ref": "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627",
+    "quote": "B3UAE | 66.51 | -15.46 | -32.7",
+    "at": "Table 5, L*, a*, b*. Table 1 gives pH 5.48",
+    "level": "process"
+   },
+   "hue-b3im": {
+    "ref": "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627",
+    "quote": "B3IM | 68.10 | -18.49 | -28.97",
+    "at": "Table 5, L*, a*, b*. Table 1 gives pH 5.62",
+    "level": "process"
+   },
+   "hue-b7im": {
+    "ref": "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627",
+    "quote": "B7IM | 51.33 | -11.75 | -41.58",
+    "at": "Table 5, L*, a*, b*. Table 1 gives pH 5.69",
+    "level": "process"
+   },
+   "ph-chart": {
+    "ref": "PMC6545798",
+    "quote": "14 different pH values ranging from 2 to 4 by adjusting the pH of BFD",
+    "at": "Section 2.9",
+    "level": "process"
+   },
+   "ph-words": {
+    "ref": "PMC8622631",
+    "quote": "From pH 0.5 to 3, the CTAEs were magenta … From pH 3 to 4, the color changed from magenta to purple … From pH 5 to 8, the CTAEs were bright blue",
+    "at": "Section 2.2",
+    "level": "process"
+   },
+   "light-36": {
+    "ref": "PMC8718764",
+    "quote": "at pH 3.6 had a 34.4% retention percentage when exposed to light whereas the covered anthocyanins had a 90.1% retention percentage after equal periods",
+    "at": "Stability, light. The review cites Escher and others, 2020",
+    "level": "process"
+   },
+   "life-95": {
+    "ref": "https://static1.squarespace.com/static/6a4f6517555a6432af412c10/t/6a5c83650a13915c9c719de3/1784447845917/%2811%29+FR-2024-087+Marpaung.pdf",
+    "quote": "leading to a wide range of values for the 95% confidence … interval of half-life. For instance, at pH 4, the estimated … half-life of the extract ranged from 11 to 1945 days",
+    "at": "Results",
+    "level": "process"
+   },
+   "drink-cola": {
+    "ref": "PMC4808596",
+    "quote": "Coca-Cola® Classic | 2.37 ± 0.03",
+    "at": "Table 3, mean of three readings",
+    "level": "composition"
+   },
+   "drink-lemonade": {
+    "ref": "PMC4808596",
+    "quote": "Simply® Lemonade | 2.61 ± 0.01",
+    "at": "Table 2, mean of three readings",
+    "level": "composition"
+   },
+   "drink-clementine": {
+    "ref": "PMC4808596",
+    "quote": "Izze® Sparkling Clementine | 3.27 ± 0.01",
+    "at": "Table 3, mean of three readings",
+    "level": "composition"
+   },
+   "drink-mango": {
+    "ref": "PMC4808596",
+    "quote": "Naked® Orange Mango | 3.75 ± 0.01",
+    "at": "Table 2, mean of three readings",
+    "level": "composition"
+   },
+   "drink-protein": {
+    "ref": "PMC4808596",
+    "quote": "Naked® Protein Zone | 4.69 ± 0.01",
+    "at": "Table 2, mean of three readings",
+    "level": "composition"
+   },
+   "drink-club": {
+    "ref": "PMC4808596",
+    "quote": "Canada Dry® Club Soda | 5.24 ± 0.03",
+    "at": "Table 3, mean of three readings",
+    "level": "composition"
+   },
+   "ph-words-2": {
+    "ref": "PMC13762604",
+    "quote": "At pH 3–5, the BPF solutions appeared purple to violet in color, while increasing the pH from 6 to 7 resulted in a gradual transition from dark blue to light blue",
+    "at": "Section 3.1",
+    "level": "process"
+   },
+   "ph-words-3": {
+    "ref": "PMC13030622",
+    "quote": "5 | 320 | 2.553 ± 0.017 c | Indigo",
+    "at": "Table 3. The rows give pink at pH 3, violet at 4, indigo at 5 and dark blue at 6",
+    "level": "process"
+   }
+  }
+ }
+}

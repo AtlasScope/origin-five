@@ -1,0 +1,2589 @@
+{
+  "schema": 1,
+  "id": "cacao-pulp",
+  "common": "Cacao pulp",
+  "scientific": "Theobroma cacao L.",
+  "family": "Malvaceae",
+  "foodPart": "White pulp around the seeds",
+  "hook": {
+    "text": "The white pulp around cacao beans holds 0.65 mg of theobromine per 100 g. Cocoa powder, made from the beans, holds 2,057 mg.",
+    "claims": [
+      "gn-theo",
+      "gn-cocoa"
+    ]
+  },
+  "summary": {
+    "text": "The sweet, sour flesh around cacao beans, usually lost when the beans ferment. FDA had no questions about the pulp, or a filtered concentrate, at up to 20% of a sweetened drink. It brings sugar, citric acid and a tropical smell that heating strengthens. It ships cold or frozen, and the concentrate changes color fast at room temperature.",
+    "claims": [
+      "ms-lost",
+      "fda-bev",
+      "fda-noq",
+      "gn-sugar",
+      "gn-citric",
+      "ht-tropical",
+      "fda-ship",
+      "gn-warm"
+    ]
+  },
+  "otherNames": [
+    {
+      "name": "Cocoa pulp",
+      "where": "EU labels",
+      "claims": [
+        "eu-name"
+      ]
+    },
+    {
+      "name": "Mel de cacau (cocoa honey)",
+      "where": "Brazil, for the juice",
+      "claims": [
+        "ce-five"
+      ]
+    },
+    {
+      "name": "Cacao mucilage",
+      "where": "Ecuador and research papers",
+      "claims": [
+        "tr-juice"
+      ]
+    }
+  ],
+  "forms": [
+    {
+      "id": "pulp",
+      "label": "Pasteurized cacao pulp, frozen or chilled",
+      "claims": [
+        "fda-semi",
+        "fda-ship"
+      ]
+    },
+    {
+      "id": "concentrate",
+      "label": "Cacao fruit juice concentrate, 55 to 65 °Brix",
+      "claims": [
+        "fda-filter",
+        "fda-spec-conc"
+      ]
+    },
+    {
+      "id": "juice",
+      "label": "Single-strength cacao fruit juice",
+      "claims": [
+        "fda-list"
+      ]
+    },
+    {
+      "id": "powder",
+      "label": "Spray-dried juice with maltodextrin and whey protein",
+      "claims": [
+        "dr-whey"
+      ]
+    }
+  ],
+  "places": [
+    {
+      "place": "Bahia, Brazil",
+      "iso3": "BRA",
+      "lat": -13.45,
+      "lon": -39.42,
+      "kind": "cultivated",
+      "text": "A few growers press out the juice: 5 of 150 cocoa farms in a survey published in 1982. Fruit of four varieties was picked here in 2022 for a taste test.",
+      "claims": [
+        "ce-five",
+        "bh-place"
+      ]
+    },
+    {
+      "place": "Achiase, Ghana",
+      "iso3": "GHA",
+      "lat": 5.84,
+      "lon": -1.0,
+      "kind": "processing",
+      "text": "Koa, a Ghanaian-Swiss company, opened a cocoa fruit factory here in 2023. It turns pulp that used to be discarded into a drink ingredient and a sweetener.",
+      "claims": [
+        "ko-site",
+        "ko-use"
+      ]
+    },
+    {
+      "place": "Casanare, Colombia",
+      "iso3": "COL",
+      "lat": 4.59,
+      "lon": -72.83,
+      "kind": "cultivated",
+      "text": "One large farm mechanically removes about 16.8 tons of pulp juice a year before it ferments the beans.",
+      "claims": [
+        "co-farm",
+        "co-tons"
+      ]
+    },
+    {
+      "place": "Mocache, Ecuador",
+      "iso3": "ECU",
+      "lat": -1.19,
+      "lon": -79.51,
+      "kind": "cultivated",
+      "text": "Growers here supplied the juice that drips from fermenting beans for a lab study. An Ecuadorian bottled cacao juice was used in a 2018 trial.",
+      "claims": [
+        "ec-place",
+        "ec-drip",
+        "tr-dose"
+      ]
+    },
+    {
+      "place": "Hawaii, USA",
+      "iso3": "USA",
+      "lat": 19.6,
+      "lon": -155.5,
+      "kind": "cultivated",
+      "text": "Growers harvested just under 133 acres of cacao in 2019, for 32.8 tons of dry beans. We found no figure for pulp.",
+      "claims": [
+        "hw-acres"
+      ]
+    }
+  ],
+  "tradition": [
+    {
+      "place": "Upper Amazon, southeast Ecuador",
+      "text": "Genes point to the upper Amazon, not Mexico, as the home of the tree. Cacao traces at one site here are about 5,300 years old. The abstract does not say if people ate the pulp.",
+      "claims": [
+        "am-origin",
+        "am-5300"
+      ]
+    },
+    {
+      "place": "Puerto Escondido, Honduras",
+      "text": "Cacao drinks were being made here before 1000 B.C. The researchers think the first ones came from fermenting the sweet pulp around the seeds.",
+      "claims": [
+        "ho-first"
+      ]
+    },
+    {
+      "place": "South America before Columbus",
+      "text": "People ate the pulp of wild cacao as it was, or fermented it into drinks, a 2023 paper on native cacao says.",
+      "claims": [
+        "wi-pulp"
+      ]
+    },
+    {
+      "place": "Bahia, Brazil",
+      "text": "Old families in the cocoa region had been making jelly from the pressed juice for about a century, a 1982 government report says.",
+      "claims": [
+        "ce-jelly"
+      ]
+    }
+  ],
+  "compounds": [
+    {
+      "name": "Linalool",
+      "job": "A flowery note. In pulp extracts from three of four countries it could still be smelled after a 512-fold dilution.",
+      "pubchemCid": 6549,
+      "signature": true,
+      "claims": [
+        "ar-lin"
+      ]
+    },
+    {
+      "name": "Citric acid",
+      "job": "Most of the sourness. Pulp and juice hold about 1 g per 100 g.",
+      "pubchemCid": 311,
+      "signature": true,
+      "claims": [
+        "gn-citric"
+      ]
+    },
+    {
+      "name": "Theobromine",
+      "job": "The mild stimulant of chocolate. Pulp and juice hold 0.55 to 0.65 mg per 100 g.",
+      "pubchemCid": 5429,
+      "signature": false,
+      "claims": [
+        "gn-theo"
+      ]
+    },
+    {
+      "name": "Caffeine",
+      "job": "Below detection in every juice sample and most pulp samples, but not in all of them.",
+      "pubchemCid": 2519,
+      "signature": false,
+      "claims": [
+        "gn-caf"
+      ]
+    },
+    {
+      "name": "D-Fructose",
+      "job": "A large share of the sugar. Sugars like this one can react and brown.",
+      "pubchemCid": 2723872,
+      "signature": false,
+      "claims": [
+        "gn-fruc",
+        "ht-why"
+      ]
+    },
+    {
+      "name": "2-Phenylethanol",
+      "job": "A rose-like note. In a heating study it was smelled only in the fresh pulp.",
+      "pubchemCid": 6054,
+      "signature": false,
+      "claims": [
+        "ht-rose"
+      ]
+    },
+    {
+      "name": "delta-Decalactone",
+      "job": "A coconut-like note that showed up only after heating.",
+      "pubchemCid": 12810,
+      "signature": false,
+      "claims": [
+        "ht-new"
+      ]
+    }
+  ],
+  "measurements": [
+    {
+      "id": "sugar-pulp",
+      "what": "Total sugar",
+      "form": "Pulp before pasteurizing",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 16.5,
+      "unit": "g/100 g",
+      "basis": "fresh",
+      "as": "glucose",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-sugar"
+      ]
+    },
+    {
+      "id": "sugar-concentrate",
+      "what": "Total sugar",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 51.4,
+      "unit": "g/100 g",
+      "basis": "as sold",
+      "as": "glucose",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-sugar"
+      ]
+    },
+    {
+      "id": "carb-season",
+      "what": "Total carbohydrate through the year",
+      "form": "Drained juice, CCN51 variety, Colombia",
+      "subject": "whole food",
+      "min": 10,
+      "max": 29,
+      "typical": null,
+      "unit": "%",
+      "basis": "fresh",
+      "method": "Proximate analysis of harvests across one year",
+      "year": 2022,
+      "claims": [
+        "ms-season"
+      ]
+    },
+    {
+      "id": "citric-pulp",
+      "what": "Citric acid",
+      "form": "Pulp and single-strength juice",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 1.0,
+      "unit": "g/100 g",
+      "basis": "fresh",
+      "method": "Maker lab tests in the FDA notice",
+      "year": 2020,
+      "claims": [
+        "gn-citric"
+      ]
+    },
+    {
+      "id": "citric-concentrate",
+      "what": "Citric acid",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 3.5,
+      "unit": "g/100 g",
+      "basis": "as sold",
+      "method": "Maker lab tests in the FDA notice",
+      "year": 2020,
+      "claims": [
+        "gn-citric"
+      ]
+    },
+    {
+      "id": "ph-pulp",
+      "what": "Acidity",
+      "form": "Pulp from Cameroon, fresh and heated",
+      "subject": "whole food",
+      "min": 3.85,
+      "max": 3.95,
+      "typical": null,
+      "unit": "pH",
+      "basis": "fresh",
+      "method": "Mean of three experiments for each sample",
+      "year": 2023,
+      "claims": [
+        "ht-ph"
+      ]
+    },
+    {
+      "id": "ph-maker",
+      "what": "Acidity",
+      "form": "Pulp and single-strength juice, maker",
+      "subject": "whole food",
+      "min": 3,
+      "max": 3.3,
+      "typical": null,
+      "unit": "pH",
+      "basis": "fresh",
+      "method": "Range stated in the FDA notice",
+      "year": 2020,
+      "claims": [
+        "gn-ph"
+      ]
+    },
+    {
+      "id": "brix-pulp",
+      "what": "Dissolved solids",
+      "form": "Pulp from Cameroon, fresh and heated",
+      "subject": "whole food",
+      "min": 14.3,
+      "max": 16.1,
+      "typical": null,
+      "unit": "°Brix",
+      "basis": "fresh",
+      "method": "Refractometer at room temperature",
+      "year": 2023,
+      "claims": [
+        "ht-brix"
+      ]
+    },
+    {
+      "id": "brix-concentrate",
+      "what": "Dissolved solids",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": 55,
+      "max": 65,
+      "typical": null,
+      "unit": "°Brix",
+      "basis": "as sold",
+      "method": "Maker specification quoted in the FDA letter",
+      "year": 2021,
+      "claims": [
+        "fda-spec-conc"
+      ]
+    },
+    {
+      "id": "potassium-pulp",
+      "what": "Potassium",
+      "nutrient": "potassium",
+      "form": "Pulp and single-strength juice",
+      "subject": "whole food",
+      "min": 92,
+      "max": 202,
+      "typical": null,
+      "unit": "mg/100 g",
+      "basis": "fresh",
+      "n": "1 farm composite; maker mean of 5",
+      "method": "Colombian farm study, and maker lab tests in the FDA notice",
+      "year": 2026,
+      "converted": "The Colombian table prints 0.092%, which is 92 mg per 100 g.",
+      "claims": [
+        "co-k",
+        "gn-k"
+      ]
+    },
+    {
+      "id": "potassium-concentrate",
+      "what": "Potassium",
+      "nutrient": "potassium",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 586,
+      "unit": "mg/100 g",
+      "basis": "as sold",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-k"
+      ]
+    },
+    {
+      "id": "potassium-brazil",
+      "what": "Potassium, a far lower report",
+      "form": "Cocoa honey (pulp juice), Brazil",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 157.1,
+      "unit": "mg/L",
+      "basis": "fresh",
+      "method": "Flame atomic absorption, abstract only",
+      "year": 2025,
+      "claims": [
+        "go-min"
+      ]
+    },
+    {
+      "id": "copper-pulp",
+      "what": "Copper",
+      "nutrient": "copper",
+      "form": "Pulp and single-strength juice",
+      "subject": "whole food",
+      "min": 0.07,
+      "max": 0.173,
+      "typical": null,
+      "unit": "mg/100 g",
+      "basis": "fresh",
+      "n": "maker mean of 5; 1 farm composite",
+      "method": "Maker lab tests in the FDA notice, and a Colombian farm study",
+      "year": 2026,
+      "converted": "The Colombian table prints 1.73 mg/kg, which is 0.173 mg per 100 g.",
+      "claims": [
+        "gn-cu",
+        "co-cu"
+      ]
+    },
+    {
+      "id": "copper-concentrate",
+      "what": "Copper",
+      "nutrient": "copper",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 0.18,
+      "unit": "mg/100 g",
+      "basis": "as sold",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-cu"
+      ]
+    },
+    {
+      "id": "manganese-pulp",
+      "what": "Manganese",
+      "nutrient": "manganese",
+      "form": "Pulp and single-strength juice",
+      "subject": "whole food",
+      "min": 0.05,
+      "max": 0.367,
+      "typical": null,
+      "unit": "mg/100 g",
+      "basis": "fresh",
+      "n": "maker mean of 5; 1 farm composite",
+      "method": "Maker lab tests in the FDA notice, and a Colombian farm study",
+      "year": 2026,
+      "converted": "The Colombian table prints 3.67 mg/kg, which is 0.367 mg per 100 g.",
+      "claims": [
+        "gn-mn",
+        "co-mn"
+      ]
+    },
+    {
+      "id": "manganese-concentrate",
+      "what": "Manganese",
+      "nutrient": "manganese",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 0.16,
+      "unit": "mg/100 g",
+      "basis": "as sold",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-mn"
+      ]
+    },
+    {
+      "id": "vitc-pulp",
+      "what": "Vitamin C",
+      "nutrient": "vitaminC",
+      "form": "Pasteurized juice (low) to raw pulp (high)",
+      "subject": "whole food",
+      "min": 0.5,
+      "max": 16.1,
+      "typical": null,
+      "unit": "mg/100 g",
+      "basis": "fresh",
+      "n": "raw pulp: 1 or 2 samples",
+      "method": "Maker lab tests in the FDA notice",
+      "year": 2020,
+      "converted": "The low value is printed as under 0.5, the lowest amount the lab could measure.",
+      "claims": [
+        "gn-vitc",
+        "gn-raw"
+      ]
+    },
+    {
+      "id": "vitc-nigeria",
+      "what": "Vitamin C",
+      "form": "Pulp juice pasteurized at 62 °C, Nigeria",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 12,
+      "unit": "mg/100 mL",
+      "basis": "fresh",
+      "n": "triplicate",
+      "method": "Dye titration",
+      "year": 2015,
+      "claims": [
+        "ng-vitc",
+        "ng-heat"
+      ]
+    },
+    {
+      "id": "vitc-concentrate",
+      "what": "Vitamin C",
+      "nutrient": "vitaminC",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 7.02,
+      "unit": "mg/100 g",
+      "basis": "as sold",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-vitc"
+      ]
+    },
+    {
+      "id": "fiber-pulp",
+      "what": "Total dietary fiber",
+      "nutrient": "fiber",
+      "form": "Pulp before pasteurizing",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 1.1,
+      "unit": "g/100 g",
+      "basis": "fresh",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-fiber"
+      ]
+    },
+    {
+      "id": "fiber-concentrate",
+      "what": "Total dietary fiber",
+      "nutrient": "fiber",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 1.2,
+      "unit": "g/100 g",
+      "basis": "as sold",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-fiber"
+      ]
+    },
+    {
+      "id": "theobromine-pulp",
+      "what": "Theobromine",
+      "form": "Pulp (high) and single-strength juice (low)",
+      "subject": "whole food",
+      "min": 0.554,
+      "max": 0.649,
+      "typical": null,
+      "unit": "mg/100 g",
+      "basis": "fresh",
+      "n": "mean of 5 samples each",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-theo"
+      ]
+    },
+    {
+      "id": "theobromine-concentrate",
+      "what": "Theobromine",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": null,
+      "max": null,
+      "typical": 1.7326,
+      "unit": "mg/100 g",
+      "basis": "as sold",
+      "n": "mean of 5 samples",
+      "method": "Maker lab tests in the FDA notice, mean of five samples",
+      "year": 2020,
+      "claims": [
+        "gn-theo"
+      ]
+    },
+    {
+      "id": "theobromine-drippings",
+      "what": "Theobromine",
+      "form": "Juice dripping from fermenting beans, Ecuador",
+      "subject": "whole food",
+      "min": 0.49,
+      "max": 2.66,
+      "typical": null,
+      "unit": "mg/100 mL",
+      "basis": "fresh",
+      "n": "2 varieties",
+      "method": "HPLC",
+      "year": 2023,
+      "converted": "The table header prints g/100 mL. The text says mg/100 mL, which fits the FDA notice.",
+      "claims": [
+        "ec-theo",
+        "ec-text",
+        "ec-drip"
+      ]
+    },
+    {
+      "id": "caffeine-drippings",
+      "what": "Caffeine",
+      "form": "Juice dripping from fermenting beans, Ecuador",
+      "subject": "whole food",
+      "min": 0.12,
+      "max": 0.91,
+      "typical": null,
+      "unit": "mg/100 mL",
+      "basis": "fresh",
+      "n": "2 varieties",
+      "method": "HPLC",
+      "year": 2023,
+      "converted": "The table header prints g/100 mL. We read it as mg/100 mL, as the text does for theobromine.",
+      "claims": [
+        "ec-caf",
+        "ec-text",
+        "ec-drip"
+      ]
+    },
+    {
+      "id": "cadmium-concentrate",
+      "what": "Cadmium",
+      "form": "Filtered juice concentrate",
+      "subject": "whole food",
+      "min": 0.051,
+      "max": 0.073,
+      "typical": null,
+      "unit": "mg/kg",
+      "basis": "as sold",
+      "n": "3 lots",
+      "method": "Maker batch tests in the FDA notice",
+      "year": 2020,
+      "claims": [
+        "gn-cd-conc"
+      ]
+    },
+    {
+      "id": "cadmium-pulp",
+      "what": "Cadmium, upper bound",
+      "form": "Pulp",
+      "subject": "whole food",
+      "min": null,
+      "max": 0.02,
+      "typical": null,
+      "unit": "mg/kg",
+      "basis": "fresh",
+      "method": "Maker batch tests in the FDA notice (ICP-MS)",
+      "year": 2020,
+      "converted": "Printed as under 0.02, the lowest amount the lab could measure.",
+      "claims": [
+        "gn-cd-pulp"
+      ]
+    },
+    {
+      "id": "linalool-strength",
+      "what": "Linalool, smell strength",
+      "form": "Pulp extract from four countries",
+      "subject": "extract",
+      "min": 32,
+      "max": 512,
+      "typical": null,
+      "unit": "other",
+      "unitText": "flavor dilution factor",
+      "basis": "not stated",
+      "n": "4 origins",
+      "method": "Stepwise dilution and sniffing (GC-olfactometry)",
+      "year": 2021,
+      "claims": [
+        "ar-lin"
+      ]
+    },
+    {
+      "id": "browning-heat",
+      "what": "Browning index",
+      "form": "Fresh pulp (low) to pulp heated at 135 °C (high)",
+      "subject": "whole food",
+      "min": 19.43,
+      "max": 24.79,
+      "typical": null,
+      "unit": "other",
+      "unitText": "browning index",
+      "basis": "fresh",
+      "n": "3 experiments",
+      "method": "Color camera, index calculated from L*a*b*",
+      "year": 2023,
+      "claims": [
+        "ht-bi",
+        "ht-135"
+      ]
+    }
+  ],
+  "behavior": {
+    "color": [
+      {
+        "text": "In the maker's storage test the concentrate changed color fast at 20 °C. Shielding it from light and oxygen made no difference.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "gn-warm",
+          "gn-dark"
+        ]
+      },
+      {
+        "text": "At 4 °C the concentrate changed only a little in the first month. At -18 °C its color held.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "gn-cold"
+        ]
+      },
+      {
+        "text": "Pulp pasteurized at 80 °C matched fresh pulp on the browning index, at 20.1 and 19.4. Pulp heated at 135 °C reached 24.8.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "ht-bi",
+          "ht-80",
+          "ht-135"
+        ]
+      },
+      {
+        "text": "Heated pulp still browned in storage, and more at 23 °C than at 4 °C. The authors suspect sugar and vitamin C reactions, not enzymes.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "ht-strong",
+          "ht-brown",
+          "ht-why"
+        ]
+      }
+    ],
+    "taste": [
+      {
+        "text": "Seven trained tasters scored fresh pulp 3.7 of 5 for sour. It smelled malty first, then of unripe banana and lactic acid.",
+        "subject": "whole food",
+        "level": "sensory",
+        "claims": [
+          "ht-seven",
+          "ht-sour",
+          "ht-smell"
+        ]
+      },
+      {
+        "text": "Heating brought out a tropical fruit smell. It scored 1.3 of 5 in fresh pulp and 4.4 after 30 seconds at 135 °C.",
+        "subject": "whole food",
+        "level": "sensory",
+        "claims": [
+          "ht-smell",
+          "ht-tropical",
+          "ht-135"
+        ]
+      },
+      {
+        "text": "Origin matters. Extract of Indonesian pulp smelled fatty, cheesy and phenolic. Extract of Nicaraguan pulp smelled fruity and flowery.",
+        "subject": "extract",
+        "level": "sensory",
+        "claims": [
+          "ar-indo",
+          "ar-nica"
+        ]
+      },
+      {
+        "text": "In a Bahia test, 108 consumers scored cold juice from four cocoa varieties 6.5 to 7.2 of 9 overall.",
+        "subject": "whole food",
+        "level": "sensory",
+        "claims": [
+          "bh-108",
+          "bh-score"
+        ]
+      },
+      {
+        "text": "In Nigeria, 20 judges scored pasteurized pulp juice 6.1 of 9 and pineapple juice 8.3. A half-and-half blend scored 7.3.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "ng-panel",
+          "ng-score"
+        ]
+      }
+    ],
+    "solubility": [
+      {
+        "text": "The concentrate is spun and filtered twice before evaporation, which removes loose solids. We found no clarity test in a finished drink.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "fda-filter"
+        ]
+      },
+      {
+        "text": "The pulp itself is semi-solid.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "fda-semi"
+        ]
+      }
+    ],
+    "stability": [
+      {
+        "text": "Pulp heated for 30 seconds at 80 °C or 135 °C showed no significant microbial growth in 24 weeks, at 4 °C or at 23 °C.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "ht-keep",
+          "ht-80",
+          "ht-135"
+        ]
+      },
+      {
+        "text": "The maker's concentrate kept less well. By month 3 at 4 °C it held 66,000 yeast cells per gram. The maker claims two months unfrozen.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "gn-yeast",
+          "gn-2mo"
+        ]
+      },
+      {
+        "text": "Vitamin C readings vary widely. Raw pulp held 16.1 mg per 100 g and pasteurized juice under 0.5. A Nigerian pasteurized juice held 12 mg per 100 mL.",
+        "subject": "whole food",
+        "level": "composition",
+        "claims": [
+          "gn-vitc",
+          "gn-raw",
+          "ng-vitc",
+          "ng-heat"
+        ]
+      },
+      {
+        "text": "From an abstract only: 600 MPa for 3 minutes cut E. coli O157:H7 in the juice 100,000-fold and stopped microbial growth for 21 days cold. Heat pasteurizing raised browning.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "hp-5log",
+          "hp-brown"
+        ]
+      },
+      {
+        "text": "From another abstract: pasteurized juice kept its quality for up to 14 days, or 28 with additives. Microbes stayed down for all 28 days either way.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "ul-days",
+          "ul-micro"
+        ]
+      }
+    ],
+    "processing": [
+      {
+        "text": "The yield is small. About 800 kg of wet beans gives about 40 liters of pulp.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "gn-yield"
+        ]
+      },
+      {
+        "text": "The juice changes with the season. In one Colombian variety, total carbohydrate ran from 10% between August and January to 29% in March.",
+        "subject": "whole food",
+        "level": "composition",
+        "claims": [
+          "ms-season"
+        ]
+      },
+      {
+        "text": "Drying is hard. With 30% maltodextrin alone the dryer yield was practically zero. A mix of 20% maltodextrin and 1% whey protein worked best.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "dr-malt",
+          "dr-whey"
+        ]
+      },
+      {
+        "text": "Taking some pulp need not hurt the beans. In a Ghana trial, removing 17% to 20% of the bean and pulp weight did not lower bean quality. The pulp maker Koa was a project partner.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "gh-take",
+          "gh-koa"
+        ]
+      },
+      {
+        "text": "In another study, partial pulp removal raised liking for chocolate from one cocoa variety and made no difference for a second. We read only the abstract.",
+        "subject": "finished serving",
+        "level": "sensory",
+        "claims": [
+          "lw-like"
+        ]
+      },
+      {
+        "text": "Removal does change the bean ferment. A 2026 study measured different sugars, acids and microbes, but did not taste the chocolate.",
+        "subject": "whole food",
+        "level": "process",
+        "claims": [
+          "pt-change"
+        ]
+      }
+    ]
+  },
+  "human": [
+    {
+      "subject": "finished serving",
+      "controlled": true,
+      "design": "Double-blind randomized crossover against a matched sugar drink",
+      "n": 10,
+      "population": "Active young men, mean age 22.8",
+      "dose": "330 mL of Ecuadorian cacao juice a day, with 68 g of carbohydrate",
+      "duration": "10 days",
+      "outcome": "Leg strength and jump height after hard exercise",
+      "result": "mixed",
+      "text": "Leg strength, the outcome that set the trial size, recovered no faster than on placebo. Jump height did recover faster at 24 and 48 hours. Blood markers did not differ. The juice maker paid for the trial. Our largest serving holds about a fifth of that carbohydrate.",
+      "claims": [
+        "tr-design",
+        "tr-people",
+        "tr-dose",
+        "tr-juice",
+        "tr-power",
+        "tr-result",
+        "tr-paid"
+      ]
+    },
+    {
+      "subject": "whole food",
+      "controlled": true,
+      "design": "Acute open-label randomized test against dextrose",
+      "n": 10,
+      "population": "Adults without diabetes, mean age 42",
+      "dose": "Pulp with 25 g of available carbohydrate",
+      "duration": "Single test meals",
+      "outcome": "Glycemic index",
+      "result": "favorable",
+      "text": "The glycemic index was 51, where dextrose is 100. This is a single-meal test of a food property. It does not show a health outcome. Three authors work for Mars Wrigley. We could read only the abstract.",
+      "claims": [
+        "gi-design",
+        "gi-dose",
+        "gi-result",
+        "gi-mars"
+      ]
+    }
+  ],
+  "noHumanEvidence": null,
+  "safety": [
+    {
+      "topic": "Cadmium in the concentrate",
+      "severity": "watch",
+      "text": "Three lots held 0.051 to 0.073 mg/kg, so 24 g brings 1.2 to 1.8 µg. The maker's limit of 0.2 mg/kg would allow 4.8 µg. California's warning level is 4.1 µg a day. Pulp tested under 0.02 mg/kg. Ask for results on each lot.",
+      "claims": [
+        "gn-cd-conc",
+        "fda-spec-conc",
+        "p65-cd",
+        "gn-cd-pulp"
+      ]
+    },
+    {
+      "topic": "Cadmium by part of the fruit",
+      "severity": "note",
+      "text": "In fruit from four places, cadmium was highest in the seed coat and lowest in the pulp. We read only the abstract. A 2026 study says metals still need testing before these products are used as food, above all in concentrates.",
+      "claims": [
+        "cd-least",
+        "co-metals"
+      ]
+    },
+    {
+      "topic": "Caffeine-free claims",
+      "severity": "watch",
+      "text": "Caffeine was below detection in every juice sample and most pulp and concentrate samples, but not all. The notice prints no detection limit and no value. 24 g of concentrate holds about 0.4 mg of theobromine. A caffeine-free claim needs lot tests.",
+      "claims": [
+        "gn-caf",
+        "gn-theo"
+      ]
+    },
+    {
+      "topic": "Higher caffeine numbers in print",
+      "severity": "watch",
+      "text": "Juice dripping from fermenting beans in Ecuador held 0.12 to 0.91 mg per 100 mL. The table prints grams, the text milligrams. A 2004 value for the tissue that holds the beans works out near 1.7 mg per 100 g.",
+      "claims": [
+        "ec-caf",
+        "ec-theo",
+        "ec-text",
+        "ec-drip",
+        "gn-placenta"
+      ]
+    },
+    {
+      "topic": "Germs in raw pulp and juice",
+      "severity": "limit",
+      "text": "Fresh juice ferments quickly. US juice rules require a 100,000-fold cut in the germ of most concern. In one abstract, 600 MPa for 3 minutes did that for E. coli O157:H7.",
+      "claims": [
+        "dr-ferment",
+        "cfr-5log",
+        "hp-5log"
+      ]
+    },
+    {
+      "topic": "Acrylamide in baked snacks",
+      "severity": "watch",
+      "text": "EU rules tell bakers to replace fructose syrups with glucose or sucrose where the recipe allows, to limit acrylamide. Fructose was 6.5 g of the 16.3 g of sugar in 100 g of pulp. We found no acrylamide test with cacao pulp.",
+      "claims": [
+        "acr-fruc",
+        "gn-fruc",
+        "gn-totsug"
+      ]
+    },
+    {
+      "topic": "Allergy",
+      "severity": "note",
+      "text": "FDA's letter says the maker found no reports of allergic reactions to the pulp. That is an absence of reports, not a test. The spray-dried powder that worked contained whey protein, a milk allergen.",
+      "claims": [
+        "fda-allergy",
+        "dr-whey"
+      ]
+    },
+    {
+      "topic": "Added sugar on the label",
+      "severity": "note",
+      "text": "On a US label, sugar from juice concentrate counts as added sugar when it exceeds what the same volume of full-strength juice would hold. Concentrate counted toward a declared juice percentage is exempt.",
+      "claims": [
+        "cfr-added",
+        "cfr-exempt"
+      ]
+    }
+  ],
+  "regulatory": [
+    {
+      "market": "US",
+      "form": "concentrate",
+      "use": "Sweetened non-alcoholic drinks, up to 20% by weight",
+      "status": "no-questions",
+      "cite": "GRN 947, closed 21 Dec 2021",
+      "briefs": [
+        "sparkling",
+        "smoothie"
+      ],
+      "text": "FDA had no questions. The foods the notice counted include carbonated citrus juice drinks and bottled smoothies. A footnote leaves out sugar-free and non-calorically sweetened products.",
+      "claims": [
+        "fda-bev",
+        "fda-noq",
+        "gn-soda",
+        "gn-smoothie",
+        "gn-nosugarfree"
+      ]
+    },
+    {
+      "market": "US",
+      "form": "pulp",
+      "use": "Sweetened non-alcoholic drinks, up to 20% by weight",
+      "status": "no-questions",
+      "cite": "GRN 947, closed 21 Dec 2021",
+      "briefs": [
+        "sparkling",
+        "smoothie"
+      ],
+      "text": "FDA had no questions. The notice names fruit drinks, smoothies and sweetened waters. The same footnote leaves out sugar-free products.",
+      "claims": [
+        "fda-bev",
+        "fda-noq",
+        "gn-drinks",
+        "gn-nosugarfree"
+      ]
+    },
+    {
+      "market": "US",
+      "form": "concentrate",
+      "use": "Cereal bars, chips and crackers, up to 15% by weight",
+      "status": "no-questions",
+      "cite": "GRN 947, closed 21 Dec 2021",
+      "briefs": [
+        "snack"
+      ],
+      "text": "FDA had no questions. The maximum works out to 4.5 g in a 30 g serving. Bakery products and nutrition bars may hold up to 50%.",
+      "claims": [
+        "fda-chips",
+        "fda-noq",
+        "fda-nutbar",
+        "fda-bake"
+      ]
+    },
+    {
+      "market": "US",
+      "form": "pulp",
+      "use": "Bakery products, up to 15% by weight",
+      "status": "other-use",
+      "cite": "GRN 947, closed 21 Dec 2021",
+      "briefs": [
+        "snack"
+      ],
+      "text": "The pulp is covered in cookies, biscuits and other baked goods. The notice does not list it for chips, crackers or cereal bars. Only the concentrate is listed there.",
+      "claims": [
+        "fda-bake",
+        "gn-cookies",
+        "fda-chips"
+      ]
+    },
+    {
+      "market": "US",
+      "form": "juice",
+      "use": "Single-strength cacao fruit juice, as a drink or an ingredient",
+      "status": "other-use",
+      "cite": "GRN 947, closed 21 Dec 2021",
+      "briefs": [],
+      "text": "Not covered by the letter. The maker took 100% cacao juice out of the notice before FDA closed it, which left the pulp and the concentrate. FDA's public list still shows the juice, so read the letter too.",
+      "claims": [
+        "fda-scope",
+        "fda-two",
+        "fda-list"
+      ]
+    },
+    {
+      "market": "US",
+      "form": "powder",
+      "use": "Dried cacao fruit juice in any food",
+      "status": "none-found",
+      "cite": "No US document found",
+      "briefs": [],
+      "text": "FDA's letter covers pulp and juice concentrate. We found no US document for a dried powder.",
+      "claims": [
+        "fda-two"
+      ]
+    },
+    {
+      "market": "EU",
+      "form": "juice",
+      "use": "Fruit pulp, pulp juice and concentrated pulp juice",
+      "status": "listed",
+      "cite": "Implementing Regulation (EU) 2020/206",
+      "briefs": [],
+      "text": "Accepted in 2020 as a traditional food with a history of safe use in Brazil. Neither the member states nor EFSA raised a reasoned safety objection. Specification: at least 14 °Brix and pH 3.3 to 4.0. Unlike the US letter, it covers the juice itself.",
+      "claims": [
+        "eu-ok",
+        "eu-brazil",
+        "eu-noobj",
+        "eu-spec"
+      ]
+    }
+  ],
+  "supply": [
+    {
+      "text": "The crop is huge and the pulp is not counted. The world grew 4.733 million tonnes of cocoa beans in 2024/25. We found no published tonnage for pulp.",
+      "claims": [
+        "ic-beans"
+      ]
+    },
+    {
+      "text": "Little of each pod is free-running juice. In a Colombian study it came to about 4% of the fruit's weight at most.",
+      "claims": [
+        "ms-share"
+      ]
+    },
+    {
+      "text": "Brazil's cocoa agency estimated that Bahia's main cocoa region could have yielded 82.6 million liters of juice in 1976. In 1978 only 0.4% was collected and processed.",
+      "claims": [
+        "ce-potential",
+        "ce-share"
+      ]
+    },
+    {
+      "text": "Farmers named the obstacle. Of 150 farms in that survey, 49 said a buyer was hard to find.",
+      "claims": [
+        "ce-buyer",
+        "ce-five"
+      ]
+    },
+    {
+      "text": "Koa, in Ghana, says it processed 800 tons of cocoa fruit between 2017 and 2023. This is a company figure from the trade press.",
+      "claims": [
+        "ko-800"
+      ]
+    },
+    {
+      "text": "Farmer income is often promised and not yet measured. A 2026 review calls it a hypothesis that still needs testing.",
+      "claims": [
+        "rv-income"
+      ]
+    },
+    {
+      "text": "The same review says the juice is mostly sold frozen, and that shipping holds back wider sale and export.",
+      "claims": [
+        "rv-frozen"
+      ]
+    }
+  ],
+  "supplyFacts": {
+    "harvest": "cultivated",
+    "countries": 4,
+    "tonnes": null,
+    "tonnesYear": null,
+    "usGrown": true,
+    "commercial": true,
+    "scarcity": false,
+    "basis": "Counts countries with documented pulp or juice output: Brazil, Colombia, Ecuador and Ghana. Pulp tonnage is not published, only bean tonnage. Hawaii grows a little cacao, with no pulp figure.",
+    "claims": [
+      "gn-brazil",
+      "co-tons",
+      "tr-dose",
+      "ko-800",
+      "ic-beans",
+      "hw-acres"
+    ]
+  },
+  "briefs": {
+    "sparkling": {
+      "form": "concentrate",
+      "job": "Fruit base: sugar, acid, tropical aroma",
+      "use": {
+        "amount": 24,
+        "basis": "working assumption",
+        "text": "24 g of concentrate in 360 mL. It carries the solids of about 72 g of pulp, the notice's 20% maximum for pulp. The maximum for concentrate is also 72 g.",
+        "claims": [
+          "gn-3x",
+          "fda-bev"
+        ]
+      },
+      "function": {
+        "grade": "C",
+        "text": "24 g brings about 12.3 g of sugar and 0.84 g of citric acid. Heating to 135 °C raised the pulp's tropical smell from 1.3 to 4.4 of 5. We found no carbonated test. As a still drink, the juice scored 6.1 of 9 in Nigeria and 6.5 to 7.2 in Brazil.",
+        "claims": [
+          "gn-sugar",
+          "gn-citric",
+          "ht-smell",
+          "ht-tropical",
+          "ht-135",
+          "ng-score",
+          "bh-score"
+        ]
+      },
+      "stability": {
+        "grade": "C",
+        "text": "Undiluted concentrate changed color fast at 20 °C, with or without light and oxygen. Heated pulp showed no significant microbial growth in 24 weeks at 23 °C, but it browned. We found no storage test of a finished drink.",
+        "claims": [
+          "gn-warm",
+          "gn-dark",
+          "ht-keep",
+          "ht-brown",
+          "ht-strong"
+        ]
+      },
+      "handling": {
+        "grade": "C",
+        "text": "The concentrate is filtered twice and supplied at 55 to 65 °Brix, so it should mix like a fruit syrup. That is our inference. It ships frozen or chilled and keeps two months at 4 °C.",
+        "claims": [
+          "fda-filter",
+          "fda-spec-conc",
+          "fda-ship",
+          "fda-store"
+        ]
+      },
+      "objection": {
+        "text": "The concentrate changed color fast at 20 °C even in the dark, and this drink sits on a warm shelf. A zero-sugar version falls outside the FDA notice. Some samples held detectable caffeine, so a caffeine-free label needs lot tests.",
+        "claims": [
+          "gn-warm",
+          "gn-dark",
+          "gn-nosugarfree",
+          "gn-caf"
+        ]
+      },
+      "alternative": "White grape juice concentrate with citric acid. It is pale and easy to buy, and grape is in FDA's juice table (21 CFR 101.30).",
+      "pilot": "After 12 weeks at 25 °C, do blind tasters still prefer a pH 3.2 soda made with 24 g of this concentrate to one matched for sugar and acid with white grape concentrate?"
+    },
+    "smoothie": {
+      "form": "pulp",
+      "job": "Tart tropical fruit base",
+      "use": {
+        "amount": 48,
+        "basis": "notified use",
+        "text": "48 g of pulp in 240 mL. That is the maximum in the FDA notice for a drink, 20% by weight.",
+        "claims": [
+          "fda-bev"
+        ]
+      },
+      "function": {
+        "grade": "C",
+        "text": "48 g brings about 7.9 g of sugar and 0.5 g of citric acid. In a still blend, half pulp juice and half pineapple scored 7.3 of 9, against 8.3 for pineapple alone. That blend held far more pulp juice than the notice's 20% maximum.",
+        "claims": [
+          "gn-sugar",
+          "gn-citric",
+          "ng-score",
+          "fda-bev"
+        ]
+      },
+      "stability": {
+        "grade": "B",
+        "text": "Pulp heated for 30 seconds at 80 °C or 135 °C showed no significant microbial growth in 24 weeks at 4 °C. It browned less than at 23 °C. High pressure is known only from an abstract: juice treated at 600 MPa kept for 21 days cold.",
+        "claims": [
+          "ht-keep",
+          "ht-80",
+          "ht-135",
+          "ht-brown",
+          "hp-5log"
+        ]
+      },
+      "handling": {
+        "grade": "B",
+        "text": "The pulp is a semi-solid at pH 2.8 to 3.8, so it will make the blend more sour. It keeps up to 15 months at -18 °C but only two months at 4 °C. Plan for a frozen chain.",
+        "claims": [
+          "fda-semi",
+          "fda-spec-pulp",
+          "fda-store",
+          "fda-ship"
+        ]
+      },
+      "objection": {
+        "text": "Judges liked pineapple juice better, 8.3 to 6.1 of 9. The pulp needs a frozen chain. At the lowest values measured, 48 g brings under 4% of the Daily Value for copper, fiber, potassium, manganese and vitamin C.",
+        "claims": [
+          "ng-score",
+          "fda-store",
+          "gn-cu",
+          "gn-fiber",
+          "co-k",
+          "gn-mn",
+          "gn-vitc"
+        ]
+      },
+      "alternative": "Pineapple juice, which beat it in the one side-by-side test. Soursop or mango puree gives a thicker tropical base.",
+      "pilot": "After high-pressure treatment and 30 days at 4 °C, do blind tasters prefer a smoothie with 48 g of pulp to the same recipe with 48 g of pineapple juice?"
+    },
+    "snack": {
+      "form": "concentrate",
+      "job": "Tart syrup for sweetness and binding",
+      "use": {
+        "amount": 4.5,
+        "basis": "notified use",
+        "text": "4.5 g of concentrate in 30 g. That is the maximum in the FDA notice for cereal bars, chips and crackers, 15% by weight.",
+        "claims": [
+          "fda-chips"
+        ]
+      },
+      "function": {
+        "grade": "C",
+        "text": "4.5 g brings about 2.3 g of sugar and 0.16 g of citric acid. The nearest test is chocolate. One version sweetened with a gel of such concentrate tasted only as sweet as chocolate with half as much powdered sugar. Tasters noted strong acidity.",
+        "claims": [
+          "gn-sugar",
+          "gn-citric",
+          "ch-half",
+          "ch-sour",
+          "ch-made"
+        ]
+      },
+      "stability": {
+        "grade": null,
+        "text": "Not measured. We found no study of a baked or extruded snack with cacao pulp or its concentrate. Heating the pulp for just 30 seconds already left a smell of 5-(hydroxymethyl)furfural, which comes from heated sugar.",
+        "claims": [
+          "ht-new",
+          "ht-hmf",
+          "ht-80"
+        ]
+      },
+      "handling": {
+        "grade": "C",
+        "text": "4.5 g of concentrate adds about 1.7 g of water and sticky sugars to the dough. A dry powder is harder to make: 30% maltodextrin alone gave practically no yield, and the powders that worked drew in moisture.",
+        "claims": [
+          "gn-water",
+          "dr-malt",
+          "dr-hygro"
+        ]
+      },
+      "objection": {
+        "text": "We found no baked or extruded test. EU acrylamide rules tell bakers to swap fructose syrups out where they can. The notice allows only 4.5 g per serving, and in chocolate its sugar tasted less sweet than the same weight of powdered sugar.",
+        "claims": [
+          "acr-fruc",
+          "fda-chips",
+          "ch-half",
+          "ch-less"
+        ]
+      },
+      "alternative": "Date paste or apple juice concentrate. Both are familiar sweet binders for bars.",
+      "pilot": "In a cracker with 15% concentrate baked at 150 °C, can blind tasters pick it out from the same cracker made with white grape concentrate?"
+    },
+    "notes": {}
+  },
+  "unknowns": [
+    {
+      "text": "How much caffeine commercial lots hold. The FDA notice gives no detection limit and no value for the samples that had some.",
+      "settle": "An accredited lab test of five or more lots of concentrate, reported in mg per serving with the detection limit."
+    },
+    {
+      "text": "How fast a finished drink browns at room temperature. Published tests used undiluted pulp or concentrate.",
+      "settle": "A 12-week storage test at 25 °C with color readings, in the real bottle or can at the real dose."
+    },
+    {
+      "text": "Whether any pulp flavor survives baking or extrusion, and what it does to acrylamide.",
+      "settle": "A small bake test against a matched grape concentrate, with an acrylamide assay on both."
+    },
+    {
+      "text": "Why mineral reports differ so much. Potassium runs from about 16 to 202 mg per 100 g, and manganese differs sevenfold.",
+      "settle": "One lab testing pulp from several origins and seasons with the same method."
+    },
+    {
+      "text": "What selling pulp adds to a farm's income. We found promises and company figures, but no measurement.",
+      "settle": "Farm records before and after a pulp buyer arrives, with extra labor and bean quality counted."
+    },
+    {
+      "text": "How much pulp the world processes. No agency we found publishes a tonnage.",
+      "settle": "Audited yearly volumes from processors in Brazil, Colombia, Ecuador and Ghana."
+    }
+  ],
+  "claims": {
+    "fda-bev": {
+      "source": "fda",
+      "quote": "Beverages | 20 | 20",
+      "at": "Letter, Table 1, columns pulp and concentrate",
+      "level": "regulatory"
+    },
+    "fda-chips": {
+      "source": "fda",
+      "quote": "cereal bars, chips and crackers at levels of 15% of the juice concentrate",
+      "at": "Inventory entry; same in letter Table 1",
+      "level": "regulatory"
+    },
+    "fda-nutbar": {
+      "source": "fda",
+      "quote": "Nutrition bars | 50",
+      "at": "Letter, Table 1, concentrate column",
+      "level": "regulatory"
+    },
+    "fda-bake": {
+      "source": "fda",
+      "quote": "bakery products at levels of 15% of the pulp and 50% of the juice concentrate",
+      "at": "Inventory entry; same in letter Table 1",
+      "level": "regulatory"
+    },
+    "fda-noq": {
+      "source": "fda",
+      "quote": "we have no questions at this time regarding CABOSSE’s conclusion that cacao pulp and cacao juice concentrate are GRAS under the intended conditions of use",
+      "at": "Letter, Conclusions",
+      "level": "regulatory"
+    },
+    "fda-scope": {
+      "source": "fda",
+      "quote": "changes to the scope of the notice to remove 100% cacao juice",
+      "at": "Letter, page 1",
+      "level": "regulatory"
+    },
+    "fda-list": {
+      "source": "fda",
+      "quote": "beverages at levels of 20% of the pulp, 100% of the juice, and 20% of the juice concentrate",
+      "at": "Inventory entry, Intended Use",
+      "level": "regulatory"
+    },
+    "fda-two": {
+      "source": "fda",
+      "quote": "The subjects of the notice are cacao pulp and cacao fruit juice concentrate for use as ingredients as indicated in Table 1.",
+      "at": "Letter, page 1",
+      "level": "regulatory"
+    },
+    "fda-ship": {
+      "source": "fda",
+      "quote": "The final products are frozen or refrigerated for transportation and storage.",
+      "at": "Letter, page 2",
+      "level": "process"
+    },
+    "fda-store": {
+      "source": "fda",
+      "quote": "recommended storage conditions are -18 °C for up to 15 months, or 4 °C for up to 2 months for both products",
+      "at": "Letter, page 2",
+      "level": "process"
+    },
+    "fda-filter": {
+      "source": "fda",
+      "quote": "The solution is then filtered to remove insoluble particles, subjected to centrifugation, pasteurized, filtered again, and the resulting juice is concentrated via evaporation",
+      "at": "Letter, page 2",
+      "level": "process"
+    },
+    "fda-semi": {
+      "source": "fda",
+      "quote": "Cacao pulp is the semi-solid fruit flesh from the mucilaginous layer surrounding the cacao bean",
+      "at": "Letter, page 2",
+      "level": "process"
+    },
+    "fda-spec-pulp": {
+      "source": "fda",
+      "quote": "specifications for cacao pulp to include: Brix (16-20), arsenic (≤ 0.05 mg/kg), mercury (≤ 0.005 mg/kg), lead (≤ 0.02 mg/kg), cadmium (≤ 0.02 mg/kg), pH (2.8 – 3.8)",
+      "at": "Letter, page 2",
+      "level": "composition"
+    },
+    "fda-spec-conc": {
+      "source": "fda",
+      "quote": "Brix (55-65), arsenic (≤ 0.05 mg/kg), mercury (≤ 0.005 mg/kg), lead (≤ 0.02 mg/kg), cadmium (≤ 0.2 mg/kg), pH (2.5 – 3.5)",
+      "at": "Letter, page 2, concentrate",
+      "level": "composition"
+    },
+    "fda-allergy": {
+      "source": "fda",
+      "quote": "there are no reports of allergic responses to consumption of cacao pulp",
+      "at": "Letter, page 3",
+      "level": "regulatory"
+    },
+    "gn-drinks": {
+      "source": "notice",
+      "quote": "Sweetened non-alcoholic beverages including: energy/sport drinks, fruit drinks, nectar, smoothies/grain based drinks, sweetened coffee, sweetened milks and milk alternatives, sweetened tea, sweetened waters",
+      "at": "Table 14, Beverages",
+      "level": "regulatory"
+    },
+    "gn-nosugarfree": {
+      "source": "notice",
+      "quote": "Intended uses exclude sugar-free and non-calorically sweetened products.",
+      "at": "Table 14, footnote a",
+      "level": "regulatory"
+    },
+    "gn-soda": {
+      "source": "notice",
+      "quote": "92432000 | Fruit juice drink, citrus, carbonated",
+      "at": "Appendix D, foods representing the proposed use",
+      "level": "regulatory"
+    },
+    "gn-smoothie": {
+      "source": "notice",
+      "quote": "64134200 | Fruit smoothie, bottled",
+      "at": "Appendix D, foods representing the proposed use",
+      "level": "regulatory"
+    },
+    "gn-cookies": {
+      "source": "notice",
+      "quote": "Cakes, pies, cookies, brownies, doughnuts, sweet … rolls, pastries, biscuits, muffins",
+      "at": "Table 14, Bakery Products",
+      "level": "regulatory"
+    },
+    "gn-sugar": {
+      "source": "notice",
+      "quote": "Total sugar as Glucose | 11.15 | 13.05 | 11.06 | 16.5 | 18.0 | 51.4 | 16.2",
+      "at": "Table 1: three 1986 origins, then maker pulp, juice, concentrate, sweatings",
+      "level": "composition"
+    },
+    "gn-fruc": {
+      "source": "notice",
+      "quote": "Fructose | 3.80 | 6.07 | 5.35 | 6.54",
+      "at": "Table 2, maker pulp in the last column (one sample)",
+      "level": "composition"
+    },
+    "gn-totsug": {
+      "source": "notice",
+      "quote": "Total sugars | 11.15 | 13.05 | 11.06 | 16.27",
+      "at": "Table 2, maker pulp in the last column (one sample)",
+      "level": "composition"
+    },
+    "gn-fiber": {
+      "source": "notice",
+      "quote": "Total dietary fiber | 2.81 | ND | 1.48 | 1.1 | 0.8 | 1.2 | 1.0",
+      "at": "Table 1, same columns",
+      "level": "composition"
+    },
+    "gn-water": {
+      "source": "notice",
+      "quote": "Moisture, vacuum | 82.6 | 82.5 | 85.9 | 79.4 | 78.7 | 38.4 | 81.0",
+      "at": "Table 1, same columns",
+      "level": "composition"
+    },
+    "gn-citric": {
+      "source": "notice",
+      "quote": "the predominate organic acid in the cacao pulp is citric acid, which was present at an average concentration of 1.0 g citric acid per 100 g juice or cacao pulp in representative samples, and 3.5 g citric acid per 100 g cacao fruit juice concentrate",
+      "at": "Organic acids, page 17",
+      "level": "composition"
+    },
+    "gn-ph": {
+      "source": "notice",
+      "quote": "pH 3 to 3.3 for cacao pulp and cacao fruit juice, and pH 2.9 to 3.4 for concentrated cacao fruit juice",
+      "at": "Production process",
+      "level": "composition"
+    },
+    "gn-3x": {
+      "source": "notice",
+      "quote": "the concentration of solids (i.e., non-water components) in the cacao fruit juice concentrate is 3 times the concentration present in pulp or juice",
+      "at": "Part 3, Intended uses",
+      "level": "composition"
+    },
+    "gn-k": {
+      "source": "notice",
+      "quote": "Potassium | 170 | 202 | 586",
+      "at": "Table 4: pulp, juice, concentrate",
+      "level": "composition"
+    },
+    "gn-cu": {
+      "source": "notice",
+      "quote": "Copper | 0.07 | 0.07 | 0.18",
+      "at": "Table 4: pulp, juice, concentrate",
+      "level": "composition"
+    },
+    "gn-mn": {
+      "source": "notice",
+      "quote": "Manganese | 0.05 | 0.06 | 0.16",
+      "at": "Table 4: pulp, juice, concentrate",
+      "level": "composition"
+    },
+    "gn-vitc": {
+      "source": "notice",
+      "quote": "Ascorbic acid (vitamin C) | 16.10 | <0.5 (LOQ) | 7.02",
+      "at": "Table 5: pulp, juice, concentrate",
+      "level": "composition"
+    },
+    "gn-raw": {
+      "source": "notice",
+      "quote": "The samples analyzed for cacao pulp did not undergo the pasteurization process as they were used for production of juice and concentrate which were in turn subjected to pasteurization.",
+      "at": "Composition, page 14",
+      "level": "composition"
+    },
+    "gn-theo": {
+      "source": "notice",
+      "quote": "Theobromine | 0.649 | 0.554 | 1.7326",
+      "at": "Table 8, mg per 100 g: pulp, juice, concentrate",
+      "level": "composition"
+    },
+    "gn-caf": {
+      "source": "notice",
+      "quote": "the level of caffeine was below the limit of detection in all samples of juice and the majority of samples of pulp and concentrate",
+      "at": "Methylxanthines, above Table 8",
+      "level": "composition"
+    },
+    "gn-cocoa": {
+      "source": "notice",
+      "quote": "Cocoa powder contains 2057 mg theobromine and 230 mg caffeine per 100 g (USDA, 2019).",
+      "at": "Safety section, methylxanthines",
+      "level": "composition"
+    },
+    "gn-placenta": {
+      "source": "notice",
+      "quote": "theobromine and caffeine in the placenta (or pulp) are substantially lower at 237±72.9 and 86.5±41.3 nmol/g, respectively (Zheng et al., 2004)",
+      "at": "Methylxanthines, citing a 2004 paper",
+      "level": "composition"
+    },
+    "gn-cd-conc": {
+      "source": "notice",
+      "quote": "Cadmium | ≤0.20 mg/kg | 0.053 | 0.051 | 0.073",
+      "at": "Batch data, concentrate, three lots",
+      "level": "composition"
+    },
+    "gn-cd-pulp": {
+      "source": "notice",
+      "quote": "Cadmium | ≤0.02 mg/kg | <0.02",
+      "at": "Batch data, pulp",
+      "level": "composition"
+    },
+    "gn-warm": {
+      "source": "notice",
+      "quote": "At 20°C, a fast color change is observed for all parameters L, a, and b.",
+      "at": "Stability, concentrate",
+      "level": "process"
+    },
+    "gn-dark": {
+      "source": "notice",
+      "quote": "All samples stored at 20°C showed a nearly identical shift in color, indicating that there is no impact of light or oxygen.",
+      "at": "Stability, concentrate",
+      "level": "process"
+    },
+    "gn-cold": {
+      "source": "notice",
+      "quote": "only a minor color change has been observed after 1 month, while the color of the samples that have been stored at -18°C is stable",
+      "at": "Stability, concentrate at 4 °C and -18 °C",
+      "level": "process"
+    },
+    "gn-yeast": {
+      "source": "notice",
+      "quote": "3 | 10 | <10 | 66000 | <10 | Absent",
+      "at": "Table 13, concentrate at 4 °C, month 3, yeast per gram",
+      "level": "process"
+    },
+    "gn-2mo": {
+      "source": "notice",
+      "quote": "When stored at 4°C or at 20°C, the products remain within the specifications for 2 months of storage.",
+      "at": "Stability, below Table 13",
+      "level": "process"
+    },
+    "gn-yield": {
+      "source": "notice",
+      "quote": "Approximately 40 liters of pulp can be obtained from 800 kg of wet seeds.",
+      "at": "Production process",
+      "level": "process"
+    },
+    "gn-brazil": {
+      "source": "notice",
+      "quote": "cacao pulp was used for the production of juice in Brazil in the … late 1970s and production commercialized on an industrial scale since the 1980s",
+      "at": "Part 4, history of use, pages 36 to 37",
+      "level": "history"
+    },
+    "eu-ok": {
+      "source": "eu",
+      "quote": "authorising the placing on the market of fruit pulp, pulp juice, concentrated pulp juice from Theobroma cacao L. as a traditional food from a third country",
+      "at": "Title",
+      "level": "regulatory"
+    },
+    "eu-brazil": {
+      "source": "eu",
+      "quote": "have a history of safe food use in Brazil",
+      "at": "Recital 7",
+      "level": "history"
+    },
+    "eu-noobj": {
+      "source": "eu",
+      "quote": "No duly reasoned safety objections to the placing on the market within the Union of fruit pulp, pulp juice, concentrated pulp juice from Theobroma cacao L. were submitted to the Commission by Member States or the Authority",
+      "at": "Recital 9 (the Authority is EFSA)",
+      "level": "regulatory"
+    },
+    "eu-spec": {
+      "source": "eu",
+      "quote": "Brix level (° Brix): ≥ 14 … pH: 3,3 to 4,0",
+      "at": "Annex, specifications",
+      "level": "regulatory"
+    },
+    "eu-name": {
+      "source": "eu",
+      "quote": "shall be “cocoa (Theobroma cacao L.) pulp”, “cocoa (Theobroma cacao L.) pulp juice” or “cocoa (Theobroma cacao L.) concentrated pulp juice” depending on the form used",
+      "at": "Annex, labeling",
+      "level": "regulatory"
+    },
+    "cfr-added": {
+      "source": "addsugar",
+      "quote": "sugars from concentrated fruit or vegetable juices that are in excess of what would be expected from the same volume of 100 percent fruit or vegetable juice of the same type",
+      "at": "(c)(6)(iii)",
+      "level": "regulatory"
+    },
+    "cfr-exempt": {
+      "source": "addsugar",
+      "quote": "fruit or vegetable juice concentrates used towards the total juice percentage label declaration … shall not be labeled as added sugars",
+      "at": "(c)(6)(iii)",
+      "level": "regulatory"
+    },
+    "cfr-5log": {
+      "source": "juicerule",
+      "quote": "control measures that will consistently produce, at a minimum, a 5 log ( i.e., 10 5 ) reduction",
+      "at": "(a)",
+      "level": "regulatory"
+    },
+    "p65-cd": {
+      "source": "p65",
+      "quote": "Cadmium | 0.05 (inhalation) | 4.1 (oral)",
+      "at": "Safe harbor list, micrograms per day",
+      "level": "regulatory"
+    },
+    "acr-fruc": {
+      "source": "acryl",
+      "quote": "FBOs shall replace fructose or fructose-containing ingredients such as syrups and honey with glucose or non-reducing sugars such as sucrose",
+      "at": "Annex I, fine bakery wares",
+      "level": "regulatory"
+    },
+    "ht-80": {
+      "source": "heat",
+      "quote": "the pulp was heated to 80 °C core temperature and held for 30 s",
+      "at": "Methods, thermal treatment",
+      "level": "process"
+    },
+    "ht-135": {
+      "source": "heat",
+      "quote": "135 °C and held for 30 s",
+      "at": "Methods, thermal treatment",
+      "level": "process"
+    },
+    "ht-keep": {
+      "source": "heat",
+      "quote": "the thermally treated pulps could be stored at 4 °C and 23 °C for 24 weeks without observing a significant growth of microorganisms",
+      "at": "Abstract; counts in Table 3",
+      "level": "process"
+    },
+    "ht-brown": {
+      "source": "heat",
+      "quote": "The browning effect was more pronounced in samples stored at 23 °C than in the samples stored at 4 °C",
+      "at": "Section 3.3.2",
+      "level": "process"
+    },
+    "ht-strong": {
+      "source": "heat",
+      "quote": "Despite inactivation of the peroxidase activity and probably also of the more thermolabile enzymes (3.1), a strong browning was observed during storage.",
+      "at": "Section 3.3.2",
+      "level": "process"
+    },
+    "ht-why": {
+      "source": "heat",
+      "quote": "both reactions could be responsible for the browning, as free amino acids and reducing sugars as well as vitamin C can be present in the pulp",
+      "at": "Section 3.3.2",
+      "level": "process"
+    },
+    "ht-bi": {
+      "source": "heat",
+      "quote": "Browning index [-] | 19.43 ± 0.61 b | 20.07 ± 1.17 b | 24.79 ± 1.20 a",
+      "at": "Table 1: fresh, pasteurized, 135 °C",
+      "level": "process"
+    },
+    "ht-ph": {
+      "source": "heat",
+      "quote": "pH [-] | 3.85 ± 0.01 b | 3.95 ± 0.01 a | 3.88 ± 0.01 b",
+      "at": "Table 1: fresh, pasteurized, 135 °C",
+      "level": "composition"
+    },
+    "ht-brix": {
+      "source": "heat",
+      "quote": "Total soluble solids [°Bx] | 16.1 ± 0.1a | 15.5 ± 0.1 b | 14.3 ± 0.1 b",
+      "at": "Table 1: fresh, pasteurized, 135 °C",
+      "level": "composition"
+    },
+    "ht-sour": {
+      "source": "heat",
+      "quote": "The fresh cocoa pulp scored highest in the attribute sour (3.7), followed by the pasteurised (3.2) and UHT-treated samples (3.1).",
+      "at": "Section 3.2.1, scale 0 to 5",
+      "level": "sensory"
+    },
+    "ht-seven": {
+      "source": "heat",
+      "quote": "Sensory evaluation was performed by seven trained experts",
+      "at": "Methods, panelists",
+      "level": "sensory"
+    },
+    "ht-smell": {
+      "source": "heat",
+      "quote": "the malty impression was rated with the highest intensity (2.8), followed by unripe banana-like and lactic (both with 2.6), metallic (2.4), pungent (2.3), apple/pear-like (2.1) and the tropical fruit-like (1.3) impressions",
+      "at": "Section 3.2.1, fresh pulp, scale 0 to 5",
+      "level": "sensory"
+    },
+    "ht-tropical": {
+      "source": "heat",
+      "quote": "the intensity of the tropical fruit-like attribute was significantly higher in the UHT-treated sample (4.4) compared with the other samples",
+      "at": "Section 3.2.1, scale 0 to 5",
+      "level": "sensory"
+    },
+    "ht-new": {
+      "source": "heat",
+      "quote": "The thermally treated pulps exhibited two compounds not perceived in the fresh material, δ–decalactone (coconut-like, RI 2188) and 5-(hydroxymethyl)furfural",
+      "at": "Section 3.2.3",
+      "level": "composition"
+    },
+    "ht-hmf": {
+      "source": "heat",
+      "quote": "The heating of monosaccharides under acidic conditions, e.g. in juice preservation, leads to the formation of a large number of furanoid and pyranoid compounds.",
+      "at": "Section 3.2.3",
+      "level": "process"
+    },
+    "ht-rose": {
+      "source": "heat",
+      "quote": "2-phenylethanol (rose-like, flowery, FD 128) and indole (faecal, FD 16) were only perceived in the fresh pulp",
+      "at": "Section 3.2.3",
+      "level": "composition"
+    },
+    "ar-lin": {
+      "source": "aroma",
+      "quote": "linalool | flowery | 32 | 512 | 512 | 512",
+      "at": "Table 1: Indonesia, Vietnam, Cameroon, Nicaragua",
+      "level": "composition"
+    },
+    "ar-indo": {
+      "source": "aroma",
+      "quote": "the Indonesian cocoa pulp extract was predominantly fatty, cheesy, and phenolic",
+      "at": "Conclusions",
+      "level": "sensory"
+    },
+    "ar-nica": {
+      "source": "aroma",
+      "quote": "the Nicaraguan cocoa pulp extract was primarily fruity, flowery",
+      "at": "Conclusions",
+      "level": "sensory"
+    },
+    "ng-score": {
+      "source": "nigeria",
+      "quote": "Overall | 6.08±0.79b | 8.25±0.87a | 6.83±0.72ab | 6.92±1.7ab | 6.92±0.10ab | 7.17±1.54ab | 7.33±1.53ab",
+      "at": "Table 3: pulp juice, pineapple, then blends down to 50% pulp juice",
+      "level": "sensory"
+    },
+    "ng-panel": {
+      "source": "nigeria",
+      "quote": "twenty trained judges",
+      "at": "Methods, sensory evaluation",
+      "level": "sensory"
+    },
+    "ng-vitc": {
+      "source": "nigeria",
+      "quote": "Ascorbic Acid … 12±1.21f … (mgA.A/100ml)",
+      "at": "Table 2, 100% cocoa pulp juice",
+      "level": "composition"
+    },
+    "ng-heat": {
+      "source": "nigeria",
+      "quote": "It was pasteurized at 620C for 15 minutes and hot filled into sterilized bottles",
+      "at": "Methods (62 °C, the degree sign was lost in print)",
+      "level": "process"
+    },
+    "bh-108": {
+      "source": "bahia",
+      "quote": "One hundred and eight consumers carried out the acceptance test in a single session. … containing 10 mL of the samples at 4 ± 1 °C",
+      "at": "Section 3.7.3, acceptance test",
+      "level": "sensory"
+    },
+    "bh-score": {
+      "source": "bahia",
+      "quote": "Overall quality | 7.08 ± 1.55 ab | 6.93 ± 1.84 ab | 7.21 ± 1.52 a | 6.53 ± 1.71 b",
+      "at": "Table 3, four varieties, 9-point scale",
+      "level": "sensory"
+    },
+    "bh-place": {
+      "source": "bahia",
+      "quote": "harvested in the city of Presidente Tancredo Neves (Bahia, Brazil",
+      "at": "Section 3.2",
+      "level": "process"
+    },
+    "ec-caf": {
+      "source": "ecuador",
+      "quote": "Caffeine | 0.12 ± 0.002 a,A | 0.91 ± 0.041 a,B",
+      "at": "Table 3, mucilage of two varieties",
+      "level": "composition"
+    },
+    "ec-theo": {
+      "source": "ecuador",
+      "quote": "Theobromine | 0.49 ± 0.013 b,A | 2.66 ± 0.089 b,B | Cocoa Mucilage (g/100 mL)",
+      "at": "Table 3, with its printed column header",
+      "level": "composition"
+    },
+    "ec-text": {
+      "source": "ecuador",
+      "quote": "The highest value was for TBR (2.66 mg/100 mL) and corresponds to the cocoa mucilage sample of the Nacional X Trinitario-type variety.",
+      "at": "Section 3.6",
+      "level": "composition"
+    },
+    "ec-drip": {
+      "source": "ecuador",
+      "quote": "During fermentation, the mucilage samples exuded or leached from the almonds were collected at the base of each box",
+      "at": "Section 2.2",
+      "level": "process"
+    },
+    "ec-place": {
+      "source": "ecuador",
+      "quote": "from the farms of producers of the “La Cruz” Association of the Mocache canton, province of Los Ríos in Ecuador",
+      "at": "Section 2.1",
+      "level": "process"
+    },
+    "co-k": {
+      "source": "casanare",
+      "quote": "Potassium (K) | % | 0.450 ± 0.010 | 0.092 ± 0.003 | 1.257 ± 0.032",
+      "at": "Table 1: husk, pulp juice, syrup",
+      "level": "composition"
+    },
+    "co-cu": {
+      "source": "casanare",
+      "quote": "Copper (Cu) | mg/kg | 13.13 ± 0.06 | 1.73 ± 0.04 | 5.66 ± 0.01",
+      "at": "Table 1: husk, pulp juice, syrup",
+      "level": "composition"
+    },
+    "co-mn": {
+      "source": "casanare",
+      "quote": "Manganese (Mn) | mg/kg | 38.90 ± 0.10 | 3.67 ± 0.01 | 15.54 ± 0.46",
+      "at": "Table 1: husk, pulp juice, syrup",
+      "level": "composition"
+    },
+    "co-farm": {
+      "source": "casanare",
+      "quote": "industrial fine-flavor cocoa processing carried out by CasaLuker S.A. at the Villa Nueva Farm (Casanare, Colombia",
+      "at": "Methods, sampling",
+      "level": "process"
+    },
+    "co-tons": {
+      "source": "casanare",
+      "quote": "with an approximate annual yield of 16.8 tons",
+      "at": "Methods, sampling, pulp juice",
+      "level": "market"
+    },
+    "co-metals": {
+      "source": "casanare",
+      "quote": "the determination of potentially toxic elements would be a prerequisite for assessing the suitability of these fractions for food use and is particularly relevant for concentrated products",
+      "at": "Results, minerals",
+      "level": "composition"
+    },
+    "ms-season": {
+      "source": "mass",
+      "quote": "The total carbohydrate content in CME changes dramatically throughout the year, with a minimum of 10 wt % from August to January and a maximum of 29 wt % in March.",
+      "at": "Abstract; Figure 9",
+      "level": "composition"
+    },
+    "ms-share": {
+      "source": "mass",
+      "quote": "CME comprises up to 4.13 ± 0.80 wt % of the cacao fruit’s biomass",
+      "at": "Section 2.2.4",
+      "level": "composition"
+    },
+    "ms-lost": {
+      "source": "mass",
+      "quote": "is typically lost during the cacao bean fermentation process",
+      "at": "Section 2.2.4",
+      "level": "process"
+    },
+    "dr-malt": {
+      "source": "dry",
+      "quote": "the Ma30 formulation, prepared with 30% maltodextrin, was retained in the chamber wall even after scraping, and the yield of the atomization was practically zero",
+      "at": "Section 3.1",
+      "level": "process"
+    },
+    "dr-whey": {
+      "source": "dry",
+      "quote": "The combination of 20% maltodextrin and 1% whey protein isolate (WPI) led to the best yield, resulting in a free-flowing powder",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "dr-hygro": {
+      "source": "dry",
+      "quote": "The hygroscopicity of cocoa honey powders ranged from 29.29 to 29.87 g of water/100 g of cocoa honey.",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "dr-ferment": {
+      "source": "dry",
+      "quote": "Fresh cocoa honey is quickly fermented due to its high content of reducing sugars, such as fructose and glucose, which limits its shelf life.",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "ch-half": {
+      "source": "choc",
+      "quote": "No significant difference in sweetness between CM + 0.5 PS and F1 was observed. The samples CM + 1 PS and CM + 1.5 PS were perceived as significantly sweeter than F1.",
+      "at": "Sweetness perception (PS is powdered sugar, F1 is the cocoa fruit version)",
+      "level": "sensory"
+    },
+    "ch-less": {
+      "source": "choc",
+      "quote": "Compared with CM + 1 PS and CM + 1.5 PS, F2 was perceived as significantly less sweet.",
+      "at": "Sweetness perception (F2 is the version with more fat)",
+      "level": "sensory"
+    },
+    "ch-sour": {
+      "source": "choc",
+      "quote": "Several comments on strong acidity and bitterness were given",
+      "at": "Sweetness perception",
+      "level": "sensory"
+    },
+    "ch-made": {
+      "source": "choc",
+      "quote": "CPJC (50 °Brix and 72 °Brix) from Assin Akrofuom (Ghana) was provided by Koa Switzerland.",
+      "at": "Methods (CPJC is cocoa pulp juice concentrate)",
+      "level": "process"
+    },
+    "hp-5log": {
+      "source": "hpp",
+      "quote": "600 … MPa … 3 … min conditions led to a 5-log reduction of Escherichia coli O157:H7 in cocoa honey and completely inhibited microbial growth during the 21-day cold storage period",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "hp-brown": {
+      "source": "hpp",
+      "quote": "TP not only significantly altered the amino acid composition but also elevated the degree of browning",
+      "at": "Abstract (TP is heat pasteurization)",
+      "level": "process"
+    },
+    "ul-days": {
+      "source": "ultra",
+      "quote": "thermal pasteurization maintaining stability for up to 14 days, pasteurization with additives for up to 28 days, and ultrasound treatment for up to 21 days",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "ul-micro": {
+      "source": "ultra",
+      "quote": "All conservation methods effectively inhibited microbial growth throughout the 28 days.",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "go-min": {
+      "source": "goias",
+      "quote": "potassium (157.1 mg L-1) and magnesium (213.0 mg L-1)",
+      "at": "Abstract",
+      "level": "composition"
+    },
+    "gh-take": {
+      "source": "ghana",
+      "quote": "17-20% of cocoa pulp, relative to the total bean-pulp-mass weight, could be mechanically removed without negatively affecting the bean quality",
+      "at": "Abstract",
+      "level": "process"
+    },
+    "gh-koa": {
+      "source": "ghanaxml",
+      "quote": "The authors gratefully thank the project partners Koa Switzerland AG and Koa Impact Ghana Ltd.",
+      "at": "Acknowledgments",
+      "level": "process"
+    },
+    "pt-change": {
+      "source": "partial",
+      "quote": "Partial pulp removal altered sugar availability, organic acid dynamics, and the abundance of culturable microbial groups during cocoa fermentation.",
+      "at": "Conclusions",
+      "level": "process"
+    },
+    "lw-like": {
+      "source": "chocolate",
+      "quote": "“overall liking” and “flavor” had higher acceptance with partial pulp removal for the PS1319 variety, whereas the Parazinho variety showed no impact",
+      "at": "Abstract",
+      "level": "sensory"
+    },
+    "cd-least": {
+      "source": "cdparts",
+      "quote": "Cd concentrations decreased with testa > nib ~ placenta ~ pod husk > mucilage",
+      "at": "Abstract",
+      "level": "composition"
+    },
+    "tr-design": {
+      "source": "trial",
+      "quote": "double-blind, randomized, counter-balanced, cross-over fashion",
+      "at": "Section 2.3",
+      "level": "human"
+    },
+    "tr-dose": {
+      "source": "trial",
+      "quote": "Participants consumed 330 mL once per day for 10 days of either Ecuadorian cacao juice (ZumoCacao®, CJ) or a carbohydrate and flavor-matched placebo (PL).",
+      "at": "Section 2.3",
+      "level": "human"
+    },
+    "tr-juice": {
+      "source": "trial",
+      "quote": "Each 330 mL serving of the Ecuadorian cacao mucilage juice contained 68.0 g carbohydrate, which provided 277 kCal and 154 mg polyphenols",
+      "at": "Section 2.4",
+      "level": "composition"
+    },
+    "tr-people": {
+      "source": "trial",
+      "quote": "Ten healthy recreationally active male volunteers (mean ± SD: age 22.8 ± 3.3 years",
+      "at": "Section 2.1",
+      "level": "human"
+    },
+    "tr-power": {
+      "source": "trial",
+      "quote": "an effect size of 1.0 for recovery of MVC, 10 participants are required",
+      "at": "Section 2.1 (MVC is maximum leg strength)",
+      "level": "human"
+    },
+    "tr-result": {
+      "source": "trial",
+      "quote": "CMJ height recovered faster with CJ at 24 h and 48 h post-exercise (p < 0.05), but there was no effect of CJ on recovery of MVC (both p > 0.05). There was also no effect of the trial on any blood markers (all p > 0.05).",
+      "at": "Abstract (CMJ is jump height)",
+      "level": "human"
+    },
+    "tr-paid": {
+      "source": "trialxml",
+      "quote": "This research was funded by Industria Agricola ZumoCacao",
+      "at": "Funding statement",
+      "level": "human"
+    },
+    "gi-design": {
+      "source": "gi",
+      "quote": "In an acute, open-labelled, randomized design, 10 individuals without diabetes (age: 42.0 ± 17.0 years",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "gi-dose": {
+      "source": "gi",
+      "quote": "consuming 25 g available carbohydrate portions of cacao pulp or dextrose on separate occasions",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "gi-result": {
+      "source": "gi",
+      "quote": "The GI of cacao pulp was 51 ± 4 and incremental area under the curve for cacao pulp was 50% lower than dextrose",
+      "at": "Abstract",
+      "level": "human"
+    },
+    "gi-mars": {
+      "source": "gixml",
+      "quote": "UB, MM, and SSM are employees of Mars Wrigley Inc",
+      "at": "Conflict of interest statement",
+      "level": "human"
+    },
+    "ic-beans": {
+      "source": "icco",
+      "quote": "World Gross Production increased by 8.5% year-on-year to 4.733 million tonnes.",
+      "at": "Estimate for the 2024/25 season, beans",
+      "level": "market"
+    },
+    "ce-share": {
+      "source": "ceplac",
+      "quote": "In the year 1978, only 0.4% of the potencial production was extracted and industrialized.",
+      "at": "English summary",
+      "level": "market"
+    },
+    "ce-potential": {
+      "source": "ceplac",
+      "quote": "82.559.820 litros que a Grande Região Cacaueira teria no ano de 1976",
+      "at": "Section 3.2.1, potential juice output",
+      "level": "market"
+    },
+    "ce-five": {
+      "source": "ceplac",
+      "quote": "dos 150 proprietários, cinco mantêm extração do mel de cacau na fazenda",
+      "at": "Farm survey results",
+      "level": "market"
+    },
+    "ce-buyer": {
+      "source": "ceplac",
+      "quote": "encontrar comprador | 49 | 32",
+      "at": "Table 27, farms and percent citing each reason",
+      "level": "market"
+    },
+    "ce-jelly": {
+      "source": "ceplac",
+      "quote": "desconhece-se a origem da geléia na região cacaueira mas sabe-se de famílias tradicionais que a fabricação … data de cerca de um século",
+      "at": "Literature review",
+      "level": "history"
+    },
+    "ko-800": {
+      "source": "koa",
+      "quote": "Since its establishment in 2017, Koa has upcycled 800 tons of cocoa fruit.",
+      "at": "Article text",
+      "level": "market"
+    },
+    "ko-site": {
+      "source": "koa",
+      "quote": "Koa, a Ghanaian-Swiss startup, has successfully commissioned into operation Africa’s largest cocoa fruit processing factory in Akim Achiase, Ghana.",
+      "at": "Article text",
+      "level": "market"
+    },
+    "ko-use": {
+      "source": "koa",
+      "quote": "The business upcycles the previously discarded pulp around the cocoa fruit into a high-value raw material for beverages and is also processed into a natural sweetener.",
+      "at": "Article text",
+      "level": "process"
+    },
+    "hw-acres": {
+      "source": "hawaii",
+      "quote": "just short of 133 acres were harvested in 2019 with a total yield of 32.8 tons of dry beans",
+      "at": "Article text",
+      "level": "market"
+    },
+    "rv-income": {
+      "source": "review",
+      "quote": "its potential to improve farmers’ income remains a hypothesis that should be evaluated through techno-economic analyses and adoption studies",
+      "at": "Limitations",
+      "level": "market"
+    },
+    "rv-frozen": {
+      "source": "review",
+      "quote": "Currently, cocoa honey is primarily marketed in a frozen form; however, logistical challenges hinder its widespread distribution and export.",
+      "at": "Stability and preservation",
+      "level": "market"
+    },
+    "am-origin": {
+      "source": "amazon",
+      "quote": "genomic research shows that T. cacao's greatest diversity is in the upper Amazon region of northwest South America, pointing to this region as its centre of origin",
+      "at": "Abstract",
+      "level": "history"
+    },
+    "am-5300": {
+      "source": "amazon",
+      "quote": "dating from approximately 5,300 years ago recovered from the Santa Ana-La Florida (SALF) site in southeast Ecuador",
+      "at": "Abstract",
+      "level": "history"
+    },
+    "ho-first": {
+      "source": "honduras",
+      "quote": "cacao beverages were being made there before 1000 B.C. … The earliest cacao beverages consumed at Puerto Escondido were likely produced by fermenting the sweet pulp surrounding the seeds.",
+      "at": "Abstract",
+      "level": "history"
+    },
+    "wi-pulp": {
+      "source": "wild",
+      "quote": "Cacao played a role already in pre‐Columbian South America with wild cacao used for the pulp, eaten directly or used for fermented beverages.",
+      "at": "Native fine-flavor cacao section",
+      "level": "history"
+    }
+  },
+  "sources": {
+    "fda": {
+      "type": "agency",
+      "ref": "grn:947",
+      "read": "full text",
+      "title": "GRAS Notice 947, cacao pulp and cacao fruit juice concentrate: inventory entry and FDA response letter",
+      "year": 2021
+    },
+    "notice": {
+      "type": "agency",
+      "ref": "https://www.fda.gov/media/147707/download",
+      "read": "full text",
+      "title": "GRAS Conclusion for the Use of Cacao Pulp, Juice and Concentrate in Select Foods (GRN 947, as filed by CABOSSE Naturals NV)",
+      "year": 2020
+    },
+    "eu": {
+      "type": "regulation",
+      "ref": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0206",
+      "read": "full text",
+      "title": "Commission Implementing Regulation (EU) 2020/206 on fruit pulp, pulp juice and concentrated pulp juice from Theobroma cacao L.",
+      "year": 2020
+    },
+    "addsugar": {
+      "type": "regulation",
+      "ref": "cfr:21/101.9",
+      "read": "full text",
+      "title": "21 CFR 101.9, Nutrition labeling of food",
+      "year": 2026
+    },
+    "juicerule": {
+      "type": "regulation",
+      "ref": "cfr:21/120.24",
+      "read": "full text",
+      "title": "21 CFR 120.24, Process controls (juice HACCP)",
+      "year": 2026
+    },
+    "acryl": {
+      "type": "regulation",
+      "ref": "https://www.legislation.gov.uk/eur/2017/2158/annex/I",
+      "read": "full text",
+      "title": "Commission Regulation (EU) 2017/2158, Annex I: measures to reduce acrylamide in food (UK copy)",
+      "year": 2017
+    },
+    "p65": {
+      "type": "agency",
+      "ref": "https://oehha.ca.gov/media/downloads/proposition-65/safeharborlist032521.pdf",
+      "read": "full text",
+      "title": "Proposition 65 No Significant Risk Levels (NSRLs) for Carcinogens and Maximum Allowable Dose Levels (MADLs) for Chemicals Causing Reproductive Toxicity",
+      "year": 2021
+    },
+    "heat": {
+      "type": "journal",
+      "ref": "PMC10382628",
+      "read": "full text",
+      "title": "Thermal stabilisation of cocoa fruit pulp - Effects on sensory properties, colour and microbiological stability",
+      "year": 2023
+    },
+    "aroma": {
+      "type": "journal",
+      "ref": "PMC8704363",
+      "read": "full text",
+      "title": "Aroma Properties of Cocoa Fruit Pulp from Different Origins",
+      "year": 2021
+    },
+    "ecuador": {
+      "type": "journal",
+      "ref": "PMC10341204",
+      "read": "full text",
+      "title": "Profile of Bioactive Components of Cocoa (Theobroma cacao L.) By-Products from Ecuador and Evaluation of Their Antioxidant Activity",
+      "year": 2023
+    },
+    "casanare": {
+      "type": "journal",
+      "ref": "PMC13670318",
+      "read": "full text",
+      "title": "Compositional and Metabolomic Characterization of Major On-Farm Side Streams and Derived Products of Industrial Fine-Flavor Cocoa Processing",
+      "year": 2026
+    },
+    "mass": {
+      "type": "journal",
+      "ref": "PMC9254743",
+      "read": "full text",
+      "title": "Mass Balance and Compositional Analysis of Biomass Outputs from Cacao Fruits",
+      "year": 2022
+    },
+    "nigeria": {
+      "type": "journal",
+      "ref": "https://www.ccsenet.org/journal/index.php/jfr/article/download/54778/29236",
+      "read": "full text",
+      "title": "Evaluation of Nutritional and Sensory Properties of Cocoa Pulp Beverage Supplemented with Pineapple Juice",
+      "year": 2015
+    },
+    "bahia": {
+      "type": "journal",
+      "ref": "PMC11243235",
+      "read": "full text",
+      "title": "Optimization of HS-SPME/GC-MS Method for Determining Volatile Organic Compounds and Sensory Profile in Cocoa Honey from Different Cocoa Varieties (Theobroma cacao L.)",
+      "year": 2024
+    },
+    "dry": {
+      "type": "journal",
+      "ref": "PMC10706483",
+      "read": "full text",
+      "title": "Atomization of Cocoa Honey Using Whey Protein Isolate to Produce a Dry Formulation with Improved Shelf Life for Industrial Application",
+      "year": 2023
+    },
+    "choc": {
+      "type": "journal",
+      "ref": "PMC11132982",
+      "read": "full text",
+      "title": "Valorization of cocoa pod side streams improves nutritional and sustainability aspects of chocolate",
+      "year": 2024
+    },
+    "ghana": {
+      "type": "journal",
+      "ref": "PMC11354155",
+      "read": "full text",
+      "title": "Influences of Depulping, Pod Storage and Fermentation Time on Fermentation Dynamics and Quality of Ghanaian Cocoa",
+      "year": 2024
+    },
+    "ghanaxml": {
+      "type": "journal",
+      "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11354155&rettype=xml",
+      "read": "full text",
+      "title": "Acknowledgments of the 2024 Ghana depulping study (PMC11354155, article XML)",
+      "year": 2024
+    },
+    "chocolate": {
+      "type": "journal",
+      "ref": "https://www.ebi.ac.uk/europepmc/webservices/rest/search?query=ext_id:IND608598578%20src:agr&resultType=core&format=json",
+      "read": "abstract",
+      "title": "Influence of variety and harvest on the sensory characteristics of chocolate made from cocoa fermented with different pulp contents",
+      "year": 2024
+    },
+    "partial": {
+      "type": "journal",
+      "ref": "PMC13565043",
+      "read": "full text",
+      "title": "Effects of Partial Pulp Removal on Microbial Dynamics and Metabolite Profiles During On-Farm Cocoa Fermentation",
+      "year": 2026
+    },
+    "trial": {
+      "type": "journal",
+      "ref": "PMC6315902",
+      "read": "full text",
+      "title": "Flavanol-Rich Cacao Mucilage Juice Enhances Recovery of Power but Not Strength from Intensive Exercise in Healthy, Young Men",
+      "year": 2018
+    },
+    "trialxml": {
+      "type": "journal",
+      "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6315902&rettype=xml",
+      "read": "full text",
+      "title": "Funding statement of the 2018 cacao mucilage juice trial (PMC6315902, article XML)",
+      "year": 2018
+    },
+    "gi": {
+      "type": "journal",
+      "ref": "41172034",
+      "read": "abstract",
+      "title": "Glycemic index determination of Cacao fruit pulp - an edible by-product in cocoa bean production",
+      "year": 2026
+    },
+    "gixml": {
+      "type": "journal",
+      "ref": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41172034&retmode=xml",
+      "read": "abstract",
+      "title": "Competing interests of the 2026 glycemic index study (PubMed 41172034, record XML)",
+      "year": 2026
+    },
+    "hpp": {
+      "type": "journal",
+      "ref": "https://api.crossref.org/works/10.1093/ijfood/vvaf249",
+      "read": "abstract",
+      "title": "Comparative effects of thermal pasteurisation and high-pressure processing on the quality-related properties of cocoa honey under refrigerated conditions",
+      "year": 2025
+    },
+    "ultra": {
+      "type": "journal",
+      "ref": "39879753",
+      "read": "abstract",
+      "title": "Multivariate analysis to evaluate the storage time of cocoa honey (Theobroma cacao L.) processed by pasteurization and high intensity ultrasound",
+      "year": 2025
+    },
+    "goias": {
+      "type": "journal",
+      "ref": "39967153",
+      "read": "abstract",
+      "title": "Food-related properties and composition of cocoa honey (Theobroma cacao L.): An integrated investigation",
+      "year": 2025
+    },
+    "cdparts": {
+      "type": "journal",
+      "ref": "31882114",
+      "read": "abstract",
+      "title": "The impact of fermentation on the distribution of cadmium in cacao beans",
+      "year": 2020
+    },
+    "review": {
+      "type": "review",
+      "ref": "PMC13216991",
+      "read": "full text",
+      "title": "Cocoa Honey (Theobroma cacao L.): A Promising Byproduct for Industrial Applications",
+      "year": 2026
+    },
+    "icco": {
+      "type": "agency",
+      "ref": "https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/",
+      "read": "page",
+      "title": "August 2026 Quarterly Bulletin of Cocoa Statistics, International Cocoa Organization",
+      "year": 2026
+    },
+    "ceplac": {
+      "type": "agency",
+      "ref": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-097.pdf",
+      "read": "full text",
+      "title": "Perfil econômico e social da produção de mel de cacau (CEPLAC Boletim Técnico 97)",
+      "year": 1982
+    },
+    "koa": {
+      "type": "web",
+      "ref": "https://thecocoapost.com/koa-inaugurates-africas-largest-cocoa-fruit-factory-in-ghana",
+      "read": "page",
+      "title": "Koa inaugurates Africa's largest cocoa fruit factory in Ghana",
+      "year": 2023,
+      "why": "No agency publishes pulp volumes for Ghana. This is a company figure in the trade press."
+    },
+    "hawaii": {
+      "type": "web",
+      "ref": "https://www.civilbeat.org/2021/12/the-key-to-hawaiis-cacao-industry-is-not-just-chocolate/",
+      "read": "page",
+      "title": "The Key To Hawaii's Cacao Industry Is Not Just Chocolate",
+      "year": 2021,
+      "why": "It reports the 2020 Hawaii Cacao Survey. We did not find the survey itself online."
+    },
+    "honduras": {
+      "type": "journal",
+      "ref": "18024588",
+      "read": "abstract",
+      "title": "Chemical and archaeological evidence for the earliest cacao beverages",
+      "year": 2007
+    },
+    "amazon": {
+      "type": "journal",
+      "ref": "30374172",
+      "read": "abstract",
+      "title": "The use and domestication of Theobroma cacao during the mid-Holocene in the upper Amazon",
+      "year": 2018
+    },
+    "wild": {
+      "type": "journal",
+      "ref": "PMC10909533",
+      "read": "full text",
+      "title": "Socio-ecological benefits of fine-flavor cacao in its center of origin",
+      "year": 2023
+    }
+  },
+  "searches": [
+    "PubMed: \"cacao pulp\" OR \"cocoa pulp\" OR (cocoa mucilage) OR (cacao mucilage) (180 records)",
+    "Europe PMC, titles: cocoa or cacao with pulp, mucilage, fruit or honey (53 records)",
+    "PubMed: cocoa or cacao pulp, mucilage, fruit, honey, juice or water AND trial terms (91 records, 2 relevant trials)",
+    "PubMed: (cacaofruit OR \"cacao fruit\") AND human (1 record)",
+    "Europe PMC: (\"cacao fruit\" OR \"cocoa fruit pulp\" OR \"cacao pulp\") AND (glyc* OR sugar) AND (trial OR participants OR volunteers) (17 records, 1 relevant)",
+    "ClinicalTrials.gov: cacao pulp (20 listed, none relevant)",
+    "Against caffeine-free. Europe PMC: pulp or mucilage AND theobromine AND caffeine (20 and 49 records)",
+    "Against use in soda. Europe PMC and Crossref: pulp or mucilage AND (carbonated OR sparkling OR soda) (14 records, no carbonated pulp drink). One green tea kombucha study was left out: it contains tea, and two of its varieties share identical scores",
+    "Against use in snacks. Europe PMC: pulp, mucilage or cocoa honey AND (cookie OR cracker OR bar OR extruded) (83, 49 and 27 records, no baked or extruded test)",
+    "Against heat stability. Europe PMC: pulp or mucilage AND (acrylamide OR HMF) (8 records)",
+    "Against flavor. Europe PMC: (\"cocoa pulp\" OR \"cacao pulp\") AND (off-flavor OR astringen*) (90 records)",
+    "Against safety. Europe PMC: cadmium AND (pulp OR mucilage) AND cacao (45 records); (pulp OR mucilage) AND juice AND (pesticide OR mycotoxin) AND residue (220 records, no pulp survey)",
+    "Against safety. PubMed: (cacao OR cocoa) AND (chitinase OR latex) AND allergy (3 records, none on pulp)",
+    "Web: FDA recalls and warning letters for cacao pulp, juice or water (none found); Proposition 65 notices for cacao fruit drinks (none found)",
+    "Europe PMC: \"cocoa honey\" OR \"mel de cacau\" (47 records)",
+    "Against the income story. Europe PMC and web: cocoa pulp AND (farmer income OR techno-economic OR livelihood) (6 records, no income measurement)",
+    "Against taking pulp from the beans. Europe PMC: (\"pulp removal\" OR depulping OR \"partial pulp\" OR \"pulp content\") AND cocoa AND chocolate AND (sensory OR flavor) (34 records, 3 relevant)",
+    "Web: tonnage of cocoa pulp or cacao fruit juice by country (no official figure found)"
+  ]
+}

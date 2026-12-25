@@ -1,0 +1,63 @@
+import type { Lab } from '../engine/color.ts'
+import type { BriefId, CriterionId, Grade, Status } from '../engine/types.ts'
+
+export type Said = { text: string; claims: string[] }
+export type Level = 'composition' | 'process' | 'in vitro' | 'animal' | 'human' | 'regulatory' | 'market' | 'history' | 'sensory'
+export type Claim = { source: string; quote: string; at: string; level: Level }
+export type Source = { type: string; ref: string; read: 'full text' | 'abstract' | 'page'; title: string; year: number | null; url: string; by?: string; where?: string; doi?: string; retracted?: boolean }
+export type Measurement = { id: string; what: string; nutrient?: string; form: string; subject: 'whole food' | 'extract' | 'finished serving'; min: number | null; max: number | null; typical: number | null; unit: string; basis: string; as?: string; n?: string; method: string | null; year: number | null; converted?: string; claims: string[] }
+export type Note = Said & { subject: string; level: string }
+export type Trial = { subject: string; controlled: boolean; design: string; n: number | null; population: string; dose: string; duration: string; outcome: string; result: 'favorable' | 'null' | 'mixed' | 'adverse'; text: string; claims: string[] }
+export type Judged = Said & { grade: Grade | null }
+export type BriefNote = { form: string; job: string; use: Said & { amount: number | null; basis: string }; function: Judged; stability: Judged; handling: Judged; objection: Said; alternative: string; pilot: string }
+export type ColorPoint = { pH: number; lab: Lab; in: string; claim: string }
+/** Published CIELAB readings of one pigment against acidity. The page may draw between them, but must say when it does. */
+export type ColorSeries = {
+  title: string; lead: string; from: number; to: number; start: number; land: number
+  media: Record<string, { label: string; detail: string }>
+  points: ColorPoint[]; drinks: { label: string; pH: number; claim: string }[]
+  odd?: { pH: number; text: string }[]; agree?: Said
+  light?: { pH: number; covered: number; lit: number; text: string; claims: string[] }
+  life?: { lo: number; hi: number; text: string; claims: string[] }
+  warning: string
+}
+export type Mark = { grams: number; kind: 'rule' | 'panel' | 'trial' | 'process'; label: string; text: string; claims: string[] }
+/** How the finished product would look. `drawn` means nobody has measured or described it, so the color is ours. */
+export type Look = { hex?: string; pH?: number; word: string; basis: 'measured' | 'reported' | 'drawn'; text: string; claims: string[] }
+export type BenchItem = { id: string; nutrient: string; what: string; unit: string; low: number; high: number; lowDV: number; highDV: number }
+export type BenchData = { items: BenchItem[]; marks: Mark[]; look: Look | null }
+export type Exhibit = {
+  id: string; common: string; scientific: string; family: string; foodPart: string
+  hook: Said; summary: Said
+  otherNames: { name: string; where: string; claims: string[] }[]
+  forms: { id: string; label: string; claims: string[] }[]
+  places: (Said & { place: string; lat: number; lon: number; kind: string })[]
+  tradition: (Said & { place: string })[]
+  compounds: { name: string; job: string; signature: boolean; claims: string[]; shape?: string }[]
+  measurements: Measurement[]
+  behavior: Record<'color' | 'taste' | 'solubility' | 'stability' | 'processing', Note[]>
+  human: Trial[]; noHumanEvidence: { text: string; search: string; hits: number; date: string } | null
+  safety: (Said & { topic: string; severity: 'note' | 'watch' | 'limit' | 'stop' })[]
+  regulatory: (Said & { market: string; form: string; use: string; status: Status; cite: string; briefs: BriefId[] })[]
+  supply: Said[]
+  briefs: Partial<Record<BriefId, BriefNote | null>> & { notes?: Record<string, string> }
+  unknowns: { text: string; settle: string }[]
+  claims: Record<string, Claim>; sources: Record<string, Source>
+  /** One sentence per score, from the raters or from the published rule that computed it. */
+  why: Partial<Record<BriefId, Partial<Record<CriterionId, string>>>>
+  /** Nutrients per serving, doses the evidence speaks about, and the look of the product. */
+  bench: Partial<Record<BriefId, BenchData>>
+  review: { date: string; claimsChecked: number; sourcesOpened: number; changes: { field: string; was: string; now: string; why: string; severity: string }[]; missed: Said[]; doubt: string; verdict: string } | null
+  redTeam?: { brief: BriefId; text: string; answer: string }[]
+  /** Measured pigment color, when a reviewed series exists. */
+  color?: ColorSeries
+  first?: { year: number; place: string; collector: string; herbarium: string; url: string; note?: string } | null
+}
+
+const files = import.meta.glob<{ default: Exhibit }>('./plants/*.json'), held = new Map<string, Promise<Exhibit>>()
+/** Each exhibit is its own file, fetched when a visitor walks up to it. */
+export function loadPlant(id: string): Promise<Exhibit> {
+  const f = files[`./plants/${id}.json`]
+  if (!held.has(id)) held.set(id, f ? f().then((m) => m.default) : Promise.reject(new Error(`No record for ${id}`)))
+  return held.get(id)!
+}

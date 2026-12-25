@@ -1,0 +1,924 @@
+{
+ "checked": "2026-12-25",
+ "sources": {
+  "10.1016/j.jaridenv.2012.12.010": {
+   "title": "Where are the young baobabs? Factors affecting regeneration of Adansonia digitata L. in a communally managed region of southern Africa",
+   "by": "Venter SM and Witkowski ETF",
+   "where": "Journal of arid environments.",
+   "year": 2013,
+   "url": "https://doi.org/10.1016/j.jaridenv.2012.12.010",
+   "type": "journal",
+   "doi": "10.1016/j.jaridenv.2012.12.010"
+  },
+  "10.1155/2022/2577222": {
+   "title": "Microbial Contamination and Occurrence of Aflatoxins in Processed Baobab Products in Kenya",
+   "by": "James M and others",
+   "where": "International journal of food science",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8896946/",
+   "type": "journal",
+   "doi": "10.1155/2022/2577222",
+   "pmid": "35252436",
+   "pmcid": "PMC8896946"
+  },
+  "18024588": {
+   "title": "Chemical and archaeological evidence for the earliest cacao beverages",
+   "by": "Henderson JS and others",
+   "where": "Proceedings of the National Academy of Sciences of the United States of America",
+   "year": 2007,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2141886/",
+   "type": "journal",
+   "doi": "10.1073/pnas.0708815104",
+   "pmid": "18024588",
+   "pmcid": "PMC2141886"
+  },
+  "24630646": {
+   "title": "Development of a locally sustainable functional food based on mutandabota, a traditional food in southern Africa",
+   "by": "Mpofu A and others",
+   "where": "Journal of dairy science",
+   "year": 2014,
+   "url": "https://doi.org/10.3168/jds.2013-7593",
+   "type": "journal",
+   "doi": "10.3168/jds.2013-7593",
+   "pmid": "24630646"
+  },
+  "26612114": {
+   "title": "White bread enriched with polyphenol extracts shows no effect on glycemic response or satiety, yet may increase postprandial insulin economy in healthy participants",
+   "by": "Coe S and Ryan L",
+   "where": "Nutrition research (New York, N.Y.)",
+   "year": 2016,
+   "url": "https://doi.org/10.1016/j.nutres.2015.10.007",
+   "type": "journal",
+   "doi": "10.1016/j.nutres.2015.10.007",
+   "pmid": "26612114"
+  },
+  "31882114": {
+   "title": "The impact of fermentation on the distribution of cadmium in cacao beans",
+   "by": "Vanderschueren R and others",
+   "where": "Food research international (Ottawa, Ont.)",
+   "year": 2020,
+   "url": "https://doi.org/10.1016/j.foodres.2019.108743",
+   "type": "journal",
+   "doi": "10.1016/j.foodres.2019.108743",
+   "pmid": "31882114"
+  },
+  "39054350": {
+   "title": "Mapping every adult baobab (Adansonia digitata L.) across the Sahel and relationships to rural livelihoods",
+   "by": "Huang K and others",
+   "where": "Nature ecology & evolution",
+   "year": 2024,
+   "url": "https://doi.org/10.1038/s41559-024-02483-9",
+   "type": "journal",
+   "doi": "10.1038/s41559-024-02483-9",
+   "pmid": "39054350"
+  },
+  "39879753": {
+   "title": "Multivariate analysis to evaluate the storage time of cocoa honey (Theobroma cacao L.) processed by pasteurization and high intensity ultrasound",
+   "by": "Nascimento MB and others",
+   "where": "Food chemistry",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.foodchem.2025.143057",
+   "type": "journal",
+   "doi": "10.1016/j.foodchem.2025.143057",
+   "pmid": "39879753"
+  },
+  "39967153": {
+   "title": "Food-related properties and composition of cocoa honey (Theobroma cacao L.): An integrated investigation",
+   "by": "Rocha GHAM and others",
+   "where": "Food research international (Ottawa, Ont.)",
+   "year": 2025,
+   "url": "https://doi.org/10.1016/j.foodres.2025.115694",
+   "type": "journal",
+   "doi": "10.1016/j.foodres.2025.115694",
+   "pmid": "39967153"
+  },
+  "41172034": {
+   "title": "Glycemic index determination of Cacao fruit pulp - an edible by-product in cocoa bean production",
+   "by": "Jenkins AL and others",
+   "where": "Nutrition and health",
+   "year": 2026,
+   "url": "https://doi.org/10.1177/02601060251388203",
+   "type": "journal",
+   "doi": "10.1177/02601060251388203",
+   "pmid": "41172034"
+  },
+  "9827122": {
+   "title": "[A baobab solution for the prevention and treatment of acute dehydration in infantile diarrhea]",
+   "by": "Tal-Dia A and others",
+   "where": "Dakar medical",
+   "year": 1997,
+   "url": "https://pubmed.ncbi.nlm.nih.gov/9827122/",
+   "type": "journal",
+   "pmid": "9827122"
+  },
+  "PMC10137818": {
+   "title": "Phytochemical-Rich Colored Noodles Fortified with an Aqueous Extract of Clitoria ternatea Flowers",
+   "by": "Shiau SY and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10137818/",
+   "type": "journal",
+   "doi": "10.3390/foods12081686",
+   "pmid": "37107480",
+   "pmcid": "PMC10137818"
+  },
+  "PMC10341204": {
+   "title": "Profile of Bioactive Components of Cocoa (Theobroma cacao L.) By-Products from Ecuador and Evaluation of Their Antioxidant Activity",
+   "by": "Llerena W and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10341204/",
+   "type": "journal",
+   "doi": "10.3390/foods12132583",
+   "pmid": "37444322",
+   "pmcid": "PMC10341204"
+  },
+  "PMC10382628": {
+   "title": "Thermal stabilisation of cocoa fruit pulp - Effects on sensory properties, colour and microbiological stability",
+   "by": "Bickel Haase T and others",
+   "where": "Current research in food science",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10382628/",
+   "type": "journal",
+   "doi": "10.1016/j.crfs.2023.100549",
+   "pmid": "37522133",
+   "pmcid": "PMC10382628"
+  },
+  "PMC10706483": {
+   "title": "Atomization of Cocoa Honey Using Whey Protein Isolate to Produce a Dry Formulation with Improved Shelf Life for Industrial Application",
+   "by": "Guirlanda CP and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10706483/",
+   "type": "journal",
+   "doi": "10.3390/foods12234269",
+   "pmid": "38231713",
+   "pmcid": "PMC10706483"
+  },
+  "PMC10847470": {
+   "title": "Agromorphological traits dataset of butterfly pea accessions from Thailand, Indonesia, and Brazil",
+   "by": "Mustapa MB and others",
+   "where": "Data in brief",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10847470/",
+   "type": "journal",
+   "doi": "10.1016/j.dib.2024.110079",
+   "pmid": "38328282",
+   "pmcid": "PMC10847470"
+  },
+  "PMC10909533": {
+   "title": "Socio-ecological benefits of fine-flavor cacao in its center of origin",
+   "by": "Tscharntke T and others",
+   "where": "Conservation letters",
+   "year": 2023,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10909533/",
+   "type": "journal",
+   "doi": "10.1111/conl.12936",
+   "pmid": "38440357",
+   "pmcid": "PMC10909533"
+  },
+  "PMC11132982": {
+   "title": "Valorization of cocoa pod side streams improves nutritional and sustainability aspects of chocolate",
+   "by": "Mishra K and others",
+   "where": "Nature food",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11132982/",
+   "type": "journal",
+   "doi": "10.1038/s43016-024-00967-2",
+   "pmid": "38773278",
+   "pmcid": "PMC11132982"
+  },
+  "PMC11243235": {
+   "title": "Optimization of HS-SPME/GC-MS Method for Determining Volatile Organic Compounds and Sensory Profile in Cocoa Honey from Different Cocoa Varieties (Theobroma cacao L.)",
+   "by": "Nascimento MB and others",
+   "where": "Molecules (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11243235/",
+   "type": "journal",
+   "doi": "10.3390/molecules29133194",
+   "pmid": "38999146",
+   "pmcid": "PMC11243235"
+  },
+  "PMC11354155": {
+   "title": "Influences of Depulping, Pod Storage and Fermentation Time on Fermentation Dynamics and Quality of Ghanaian Cocoa",
+   "by": "Streule S and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11354155/",
+   "type": "journal",
+   "doi": "10.3390/foods13162590",
+   "pmid": "39200517",
+   "pmcid": "PMC11354155"
+  },
+  "PMC11430954": {
+   "title": "Cookies Fortified with Clitoria ternatea Butterfly Pea Flower Petals: Antioxidant Capacity, Nutritional Composition, and Sensory Profile",
+   "by": "Multisona RR and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11430954/",
+   "type": "journal",
+   "doi": "10.3390/foods13182924",
+   "pmid": "39335853",
+   "pmcid": "PMC11430954"
+  },
+  "PMC11596579": {
+   "title": "Extraction of Bioactive Phenolics from Various Anthocyanin-Rich Plant Materials and Comparison of Their Heat Stability",
+   "by": "Yu Y and others",
+   "where": "Molecules (Basel, Switzerland)",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11596579/",
+   "type": "journal",
+   "doi": "10.3390/molecules29225256",
+   "pmid": "39598646",
+   "pmcid": "PMC11596579"
+  },
+  "PMC11699579": {
+   "title": "Evaluation of Fermented Goat Milk Quality Lactobacillus plantarum SNT13 Enhanced with Clitoria ternatea Flower Extract and Stingless Bee Honey (Heterotrigona itama)",
+   "by": "Melia S and others",
+   "where": "Preventive nutrition and food science",
+   "year": 2024,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11699579/",
+   "type": "journal",
+   "doi": "10.3746/pnf.2024.29.4.546",
+   "pmid": "39759807",
+   "pmcid": "PMC11699579"
+  },
+  "PMC12115207": {
+   "title": "Enhancing the Sensory Quality, Stability, and Shelf Life of Baobab Fruit Pulp Drinks: The Role of Hydrocolloids",
+   "by": "Muhammad AI and others",
+   "where": "Polymers",
+   "year": 2025,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12115207/",
+   "type": "journal",
+   "doi": "10.3390/polym17101396",
+   "pmid": "40430692",
+   "pmcid": "PMC12115207"
+  },
+  "PMC12203411": {
+   "title": "Potential Applications of Zingiber officinale, Clitoria ternatea, and Coccinia grandis for Enhancing the Functionality of Set Yogurts",
+   "by": "Jayaweera Y and others",
+   "where": "Food science & nutrition",
+   "year": 2025,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12203411/",
+   "type": "journal",
+   "doi": "10.1002/fsn3.70475",
+   "pmid": "40585492",
+   "pmcid": "PMC12203411"
+  },
+  "PMC12609804": {
+   "title": "Clitoria ternatea: Perspectives on Its Application in Foods and Potential Health Benefits",
+   "by": "Maia NMA and others",
+   "where": "Plants (Basel, Switzerland)",
+   "year": 2025,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12609804/",
+   "type": "review",
+   "doi": "10.3390/plants14213322",
+   "pmid": "41225871",
+   "pmcid": "PMC12609804"
+  },
+  "PMC13180236": {
+   "title": "A clinical study on Clitoria ternatea tea therapy to manage diabetic distress in people with type 2 diabetes",
+   "by": "Mani V and others",
+   "where": "Avicenna journal of phytomedicine",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13180236/",
+   "type": "journal",
+   "doi": "10.22038/ajp.2025.26573",
+   "pmid": "42153010",
+   "pmcid": "PMC13180236"
+  },
+  "PMC13216991": {
+   "title": "Cocoa Honey (Theobroma cacao L.): A Promising Byproduct for Industrial Applications",
+   "by": "Nascimento MB and others",
+   "where": "ACS omega",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13216991/",
+   "type": "review",
+   "doi": "10.1021/acsomega.6c01229",
+   "pmid": "42222803",
+   "pmcid": "PMC13216991"
+  },
+  "PMC13565043": {
+   "title": "Effects of Partial Pulp Removal on Microbial Dynamics and Metabolite Profiles During On-Farm Cocoa Fermentation",
+   "by": "Chagas-Junior GCA and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13565043/",
+   "type": "journal",
+   "doi": "10.3390/foods15172976",
+   "pmid": "42737219",
+   "pmcid": "PMC13565043"
+  },
+  "PMC13670318": {
+   "title": "Compositional and Metabolomic Characterization of Major On-Farm Side Streams and Derived Products of Industrial Fine-Flavor Cocoa Processing",
+   "by": "Burgos-Toro D and others",
+   "where": "ACS omega",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13670318/",
+   "type": "journal",
+   "pmcid": "PMC13670318"
+  },
+  "PMC13807513": {
+   "title": "Clitoria ternatea L.: Ethnopharmacology, Phytochemistry, Pharmacological Activities and Toxicological Evaluation",
+   "by": "Osdaña JY and others",
+   "where": "Pharmaceuticals (Basel, Switzerland)",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13807513/",
+   "type": "review",
+   "doi": "10.3390/ph19111797",
+   "pmid": "43093381",
+   "pmcid": "PMC13807513"
+  },
+  "PMC13862995": {
+   "title": "Consumer Perception of Natural and Synthetic Colorants: Insights From a Mocktail Consumer Test",
+   "by": "Graham W and others",
+   "where": "Journal of food science",
+   "year": 2026,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13862995/",
+   "type": "journal",
+   "doi": "10.1111/1750-3841.71672",
+   "pmid": "43177878",
+   "pmcid": "PMC13862995"
+  },
+  "PMC4808596": {
+   "title": "The pH of beverages in the United States",
+   "by": "Reddy A and others",
+   "where": "Journal of the American Dental Association (1939)",
+   "year": 2016,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4808596/",
+   "type": "journal",
+   "doi": "10.1016/j.adaj.2015.10.019",
+   "pmid": "26653863",
+   "pmcid": "PMC4808596",
+   "updates": [
+    "erratum (10.1016/j.adaj.2016.08.021)"
+   ]
+  },
+  "PMC5694876": {
+   "title": "Nutritional variation in baobab (Adansonia digitata L.) fruit pulp and seeds based on Africa geographical regions",
+   "by": "Muthai KU and others",
+   "where": "Food science & nutrition",
+   "year": 2017,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5694876/",
+   "type": "journal",
+   "doi": "10.1002/fsn3.502",
+   "pmid": "29188039",
+   "pmcid": "PMC5694876"
+  },
+  "PMC5759795": {
+   "title": "Acute effect of Clitoria ternatea flower beverage on glycemic response and antioxidant capacity in healthy subjects: a randomized crossover trial",
+   "by": "Chusak C and others",
+   "where": "BMC complementary and alternative medicine",
+   "year": 2018,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5759795/",
+   "type": "journal",
+   "doi": "10.1186/s12906-017-2075-7",
+   "pmid": "29310631",
+   "pmcid": "PMC5759795"
+  },
+  "PMC6315902": {
+   "title": "Flavanol-Rich Cacao Mucilage Juice Enhances Recovery of Power but Not Strength from Intensive Exercise in Healthy, Young Men",
+   "by": "Morgan PT and others",
+   "where": "Sports (Basel, Switzerland)",
+   "year": 2018,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6315902/",
+   "type": "journal",
+   "doi": "10.3390/sports6040159",
+   "pmid": "30487411",
+   "pmcid": "PMC6315902"
+  },
+  "PMC6441749": {
+   "title": "Physical properties and consumer acceptance of maize-baobab snacks",
+   "by": "Netshishivhe M and others",
+   "where": "Heliyon",
+   "year": 2019,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6441749/",
+   "type": "journal",
+   "doi": "10.1016/j.heliyon.2019.e01381",
+   "pmid": "30976674",
+   "pmcid": "PMC6441749"
+  },
+  "PMC6545798": {
+   "title": "A Commercial Potential Blue Pea (Clitoria ternatea L.) Flower Extract Incorporated Beverage Having Functional Properties",
+   "by": "Lakshan SAT and others",
+   "where": "Evidence-based complementary and alternative medicine : eCAM",
+   "year": 2019,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6545798/",
+   "type": "journal",
+   "doi": "10.1155/2019/2916914",
+   "pmid": "31236123",
+   "pmcid": "PMC6545798"
+  },
+  "PMC6546959": {
+   "title": "Butterfly Pea (Clitoria ternatea), a Cyclotide-Bearing Plant With Applications in Agriculture and Medicine",
+   "by": "Oguis GK and others",
+   "where": "Frontiers in plant science",
+   "year": 2019,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6546959/",
+   "type": "review",
+   "doi": "10.3389/fpls.2019.00645",
+   "pmid": "31191573",
+   "pmcid": "PMC6546959"
+  },
+  "PMC7470475": {
+   "title": "Optimum Extraction Condition of Clitorea ternatea Flower on Antioxidant Activities, Total Phenolic, Total Flavonoid and Total Anthocyanin Contents",
+   "by": "Jaafar NF and others",
+   "where": "Tropical life sciences research",
+   "year": 2020,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7470475/",
+   "type": "journal",
+   "doi": "10.21315/tlsr2020.31.2.1",
+   "pmid": "32922666",
+   "pmcid": "PMC7470475"
+  },
+  "PMC8065946": {
+   "title": "Nutritional and Rheological Characteristics of Composite Flour Substituted with Baobab (Adansonia digitata L.) Pulp Flour for Cake Manufacturing and Organoleptic Properties of Their Prepared Cakes",
+   "by": "Barakat H",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8065946/",
+   "type": "journal",
+   "doi": "10.3390/foods10040716",
+   "pmid": "33801774",
+   "pmcid": "PMC8065946"
+  },
+  "PMC8275536": {
+   "title": "Can the supplementary consumption of baobab (Adansonia digitata L.) fruit pulp improve the hemoglobin levels and iron status of schoolchildren in Kenya? Findings of a randomized controlled intervention trial",
+   "by": "Evang EC and others",
+   "where": "European journal of nutrition",
+   "year": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8275536/",
+   "type": "journal",
+   "doi": "10.1007/s00394-020-02447-2",
+   "pmid": "33355689",
+   "pmcid": "PMC8275536"
+  },
+  "PMC8533577": {
+   "title": "Clitoria ternatea Flower Extract Attenuates Postprandial Lipemia and Increases Plasma Antioxidant Status Responses to a High-Fat Meal Challenge in Overweight and Obese Participants",
+   "by": "Thilavech T and others",
+   "where": "Biology",
+   "year": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8533577/",
+   "type": "journal",
+   "doi": "10.3390/biology10100975",
+   "pmid": "34681074",
+   "pmcid": "PMC8533577"
+  },
+  "PMC8622631": {
+   "title": "Spectral Characteristic, Storage Stability and Antioxidant Properties of Anthocyanin Extracts from Flowers of Butterfly Pea (Clitoria ternatea L.)",
+   "by": "Fu X and others",
+   "where": "Molecules (Basel, Switzerland)",
+   "year": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8622631/",
+   "type": "journal",
+   "doi": "10.3390/molecules26227000",
+   "pmid": "34834097",
+   "pmcid": "PMC8622631"
+  },
+  "PMC8704363": {
+   "title": "Aroma Properties of Cocoa Fruit Pulp from Different Origins",
+   "by": "Bickel Haase T and others",
+   "where": "Molecules (Basel, Switzerland)",
+   "year": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8704363/",
+   "type": "journal",
+   "doi": "10.3390/molecules26247618",
+   "pmid": "34946695",
+   "pmcid": "PMC8704363"
+  },
+  "PMC8718764": {
+   "title": "Anthocyanins From Clitoria ternatea Flower: Biosynthesis, Extraction, Stability, Antioxidant Activity, and Applications",
+   "by": "Vidana Gamage GC and others",
+   "where": "Frontiers in plant science",
+   "year": 2021,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8718764/",
+   "type": "review",
+   "doi": "10.3389/fpls.2021.792303",
+   "pmid": "34975979",
+   "pmcid": "PMC8718764"
+  },
+  "PMC8778021": {
+   "title": "Adansonia digitata L. (Baobab Fruit) Effect on Postprandial Glycemia in Healthy Adults: A Randomized Controlled Trial",
+   "by": "Rita K and others",
+   "where": "Nutrients",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8778021/",
+   "type": "journal",
+   "doi": "10.3390/nu14020398",
+   "pmid": "35057579",
+   "pmcid": "PMC8778021"
+  },
+  "PMC9079165": {
+   "title": "Evaluation of functional attributes and storage stability of novel juice blends from baobab, pineapple, and black-plum fruits",
+   "by": "Adedokun TO and others",
+   "where": "Heliyon",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9079165/",
+   "type": "journal",
+   "doi": "10.1016/j.heliyon.2022.e09340",
+   "pmid": "35540929",
+   "pmcid": "PMC9079165"
+  },
+  "PMC9254743": {
+   "title": "Mass Balance and Compositional Analysis of Biomass Outputs from Cacao Fruits",
+   "by": "Vergara-Mendoza M and others",
+   "where": "Molecules (Basel, Switzerland)",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9254743/",
+   "type": "journal",
+   "doi": "10.3390/molecules27123717",
+   "pmid": "35744842",
+   "pmcid": "PMC9254743"
+  },
+  "PMC9460372": {
+   "title": "Nutritional Properties of Baobab Pulp from Different Angolan Origins",
+   "by": "Monteiro S and others",
+   "where": "Plants (Basel, Switzerland)",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9460372/",
+   "type": "journal",
+   "doi": "10.3390/plants11172272",
+   "pmid": "36079651",
+   "pmcid": "PMC9460372"
+  },
+  "PMC9657694": {
+   "title": "Butterfly Pea Flower as a Novel Ingredient to Produce Antioxidant-Enriched Yellow Pea-Based Breakfast Cereals",
+   "by": "Singh R and others",
+   "where": "Foods (Basel, Switzerland)",
+   "year": 2022,
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9657694/",
+   "type": "journal",
+   "doi": "10.3390/foods11213447",
+   "pmid": "36360061",
+   "pmcid": "PMC9657694"
+  },
+  "cfr:21/101.9": {
+   "title": "21 CFR 101.9 Nutrition labeling of food",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.ecfr.gov/current/title-21/section-101.9",
+   "type": "regulation"
+  },
+  "cfr:21/120.24": {
+   "title": "21 CFR 120.24, Process controls (juice HACCP)",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.ecfr.gov/current/title-21/section-120.24",
+   "type": "regulation"
+  },
+  "cfr:21/73.69": {
+   "title": "21 CFR 73.69 Butterfly pea flower extract",
+   "by": "",
+   "where": "",
+   "year": 2025,
+   "url": "https://www.ecfr.gov/current/title-21/section-73.69",
+   "type": "regulation"
+  },
+  "grn:273": {
+   "title": "GRAS Notice Inventory, GRN No. 273: Baobab dried fruit pulp",
+   "by": "",
+   "where": "",
+   "year": 2009,
+   "url": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=273",
+   "type": "agency"
+  },
+  "grn:947": {
+   "title": "GRAS Notice 947, cacao pulp and cacao fruit juice concentrate: inventory entry and FDA response letter",
+   "by": "",
+   "where": "",
+   "year": 2021,
+   "url": "https://www.hfpappexternal.fda.gov/scripts/fdcc/index.cfm?set=GRASNotices&id=947",
+   "type": "agency"
+  },
+  "https://adaderana.lk/news/116826": {
+   "title": "The 'magical' blue flower changing farmers' fortunes in India",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://adaderana.lk/news/116826",
+   "type": "web"
+  },
+  "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627": {
+   "title": "Investigation of the Bioactive Properties and In vitro Bioaccessibility of Functional Butterfly Pea Flower (Clitoria ternatea L.) Beverages Produced by Ultrasound-Assisted Extraction and Infusion Methods",
+   "by": "",
+   "where": "",
+   "year": 2025,
+   "url": "https://agrifoodscience.com/index.php/TURJAF/article/download/7456/3627",
+   "type": "journal"
+  },
+  "https://api.crossref.org/works/10.1093/ijfood/vvaf249": {
+   "title": "Comparative effects of thermal pasteurisation and high-pressure processing on the quality-related properties of cocoa honey under refrigerated conditions",
+   "by": "",
+   "where": "",
+   "year": 2025,
+   "url": "https://api.crossref.org/works/10.1093/ijfood/vvaf249",
+   "type": "journal"
+  },
+  "https://api.gbif.org/v1/species/207047639": {
+   "title": "Clitoria ternatea L. in the World Checklist of Vascular Plants, Royal Botanic Gardens, Kew (served by GBIF)",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://api.gbif.org/v1/species/207047639",
+   "type": "dataset"
+  },
+  "https://baobab-supply.blogspot.com/2010_03_12_archive.html": {
+   "title": "FDA response letter to PhytoTrade Africa on GRN 273, 25 July 2009 (reprinted by a baobab seller)",
+   "by": "",
+   "where": "",
+   "year": 2010,
+   "url": "https://baobab-supply.blogspot.com/2010_03_12_archive.html",
+   "type": "web"
+  },
+  "https://doaj.org/api/search/articles/doi:10.1016/j.sciaf.2018.e00002": {
+   "title": "Effect of fortification with baobab (Adansonia digitata L.) pulp flour on sensorial acceptability and nutrient composition of rice cookies",
+   "by": "",
+   "where": "",
+   "year": 2018,
+   "url": "https://doaj.org/api/search/articles/doi:10.1016/j.sciaf.2018.e00002",
+   "type": "journal"
+  },
+  "https://doaj.org/api/search/articles/doi:10.1016/j.sciaf.2019.e00215": {
+   "title": "Formulation, nutritional and sensory evaluation of baobab based ready-to-eat sorghum and cowpea blend snack bars",
+   "by": "",
+   "where": "",
+   "year": 2020,
+   "url": "https://doaj.org/api/search/articles/doi:10.1016/j.sciaf.2019.e00215",
+   "type": "journal"
+  },
+  "https://etheses.whiterose.ac.uk/16032/1/Leeds%20Thesis%20DAVID%20TEMBO%20FINAL%20%281%29.pdf": {
+   "title": "Optimisation of Baobab (Adansonia digitata) fruit processing and handling techniques for increased human nutrition and commercialisation in Malawi",
+   "by": "",
+   "where": "",
+   "year": 2016,
+   "url": "https://etheses.whiterose.ac.uk/16032/1/Leeds%20Thesis%20DAVID%20TEMBO%20FINAL%20%281%29.pdf",
+   "type": "book"
+  },
+  "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0206": {
+   "title": "Commission Implementing Regulation (EU) 2020/206 on fruit pulp, pulp juice and concentrated pulp juice from Theobroma cacao L.",
+   "by": "",
+   "where": "",
+   "year": 2020,
+   "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=CELEX:32020R0206",
+   "type": "regulation"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11354155&rettype=xml": {
+   "title": "Acknowledgments of the 2024 Ghana depulping study (PMC11354155, article XML)",
+   "by": "",
+   "where": "",
+   "year": 2024,
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=11354155&rettype=xml",
+   "type": "journal"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6315902&rettype=xml": {
+   "title": "Funding statement of the 2018 cacao mucilage juice trial (PMC6315902, article XML)",
+   "by": "",
+   "where": "",
+   "year": 2018,
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=6315902&rettype=xml",
+   "type": "journal"
+  },
+  "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41172034&retmode=xml": {
+   "title": "Competing interests of the 2026 glycemic index study (PubMed 41172034, record XML)",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pubmed&id=41172034&retmode=xml",
+   "type": "journal"
+  },
+  "https://fdc.nal.usda.gov/portal-data/external/167806": {
+   "title": "USDA FoodData Central, SR Legacy, Baobab powder, FDC ID 167806",
+   "by": "",
+   "where": "",
+   "year": 2019,
+   "url": "https://fdc.nal.usda.gov/portal-data/external/167806",
+   "type": "dataset"
+  },
+  "https://food.ec.europa.eu/food-safety/novel-food/decisions-terminating-procedure_en": {
+   "title": "European Commission: Decisions terminating the novel food procedure",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://food.ec.europa.eu/food-safety/novel-food/decisions-terminating-procedure_en",
+   "type": "agency"
+  },
+  "https://inchem.org/documents/jecfa/jecmono/v1056je01.pdf": {
+   "title": "Evaluation of certain food additives: ninety-ninth report of the Joint FAO/WHO Expert Committee on Food Additives (WHO Technical Report Series 1056)",
+   "by": "",
+   "where": "",
+   "year": 2024,
+   "url": "https://inchem.org/documents/jecfa/jecmono/v1056je01.pdf",
+   "type": "agency"
+  },
+  "https://iris.who.int/server/api/core/bitstreams/568e500a-1c0d-48ca-b5ae-ad816d449c23/content": {
+   "title": "Safety evaluation of certain food additives: prepared by the ninety-ninth meeting of JECFA (WHO Food Additives Series 90)",
+   "by": "",
+   "where": "",
+   "year": 2024,
+   "url": "https://iris.who.int/server/api/core/bitstreams/568e500a-1c0d-48ca-b5ae-ad816d449c23/content",
+   "type": "agency"
+  },
+  "https://jarts.info/index.php/jarts/article/download/20191030732/974": {
+   "title": "A value chain analysis of baobab (Adansonia digitata L.) products in Eastern and Coastal Kenya",
+   "by": "",
+   "where": "",
+   "year": 2019,
+   "url": "https://jarts.info/index.php/jarts/article/download/20191030732/974",
+   "type": "journal"
+  },
+  "https://journal.trunojoyo.ac.id/agrointek/article/download/13033/pdf": {
+   "title": "Pemanfaatan ekstrak bunga telang (Clitoria ternatea Linn) sebagai pewarna alami pada minuman bersoda",
+   "by": "",
+   "where": "",
+   "year": 2022,
+   "url": "https://journal.trunojoyo.ac.id/agrointek/article/download/13033/pdf",
+   "type": "journal"
+  },
+  "https://li01.tci-thaijo.org/index.php/fabjournal/article/download/77397/62086/185486": {
+   "title": "Effects of pH and anthocyanin concentration on color and antioxidant activity of Clitoria ternatea extract",
+   "by": "",
+   "where": "",
+   "year": 2014,
+   "url": "https://li01.tci-thaijo.org/index.php/fabjournal/article/download/77397/62086/185486",
+   "type": "journal"
+  },
+  "https://oehha.ca.gov/media/downloads/proposition-65/safeharborlist032521.pdf": {
+   "title": "Proposition 65 No Significant Risk Levels (NSRLs) for Carcinogens and Maximum Allowable Dose Levels (MADLs) for Chemicals Causing Reproductive Toxicity",
+   "by": "",
+   "where": "",
+   "year": 2021,
+   "url": "https://oehha.ca.gov/media/downloads/proposition-65/safeharborlist032521.pdf",
+   "type": "agency"
+  },
+  "https://radar.brookes.ac.uk/radar/file/13534d42-8231-4368-9861-1b45f806daf7/1/garvey2017acute.pdf": {
+   "title": "The acute effects of baobab fruit (Adansonia digitata) on satiety in healthy adults (accepted manuscript)",
+   "by": "",
+   "where": "",
+   "year": 2017,
+   "url": "https://radar.brookes.ac.uk/radar/file/13534d42-8231-4368-9861-1b45f806daf7/1/garvey2017acute.pdf",
+   "type": "journal"
+  },
+  "https://radar.brookes.ac.uk/radar/file/af685b2c-e480-4d7f-95e7-6a8502faf62c/1/coe2014role.pdf": {
+   "title": "The role of polyphenols, extracted from plants, on starch digestion, glycaemic response and satiety (PhD thesis)",
+   "by": "",
+   "where": "",
+   "year": 2014,
+   "url": "https://radar.brookes.ac.uk/radar/file/af685b2c-e480-4d7f-95e7-6a8502faf62c/1/coe2014role.pdf",
+   "type": "book"
+  },
+  "https://so04.tci-thaijo.org/index.php/kkbsjournal/article/download/284042/193412": {
+   "title": "From Green Calyces to Market Value: A Qualitative Analysis in Butterfly-Pea Supply Chain among Thai Small and Medium Enterprises",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://so04.tci-thaijo.org/index.php/kkbsjournal/article/download/284042/193412",
+   "type": "journal"
+  },
+  "https://static1.squarespace.com/static/6a4f6517555a6432af412c10/t/6a5c83650a13915c9c719de3/1784447845917/%2811%29+FR-2024-087+Marpaung.pdf": {
+   "title": "Unpredictable half-life of color in butterfly pea (Clitoria ternatea L.) flower extract",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://static1.squarespace.com/static/6a4f6517555a6432af412c10/t/6a5c83650a13915c9c719de3/1784447845917/%2811%29+FR-2024-087+Marpaung.pdf",
+   "type": "journal"
+  },
+  "https://thecocoapost.com/koa-inaugurates-africas-largest-cocoa-fruit-factory-in-ghana": {
+   "title": "Koa inaugurates Africa's largest cocoa fruit factory in Ghana",
+   "by": "",
+   "where": "",
+   "year": 2023,
+   "url": "https://thecocoapost.com/koa-inaugurates-africas-largest-cocoa-fruit-factory-in-ghana",
+   "type": "web"
+  },
+  "https://www.abiosa.org/about-biotrade/species-profiles/10": {
+   "title": "ABioSA species profile: Baobab (Adansonia digitata)",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.abiosa.org/about-biotrade/species-profiles/10",
+   "type": "web"
+  },
+  "https://www.ccsenet.org/journal/index.php/jfr/article/download/54778/29236": {
+   "title": "Evaluation of Nutritional and Sensory Properties of Cocoa Pulp Beverage Supplemented with Pineapple Juice",
+   "by": "",
+   "where": "",
+   "year": 2015,
+   "url": "https://www.ccsenet.org/journal/index.php/jfr/article/download/54778/29236",
+   "type": "journal"
+  },
+  "https://www.civilbeat.org/2021/12/the-key-to-hawaiis-cacao-industry-is-not-just-chocolate/": {
+   "title": "The Key To Hawaii's Cacao Industry Is Not Just Chocolate",
+   "by": "",
+   "where": "",
+   "year": 2021,
+   "url": "https://www.civilbeat.org/2021/12/the-key-to-hawaiis-cacao-industry-is-not-just-chocolate/",
+   "type": "web"
+  },
+  "https://www.eurannallergyimm.com/wp-content/uploads/2019/11/Martini.pdf": {
+   "title": "Anaphylaxis to baobab fruit: the paradox of \"natural healthy food\"",
+   "by": "",
+   "where": "",
+   "year": 2019,
+   "url": "https://www.eurannallergyimm.com/wp-content/uploads/2019/11/Martini.pdf",
+   "type": "journal"
+  },
+  "https://www.fda.gov/media/147707/download": {
+   "title": "GRAS Conclusion for the Use of Cacao Pulp, Juice and Concentrate in Select Foods (GRN 947, as filed by CABOSSE Naturals NV)",
+   "by": "",
+   "where": "",
+   "year": 2020,
+   "url": "https://www.fda.gov/media/147707/download",
+   "type": "agency"
+  },
+  "https://www.frontiersin.org/articles/10.3389/fsufs.2022.840760/pdf": {
+   "title": "Keeping Up With Rising (Quality) Demands? The Transition of a Wild Food Resource to Mass Market, Using the Example of Baobab in Malawi",
+   "by": "",
+   "where": "",
+   "year": 2022,
+   "url": "https://www.frontiersin.org/articles/10.3389/fsufs.2022.840760/pdf",
+   "type": "journal"
+  },
+  "https://www.fsai.ie/getattachment/2e76cbed-aab9-4c9a-a29b-770cb2ee25a3/2016-Baobab-Foods-Baobab-fruit-pulp.pdf?lang=en-IE": {
+   "title": "FSAI Substantial Equivalence Opinion: Baobab Dried Fruit Pulp (Adansonia digitata)",
+   "by": "",
+   "where": "",
+   "year": 2016,
+   "url": "https://www.fsai.ie/getattachment/2e76cbed-aab9-4c9a-a29b-770cb2ee25a3/2016-Baobab-Foods-Baobab-fruit-pulp.pdf?lang=en-IE",
+   "type": "agency"
+  },
+  "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-097.pdf": {
+   "title": "Perfil econômico e social da produção de mel de cacau (CEPLAC Boletim Técnico 97)",
+   "by": "",
+   "where": "",
+   "year": 1982,
+   "url": "https://www.gov.br/agricultura/pt-br/assuntos/ceplac/publicacoes/boletins-tecnicos-bahia/bt-097.pdf",
+   "type": "agency"
+  },
+  "https://www.govinfo.gov/content/pkg/FR-2021-09-02/html/2021-18995.htm": {
+   "title": "Listing of Color Additives Exempt From Certification; Butterfly Pea Flower Extract (86 FR 49230)",
+   "by": "",
+   "where": "",
+   "year": 2021,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2021-09-02/html/2021-18995.htm",
+   "type": "regulation"
+  },
+  "https://www.govinfo.gov/content/pkg/FR-2025-05-12/html/2025-08248.htm": {
+   "title": "Listing of Color Additives Exempt From Certification; Butterfly Pea Flower Extract (90 FR 20101)",
+   "by": "",
+   "where": "",
+   "year": 2025,
+   "url": "https://www.govinfo.gov/content/pkg/FR-2025-05-12/html/2025-08248.htm",
+   "type": "regulation"
+  },
+  "https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/": {
+   "title": "August 2026 Quarterly Bulletin of Cocoa Statistics, International Cocoa Organization",
+   "by": "",
+   "where": "",
+   "year": 2026,
+   "url": "https://www.icco.org/august-2026-quarterly-bulletin-of-cocoa-statistics/",
+   "type": "agency"
+  },
+  "https://www.iosrjournals.org/iosr-jestft/papers/vol7-issue2/E0721723.pdf": {
+   "title": "Kinetic modeling of ascorbic acid loss in baobab drink at pasteurization and storage temperatures",
+   "by": "",
+   "where": "",
+   "year": 2013,
+   "url": "https://www.iosrjournals.org/iosr-jestft/papers/vol7-issue2/E0721723.pdf",
+   "type": "journal"
+  },
+  "https://www.legislation.gov.uk/eudn/2008/575/adopted/data.htm": {
+   "title": "Commission Decision 2008/575/EC authorising the placing on the market of Baobab dried fruit pulp as a novel food ingredient",
+   "by": "",
+   "where": "",
+   "year": 2008,
+   "url": "https://www.legislation.gov.uk/eudn/2008/575/adopted/data.htm",
+   "type": "regulation"
+  },
+  "https://www.legislation.gov.uk/eur/2017/2158/annex/I": {
+   "title": "Commission Regulation (EU) 2017/2158, Annex I: measures to reduce acrylamide in food (UK copy)",
+   "by": "",
+   "where": "",
+   "year": 2017,
+   "url": "https://www.legislation.gov.uk/eur/2017/2158/annex/I",
+   "type": "regulation"
+  },
+  "https://www.scielo.br/j/cr/a/Ypbm6qxDY7ZMFywjcZHDNGL/?lang=en": {
+   "title": "Degradation kinetics and in vitro digestive stability of selected bioactive compounds from a beverage formulated with butterfly pea flowers",
+   "by": "",
+   "where": "",
+   "year": 2022,
+   "url": "https://www.scielo.br/j/cr/a/Ypbm6qxDY7ZMFywjcZHDNGL/?lang=en",
+   "type": "journal"
+  },
+  "https://www.scirp.org/journal/PaperDownload.aspx?paperID=98524": {
+   "title": "Optimization Scale Pasteurization of Baobab Juice Using Response Surface Methodology (RSM)",
+   "by": "",
+   "where": "",
+   "year": 2020,
+   "url": "https://www.scirp.org/journal/PaperDownload.aspx?paperID=98524",
+   "type": "journal"
+  }
+ }
+}

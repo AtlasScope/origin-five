@@ -1,0 +1,82 @@
+{
+"breadfruit-section": {
+"w": 520,
+"h": 603,
+"tiles": 4
+},
+"breadfruit-whole": {
+"w": 520,
+"h": 603,
+"tiles": 4
+},
+"butterfly-pea-section": {
+"w": 460,
+"h": 515,
+"tiles": 4
+},
+"butterfly-pea-whole": {
+"w": 460,
+"h": 515,
+"tiles": 4
+},
+"finger-lime-section": {
+"w": 640,
+"h": 640,
+"tiles": 4
+},
+"finger-lime-whole": {
+"w": 640,
+"h": 640,
+"tiles": 4
+},
+"kokum-section": {
+"w": 520,
+"h": 520,
+"tiles": 4
+},
+"kokum-whole": {
+"w": 520,
+"h": 520,
+"tiles": 4
+},
+"miracle-fruit-section": {
+"w": 520,
+"h": 587,
+"tiles": 4
+},
+"miracle-fruit-whole": {
+"w": 520,
+"h": 587,
+"tiles": 4
+},
+"sea-buckthorn-section": {
+"w": 500,
+"h": 590,
+"tiles": 4
+},
+"sea-buckthorn-whole": {
+"w": 500,
+"h": 590,
+"tiles": 4
+},
+"water-lentil-section": {
+"w": 520,
+"h": 572,
+"tiles": 4
+},
+"water-lentil-whole": {
+"w": 520,
+"h": 572,
+"tiles": 4
+},
+"yerba-santa-section": {
+"w": 520,
+"h": 624,
+"tiles": 4
+},
+"yerba-santa-whole": {
+"w": 520,
+"h": 624,
+"tiles": 4
+}
+}

@@ -1,0 +1,115 @@
+.knife-plate { position: relative; touch-action: pan-y; cursor: ew-resize; width: 100% }
+.knife-plate canvas { width: 100%; height: 100% }
+.blade { position: absolute; top: 0; bottom: 0; left: 0; width: 0; transform: translateX(var(--x, 0)) rotate(-7.97deg); opacity: 0; transition: opacity 0.2s; pointer-events: none }
+.blade[data-on] { opacity: 1 }
+.blade::before { content: ''; position: absolute; inset: 0 auto 0 -0.5px; border-left: 1px solid var(--ink) }
+.blade i { position: absolute; left: -17px; bottom: 5%; width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--ink); background: var(--paper); box-shadow: 0 0 0 3px var(--paper) }
+.blade i::before, .blade i::after { content: ''; position: absolute; top: 12px; width: 8px; height: 8px; border: solid var(--ink); border-width: 1.5px 0 0 1.5px }
+.blade i::before { left: 8px; transform: rotate(-45deg) } .blade i::after { right: 8px; transform: rotate(135deg) }
+.knife-key { display: grid; grid-template-columns: auto 1fr auto; gap: 14px; align-items: center; padding: 6px var(--pad) 0 }
+.knife-key input { appearance: none; -webkit-appearance: none; width: 100%; height: 44px; margin: 0; background: linear-gradient(var(--ink), var(--ink)) center / 100% 1px no-repeat; cursor: pointer }
+.knife-key input::-webkit-slider-thumb { -webkit-appearance: none; width: 4px; height: 24px; background: var(--ink); box-shadow: 0 0 0 5px var(--paper) }
+.knife-key input::-moz-range-thumb { width: 4px; height: 24px; background: var(--ink); border: 0; border-radius: 0; box-shadow: 0 0 0 5px var(--paper) }
+.molecule { width: 100%; height: 100%; position: relative; touch-action: pan-y; cursor: grab }
+.molecule canvas { width: 100%; height: 100% }
+
+/* Citations: small numbers with a generous touch area */
+.cite { position: relative; font: 600 11.5px/1 var(--data); font-stretch: 84%; vertical-align: 0.52em; margin-left: 3px; color: var(--ink-2); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 2px; white-space: nowrap }
+.cite::after { content: ''; position: absolute; inset: -13px -8px -15px }
+.cite:hover { color: var(--ink) }
+.sheet { border: 0; padding: 0; margin: auto 0 0; width: 100%; max-width: 100%; max-height: 82svh; background: var(--leaf); color: var(--ink); border-top: 2px solid var(--ink); overscroll-behavior: contain }
+.sheet::backdrop { background: rgb(33 29 26 / 0.34) }
+.sheet-in { padding: 6px max(var(--pad), env(safe-area-inset-right, 0px)) calc(26px + var(--bottom)) max(var(--pad), env(safe-area-inset-left, 0px)) }
+.sheet-head { display: flex; align-items: baseline; justify-content: space-between; position: sticky; top: 0; background: var(--leaf); padding: 10px 0 6px }
+.sheet-head h2 { font-size: 24px }
+.sheet-head button { min-height: 44px; padding: 0 2px; font-weight: 600; font-size: 15px; text-decoration: underline; text-underline-offset: 0.2em }
+.sheet figure { padding: 14px 0 6px; border-top: 1px solid var(--rule) }
+.sheet blockquote { font-size: 21px; line-height: 1.3; font-style: italic }
+.sheet figcaption { margin-top: 12px; display: grid; gap: 4px } .sheet figcaption b { font-weight: 640 }
+.sheet figcaption a { justify-self: start; min-height: 44px; display: inline-flex; align-items: center; font-weight: 600 }
+@media (prefers-reduced-motion: no-preference) { .sheet[open] { animation: rise 0.26s var(--ease) } @keyframes rise { from { transform: translateY(40px); opacity: 0 } } }
+
+.exhibit h2 { font-size: 36px }
+.ex-plate { margin-top: 2px }
+.ex-say header { padding-top: 14px }
+.ex-say h1 { font-size: clamp(46px, 13.4vw, 60px); line-height: 0.92 }
+.ex-say .latin { font-size: 22px; line-height: 1.2; margin-top: 5px; color: var(--ink-2) }
+.hook { font-size: 27px; line-height: 1.16; letter-spacing: -0.008em; margin: 18px 0 12px }
+.label { margin-top: 26px; border: 1px solid var(--ink); background: var(--leaf); padding: 14px 16px 12px; position: relative; display: grid; grid-template-columns: 132px 1fr; column-gap: 16px }
+.label::after { content: ''; position: absolute; inset: 3px; border: 1px solid var(--rule); pointer-events: none }
+.label .globe { width: 132px; height: 132px; grid-column: 1; margin: 2px 0 0 -6px; overflow: visible }
+.label dl { display: contents }
+.label dl > div { grid-column: 1 / 3; padding: 7px 0; border-top: 1px solid var(--rule) }
+.label dl > div:nth-child(-n + 2) { grid-column: 2; border: 0; padding: 4px 0 }
+.label dl > div:first-child { grid-row: 1; align-self: end } .label dl > div:nth-child(2) { grid-row: 2; align-self: start } .label .globe { grid-row: 1 / 3 }
+.label dt { font: 500 12.5px/1.3 var(--data); font-stretch: 86%; color: var(--ink-2) }
+.label dd { font-size: 18px; line-height: 1.24 }
+.label-no { position: absolute; right: 14px; bottom: 9px; color: var(--ink-2); font-size: 13px }
+
+.verdict { margin-top: 44px }
+.verdict .switchset { margin-top: 14px }
+.v-head { display: grid; grid-template-columns: auto 1fr; gap: 18px; margin-top: 18px; align-items: start }
+.v-rank { display: grid; justify-items: start; min-width: 64px } .v-rank b { font: 600 78px/0.74 var(--text); letter-spacing: -0.04em } .v-rank .small { margin-top: 11px }
+.v-rank.held b { font-size: 30px; line-height: 1; letter-spacing: -0.01em }
+.v-gate { margin: 16px 0 14px; padding-left: 12px; border-left: 3px solid var(--ink); font-size: 17.5px; line-height: 1.3 } .v-gate.no { border-left-style: dotted }
+.v-gate b { display: block; font-weight: 640 }
+.v-cells { margin-top: 8px } .v-cells li { border-top: 1px solid var(--rule-2) } .v-cells li:first-child { border: 0 }
+.v-cells summary { display: grid; grid-template-columns: 22px 1fr auto 18px; gap: 10px; align-items: center; min-height: 44px; cursor: pointer; list-style: none }
+.v-cells summary::-webkit-details-marker { display: none }
+.v-cells summary b { font: 600 15px/1.1 var(--data); font-stretch: 84% } .v-grade { text-align: right; font-weight: 640 }
+.v-cells p { padding: 0 0 12px 32px; font-size: 18px; line-height: 1.32 }
+.v-key { margin-top: 8px }
+.against { margin-top: 22px } .against h3 { font-size: 23px } .against p { margin-top: 4px }
+
+.inside { margin-top: 56px }
+.molecules { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; padding: 0 var(--pad) 8px; gap: 26px; margin-top: 6px }
+.molecules::-webkit-scrollbar { display: none }
+.molecules li { flex: 0 0 84vw; scroll-snap-align: center } .molecules.n1 li { flex-basis: 100% }
+.molecules .molecule { height: 78vw; max-height: 380px }
+.molecules h3 { font-size: 26px } .molecules p { margin-top: 4px; font-size: 18.5px; line-height: 1.32 } .molecules .small { font-size: 13px; margin-top: 6px }
+.others { margin-top: 16px } .others li { padding: 8px 0; border-top: 1px solid var(--rule-2) } .others b { font-weight: 600 }
+.ranges { margin-top: 34px } .ranges h3 { font-size: 26px; margin-bottom: 4px }
+.range { padding: 14px 0 12px; border-top: 1px solid var(--rule) } .range h4 { font: 600 15px/1.2 var(--data); font-stretch: 84% }
+.range-row { margin-top: 8px } .range-num b { font-size: 32px; line-height: 1; font-weight: 600; letter-spacing: -0.02em; white-space: nowrap }
+.range-line { display: block; position: relative; height: 12px; margin: 5px 0 5px; background: linear-gradient(var(--ink), var(--ink)) 0 50% / 100% 1px no-repeat }
+.range-line i { position: absolute; top: 1px; bottom: 1px; min-width: 3px; background: var(--ink) }
+.ranges .act { margin-top: 14px }
+
+.part { margin-top: 52px } .part > p { margin-top: 10px }
+.behave > div { border-top: 1px solid var(--rule); padding: 10px 0 12px } .behave { margin-top: 14px } .behave dt { font-size: 22px; font-weight: 600 } .behave dd { margin-top: 5px }
+.trials li { border-top: 1px solid var(--rule); padding: 14px 0; margin-top: 2px } .trials { margin-top: 12px } .trials p + p { margin-top: 5px }
+.crowd { margin-bottom: 10px; fill: var(--ink); overflow: visible }
+.trial-head b { font-size: 23px; font-weight: 600 }
+.lines { margin-top: 12px } .lines li { display: grid; grid-template-columns: 58px 1fr; border-top: 1px solid var(--rule-2); padding: 10px 0 } .lines li > b { font-weight: 600; padding-top: 4px; color: var(--ink-2) } .lines strong, .part strong { font-weight: 600 }
+.lines + p { margin-top: 12px }
+.unknowns li { border-top: 1px dashed var(--ink-3); padding: 12px 0 } .unknowns { margin-top: 14px } .unknowns .small { margin-top: 5px }
+.doubt { font-size: 25px; line-height: 1.2; margin: 16px 0; padding-left: 14px; border-left: 3px solid var(--ink) }
+.changes li { border-top: 1px solid var(--rule-2); padding: 10px 0 } .changes s { color: var(--ink-3); text-decoration-thickness: 1px } .changes .small { margin-top: 3px }
+.sources { counter-reset: s; margin-top: 12px } .sources li { counter-increment: s; display: block; position: relative; padding: 8px 0 8px 34px; border-top: 1px solid var(--rule-2); font-size: 17.5px; line-height: 1.28 }
+.sources li::before { content: counter(s); position: absolute; left: 0; top: 10px; font: 600 13px/1.2 var(--data); color: var(--ink-2) }
+.ex-next { margin-top: 56px; display: flex; justify-content: space-between; align-items: end; gap: 20px } .ex-next a { min-height: 48px } .ex-next a:first-child { text-decoration: none; border-top: 2px solid var(--ink); padding-top: 10px; flex: 1 } .ex-next b { display: block; font-size: 31px; line-height: 1.02; font-weight: 600 }
+
+@media (min-width: 620px) {
+  .ex-first { display: grid; grid-template-columns: minmax(0, 0.92fr) minmax(0, 1fr); column-gap: 12px }
+  .ex-plate { position: sticky; top: 0; align-self: start; padding-top: 8px }
+  .ex-say { padding-left: 16px }
+  .molecules li { flex-basis: 320px } .molecules .molecule { height: 280px } .molecules.n1 li { flex-basis: min(100%, 560px) } .molecules.n1 .molecule { height: 400px }
+  .range-grid { columns: 2; column-gap: 40px } .range { break-inside: avoid }
+  .sheet { margin: auto auto 0; max-width: 620px }
+  .ex-rest { max-width: 760px; margin-inline: auto }
+}
+@media (min-width: 620px) and (max-height: 520px) { .ex-plate .knife-plate { max-height: calc(100svh - 110px); aspect-ratio: auto !important; height: calc(100svh - 110px) } }
+@media (min-width: 1000px) and (min-height: 521px) {
+  .ex-first { grid-template-columns: minmax(0, 1fr) minmax(0, 620px); column-gap: 56px; max-width: 1480px; margin: 0 auto; padding: 0 var(--pad) }
+  .ex-say { padding: 0 } .ex-say header { padding-top: 5vh }
+  .ex-plate { padding-top: 4vh } .ex-plate .knife { max-width: calc(100svh - 150px); margin: 0 auto }
+  .ex-say h1 { font-size: clamp(64px, 6.2vw, 96px) } .ex-say .latin { font-size: 27px } .hook { font-size: 33px }
+  .exhibit h2 { font-size: 46px }
+  .label { grid-template-columns: 190px 1fr; padding: 18px 22px } .label .globe { width: 190px; height: 190px; grid-row: 1 / 8 } .label dl > div, .label dl > div:nth-child(-n + 2) { grid-column: 2; padding: 6px 0; border-top: 1px solid var(--rule); grid-row: auto; align-self: stretch } .label dl > div:first-child { border: 0 }
+  .inside { margin-top: 96px } .inside > .wrap, .molecules { max-width: 1480px; margin-inline: auto }
+  .molecules { justify-content: flex-start; gap: 56px; padding: 0 var(--pad) } .molecules li { flex: 1 1 0; min-width: 300px } .molecules .molecule { height: 400px } .molecules.n1 li { flex: 0 1 860px } .molecules.n1 .molecule { height: 520px }
+  .range-grid { columns: 3; column-gap: 56px }
+  .ex-rest { max-width: 1296px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 88px; align-items: start } .part { margin-top: 64px } #sources { grid-column: 1 / 3 } .sources { columns: 2; column-gap: 88px } .sources li { break-inside: avoid }
+  .sheet { margin: auto 0 auto auto; height: 100%; max-height: 100%; width: 520px; border: 0; border-left: 2px solid var(--ink) } .sheet-in { padding: 20px 36px }
+  .ex-next { max-width: 1200px; margin-inline: auto }
+}
