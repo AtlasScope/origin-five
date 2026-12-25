@@ -1,0 +1,194 @@
+{
+  "id": "finger-lime",
+  "date": "2026-12-25",
+  "claimsChecked": 146,
+  "sourcesOpened": 42,
+  "changes": [
+    {
+      "field": "regulatory[0], summary",
+      "was": "Listed, gate open. FDA lists citrus peel oils as GRAS, so have counsel confirm the genus fits",
+      "now": "Other-use, gate held. A 1977 rule on citrus peel oils may not cover it",
+      "why": "The FDA rule on citrus peel oils names the genus Citrus, not this plant. The plant sat in Microcitrus from 1915 to 1998, and we found no agency that says the rule covers it.",
+      "severity": "wrong"
+    },
+    {
+      "field": "briefs.smoothie.stability",
+      "was": "Grade B. Pearls stayed whole, and pulp kept 90 days with little change in taste",
+      "now": "Grade C. No counts were printed, no smoothie was tested, and freezing alone cost lemon sacs about half their aroma compounds",
+      "why": "The trial pressed plain pearls in vacuum packs and vouches for whole sacs only to day 10. Imported pearls arrive frozen, and nobody has tested those for pop.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.snack.handling",
+      "was": "Grade B. Dipped in 90 °C water, sliced and freeze-dried to 3.3 to 4% moisture",
+      "now": "Grade C. The slices kept their peel, and the dip did not cut the bitter peel oil",
+      "why": "The freeze-drying report says its hot water dip was meant to lower bitter peel oil and did not. Nobody checked the taste. The record left that out.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.sparkling.stability",
+      "was": "Grade C, resting partly on kaffir lime juice losing its main scent compound in 7 days",
+      "now": "Grade D. The kaffir lime line is gone. The lemon oil test now carries its acid level and the score tasters called unacceptable",
+      "why": "The kaffir lime juice it leaned on sat raw under three parts air, and the compound tracked there is at most 0.4% of finger lime peel oil.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.processing[3]",
+      "was": "No heat test of the pearls was found. Pasteurized orange pulp smelled cooked",
+      "now": "Whole fruit was blanched at 70 to 90 °C and its pulp color deepened. Pasteurized orange pulp tasted less fresh",
+      "why": "The orange paper's abstract mentions a cooked smell, but its panel found no significant difference in smell. The record also left out a blanching test on whole fruit from a report it already cited.",
+      "severity": "overstated"
+    },
+    {
+      "field": "safety[0]",
+      "was": "18.7 mg of arsenic per kg dry, with two other fruits in the test at 9.0 and 15.5",
+      "now": "18.7 ± 6.9, and a warning that the same lab's cadmium and lead ran about 35 times above another lab's",
+      "why": "Another lab found about 35 times less cadmium and lead, which suggests a fault in the metals run behind the arsenic reading. The two fruits given as support came from the same run.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety[1]",
+      "was": "Makes skin react to light",
+      "now": "Makes skin react to light and can block an enzyme that clears many drugs",
+      "why": "The cited source says these compounds also change how the body clears many drugs. The record gave only the skin reaction.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.stability[3], behavior.stability[4]",
+      "was": "Freeze-drying cost lemon sacs 83% of their aroma compounds. Nothing on freezing itself",
+      "now": "Freezing alone took lemon sacs from 2.78 to 1.29 mg per gram. Images of frozen finger lime show cell parts breaking up",
+      "why": "Most of the aroma lost from lemon sacs went in the freezing step, which imported pearls also go through.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.stability[1], briefs.smoothie.objection",
+      "was": "Picked pearls lasted 13 days in a jar",
+      "now": "Adds a seller's statement that chilled pearls oxidize and cannot be kept on their own",
+      "why": "The record quoted a seller on frozen shelf life but left out its statement that chilled pearls oxidize.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.smoothie.function, measurements.pop, behavior.taste[0]",
+      "was": "7.4 and 8.0 out of 9 for pop",
+      "now": "Adds that 5 was good enough to sell, 9 was excellent, and every taster was new to the fruit",
+      "why": "The tasters scored quality, from extremely poor to excellent. The bare number read as how hard the pearls pop.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.smoothie.handling",
+      "was": "Stir in after blending, because blades would break them",
+      "now": "Stir in after blending. A patent calls the membranes fragile. Burst strength differs by variety, so name one",
+      "why": "No source says blender blades break the pearls, and the recipe behind the serving size pulses them in a food processor.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.sparkling.objection",
+      "was": "One more lime oil, and it changes with the variety",
+      "now": "Adds that FDA lists Key lime and lemon oil by name, but not this one",
+      "why": "FDA lists Key lime and lemon oil by name but not finger lime oil. A buyer would ask about that first.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.snack.function",
+      "was": "We found no outside taste test",
+      "now": "A 2026 panel rated peel powders from three hybrids. Dried pearls and snacks are still untested",
+      "why": "One outside taste panel exists, though it tested hybrid peel powder and we could read only the abstract.",
+      "severity": "missing"
+    },
+    {
+      "field": "places[1], supply[1]",
+      "was": "20,000 to 30,000 trees in California, with the map pin in the inland valley",
+      "now": "12,000 to 30,000 trees, only a few US growers, and the pin at Morro Bay. Cold drove out some inland growers",
+      "why": "One grower report gives two California tree counts, and says some growers in the inland valley removed their trees.",
+      "severity": "overstated"
+    },
+    {
+      "field": "supply[4]",
+      "was": "At 8 °C in closed punnets, about 80% was still saleable after 8 weeks",
+      "now": "The punnets were vented. Fruit at 4 °C stayed as saleable but showed cold damage from week 3",
+      "why": "The storage paper used perforated punnets, not closed ones, and its table gives the same loss of about 20% for every pack at 4 °C.",
+      "severity": "wrong"
+    },
+    {
+      "field": "compounds Citronellal",
+      "was": "A main scent compound, and 9% of the peel oil of the hybrid Faustrime",
+      "now": "A main scent compound in one lab. In another, four varieties held 1.7% or less in their peel oil",
+      "why": "The 9% figure belongs to a hybrid. The same table shows 1.7% or less in four true finger limes.",
+      "severity": "overstated"
+    },
+    {
+      "field": "measurements.vitc-pulp",
+      "was": "Five varieties, Queensland",
+      "now": "Four varieties and one hybrid",
+      "why": "The vitamin C abstract names one of the five as a hybrid and does not say where the fruit grew.",
+      "severity": "wrong"
+    },
+    {
+      "field": "safety[3]",
+      "was": "0.09 to 0.16 g of oxalic acid per 100 g",
+      "now": "Adds a second lab that found about a tenth as much",
+      "why": "A second lab's much lower oxalic acid result was in a report the record already cited.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.smoothie.pilot",
+      "was": "How many pearls in 100 are whole and still burst?",
+      "now": "Do at least 80 of 100 pearls still burst when bitten?",
+      "why": "The old question had no pass mark, so no answer could settle it.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "A 1998 paper on Australian citrus that moved the plant from Microcitrus back to Citrus, 21 years after FDA wrote its peel oil rule.",
+      "claims": [
+        "genus-1998",
+        "genus-1915",
+        "rule-1977"
+      ]
+    },
+    {
+      "text": "A second lab's cadmium, lead and oxalic acid values, reprinted in a review attached to the pressure report.",
+      "claims": [
+        "metals-lab2",
+        "oxalate-lab2",
+        "metals-spread"
+      ]
+    },
+    {
+      "text": "The aroma that lemon juice sacs lose to freezing alone, before any drying.",
+      "claims": [
+        "lemon-freeze",
+        "lemon-freeze-how"
+      ]
+    },
+    {
+      "text": "The failed attempt to remove bitter peel oil with a hot water dip.",
+      "claims": [
+        "fd-oil",
+        "blanch-color"
+      ]
+    },
+    {
+      "text": "A 2026 taste panel on peel powders from three finger lime hybrids. Abstract only.",
+      "claims": [
+        "powder-panel"
+      ]
+    },
+    {
+      "text": "California orchards of up to 2,500 trees that were removed because of cold.",
+      "claims": [
+        "trees-cold",
+        "trees-coast"
+      ]
+    },
+    {
+      "text": "A seller's statement that chilled pearls oxidize readily.",
+      "claims": [
+        "chill-oxidize"
+      ]
+    }
+  ],
+  "doubt": "No brief has an open US gate. Nobody has published a test of the pearls in a smoothie or any other drink, and the one pressure trial found them less appealing once packed in juice.",
+  "verdict": "weaker than claimed"
+}

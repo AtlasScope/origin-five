@@ -1,0 +1,603 @@
+{
+ "rule": "Liquids at pH 2.5 to 4, kept at 20 to 32 °C or at room temperature, where the source gives the time to lose half, or how much was left after four weeks or more.",
+ "rows": [
+  {
+   "plant": "butterfly-pea",
+   "kind": "longer",
+   "days": [
+    60
+   ],
+   "of": "color",
+   "pH": "4",
+   "temp": "30 °C",
+   "light": "in amber glass",
+   "medium": "Buffer",
+   "note": "80% of the color was left when the test ended.",
+   "claims": [
+    "fade-wera",
+    "fade-wera-how"
+   ]
+  },
+  {
+   "plant": "butterfly-pea",
+   "kind": "range",
+   "days": [
+    11,
+    1945
+   ],
+   "projected": true,
+   "of": "color",
+   "pH": "4",
+   "temp": "Room temperature",
+   "light": "in light",
+   "medium": "Buffered extract, clear glass",
+   "note": "The span is the lab’s own 95% range. The authors say one figure would mislead.",
+   "claims": [
+    "mar-half",
+    "mar-light",
+    "mar-warn"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "kind": "less",
+   "days": [
+    7
+   ],
+   "of": "color",
+   "pH": "3.15",
+   "temp": "30 °C",
+   "light": "light not stated",
+   "medium": "Model fruit drink with vitamin C",
+   "note": "89% was gone at the first weekly reading. The dose was 0.5 g of vitamin C per liter.",
+   "claims": [
+    "z-vitc",
+    "z-dose",
+    "z-ph"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "kind": "half",
+   "days": [
+    165
+   ],
+   "projected": true,
+   "of": "pigment",
+   "pH": "3.15",
+   "temp": "30 °C",
+   "light": "light not stated",
+   "medium": "The same drink, no vitamin C, flushed with nitrogen",
+   "note": "Our sum from the loss per day the authors printed. The test ran 10 weeks.",
+   "math": "ln 2 / 0.0042 per day = 165 days",
+   "claims": [
+    "z-k",
+    "z-ph",
+    "z-nitro",
+    "z-weeks"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "kind": "half",
+   "days": [
+    533
+   ],
+   "projected": true,
+   "of": "pigment",
+   "pH": "3.15",
+   "temp": "20 °C",
+   "light": "light not stated",
+   "medium": "The same drink, no vitamin C, flushed with nitrogen",
+   "note": "Our sum from the loss per day the authors printed. The test ran 10 weeks.",
+   "math": "ln 2 / 0.0013 per day = 533 days",
+   "claims": [
+    "fade-zozio-20",
+    "z-ph",
+    "z-nitro",
+    "z-weeks"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "kind": "half",
+   "days": [
+    56
+   ],
+   "of": "pigment",
+   "pH": "3.5",
+   "temp": "25 °C",
+   "light": "light not stated",
+   "medium": "Model soft drink, flushed with nitrogen",
+   "note": "Half the pigment was gone at week 8, when the test ended.",
+   "claims": [
+    "m-mono",
+    "m-store",
+    "fade-park-ph"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "kind": "half",
+   "days": [
+    182
+   ],
+   "projected": true,
+   "of": "color",
+   "pH": "3.5",
+   "temp": "25 °C",
+   "light": "light not stated",
+   "medium": "The same soft drink",
+   "note": "The authors project 26 weeks for the color. It outlasts the pigment behind it.",
+   "math": "26 weeks x 7 = 182 days",
+   "claims": [
+    "m-half",
+    "m-store",
+    "fade-park-ph"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "kind": "longer",
+   "days": [
+    42
+   ],
+   "of": "color",
+   "pH": "2.5",
+   "temp": "25 °C",
+   "light": "in the dark",
+   "medium": "Buffer, extracts of two varieties",
+   "note": "53 to 56% of the color was left when the test ended.",
+   "claims": [
+    "p-42",
+    "p-how"
+   ]
+  },
+  {
+   "plant": "purple-sweet-potato",
+   "kind": "half",
+   "days": [
+    29.04
+   ],
+   "of": "pigment",
+   "pH": "3",
+   "temp": "25 °C",
+   "light": "in the dark",
+   "medium": "Buffer, purified pigment",
+   "note": "",
+   "claims": [
+    "ph-three",
+    "ph-dark"
+   ]
+  },
+  {
+   "plant": "purple-sweet-potato",
+   "kind": "half",
+   "days": [
+    15.44
+   ],
+   "of": "pigment",
+   "pH": "4",
+   "temp": "25 °C",
+   "light": "in the dark",
+   "medium": "Buffer, purified pigment",
+   "note": "",
+   "claims": [
+    "ph-four",
+    "ph-dark"
+   ]
+  },
+  {
+   "plant": "haskap",
+   "kind": "longer",
+   "days": [
+    122
+   ],
+   "say": "4 months",
+   "of": "pigment",
+   "pH": "2.63 to 2.72",
+   "temp": "20 °C",
+   "light": "in the dark",
+   "medium": "Haskap juice, nothing added",
+   "note": "64% was left when the test ended.",
+   "math": "4 months x 30.4 = 122 days",
+   "claims": [
+    "mix-kept",
+    "mix-heat",
+    "mix-months",
+    "pure-ph"
+   ]
+  },
+  {
+   "plant": "haskap",
+   "kind": "between",
+   "days": [
+    30,
+    61
+   ],
+   "say": "1 to 2 months",
+   "of": "pigment",
+   "pH": "3.02 to 3.4",
+   "temp": "20 °C",
+   "light": "in the dark",
+   "medium": "Apple juice with 10% haskap juice",
+   "note": "54% was left at one month and 46% at two.",
+   "math": "27.00 / 49.86 = 54%; 22.97 / 49.86 = 46%",
+   "claims": [
+    "fade-ah1",
+    "mix-heat",
+    "mix-ph"
+   ]
+  },
+  {
+   "plant": "haskap",
+   "kind": "between",
+   "days": [
+    91,
+    122
+   ],
+   "say": "3 to 4 months",
+   "of": "pigment",
+   "pH": "2.86 to 3.25",
+   "temp": "20 °C",
+   "light": "in the dark",
+   "medium": "Apple juice with 30% haskap juice",
+   "note": "59% was left at three months and 45% at four.",
+   "math": "109.87 / 186.37 = 59%; 84.38 / 186.37 = 45%",
+   "claims": [
+    "fade-ah3",
+    "fade-ah3-ph",
+    "mix-kept",
+    "mix-heat"
+   ]
+  },
+  {
+   "plant": "jagua",
+   "kind": "range",
+   "days": [
+    64,
+    96
+   ],
+   "projected": true,
+   "of": "color",
+   "pH": "3",
+   "temp": "20 °C",
+   "light": "light not stated",
+   "medium": "Buffer, three jagua blue powders",
+   "note": "The maker projected this from a 19-day test. Its older patent graphs a faster loss, about a third in 15 days.",
+   "math": "63.5767 and 95.8833 days, rounded",
+   "claims": [
+    "pt-20",
+    "pt-test",
+    "o-fig6",
+    "o-test"
+   ]
+  },
+  {
+   "plant": "jagua",
+   "kind": "half",
+   "days": [
+    86
+   ],
+   "projected": true,
+   "of": "color",
+   "pH": "3.6",
+   "temp": "20 °C",
+   "light": "in the dark",
+   "medium": "Model solution",
+   "note": "Projected from a 50-day test. Spirulina, another natural blue, took 70 days.",
+   "claims": [
+    "br-half",
+    "jf-half"
+   ]
+  },
+  {
+   "plant": "jagua",
+   "kind": "longer",
+   "days": [
+    56
+   ],
+   "say": "8 weeks",
+   "of": "color",
+   "pH": "2.8 to 3.2",
+   "temp": "32 °C",
+   "light": "light not stated",
+   "medium": "Lemonade with about 10% juice",
+   "note": "It lost 30 to 35% and turned green. This blue was made with watermelon juice, so it is not the color FDA lists.",
+   "math": "90 °F = 32 °C; 8 weeks x 7 = 56 days",
+   "claims": [
+    "wi-lem",
+    "wi-cond",
+    "wi-mel"
+   ]
+  },
+  {
+   "plant": "tart-cherry",
+   "kind": "range",
+   "days": [
+    104,
+    131
+   ],
+   "of": "pigment",
+   "pH": "3.21 to 3.25",
+   "temp": "20 °C",
+   "light": "light not stated",
+   "medium": "Cherry nectar, 35% juice, three sweeteners",
+   "note": "",
+   "math": "103.8 and 130.8 days, rounded",
+   "claims": [
+    "nec-half",
+    "nec-35",
+    "nec-ph",
+    "nec-store"
+   ]
+  },
+  {
+   "plant": "tart-cherry",
+   "kind": "range",
+   "days": [
+    247,
+    433
+   ],
+   "projected": true,
+   "of": "color",
+   "pH": "3.21 to 3.25",
+   "temp": "20 °C",
+   "light": "light not stated",
+   "medium": "The same nectar, measured as color density",
+   "note": "The test ran 168 days.",
+   "claims": [
+    "nec-cd-lo",
+    "nec-cd-hi",
+    "nec-ph",
+    "nec-store"
+   ]
+  },
+  {
+   "plant": "tart-cherry",
+   "kind": "range",
+   "days": [
+    46,
+    112
+   ],
+   "of": "pigment",
+   "pH": "3.16 to 3.66",
+   "temp": "30 °C",
+   "light": "light not stated",
+   "medium": "Cloudy juice with 1% vitamin C, 25 cultivars",
+   "note": "In glass jars. The main US cherry, Montmorency, was not among them.",
+   "math": "45.9 and 112.40 days, rounded",
+   "claims": [
+    "cloudy-half",
+    "cloudy-25",
+    "cloudy-ph",
+    "cloudy-jar",
+    "cloudy-asc"
+   ]
+  },
+  {
+   "plant": "tart-cherry",
+   "kind": "between",
+   "days": [
+    122,
+    365
+   ],
+   "say": "4 to 12 months",
+   "of": "pigment",
+   "pH": "3.33",
+   "temp": "20 °C",
+   "light": "in the dark",
+   "medium": "Pasteurized juice in sterile bags",
+   "note": "The reading rose until month 4. By month 12, 58% was gone.",
+   "math": "4 months x 30.4 = 122 days",
+   "claims": [
+    "asep-58",
+    "fade-asep-4",
+    "asep-dark",
+    "asep-ph",
+    "asep-bag"
+   ]
+  },
+  {
+   "plant": "tart-cherry",
+   "kind": "longer",
+   "days": [
+    365
+   ],
+   "say": "12 months",
+   "of": "pigment",
+   "pH": "3.29 to 3.3",
+   "temp": "20 °C",
+   "light": "in the dark",
+   "medium": "The same juice with vitamin C",
+   "note": "It lost 20%. In black carrot, vitamin C did the opposite.",
+   "claims": [
+    "asep-acerola",
+    "asep-dark",
+    "asep-ph",
+    "asep-bag"
+   ]
+  },
+  {
+   "plant": "tart-cherry",
+   "kind": "longer",
+   "days": [
+    49
+   ],
+   "of": "color",
+   "pH": "3",
+   "temp": "21 °C",
+   "light": "in the dark",
+   "medium": "Model drink with sugar and citric acid",
+   "note": "64% was left when the test ended.",
+   "math": "0.18 / 0.28 = 64%",
+   "claims": [
+    "fade-bev",
+    "fade-bev-how",
+    "fade-bev-ph"
+   ]
+  }
+ ],
+ "left_out": [
+  {
+   "plant": "butterfly-pea",
+   "text": "A lime drink at pH 3.12 held its lightness and redness for 28 days, but the paper does not say how much pigment was left.",
+   "claims": [
+    "lak-store",
+    "lak-312"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "text": "At 40 °C under light, with vitamin C, half the color went in 2.9 days.",
+   "claims": [
+    "chung",
+    "chung-how"
+   ]
+  },
+  {
+   "plant": "black-carrot",
+   "text": "The juice concentrate, the form US rules list, lost half its pigment in 137 days at 20 °C. That is the concentrate itself, not a drink made with it.",
+   "claims": [
+    "conc-half"
+   ]
+  },
+  {
+   "plant": "purple-sweet-potato",
+   "text": "Over six months at 25 °C an extract lost about 51% of its pigment in the dark and 87% under fluorescent light. The free abstract gives no acidity.",
+   "claims": [
+    "six-loss",
+    "six-set"
+   ]
+  },
+  {
+   "plant": "purple-sweet-potato",
+   "text": "An extract meant for sparkling drinks lost under 5% in 15 days, with no acidity stated.",
+   "claims": [
+    "chen-loss",
+    "chen-why"
+   ]
+  },
+  {
+   "plant": "purple-sweet-potato",
+   "text": "A year-long test at pH 2.8 ranked sweet potato pigment first, but the abstract gives no amounts.",
+   "claims": [
+    "bassa-top",
+    "bassa-set"
+   ]
+  },
+  {
+   "plant": "jagua",
+   "text": "Six drinks in FDA’s file lost 15 to 47% in 28 to 79 days at 25 °C, with no acidity stated.",
+   "claims": [
+    "ch-energy",
+    "ch-energy-t",
+    "ch-water",
+    "ch-water-t",
+    "ch-sport",
+    "ch-sport-t",
+    "ch-fruit",
+    "ch-fruit-t",
+    "ch-cond"
+   ]
+  },
+  {
+   "plant": "haskap",
+   "text": "In a light cabinet at 40 °C, the main pigment in thinned juice fell from 727 to 160 mg per 100 g dry in 24 days.",
+   "claims": [
+    "light-cut",
+    "light-how"
+   ]
+  }
+ ],
+ "claims": {
+  "butterfly-pea": {
+   "fade-wera": {
+    "ref": "https://he01.tci-thaijo.org/index.php/jhealthres/article/download/80054/63851/193230",
+    "quote": "50% and 80% of color remained after … 60 days in pH 7 and 4 solutions, respectively",
+    "at": "Results",
+    "level": "process"
+   },
+   "fade-wera-how": {
+    "ref": "https://he01.tci-thaijo.org/index.php/jhealthres/article/download/80054/63851/193230",
+    "quote": "The solutions were placed in amber … glass air-tight vials and incubated in a controlled … temperature chamber (30±1 oC)",
+    "at": "Methods",
+    "level": "process"
+   }
+  },
+  "black-carrot": {
+   "fade-zozio-20": {
+    "ref": "http://agritrop.cirad.fr/560480/1/i110011.pdf",
+    "quote": "Black carrot 20 0.13 ± 7.2.10 -03 1798.9 ± 104.4",
+    "at": "Table III: temperature, loss per day x 100, days to lose 90%",
+    "level": "process"
+   },
+   "fade-park-ph": {
+    "ref": "PMC7602824",
+    "quote": "The pH of the solution was adjusted to 3.5 with sodium bicarbonate when needed.",
+    "at": "Methods, model beverages",
+    "level": "process"
+   }
+  },
+  "haskap": {
+   "fade-ah1": {
+    "ref": "PMC6920767",
+    "quote": "49.86 ± 1.36 a | 27.00 ± 0.72 b | 22.97 ± 1.92 c | 19.77 ± 1.03 d | 16.94 ± 0.33 e",
+    "at": "Table 3, apple juice with 10% haskap: mg per 100 mL when fresh, then after 1, 2, 3 and 4 months",
+    "level": "process"
+   },
+   "fade-ah3": {
+    "ref": "PMC6920767",
+    "quote": "186.37 ± 1.3 a | 131.49 ± 0.95 b | 114.87 ± 1.11 c | 109.87 ± 0.99 d | 84.38 ± 3.08 e",
+    "at": "Table 3, apple juice with 30% haskap: mg per 100 mL when fresh, then after 1, 2, 3 and 4 months",
+    "level": "process"
+   },
+   "fade-ah3-ph": {
+    "ref": "PMC6920767",
+    "quote": "pH | 2.86 ± 0.01 c | 2.90 ± 0.00 b c | 2.94 ± 0.01 b | 2.90 ± 0.01 b c | 3.25 ± 0.01 a",
+    "at": "Table 2, 30% blend, fresh and after each month",
+    "level": "process"
+   }
+  },
+  "tart-cherry": {
+   "fade-asep-4": {
+    "ref": "https://akjournals.com/view/journals/446/18/1/article-p61.xml",
+    "quote": "By month 4, a significant increase was observed for all samples, with a rate of 18.3% for the control sample",
+    "at": "Results, anthocyanins",
+    "level": "process"
+   },
+   "fade-bev": {
+    "ref": "PMC12124996",
+    "quote": "Beverage 5 (AN extract) | 0.28 ± 0.00a | 0.19 ± 0.01c | 0.17 ± 0.00eb | 0.18 ± 0.03bc",
+    "at": "Table 4: color reading on day 0, 14, 35 and 49",
+    "level": "process"
+   },
+   "fade-bev-how": {
+    "ref": "PMC12124996",
+    "quote": "stored in the dark at room temperature (21°C) for 49 days",
+    "at": "Methods",
+    "level": "process"
+   },
+   "fade-bev-ph": {
+    "ref": "PMC12124996",
+    "quote": "low or acidic pH conditions (pH = 3)",
+    "at": "Methods",
+    "level": "process"
+   }
+  }
+ },
+ "sources": {
+  "https://he01.tci-thaijo.org/index.php/jhealthres/article/download/80054/63851/193230": {
+   "title": "Effect of micelles and pH on stability of Clitoria ternatea color extract (J Health Res 25:55)",
+   "year": 2011,
+   "type": "journal",
+   "read": "full text"
+  },
+  "PMC12124996": {
+   "title": "Enhanced Stability of Extracted Sour Cherry Anthocyanins Copigmented With Tannic Acid and Encapsulated by Spray Drying",
+   "year": 2025,
+   "type": "journal",
+   "read": "full text"
+  }
+ }
+}

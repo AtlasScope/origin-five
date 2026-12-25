@@ -1,0 +1,164 @@
+{
+  "id": "butterfly-pea",
+  "date": "2026-12-25",
+  "claimsChecked": 106,
+  "sourcesOpened": 51,
+  "changes": [
+    {
+      "field": "briefs.smoothie.stability",
+      "was": "In set yogurt the tint held for 21 days and lightness did not change",
+      "now": "The tint weakened a little over 21 days: b* went from -2.83 to -2.26",
+      "why": "The paper's text says lightness did not change, but its own table marks both color and lightness as different between days.",
+      "severity": "wrong"
+    },
+    {
+      "field": "human[2]",
+      "was": "Diabetes trial outcome: distress score",
+      "now": "Outcome: protein carbonyls and urinary 5-HIAA. Distress score also reported",
+      "why": "The paper names the two lab markers as its aim. It used no placebo and describes no blinding, which matters for a score people give themselves.",
+      "severity": "wrong"
+    },
+    {
+      "field": "measurements.half-dark-ph05, half-dark-ph7",
+      "was": "Petal extract in buffer, with half-lives up to 334.2 days",
+      "now": "Acid methanol extract of whole flowers, read for 27 days, so longer figures are projected",
+      "why": "The study extracted whole flowers in acid methanol and stopped reading on day 27. Nobody watched a sample for 334 days.",
+      "severity": "wrong"
+    },
+    {
+      "field": "briefs.snack.objection",
+      "was": "The bluest snack test used 10% flower powder. The listed extract tops out near 1.5%",
+      "now": "We found no published test of the listed extract in a cracker, chip or puffed snack. Heat works against blue",
+      "why": "The old line compared weights, not pigment. At 1.5% the extract brings about 225 to 285 µg of pigment per gram, and noodles that read about as blue as that cereal held only 9.48.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.smoothie.function",
+      "was": "Grade B. 15% flower extract turned goat milk a faint blue",
+      "now": "Grade C. That extract was made with 70% ethanol, and with 4% honey the milk no longer read blue",
+      "why": "FDA lists a water extract, and both tests are in dairy, not fruit. The snack brief rests on the same kind of evidence and already had a C.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.stability",
+      "was": "At pH 7 two studies differ fivefold: 47.1 days in the dark, 9.22 days in light",
+      "now": "Four replicate samples treated the same way kept from 40.42% to 89.28% of their color after nine days",
+      "why": "The two studies used different extracts and different light, so their gap says nothing about reliability. The replicates do.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.stability, measurements.heat-ph25 to heat-drink",
+      "was": "At 80 °C half the pigment was gone after 28.64 hours",
+      "now": "The projected half-life was 28.64 hours",
+      "why": "One test heated samples for five hours, the other for three. Both half-lives are calculated.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.sparkling.handling",
+      "was": "Keep sulfite preservatives out",
+      "now": "Advice removed. A 2024 study found a minor effect of bisulfite on this extract",
+      "why": "The advice rested on one team's guess. In their own table only the blue-yellow reading differed with sulfite.",
+      "severity": "overstated"
+    },
+    {
+      "field": "summary",
+      "was": "Light does more damage than heat",
+      "now": "Light fades it",
+      "why": "The only support was one sentence in a review.",
+      "severity": "overstated"
+    },
+    {
+      "field": "regulatory[4], safety[0]",
+      "was": "EFSA objected to the dried flower",
+      "now": "EFSA objected in 2022 to the dried flower as a herbal tea, and accepted that cooks in Asia use it as a color",
+      "why": "The record ran the 2022 objection and the 2026 Commission decision together. They answer two separate filings.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.sparkling.objection",
+      "was": "The only soda test we found ran nine days at pH 4.8",
+      "now": "That soda still lost color in nine days at about 27 °C",
+      "why": "The record cited the paper for its color and left out its storage result, the closest evidence to this brief.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.sparkling.pilot",
+      "was": "Does a clear bottle keep at least 80% of the color that a foil-wrapped bottle keeps?",
+      "now": "Do all 12 clear bottles keep at least 80% of the color of their foil-wrapped twins?",
+      "why": "Replicate samples vary so much that a single pair of bottles could pass or fail by luck.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety[3]",
+      "was": "No comparison with the intake FDA reviewed",
+      "now": "One can at 0.9 g holds about twice the 467 mg a day FDA's rule gives for heavy users",
+      "why": "The 0.9 g comes from the producer's filing with JECFA. FDA's rule prints no level, so what FDA reviewed for soda is now an open question in the record.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety[1], safety[2]",
+      "was": "JECFA cited limited toxicology data and asked for reproductive studies",
+      "now": "JECFA also doubted that the batches tested match what is sold. FDA said in 2021 it had found no data suggesting reproductive harm",
+      "why": "Each entry gave half the story: one of JECFA's two reasons, and one of the two agencies' views.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.processing, measurements.cookie-b",
+      "was": "8% flower powder left cookies on the yellow side, at b* 8.87",
+      "now": "8% flower powder took cookies from b* 32.08 to 8.87, still on the yellow side",
+      "why": "Without the plain cookie's reading, a large shift looked like no effect.",
+      "severity": "missing"
+    },
+    {
+      "field": "human[0]",
+      "was": "Randomized crossover",
+      "now": "Randomized crossover, registered after it ended",
+      "why": "The paper calls its own registration retrospective.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.smoothie.pilot",
+      "was": "Does the smoothie hold its shade, to the eye?",
+      "now": "Can people tell the smoothie from a plain one?",
+      "why": "A shade nobody can see would have passed the old test.",
+      "severity": "minor"
+    },
+    {
+      "field": "briefs.sparkling.job",
+      "was": "Color, magenta to violet",
+      "now": "Color, magenta to purple",
+      "why": "The hook says magenta to purple, and the one citrus drink measured read red, not violet.",
+      "severity": "minor"
+    },
+    {
+      "field": "briefs.*.use, regulatory[0].use",
+      "was": "FDA sets no number. Carbonated soft drinks",
+      "now": "The producer's top level, as told to JECFA. Fruit-flavored soft drinks",
+      "why": "The old wording could read as if the level were FDA's, and as if the rule covered every soda.",
+      "severity": "minor"
+    },
+    {
+      "field": "measurements.light-ph36-lit to light-ph54-dark",
+      "was": "Flower extract in water",
+      "now": "Flower extract. The review does not name the liquid",
+      "why": "The review that reports these four figures never says what the extract was in.",
+      "severity": "minor"
+    },
+    {
+      "field": "behavior.color, hook and the acidity exhibit",
+      "was": "Color taken from the color meter: the lime drink at pH 3.12 read red, and the slider ran from red to magenta",
+      "now": "Color taken from the authors' photo of the same 14 tubes: pink, then purple and violet, then blue from pH 3.54",
+      "why": "The meter read a nearly black liquid, with a lightness of 1.7 to 4.6 out of 100. The same paper prints a photo that shows other colors, and photos from four more labs agree with the photo.",
+      "severity": "wrong"
+    }
+  ],
+  "missed": [
+    { "text": "A clear soda colored with the extract lost color over nine days at about 27 °C and changed little at 4 to 5 °C.", "claims": ["soda-store", "soda-cold", "soda-nine"] },
+    { "text": "A 2025 study stored butterfly pea drinks for five weeks at 4, 27 and 45 °C. Pigment fell, most at the higher temperatures. We could read only the abstract.", "claims": ["pus-five"] },
+    { "text": "In its favor: at pH 3 and 100 °C it kept its pigment longer than red cabbage and hibiscus did, and bisulfite had only a minor effect. We could read only the abstract.", "claims": ["per-heat", "per-sulf"] },
+    { "text": "FDA's 2025 rule puts heavy users at 467 mg of extract a day from all listed foods. That is about half of one can at the level in this record.", "claims": ["fr25-dose", "fas-soda"] },
+    { "text": "In the goat milk test, adding honey canceled the blue.", "claims": ["goa-h4"] }
+  ],
+  "doubt": "Nobody seems to have published a test of the listed extract in a clear citrus drink under light. The closest soda was less acidic and still lost color in nine days at about 27 °C, and the best light figure is second hand.",
+  "verdict": "stands after correction"
+}

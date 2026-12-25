@@ -1,0 +1,130 @@
+{
+ "id": "yerba-santa",
+ "trials": [
+  {
+   "claim": "wt-main",
+   "form": "leaf-extract",
+   "kind": "repeated",
+   "grams": 0.4,
+   "why": "A commercial leaf extract for twelve weeks, 49 women. The main outcome, body weight, did not differ reliably from placebo."
+  },
+  {
+   "claim": "hoch",
+   "form": "hed-salt",
+   "kind": "acute",
+   "grams": 0.03,
+   "why": "Single 30 mg doses of the purified salt in two small crossover studies."
+  },
+  {
+   "claim": "zeh-res",
+   "form": "hed-salt",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "One mouth rinse of the purified salt, with no placebo for the fifteen patients."
+  }
+ ],
+ "measures": {},
+ "supplyGrade": "C",
+ "supplyWhy": "A Forest Service guide describes wild pruning for US and export markets. No tonnage is published.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.009,
+     "kind": "rule",
+     "label": "Top level in a 1965 trade survey",
+     "text": "One flavor firm reported 25 ppm of the fluid extract as its maximum in drinks. That is 9 mg in a can. FDA sets no number.",
+     "claims": [
+      "fema-65",
+      "fema-one",
+      "fema-soda"
+     ]
+    },
+    {
+     "grams": 0.4,
+     "kind": "trial",
+     "label": "Daily dose in the weight trial",
+     "text": "Women took 400 mg a day of a commercial extract in capsules for 12 weeks. Body weight, the main outcome, did not differ reliably from placebo. We found no test of this much in a drink.",
+     "claims": [
+      "nct-dose",
+      "wt-main",
+      "wt-dose"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#f3eed6",
+    "word": "Nearly clear, our guess",
+    "basis": "drawn",
+    "text": "We found no color reading. At 9 mg a can the extract should add almost no color. A larger dose could turn it brown or milky, as the leaf did in 1887.",
+    "claims": [
+     "ro-color",
+     "ro-milk"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 0.006,
+     "kind": "rule",
+     "label": "Top level in a 1965 trade survey",
+     "text": "One flavor firm reported 25 ppm of the fluid extract as its maximum in drinks, mainly soft drinks. That is 6 mg in a bottle. FDA sets no number.",
+     "claims": [
+      "fema-65",
+      "fema-one",
+      "fema-soda"
+     ]
+    },
+    {
+     "grams": 0.4,
+     "kind": "trial",
+     "label": "Daily dose in the weight trial",
+     "text": "Women took 400 mg a day of a commercial extract in capsules for 12 weeks. Body weight, the main outcome, did not differ reliably from placebo. We found no test of this much in a smoothie.",
+     "claims": [
+      "nct-dose",
+      "wt-main",
+      "wt-dose"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#a9b27c",
+    "word": "Set by the greens and fruit",
+    "basis": "drawn",
+    "text": "We found no published smoothie with it. At 6 mg in 240 mL the extract should not show, so the greens and fruit would set the color. The shade here is ours."
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.012,
+     "kind": "rule",
+     "label": "Top level in a 1965 trade survey",
+     "text": "One flavor firm reported 400 ppm of the fluid extract as its maximum in baked goods. That is 12 mg in 30 g. FDA sets no number.",
+     "claims": [
+      "fema-65",
+      "fema-one"
+     ]
+    },
+    {
+     "grams": 0.4,
+     "kind": "trial",
+     "label": "Daily dose in the weight trial",
+     "text": "Women took 400 mg a day of a commercial extract in capsules for 12 weeks. Body weight, the main outcome, did not differ reliably from placebo. We found no test of this much in a snack.",
+     "claims": [
+      "nct-dose",
+      "wt-main",
+      "wt-dose"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#cfa873",
+    "word": "Plain baked tan",
+    "basis": "drawn",
+    "text": "We found no published snack with it. At 12 mg in 30 g the extract should not show on a baked surface. The shade here is ours."
+   }
+  }
+ }
+}

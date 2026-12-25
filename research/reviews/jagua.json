@@ -1,0 +1,169 @@
+{
+ "id": "jagua",
+ "date": "2026-12-25",
+ "claimsChecked": 163,
+ "sourcesOpened": 56,
+ "changes": [
+  {
+   "field": "briefs.smoothie.objection, briefs.smoothie.alternative",
+   "was": "Spinach or blueberries for the shade itself, which FDA does not count as added color",
+   "now": "Only when they are there as food. Used only to color, they count as color additives",
+   "why": "The quote stopped at a semicolon. The same sentence of 21 CFR 70.3(f) goes on to say that a food deliberately used as a color, as in pink lemonade, is a color additive.",
+   "severity": "wrong"
+  },
+  {
+   "field": "human, safety[8]",
+   "was": "A skin patch test on 55 adults, listed as evidence in people",
+   "now": "Two studies in which 16 men drank genipap juice. The patch test is a safety note",
+   "why": "Nobody swallowed anything in the patch test, so it could not stand as evidence from eating. The juice studies were already in the record, filed under safety. They tracked markers in urine and tested no benefit.",
+   "severity": "wrong"
+  },
+  {
+   "field": "behavior.stability[3], measurements.loss-sport, measurements.loss-energy",
+   "was": "Four drinks, and at 4 °C each lost almost as much as at 25 °C",
+   "now": "Six drinks. The sport drink lost 47% at 25 °C and 30% at 4 °C",
+   "why": "FDA's table has six ready-to-drink products and the record left out two. The sport drink breaks the claim that the cold never helps.",
+   "severity": "wrong"
+  },
+  {
+   "field": "places[3]",
+   "was": "In Brazil the fruit is eaten ripe, not made into blue",
+   "now": "In Brazil unripe fruit also gives a blue dye",
+   "why": "The Embrapa book cited there says the blue liquid of the unripe fruit is often used as a dye, above all by Indigenous people, and lately in cooking.",
+   "severity": "wrong"
+  },
+  {
+   "field": "measurements.halflife-ph3-20",
+   "was": "The high end is the version dried with starch",
+   "now": "The high end is the unfermented version",
+   "why": "Two of the three versions were dried with starch. What set the longest-lasting one apart is that it was not fermented.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.snack.function, briefs.snack.objection, briefs.snack.job",
+   "was": "Navy on pale corn. On potato chips 0.1% barely shows. Grade B",
+   "now": "Gray-blue for a pale corn chip. Potato chips stay yellow even at 0.4%, and the maker proposes no blue for them. Grade C",
+   "why": "FDA's use table marks blue as not intended for potato chips. Its photos show crackers as slate at 0.3%, not navy, and they show no corn chip.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.color[0], briefs.sparkling.function",
+   "was": "It stays blue in acid",
+   "now": "Its hue is published only for pH 3.6 to 5.0",
+   "why": "The one source is an abstract that stops at pH 3.6. The sparkling drink is set at pH 2.8 to 3.5.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.objection",
+   "was": "A soft drink lost 18% in 42 days, stretched out to month six",
+   "now": "The fruit drink, the use the rule names, lost 47% in 49 days at 25 °C and 44% at 4 °C",
+   "why": "The objection rested on soda, which the rule does not name. The drink that is listed faded fastest of the six.",
+   "severity": "overstated"
+  },
+  {
+   "field": "measurements.halflife-ph36",
+   "was": "86 to 105 days at pH 3.6",
+   "now": "86 days at pH 3.6",
+   "why": "The abstract ties only the 86 to pH 3.6. JECFA's summary runs the whole range together.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.stability",
+   "was": "Grade A",
+   "now": "Grade B",
+   "why": "FDA's memo is a summary of the maker's unpublished tests. It gives no light, no packaging and no loss during baking.",
+   "severity": "overstated"
+  },
+  {
+   "field": "regulatory[3]",
+   "was": "FDA has said that being edible is not enough",
+   "now": "A 2016 FDA draft said so, but FDA later withdrew it",
+   "why": "The line comes from the notice that withdrew the draft guidance. It is not standing FDA advice.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.stability[1], measurements.loss-ph3-15d, briefs.sparkling.stability",
+   "was": "The maker projects half the color lost in 64 to 96 days at pH 3 and 20 °C",
+   "now": "The maker's patents disagree. A graph in the older one shows about a third gone in 15 days",
+   "why": "The first researcher listed the older patent but used nothing from it. As we read Fig. 6, absorbance fell from about 0.40 to 0.27 in 360 hours. That is two to three times the loss the newer patent projects.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety[3]",
+   "was": "No mention of tumors in the 12-month rat study",
+   "now": "Two of 25 males at the top dose had malignant lymphoma. EFSA judged them not likely caused by the color",
+   "why": "EFSA first said the tumors had not been properly described, then accepted a second pathologist's review. The maker also ran no long-term cancer study on this color. A reader should see both.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety[1]",
+   "was": "Two published cases of skin allergy, one only suspected",
+   "now": "EFSA found four papers. In three of them, patch tests pointed to genipin",
+   "why": "The record counted the reports it had found itself. EFSA's 2025 opinion had already counted more.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability[9], unknowns[2]",
+   "was": "No comparison with butterfly pea",
+   "now": "A 2021 review calls genipin blues unstable in drinks near pH 3, where butterfly pea did not clump, but steadier in light",
+   "why": "The brief itself names butterfly pea as an alternative. The review compares separate studies, so a side-by-side test is now listed as an open question.",
+   "severity": "missing"
+  },
+  {
+   "field": "regulatory[0], unknowns[3]",
+   "was": "Soda is not in the rule, with no reason given",
+   "now": "FDA declined a first filing in 2020 and the maker then cut several foods. Two Sunkist water concentrates use the color with no fruit juice listed",
+   "why": "The list was cut after FDA said no, so the missing soda looks deliberate. The labels show how one brand reads the rule. They are not a clearance.",
+   "severity": "missing"
+  },
+  {
+   "field": "measurements.loss-yogurt, briefs.smoothie.stability",
+   "was": "Yogurt lost 9% in 22 days, pH not given",
+   "now": "Yogurt at pH 4 lost 9%, over 22 days in FDA's table and 42 in EFSA's",
+   "why": "Two regulators describe what looks like the same test and give different lengths. The record showed only one.",
+   "severity": "missing"
+  },
+  {
+   "field": "supply[1]",
+   "was": "Fruit picked mainly from wild trees",
+   "now": "The same, plus a July 2026 news report that it all now comes from farms in Magdalena Medio",
+   "why": "The two accounts conflict, and the newer one changes the supply risk.",
+   "severity": "missing"
+  },
+  {
+   "field": "tradition[1]",
+   "was": "Body paint credited only to groups in Colombia",
+   "now": "Adds a 1587 account of Indigenous people in Brazil painting with juice of the unripe fruit",
+   "why": "It is the oldest account we found, and it was in a source the record already cited.",
+   "severity": "missing"
+  }
+ ],
+ "missed": [
+  {
+   "text": "The maker's older patent, US 7,927,637, graphs 15 days of fading at pH 3, 5 and 7 beside synthetic Blue No. 2. Jagua lost about a third at pH 3 and 20 °C. Blue No. 2 lost nearly all of it. The patent does not state the light.",
+   "claims": ["o-fig6", "o-fig8", "o-test", "o-make"]
+  },
+  {
+   "text": "FDA's use table marks blue as not intended for potato chips. The maker proposes only green and brown there.",
+   "claims": ["ex-potato", "ex-na"]
+  },
+  {
+   "text": "FDA declined the first petition in March 2020 because the toxicology was too thin for the uses proposed.",
+   "claims": ["ex-declined"]
+  },
+  {
+   "text": "EFSA discusses malignant lymphoma in two top-dose rats and asked for a second pathologist. We found no mention of it in FDA's toxicology memo.",
+   "claims": ["ef-lymph", "ef-lymph-ok", "jf-neo", "tx-nolong"]
+  },
+  {
+   "text": "An open 2021 review compares genipin blues with butterfly pea and spirulina for acid, heat and light.",
+   "claims": ["rv-acid", "rv-light", "rv-10h"]
+  },
+  {
+   "text": "A July 2026 news report says the maker now buys all its fruit from farms.",
+   "claims": ["in-farms"]
+  }
+ ],
+ "doubt": "The drink the rule allows is the one that fades fastest: 47% of the color gone in 49 days in FDA's own file. At pH 3 the maker's two patents disagree by two to three times, and nobody has published a test under store light.",
+ "verdict": "weaker than claimed"
+}

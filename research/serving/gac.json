@@ -1,0 +1,185 @@
+{
+ "id": "gac",
+ "trials": [
+  {
+   "claim": "vu-n",
+   "form": "aril",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Rice cooked with gac for 30 days, against plain rice. The abstract gives beta-carotene per serving, not grams of aril."
+  },
+  {
+   "claim": "pt-n",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "A drink blend with other fruits, set against another supplement in the maker's patent. Nobody got a placebo."
+  }
+ ],
+ "measures": {
+  "vita-15": "aril",
+  "vita-low": "aril",
+  "vita-juice": "aril",
+  "vita-powder-low": "powder",
+  "vita-powder-dried": {
+   "form": "powder",
+   "moisture": 6
+  }
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "An Australian government report and journal papers describe the crop. We found no national area or tonnage.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 18,
+     "kind": "panel",
+     "label": "Pale at 5%",
+     "text": "At 5%, a still nectar measured pale yellow and scored 7.7 of 9, against 7.5 without gac. One Vietnamese study called 5% pale and unattractive. In another, tasters liked about 6% aril best.",
+     "claims": [
+      "nec-t1",
+      "nec-a",
+      "nec-b",
+      "nec-score",
+      "dt-pale",
+      "ct-aril",
+      "ct-range",
+      "ct-best"
+     ]
+    },
+    {
+     "grams": 36,
+     "kind": "panel",
+     "label": "Level a Vietnamese team chose",
+     "text": "10% gac flesh, picked for smell, taste and color at pH 6.3. The team then added 15% passion fruit, and the finished drink had a pH of 3.0.",
+     "claims": [
+      "dt-pale",
+      "dt-t10",
+      "dt-final",
+      "dt-keep"
+     ]
+    },
+    {
+     "grams": 54,
+     "kind": "panel",
+     "label": "Called harsh and bitter",
+     "text": "The same team wrote that 15 to 20% gac flesh smelled harsh and tasted bitter. Its own score table shows no such drop at 15%.",
+     "claims": [
+      "dt-harsh",
+      "dt-t15",
+      "dt-t10"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e7ddd1",
+    "word": "Very pale yellow",
+    "basis": "measured",
+    "text": "The meter read L* 88.7, a* 1.2 and b* 7.2 for a still, pasteurized nectar at pH 2.7 with 5% gac juice. We found no reading for a carbonated one.",
+    "claims": [
+     "nec-l",
+     "nec-a",
+     "nec-b",
+     "nec-t1",
+     "nec-ph",
+     "nec-heat"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 12,
+     "kind": "panel",
+     "label": "Low end of a fermented drink",
+     "text": "A drink fermented with 5 to 10% gac juice kept its sensory scores. We could read only the abstract. In a still nectar the same 5% looked pale yellow.",
+     "claims": [
+      "ferm-dose",
+      "ferm-taste",
+      "nec-t1",
+      "nec-b"
+     ]
+    },
+    {
+     "grams": 24,
+     "kind": "panel",
+     "label": "Level a Vietnamese team chose",
+     "text": "A Vietnamese team chose 10% gac flesh for its drink with passion fruit. It is also the top level in the fermented drink study.",
+     "claims": [
+      "dt-pale",
+      "dt-final",
+      "ferm-dose"
+     ]
+    },
+    {
+     "grams": 36,
+     "kind": "panel",
+     "label": "Called harsh and bitter",
+     "text": "The same team wrote that 15 to 20% gac flesh smelled harsh and tasted bitter. Its own score table shows no such drop at 15%.",
+     "claims": [
+      "dt-harsh",
+      "dt-t15",
+      "dt-t10"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#eacbab",
+    "word": "Pale peach",
+    "basis": "drawn",
+    "text": "We found no published color for a gac smoothie. With 5% gac, one nectar measured pale yellow and one Vietnamese drink came out a light red, so we drew a pale peach.",
+    "claims": [
+     "nec-t1",
+     "nec-b",
+     "dt-pale"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.0003,
+     "kind": "rule",
+     "label": "Bar level in the stopped notice",
+     "text": "An Australian report says the notice covered 10 mg of powder per kg of nutrition bar. FDA stopped its review at the maker's request, so even this level has no FDA answer.",
+     "claims": [
+      "au-level",
+      "grn-stop"
+     ]
+    },
+    {
+     "grams": 0.3,
+     "kind": "panel",
+     "label": "Level picked for rice porridge",
+     "text": "Thirty students rated rice porridge with 1 and 1.5% dried aril high. The authors picked 1%.",
+     "claims": [
+      "por-level",
+      "por-score",
+      "por-panel"
+     ]
+    },
+    {
+     "grams": 0.45,
+     "kind": "panel",
+     "label": "Highest level in the gummies",
+     "text": "Gummies with 0.5, 1.0 and 1.5% freeze-dried aril all scored above gummies without it.",
+     "claims": [
+      "gm-dose",
+      "gm-above"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#c48f61",
+    "word": "Warm orange",
+    "basis": "measured",
+    "text": "The meter read L* 63.5, a* 14.8 and b* 32.3 for boiled macaroni with 5% aril puree. We found no reading for a baked cracker with dried aril.",
+    "claims": [
+     "mac-5",
+     "mac-boil",
+     "mac-puree"
+    ]
+   }
+  }
+ }
+}

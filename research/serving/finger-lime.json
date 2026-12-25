@@ -1,0 +1,41 @@
+{
+ "id": "finger-lime",
+ "trials": [],
+ "measures": {
+  "vitc-pulp": "vesicles",
+  "vitc-dried": { "form": "freeze-dried", "moisture": 4 },
+  "vitc-whole": "other"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "An Australian agency's 2021 count, quoted in a grower report. No US tonnage is published.",
+ "briefs": {
+  "sparkling": {
+   "marks": [],
+   "look": {
+    "hex": "#eeeedd",
+    "word": "Nearly clear, faint haze",
+    "basis": "drawn",
+    "text": "Nobody has described this drink. So little oil adds almost no color, and an emulsion can leave a faint haze, so we drew it nearly clear."
+   }
+  },
+  "smoothie": {
+   "marks": [],
+   "look": {
+    "hex": "#d8cfa4",
+    "word": "Pale, olive or pink dots",
+    "basis": "reported",
+    "text": "The base color is ours. After high pressure, green pulp turned olive green and red pulp deepened slightly, so the pearls would show as olive or pink dots.",
+    "claims": ["hpp-color"]
+   }
+  },
+  "snack": {
+   "marks": [],
+   "look": {
+    "hex": "#d6b888",
+    "word": "Baked tan, small flecks",
+    "basis": "drawn",
+    "text": "Nobody has described this snack. Fresh pulp runs from green to pink and red, so we drew small muted flecks on a plain baked base."
+   }
+  }
+ }
+}

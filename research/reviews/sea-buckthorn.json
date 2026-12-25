@@ -1,0 +1,251 @@
+{
+ "id": "sea-buckthorn",
+ "date": "2026-12-25",
+ "claimsChecked": 118,
+ "sourcesOpened": 93,
+ "changes": [
+  {
+   "field": "safety: Metals from polluted ground",
+   "was": "Mine-heap berries held 0.041 mg/kg of cadmium, near the EU limit of 0.05",
+   "now": "Three of four mine-heap samples held 0.032 to 0.041 mg/kg, above today's EU limit of 0.030",
+   "why": "The record repeated an old EU cadmium limit from the paper. Today's limit for berries is lower, and three of four mine-heap samples are over it.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.snack.handling, safety: Acrylamide in baked goods",
+   "was": "Both baking studies that measured acrylamide found more with untreated berry",
+   "now": "Two cookie studies disagree. One found 16 to 20% more at 1 to 3% berry, the other 89% less at a 1% flour swap",
+   "why": "The search log said both baking studies found more acrylamide with this berry. A 2022 cookie study found 89% less.",
+   "severity": "wrong"
+  },
+  {
+   "field": "tradition: Uvs Province",
+   "was": "Residents give the package when they travel to other provinces",
+   "now": "Residents give it to people from other provinces",
+   "why": "The source says who receives the gift. It says nothing about travel.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling.use",
+   "was": "We found no soda recipe",
+   "now": "A Russian patent describes a fizzy soft drink with about 2 to 3% of this juice",
+   "why": "The record said it found no soda recipe. A 2009 Russian patent gives one, at about half the dose in this brief.",
+   "severity": "wrong"
+  },
+  {
+   "field": "searches",
+   "was": "Shorthand strings. Six of seven counts did not match when rerun",
+   "now": "17 exact strings, each rerun with the same count",
+   "why": "The search log paraphrased its queries, so nobody could repeat them.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling.function",
+   "was": "Grade B. Beer tasters found 5% juice balanced and fruity",
+   "now": "Grade C. Tests clash. At 5%, juice cut the taste of a rye soft drink from 3.4 to 1.8 of 5. A kombucha with juice scored best of four",
+   "why": "The record had one drink test, in beer. Two more exist. The juice spoiled a rye bread soft drink at the same dose, and did well in a kombucha after baking soda cut its acid.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.handling",
+   "was": "Grade B. With the oil out, beer foam was unhurt. Haze was not reported",
+   "now": "Grade C. Haze and sediment are the open risks. Juice cut the clarity of a rye drink from 3.8 to 2.2 of 5",
+   "why": "Nobody has measured how clear a soda with this juice stays. In the closest tests, a rye drink lost clarity and a kombucha dropped a large amount of berry sediment.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.job, briefs.snack.alternative",
+   "was": "Tart fruit flavor",
+   "now": "Berry flavor",
+   "why": "Tasters scored berry taste and aroma in the cookie study. No snack test we found scored tartness.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.objection, measurements.vitc-hotair",
+   "was": "0.9 g brings about 3 mg of vitamin C",
+   "now": "About 1 to 3 mg before baking. Almost 30% of children disliked a bar that held the berry",
+   "why": "The 3 mg came from the best powder. By our arithmetic, berries dried in hot air hold less than a third as much vitamin C.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.smoothie.function",
+   "was": "Yogurt with the puree scored 3.87 of 5, the lowest in its test",
+   "now": "Overall quality did not differ significantly from the other yogurts. Its odor was liked less",
+   "why": "Quoting only the lowest score hid that the yogurts did not differ significantly in overall quality.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.smoothie.stability",
+   "was": "A chilled sugar syrup showed no vitamin C loss in eight weeks",
+   "now": "That syrup was 35 to 40 °Brix, far sweeter than a smoothie. Plain juice lost 11 to 12% in a week at 6 °C",
+   "why": "A syrup that sweet does not speak for a smoothie. The same paper cites a chilled juice that lost almost 86% of its vitamin C in three months.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.smoothie.handling",
+   "was": "The juice needs homogenizing or gum",
+   "now": "Makers steady it with gum. Pressure left 85.93 to 89.77% of an enzyme that breaks down pectin, so the cloud may still settle",
+   "why": "The homogenizing study measured particle size and color, not whether the puree still separates. Pressure treatment leaves most of a pectin enzyme working.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.processing",
+   "was": "Pasteurizing itself costs little vitamin C",
+   "now": "It can cost little or a lot. Five minutes in boiling water cut it significantly, and making concentrate cost 50%",
+   "why": "One heat test was written up as a rule. Two other studies found real losses.",
+   "severity": "overstated"
+  },
+  {
+   "field": "human: blood sugar trial",
+   "was": "Fasting glucose fell 0.14 mmol/L on puree and rose 0.07 on placebo",
+   "now": "Adds that the fall on puree was not significant by itself (p = 0.224)",
+   "why": "The gap between puree and placebo was significant, but the fall on puree was not. Part of the gap is a rise on placebo.",
+   "severity": "overstated"
+  },
+  {
+   "field": "compounds: Beta-carotene",
+   "was": "Total carotenoids did not change in three months of storage",
+   "now": "The total held in dark storage, but beta-carotene fell in one of two cultivars",
+   "why": "The same study reports that beta-carotene fell in one of its two cultivars.",
+   "severity": "overstated"
+  },
+  {
+   "field": "measurements.vite-berry",
+   "was": "Alpha-tocopherol, 42.6 to 124.6 mg/kg",
+   "now": "All vitamin E forms, 56 to 140 mg/kg",
+   "why": "The old vitamin E range came from multiplying two other ranges. No source reports it.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.objection",
+   "was": "Nobody would buy a drink with 80% juice",
+   "now": "At 5%, juice cut the taste of a rye soft drink to 1.8 of 5. The same dose of black chokeberry juice scored 4.8",
+   "why": "The objection leaned on a drink with 16 times the juice this brief uses. A test at the brief's own dose is stronger, and another berry did better in it.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.sparkling.stability",
+   "was": "Beer with live yeast held its vitamin C, with no pH given",
+   "now": "Adds the beer's pH of about 4, and the fatty, sweaty and cooked smells that heating brings",
+   "why": "A shelf-stable soda gets heated, and heating this juice brought fatty, sweaty and cooked smells. The brief left that out.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.snack.function",
+   "was": "Cookies with 3% berry scored 8.50 of 10 against 9.08 for plain",
+   "now": "Adds a second study. A 1% flour swap cut the cookie score from 4.14 to 3.79 of 5",
+   "why": "A second cookie study found a significant drop in score when 1% of the flour was swapped for this berry. The record had only the kinder one.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.snack.handling, briefs.snack.pilot",
+   "was": "An enzyme cut acrylamide by 35 to 64%, so pilot it with the enzyme",
+   "now": "That step first neutralizes the berry from pH 3.4 to 6.8. The pilot now tests acrylamide and taste without it",
+   "why": "The enzyme step that lowers acrylamide first brings the berry from pH 3.4 to 6.8, which takes away its sourness. The record did not say so.",
+   "severity": "missing"
+  },
+  {
+   "field": "human",
+   "was": "Ten entries",
+   "now": "Thirteen. Adds a glucose test meal, a flavonol extract trial and a berry oil trial",
+   "why": "Three small controlled studies were missing. One of them, on a flavonol extract, found no significant effect on its blood markers.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: Blood thinners",
+   "was": "Not covered",
+   "now": "5 g of the berry oil a day slowed platelet clumping in 12 men. Juice did not in 20",
+   "why": "The berry oil slowed platelet clumping in a small trial, and whole juice holds 0.7 to 3.6% pulp oil. People on blood thinners should hear that.",
+   "severity": "missing"
+  },
+  {
+   "field": "tradition: Chitral, otherNames: Khilghitu",
+   "was": "The fruit is eaten as a snack, with no people named",
+   "now": "Kho and Wakhi people eat the fruit as a snack",
+   "why": "The source lists a Kho name and Wakhi names for the plant, so both peoples should get the credit.",
+   "severity": "missing"
+  },
+  {
+   "field": "supply, first line",
+   "was": "2.07 million hectares in China, 1.35 million of them planted",
+   "now": "2.07 million hectares, wild and planted together",
+   "why": "The review's wild and planted figures add up to more than its own total, so the split is not safe to print.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A 2024 study added a commercial juice to kvass, a rye bread soft drink. The taste score fell by almost half in both batches at 5%, and clarity fell too. Black chokeberry juice at the same dose scored far better.",
+   "claims": [
+    "kvplain",
+    "kvjuice",
+    "kvplain2",
+    "kvjuice2",
+    "kvchoke",
+    "kvworse"
+   ]
+  },
+  {
+   "text": "A 2025 study made a kombucha with about a quarter juice. Ten tasters scored it best of four, but the juice was first neutralized to pH 5.0, and a large amount of berry sediment settled out.",
+   "claims": [
+    "kbbest",
+    "kbten",
+    "kbph",
+    "kbdil",
+    "kbsed"
+   ]
+  },
+  {
+   "text": "A 2009 Russian patent gives a recipe for a fizzy soft drink in which this juice makes up one fifth of an 11.0 to 14.2% juice blend.",
+   "claims": [
+    "fizzpat"
+   ]
+  },
+  {
+   "text": "A 2022 cookie study swapped 1% of the flour for freeze-dried berry. Acrylamide fell by 89% and the overall score fell significantly.",
+   "claims": [
+    "ck22mix",
+    "ck22cut",
+    "ck22row",
+    "ck22taste"
+   ]
+  },
+  {
+   "text": "EU Regulation 2023/915 sets a cadmium limit of 0.030 mg/kg for berries and small fruits.",
+   "claims": [
+    "eucd"
+   ]
+  },
+  {
+   "text": "Almost 30% of children disliked a bar with sea buckthorn and pumpernickel, the lowest rated of five. Repeated tasting raised liking in a later study.",
+   "claims": [
+    "bar30",
+    "barlow",
+    "barrep"
+   ]
+  },
+  {
+   "text": "Three small controlled human studies: a glucose meal in ten men, a flavonol extract in 14 men and the berry oil in 12 men.",
+   "claims": [
+    "glu10",
+    "oatnull",
+    "plt"
+   ]
+  },
+  {
+   "text": "A 2022 pooling of 15 studies found lower blood lipids only in people whose lipids were already abnormal.",
+   "claims": [
+    "meta15"
+   ]
+  },
+  {
+   "text": "US brands already sell the juice in a cold-pressed blend and the powder on popcorn, with no public FDA document that covers either use.",
+   "claims": [
+    "usshot",
+    "uspop"
+   ]
+  }
+ ],
+ "doubt": "We found no public US document that clears it as a food ingredient. Where someone put the brief's own 5% of juice in a soft drink, trained tasters cut the taste score almost in half, and the vitamin C that justifies the smoothie fades fast once air gets in.",
+ "verdict": "weaker than claimed"
+}

@@ -1,0 +1,2259 @@
+{
+ "schema": 1,
+ "id": "grains-of-paradise",
+ "common": "Grains of paradise",
+ "scientific": "Aframomum melegueta K.Schum.",
+ "family": "Zingiberaceae",
+ "foodPart": "Dried seeds",
+ "hook": {
+  "text": "FDA already lists it as a spice, under a botanical name no longer in use. Every human trial used a concentrated extract instead, 30 to 500 mg a day.",
+  "claims": [
+   "cfr-list",
+   "kew-syn",
+   "sug14-design",
+   "afp-design"
+  ]
+ },
+ "summary": {
+  "text": "A pungent, aromatic seed from West Africa, in the ginger family. Its heat comes from 6-paradol, 6-gingerol and 6-shogaol, which act on the same nerve sensor as chili. FDA's spice list covers the ground seed. Every trial used a concentrated extract. The one US trial mixed 40 mg with another supplement and found no change in body fat.",
+  "claims": [
+   "tox-plant",
+   "shim-trpv1",
+   "cfr-list",
+   "sug14-design",
+   "allen-n",
+   "allen-null"
+  ]
+ },
+ "otherNames": [
+  {
+   "name": "Alligator pepper",
+   "where": "Nigeria and West Africa",
+   "claims": [
+    "ghana-names",
+    "tox-names"
+   ]
+  },
+  {
+   "name": "Melegueta pepper",
+   "where": "West Africa and the spice trade",
+   "claims": [
+    "ghana-names",
+    "pep-guinea"
+   ]
+  },
+  {
+   "name": "Guinea pepper",
+   "where": "West Africa",
+   "claims": [
+    "tox-names"
+   ]
+  }
+ ],
+ "forms": [
+  {
+   "id": "seed",
+   "label": "Dried seeds, whole or ground",
+   "claims": [
+    "cfr-list",
+    "van-dry"
+   ]
+  },
+  {
+   "id": "extract",
+   "label": "Hydroalcoholic seed extract, standardized",
+   "claims": [
+    "afp-id",
+    "van-std"
+   ]
+  },
+  {
+   "id": "oil",
+   "label": "Steam-distilled seed essential oil",
+   "claims": [
+    "pep-hd",
+    "pep-yields"
+   ]
+  }
+ ],
+ "places": [
+  {
+   "place": "Eastern and Ashanti regions, Ghana",
+   "iso3": "GHA",
+   "lat": 6.3,
+   "lon": -0.9,
+   "kind": "cultivated",
+   "text": "Five farming communities here were surveyed plant by plant. An extract maker buys sun-dried seeds in markets in the same two regions.",
+   "claims": [
+    "ghana-cult",
+    "van-ghana"
+   ]
+  },
+  {
+   "place": "Cameroon",
+   "iso3": "CMR",
+   "lat": 4.6,
+   "lon": 11.5,
+   "kind": "wild harvest",
+   "text": "A 2019 survey took 30 samples of the grains from small farmers and local markets in three growing zones. It classes them as an edible forest product.",
+   "claims": [
+    "myco-sample"
+   ]
+  },
+  {
+   "place": "Abidjan, Ivory Coast",
+   "iso3": "CIV",
+   "lat": 5.35,
+   "lon": -4.02,
+   "kind": "processing",
+   "text": "A US toxicology team bought its seeds from a commercial supplier here. It had them identified at a herbarium.",
+   "claims": [
+    "tox-abidjan"
+   ]
+  },
+  {
+   "place": "Guinea",
+   "iso3": "GIN",
+   "lat": 10.4,
+   "lon": -11.3,
+   "kind": "mixed",
+   "text": "A 2025 study of nine peppers bought its melegueta pepper at a spice store. The stated origin was Guinea.",
+   "claims": [
+    "pep-guinea"
+   ]
+  },
+  {
+   "place": "Lagos, Nigeria",
+   "iso3": "NGA",
+   "lat": 6.52,
+   "lon": 3.38,
+   "kind": "processing",
+   "text": "A milk candy study bought its spices in Lagos, alligator pepper among them. They were carried to the laboratory in Okitipupa.",
+   "claims": [
+    "candy-src"
+   ]
+  }
+ ],
+ "tradition": [
+  {
+   "place": "West Africa",
+   "text": "The seeds season food across the region. The same seeds are a household remedy for stomachache, diarrhea and snakebite.",
+   "claims": [
+    "tox-westafrica"
+   ]
+  },
+  {
+   "place": "Ghana, Nigeria, Senegal and Cameroon",
+   "text": "A 2026 paper describes centuries of use in the traditional medicine of these four countries. The seed served as a warming tonic for digestion and a remedy to strengthen the body.",
+   "claims": [
+    "shim-tradition"
+   ]
+  },
+  {
+   "place": "Cameroon",
+   "text": "Farmers and market traders sell the grains as an edible forest product, next to bush mango kernels and calabash nutmeg.",
+   "claims": [
+    "myco-sample"
+   ]
+  }
+ ],
+ "compounds": [
+  {
+   "name": "6-Paradol",
+   "job": "The pungent compound both commercial extracts are standardized to. Opens the same nerve sensor as chili. Of the three, only it cut body fat in mice.",
+   "pubchemCid": null,
+   "signature": true,
+   "claims": [
+    "afp-id",
+    "shim-trpv1",
+    "sna-majors",
+    "mice-paradol"
+   ]
+  },
+  {
+   "name": "6-Gingerol",
+   "job": "Pungent, and the least stable of the three. Heat and acid pull out water and turn it into 6-shogaol.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "sna-majors",
+    "gstab-labile"
+   ]
+  },
+  {
+   "name": "6-Shogaol",
+   "job": "Pungent, and what 6-gingerol becomes under heat and acid. It matched aspirin in a test of swelling in rat paws.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "gstab-labile",
+    "cox-shogaol"
+   ]
+  },
+  {
+   "name": "α-Humulene",
+   "job": "Half of the seed's essential oil in a 2025 analysis. It smells woody and hop-like.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "pep-eo"
+   ]
+  },
+  {
+   "name": "β-Caryophyllene",
+   "job": "A quarter of the same essential oil. It smells peppery and woody.",
+   "pubchemCid": null,
+   "signature": false,
+   "claims": [
+    "pep-eo"
+   ]
+  }
+ ],
+ "measurements": [
+  {
+   "id": "paradol-afperfit",
+   "what": "6-Paradol",
+   "form": "standardized seed extract, AfperFit",
+   "subject": "extract",
+   "min": 2,
+   "max": null,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "HPLC, product specification",
+   "year": 2022,
+   "claims": [
+    "afp-id"
+   ]
+  },
+  {
+   "id": "paradol-afperfit-cap",
+   "what": "6-Paradol per 250 mg capsule",
+   "form": "standardized seed extract, AfperFit",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 5,
+   "unit": "mg",
+   "basis": "as sold",
+   "method": "HPLC",
+   "year": 2022,
+   "claims": [
+    "afp-cap"
+   ]
+  },
+  {
+   "id": "paradol-vanizem",
+   "what": "6-Paradol",
+   "form": "standardized seed extract, Vanizem",
+   "subject": "extract",
+   "min": 1.5,
+   "max": 5.5,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "UHPLC with photodiode array detection",
+   "year": 2025,
+   "claims": [
+    "van-ranges"
+   ]
+  },
+  {
+   "id": "gingerol-vanizem",
+   "what": "6-Gingerol",
+   "form": "standardized seed extract, Vanizem",
+   "subject": "extract",
+   "min": 2.5,
+   "max": 7.0,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "UHPLC with photodiode array detection",
+   "year": 2025,
+   "claims": [
+    "van-ranges"
+   ]
+  },
+  {
+   "id": "shogaol-vanizem",
+   "what": "6-Shogaol",
+   "form": "standardized seed extract, Vanizem",
+   "subject": "extract",
+   "min": 0.4,
+   "max": 2.0,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "UHPLC with photodiode array detection",
+   "year": 2025,
+   "claims": [
+    "van-ranges"
+   ]
+  },
+  {
+   "id": "vanilloids-vanizem",
+   "what": "Total vanilloids",
+   "form": "standardized seed extract, Vanizem",
+   "subject": "extract",
+   "min": 10,
+   "max": null,
+   "typical": null,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "UHPLC with photodiode array detection",
+   "year": 2025,
+   "claims": [
+    "van-std",
+    "van-caps"
+   ],
+   "as": "capsaicin equivalents"
+  },
+  {
+   "id": "paradol-area",
+   "what": "6-Paradol, share of extract peak area",
+   "form": "ethanol seed extract",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 30.5,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "LC-MS, percentage of total peak area at 254 nm",
+   "year": 2010,
+   "claims": [
+    "tox-peaks"
+   ]
+  },
+  {
+   "id": "gingerol-area",
+   "what": "6-Gingerol, share of extract peak area",
+   "form": "ethanol seed extract",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 19.5,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "LC-MS, percentage of total peak area at 254 nm",
+   "year": 2010,
+   "claims": [
+    "tox-peaks"
+   ]
+  },
+  {
+   "id": "shogaol-area",
+   "what": "6-Shogaol, share of extract peak area",
+   "form": "ethanol seed extract",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 12.5,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "LC-MS, percentage of total peak area at 254 nm",
+   "year": 2010,
+   "claims": [
+    "tox-peaks"
+   ]
+  },
+  {
+   "id": "paradol-mgg",
+   "what": "6-Paradol",
+   "form": "ethanol seed extract",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 1.2,
+   "unit": "mg/g",
+   "basis": "not stated",
+   "method": "HPLC after bioassay-guided fractionation, same laboratory as the peak-area figures",
+   "year": 2014,
+   "claims": [
+    "cox-mgg"
+   ]
+  },
+  {
+   "id": "extract-yield",
+   "what": "Ethanol extract yield from dry seed",
+   "form": "dried seed",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 2,
+   "unit": "%",
+   "basis": "dry",
+   "method": "95% ethanol 1:10 w/v, 24 h at 24 °C, rotary evaporation",
+   "year": 2010,
+   "claims": [
+    "tox-yield"
+   ]
+  },
+  {
+   "id": "extract-yield-uae",
+   "what": "Ethanol extract yield from ground seed",
+   "form": "ground seed",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 4.8,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "ultrasound-assisted extraction with 70% ethanol",
+   "year": 2025,
+   "claims": [
+    "pep-yields"
+   ]
+  },
+  {
+   "id": "eo-yield",
+   "what": "Essential oil yield",
+   "form": "ground seed",
+   "subject": "whole food",
+   "min": 0.21,
+   "max": 0.3,
+   "typical": 0.27,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "2 h hydrodistillation, Clevenger apparatus; the range is the span published in the same table",
+   "year": 2025,
+   "claims": [
+    "pep-yields",
+    "pep-hd"
+   ]
+  },
+  {
+   "id": "humulene-eo",
+   "what": "α-Humulene",
+   "form": "seed essential oil",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 50.31,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "GC-MS, share of identified compounds",
+   "year": 2025,
+   "claims": [
+    "pep-eo"
+   ]
+  },
+  {
+   "id": "caryophyllene-eo",
+   "what": "β-Caryophyllene",
+   "form": "seed essential oil",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 26.38,
+   "unit": "%",
+   "basis": "not stated",
+   "method": "GC-MS, share of identified compounds",
+   "year": 2025,
+   "claims": [
+    "pep-eo"
+   ]
+  },
+  {
+   "id": "mn-seed",
+   "what": "Manganese",
+   "form": "ground seed",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 136.61,
+   "unit": "mg/kg",
+   "basis": "as sold",
+   "method": "microwave acid digestion, then total reflection X-ray fluorescence",
+   "year": 2025,
+   "claims": [
+    "pep-mn",
+    "pep-mn-tab",
+    "pep-txrf"
+   ],
+   "nutrient": "manganese",
+   "converted": "The same value is 13.7 mg per 100 g of seed."
+  },
+  {
+   "id": "tpc-ee",
+   "what": "Total phenolics",
+   "form": "ethanol seed extract",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 213,
+   "unit": "mg/g",
+   "basis": "as sold",
+   "method": "Folin reagent, per gram of extract",
+   "year": 2025,
+   "claims": [
+    "pep-tpc"
+   ],
+   "as": "gallic acid equivalents"
+  },
+  {
+   "id": "tfc-ee",
+   "what": "Total flavonoids",
+   "form": "ethanol seed extract",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 346.78,
+   "unit": "mg/g",
+   "basis": "as sold",
+   "method": "colorimetric assay, per gram of extract",
+   "year": 2025,
+   "claims": [
+    "pep-tpc"
+   ],
+   "as": "rutin equivalents"
+  },
+  {
+   "id": "phenol-candy",
+   "what": "Total phenolics",
+   "form": "spice extract made for a candy study",
+   "subject": "extract",
+   "min": null,
+   "max": null,
+   "typical": 25.4,
+   "unit": "mg/100 g",
+   "basis": "not stated",
+   "method": "colorimetric, method not described in detail",
+   "year": 2025,
+   "claims": [
+    "candy-phenol"
+   ]
+  },
+  {
+   "id": "moisture-seed",
+   "what": "Moisture",
+   "form": "grains as traded",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 12.09,
+   "unit": "%",
+   "basis": "as sold",
+   "method": "moisture content of 30 farm and market samples from three zones",
+   "year": 2019,
+   "claims": [
+    "myco-moist"
+   ]
+  },
+  {
+   "id": "aflatoxin-seed",
+   "what": "Total aflatoxin",
+   "form": "grains as traded",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 0.32,
+   "unit": "other",
+   "basis": "as sold",
+   "method": "ELISA kits, validated with the VICAM fluorometric method",
+   "year": 2019,
+   "claims": [
+    "myco-afla",
+    "myco-method"
+   ],
+   "unitText": "ppb"
+  },
+  {
+   "id": "zearalenone-seed",
+   "what": "Zearalenone",
+   "form": "grains as traded",
+   "subject": "whole food",
+   "min": null,
+   "max": null,
+   "typical": 20.24,
+   "unit": "other",
+   "basis": "as sold",
+   "method": "ELISA kits, validated with the VICAM fluorometric method",
+   "year": 2019,
+   "claims": [
+    "myco-zea",
+    "myco-method"
+   ],
+   "unitText": "ppb"
+  }
+ ],
+ "behavior": {
+  "color": [
+   {
+    "text": "The seeds are small and reddish brown, so ground seed shows as dark specks. In the one published food test, a milk candy with this seed scored 7.70 of 9 for color. The plain candy scored 8.00.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "tox-plant",
+     "candy-sensory",
+     "candy-control"
+    ]
+   }
+  ],
+  "taste": [
+   {
+    "text": "A 2010 paper calls the seeds aromatic and pungent. The pungent compounds open TRPV1, the nerve sensor that capsaicin in chili also opens. One maker rates its extract by how much capsaicin it equals.",
+    "subject": "whole food",
+    "level": "sensory",
+    "claims": [
+     "tox-plant",
+     "shim-trpv1",
+     "van-caps"
+    ]
+   },
+   {
+    "text": "Tasters in Nigeria tried a milk candy with and without this seed. With it, flavor scored 8.00 of 9 against 6.10, and overall liking 7.60 against 6.70. Taste scored 6.70 against 6.20, a gap the paper does not count as significant.",
+    "subject": "finished serving",
+    "level": "sensory",
+    "claims": [
+     "candy-sensory",
+     "candy-control",
+     "candy-letters"
+    ]
+   }
+  ],
+  "solubility": [
+   {
+    "text": "The pungent compounds dissolve in fat far better than in water. Alcohol at 70%, with ultrasound, drew 4.8% out of the ground seed. Two hours of steam distilling gave 0.27% oil. Bound to a protein, 6-gingerol dissolved 1.50 times better in water.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pep-yields",
+     "gsol-bsa",
+     "gsol-hydrophobic"
+    ]
+   },
+   {
+    "text": "One trial extract was made to mix with water on purpose. The maker wrapped the alcohol extract in gum arabic, pea protein and citrus pectin, then spray-dried it to a powder.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "van-ethanol",
+     "van-process"
+    ]
+   }
+  ],
+  "stability": [
+   {
+    "text": "Acid and heat turn gingerol into shogaol. A lab held 6-gingerol in water at 37 to 100 °C and at pH 1, 4 and 7. It lasted best at pH 4. At pH 1 and 100 °C the change leveled off within 2 hours. This was measured on ginger, not on this seed.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "gstab-range",
+     "gstab-ph",
+     "gstab-100"
+    ]
+   },
+   {
+    "text": "The aroma sits in an essential oil that makes up 0.27% of the seed. Such oils evaporate easily. We found no measurement of how much aroma or pungency this seed loses in baking, pasteurizing or storage.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pep-yields"
+    ]
+   },
+   {
+    "text": "One maker kept its extract capsules at 15 to 35 °C through a 12-week trial, away from light and moisture.",
+    "subject": "extract",
+    "level": "process",
+    "claims": [
+     "afp-store"
+    ]
+   }
+  ],
+  "processing": [
+   {
+    "text": "The seeds are sun-dried where they are bought and kept at room temperature. Grains sampled in Cameroon averaged 12.09% moisture, which is wet for a dry snack.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "van-dry",
+     "myco-moist"
+    ]
+   },
+   {
+    "text": "Distilling the oil takes a lot of seed, because the yield is low. One study used 100 g of this seed per run, against 30 g of black pepper.",
+    "subject": "whole food",
+    "level": "process",
+    "claims": [
+     "pep-mass",
+     "pep-hd"
+    ]
+   },
+   {
+    "text": "In the candy study the spice went in late, with citric acid, once the sugar syrup had cooled to 50 °C. That keeps the aroma out of the hot step. The plain candy ended up the wettest, at 10.90% moisture. The spiced ones were drier.",
+    "subject": "finished serving",
+    "level": "process",
+    "claims": [
+     "candy-form",
+     "candy-moist"
+    ]
+   }
+  ]
+ },
+ "human": [
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Single-blind randomized placebo-controlled crossover, single dose",
+   "n": 19,
+   "population": "Healthy men aged 20 to 32, split by brown fat on PET",
+   "dose": "40 mg of alcohol extract of the seed, once",
+   "duration": "2 hours per visit",
+   "outcome": "Whole-body energy expenditure at 27 °C",
+   "result": "mixed",
+   "text": "Twelve men had brown fat that showed on a scan, and seven did not. This fat burns energy to make heat. Within 2 hours, energy use rose only in the men who had it, and significantly more than in the others. Placebo did nothing. So the effect depends on the person.",
+   "claims": [
+    "sug13-n",
+    "sug13-dose",
+    "sug13-result"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Single-blind randomized placebo-controlled crossover, 4 weeks",
+   "n": 19,
+   "population": "Non-obese Japanese women aged 20 to 22",
+   "dose": "30 mg of seed extract a day",
+   "duration": "4 weeks",
+   "outcome": "Visceral fat area at the navel and whole-body energy expenditure",
+   "result": "favorable",
+   "text": "Fat around the organs fell slightly on the extract and rose slightly on placebo. The difference was significant. Fat under the skin and total fat did not change. The change tracked how much organ fat a woman started with.",
+   "claims": [
+    "sug14-design",
+    "sug14-result"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Single-blind randomized placebo-controlled crossover, 5 weeks",
+   "n": 9,
+   "population": "Healthy young men with low brown fat activity",
+   "dose": "40 mg of seed extract a day",
+   "duration": "5 weeks",
+   "outcome": "Cold-induced thermogenesis and body composition",
+   "result": "mixed",
+   "text": "At a comfortable temperature, resting energy use did not change. In the cold, the men burned more energy to keep warm after the extract than after placebo. Their body fat percentage fell slightly. Nine people is a very small trial.",
+   "claims": [
+    "yone-design",
+    "yone-result",
+    "yone-fat"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized double-blind placebo-controlled, two groups, 12 weeks",
+   "n": 70,
+   "population": "Overweight adults aged 20 to 50 in Gujarat, India",
+   "dose": "250 mg of AfperFit extract twice a day, 5 mg of 6-paradol per capsule",
+   "duration": "12 weeks",
+   "outcome": "Energy expenditure, body composition by DEXA, fat distribution by CT",
+   "result": "mixed",
+   "text": "Energy use rose 18.55%, or 209 kcal a day. On placebo it did not change. The area of fat around the organs fell 16.59 square cm, and rose on placebo. Lean mass fell 1.14 kg on the extract. Two authors work for the maker, and many people dropped out.",
+   "claims": [
+    "afp-design",
+    "afp-ee",
+    "afp-ee-tab",
+    "afp-vfa-tab",
+    "afp-lean",
+    "afp-lean-tab",
+    "afp-coi",
+    "afp-limit"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized double-blind placebo-controlled, 12 weeks",
+   "n": 65,
+   "population": "Korean adults with overweight, BMI 25 to 30, aged 20 to 50",
+   "dose": "500 mg a day of the same 6-paradol standardized extract",
+   "duration": "12 weeks",
+   "outcome": "Body fat percentage and visceral fat area by DEXA",
+   "result": "favorable",
+   "text": "Body fat fell 4.2 points, against 0.8 on placebo. Fat around the organs fell 18.3 square cm, against 2.1. Lean mass held up better than on placebo, the opposite of the 2022 trial of the same extract and dose. The authors do not credit 6-paradol alone. We read only the abstract.",
+   "claims": [
+    "shim-design",
+    "shim-result",
+    "shim-lean",
+    "afp-lean",
+    "shim-caveat"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized double-blind placebo-controlled, three groups, 56 days",
+   "n": 37,
+   "population": "Overweight and obese US adults on a calorie-restricted diet and exercise program",
+   "dose": "40 mg of grains of paradise extract with 500 mg of L-BAIBA",
+   "duration": "56 days",
+   "outcome": "Resting metabolic rate, body composition by DXA, hunger ratings",
+   "result": "null",
+   "text": "Nothing moved. Weight, resting energy use, fat mass, fat-free mass and body fat percentage changed no more than on placebo. Hunger ratings fell at day 28. Both products come from one supplement company. The authors blame the short run, the diet and maybe the pairing with BAIBA.",
+   "claims": [
+    "allen-n",
+    "allen-null",
+    "allen-hunger",
+    "allen-why",
+    "allen-mix"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized double-blind placebo-controlled crossover, four doses",
+   "n": 30,
+   "population": "Spanish adults aged 40 to 50 with moderate anxiety",
+   "dose": "50, 100 or 150 mg a day of extract standardized to 10% vanilloids",
+   "duration": "3 days per dose, 7 day washout",
+   "outcome": "Anxiety score, mood, sleep questionnaires and blood pressure",
+   "result": "favorable",
+   "text": "After three days, anxiety scores were down 10.27% at 50 mg, 25.01% at 100 mg and 37.09% at 150 mg. Systolic blood pressure, the upper number, fell at the two higher doses and rose at 50 mg. Three days is short. The company that sells the extract also made and tested it.",
+   "claims": [
+    "van-trial",
+    "van-n",
+    "van-anx",
+    "van-bp",
+    "van-coi"
+   ]
+  },
+  {
+   "subject": "extract",
+   "controlled": true,
+   "design": "Randomized double-blind placebo-controlled pilot, 8 weeks",
+   "n": 57,
+   "population": "Spanish menopausal women aged 45 to 65",
+   "dose": "50 mg of seed extract inside a 250 mg daily three-plant combination",
+   "duration": "8 weeks",
+   "outcome": "Quality of life on the Cervantes Scale",
+   "result": "mixed",
+   "text": "Overall quality of life improved more than on placebo. The parts on mental health, sexuality and life as a couple did not change. The capsule also held soy isoflavones and pomegranate skin extract, so nothing can be credited to this seed.",
+   "claims": [
+    "meno-combo",
+    "meno-design",
+    "meno-result"
+   ]
+  }
+ ],
+ "noHumanEvidence": null,
+ "safety": [
+  {
+   "topic": "Rat liver at high doses",
+   "severity": "watch",
+   "text": "Rats were tube-fed for 28 days, at 120, 450 or 1,500 mg per kg of body weight a day. Liver weight rose with dose. At the top dose a liver enzyme reached 207% of control in males and 186% in females. No scarring or fatty liver was seen. Weight and food intake were normal.",
+   "claims": [
+    "tox-liver",
+    "tox-alp",
+    "tox-weight"
+   ]
+  },
+  {
+   "topic": "Findings that disagree",
+   "severity": "note",
+   "text": "We looked for the opposite result twice. A 2025 long-term toxicity study reports no harm and healthy liver tissue, at doses its abstract does not give. A 2018 rat study found that the extract and 6-gingerol lowered nerve signals to brown fat, which burns energy.",
+   "claims": [
+    "chronic-safe",
+    "sna-down"
+   ]
+  },
+  {
+   "topic": "Blood sugar",
+   "severity": "watch",
+   "text": "Blood sugar fell in male rats at 450 and 1,500 mg per kg of body weight a day. The authors put it down to the treatment. Anyone on medicine that lowers blood sugar should be careful with concentrated extracts.",
+   "claims": [
+    "tox-glucose"
+   ]
+  },
+  {
+   "topic": "Drug metabolism",
+   "severity": "watch",
+   "text": "In a test tube, a tea and an alcohol extract of the seed blocked three enzymes by more than 90%. The enzymes, CYP3A4, CYP3A5 and CYP3A7, clear many medicines from the body. This was not a test in people.",
+   "claims": [
+    "cyp-inhibit"
+   ]
+  },
+  {
+   "topic": "Pregnancy",
+   "severity": "watch",
+   "text": "In a small study, rats ate 50 mg of this seed in their chow on one day of early pregnancy. The untreated rats averaged 7 litters each. The treated rats had none. The report is thin, but we found no better study of pregnancy.",
+   "claims": [
+    "preg-dose",
+    "preg-litter"
+   ]
+  },
+  {
+   "topic": "Acute toxicity by injection",
+   "severity": "note",
+   "text": "Seed oil was injected into the abdomen of rats. The dose expected to kill half of them was 273.86 mg per kg of body weight. At the highest dose tested, hemoglobin and red blood cells fell. Injection is not eating, so this says little about food use.",
+   "claims": [
+    "ld50",
+    "ld50-route",
+    "ld50-blood"
+   ]
+  },
+  {
+   "topic": "Heart and hormone markers in rats",
+   "severity": "watch",
+   "text": "Rats were given an extract by mouth for thirty days, at 40 or 80 mg per kg of body weight. Markers of inflammation changed. The authors also report signs of irregular heartbeat on heart tracings. The journal is a specialist one, and nobody has repeated the finding.",
+   "claims": [
+    "day30"
+   ]
+  },
+  {
+   "topic": "Mold toxins on traded seed",
+   "severity": "limit",
+   "text": "Mold toxins were measured in 30 samples from Cameroon. Aflatoxin averaged 0.32 parts per billion, the lowest of seven forest foods. Zearalenone averaged 20.24, and only 44% of samples were under 15. Ask a supplier for mold toxin results.",
+   "claims": [
+    "myco-afla",
+    "myco-zea",
+    "myco-limit"
+   ]
+  },
+  {
+   "topic": "Manganese",
+   "severity": "note",
+   "text": "The seed held 136.61 mg of manganese per kg, the most of nine peppers tested. The authors note that all nine were above the 2 mg per kg that the FAO and WHO set for edible plants. At spice doses the amount eaten is small.",
+   "claims": [
+    "pep-mn",
+    "pep-mn-tab",
+    "pep-mn-limit"
+   ]
+  },
+  {
+   "topic": "Human tolerance so far",
+   "severity": "note",
+   "text": "Two trials recorded no serious side effects. One gave 500 mg of extract a day for 12 weeks, the other up to 150 mg for 3 days. In both, the company that makes the product had authors on the paper.",
+   "claims": [
+    "afp-safety",
+    "van-ae",
+    "afp-coi",
+    "van-coi"
+   ]
+  },
+  {
+   "topic": "Identity",
+   "severity": "watch",
+   "text": "Researchers in Ghana report that the plant is often confused with a look-alike in trade. One extract maker proved the species of its seed lot with a DNA test. Ask for the same.",
+   "claims": [
+    "ghana-misid",
+    "van-dna"
+   ]
+  },
+  {
+   "topic": "Lean mass in the 12-week trials",
+   "severity": "watch",
+   "text": "In the Indian trial of 500 mg a day, lean mass fell 1.14 kg on the extract. It rose 0.81 kg on placebo, and the difference was significant. A 2026 report on the same extract and dose says the opposite: lean mass held up better than on placebo. Both cannot be right.",
+   "claims": [
+    "afp-lean",
+    "afp-lean-tab",
+    "shim-lean"
+   ]
+  },
+  {
+   "topic": "Metals in market material",
+   "severity": "watch",
+   "text": "Ten herbal plants from a Nigerian market were tested for metals. This seed was one of five with a lead risk index above 1 for children. Yet the paper puts lead within its reference level for most of the plants. Herbal doses dwarf a seasoning dose. Ask for a metals report.",
+   "claims": [
+    "pb-what",
+    "pb-hri",
+    "pb-mri"
+   ]
+  }
+ ],
+ "regulatory": [
+  {
+   "market": "US",
+   "form": "seed",
+   "use": "Spice and natural seasoning or flavoring in food, at good manufacturing practice levels",
+   "status": "listed",
+   "cite": "21 CFR 182.10; 21 CFR 182.1(b)",
+   "briefs": [
+    "sparkling",
+    "smoothie",
+    "snack"
+   ],
+   "text": "FDA's spice list names grains of paradise under an old botanical name, Amomum melegueta Rosc. Kew, the botanical garden in London, lists that as a synonym of the accepted name. The rule limits a spice to the amount a food reasonably needs for its effect, so the open door is for seasoning.",
+   "claims": [
+    "cfr-list",
+    "cfr-gras",
+    "kew-syn",
+    "cfr-gmp"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "extract",
+   "use": "Concentrated seed extract standardized to 6-paradol, taken for a metabolic effect rather than for flavor",
+   "status": "other-use",
+   "cite": "21 CFR 182.10; 21 CFR 182.20 searched",
+   "briefs": [
+    "sparkling",
+    "smoothie",
+    "snack"
+   ],
+   "text": "The spice listing covers an aromatic plant material whose job is seasoning. We searched FDA's list of essential oils, oleoresins (thick spice extracts) and natural extracts, and sections 172.510 and 172.515, for this plant. We found no entry, and no GRAS notice for it either.",
+   "claims": [
+    "cfr-spice-def",
+    "cfr-oils",
+    "afp-id"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "oil",
+   "use": "Distilled essential oil or oleoresin as a flavor",
+   "status": "other-use",
+   "cite": "21 CFR 182.20 searched",
+   "briefs": [],
+   "text": "We searched FDA's list of essential oils, oleoresins and natural extracts for this plant under all its names, and found no entry. A distilled oil would need its own basis, even though the seed it comes from is listed.",
+   "claims": [
+    "cfr-oils",
+    "cfr-list"
+   ]
+  },
+  {
+   "market": "US",
+   "form": "seed",
+   "use": "Ingredient declaration: a spice may be declared as spice or by its common name",
+   "status": "listed",
+   "cite": "21 CFR 101.22(h)(1)",
+   "briefs": [],
+   "text": "On a US label, a spice can be named or hidden inside the word spice. Naming it is a choice, not a requirement. That is one reason label counts understate how often spices are used.",
+   "claims": [
+    "cfr-spice-label"
+   ]
+  }
+ ],
+ "supply": [
+  {
+   "text": "Ghana grows it in at least four regions. A field study described plants in five farming communities in two of them, Eastern and Ashanti. An extract maker buys in markets in the same two.",
+   "claims": [
+    "ghana-regions",
+    "ghana-cult",
+    "van-ghana"
+   ]
+  },
+  {
+   "text": "In Cameroon it is handled as a forest food. A 2019 survey drew 30 samples from small farmers and local markets in three growing zones.",
+   "claims": [
+    "myco-sample"
+   ]
+  },
+  {
+   "text": "Researchers bought their seeds in ordinary trade. One batch came from a commercial supplier in Abidjan. One came from a spice store that gave the origin as Guinea, and one from markets in Lagos.",
+   "claims": [
+    "tox-abidjan",
+    "pep-guinea",
+    "candy-src"
+   ]
+  },
+  {
+   "text": "The wild plants are the worry, not the market. Kew puts the native range from west tropical Africa to Angola. A Ghanaian team, citing a 1977 paper, says Senegal to Cameroon. It warns that forest loss threatens the plant in the wild.",
+   "claims": [
+    "kew-range",
+    "ghana-zone",
+    "ghana-wild",
+    "ghana-threat"
+   ]
+  },
+  {
+   "text": "We found no tonnage, export figure or yield. Even the number of seeds in a fruit is unsettled. One author reports 60 to 100, another 1,200 to 2,000.",
+   "claims": [
+    "ghana-seeds"
+   ]
+  }
+ ],
+ "supplyFacts": {
+  "harvest": "mixed",
+  "countries": 2,
+  "tonnes": null,
+  "tonnesYear": null,
+  "usGrown": false,
+  "commercial": true,
+  "scarcity": false,
+  "basis": "Field work shows cultivation in Ghana and collection from farmers and markets in Cameroon. Kew puts the native range in west tropical Africa to Angola, not the US. Batches also came from Ivory Coast, Guinea and Nigeria. No tonnage found.",
+  "claims": [
+   "ghana-cult",
+   "myco-sample",
+   "tox-abidjan",
+   "pep-guinea",
+   "kew-range"
+  ]
+ },
+ "briefs": {
+  "sparkling": {
+   "form": "seed",
+   "job": "Pepper heat and warm aroma",
+   "use": {
+    "amount": 0.2,
+    "basis": "working assumption",
+    "text": "Our own starting point: 0.2 g of ground seed infused in 360 mL, about 0.6 g per liter. We found no published drink recipe. The one food paper gives a ratio of spice to milk, not a weight per serving.",
+    "claims": [
+     "candy-form"
+    ]
+   },
+   "function": {
+    "grade": "C",
+    "text": "Heat without capsaicin, the hot compound in chili. This seed's compounds open the same nerve sensor, TRPV1. In cells, one extract drove it 41 to 120% as hard as capsaicin. The aroma is woody and hop-like, from an oil that is half α-humulene and a quarter β-caryophyllene. No drink has been tested.",
+    "claims": [
+     "shim-trpv1",
+     "van-trpv1",
+     "van-trpv1-ref",
+     "pep-eo"
+    ]
+   },
+   "stability": {
+    "grade": "C",
+    "text": "This drink is the worst case for gingerol. Acid and heat turn it into shogaol. A citrus soda sits at pH 2.8 to 3.5 and is heat treated. In a lab test in water, gingerol lasted best at pH 4. At pH 1 and 100 °C the change leveled off within 2 hours. That test used ginger, not this seed.",
+    "claims": [
+     "gstab-range",
+     "gstab-ph",
+     "gstab-100",
+     "gstab-labile"
+    ]
+   },
+   "handling": {
+    "grade": "C",
+    "text": "Grind or infuse the seed, then filter it out. The pungent compounds dissolve in fat far better than in water. Alcohol at 70% drew out 4.8% of the seed, and a protein raised gingerol's solubility in water 1.50 times. A clear drink will need an emulsion or a coated powder that mixes with water.",
+    "claims": [
+     "pep-yields",
+     "gsol-bsa",
+     "van-process"
+    ]
+   },
+   "objection": {
+    "text": "The trials do not speak for the spice. The fat loss trial gave two 250 mg capsules a day, each with 5 mg of 6-paradol. The one extract measured by weight held 1.2 mg per gram, and the extract is 2% of the seed. So 0.2 g of seed falls far short.",
+    "claims": [
+     "afp-design",
+     "afp-cap",
+     "cox-mgg",
+     "tox-yield"
+    ]
+   },
+   "alternative": "Ginger has the same gingerol and shogaol, is on the same FDA spice list and has a long record in sodas. Black pepper or chili extract gives heat for less money.",
+   "pilot": "Pasteurize a clear citrus soda at pH 3.0 and keep it eight weeks in store light. How much pungency and aroma is left, next to a bottle kept cold and dark?"
+  },
+  "smoothie": {
+   "form": "seed",
+   "job": "Warmth against fruit and dairy",
+   "use": {
+    "amount": 0.15,
+    "basis": "working assumption",
+    "text": "Our own starting point: 0.15 g of ground seed in 240 mL. That is a little less than in the soda, because there are no bubbles to carry the heat. We found no published smoothie or dairy recipe.",
+    "claims": []
+   },
+   "function": {
+    "grade": "C",
+    "text": "It brings a heat that fruit does not. The nearest published food is a milk candy. With this seed it scored 8.00 of 9 for flavor, against 6.10 plain. The taste gap, 6.70 against 6.20, was not significant. Ginger candy in the same test scored 7.00 for taste and 8.00 for flavor.",
+    "claims": [
+     "candy-sensory",
+     "candy-control",
+     "candy-letters",
+     "candy-ginger",
+     "candy-accept"
+    ]
+   },
+   "stability": {
+    "grade": "C",
+    "text": "This is the gentlest of the three products. A smoothie sits at pH 3.6 to 4.4, near the pH 4 where gingerol lasted best in the only published test. Cold storage helps too. That test used ginger, not this seed. We found no high-pressure or mild-heat test of the seed.",
+    "claims": [
+     "gstab-ph",
+     "gstab-range"
+    ]
+   },
+   "handling": {
+    "grade": "C",
+    "text": "Fat and protein in a dairy or nut smoothie should carry the pungent compounds. In one study, binding to a protein raised gingerol's solubility 1.50 times. Grind the seed fine, because it is hard and would be felt. Fruit pulp hides the dark specks.",
+    "claims": [
+     "gsol-bsa",
+     "gsol-hydrophobic",
+     "tox-plant"
+    ]
+   },
+   "objection": {
+    "text": "Heat in a cold fruit drink is a narrow taste. The only taste evidence is a sweet candy from Nigeria, and the paper never gives the weight of spice. A US panel may read the same note as a flaw.",
+    "claims": [
+     "candy-form",
+     "candy-sensory"
+    ]
+   },
+   "alternative": "Ginger again. Smoothie drinkers expect it, and it matched this seed in the one published taste test. Or cinnamon, for warmth without the bite.",
+   "pilot": "At 0.15 g in 240 mL, do US consumers find the heat pleasantly warm, or too hot for a fruit smoothie?"
+  },
+  "snack": {
+   "form": "seed",
+   "job": "Seasoning heat in a dry snack",
+   "use": {
+    "amount": 0.3,
+    "basis": "working assumption",
+    "text": "Our own starting point: 0.3 g in a 30 g serving. That is 1%, about what pepper runs at in a rub. The one published recipe gives 1 part spice to 2 parts milk but no total, so it cannot be converted.",
+    "claims": [
+     "candy-form"
+    ]
+   },
+   "function": {
+    "grade": "C",
+    "text": "This is what FDA's list was written for, an aromatic seasoning. West African cooks use the seed this way. The one published candy with it was accepted by its tasters. We found no test in a savory snack.",
+    "claims": [
+     "cfr-spice-def",
+     "tox-westafrica",
+     "candy-accept"
+    ]
+   },
+   "stability": {
+    "grade": "C",
+    "text": "Baking or extruding at 120 to 180 °C goes past anything measured. The published test stops at 100 °C in water, where gingerol turns into shogaol. Shogaol is pungent too, which softens the loss. The aroma sits in an oil that evaporates easily, just 0.27% of the seed.",
+    "claims": [
+     "gstab-range",
+     "gstab-labile",
+     "pep-yields"
+    ]
+   },
+   "handling": {
+    "grade": "C",
+    "text": "Ground seed blends in dry with no special step. Traded grains averaged 12.09% moisture. For a dry snack, dry the seed first or keep the dose low. The label can say spice or give its name.",
+    "claims": [
+     "myco-moist",
+     "cfr-spice-label"
+    ]
+   },
+   "objection": {
+    "text": "At 0.3 g in 30 g you get a seasoning and nothing else. FDA's listing is for seasoning, so none of the fat loss work can go on the pack. No trial has ever tested an amount this small.",
+    "claims": [
+     "cfr-gras",
+     "cfr-gmp",
+     "allen-n",
+     "allen-null"
+    ]
+   },
+   "alternative": "Black pepper, ginger or chili. All three are on the same FDA spice list, cost less and need no explaining. A suya-style rub with a little grains of paradise already sells in the US.",
+   "pilot": "Bake a snack with 0.3 g of ground seed at 180 °C for 12 minutes. How much of the pungency and aroma is left, compared with the same snack unbaked?"
+  },
+  "notes": {}
+ },
+ "unknowns": [
+  {
+   "text": "How much 6-paradol a gram of seed holds. In one paper it is 30.5% of an extract's signal under UV light. Another by the same lab gives 1.2 mg per gram of extract. A share of a signal is not a weight.",
+   "settle": "A test of several lots of ground seed against a certified 6-paradol standard, reported per gram of seed."
+  },
+  {
+   "text": "Whether the pungency or the aroma survives pasteurizing, baking or extrusion. We found no such test on this seed at all.",
+   "settle": "The three pungent compounds and the aroma, measured before and after each process in the real product."
+  },
+  {
+   "text": "What amount tastes right in a drink. We found no published drink recipe, use level or lowest amount that people can taste.",
+   "settle": "A trained panel tasting steps from 0.05 to 0.5 g per 360 mL, in a citrus base at pH 3.0."
+  },
+  {
+   "text": "Whether a flavor industry safety number (FEMA GRAS) covers grains of paradise. The search page of FEMA's flavor library would not show us results.",
+   "settle": "The FEMA GRAS list itself, or the Food Technology article that first published the number."
+  },
+  {
+   "text": "Whether any EU document covers the seed. We searched the EFSA Journal and Europe PMC for this species and found nothing about it.",
+   "settle": "An EFSA opinion, or an entry for Aframomum melegueta in the EU's novel food catalog or on its list of approved novel foods."
+  },
+  {
+   "text": "Whether the rat liver findings matter at food amounts. In a 28-day study, livers grew with the dose. A 2025 study reports no liver damage, but its abstract does not give the doses.",
+   "settle": "A 90-day feeding study at seasoning amounts, with the liver checked under a microscope."
+  },
+  {
+   "text": "Whether the single rat pregnancy finding is real. One small study reported no litters after one 50 mg dose in feed, early in pregnancy.",
+   "settle": "A reproductive toxicity study run to a standard guideline, with set doses and litter counts."
+  },
+  {
+   "text": "Whether the two trials of the AfperFit extract are independent. Both put 70 people on 500 mg a day or placebo for 12 weeks, one in India and one in Korea. They disagree on lean mass.",
+   "settle": "The full 2026 paper and both trial registrations, side by side, to see whether one dataset was published twice."
+  }
+ ],
+ "searches": [
+  "PubMed: Aframomum melegueta (93 records)",
+  "PubMed: grains of paradise (35 records)",
+  "PubMed: (\"Aframomum melegueta\" OR \"grains of paradise\" OR \"alligator pepper\" OR \"6-paradol\") AND (randomized OR randomised OR placebo OR crossover OR volunteers OR \"healthy men\" OR \"healthy adults\")",
+  "PubMed: grains of paradise AND energy expenditure (6 records, five of them human trials)",
+  "PubMed: Aframomum melegueta AND (gingerol OR paradol OR shogaol) AND (content OR quantification OR HPLC) (6 records)",
+  "PubMed: (paradol OR gingerol) AND (solubility OR stability OR degradation OR thermal)",
+  "PubMed: pungency AND (gingerol OR paradol OR shogaol) AND threshold (2 records, neither gives a threshold)",
+  "Europe PMC: \"Aframomum melegueta\" AND (beverage OR drink OR juice OR cookie OR biscuit OR extrudate OR bread OR candy OR yoghurt)",
+  "Europe PMC: \"alligator pepper\" AND (sensory OR beverage OR drink OR storage)",
+  "Europe PMC: \"Aframomum melegueta\" AND (production OR export OR tonnes OR \"metric tons\" OR trade OR market OR value chain) (no tonnage found)",
+  "Europe PMC: JOURNAL:\"EFSA Journal\" AND (melegueta OR Aframomum) (2 records, neither about this species)",
+  "Europe PMC: (AUTH:\"EFSA\" OR \"European Food Safety Authority\") AND \"Aframomum\"",
+  "eCFR: 21 CFR 182.10, 182.20, 172.510, 172.515 and 101.22 searched for paradise, aframomum, amomum and melegueta",
+  "FEMA flavor library searched for grains of paradise; the search page returns no readable results",
+  "Kew World Checklist of Vascular Plants, through GBIF: accepted name, range and synonym list",
+  "Disconfirming: Aframomum melegueta AND chronic toxicity, looking for a study that clears the liver. Found a 2025 paper reporting no liver damage, against the 2010 liver finding.",
+  "Disconfirming: searched for null and sponsor-independent trials. Found the 2026 Nutrition Journal trial where 40 mg changed no body composition or metabolic rate outcome.",
+  "Disconfirming: searched for mechanism against brown fat. Found a 2018 paper where the extract and 6-gingerol lowered sympathetic nerve activity in brown fat, the opposite of the capsaicin story.",
+  "Disconfirming: searched for a published drink or snack containing the seed with a measured use level. None found."
+ ],
+ "claims": {
+  "cfr-list": {
+   "source": "s-cfr182",
+   "quote": "Grains of paradise Amomum melegueta Rosc.",
+   "at": "spice table",
+   "level": "regulatory"
+  },
+  "cfr-gras": {
+   "source": "s-cfr182",
+   "quote": "Spices and other natural seasonings and flavorings that are generally recognized as safe for their intended use, within the meaning of section 409 of the Act",
+   "at": "opening sentence",
+   "level": "regulatory"
+  },
+  "cfr-gmp": {
+   "source": "s-cfr1821",
+   "quote": "The quantity of a substance added to food does not exceed the amount reasonably required to accomplish its intended physical, nutritional, or other technical effect in food",
+   "at": "182.1(b)(1)",
+   "level": "regulatory"
+  },
+  "cfr-oils": {
+   "source": "s-cfr18220",
+   "quote": "Essential oils, oleoresins (solvent-free), and natural extractives (including distillates)",
+   "at": "section heading",
+   "level": "regulatory"
+  },
+  "cfr-spice-def": {
+   "source": "s-cfr10122",
+   "quote": "The term spice means any aromatic vegetable substance in the whole, broken, or ground form … whose significant function in food is seasoning rather than nutritional",
+   "at": "101.22(a)(2)",
+   "level": "regulatory"
+  },
+  "cfr-spice-label": {
+   "source": "s-cfr10122",
+   "quote": "Spice, natural flavor, and artificial flavor may be declared as \"spice\", \"natural flavor\", or \"artificial flavor\", or any combination thereof",
+   "at": "101.22(h)(1)",
+   "level": "regulatory"
+  },
+  "kew-range": {
+   "source": "s-kew",
+   "quote": "\"scientificName\":\"Aframomum melegueta K.Schum.\" … \"remarks\":\"W. Trop. Africa to Angola\"",
+   "at": "remarks field",
+   "level": "history"
+  },
+  "kew-syn": {
+   "source": "s-kew-syn",
+   "quote": "\"scientificName\":\"Amomum melegueta Roscoe\"",
+   "at": "synonym list",
+   "level": "history"
+  },
+  "tox-liver": {
+   "source": "s-tox10",
+   "quote": "A dose-related increase in absolute and relative liver weights was observed in males and females dosed with 450 and 1500 mg/kg. There was a corresponding increase in alkaline phosphatase with no signs of steatosis or cirrhosis.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "tox-alp": {
+   "source": "s-tox10",
+   "quote": "The liver enzyme alkaline phosphatase was mildly increased on test day 29 in male and female rats dosed with 1500 mg/kg/day (means were 207% and 186% of the respective control group means, p≤ 0.05).",
+   "at": "Results 3.4",
+   "level": "animal"
+  },
+  "tox-glucose": {
+   "source": "s-tox10",
+   "quote": "Glucose was decreased on test days 15 and 29 in male rats dosed with 450 or 1500 mg/kg/day",
+   "at": "Results 3.4",
+   "level": "animal"
+  },
+  "tox-weight": {
+   "source": "s-tox10",
+   "quote": "Overall (days 1 to 28) body weight, mean daily body weight gain, mean daily food consumption, and daily food efficiency for male and female rats at 120, 450 and 1500 mg/kg/day were comparable with control values.",
+   "at": "Results 3.3",
+   "level": "animal"
+  },
+  "tox-yield": {
+   "source": "s-tox10",
+   "quote": "A single batch of dry Grains of Paradise seeds were extracted in 95% ethanol (1:10 w/v) for 24 h at room temperature (24 °C) … yield of the extract: 2%",
+   "at": "Methods 2.1",
+   "level": "process"
+  },
+  "tox-peaks": {
+   "source": "s-tox10",
+   "quote": "The most abundant were putatively identified as [6]-gingerol (19.5 % of the total extract), [6]-shogaol (12.5 % of the total extract) and [6]-paradol (30.5 % of the total extract; calculated as a percentage relative to the total peak area at 254 nm).",
+   "at": "Results 3.1",
+   "level": "composition"
+  },
+  "tox-plant": {
+   "source": "s-tox10",
+   "quote": "It is a herbaceous perennial plant that grows up to 1.5 meters height, with purple flowers that develop into 5 to 7 cm long pods containing small, reddish-brown aromatic and pungent seeds.",
+   "at": "Introduction",
+   "level": "sensory"
+  },
+  "tox-westafrica": {
+   "source": "s-tox10",
+   "quote": "In the region of West Africa the seeds are used as a spice for flavoring food and have a wide range of ethnobotanical uses. They are used as a remedy for treating stomachache, diarrhea, and snakebite",
+   "at": "Introduction",
+   "level": "history"
+  },
+  "tox-abidjan": {
+   "source": "s-tox10",
+   "quote": "Seeds of Aframomum melegueta [Roscoe] K. Schum. were purchased from a commercial supplier from Abidjan, Ivory Coast and identified by Dr. L. Struwe, Rutgers University.",
+   "at": "Methods 2.1",
+   "level": "market"
+  },
+  "tox-names": {
+   "source": "s-tox10",
+   "quote": "also known as Guinea pepper or Alligator pepper, is a member of the Zingiberaceae family native to West Africa",
+   "at": "Introduction",
+   "level": "history"
+  },
+  "cox-mgg": {
+   "source": "s-cox14",
+   "quote": "The most abundant were putatively identified as [6]-gingerol, [6]-shogaol, and [6]-paradol at 1.0 mg/g [6]-gingerol, 0.53 mg/g [6]-shogaol, and 1.2 mg/g [6]-paradol per gram of the extract.",
+   "at": "Results, chemical analysis",
+   "level": "composition"
+  },
+  "cox-shogaol": {
+   "source": "s-cox14",
+   "quote": "[6]-Shogaol efficacy was at the level of aspirin, used as a positive control.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "afp-id": {
+   "source": "s-sudeep22",
+   "quote": "AfperFit is a proprietary herbal extract from Aframomum melegueta seeds formulated in powder form to contain not less than 2% 6-paradol.",
+   "at": "Methods, Investigational Product",
+   "level": "composition"
+  },
+  "afp-cap": {
+   "source": "s-sudeep22",
+   "quote": "Each 250 mg capsule contained 5 mg of 6-paradol.",
+   "at": "Methods, Investigational Product",
+   "level": "composition"
+  },
+  "afp-store": {
+   "source": "s-sudeep22",
+   "quote": "The investigational product was stored at 15–35 °C protected from light and moisture at the clinical study site.",
+   "at": "Methods, Investigational Product",
+   "level": "process"
+  },
+  "afp-design": {
+   "source": "s-sudeep22",
+   "quote": "A total of 70 overweight male and female subjects (BMI ≥25.0 to ≤30.0 kg/m2) aged 20-50 years were enrolled and administered with either 250 mg of AfperFit or placebo in capsule form twice daily for 12 weeks.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "afp-ee": {
+   "source": "s-sudeep22",
+   "quote": "AfperFit group showed 18.55% increase in the mean energy expenditure from baseline at the end of study (p<0.001). The placebo group showed an insignificant increase of 3.32% in the energy expenditure",
+   "at": "Results, Efficacy Analysis",
+   "level": "human"
+  },
+  "afp-ee-tab": {
+   "source": "s-sudeep22",
+   "quote": "Change (Visit 3-Visit 1) | 209.37±209.74",
+   "at": "Table 2, energy expenditure kcal/day, AfperFit change",
+   "level": "human"
+  },
+  "afp-vfa-tab": {
+   "source": "s-sudeep22",
+   "quote": "Change (Visit 3-Visit 1) | −16.59±28.14 | 19.83±50.54",
+   "at": "Table 4, visceral fat area, AfperFit and placebo change",
+   "level": "human"
+  },
+  "afp-lean": {
+   "source": "s-sudeep22",
+   "quote": "Interestingly, a decreasing trend was observed in lean mass of AfperFit group from baseline to the end of treatment (p<0.01). On the contrary, placebo group showed an increase in lean mass (p<0.05). The change in lean mass of AfperFit group was significant compared to the placebo (p<0.001).",
+   "at": "Results, Efficacy Analysis",
+   "level": "human"
+  },
+  "afp-lean-tab": {
+   "source": "s-sudeep22",
+   "quote": "Change (Visit 3-Visit 1) | −1.14±2.47 | 0.81±2.25",
+   "at": "Table 3, lean mass kg, AfperFit and placebo change",
+   "level": "human"
+  },
+  "afp-safety": {
+   "source": "s-sudeep22",
+   "quote": "No serious adverse events were recorded during the study.",
+   "at": "Results, Safety Analysis",
+   "level": "human"
+  },
+  "afp-coi": {
+   "source": "s-sudeep22",
+   "quote": "The authors Heggar Venkataramana Sudeep and Kodimule Shyamprasad are employed by Vidya Herbs Pvt Ltd.",
+   "at": "Disclosure",
+   "level": "human"
+  },
+  "afp-limit": {
+   "source": "s-sudeep22",
+   "quote": "The limitation of the present study is that we have not measured the impact of AfperFit on substrate oxidation alongside resting energy expenditure. Secondly, the study had considerable drop-outs.",
+   "at": "Discussion",
+   "level": "human"
+  },
+  "shim-design": {
+   "source": "s-shim26",
+   "quote": "12-week randomised, double-blind, placebo-controlled trial (AfperFit® 500 mg/day; modified ITT population, n = 65 of 70 randomised)",
+   "at": "Abstract, Methods",
+   "level": "human"
+  },
+  "shim-result": {
+   "source": "s-shim26",
+   "quote": "body fat percentage changed -4.2 vs. -0.8 percentage points (adjusted between-group difference -3.4 percentage points; 95% CI -4.5 to -2.3; d = 1.14) and visceral fat area -18.3 vs. -2.1 cm2",
+   "at": "Abstract, Results",
+   "level": "human"
+  },
+  "shim-trpv1": {
+   "source": "s-shim26",
+   "quote": "6-Paradol activated TRPV1 (EC50 = 0.71 ± 0.08 µM); lentiviral knockdown abolished ≥89% of the Ca2+ response",
+   "at": "Abstract, Results",
+   "level": "in vitro"
+  },
+  "shim-caveat": {
+   "source": "s-shim26",
+   "quote": "Because the clinical intervention used a multi-constituent extract, the clinical effects cannot be attributed specifically to 6-paradol",
+   "at": "Abstract, Conclusions",
+   "level": "human"
+  },
+  "shim-tradition": {
+   "source": "s-shim26",
+   "quote": "Aframomum melegueta K. Schum. (grains of paradise; Zingiberaceae) is a West African spice used for centuries in the traditional medicine of Ghana, Nigeria, Senegal, and Cameroon as a warming digestive tonic and body-strengthening remedy.",
+   "at": "Abstract",
+   "level": "history"
+  },
+  "sug13-n": {
+   "source": "s-sugita13",
+   "quote": "A total of nineteen healthy male volunteers aged 20-32 years underwent FDG-PET after 2 h of exposure to cold at 19°C with light clothing. A total of twelve subjects showed marked FDG uptake into the adipose tissue of the supraclavicular and paraspinal regions (BAT positive). The remaining seven showed no detectable uptake (BAT negative).",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sug13-dose": {
+   "source": "s-sugita13",
+   "quote": "whole-body EE was measured at 27°C before and after oral ingestion of GP extract (40 mg) in a single-blind, randomised, placebo-controlled, crossover design",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sug13-result": {
+   "source": "s-sugita13",
+   "quote": "After GP extract ingestion, the EE of the BAT-positive group increased within 2 h to a significantly greater (P<0·01) level than that of the BAT-negative group. Placebo ingestion produced no significant change in EE.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sug14-design": {
+   "source": "s-sugita14",
+   "quote": "Whole-body EE and body fat content were measured before and after daily oral ingestion of GP extract (30 mg/d) for 4 wk in 19 non-obese female volunteers aged 20-22 y in a single-blind, randomized, placebo-controlled, crossover design.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "sug14-result": {
+   "source": "s-sugita14",
+   "quote": "The GP-induced change was significantly different from that induced by the placebo (p<0.05), and negatively correlated with the initial visceral fat area (r=-0.64, p<0.01). Neither GP nor placebo ingestion affected subcutaneous or total fat.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "yone-design": {
+   "source": "s-yone21",
+   "quote": "we recruited 9 healthy young male volunteers with reduced BAT that was assessed by fluorodeoxyglucose positron emission tomography and computed tomography (FDG-PET/CT) following 2-h cold exposure at 19ºC. The subjects ingested GP extract (40 mg/d) or placebo every day for 5 wk.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "yone-result": {
+   "source": "s-yone21",
+   "quote": "Their whole-body resting energy expenditure at a thermoneutral condition remained unchanged following GP treatment. However, CIT after treatment was significantly higher in GP-treated individuals than in placebo-treated individuals.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "yone-fat": {
+   "source": "s-yone21",
+   "quote": "Notably, body fat percentage slightly but significantly decreased after GP treatment but not after placebo treatment.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "allen-n": {
+   "source": "s-allen26",
+   "quote": "either a placebo (PLA) (n=12 [11F, 1M]), 500 mg L-BAIBA (L-BAIBA: MitoBurn™, NNB Nutrition) (n=13 [9F, 4M]), or 500 mg L-BAIBA + 40 mg GOP (BGOP: CaloriBurn™, NNB Nutrition) (n=12 [8F, 4M])",
+   "at": "Abstract, Methods",
+   "level": "human"
+  },
+  "allen-null": {
+   "source": "s-allen26",
+   "quote": "No statistically significant group × time interactions (p>0.05) were found for body mass, resting metabolic rate, DXA fat mass, DXA fat-free mass, DXA % fat",
+   "at": "Abstract, Results",
+   "level": "human"
+  },
+  "allen-hunger": {
+   "source": "s-allen26",
+   "quote": "Compared with PLA, BAIBA reported reduced hunger ratings after 14, 28, and 56 days of supplementation, while BGOP reported reduced hunger ratings after 28 days of supplementation.",
+   "at": "Abstract, Results",
+   "level": "human"
+  },
+  "allen-mix": {
+   "source": "s-allen26",
+   "quote": "In addition, a possibility remains that our inability to report on any metabolic changes in the GOP-containing group could be due to competing influences between BAIBA and GOP.",
+   "at": "Discussion",
+   "level": "human"
+  },
+  "allen-why": {
+   "source": "s-allen26",
+   "quote": "The null results observed in our study could likely have been driven by a relatively short investigative duration of eight weeks, quantitatively small effects driven by supplementation, or the possibility that any potential treatment effect may have been overshadowed by the overall impact of the hypoenergetic diet and exercise program",
+   "at": "Discussion",
+   "level": "human"
+  },
+  "van-std": {
+   "source": "s-nektium25",
+   "quote": "The final extract was standardized to contain no less than 10% (w/w) total vanilloids, as determined via ultra-high-performance liquid chromatography (UHPLC) with photodiode array (PDA) detection.",
+   "at": "Methods 4.3",
+   "level": "composition"
+  },
+  "van-ranges": {
+   "source": "s-nektium25",
+   "quote": "The total content of 6-paradol in VAN typically ranges from 1.5% to 5.5% (w/w), while shogaol ranges from 0.4% to 2.0% (w/w), and gingerol ranges from 2.5% to 7.0% (w/w).",
+   "at": "Methods 4.3",
+   "level": "composition"
+  },
+  "van-caps": {
+   "source": "s-nektium25",
+   "quote": "which represents the sum of paradols, shogaols, gingerols, and related vanilloid compounds naturally present in the phytochemical fingerprint of A. melegueta as capsaicin equivalents",
+   "at": "Methods 4.3",
+   "level": "composition"
+  },
+  "van-ghana": {
+   "source": "s-nektium25",
+   "quote": "The A. melegueta seeds used to prepare the botanical extract evaluated in this publication were obtained from local markets in the Eastern and Ashanti regions of Ghana, both located in the middle belt of the country.",
+   "at": "Methods 4.2",
+   "level": "market"
+  },
+  "van-dry": {
+   "source": "s-nektium25",
+   "quote": "The ripe seeds were sun-dried at the time of purchase and stored under ambient conditions in the warehouses of Nektium Pharma S.L. until further use.",
+   "at": "Methods 4.2",
+   "level": "process"
+  },
+  "van-dna": {
+   "source": "s-nektium25",
+   "quote": "the matK sequence from the sample had an identity of 100% with the species A. melegueta K. Schum",
+   "at": "Methods 4.2",
+   "level": "composition"
+  },
+  "van-process": {
+   "source": "s-nektium25",
+   "quote": "The native hydroalcoholic extract was then encapsulated by means of complex coacervation with a blend of gum arabic, pea protein, and low methyl-esterified citrus pectin. The colloidal solution containing the complex coacervate phase was spray-dried to produce a powdered extract.",
+   "at": "Methods 4.3",
+   "level": "process"
+  },
+  "van-ethanol": {
+   "source": "s-nektium25",
+   "quote": "The dried seeds were extracted using a mixture of ethanol and water (70:30, v/v).",
+   "at": "Methods 4.3",
+   "level": "process"
+  },
+  "van-trpv1": {
+   "source": "s-nektium25",
+   "quote": "Using an increasing concentration of VAN, a dose-dependent activation effect ranging from 41 to 120% of the extract was observed against this ion-channel-associated receptor",
+   "at": "Results 2.1",
+   "level": "in vitro"
+  },
+  "van-trial": {
+   "source": "s-nektium25",
+   "quote": "Subjects consumed 50, 100, or 150 mg of the extract daily for two days.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "van-n": {
+   "source": "s-nektium25",
+   "quote": "In total, 45 adults aged 40 to 50 years were recruited at baseline, with 37 participants randomized (18 subjects in Group A and 19 in Group B). Of these, 30 participants completed the study (15 subjects in Group A and 15 in Group B), 44% of whom were women.",
+   "at": "Results 2.2",
+   "level": "human"
+  },
+  "van-anx": {
+   "source": "s-nektium25",
+   "quote": "After three days of treatment, a 10.27% reduction in anxiety was observed with the 50 mg dose (p < 0.05), a 25.01% reduction with the 100 mg dose (p < 0.01), and a 37.09% reduction with the 150 mg dose (p < 0.01)",
+   "at": "Results 2.3.1",
+   "level": "human"
+  },
+  "van-bp": {
+   "source": "s-nektium25",
+   "quote": "A significant reduction in systolic pressure was observed with the 100 mg (p < 0.001) and 150 mg (p < 0.01) VAN doses, while a significant increase was observed with the 50 mg (p < 0.001) VAN dose.",
+   "at": "Results 2.3.4",
+   "level": "human"
+  },
+  "van-ae": {
+   "source": "s-nektium25",
+   "quote": "None of the subjects reported a serious adverse event (SAE) or were withdrawn from the study due to an adverse event (AE) or SAE.",
+   "at": "Results 2.3.5",
+   "level": "human"
+  },
+  "van-coi": {
+   "source": "s-nektium25",
+   "quote": "The standardized vanilloid-rich extract of A. melegueta seeds tested in this study was manufactured by Nektium Pharma and is commercially available under the brand Vanizem®.",
+   "at": "Methods 4.3",
+   "level": "market"
+  },
+  "meno-combo": {
+   "source": "s-meno21",
+   "quote": "a botanical extract combination containing soy isoflavone extract (100mg), Aframomum melegueta seed dry extract (50 mg), and Punica granatum skin dry extract (100mg)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "meno-design": {
+   "source": "s-meno21",
+   "quote": "Women were randomized to receive treatment with either the botanical combination (250 mg daily divided into two doses) or placebo for eight weeks.",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "meno-result": {
+   "source": "s-meno21",
+   "quote": "showed a significant improvement in the Global health-related Quality of Life score (38% [11.3–50.0]% vs. 18.8% [0–37.7]%; P = 0.04)",
+   "at": "Abstract",
+   "level": "human"
+  },
+  "pep-yields": {
+   "source": "s-peppers25",
+   "quote": "Melegueta pepper | 0.27 | 0.21–0.30 | 4.8",
+   "at": "Table 1, essential oil and ethanolic extract yields",
+   "level": "composition"
+  },
+  "pep-eo": {
+   "source": "s-peppers25",
+   "quote": "Melegueta pepper essential oil was the most specific among all tested samples, revealing only ten identified compounds, of which the two major ones were β-caryophyllene (26.38%) and α-humulene (50.31%).",
+   "at": "Results 2.2",
+   "level": "composition"
+  },
+  "pep-mass": {
+   "source": "s-peppers25",
+   "quote": "The specific masses used were as follows: 30 g of black pepper, green pepper, white pepper, Voatsiperifery pepper, pink pepper, and Sichuan pepper; 10 g of Javanese long pepper; 50 g of Bengali pepper; and 100 g of Melegueta pepper.",
+   "at": "Methods, hydrodistillation",
+   "level": "process"
+  },
+  "pep-hd": {
+   "source": "s-peppers25",
+   "quote": "Essential oils were obtained from various plant materials via 2 h hydrodistillation using a Clevenger apparatus, employing 400 mL of distilled water for each sample.",
+   "at": "Methods, hydrodistillation",
+   "level": "process"
+  },
+  "pep-tpc": {
+   "source": "s-peppers25",
+   "quote": "Melegueta pepper | 213.00 ± 14.51 | 346.78 ± 16.27",
+   "at": "Table 5, ethanol extract, mg GAE/g and mg RE/g",
+   "level": "composition"
+  },
+  "pep-mn": {
+   "source": "s-peppers25",
+   "quote": "In this study, the values determined for manganese ranged from 14.62 mg/kg to 136.61 mg/kg. Melegueta and Voatsiperifery peppers were the most enriched in manganese.",
+   "at": "Results 2.7",
+   "level": "composition"
+  },
+  "pep-mn-tab": {
+   "source": "s-peppers25",
+   "quote": "Meleg.p. | Mn | 136.61",
+   "at": "Table 11, trace elements, mg/kg",
+   "level": "composition"
+  },
+  "pep-mn-limit": {
+   "source": "s-peppers25",
+   "quote": "The permissible limit for Mn in edible plants set by the FAO/WHO (1984) is 2 mg/kg [113]. The results show that all plants can accumulate manganese above this limit.",
+   "at": "Results 2.7",
+   "level": "composition"
+  },
+  "pep-txrf": {
+   "source": "s-peppers25",
+   "quote": "the content of microelements in dried plant material from different pepper varieties was determined using total reflection X-ray fluorescence (TXRF)",
+   "at": "Results 2.7",
+   "level": "process"
+  },
+  "pep-guinea": {
+   "source": "s-peppers25",
+   "quote": "Melegueta pepper—Guinea … were purchased from a local spice store",
+   "at": "Methods, plant material",
+   "level": "market"
+  },
+  "ghana-names": {
+   "source": "s-ghana13",
+   "quote": "Aframomum melegueta, commonly referred to as grains of paradise, alligator pepper or melegueta pepper, is a very important member of the family Zingiberaceae.",
+   "at": "Introduction",
+   "level": "history"
+  },
+  "ghana-cult": {
+   "source": "s-ghana13",
+   "quote": "The study was conducted in situ in five selected farming communities in the Eastern (Akanteng and Kobriso in West Akim District) and Ashanti regions (Sikaman, Brofoyedru and Maase Nkwanta in Obuasi Municipality) where A. melegueta is cultivated",
+   "at": "Methods, sampling sites",
+   "level": "market"
+  },
+  "ghana-wild": {
+   "source": "s-ghana13",
+   "quote": "in spite of its huge economic potential in the food, herbal medicine and pharmaceutical industries, the species is still conserved in situ in the wild and on farmers’ fields",
+   "at": "Introduction",
+   "level": "market"
+  },
+  "ghana-zone": {
+   "source": "s-ghana13",
+   "quote": "It is endemic in the tropical rainforest of West Africa, where it occurs in the coastal forest zone from Senegal to Cameroon (Lock et al. 1977; Weiss 2002)",
+   "at": "Introduction",
+   "level": "history"
+  },
+  "ghana-regions": {
+   "source": "s-ghana13",
+   "quote": "Although in Ghana the plant is endemic in the Atewa range in the Eastern region, it is also cultivated in the Ashanti, Brong Ahafo, Central and Eastern regions",
+   "at": "Introduction",
+   "level": "market"
+  },
+  "ghana-seeds": {
+   "source": "s-ghana13",
+   "quote": "while Weiss (2002) reported that a fruit of A. melegueta contains 60–100 seeds, Simon et al. (2007) counted 1200–2000 seeds per fruit",
+   "at": "Introduction",
+   "level": "composition"
+  },
+  "ghana-misid": {
+   "source": "s-ghana13",
+   "quote": "the lack of a standard descriptor list for A. melegueta has resulted in poor ethno-nomenclature and misidentification of the plant",
+   "at": "Introduction",
+   "level": "market"
+  },
+  "ghana-threat": {
+   "source": "s-ghana13",
+   "quote": "With rapid depletion of the tropical rainforest coupled with emerging climate change, in situ conservation poses a serious threat to the continuous survival of this economically important plant in the wild.",
+   "at": "Introduction",
+   "level": "market"
+  },
+  "candy-src": {
+   "source": "s-candy25",
+   "quote": "Aframomum melegueta (alligator pepper) … were sourced from Lagos and transported to Okitipupa, Nigeria",
+   "at": "Methods 2.2",
+   "level": "market"
+  },
+  "candy-form": {
+   "source": "s-candy25",
+   "quote": "the mixture was allowed to cool down to 50 °C, milk and spices (2: 1 wt: wt) with 0.2 g of citric acid were added, stirred simultaneously to ensure equal distribution and to avoid lumps",
+   "at": "Methods 2.7",
+   "level": "process"
+  },
+  "candy-sensory": {
+   "source": "s-candy25",
+   "quote": "CAP | 6.70 ± 0.00b | 8.00 ± 1.00a | 7.60 ± 0.03a",
+   "at": "Table 3, taste, flavour and general acceptability of the alligator pepper candy",
+   "level": "sensory"
+  },
+  "candy-control": {
+   "source": "s-candy25",
+   "quote": "CCT | 8.00 ± 0.00a | 6.20 ± 0.00 bc | 6.70 ± 0.03c",
+   "at": "Table 3, candy without spice: colour, taste, aroma",
+   "level": "sensory"
+  },
+  "candy-accept": {
+   "source": "s-candy25",
+   "quote": "The sensory scores showed that all the spiced-milk candies were accepted by the panelists.",
+   "at": "Results, organoleptic properties",
+   "level": "sensory"
+  },
+  "candy-phenol": {
+   "source": "s-candy25",
+   "quote": "Phenol contents of extracts from Aframomum melegueta (25.40 mg/100g) and Ocimum gratissimum (24.80 mg/100g) were not significantly different (p ≥ 0.05)",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "candy-moist": {
+   "source": "s-candy25",
+   "quote": "The moisture content of non-spiced milk candy was the highest (p ≤ 0.05) as 10.90 %",
+   "at": "Results, proximate composition",
+   "level": "process"
+  },
+  "myco-sample": {
+   "source": "s-myco19",
+   "quote": "A total of 210 samples of ENTFP (kernels of Irvingia gabonensis, grains of Aframomum melegueta … were randomly collected from smallholder farmers and local markets in six localities (2 per AEZ)",
+   "at": "Methods 5.2",
+   "level": "market"
+  },
+  "myco-moist": {
+   "source": "s-myco19",
+   "quote": "Aframomum melegueta(n = 30) | 12.09 ± 1.6 b",
+   "at": "Table 1, mean moisture content",
+   "level": "composition"
+  },
+  "myco-afla": {
+   "source": "s-myco19",
+   "quote": "The mean aflatoxin content was significantly higher (P < 0.05) in kernels of I. gabonensis (3.54 ppb) compared to the others and lowest in A. melegueta (0.32 ppb).",
+   "at": "Results 2.2",
+   "level": "composition"
+  },
+  "myco-zea": {
+   "source": "s-myco19",
+   "quote": "Aframomum melegueta | <15 ppb | 44.44% | 20.24 ± 7.7 c,d",
+   "at": "Table 4, zearalenone",
+   "level": "composition"
+  },
+  "gstab-labile": {
+   "source": "s-gstab01",
+   "quote": "Gingerols, however, are thermally labile due to the presence of a beta-hydroxy keto group in the structure, and undergo dehydration readily to form the corresponding shogaols.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "gstab-ph": {
+   "source": "s-gstab01",
+   "quote": "Degradation rates were found to be pH dependent with greatest stability observed at pH 4.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "gstab-100": {
+   "source": "s-gstab01",
+   "quote": "The reversible degradation of [6]-gingerol at 100 degrees C and pH 1 was relatively fast and reached equilibrium within 2 h.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "gstab-range": {
+   "source": "s-gstab01",
+   "quote": "This study investigated the stability of [6]-gingerol [5-hydroxy-1-(4-hydroxy-3-methoxyphenyl)decan-3-one] at temperatures ranging from 37 to 100 degrees C in aqueous solutions, at pH 1, 4, and 7.",
+   "at": "Abstract",
+   "level": "process"
+  },
+  "gsol-bsa": {
+   "source": "s-gsol22",
+   "quote": "The formation of BSA/gingerols complexes promoted the solubility of [6]-, [8]- and [10]-gingerol increasing by 1.50, 6.04 and 23.50 times, respectively.",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "gsol-hydrophobic": {
+   "source": "s-gsol22",
+   "quote": "hydrophobic interaction and hydrogen bonds were the main driving force for the interaction of BSA/gingerols",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "cyp-inhibit": {
+   "source": "s-cyp10",
+   "quote": "Extracts of adjuvant plants such as Aframomum cuspidatum, and Aframomum melegueta, as well as one medicinal plant (Harrisonia abyssinica) inhibited CYP3A4, CYP3A5 and CYP3A7 activity more than 90%.",
+   "at": "Abstract",
+   "level": "in vitro"
+  },
+  "preg-litter": {
+   "source": "s-preg09",
+   "quote": "The rats in the control group had a mean of 7 litters each, while the rats in the experimental group did not litter at all.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "preg-dose": {
+   "source": "s-preg09",
+   "quote": "Each of the rats in the experimental group was served 20 g of rat chow mixed with 50mg of Alligator pepper for one day only",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "ld50": {
+   "source": "s-ld50",
+   "quote": "The LD₅₀ was 273.86 mg/kg body weight.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "ld50-route": {
+   "source": "s-ld50",
+   "quote": "groups 2, 3 and 4, received intraperitoneal injection of 27.39, 54.77 and 82.16 mg/kg body weight of the extract respectively for 7 days",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "ld50-blood": {
+   "source": "s-ld50",
+   "quote": "Haemoglobin (Hb) and Red Blood Cells count (RBC) decreased significantly in group 4.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "day30": {
+   "source": "s-30day",
+   "quote": "Thirty-day oral AM doses 40 mg/kg and 80 mg/kg showed analgesic potential but influenced IL-6 level, IL-1β, TNF-α and P-LCR. Electrocardiographic parameters showed the extract had arrhythmogenic effects",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "chronic-safe": {
+   "source": "s-chronic25",
+   "quote": "Chronic toxicity assessments confirmed the safety of the extracts, with no adverse effects on animal health, particularly in liver histopathology.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "sna-down": {
+   "source": "s-sna18",
+   "quote": "The injection of GP extract and 6-gingerol decreased BAT-SNA, whereas capsaicin, which is a major component of chili pepper, activates the sympathetic nervous system.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "sna-majors": {
+   "source": "s-sna18",
+   "quote": "6-gingerol, 6-paradol and 6-shogaol were identified as the major constituents in GP extract",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "mice-paradol": {
+   "source": "s-mice21",
+   "quote": "This study found that 6-paradol decreased body weight gain and visceral and subcutaneous fats in 2 weeks, whereas 6-gingerol and 6-shogaol have no effect.",
+   "at": "Abstract",
+   "level": "animal"
+  },
+  "myco-method": {
+   "source": "s-myco19",
+   "quote": "Mycotoxins were analyzed using commercial enzyme-linked immunosorbent assay (ELISA) kits and results were validated using the VICAM fluorometric method. The European Union regulation of mycotoxins for human consumption (N°1881/2006) was adopted as reference.",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "myco-limit": {
+   "source": "s-myco19",
+   "quote": "Aflatoxin contamination was detected in 84.3% samples and only 5.7% exceeded the legal limit (10 ppb)",
+   "at": "Abstract",
+   "level": "composition"
+  },
+  "candy-letters": {
+   "source": "s-candy25",
+   "quote": "Values within the same column sharing the same alphabet are not significantly different (p ≥ 0.05)",
+   "at": "Table 3 note",
+   "level": "sensory"
+  },
+  "candy-ginger": {
+   "source": "s-candy25",
+   "quote": "CGG | 7.00 ± 0.01a | 8.00 ± 0.03a",
+   "at": "Table 3, ginger candy: taste and flavour",
+   "level": "sensory"
+  },
+  "pb-what": {
+   "source": "s-metals21",
+   "quote": "Ten commonly consumed herbal plants sold in Ado Ekiti urban market were subjected to heavy metal analysis.",
+   "at": "Abstract, Methods",
+   "level": "market"
+  },
+  "pb-hri": {
+   "source": "s-metals21",
+   "quote": "The HRI in children for Pb (Alstonia congensis, Terminalia avicennioides, Aframomum melegueta, Cymbopogon citratus and Napoleona vogelii) were greater than 1",
+   "at": "Abstract, Results",
+   "level": "composition"
+  },
+  "pb-mri": {
+   "source": "s-metals21",
+   "quote": "in most of the herbal plants, Pb was within the MRI except Cymbopogon citratus and Napoleona vogelii",
+   "at": "Discussion",
+   "level": "composition"
+  },
+  "van-trpv1-ref": {
+   "source": "s-nektium25",
+   "quote": "The TRPV1 functional agonist capsaicin (1 μM) was used as a positive control, with the results standardized to 100%.",
+   "at": "Results 2.1",
+   "level": "in vitro"
+  },
+  "shim-lean": {
+   "source": "s-shim26",
+   "quote": "lean mass showed relative preservation (-0.3 vs. -1.1 kg; +0.8 kg; 95% CI +0.03 to +1.57; d = 0.82)",
+   "at": "Abstract, Results",
+   "level": "human"
+  }
+ },
+ "sources": {
+  "s-cfr182": {
+   "type": "regulation",
+   "ref": "cfr:21/182.10",
+   "read": "page",
+   "title": "21 CFR 182.10 Spices and other natural seasonings and flavorings",
+   "year": 2026
+  },
+  "s-cfr1821": {
+   "type": "regulation",
+   "ref": "cfr:21/182.1",
+   "read": "page",
+   "title": "21 CFR 182.1 Substances that are generally recognized as safe",
+   "year": 2026
+  },
+  "s-cfr18220": {
+   "type": "regulation",
+   "ref": "cfr:21/182.20",
+   "read": "page",
+   "title": "21 CFR 182.20 Essential oils, oleoresins (solvent-free), and natural extractives (including distillates)",
+   "year": 2026
+  },
+  "s-cfr10122": {
+   "type": "regulation",
+   "ref": "cfr:21/101.22",
+   "read": "page",
+   "title": "21 CFR 101.22 Foods; labeling of spices, flavorings, colorings and chemical preservatives",
+   "year": 2026
+  },
+  "s-kew": {
+   "type": "dataset",
+   "ref": "https://api.gbif.org/v1/species/207880613",
+   "read": "page",
+   "title": "Aframomum melegueta K.Schum. in the World Checklist of Vascular Plants, Royal Botanic Gardens, Kew (served by GBIF)",
+   "year": 2026
+  },
+  "s-kew-syn": {
+   "type": "dataset",
+   "ref": "https://api.gbif.org/v1/species/207880613/synonyms?limit=50",
+   "read": "page",
+   "title": "Synonyms of Aframomum melegueta K.Schum. in the World Checklist of Vascular Plants, Kew (served by GBIF)",
+   "year": 2026
+  },
+  "s-tox10": {
+   "type": "journal",
+   "ref": "PMC3815460",
+   "read": "full text",
+   "title": "Toxicological evaluation of grains of paradise (Aframomum melegueta) [Roscoe] K. Schum",
+   "year": 2010
+  },
+  "s-cox14": {
+   "type": "journal",
+   "ref": "PMC4212708",
+   "read": "full text",
+   "title": "Anti-inflammatory activity of grains of paradise (Aframomum melegueta Schum) extract",
+   "year": 2014
+  },
+  "s-sudeep22": {
+   "type": "journal",
+   "ref": "PMC9624637",
+   "read": "full text",
+   "title": "Aframomum melegueta Seed Extract with Standardized Content of 6-Paradol Reduces Visceral Fat and Enhances Energy Expenditure in Overweight Adults - A Randomized Double-Blind, Placebo-Controlled Clinical Study",
+   "year": 2022
+  },
+  "s-shim26": {
+   "type": "journal",
+   "ref": "42966431",
+   "read": "abstract",
+   "title": "Pure 6-paradol activates the TRPV1-PGC-1α-FNDC5-irisin axis in cultured myotubes, and a 6-paradol-standardised Aframomum melegueta K. Schum. extract reduces adiposity with relative preservation of lean mass in Korean adults with overweight: an integrated mechanistic and randomised controlled trial investigation",
+   "year": 2026,
+   "why": "Only the abstract was readable"
+  },
+  "s-sugita13": {
+   "type": "journal",
+   "ref": "23308394",
+   "read": "abstract",
+   "title": "Grains of paradise (Aframomum melegueta) extract activates brown adipose tissue and increases whole-body energy expenditure in men",
+   "year": 2013,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-sugita14": {
+   "type": "journal",
+   "ref": "24759256",
+   "read": "abstract",
+   "title": "Daily ingestion of grains of paradise (Aframomum melegueta) extract increases whole-body energy expenditure and decreases visceral fat in humans",
+   "year": 2014,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-yone21": {
+   "type": "journal",
+   "ref": "33952741",
+   "read": "abstract",
+   "title": "Prolonged Treatment with Grains of Paradise (Aframomum melegueta) Extract Recruits Adaptive Thermogenesis and Reduces Body Fat in Humans with Low Brown Fat Activity",
+   "year": 2021,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-allen26": {
+   "type": "journal",
+   "ref": "PMC13483710",
+   "read": "full text",
+   "title": "Effects of L-BAIBA supplementation with and without grains of paradise on changes in resting metabolic rate, body composition, and cardiometabolic risk factors",
+   "year": 2026
+  },
+  "s-nektium25": {
+   "type": "journal",
+   "ref": "PMC11859572",
+   "read": "full text",
+   "title": "Aframomum melegueta Seed Extract's Effects on Anxiety, Stress, Mood, and Sleep: A Randomized, Double-Blind, Pilot Clinical Trial",
+   "year": 2025
+  },
+  "s-meno21": {
+   "type": "journal",
+   "ref": "PMC8294509",
+   "read": "abstract",
+   "title": "Influence of a new botanical combination on quality of life in menopausal Spanish women: Results of a randomized, placebo-controlled pilot study",
+   "year": 2021,
+   "why": "Abstract and introduction read"
+  },
+  "s-peppers25": {
+   "type": "journal",
+   "ref": "PMC12566369",
+   "read": "full text",
+   "title": "Characterization of Essential Oils and Ethanolic Extracts from Nine Pepper Species: Antioxidant and Antimicrobial Activity and Spectroscopic Analysis",
+   "year": 2025
+  },
+  "s-ghana13": {
+   "type": "journal",
+   "ref": "PMC3689184",
+   "read": "full text",
+   "title": "In situ morphometric characterization of Aframomum melegueta accessions in Ghana",
+   "year": 2013
+  },
+  "s-candy25": {
+   "type": "journal",
+   "ref": "PMC11830343",
+   "read": "full text",
+   "title": "Inclusion of antimicrobial and antioxidant spices into milk candy towards enhancement of nutrient contents and bio-functional activities",
+   "year": 2025
+  },
+  "s-myco19": {
+   "type": "journal",
+   "ref": "PMC6669663",
+   "read": "full text",
+   "title": "Mycotoxin Contamination of Edible Non-Timber Forest Products in Cameroon",
+   "year": 2019
+  },
+  "s-gstab01": {
+   "type": "journal",
+   "ref": "11745724",
+   "read": "abstract",
+   "title": "The stability of gingerol and shogaol in aqueous solutions",
+   "year": 2001,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-gsol22": {
+   "type": "journal",
+   "ref": "34818732",
+   "read": "abstract",
+   "title": "The interaction between bovine serum albumin and [6]-,[8]- and [10]-gingerol: An effective strategy to improve the solubility and stability of gingerol",
+   "year": 2022,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-cyp10": {
+   "type": "journal",
+   "ref": "20109542",
+   "read": "abstract",
+   "title": "In vitro inhibitory effect of West African medicinal and food plants on human cytochrome P450 3A subfamily",
+   "year": 2010,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-preg09": {
+   "type": "journal",
+   "ref": "20234758",
+   "read": "abstract",
+   "title": "Effect of alligator pepper (Zingiberaceae aframomum melegueta) on first trimester pregnancy in Sprague Dawley rats",
+   "year": 2009,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-ld50": {
+   "type": "journal",
+   "ref": "24045175",
+   "read": "abstract",
+   "title": "Acute toxicity, biochemical and haematological study of Aframomum melegueta seed oil in male Wistar albino rats",
+   "year": 2013,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-30day": {
+   "type": "journal",
+   "ref": "33096199",
+   "read": "abstract",
+   "title": "Thirty days oral Aframomum melegueta extract elicited analgesic effect but influenced cytochrome p4501BI, cardiac troponin T, testicular alfa-fetoprotein and other biomarkers in rats",
+   "year": 2021,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-chronic25": {
+   "type": "journal",
+   "ref": "39271457",
+   "read": "abstract",
+   "title": "Aframomum Melegueta: Evaluation of Chronic Toxicity, HPLC Profiling, and In Vitro/In Vivo Antioxidant Assessment of Seeds Extracts",
+   "year": 2025,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-sna18": {
+   "type": "journal",
+   "ref": "29542131",
+   "read": "abstract",
+   "title": "Identification of vanilloid compounds in grains of paradise and their effects on sympathetic nerve activity",
+   "year": 2018,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-mice21": {
+   "type": "journal",
+   "ref": "33793045",
+   "read": "abstract",
+   "title": "6-Paradol Acts as a Potential Anti-obesity Vanilloid from Grains of Paradise",
+   "year": 2021,
+   "why": "Publisher full text not open; abstract read"
+  },
+  "s-metals21": {
+   "type": "journal",
+   "ref": "PMC8383799",
+   "read": "full text",
+   "title": "Heavy Metals and Health Risks Associated with Consumption of Herbal Plants Sold in a Major Urban Market in Southwest, Nigeria",
+   "year": 2021,
+   "why": "Metals on traded West African market material"
+  }
+ }
+}

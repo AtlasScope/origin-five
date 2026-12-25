@@ -1,0 +1,187 @@
+{
+  "id": "lucuma",
+  "date": "2026-12-25",
+  "claimsChecked": 145,
+  "sourcesOpened": 40,
+  "changes": [
+    {
+      "field": "briefs.smoothie.function",
+      "was": "Grade B. All five powders beat a caramel version on flavor",
+      "now": "Grade C. In the same test 33 to 55% of tasters wanted more caramel, and only one powder tasted more of caramel than the weak comparison",
+      "why": "Caramel is the job of this brief, and the paper scored it. The ice cream and the milkshake were also not acidic, as a smoothie is.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.snack.function, briefs.snack.objection",
+      "was": "The best of 11 extruded corn puffs held 10% lucuma. Objection: the useful range is narrow",
+      "now": "Best in flavor only. Overall liking did not differ between the 11 puffs (p = 0.06). Objection: no proof that it improves a snack",
+      "why": "The paper's text claims significant differences in overall liking, but its own test table gives p = 0.0626.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human",
+      "was": "One study in people, a glycemic index test of fresh fruit",
+      "now": "Two. A Bulgarian study gave eight men 15 g of the powder with milk powder, two or three times a week for three months. Result: mixed",
+      "why": "It is the only study we found of what the powder does in people over time. The other group got no drink, so it supports no health claim.",
+      "severity": "missing"
+    },
+    {
+      "field": "searches, sources.gamarra, behavior.processing",
+      "was": "No acidic lucuma drink was found, and one thesis held the only published drink recipe",
+      "now": "A nectar thesis at pH 3.5 to 3.8 and a sports drink are both in the record",
+      "why": "Both were open to read. The nectar thesis contradicts itself on final pH and shelf life, so nothing rests on its results.",
+      "severity": "wrong"
+    },
+    {
+      "field": "measurements.betacarotene, safety (vitamin A)",
+      "was": "Up to 8.4 µg/g, so 100 g would give 16 to 70 µg of vitamin A",
+      "now": "1.88 to 2.73 µg/g, so about 16 to 23 µg",
+      "why": "The high value was copied from a thesis that cites another paper. A second primary study says beta-carotene almost disappears as the fruit ripens.",
+      "severity": "wrong"
+    },
+    {
+      "field": "briefs.smoothie.objection",
+      "was": "Liking fell from 7.2 to 4.3 of 9 when lucuma rose and half of the sugar was removed",
+      "now": "With the same 6% added sugar, liking was 6.1 with 1.5% lucuma and 4.3 with 7%",
+      "why": "The old pair changed sugar and lucuma together, so it could not show what lucuma did.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.taste (sweetness)",
+      "was": "Rested on two recipes from one study",
+      "now": "Adds the second US test, where no powder was significantly sweeter than the caramel version, and the one recipe that points the other way",
+      "why": "The claim carries the hook, so it needed a harder test. Our own fit across all 11 recipes also found that sugar raised sweetness and lucuma did not.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.stability, measurements.carotenoids-kept, both briefs",
+      "was": "Flour kept 75 days at 18 to 22 °C held on to 22 to 36% of its carotenoids",
+      "now": "The same figures, in plain plastic bags in a lit room at 89 to 90% humidity. A yellowness index fell less",
+      "why": "Without the package and the light, the loss reads as a fixed property of the flour. The same gap may explain why two studies disagree on vacuum packing.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.stability, safety, briefs.snack.handling",
+      "was": "Nothing on water uptake, clumping or microbes",
+      "now": "In barrier film the powder went from 9.71 to 11.35% water in three months and clumped. It held 20,000 to 200,000 bacteria per gram",
+      "why": "A 2019 storage study of a commercial powder was missing. A smoothie with only mild heat needs a microbe limit.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.processing, briefs.snack.handling",
+      "was": "Lucuma and maca flour soften the crunch",
+      "now": "The authors say so, but texture scores did not differ (p = 0.22)",
+      "why": "The statement is the authors' opinion, and their own panel does not support it.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.color",
+      "was": "At 6.7%, 54% of tasters called the color too dark",
+      "now": "At 6.1 to 7%, 43 to 54% did",
+      "why": "The record gave only the highest of three results.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.smoothie.job, briefs.smoothie.pilot",
+      "was": "Caramel flavor, body and some fiber. Pilot: with lucuma against without it",
+      "now": "Mild caramel flavor and some fiber. Pilot: lucuma against date puree at equal total sugar",
+      "why": "Nobody measured body in a drink made with the powder. The real choice for a buyer is lucuma or another sweet fruit.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human (glycemic index)",
+      "was": "Method limits: no random order, five dropouts",
+      "now": "Adds that the score was worked out from group averages, not from each person's own curve",
+      "why": "The usual method scores each person first. With nine people, 68 is a rough figure.",
+      "severity": "missing"
+    },
+    {
+      "field": "supply",
+      "was": "A 2024 paper puts Peru at 88% of world output",
+      "now": "The same, with a note that we could not trace the figure to a statistic",
+      "why": "Papers pass this number along, and one of them credits a student thesis.",
+      "severity": "overstated"
+    },
+    {
+      "field": "hook",
+      "was": "At equal sugar",
+      "now": "With the same added sugar",
+      "why": "Added sugar was equal. Total sugar was not, because lucuma brings its own.",
+      "severity": "minor"
+    },
+    {
+      "field": "unknowns, searches",
+      "was": "No test of mold. Allergy search: 8 records. Sweetener searches: 8 and 5 records",
+      "now": "No test of aflatoxin. 18 records. 8 and 13 records",
+      "why": "The storage study counted fungi, and two searches gave other counts when run again.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "A 2020 study gave eight men 15 g of the powder in a milk drink two or three times a week. Oxygen uptake rose more than in 13 men who got nothing, but half of the dry mix was milk powder.",
+      "claims": [
+        "jd-who",
+        "jd-recipe",
+        "jd-vo2",
+        "jd-p"
+      ]
+    },
+    {
+      "text": "The makers of that drink found the powder in plain water somewhat unpleasant and insipid, and added milk powder to fix it.",
+      "claims": [
+        "jd-insipid",
+        "jd-fix"
+      ]
+    },
+    {
+      "text": "In the main US ice cream test, only one of five powders tasted more of caramel than a weak caramel version, and none was significantly sweeter.",
+      "claims": [
+        "ic-caramel",
+        "ic-car33",
+        "ic-car55",
+        "ic-sweet"
+      ]
+    },
+    {
+      "text": "In the corn puff study, neither overall liking nor texture differed between recipes.",
+      "claims": [
+        "sn-pall",
+        "sn-ptex"
+      ]
+    },
+    {
+      "text": "A 2019 study followed the powder in barrier film: it took up water, its finest grains clumped, and bacteria stayed between 20,000 and 200,000 per gram.",
+      "claims": [
+        "st-water",
+        "st-clump",
+        "st-low",
+        "st-high"
+      ]
+    },
+    {
+      "text": "A 2023 review of Andean crops and blood sugar lists two lucuma studies. Both are test-tube work.",
+      "claims": [
+        "rv-invitro1",
+        "rv-invitro2"
+      ]
+    },
+    {
+      "text": "An acidic lucuma nectar at pH 3.5 to 3.8 has been made and tasted, in a thesis that contradicts itself on pH and shelf life.",
+      "claims": [
+        "ne-spec",
+        "ne-ph",
+        "ne-days",
+        "ne-months"
+      ]
+    },
+    {
+      "text": "German consumer advisers say long-term risks, drug interactions and allergy risk have hardly been studied.",
+      "claims": [
+        "vz-gaps"
+      ]
+    }
+  ],
+  "doubt": "People buy lucuma for sweetness without a sugar spike, and neither half has support. Two US tests found that it adds no clear sweetness, and the only human blood sugar test scored the fresh fruit 68, while the powder has never been tested.",
+  "verdict": "weaker than claimed"
+}

@@ -1,0 +1,68 @@
+{
+ "id": "waxflower",
+ "trials": [],
+ "measures": {
+  "fiber-powder": "powder"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "The one-region count rests on the FDA notice, an agency document about one company's own supply. The extract and retail listings are trade sources.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.72,
+     "kind": "rule",
+     "label": "The seller's own ceiling",
+     "text": "The seller caps its leaf extract at 2.0 g of raw extract per kg of finished product, which is 0.72 g in a 360 g can. It is a ceiling, not a tasting result, and no soda has been made at it.",
+     "claims": [
+      "extract-cap"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#eceedd",
+    "word": "Pale green, our guess",
+    "basis": "drawn",
+    "text": "Nobody has published the color of this extract or of a drink made with it. Drawn from the light green of the leaf powder, at the small amount a can would hold.",
+    "claims": [
+     "color-warning"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 0.48,
+     "kind": "rule",
+     "label": "The seller's own ceiling",
+     "text": "The same ceiling, 2.0 g per kg, is 0.48 g in a 240 g bottle. The seller lists ice cream and sorbet as uses, but not smoothies, and gives no tasting result.",
+     "claims": [
+      "extract-cap",
+      "extract-uses"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e7d9b4",
+    "word": "Set by the fruit",
+    "basis": "drawn",
+    "text": "At two parts in a thousand the extract would not set the color; the fruit would. We found no published color reading for this extract in any drink.",
+    "claims": [
+     "extract-cap"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [],
+   "look": {
+    "hex": "#cbcba6",
+    "word": "Flecked pale green",
+    "basis": "drawn",
+    "text": "FDA's letter calls the powder light green and says using it in food may count as adding color. Nobody has baked a snack with it and measured one.",
+    "claims": [
+     "color-warning"
+    ]
+   }
+  }
+ }
+}

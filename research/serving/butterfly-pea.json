@@ -1,0 +1,132 @@
+{
+ "id": "butterfly-pea",
+ "trials": [
+  {
+   "claim": "chu-n",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "A spray-dried extract with about 0.1% pigment, not the listed liquid extract."
+  },
+  {
+   "claim": "thi-main",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "A freeze-dried extract in milk, not the listed liquid extract."
+  },
+  {
+   "claim": "t2d-dose",
+   "form": "dried-flower",
+   "kind": "repeated",
+   "grams": 5,
+   "why": "Tea boiled from dried flowers for twelve weeks."
+  }
+ ],
+ "measures": {
+  "protein-listed": "liquid-extract"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "A 2026 journal study of seven Thai firms. No official tonnage.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.467,
+     "kind": "rule",
+     "label": "A heavy user's whole day",
+     "text": "FDA's 2025 rule expected heavy users to take in 467 mg of extract a day from every listed food together. One can at the producer's maximum is about twice that.",
+     "claims": [
+      "fr25-dose",
+      "fas-soda"
+     ]
+    },
+    {
+     "grams": 0.9,
+     "kind": "rule",
+     "label": "The producer's own maximum",
+     "text": "The producer told the UN additive panel it would use at most 2,500 mg per kg in carbonated flavored drinks. FDA itself sets no number.",
+     "claims": [
+      "fas-soda",
+      "fas-sponsor"
+     ]
+    }
+   ],
+   "look": {
+    "pH": 3.3,
+    "word": "Violet",
+    "basis": "photo",
+    "text": "The hue comes from the authors' photo of a lime drink near pH 3.3, on the acidity chart below.",
+    "claims": [
+     "lak-photo"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 0.467,
+     "kind": "rule",
+     "label": "A heavy user's whole day",
+     "text": "FDA's 2025 rule expected heavy users to take in 467 mg of extract a day from every listed food together.",
+     "claims": [
+      "fr25-dose"
+     ]
+    },
+    {
+     "grams": 0.6,
+     "kind": "rule",
+     "label": "The producer's own maximum",
+     "text": "The producer told the UN additive panel it would use at most 2,500 mg per kg in still flavored drinks. FDA itself sets no number.",
+     "claims": [
+      "fas-still",
+      "fas-sponsor"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#c9c6dc",
+    "word": "Faint violet blue",
+    "basis": "reported",
+    "text": "The closest test is fermented goat milk near pH 3.9, where a lab extract gave a faint blue. Orange or red fruit would hide it.",
+    "claims": [
+     "goa-b",
+     "goa-ph"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.45,
+     "kind": "rule",
+     "label": "The producer's own maximum",
+     "text": "The producer told the UN additive panel it would use at most 15,000 mg per kg in starch-based snacks. FDA itself sets no number.",
+     "claims": [
+      "fas-snack",
+      "fas-sponsor"
+     ]
+    },
+    {
+     "grams": 0.467,
+     "kind": "rule",
+     "label": "A heavy user's whole day",
+     "text": "FDA's 2025 rule expected heavy users to take in 467 mg of extract a day from every listed food together. One bag at the producer's maximum comes close.",
+     "claims": [
+      "fr25-dose",
+      "fas-snack"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#6b7591",
+    "word": "Dark muted blue",
+    "basis": "reported",
+    "text": "Puffed pea cereal with 10% flower powder came out blue. The listed extract, at a far lower level, has not been tested in a snack.",
+    "claims": [
+     "ext-130"
+    ]
+   }
+  }
+ }
+}

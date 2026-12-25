@@ -1,0 +1,126 @@
+{
+ "id": "breadfruit",
+ "trials": [
+  {
+   "claim": "g6-row",
+   "form": "fruit",
+   "kind": "acute",
+   "grams": null,
+   "why": "One serving of boiled or roasted fruit per test day. Ten people."
+  },
+  {
+   "claim": "g4-60",
+   "form": "fruit",
+   "kind": "acute",
+   "grams": 216,
+   "why": "One serving of boiled fruit on one test day. Eight people."
+  },
+  {
+   "claim": "g9-64",
+   "form": "fruit",
+   "kind": "acute",
+   "grams": null,
+   "why": "One serving of boiled fruit. We read only the abstract."
+  },
+  {
+   "claim": "ud-65",
+   "form": "flour",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "Foods made with the flour for 3 days, with no comparison group. Ten people."
+  }
+ ],
+ "measures": {
+  "fiber-flour": "flour",
+  "potassium-dry": {
+   "form": "flour",
+   "moisture": 9
+  },
+  "protein-flour": "flour",
+  "fiber-fresh": "fruit",
+  "potassium-fresh": "fruit",
+  "vitc-fresh": "fruit"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "An official Indonesian count, read through a data news site. It counts fruit. We found no count of flour.",
+ "briefs": {
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 9.6,
+     "kind": "process",
+     "label": "Sets a gel once cooked",
+     "text": "A 2026 abstract says breadfruit flour sets a gel from 4%. That was flour and water, not a smoothie.",
+     "claims": [
+      "ge-4"
+     ]
+    },
+    {
+     "grams": 16.8,
+     "kind": "process",
+     "label": "Too thick above this",
+     "text": "In a fermented drink study, more than 7% flour made the base too thick to ferment.",
+     "claims": [
+      "dr-7"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#eee0b6",
+    "word": "Pale cream",
+    "basis": "drawn",
+    "text": "Nobody has described a breadfruit smoothie. We drew the flour alone, which FDA’s letter calls yellow to off-white. The fruit in the recipe would decide the color.",
+    "claims": [
+     "grn-look"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 6,
+     "kind": "panel",
+     "label": "Bread scored lower than with rice",
+     "text": "At 20% of the flour blend, 108 people scored gluten-free bread 5.42 of 9. With rice flour it scored 6.46. The authors advise 20% or less.",
+     "claims": [
+      "gb-n",
+      "gb-like",
+      "gb-9",
+      "gb-20",
+      "gb-rice"
+     ]
+    },
+    {
+     "grams": 7.4,
+     "kind": "panel",
+     "label": "Baked bar 81% found acceptable",
+     "text": "A baked bar held 125 g of breadfruit flour in 505 g, about a quarter. 62 people tasted it. No bar without the flour was tasted beside it.",
+     "claims": [
+      "ba-mix",
+      "ba-like",
+      "ba-panel"
+     ]
+    },
+    {
+     "grams": 20.1,
+     "kind": "panel",
+     "label": "Most accepted in wheat biscuits",
+     "text": "24 people accepted wheat biscuits with up to 67% breadfruit flour. They turned down the biscuit made with 100%.",
+     "claims": [
+      "bi-all",
+      "bi-panel"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#dcc38f",
+    "word": "Pale golden",
+    "basis": "drawn",
+    "text": "Drawn from the yellow to off-white flour, browned a little by the oven. We did not find a color reading for a plain breadfruit snack that we trust.",
+    "claims": [
+     "grn-look"
+    ]
+   }
+  }
+ }
+}

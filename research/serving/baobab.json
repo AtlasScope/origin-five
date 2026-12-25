@@ -1,0 +1,143 @@
+{
+ "id": "baobab",
+ "trials": [
+  {
+   "claim": "gar-n",
+   "form": "powder",
+   "kind": "acute",
+   "grams": 15,
+   "why": "One smoothie per test day. Twenty people."
+  },
+  {
+   "claim": "coe-n",
+   "form": "powder",
+   "kind": "acute",
+   "grams": 18.5,
+   "why": "One drink per test day. Nine people."
+  },
+  {
+   "claim": "coe16-n",
+   "form": "powder",
+   "kind": "acute",
+   "grams": 2,
+   "why": "One portion of bread per test day. Thirteen people."
+  },
+  {
+   "claim": "porto-n",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "A filtered water extract, not the powder."
+  },
+  {
+   "claim": "ken-null",
+   "form": "powder",
+   "kind": "repeated",
+   "grams": 20,
+   "why": "Twelve weeks, 58 people, daily powder in a drink."
+  },
+  {
+   "claim": "dakar",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A local drink given as care for sick children. The paper's amount of pulp cannot be matched to the powder."
+  }
+ ],
+ "measures": {
+  "vitc-all": "powder",
+  "fiber-trade": "powder",
+  "potassium-all": "powder"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "Export volume comes from a development project's report, not official statistics.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 13.7,
+     "kind": "rule",
+     "label": "Highest level in the notice",
+     "text": "3.8% of 360 g is the top of the range FDA was given for the group of foods that includes beverages.",
+     "claims": [
+      "grn-bev"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e9dcc0",
+    "word": "Cloudy cream",
+    "basis": "reported",
+    "text": "FDA's letter describes the powder as off-white to cream. It does not dissolve fully, so the drink would be cloudy.",
+    "claims": [
+     "letter-look",
+     "sink"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 9,
+     "kind": "panel",
+     "label": "Taste score did not drop",
+     "text": "At this strength an orange and mango smoothie scored 64 of 100 for taste with baobab and 71 without. The difference was not significant.",
+     "claims": [
+      "gar-taste",
+      "gar-recipe"
+     ]
+    },
+    {
+     "grams": 24,
+     "kind": "rule",
+     "label": "Limit in FDA's letter",
+     "text": "10% of a blended fruit drink is the highest level FDA was asked about.",
+     "claims": [
+      "grn-use"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#efdcae",
+    "word": "Pale cream",
+    "basis": "reported",
+    "text": "The powder is off-white to cream, so the fruit in the recipe would decide the color.",
+    "claims": [
+     "letter-look"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 1.5,
+     "kind": "panel",
+     "label": "Cakes still liked",
+     "text": "Cakes with 5% baobab in the flour scored 83 of 100 for overall liking, against 86 without it.",
+     "claims": [
+      "cake"
+     ]
+    },
+    {
+     "grams": 4.5,
+     "kind": "rule",
+     "label": "Limit in FDA's letter",
+     "text": "15% of a fruit cereal bar is the highest level FDA was asked about. Cakes at 15% of the flour scored 73 of 100.",
+     "claims": [
+      "grn-use",
+      "cake"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e3cda2",
+    "word": "Biscuit",
+    "basis": "drawn",
+    "text": "Drawn from the cream color of the powder. We found no color reading for a baked snack.",
+    "claims": [
+     "letter-look"
+    ]
+   }
+  }
+ }
+}

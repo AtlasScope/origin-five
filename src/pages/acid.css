@@ -1,0 +1,47 @@
+/* The one place where the paper gives way to the plant. */
+.acid { position: relative; margin-top: 64px; overflow: clip; --cream: #f3eee1 }
+.acid-wet { position: absolute; inset: 300px 0 0; background: var(--wet) }
+.acid-wet svg { position: absolute; left: 0; right: 0; bottom: calc(100% - 1px); width: 100%; height: 26px; fill: var(--wet); overflow: visible }
+.acid-in { position: relative }
+.acid header p { margin-top: 8px; max-width: 30em }
+.acid-flower { width: min(74vw, 330px); margin: -4px auto -34px; mix-blend-mode: multiply; pointer-events: none }
+.acid-read { color: var(--cream); position: relative; padding-bottom: 30px }
+.acid-ph { display: flex; align-items: baseline; gap: 14px; flex-wrap: wrap } .acid-ph b { font-size: 58px; line-height: 0.9; font-weight: 600; letter-spacing: -0.03em; font-variant-numeric: tabular-nums lining-nums } .acid-ph span { font-size: 31px; font-style: italic; line-height: 1 }
+.acid-state { margin-top: 10px; min-height: 5.4em; font-size: 19px; line-height: 1.32 } .acid-state strong { font-weight: 600 }
+.acid .acid-read .cite { color: var(--cream) }
+.litmus { position: relative; margin-top: 16px; padding-top: 10px; touch-action: pan-y; cursor: ew-resize; user-select: none; -webkit-user-select: none }
+.litmus input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none }
+.litmus:has(input:focus-visible) { outline: 2px solid var(--cream); outline-offset: 6px }
+.lit-print { overflow: visible } .lit-paper { fill: var(--cream) } .lit-print text { fill: var(--cream); font-size: 14px }
+.lit-win { fill: none; stroke: var(--cream); stroke-width: 1.4 } .lit-hand { stroke: var(--ink); stroke-width: 2 } .lit-grip { fill: var(--cream); stroke: var(--ink); stroke-width: 1.4 }
+.acid-key { display: flex; gap: 20px; margin-top: 10px; flex-wrap: wrap } .acid-key span { display: inline-flex; align-items: center; gap: 8px } .acid-key i { width: 22px; height: 13px; border: 1px solid var(--cream) }
+.k-real { background: var(--cream) } .k-drawn { background: repeating-linear-gradient(135deg, var(--cream) 0 1px, transparent 1px 4px) }
+.acid-try { margin-top: 22px; padding-top: 12px; border-top: 1px solid rgb(243 238 225 / 0.42) } .acid-try ul { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px }
+.acid-try button { min-height: 44px; padding: 6px 12px; border: 1px solid rgb(243 238 225 / 0.7); font-size: 15px } .acid-try button b { font-weight: 650; margin-left: 3px } .acid-try button[aria-pressed='true'] { background: var(--cream); color: var(--ink) }
+.acid :focus-visible { outline-color: currentColor }
+.acid-dry { position: relative; background: var(--paper); padding-top: 26px }
+.tubes { margin-top: 20px } .tubes div { position: relative; cursor: pointer; touch-action: pan-y } .tubes img { display: block; width: 100%; height: auto; border: 1px solid var(--ink) }
+.tubes i { position: absolute; top: -13px; width: 0; margin-left: -8px; border: 8px solid transparent; border-top: 13px solid var(--ink); border-bottom: 0; pointer-events: none }
+.tubes h3, .less h3 { font-size: 26px } .tubes figcaption { margin-top: 12px } .tubes p { margin-top: 4px } .tubes .small { margin-top: 8px }
+.acid-more { margin-top: 22px } .acid-more > p + p { margin-top: 12px }
+.less { margin-top: 30px } .less > p { margin-top: 4px } .less ul { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; margin-top: 14px } .less li b { display: block; line-height: 1.25 } .less li > span { display: flex; height: 74px; margin-bottom: 8px; border: 1px solid var(--ink) } .less i { flex: 1 }
+.lamp { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; margin-top: 30px } .lamp figcaption { grid-column: 1 / 3 } .lamp h3 { font-size: 26px } .lamp p { margin-top: 4px }
+.vial { margin-top: 14px } .vial i { display: block; height: 118px; border: 1px solid var(--ink) } .vial b { display: block; font-size: 38px; line-height: 1; margin-top: 8px; font-weight: 600; letter-spacing: -0.02em }
+.acid-warn { margin-top: 24px; padding-left: 14px; border-left: 3px solid var(--ink) }
+.acid-table { margin-top: 20px; border-block: 1px solid var(--rule) } .acid-table summary { min-height: 48px; display: flex; align-items: center; cursor: pointer; font-weight: 600; font-size: 15.5px }
+.acid-table .scroll { overflow-x: auto } .acid-table th { text-align: left; font-weight: 600 } .acid-table td, .acid-table th { padding: 6px 14px 6px 0; border-top: 1px solid var(--rule-2); white-space: nowrap; vertical-align: baseline } .acid-table td i { display: inline-block; width: 13px; height: 13px; margin-right: 7px; vertical-align: -1px } .acid-table .small { padding: 10px 0 16px }
+
+@media (min-width: 620px) {
+  .acid-in { display: grid; grid-template-columns: minmax(0, 0.8fr) minmax(0, 1fr); column-gap: 28px } .acid header { grid-column: 1 / 3 } .acid-flower { width: 100%; margin: 0 } .acid-read { align-self: end; padding-top: 214px }
+  .acid-wet { inset: 280px 0 0 } .acid-dry .wrap { max-width: 760px; margin-inline: 0 }
+}
+@media (min-width: 1000px) and (min-height: 521px) {
+  .acid { margin-top: 110px }
+  .acid-in { max-width: 1480px; margin: 0 auto; grid-template-columns: minmax(0, 1fr) minmax(0, min(620px, 50vw)); column-gap: clamp(36px, 5vw, 72px) }
+  .acid header { grid-column: 2; grid-row: 1; min-height: 310px } .acid header p { font-size: 22px; margin-top: 12px }
+  .acid-flower { grid-column: 1; grid-row: 1 / 3; align-self: center; max-width: 640px; justify-self: center; padding: 10px 0 30px } .acid-read { grid-column: 2; grid-row: 2; padding: 66px 0 56px; align-self: start }
+  .acid-wet { inset: 320px 0 0 } .acid-wet svg { height: 34px }
+  .acid-ph b { font-size: 92px } .acid-ph span { font-size: 46px } .acid-state { font-size: 21px; min-height: 4em }
+  .acid-dry { padding-top: 48px } .acid-dry .wrap { max-width: 1296px; display: grid; grid-template-columns: 1fr 1fr; column-gap: 88px; align-items: start } .acid-table { grid-column: 1 / 3 } .tubes { margin-top: 0 } .tubes h3 { margin-top: 16px } .acid-more { margin-top: 0; font-size: 20px } .less, .lamp { margin-top: 56px } .lamp { grid-column: 1; grid-row: 2 / 4 } .less, .acid-warn { grid-column: 2 } .less li > span { height: 110px } .vial i { height: 190px }
+}
+@media print { .acid { break-inside: avoid } }

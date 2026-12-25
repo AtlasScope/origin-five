@@ -1,0 +1,279 @@
+{
+ "id": "miracle-fruit",
+ "trials": [
+  {
+   "claim": "oj-n",
+   "form": "powder",
+   "kind": "acute",
+   "grams": null,
+   "why": "Single tastings of five juices, 0% to 1% powder. We found no serving size to turn that into grams."
+  },
+  {
+   "claim": "fil-panel",
+   "form": "powder",
+   "kind": "acute",
+   "grams": 0.008,
+   "why": "One 100 mL drink at 50 or 80 ppm, so 5 to 8 mg of powder."
+  },
+  {
+   "claim": "sa-n",
+   "form": "tablet",
+   "kind": "acute",
+   "grams": 0.7,
+   "why": "One session with one salad. Only the 700 mg dose changed how much people ate."
+  },
+  {
+   "claim": "cl-arms",
+   "form": "tablet",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Three months, a tablet before each meal. It gives 0.45 or 0.9 g of dried fruit a day, not the weight of the tablet."
+  },
+  {
+   "claim": "c23-design",
+   "form": "tablet",
+   "kind": "acute",
+   "grams": null,
+   "why": "One tablet before a single tasting. The abstract does not give its weight."
+  },
+  {
+   "claim": "wo-n",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "Fruit before one popsicle. The abstract does not give the form or the amount."
+  },
+  {
+   "claim": "wi-all",
+   "form": "other",
+   "kind": "tiny",
+   "grams": null,
+   "why": "Six fruits a day for two weeks, in only eight people."
+  },
+  {
+   "claim": "ra-n",
+   "form": "other",
+   "kind": "tiny",
+   "grams": null,
+   "why": "One month, but only sixteen people. The abstract does not give the form or the amount."
+  },
+  {
+   "claim": "do-n",
+   "form": "tablet",
+   "kind": "uncontrolled",
+   "grams": 0.7,
+   "why": "Three tablet doses up to 700 mg, before and after, with no placebo."
+  },
+  {
+   "claim": "cg-n",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "One of four products, a powder and three others, before and after, with no placebo."
+  },
+  {
+   "claim": "ok-n",
+   "form": "pulp",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "Fresh fruit held in the mouth for a minute, before and after, with no placebo."
+  },
+  {
+   "claim": "kb-n",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "Freeze-dried fruit held in the mouth, amount not given, with no placebo."
+  },
+  {
+   "claim": "fo-n",
+   "form": "tablet",
+   "kind": "uncontrolled",
+   "grams": 0.4,
+   "why": "One 0.4 g tablet, before and after, with no placebo."
+  },
+  {
+   "claim": "so-23",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "Two weeks with the fruit, known only through a later paper."
+  },
+  {
+   "claim": "j-six",
+   "form": "powder",
+   "kind": "uncontrolled",
+   "grams": 0.08,
+   "why": "Six trained tasters, 80 mg once, with no placebo."
+  }
+ ],
+ "measures": {
+  "fiber-us": {
+   "form": "powder",
+   "moisture": 5.91
+  },
+  "fiber-eu": "powder",
+  "protein-us": {
+   "form": "powder",
+   "moisture": 5.91
+  },
+  "vitc-pulp": "other"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "Plantations were counted in a journal survey, and sales come from one farm's FDA filing. No official tonnage exists.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.018,
+     "kind": "rule",
+     "label": "Top level in FDA's letter",
+     "text": "0.005% of 360 g. The letter covers flavored waters and similar drinks, and it excludes soft drinks like this one.",
+     "claims": [
+      "fda-level",
+      "fda-scope",
+      "fda-soft"
+     ]
+    },
+    {
+     "grams": 0.029,
+     "kind": "panel",
+     "label": "No sweeter in company charts",
+     "text": "80 ppm in 360 g. The company's sour model drink sat near the bottom of a 100-point sweetness scale at this level, as it did without powder.",
+     "claims": [
+      "fil-rate1",
+      "fil-rate2"
+     ]
+    },
+    {
+     "grams": 1.8,
+     "kind": "panel",
+     "label": "Juice drinkers were won over",
+     "text": "0.5% of 360 g. That share of powder raised acceptance of unsweetened orange juice from about 10% to about 90% of 100 people. Nobody scored sweetness.",
+     "claims": [
+      "oj-n",
+      "oj-90",
+      "oj-up"
+     ]
+    },
+    {
+     "grams": 3.6,
+     "kind": "panel",
+     "label": "Too much, on the fitted curve",
+     "text": "1% of 360 g. On the curve fitted to the orange juice test, fewer people accepted the juice at 1% than at 0.5% to 0.75%.",
+     "claims": [
+      "oj-mix",
+      "oj-up",
+      "oj-curve"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#f2eee4",
+    "word": "Nearly clear",
+    "basis": "drawn",
+    "text": "Nobody has described this drink. The powder is red, but red pigments make up only about 0.06% of it. In 18 mg that is about 0.01 mg, likely too little to see.",
+    "claims": [
+     "fda-color",
+     "fil-antho"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 0.7,
+     "kind": "rule",
+     "label": "In a notice FDA did not clear",
+     "text": "A company proposed this much powder per serving in smoothies. FDA said the safety data did not support it. It is also the EU daily limit for adults, in supplements.",
+     "claims": [
+      "w94-use",
+      "w94-foods",
+      "w94-why",
+      "w94-stop",
+      "ef-limit"
+     ]
+    },
+    {
+     "grams": 1.2,
+     "kind": "panel",
+     "label": "Juice drinkers were won over",
+     "text": "0.5% of 240 g. That share of powder raised acceptance of unsweetened orange juice from about 10% to about 90% of 100 people. Nobody scored sweetness.",
+     "claims": [
+      "oj-n",
+      "oj-90",
+      "oj-up"
+     ]
+    },
+    {
+     "grams": 2.4,
+     "kind": "panel",
+     "label": "Too much, on the fitted curve",
+     "text": "1% of 240 g. On the curve fitted to the orange juice test, fewer people accepted the juice at 1% than at 0.5% to 0.75%.",
+     "claims": [
+      "oj-mix",
+      "oj-up",
+      "oj-curve"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#ecd2bd",
+    "word": "Set by the other fruit",
+    "basis": "drawn",
+    "text": "Nobody has described this drink. The powder is red to pink, but 0.7 g holds only about 0.4 mg of red pigment. The fruit in the recipe would decide the color.",
+    "claims": [
+     "fda-color",
+     "fil-antho"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.08,
+     "kind": "panel",
+     "label": "Smallest dose that worked",
+     "text": "80 mg held in the mouth for a minute made lemonade taste sweeter for less than 30 minutes. Six tasters, no placebo, and no snack.",
+     "claims": [
+      "j-six",
+      "j-lemon"
+     ]
+    },
+    {
+     "grams": 0.3,
+     "kind": "panel",
+     "label": "Yogurt up, pickles down",
+     "text": "300 mg of one powder, held in the mouth first, raised liking for plain yogurt and lowered it for pickles and a sweetened lemonade.",
+     "claims": [
+      "cg-300",
+      "cg-yog",
+      "cg-lem",
+      "cg-sugar"
+     ]
+    },
+    {
+     "grams": 0.7,
+     "kind": "rule",
+     "label": "In a notice FDA did not clear",
+     "text": "A company proposed this much powder per serving in snack bars and granola. FDA said the safety data did not support it.",
+     "claims": [
+      "w94-use",
+      "w94-foods",
+      "w94-why",
+      "w94-stop"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#cf9466",
+    "word": "Golden, dusted dull red",
+    "basis": "drawn",
+    "text": "Nobody has made this snack. The powder is described as red, red-brown or pink, so a dusting after baking would show on a golden base.",
+    "claims": [
+     "fda-color"
+    ]
+   }
+  }
+ }
+}

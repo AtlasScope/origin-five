@@ -1,0 +1,217 @@
+{
+  "id": "gac",
+  "date": "2026-12-25",
+  "claimsChecked": 178,
+  "sourcesOpened": 67,
+  "changes": [
+    {
+      "field": "briefs.snack.use, briefs.snack.function, briefs.snack.pilot",
+      "was": "1.5 g of powder, 5% of a 30 g snack, holding 3% to 507% of a Daily Value for vitamin A",
+      "now": "0.3 g, 1% of 30 g, holding under 1% to 16%",
+      "why": "The old dose came from a pasta abstract that never says which part of the fruit was dried. A porridge study used dried aril, and its team picked 1% after 30 people tasted it.",
+      "severity": "wrong"
+    },
+    {
+      "field": "compounds (vitamin C), measurements.vitc-juice, unknowns",
+      "was": "44.8 mg per 100 g, counted as a nutrient, with no second value found",
+      "now": "Not settled, and not counted",
+      "why": "The drinks in that preprint read about four times the vitamin C their juices could supply. A report already in the record lists 80 to 100 mg per 100 g of powder, with no source.",
+      "severity": "wrong"
+    },
+    {
+      "field": "behavior.stability[3]",
+      "was": "The tint outlasted the pigment",
+      "now": "Do not take the tint as proof of pigment",
+      "why": "The drink without gac also turned yellow in storage, from 1.0 to 7.1 in 3 months at 5 °C. The gac drink read 5.0, so a yellow tint proves nothing about the pigment.",
+      "severity": "wrong"
+    },
+    {
+      "field": "safety (low acid)",
+      "was": "Three papers, pH 5.6 to 6.7. Germs grew in the one pasteurized gac drink we found",
+      "now": "Four papers, pH 5.5 to 6.7. Germs grew in one of two heated gac drinks",
+      "why": "One pH value, 5.63, was dropped because its sentence gives the same number for the peroxide value. A second heated drink, at pH 3.0, showed no rise in germs for 4 weeks.",
+      "severity": "wrong"
+    },
+    {
+      "field": "searches",
+      "was": "147, 4, 10, 0 and 4 PubMed records",
+      "now": "153, 4, 19, 14 and 7, with the exact search text",
+      "why": "Four of the five PubMed counts did not match when we ran them again. Each counted database search is now written out in full, so anyone can rerun it.",
+      "severity": "wrong"
+    },
+    {
+      "field": "measurements.vita-powder-high",
+      "was": "Up to 304,250 µg of vitamin A activity per 100 g of powder",
+      "now": "Cut. The top value is now 49,418 µg",
+      "why": "The old high point rested on one beta-carotene value with no method given. The new one comes from a study that states its method and its weight basis.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.smoothie.function, briefs.smoothie.stability",
+      "was": "Function graded B. The pale tint held in storage",
+      "now": "Function graded C. The tint claim is cut",
+      "why": "We found no test of a gac smoothie. The taste result is one abstract about a fermented drink.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.color (acid)",
+      "was": "Two drinks with different sweeteners, at pH 2.7 and 4.6",
+      "now": "One aril juice, at pH 3.2 after fermenting and pH 6.3 plain",
+      "why": "The old comparison changed the sweetener as well as the acid. In the new one the same juice read 34 for red at pH 3.2 after 48 hours of fermenting, and 33 at pH 6.3 without it.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.solubility[1]",
+      "was": "Powder dissolves only in part, and the carrier matters",
+      "now": "The two powders also began from different juice",
+      "why": "The powder that dissolved better was made from juice that had been spun and filtered first, so the carrier cannot be named as the cause.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.stability[7], behavior.stability[8]",
+      "was": "One half-life for all the pigment: 10 days at 25 °C, 92 at 4 °C",
+      "now": "Beta-carotene 10 and 92 days, lycopene 26 and 357",
+      "why": "The paper gives the two pigments apart, and lycopene lasts far longer. We also note that the 121 °C test prints its time as both 5 and 15 minutes.",
+      "severity": "overstated"
+    },
+    {
+      "field": "supply, safety (high beta-carotene)",
+      "was": "0.009 to 5.7 mg of beta-carotene per gram of aril, so up to 68 mg in 12 g",
+      "now": "0.009 to 9.6 mg per gram, so up to 115 mg in 12 g",
+      "why": "A study of 44 samples was not in the record. Its abstract gives a top value of 9.60 mg of beta-carotene per gram of aril, though its text also says 8.27.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.sparkling.function, behavior.taste, behavior.color",
+      "was": "One nectar with 5% gac juice",
+      "now": "Two more drink studies: one chose 10%, one liked about 6% best",
+      "why": "Two Vietnamese drink studies were not in the record. One found 5% too pale and chose 10%. In the other, tasters liked about 6% aril best.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.sparkling.handling, behavior.solubility",
+      "was": "The aril is 11 to 22% fat",
+      "now": "About 5 to 22% fat, and lime juice brings sediment",
+      "why": "A study already in the record works out to 4.8 to 6.9% fat in fresh aril. In a gac and lime juice drink, more lime juice brought more sediment.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.snack.objection",
+      "was": "Listed colors already do this job",
+      "now": "The stopped notice reportedly covered 10 mg per kg of bar, and this use needs 1,000 times that",
+      "why": "A buyer will ask about the gap in level first. The stopped FDA notice reportedly covered 10 mg of powder per kg of bar, and 1% of a snack is 1,000 times that.",
+      "severity": "missing"
+    },
+    {
+      "field": "compounds (zeaxanthin), measurements.zea-2024, unknowns",
+      "was": "Very little, by the one paper that could be read",
+      "now": "9 µg per gram of fresh aril in one paper, 520 to 1,490 per gram of dry aril in another",
+      "why": "The higher report is from 2024, and we could open it. We flag its values, because its nutrient table adds up to 188 g per 100 g.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.color (gummies)",
+      "was": "The best-liked sample went dull in storage",
+      "now": "A blend of aril and pulp went dull within 2 weeks and spoiled by week 8",
+      "why": "The gummies that went dull held aril and pulp together. Yeast and mold ended that test at 8 weeks, which the record left out.",
+      "severity": "missing"
+    },
+    {
+      "field": "measurements.bc-foam",
+      "was": "395.88 µg per gram, from a model",
+      "now": "267.76 to 410.62 µg per gram, as measured",
+      "why": "The old value was a prediction at the best setting. The paper also prints the range it measured.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "A 2018 Vietnamese study mixed gac aril, passion fruit juice and water 16 ways. Tasters liked about 6% aril best, in the least water it tried.",
+      "claims": [
+        "ct-aril",
+        "ct-range",
+        "ct-best",
+        "ct-panel"
+      ]
+    },
+    {
+      "text": "A 2017 Vietnamese study found 5% gac flesh pale and unattractive and chose 10%. The finished drink, with passion fruit at pH 3.0, showed no rise in germs for 4 weeks in clear glass.",
+      "claims": [
+        "dt-pale",
+        "dt-final",
+        "dt-keep",
+        "dt-glass"
+      ]
+    },
+    {
+      "text": "A study of 44 aril samples from Australia, Thailand and Vietnam found up to 7.76 mg of lycopene and 9.60 mg of beta-carotene per gram. Its text contradicts itself: one line puts the top beta-carotene value at 8.27, and the next at 9.60.",
+      "claims": [
+        "wim-n",
+        "wim-bc",
+        "wim-lyc"
+      ]
+    },
+    {
+      "text": "Rice porridge with 1% dried aril was picked after a taste test with 30 students. It is the closest match we found for dried aril in a grain food.",
+      "claims": [
+        "por-level",
+        "por-panel",
+        "por-score"
+      ]
+    },
+    {
+      "text": "Macaroni with 5% aril puree read 14.8 for red after boiling, against 0.6 without gac.",
+      "claims": [
+        "mac-5",
+        "mac-plain",
+        "mac-boil",
+        "mac-puree"
+      ]
+    },
+    {
+      "text": "After 48 hours, gac juice fermented to pH 3.2 read as red as plain gac juice at pH 6.3.",
+      "claims": [
+        "kf-juice",
+        "kf-acid",
+        "kf-plain"
+      ]
+    },
+    {
+      "text": "In aril paste held at 70 to 90 °C, half the lycopene was gone in 6 to 13 hours and half the beta-carotene in 9 to 20 hours.",
+      "claims": [
+        "ps-temp",
+        "ps-lyc",
+        "ps-bc"
+      ]
+    },
+    {
+      "text": "Aril kept at -15 °C for a year lost about 16% of its beta-carotene. The source was already in the record, but this result was not.",
+      "claims": [
+        "kan-frozen",
+        "kan-bag"
+      ]
+    },
+    {
+      "text": "A 2024 Malaysian study measured the aril at pH 5.54 and lists high zeaxanthin. Its nutrient table adds up to 188 g per 100 g, so we did not use its mineral values.",
+      "claims": [
+        "upm-ph",
+        "upm-lo",
+        "upm-hi",
+        "upm-sum"
+      ]
+    },
+    {
+      "text": "A 2019 review says marketing has spread wrong and unverified information about gac.",
+      "claims": [
+        "myth-mkt",
+        "myth-supp"
+      ]
+    },
+    {
+      "text": "A 2023 paper dried boiled gac macaroni at 80 °C for 9 hours. It gives half-lives of 10.5 hours for beta-carotene and 14.8 for lycopene. Its site then asked for a browser check, so we could not match the quote and do not cite it. Its doi is 10.24275/rmiq/alim23103.",
+      "claims": []
+    }
+  ],
+  "doubt": "Nobody can say what a gram of gac delivers. Published beta-carotene in the aril spans about a thousandfold, and the one drink that tracked the pigment lost nine tenths of it in three warm months. The only US safety notice was stopped at the maker's request, and we could not read why.",
+  "verdict": "weaker than claimed"
+}

@@ -1,0 +1,173 @@
+{
+ "id": "black-carrot",
+ "trials": [
+  {
+   "claim": "q-how",
+   "form": "root-powder",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Dried purple carrot against placebo for four weeks in 16 men. The abstract gives the pigment dose, not grams of carrot."
+  },
+  {
+   "claim": "eeg-dose",
+   "form": "extract",
+   "kind": "uncontrolled",
+   "grams": 0.3,
+   "why": "300 mg a day of resin-purified extract in water for 12 weeks. There was no placebo group."
+  },
+  {
+   "claim": "ch-n",
+   "form": "juice",
+   "kind": "acute",
+   "grams": null,
+   "why": "Single drinks of 50 to 250 mL of juice in ten adults, to see which pigments reach the blood."
+  },
+  {
+   "claim": "kin-n",
+   "form": "root",
+   "kind": "acute",
+   "grams": 250,
+   "why": "Single servings of raw or cooked root in twelve people. The largest was 500 g. It tested absorption, not benefit."
+  },
+  {
+   "claim": "ar-who",
+   "form": "root",
+   "kind": "tiny",
+   "grams": null,
+   "why": "One smoothie of each carrot in five women, to follow beta-carotene in the blood."
+  }
+ ],
+ "measures": {
+  "fiber-root-powder": "root-powder",
+  "fiber-root": "root",
+  "potassium-root-powder": {
+   "form": "root-powder",
+   "moisture": 7
+  },
+  "vitamin-a-root": "root"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "A journal estimate of what companies bought in one Turkish province in 2018. A farm office figure from 2013 fits it. No official count exists.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.07,
+     "kind": "process",
+     "label": "Looked deep red in a patent drink",
+     "text": "A drink with 189.5 ppm of black carrot juice concentrate was deep red, judged by eye. It also held about 6% of other juice concentrate, so not all of that red need be carrot.",
+     "claims": [
+      "pat-1",
+      "pat-deep",
+      "pat-mix"
+     ]
+    },
+    {
+     "grams": 0.15,
+     "kind": "process",
+     "label": "Faded in 36 hours of strong light",
+     "text": "A drink with 403 ppm started deep red and faded significantly under simulated sunlight at 86 °F. With a quercetin additive the fading was slight.",
+     "claims": [
+      "pat-2",
+      "pat-how",
+      "pat-fade",
+      "pat-slight"
+     ]
+    },
+    {
+     "grams": 0.21,
+     "kind": "rule",
+     "label": "Typical pigment level for sodas",
+     "text": "Color makers proposed 10 mg of pigment per kg to WHO as the typical level in sodas. One 40 °Brix concentrate, at 16.8 mg per g, would need 0.21 g a can to reach it.",
+     "claims": [
+      "who-soda",
+      "d-conc"
+     ]
+    },
+    {
+     "grams": 1.5,
+     "kind": "rule",
+     "label": "Top pigment level for sodas",
+     "text": "The highest level color makers proposed to WHO for sodas is 69 mg of pigment per kg. The same concentrate would need about 1.5 g a can.",
+     "claims": [
+      "who-soda",
+      "d-conc"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#c43a4b",
+    "word": "Clear red, pink when thin",
+    "basis": "reported",
+    "text": "A patent called its drinks deep red by eye at this dose. The shade comes from a meter reading of a commercial extract at pH 3.5. We made it paler, because that test drink held far more pigment.",
+    "claims": [
+     "pat-2",
+     "pat-slight",
+     "m-color",
+     "m-made"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 24,
+     "kind": "panel",
+     "label": "Tasters gave it 6.6 to 7.9 of 9",
+     "text": "Seven tasters scored five smoothies of banana or pumpkin, each with 10% purple carrot. No version without the carrot was made.",
+     "claims": [
+      "sm-recipe",
+      "sm-score",
+      "sm-panel"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#5f313a",
+    "word": "Dark wine red",
+    "basis": "measured",
+    "text": "From a color meter reading of a smoothie with 10% purple carrot and 44% banana. It was the palest of the five tested.",
+    "claims": [
+     "sm-look",
+     "sm-recipe",
+     "sm-banana"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.6,
+     "kind": "rule",
+     "label": "Typical pigment level for snacks",
+     "text": "Color makers proposed 30 mg of pigment per kg to WHO as the typical level in snacks. The one dried juice measured would need 0.5 to 0.8 g in 30 g.",
+     "claims": [
+      "who-snack",
+      "cl-powder",
+      "cl-powder2"
+     ]
+    },
+    {
+     "grams": 1.6,
+     "kind": "rule",
+     "label": "Top pigment level for snacks",
+     "text": "The highest level color makers proposed to WHO for snacks is 80 mg of pigment per kg. The same dried juice would need 1.2 to 2 g.",
+     "claims": [
+      "who-snack",
+      "cl-powder",
+      "cl-powder2"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#9c7b84",
+    "word": "Dusty light purple",
+    "basis": "reported",
+    "text": "Tasters saw a light purple in bread with 7.5% ground root. Nobody has published the color of a snack made with dried juice, so the depth is ours.",
+    "claims": [
+     "br-hue"
+    ]
+   }
+  }
+ }
+}

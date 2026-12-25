@@ -1,0 +1,264 @@
+{
+ "id": "black-carrot",
+ "date": "2026-12-25",
+ "claimsChecked": 168,
+ "sourcesOpened": 95,
+ "changes": [
+  {
+   "field": "briefs.sparkling.use, measurements.anth-concentrate-chile",
+   "was": "0.6 g a can, set between two concentrates said to differ eightfold",
+   "now": "0.15 g a can, the higher dose in a patent's drinks. The weak concentrate is cut",
+   "why": "That paper gives its own concentrate 1.4, 2.1 and about 6 mg of pigment per g in three places, so no dose can rest on it.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling grades",
+   "was": "Color A, stability B, handling B",
+   "now": "Color B, stability C, handling C",
+   "why": "The measured color came from a commercial extract at about three times the trade's top level for sodas. For the listed juice there are only abstracts and one patent test judged by eye.",
+   "severity": "overstated"
+  },
+  {
+   "field": "hook, summary",
+   "was": "Vitamin C stripped 89% of black carrot's color",
+   "now": "Vitamin C stripped 89% of the color from purified black carrot pigment",
+   "why": "The test used a resin-purified powder. In a short heat test, juice from concentrate took no harm from vitamin C.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.stability, behavior.stability, three measurements",
+   "was": "Oxygen-free drinks, oxygen flushed out",
+   "now": "Flushed with nitrogen, 3.2 mg of oxygen per liter left",
+   "why": "The paper flushed the bottles with nitrogen, then measured the oxygen that stayed in the drink.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling.objection, alternative",
+   "was": "Weak edge over elderberry. Alternative: grape skin extract",
+   "now": "Red radish and red cabbage protected red better. Alternative: their juice",
+   "why": "A buyer would ask this first. Both colors come under the same US rule, and the record did not mention the comparison.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability, briefs.sparkling.handling",
+   "was": "One line on the juice concentrate, the form US rules list: least stable in orange juice",
+   "now": "Half its pigment was gone in 137 days at 20 °C. Also added: 24 weeks in light, 36 hours of simulated sun, and 95 °C with vitamin C",
+   "why": "Most of this evidence sits outside PubMed, and the first search missed it.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability",
+   "was": "Light, heat and vitamin C together are harsh",
+   "now": "A sister test that mentions no light faded as fast. A review says vitamin C slows loss in light",
+   "why": "The first abstract gives no dark comparison, so it cannot say what light did.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.stability",
+   "was": "Color half-life 26 weeks, against 23 for elderberry",
+   "now": "Adds that the pigment itself went faster than elderberry's: 56 days, against 63",
+   "why": "The same table holds both results, and the record gave only the one that favored black carrot.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.form, use and regulatory[4]",
+   "was": "1.5 g of ground root, as an ordinary vegetable",
+   "now": "0.6 g of dried juice. Ground root used for its color is held",
+   "why": "The snack's job was color. A food added for its color is a color additive, and the listing covers juice and water infusions, not ground root.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.snack grades",
+   "was": "Color B, stability B, handling A",
+   "now": "Color C, stability C, handling B",
+   "why": "Nobody has tested dried juice in a baked or puffed snack. The puffed snack used an orange-cored carrot with half a milligram of pigment per 100 g.",
+   "severity": "overstated"
+  },
+  {
+   "field": "measurements.anth-chile, anth-juice-powder",
+   "was": "165.9 mg per 100 g of root and 1.95 mg per g of powder",
+   "now": "67 to 165.9, and 1.19 to 1.95",
+   "why": "The paper tested the same samples two ways, and the record kept only the higher figure.",
+   "severity": "overstated"
+  },
+  {
+   "field": "measurements.kept-bread, behavior.processing",
+   "was": "Bread kept 65% to 75% of its pigment",
+   "now": "The crumb kept 65% to 75%. The crust was cut off first",
+   "why": "The hottest part of the loaf was never tested.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.solubility",
+   "was": "Juice stayed clear after pressure and heat",
+   "now": "Filtered and centrifuged juice looked clear right after treatment",
+   "why": "Pulp had been removed first, and nothing was stored.",
+   "severity": "overstated"
+  },
+  {
+   "field": "compounds[3]",
+   "was": "Adding chlorogenic acid cut the color's half-life from 26 to 22 weeks",
+   "now": "Adds that it helped a little in a heat test at pH 3.6",
+   "why": "A second study found a small gain near the pH of a drink. The record gave only the loss.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.processing",
+   "was": "High pressure cost the juice no pigment",
+   "now": "Adds shalgam, where pressure kept the red but cut the measured pigment. Also adds that ground root lowers puffing",
+   "why": "Shalgam sits near pH 4, closer to a smoothie than plain juice near pH 6.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety[1]",
+   "was": "People allergic to carrot should avoid processed carrot",
+   "now": "Adds a case of anaphylactic shock from carrot hidden in ice cream, and that a label may say only \"Vegetable Juice Color\"",
+   "why": "The color can hide the allergen from the person who needs to know.",
+   "severity": "missing"
+  },
+  {
+   "field": "regulatory[0], [2]",
+   "was": "The rule covers vegetable juice. Check the carrier",
+   "now": "FDA has said black carrot juice can meet the rule. Maltodextrin is an allowed carrier",
+   "why": "The rule never names black carrot. FDA's 2017 statement does, and 21 CFR 73.1 settles the carrier.",
+   "severity": "missing"
+  },
+  {
+   "field": "human",
+   "was": "No study of raw against cooked root",
+   "now": "Adds a crossover absorption study in 12 people",
+   "why": "The main pigments reached the blood 8 to 10 times less than simple ones, and a larger serving lowered the share absorbed.",
+   "severity": "missing"
+  },
+  {
+   "field": "supply",
+   "was": "One Turkish estimate",
+   "now": "Adds a 2013 farm office figure with the same yield, trouble with bolting in Australia, and the need to extract soon after harvest",
+   "why": "One estimate was thin support, and nothing said the crop is hard to grow.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie, searches",
+   "was": "Job: red color and a vegetable base. Several searches were logged without a string",
+   "now": "Job: vegetable base with its own red color. Every PubMed and Europe PMC count was rerun",
+   "why": "A vegetable added only for its color would fall under the color rule. A search without its string cannot be repeated.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "Juice from concentrate heated at 95 °C for up to 4 hours at pH 3.5. Vitamin C did it no harm, but clearly changed strawberry and elderberry juice. Abstract only.",
+   "claims": [
+    "sad-c",
+    "sad-how"
+   ]
+  },
+  {
+   "text": "Canned strawberries colored with the juice concentrate, kept 24 weeks in light. Their color changed less than with elderberry. Abstract only.",
+   "claims": [
+    "can-how",
+    "can-color"
+   ]
+  },
+  {
+   "text": "A patent's drinks under simulated sunlight for 36 hours. The red faded significantly, and only slightly with a quercetin additive. Judged by eye.",
+   "claims": [
+    "pat-2",
+    "pat-how",
+    "pat-fade",
+    "pat-slight",
+    "pat-1",
+    "pat-deep"
+   ]
+  },
+  {
+   "text": "The concentrate's own shelf life: half its pigment gone in 603 days at 5 °C, 137 at 20 °C and 29 at 30 °C. Abstract only.",
+   "claims": [
+    "conc-half",
+    "conc-cold",
+    "kir-brix"
+   ]
+  },
+  {
+   "text": "Drink tests at pH 3 to 5 under heat and light, in which red radish and red cabbage protected red better. Abstract only.",
+   "claims": [
+    "riv-how",
+    "riv-radish"
+   ]
+  },
+  {
+   "text": "The closest published drink test, at pH 3 with and without vitamin C, in light and heat. Its abstract gives no results. A later review says vitamin C slows loss in light.",
+   "claims": [
+    "ay-how",
+    "rev-light"
+   ]
+  },
+  {
+   "text": "A US blood orange soda that lists black carrot juice for color next to vitamin C.",
+   "claims": [
+    "label-soda"
+   ]
+  },
+  {
+   "text": "High pressure on shalgam near pH 4: the red held, but measured pigment fell from 13.27 to between 4.96 and 12.96 mg per 100 mL.",
+   "claims": [
+    "shal-how",
+    "shal-red",
+    "shal-ctl",
+    "shal-low",
+    "shal-high"
+   ]
+  },
+  {
+   "text": "Turkish delight and potato chips colored with black carrot, and yogurt colored with the juice concentrate.",
+   "claims": [
+    "lok-how",
+    "lok-k",
+    "chip-load",
+    "chip-red",
+    "y21-loss",
+    "y21-look"
+   ]
+  },
+  {
+   "text": "A taste test by 13 untrained judges, who liked fermented black carrot juice better than apple, grape or green cabbage.",
+   "claims": [
+    "kb-who",
+    "kb-what",
+    "kb-top"
+   ]
+  },
+  {
+   "text": "Case report of anaphylactic shock from carrot hidden in an ice cream.",
+   "claims": [
+    "al-shock"
+   ]
+  },
+  {
+   "text": "FDA's 2017 statement that black carrot juice can meet the vegetable juice color rule.",
+   "claims": [
+    "reg-fda17",
+    "reg-names"
+   ]
+  },
+  {
+   "text": "A crossover study of raw and cooked purple carrot in 12 people, told in two papers.",
+   "claims": [
+    "kin-n",
+    "kin-how",
+    "cook-share",
+    "cook-dose"
+   ]
+  },
+  {
+   "text": "An Australian project with about 30 field trials that struggled to grow good black carrots.",
+   "claims": [
+    "sup-hard",
+    "sup-trials",
+    "sup-bolt"
+   ]
+  }
+ ],
+ "doubt": "The drink numbers, good and bad, come from color extracts. The juice concentrate that US rules list has only abstracts and one patent test judged by eye. It did worst in orange juice, and half its own pigment is gone after 137 days at 20 °C.",
+ "verdict": "weaker than claimed"
+}

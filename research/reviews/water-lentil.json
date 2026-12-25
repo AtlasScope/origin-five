@@ -1,0 +1,250 @@
+{
+ "id": "water-lentil",
+ "date": "2026-12-25",
+ "claimsChecked": 262,
+ "sourcesOpened": 65,
+ "changes": [
+  {
+   "field": "human[1]",
+   "was": "Result: null. Health markers in blood and urine did not differ",
+   "now": "Result: mixed. The Lemna group had more gas and constipation than the spinach group. Also a new safety line",
+   "why": "Gut complaints were the trial's stated primary outcome. The record reported only the markers.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling.handling, measurements.foam-ph7, compounds.RuBisCO",
+   "was": "Expect foam: 194% at pH 7, more than egg white",
+   "now": "Hard to predict: the same protein gave about 43% at pH 4, while sugar beet protein foamed better at pH 4.0",
+   "why": "A soda sits near pH 3. The pH 7 figure described a different drink.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.snack.objection, supply, regulatory, unknowns[4]",
+   "was": "No new US supplier of a green powder found",
+   "now": "The US protein maker sells one, but it is what is left after protein extraction, at 25% protein. The 2018 filing set 39 to 55%",
+   "why": "The product was on the maker's own site. We found no FDA notice for it, so it does not fill the gap.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.smoothie.use",
+   "was": "Basis: regulatory maximum",
+   "now": "Basis: notified use",
+   "why": "FDA had no questions about a level the maker chose. The letter does not set a legal limit, and the other records call this a notified use.",
+   "severity": "wrong"
+  },
+  {
+   "field": "behavior.taste, measurements.bread-liking",
+   "was": "Bread with 5% Wolffia powder. Pasta with up to 5%",
+   "now": "5% of the flour in bread, and 10 g per 200 g of flour in pasta",
+   "why": "Both papers count the powder against the flour. Read as a share of the food, 5% would mean using too much.",
+   "severity": "wrong"
+  },
+  {
+   "field": "otherNames[3]",
+   "was": "US label name for the protein",
+   "now": "The US maker's name for its protein",
+   "why": "FDA's letter says it is not recommending the term as a common or usual name.",
+   "severity": "wrong"
+  },
+  {
+   "field": "human[3]",
+   "was": "Favorable. Essential amino acids rose as they did after cheese and peas",
+   "now": "Mixed. Leucine, isoleucine and valine rose more after cheese, and EFSA's review says lysine did not rise",
+   "why": "The record used the abstract alone. EFSA had the full study.",
+   "severity": "overstated"
+  },
+  {
+   "field": "hook, summary, behavior.color",
+   "was": "A white, odorless protein powder",
+   "now": "A powder its maker calls white and odorless",
+   "why": "FDA's letter only repeats the maker. Gels of duckweed RuBisCO came out darker than chicken breast, and the maker's own filing warns of bitterness.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.snack.function, briefs.snack.job",
+   "was": "Leaf protein, fiber and minerals",
+   "now": "A little leaf protein and fiber. Against a Daily Value it brings most manganese",
+   "why": "Manganese is the mineral that kept EFSA from clearing this powder, so it cannot be sold as a benefit.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.solubility, briefs.sparkling.function, briefs.sparkling.objection",
+   "was": "Two duckweed proteins failed at pH 3 and sugar beet protein did well",
+   "now": "Six more leaf proteins dissolved only 12.4 to 27.4% at pH 3. A second Wolffia protein never fell below 59.40%. The US maker's one figure is for pH 6.5",
+   "why": "The record had one favorable test and missed evidence on both sides.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.solubility, briefs.smoothie.function",
+   "was": "No test of the US protein found",
+   "now": "A university lab that used it gives an isoelectric point of about pH 5",
+   "why": "Proteins dissolve least near that point. A fruit smoothie at pH 3.9 sits closer to it than a soda does.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: arsenic",
+   "was": "A measurement with no comment",
+   "now": "Watch. Four of five batches sit just above the EU cap for a similar concentrate",
+   "why": "The filing calls its limit inorganic but does not say what its results measured.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: sulfites",
+   "was": "Not mentioned",
+   "now": "Watch. The maker uses sodium metabisulfite and reports no residue",
+   "why": "At 10 ppm in the finished food, a US label must name it.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety: daily amount",
+   "was": "The safety case leans on a rat study of dried Wolffia",
+   "now": "The top dose in that study shifted electrolytes and possibly slowed clotting",
+   "why": "The FDA letter reports both effects. The study's authors saw no overt toxicity, and we say so.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.snack.stability, behavior.stability",
+   "was": "The powder's color held for 18 months at 20 °C",
+   "now": "Added: at 40 °C its fat and its look or smell changed after 3 months",
+   "why": "The warm test is in an EFSA opinion the record already cites.",
+   "severity": "missing"
+  },
+  {
+   "field": "supply, measurements for iron, copper and manganese",
+   "was": "Hundreds of metric tons a year. Three batches",
+   "now": "A trade site says 100 tonnes. The three batches date from 2022, before a new plant strain and new filters",
+   "why": "The iron and copper in the smoothie brief may not describe the powder sold today.",
+   "severity": "missing"
+  },
+  {
+   "field": "human[6]",
+   "was": "Mankai as one of several diet changes",
+   "now": "Added the dose (100 g of frozen plants a day), hemoglobin up 0.23 g/dL, and three authors employed by the maker",
+   "why": "The dose and the company ties change how the B12 result reads.",
+   "severity": "missing"
+  },
+  {
+   "field": "regulatory[1], regulatory[0]",
+   "was": "Crackers and chips up to 2.5%",
+   "now": "Added: the maker lowered both levels during the review for technical limits. Foods for infants and toddlers are excluded",
+   "why": "The amended filing shows the maker's own doubts about snacks.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.taste, behavior.color",
+   "was": "Only two favorable taste results",
+   "now": "Added three: Lemna liked almost as well as spinach in meals, a salad dressing, and alfalfa protein in apple sorbet. Fried dough lost color but not overall liking",
+   "why": "This helps the plant. The first version leaned toward the bad results.",
+   "severity": "missing"
+  },
+  {
+   "field": "searches",
+   "was": "Europe PMC counts of 17 and 45, with no exact strings",
+   "now": "Exact strings, rerun, with 8 and 27 hits",
+   "why": "The old counts could not be reproduced.",
+   "severity": "minor"
+  },
+  {
+   "field": "compounds, behavior.taste",
+   "was": "Oxalic acid binds minerals. Tannins can taste drying",
+   "now": "Both cut",
+   "why": "Neither statement had a source.",
+   "severity": "minor"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A US university lab used the US maker's own protein and reports an isoelectric point of about pH 5.",
+   "claims": [
+    "egg-maker",
+    "egg-pi"
+   ]
+  },
+  {
+   "text": "Six leaf protein concentrates from other plants dissolved only 12.4% to 27.4% at pH 3.",
+   "claims": [
+    "lv-six",
+    "lv-low",
+    "lv-high",
+    "lv-beet"
+   ]
+  },
+  {
+   "text": "A second Wolffia protein stayed above half dissolved at every pH tested, with its low point of 59.40% at pH 4.",
+   "claims": [
+    "du-sol"
+   ]
+  },
+  {
+   "text": "Only 49.53% of the protein in a Dutch maker's Lemna concentrate dissolved at pH 7.",
+   "claims": [
+    "ju-from",
+    "ju-sol"
+   ]
+  },
+  {
+   "text": "The US maker's product pages: solubility at pH 6.5 only, and a green powder made from what is left after protein extraction.",
+   "claims": [
+    "pl-65",
+    "pl-broad",
+    "pl-after",
+    "pl-25",
+    "pl-40"
+   ]
+  },
+  {
+   "text": "Two North American protein powder brands already use the protein, and one says it makes shakes frothy.",
+   "claims": [
+    "gq-two",
+    "gq-ca",
+    "gq-froth"
+   ]
+  },
+  {
+   "text": "EFSA's account of the Mankai protein trial, which is fuller than the abstract and less favorable.",
+   "claims": [
+    "ew-four",
+    "ew-cheese",
+    "ew-lysine"
+   ]
+  },
+  {
+   "text": "The maker's 2025 amendment: sodium metabisulfite in processing, and lower levels for crackers and chips.",
+   "claims": [
+    "a1256-sulfite",
+    "a1256-tech",
+    "cfr-10ppm"
+   ]
+  },
+  {
+   "text": "The nearest taste test of a leaf protein in fruit: alfalfa protein in apple sorbet, 11 tasters.",
+   "claims": [
+    "so-panel",
+    "so-like",
+    "so-veg",
+    "so-wet"
+   ]
+  },
+  {
+   "text": "A 2025 study of other purified water lentil proteins says their taste still needs testing.",
+   "claims": [
+    "pu-taste"
+   ]
+  },
+  {
+   "text": "A salad dressing with Wolffia powder in place of some egg yolk was preferred by tasters and oxidized more slowly.",
+   "claims": [
+    "dr-dress",
+    "dr-ox"
+   ]
+  },
+  {
+   "text": "The only fizzy drink study found: Wolffia kombucha, with no result for clarity, color or taste in its abstract.",
+   "claims": [
+    "ko-made"
+   ]
+  }
+ ],
+ "doubt": "The one protein with a current FDA letter has no published taste, acid or human test of its own. Its maker prints solubility only for pH 6.5, and most related leaf proteins stay mostly undissolved at pH 3.",
+ "verdict": "stands after correction"
+}

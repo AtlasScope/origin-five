@@ -1,0 +1,203 @@
+{
+ "id": "haskap",
+ "date": "2026-12-25",
+ "claimsChecked": 192,
+ "sourcesOpened": 73,
+ "changes": [
+  {
+   "field": "supply[3]",
+   "was": "Japan's 2012 harvest was 90.2 tonnes",
+   "now": "By 2003 its farms were down to 60 hectares and 97 tonnes",
+   "why": "The 90.2 is hectares. Japan's official crop survey gives 90.2 hectares and 97.5 tonnes for 2012, and 85.2 hectares and 91.1 tonnes for 2023. Those files are spreadsheets our audit cannot open, so the record quotes the 2003 pair.",
+   "severity": "wrong"
+  },
+  {
+   "field": "regulatory[0], regulatory[2], searches",
+   "was": "EPA's crop list is the only US rule that names the plant, and FDA's databases return nothing for honeysuckle",
+   "now": "A USDA farm-aid rule lists honeyberries too. FDA's databases hold two entries for another species, Japanese honeysuckle",
+   "why": "I reran the words in the live databases and opened the entries. The gate stays held, because none of them covers haskap as an ingredient.",
+   "severity": "wrong"
+  },
+  {
+   "field": "behavior.stability[5], briefs.snack",
+   "was": "Drying whole berries cost at least 74% to 91% of each main pigment",
+   "now": "Those berries had first been pressed for juice and soaked in sugar",
+   "why": "The paper's methods say so. The loss for plain whole berries at baking heat was not measured there.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.snack.use, briefs.snack.handling",
+   "was": "We found no haskap bar or puff",
+   "now": "A freeze-dried crisp and a microwave-puffed berry snack exist. We found none that was extruded",
+   "why": "Two 2021 abstracts describe them. They sit in an agricultural index that a PubMed search does not cover.",
+   "severity": "wrong"
+  },
+  {
+   "field": "behavior.taste[3], briefs.smoothie",
+   "was": "Haskap sorbet lost to three other fruits, though it had less sweetener",
+   "now": "It scored 6.42 of 9 and had the lowest share of likely buyers",
+   "why": "The sweetener excuse misleads. The haskap mix had less added sugar but the highest sugar reading of the set, which the paper puts down to the fruit.",
+   "severity": "overstated"
+  },
+  {
+   "field": "human[0]",
+   "was": "The haskap group cut 20.9 seconds from its 5 km time",
+   "now": "Also says that 27 of 30 runners were counted, that the dose doubled on the test day, and that two tables disagree",
+   "why": "Table 1 gives the haskap group a starting time of 1,377 seconds. Table 5 gives that time to the placebo group. If the results table is the mislabeled one, the gain belongs to placebo. We found no published correction.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.sparkling.pilot, briefs.sparkling.objection",
+   "was": "Pilot: does the soda keep half its pigment for eight weeks?",
+   "now": "Pilot: does the color change stay under 5 for eight weeks in a clear bottle, only in a can, or in neither?",
+   "why": "The old question was nearly answered. In the dark the apple blend was already below half after two months, and it lost nearly half in the first.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability[6]",
+   "was": "Six months in a freezer cost the berries 16% to 24.5% of each main pigment",
+   "now": "That was one variety. An earlier study by the same lab lost 39% to 59% of the total, and thawing cost another 19% to 27%",
+   "why": "The same paper reports all three figures. Only the mildest was in the record.",
+   "severity": "overstated"
+  },
+  {
+   "field": "measurements.c3g-dry, compounds[0]",
+   "was": "394.55 to 41,162 µg of the main pigment per g dry",
+   "now": "Removed. The pigment entry now says that two labs differ more than tenfold on one variety",
+   "why": "For Wojtek, a Polish fresh-weight figure is more than ten times the Lithuanian dry one after conversion. Thirty varieties measured fresh already show the spread.",
+   "severity": "overstated"
+  },
+  {
+   "field": "briefs.smoothie.function",
+   "was": "4% haskap juice raised liking in goat milk",
+   "now": "4% raised liking by masking the goat flavor, and 0.25% extract made no clear difference in a berry smoothie",
+   "why": "The authors credit masking. The smoothie base also held 18% chokeberry, which is sour and dark itself.",
+   "severity": "overstated"
+  },
+  {
+   "field": "supply[1]",
+   "was": "Over 90% of China's fruit is frozen or processed",
+   "now": "Said of blue honeysuckle fruit in general",
+   "why": "The source's sentence is about the fruit, not about China.",
+   "severity": "wrong"
+  },
+  {
+   "field": "compounds[1], unknowns[4]",
+   "was": "Loganic acid is not one of the compounds named as bitter",
+   "now": "One team left it off its list. Another study is cited as blaming it",
+   "why": "The bitterness paper behind our opening line says so in its introduction.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety[2], human[1]",
+   "was": "Twenty older adults made more errors and felt less alert after the top dose",
+   "now": "Data came from 19. The authors suggest, without proof, that poor taste played a part",
+   "why": "The results section reports 19 people. The discussion calls the taste link speculative.",
+   "severity": "missing"
+  },
+  {
+   "field": "human[2]",
+   "was": "In the one-week study a marker of fat oxidation rose",
+   "now": "Two protective enzymes in red cells rose as well",
+   "why": "The same abstract reports both. The record gave only the unfavorable marker.",
+   "severity": "missing"
+  },
+  {
+   "field": "tradition[1]",
+   "was": "Farming began in Bibai in 1977 and Chitose in 1978",
+   "now": "Farming began in the 1970s, and sources differ on the first year",
+   "why": "Hokkaido's Iburi office, already a source here, puts the start at about 1970 in Chitose.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.stability[3], briefs.sparkling.stability",
+   "was": "In a light cabinet the main pigment fell from 727 to 160, or by 78%",
+   "now": "It lost more than three quarters",
+   "why": "The paper's text gives 160.08 at day 24, but its own table gives 169.32.",
+   "severity": "minor"
+  },
+  {
+   "field": "searches",
+   "was": "Shorthand such as \"plant names AND trial types\", with 14 counts far off when rerun",
+   "now": "Sixteen exact queries with today's counts, plus the databases checked by hand",
+   "why": "Nobody could repeat the old list. All sixteen now return the logged count.",
+   "severity": "wrong"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A 2023 Memorial University thesis had 150 people taste four haskap waters. Haskap alone ranked last, many called it bland, and the chance of buying was low for all four. By our arithmetic a 360 mL glass held only about 2 g of berries. The record cites the abstract, because the university's site turns our audit tool away. We left out its vitamin C and pigment figures, which are more than that much fruit could hold.",
+   "claims": [
+    "water-set",
+    "water-mix"
+   ]
+  },
+  {
+   "text": "In 1999 FDA told a tea maker that medicinal use of Japanese honeysuckle is not evidence of food use. Much of the history claimed for haskap is folk medicine.",
+   "claims": [
+    "fda-1999",
+    "fda-medicinal",
+    "folk"
+   ]
+  },
+  {
+   "text": "In the apple blend, the color change passed 5 after two months in the dark and reached 24 after four. The authors say people see a completely different color above 5.",
+   "claims": [
+    "mix-de",
+    "mix-de-means"
+   ]
+  },
+  {
+   "text": "The older adults also rated the drinks. The two higher doses were more sour, and the top dose was more bitter and less pleasant than plain.",
+   "claims": [
+    "mem-sour",
+    "mem-bitter",
+    "mem-pleasant"
+   ]
+  },
+  {
+   "text": "Twenty tasters scored hot-air dried berries of a mild variety 2.75 to 8.10 of 15 for flavor. None reached the line for enjoyable. The paper was already cited here for vitamin C.",
+   "claims": [
+    "dried-flavor",
+    "dried-enjoy",
+    "dried-panel"
+   ]
+  },
+  {
+   "text": "In its favor: jam near pH 3 kept 60% to 74% of its red pigment for six months at 6 °C. Purees below pH 3 kept 59% to 70% for four months at 20 °C in the dark.",
+   "claims": [
+    "jam-kept",
+    "jam-ph",
+    "puree-low",
+    "puree-high",
+    "puree-ph"
+   ]
+  },
+  {
+   "text": "In its favor: a thin-layer dryer made a powder that kept about 93.8% of the pigment and was 75.63% soluble in water.",
+   "claims": [
+    "thin-kept",
+    "thin-soluble"
+   ]
+  },
+  {
+   "text": "Pressing leaves pigment behind. Thawed berries held 4.07 mg per g and their juice 1.61.",
+   "claims": [
+    "press-loss"
+   ]
+  },
+  {
+   "text": "Juice from a centrifugal juicer was cloudier than pressed juice, and nobody has settled how clear haskap juice should be.",
+   "claims": [
+    "cloud-less",
+    "cloud-goal"
+   ]
+  },
+  {
+   "text": "Nine trials are registered. A 24-person study of honeyberry, blood sugar and memory finished in March 2024 with no paper we could find. Five more are still open, the largest with 120 and 90 people.",
+   "claims": []
+  }
+ ],
+ "doubt": "In side-by-side tastings, haskap sorbet drew the fewest likely buyers and haskap cookies got the lowest color score. The one favorable trial of the powder prints its two starting times the opposite way round in two tables, so a reader cannot be sure which group got faster.",
+ "verdict": "weaker than claimed"
+}

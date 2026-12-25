@@ -1,0 +1,204 @@
+{
+  "id": "yerba-santa",
+  "date": "2026-12-25",
+  "claimsChecked": 84,
+  "sourcesOpened": 51,
+  "changes": [
+    {
+      "field": "human[0], the weight trial",
+      "was": "Mixed result. Weight and body fat fell in the obese women. No result known for the whole group, because only the abstract was read",
+      "now": "Null. Across all the women the difference was 0.9 kg (P = .086). Only the obese subgroup lost more, 2.1 kg (P = .042). Side effects were alike in both groups",
+      "why": "The open access PDF reports the registered main outcome for everyone, and it missed significance. The abstract shows only the subgroup.",
+      "severity": "wrong"
+    },
+    {
+      "field": "summary, behavior.taste[1], sparkling.function",
+      "was": "Crude leaf extracts lacked the masking effect",
+      "now": "One paper reports no masking. Symrise's own patent calls the effect of extracts on quinine weak and their taste strongly herb-like",
+      "why": "The patent text, already a source here, contradicts a flat zero. Its wording is still unfavorable to a leaf extract.",
+      "severity": "overstated"
+    },
+    {
+      "field": "sparkling.function, sparkling.objection, smoothie.function, smoothie.objection, snack.function, measurements.hed-extract",
+      "was": "The dose gap was estimated for an assumed 1:1 extract, and only in one line",
+      "now": "A measured commercial extract (55.1 mg of homoeriodictyol per gram) at 25 ppm gives about 1% of the tested dose. Reaching that dose takes about 0.65 g a can, over 70 times the 1965 trade maximum. In a snack at 400 ppm it gives about a fifth",
+      "why": "This is the strongest objection a buyer would raise, and it can now be worked out for a real product instead of a guess.",
+      "severity": "missing"
+    },
+    {
+      "field": "sparkling.function, behavior.taste[4]",
+      "was": "The best-proven target is caffeine, which this drink lacks",
+      "now": "Adds the closest soda test: a carbonated lemon drink in Symrise's patent, with less stevia sweetener plus the purified salt, hesperetin and phloretin, tasted less bitter. No scores were given",
+      "why": "The record cited this patent for solubility but passed over a test in nearly the same product. It helps the purified salt, not the leaf extract.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.taste[5], compounds, smoothie.objection",
+      "was": "Homoeriodictyol failed on guaifenesin",
+      "now": "Reports conflict. A 2021 review says the salt masked guaifenesin in the 2005 tests. A 2022 panel found that homoeriodictyol did not",
+      "why": "One negative panel was presented as settled, and it carried the smoothie objection.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.taste[3]",
+      "was": "A separate panel of 12 found the salt best on caffeine",
+      "now": "Adds sizes from a review: 15% on caffeine and 33% on catechin for that panel, about 45% on caffeine for Symrise's own panel, which had 8 people",
+      "why": "A reader could not see how small the panels were or how far their results spread.",
+      "severity": "missing"
+    },
+    {
+      "field": "supply, patents",
+      "was": "One Symrise patent, active to January 30, 2027",
+      "now": "Two. The second pairs these maskers with stevia sweeteners and is shown active to April 5, 2031",
+      "why": "The first patent will be nearly over at launch. The second one covers the most likely use in a diet drink.",
+      "severity": "missing"
+    },
+    {
+      "field": "supply and supplyFacts.basis, wild harvest",
+      "was": "One seller's page. The Forest Service guide, NatureServe and the at-risk list were not opened",
+      "now": "A Forest Service guide describes wild pruning for US and export markets. NatureServe ranks the species G4 but noted falling populations and rising demand in 2002. The genus was on a To Watch list in 2001",
+      "why": "Agency and conservation records exist and can be read. They support wild harvest and add a caution.",
+      "severity": "missing"
+    },
+    {
+      "field": "supply, purified salt volume",
+      "was": "0.1 kg a year for the USA, or about 2,800 cans",
+      "now": "0.1 kg is the smallest figure the table prints, so at most about 2,800 cans. A 2021 review calls the salt not commercially available",
+      "why": "A table note says smaller volumes are rounded up to 0.1 kg.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.solubility, sparkling.handling, smoothie.handling",
+      "was": "Water turned an alcohol extract of the leaf milky",
+      "now": "Water turned an alcohol solution of the leaf resin milky. Adds that a modern extract made with 35% alcohol was dissolved in saline",
+      "why": "Rother first washed the leaves with water and drew the resin out with ammonia. That is not a whole leaf extract, and the haze risk for a modern one is untested.",
+      "severity": "wrong"
+    },
+    {
+      "field": "compounds, eriolic acid C and rosmarinic acid",
+      "was": "No report of their own taste was found",
+      "now": "Some acids in the eriolic group taste bitter or woody. Rosmarinic acid has been reported to taste bitter",
+      "why": "The first report sits in an abstract the record already cites. Both compounds make up a large part of the leaf.",
+      "severity": "wrong"
+    },
+    {
+      "field": "behavior.taste[9]",
+      "was": "Homoeriodictyol did not block a saccharin bitter receptor",
+      "now": "Adds that three other leaf compounds did, that four tasters gave inconsistent results on one, and that it barely dissolves in water",
+      "why": "The same paper's positive half was left out.",
+      "severity": "missing"
+    },
+    {
+      "field": "human[2], the mouth rinse",
+      "was": "A placebo was used only in a pretest with healthy people",
+      "now": "Adds that the authors say this placebo-controlled pretest also found masking",
+      "why": "Leaving out the pretest's result made the study look weaker than it is.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety",
+      "was": "No human safety data for the leaf extract were mentioned",
+      "now": "In the 12-week trial side effects were about as common as on placebo. A new note says the pure compound changed appetite and, by one abstract, stomach acid",
+      "why": "Both bear on a daily drink, and neither was in the record.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.processing[2]",
+      "was": "The old syrup's effect may be chemistry and may not carry over to an acidic drink",
+      "now": "Adds that Rother also said the syrup erased quinine's taste when taken right after it",
+      "why": "The next sentence of the source points the other way.",
+      "severity": "overstated"
+    },
+    {
+      "field": "searches",
+      "was": "36 records for masking in foods. Supply sources not opened",
+      "now": "34 records on recount. Five other counts matched. The supply line says what was opened and what stayed closed",
+      "why": "Rerun on December 25, 2026.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "The full weight trial paper: no reliable difference across all the women, similar side effects, a company contact author, and a statement that no competing interests exist.",
+      "claims": [
+        "wt-main",
+        "wt-obese",
+        "wt-ae",
+        "wt-who"
+      ]
+    },
+    {
+      "text": "The only published analysis of a commercial leaf extract that we found, in a 2025 mouse study. The supplier ran the test.",
+      "claims": [
+        "jo-mix",
+        "jo-lab",
+        "jo-make"
+      ]
+    },
+    {
+      "text": "Symrise's second patent, with a carbonated stevia drink test and a claim that runs to 2031.",
+      "claims": [
+        "pat2-soda",
+        "pat2-claim",
+        "pat2-own"
+      ]
+    },
+    {
+      "text": "Symrise's own description of leaf extracts as weak maskers with a strong herb-like taste.",
+      "claims": [
+        "pat-weak"
+      ]
+    },
+    {
+      "text": "A 2021 systematic review with panel sizes, the guaifenesin conflict, and the points that the salt is not sold and its shelf life is unknown. It also says other bitter compounds needed up to 0.77 mM, about 2.5 times the dose used on caffeine.",
+      "claims": [
+        "andr-8",
+        "andr-12",
+        "andr-guai",
+        "andr-sale",
+        "andr-life"
+      ]
+    },
+    {
+      "text": "Forest Service and NatureServe records on pruning, markets, population trend and conservation rank.",
+      "claims": [
+        "gtr-prune",
+        "gtr-market",
+        "gtr-watch",
+        "ns-rank"
+      ]
+    },
+    {
+      "text": "Two more taste results: three leaf compounds that block a saccharin bitter receptor, and a 19% drop in the bitterness of resveratrol.",
+      "claims": [
+        "fle-other",
+        "fle-taste",
+        "resv"
+      ]
+    },
+    {
+      "text": "Not cited in the record, because the site blocks the audit tool: Gaudette's 2012 Brock University thesis, opened in full text. It gives the Canadian panel's detail for ten people. The salt cut the bitterness of strong and weak caffeine by 15% and 43%. Only one pairing was significant, weak caffeine with the higher dose, about 200 mg per liter. In a second test with 13 people, the salt alone did not significantly lower catechin's bitterness. Symrise supplied the salt.",
+      "claims": []
+    },
+    {
+      "text": "Not cited in the record, because the publisher's site was down: a 2016 paper by the same group. A search summary says bitter blockers alone did not change the bitterness of catechin. Someone should open it (DOI 10.1007/s12078-015-9201-z).",
+      "claims": []
+    },
+    {
+      "text": "Not cited in the record: the supplement to the mouth rinse study. The pretest had 27 healthy people. The effect lasted at least 10 minutes, and neither water nor placebo masked anything.",
+      "claims": []
+    },
+    {
+      "text": "A 2017 study of stomach acid after caffeine. Its abstract says homoeriodictyol blunted the effect in people. In the full text, one main reading was not significant (P = 0.087). The record cites the abstract and says so.",
+      "claims": [
+        "gas"
+      ]
+    },
+    {
+      "text": "Not cited in the record, because the page blocks automated readers: United Plant Savers now lists the plant as At-Risk. Search results quote it as saying harvest rose from hundreds of pounds in 2011 to thousands in 2017.",
+      "claims": []
+    }
+  ],
+  "doubt": "The masking proof belongs to purified compounds, mostly tested by the company that patents them. At the only published use level for drinks, a leaf extract brings about 1% of the tested dose, and at higher doses its own bitter, herbal taste gets in the way.",
+  "verdict": "stands after correction"
+}

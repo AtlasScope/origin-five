@@ -1,0 +1,557 @@
+{
+ "about": "The earliest pressed specimen of each plant that we could find among GBIF records on 25 December 2026. A date with \"By\" is the latest year the sheet can be from, because the record itself has no reliable date.",
+ "sheets": {
+  "butterfly-pea": {
+   "date": "By 1679",
+   "place": "Sri Lanka",
+   "collector": "Paul Hermann",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM000621841",
+   "url": "https://www.gbif.org/occurrence/1055597106",
+   "sure": true,
+   "gbifId": 1055597106,
+   "speciesOnRecord": "Clitoria ternatea L.",
+   "dateText": "no date on the record; Hermann collected in Ceylon 1672 to 1679",
+   "why": "A pressed vine with its flower, labeled with the Sinhala name 'Katarodu'. The sheet has no date, but Hermann stopped collecting in Ceylon in 1679, well before the next dated specimen, sent from Madras in 1700.",
+   "rejected": [
+    {
+     "gbifId": 1056417558,
+     "year": null,
+     "why": "A drawing in Hermann's volumes, not a pressed plant."
+    }
+   ]
+  },
+  "baobab": {
+   "date": "1797",
+   "place": "Papamow, near Allahabad, India",
+   "collector": "Thomas Hardwicke",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM013827312",
+   "url": "https://www.gbif.org/occurrence/2269453091",
+   "sure": true,
+   "gbifId": 2269453091,
+   "speciesOnRecord": "Adansonia digitata L.",
+   "dateText": "4 Augt 1797",
+   "why": "The label reads 'Adansonia. At Papamow 4 Augt 1797', and Hardwicke's next sheets follow the Ganges down toward Calcutta. Thornton's 1857 gazetteer puts Papamow just above Allahabad (map point set there, not on the record); four undated sheets could be older, but nothing on them shows it.",
+   "rejected": [
+    {
+     "gbifId": 3708760948,
+     "year": 1749,
+     "why": "No image, and its number 862.1 is the number of Linnaeus's own baobab sheet. Adanson left France for Senegal at the end of 1748, so 1749 looks like his arrival, not a label date."
+    },
+    {
+     "gbifId": 437958476,
+     "year": null,
+     "why": "Undated garden sheet from Martinique. GBIF credits Barrère, who died in 1755, but the label is signed LB and uses Linnaeus's name."
+    },
+    {
+     "gbifId": 2513158697,
+     "year": null,
+     "why": "Van Royen's sheet at Leiden has no date or place."
+    },
+    {
+     "gbifId": 1839833594,
+     "year": null,
+     "why": "Rottler's sheet from the mission garden at Tranquebar has no gathering date."
+    },
+    {
+     "gbifId": 5051763582,
+     "year": null,
+     "why": "Geneva sheet with no collector, place, or date, and the image would not open."
+    }
+   ]
+  },
+  "finger-lime": {
+   "date": "1824",
+   "place": "Brisbane River, New South Wales, Australia",
+   "collector": "Allan Cunningham",
+   "herbarium": "Royal Botanic Gardens, Kew",
+   "catalog": "K005864931",
+   "url": "https://www.gbif.org/occurrence/5839099032",
+   "sure": true,
+   "gbifId": 5839099032,
+   "speciesOnRecord": "Citrus australasica F.Muell.",
+   "dateText": "Octr 1824",
+   "why": "The label gives Cunningham's number 29, 'Octr 1824', and the Brisbane River, which fits his trip up the river with John Oxley. The next dated specimen is from 1865.",
+   "rejected": []
+  },
+  "black-carrot": {
+   "date": "By 1563",
+   "place": "Place not recorded",
+   "collector": "Andrea Cesalpino",
+   "herbarium": "Natural History Museum, University of Florence",
+   "catalog": "FI-CES-081",
+   "url": "https://www.gbif.org/occurrence/5233448585",
+   "sure": true,
+   "note": "This is wild carrot, the same species. The sheet does not show a black root.",
+   "gbifId": 5233448585,
+   "speciesOnRecord": "Daucus carota L.",
+   "dateText": "1555-1563",
+   "why": "Page 31 of Cesalpino's bound herbarium holds the pressed plant, labeled 'Pastinaca sylvestris' and 'Dauco marino'. This is wild carrot, the same species as the black carrot but not the black root.",
+   "rejected": [
+    {
+     "gbifId": 1112829740,
+     "year": 1500,
+     "why": "One of 182 French field observations dated January 1, 1500, a default date."
+    },
+    {
+     "gbifId": 351881793,
+     "year": 1600,
+     "why": "Burser's sheet. 1600 is one default for his whole herbarium, and he was 17 that year."
+    },
+    {
+     "gbifId": 5069570143,
+     "year": 1647,
+     "why": "Typing error on a North Dakota sheet. The same 20th-century collector has other impossible dates in the 1600s."
+    }
+   ]
+  },
+  "sea-buckthorn": {
+   "date": "About 1558",
+   "place": "Italy",
+   "collector": null,
+   "herbarium": "Naturalis Biodiversity Center, Leiden",
+   "catalog": "L.2111253",
+   "url": "https://www.gbif.org/occurrence/2514221429",
+   "sure": true,
+   "gbifId": 2514221429,
+   "speciesOnRecord": "Elaeagnus rhamnoides (L.) A.Nelson",
+   "dateText": "1550 on the record (a default); about 1558 in a study of the book",
+   "why": "Page 301 of the En Tibi book holds a shoot with berries, and the museum's own page matches the record. GBIF's 1550 is one default for all 477 sheets; the 2019 study dates the book to about 1558.",
+   "rejected": [
+    {
+     "gbifId": 1117035255,
+     "year": 1500,
+     "why": "One of 7 French field observations dated January 1, 1500, a default date."
+    },
+    {
+     "gbifId": 5233448535,
+     "year": null,
+     "why": "Cesalpino's sheet, made between 1555 and 1563, may be as old, but only a stain is left on the page."
+    }
+   ]
+  },
+  "cacao-pulp": {
+   "date": "By 1689",
+   "place": "Jamaica",
+   "collector": "Hans Sloane",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM000589108",
+   "url": "https://www.gbif.org/occurrence/1056895606",
+   "sure": true,
+   "gbifId": 1056895606,
+   "speciesOnRecord": "Theobroma cacao L.",
+   "dateText": "no date on the record; Sloane was in Jamaica 1687 to 1689",
+   "why": "Page 59 holds a branch, loose flowers, a seed, and a piece of pod. The sheet has no date, so the year is the end of Sloane's stay in Jamaica.",
+   "rejected": [
+    {
+     "gbifId": 1056392418,
+     "year": null,
+     "why": "An ink-wash drawing in the same collection, not a pressed plant."
+    }
+   ]
+  },
+  "purple-sweet-potato": {
+   "date": "By 1643",
+   "place": "Brazil",
+   "collector": "Georg Marcgrave",
+   "herbarium": "Natural History Museum of Denmark, Copenhagen",
+   "catalog": "NHMD001695692",
+   "url": "https://www.gbif.org/occurrence/4603323622",
+   "sure": true,
+   "note": "The sheet shows the species. Nothing on it says the root was purple.",
+   "gbifId": 4603323622,
+   "speciesOnRecord": "Ipomoea batatas",
+   "dateText": "1638 on the record (a default); Marcgrave was in Brazil 1638 to 1643",
+   "why": "Page 151 of Marcgrave's Brazilian herbarium holds a flowering twig that a 2024 study identifies as sweet potato. GBIF's 1638 is one default for all 173 sheets, and nothing shows whether the root was purple.",
+   "rejected": [
+    {
+     "gbifId": 4520778424,
+     "year": 1768,
+     "why": "Real, but 1768 is only the first year of the label's 1768 to 1771, and the Endeavour did not reach New Zealand until October 1769."
+    }
+   ]
+  },
+  "tart-cherry": {
+   "date": "By 1639",
+   "place": "Heidelberg, Germany, in a garden",
+   "collector": "Joachim Burser",
+   "herbarium": "Museum of Evolution, Uppsala University",
+   "catalog": "V-175747",
+   "url": "https://www.gbif.org/occurrence/328252735",
+   "sure": false,
+   "gbifId": 328252735,
+   "speciesOnRecord": "Prunus cerasus",
+   "dateText": "1600 on the record (a default); Burser died in 1639",
+   "why": "The record reads 'Heidelbergae in horto', a garden in Heidelberg (map point set there, not on the record), and its 1600 is one default for all 3,230 of Burser's sheets. No image is online; the first dated sheet with one is Münchenberg's from Gotland, 1701 (GBIF 2618354326).",
+   "rejected": [
+    {
+     "gbifId": 1301905093,
+     "year": 1598,
+     "why": "A gene bank entry, not a pressed specimen."
+    },
+    {
+     "gbifId": 328252734,
+     "year": 1600,
+     "why": "Burser's other cherry sheet is equally old but says only 'In hortis' and gives no town."
+    }
+   ]
+  },
+  "jagua": {
+   "date": "1781",
+   "place": "Peru",
+   "collector": "Joseph Dombey",
+   "herbarium": "Natural History Museum, University of Florence",
+   "catalog": "FI-HCI-00088289",
+   "url": "https://www.gbif.org/occurrence/6925254005",
+   "sure": false,
+   "gbifId": 6925254005,
+   "speciesOnRecord": "Genipa oblongifolia Ruiz & Pav.",
+   "dateText": "1781",
+   "why": "The label reads 'Dombey Pérou 1781', which fits his trip to Huánuco early that year; GBIF misread Pérou as Péron and mapped the sheet to France. Two undated Martinique sheets could be older, but Paris refused the images.",
+   "rejected": [
+    {
+     "gbifId": 1228530146,
+     "year": 1778,
+     "why": "A photo negative, no. 356, recorded as a specimen."
+    },
+    {
+     "gbifId": 1211537872,
+     "year": 1778,
+     "why": "The same photo negative, recorded a second time."
+    },
+    {
+     "gbifId": 1932274672,
+     "year": 1781,
+     "why": "Leaf from a Paris garden dated August 16, 1781, months after Dombey had come back from Huánuco."
+    },
+    {
+     "gbifId": 4137514301,
+     "year": null,
+     "why": "One of the two undated Martinique sheets. GBIF credits Barrère, who died in 1755, but the baobab sheet with the same credit is signed LB."
+    }
+   ]
+  },
+  "grains-of-paradise": {
+   "date": "1786",
+   "place": "Akuapem, Ghana",
+   "collector": "Paul Erdmann Isert",
+   "herbarium": "Natural History Museum of Denmark, Copenhagen",
+   "catalog": "NHMD001680617",
+   "url": "https://www.gbif.org/occurrence/4603316500",
+   "sure": true,
+   "gbifId": 4603316500,
+   "speciesOnRecord": "Aframomum melegueta",
+   "dateText": "1786",
+   "why": "The record gives Isert, Aquapim, and 1786, three years after he reached the coast, and F. N. Hepper confirmed the species in 1965. The map point is Akropong, a main town of Akuapem, and is not on the record.",
+   "rejected": []
+  },
+  "yerba-santa": {
+   "date": "By 1832",
+   "place": "California",
+   "collector": "David Douglas",
+   "herbarium": "Royal Botanic Gardens, Kew",
+   "catalog": "K006117696",
+   "url": "https://www.gbif.org/occurrence/5051842273",
+   "sure": true,
+   "gbifId": 5051842273,
+   "speciesOnRecord": "Eriodictyon californicum (Hook. & Arn.) Torr.",
+   "dateText": "1833 on the label; gathered in 1831 or 1832",
+   "why": "The printed label says 'California. Douglas 1833.', but he had sailed from California in August 1832, so 1833 is probably when the set was handed out. A naming fault on GBIF files this sheet under Eriodictyon crassifolium, so a search for yerba santa misses it.",
+   "rejected": [
+    {
+     "gbifId": 6917404659,
+     "year": 1846,
+     "why": "Real, but later. GBIF's 'Jones, Dr.' is Dr. Torrey, who labeled Frémont's no. 334."
+    },
+    {
+     "gbifId": 1144607690,
+     "year": null,
+     "why": "Douglas sheet at Geneva with no date, and the image would not open."
+    }
+   ]
+  },
+  "miracle-fruit": {
+   "date": "By 1803",
+   "place": "Akuapem, Ghana",
+   "collector": "Peter Thonning",
+   "herbarium": "Natural History Museum of Denmark, Copenhagen",
+   "catalog": "NHMD001679173",
+   "url": "https://www.gbif.org/occurrence/125826419",
+   "sure": true,
+   "gbifId": 125826419,
+   "speciesOnRecord": "Synsepalum dulcificum",
+   "dateText": "no date on the record; Thonning was in Ghana 1799 to 1803",
+   "why": "Thonning's own sheet, number 168, carries the plant's first scientific name, Bumelia dulcifica. It has no date, so the year is the end of his stay; the map point is Akropong, a main town of Akuapem, and is not on the record.",
+   "rejected": []
+  },
+  "water-lentil": {
+   "date": "By 1639",
+   "place": "Meissen (Saxony), Austria, Denmark, and other places",
+   "collector": "Joachim Burser",
+   "herbarium": "Museum of Evolution, Uppsala University",
+   "catalog": "V-175475",
+   "url": "https://www.gbif.org/occurrence/352078935",
+   "sure": false,
+   "gbifId": 352078935,
+   "speciesOnRecord": "Lemna minor",
+   "dateText": "1600 on the record (a default); Burser died in 1639",
+   "why": "The record reads 'In Misnia, Austria, Dania &c', a list of places and not one spot, and its 1600 is one default for all 3,230 of Burser's sheets. No image is online, so the plant itself is unchecked.",
+   "rejected": [
+    {
+     "gbifId": 4072296103,
+     "year": 1700,
+     "why": "A modern American label from Otter Creek with a mistyped year."
+    },
+    {
+     "gbifId": 5233448679,
+     "year": null,
+     "why": "Cesalpino's sheet is a different species, Lemna trisulca."
+    }
+   ]
+  },
+  "breadfruit": {
+   "date": "1769",
+   "place": "Tahiti",
+   "collector": "Joseph Banks and Daniel Solander",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM001209950",
+   "url": "https://www.gbif.org/occurrence/1826400452",
+   "sure": true,
+   "gbifId": 1826400452,
+   "speciesOnRecord": "Artocarpus altilis (Parkinson) Fosberg",
+   "dateText": "1769",
+   "why": "The label reads 'Tahiti (1769)' and names Banks and Solander, and the Endeavour reached Tahiti in April 1769. The map point is the one on the record.",
+   "rejected": [
+    {
+     "gbifId": 5051759482,
+     "year": null,
+     "why": "Thunberg's sheet from Java has no date, and he first reached Java in May 1775."
+    }
+   ]
+  },
+  "canary-seed": {
+   "date": "By 1737",
+   "place": "Netherlands",
+   "collector": "George Clifford",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM000557659",
+   "url": "https://www.gbif.org/occurrence/1055571082",
+   "sure": true,
+   "gbifId": 1055571082,
+   "speciesOnRecord": "Phalaris canariensis L.",
+   "dateText": "no date on the record; cited in Linnaeus's book of 1737",
+   "why": "Two heads stand in an engraved paper urn marked 'p. 23. 1', the page and number in Linnaeus's 1737 book on Clifford's garden. The sheet is a type specimen and has no date of its own.",
+   "rejected": [
+    {
+     "gbifId": 6366644598,
+     "year": 1759,
+     "why": "Later than Clifford in any case. If this is Hugh Weddell, born in 1819, the year should be 1859."
+    },
+    {
+     "gbifId": 5202998410,
+     "year": null,
+     "why": "Micheli's sheets at Florence carry only the range 1701 to 1834, so none can be shown to be older."
+    }
+   ]
+  },
+  "kokum": {
+   "date": "By 1802",
+   "place": "Mauritius",
+   "collector": "Louis-Marie Aubert du Petit-Thouars",
+   "herbarium": "National Museum of Natural History, Paris",
+   "catalog": "P05143739",
+   "url": "https://www.gbif.org/occurrence/694433172",
+   "sure": false,
+   "gbifId": 694433172,
+   "speciesOnRecord": "Garcinia indica Choisy",
+   "dateText": "no date on the record; Du Petit-Thouars left the islands about 1802",
+   "why": "The old label reads 'Brindonia, du petit-Thouars, ile de france' with 'Commerson' crossed out, and three sister sheets come from Du Petit-Thouars's own herbarium, yet GBIF still names Commerson. This is kokum growing in Mauritius (map point set on the island, not on the record); the first dated sheet, also the first from India, is Hohenacker's of 1847.",
+   "rejected": [
+    {
+     "gbifId": 694433173,
+     "year": null,
+     "why": "Du Petit-Thouars's own sheet is equally old, but its label says 'Mauritia ?', so the place is in doubt."
+    }
+   ]
+  },
+  "gac": {
+   "date": "By 1777",
+   "place": "Vietnam",
+   "collector": "João de Loureiro",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM000944651",
+   "url": "https://www.gbif.org/occurrence/1056079146",
+   "sure": true,
+   "gbifId": 1056079146,
+   "speciesOnRecord": "Momordica cochinchinensis (Lour.) Spreng.",
+   "dateText": "no date on the record; Loureiro was in Cochinchina 1742 to 1777",
+   "why": "The sheet has the vine, flowers, and strips of fruit, and its label gives the Vietnamese name 'Cây Gôc'. It is Loureiro's type specimen and has no date, so the year is when he left Cochinchina.",
+   "rejected": [
+    {
+     "gbifId": 2514645279,
+     "year": 1800,
+     "why": "One of four de Vriese sheets from Seram dated 1800, a default. He was born in 1806 and was sent to the Indies in 1857."
+    }
+   ]
+  },
+  "haskap": {
+   "date": "By 1639",
+   "place": "near Einsiedeln, Switzerland",
+   "collector": "Joachim Burser",
+   "herbarium": "Museum of Evolution, Uppsala University",
+   "catalog": "V-175758",
+   "url": "https://www.gbif.org/occurrence/328147026",
+   "sure": false,
+   "gbifId": 328147026,
+   "speciesOnRecord": "Lonicera caerulea",
+   "dateText": "1600 on the record (a default); Burser died in 1639",
+   "why": "The record reads 'In Helvetia prope oppidum Einsedel', near Einsiedeln (map point set there, not on the record), and its 1600 is one default for all 3,230 of Burser's sheets. No image is online, so the plant itself is unchecked.",
+   "rejected": [
+    {
+     "gbifId": 2812097852,
+     "year": 1700,
+     "why": "A literature citation in the Bavarian plant atlas, not a specimen."
+    },
+    {
+     "gbifId": 2810329069,
+     "year": 1750,
+     "why": "One of eight atlas citations dated 1750, not specimens."
+    },
+    {
+     "gbifId": 328147025,
+     "year": 1600,
+     "why": "Burser's other sheet, from the Tauern in Austria, is equally old and also has no image."
+    }
+   ]
+  },
+  "roxburgh-rose": {
+   "date": "By 1828",
+   "place": "Calcutta Botanic Garden, India, from a plant brought from China",
+   "collector": "Nathaniel Wallich",
+   "herbarium": "Academy of Natural Sciences, Philadelphia",
+   "catalog": "PH00024745",
+   "url": "https://www.gbif.org/occurrence/4929920921",
+   "sure": false,
+   "gbifId": 4929920921,
+   "speciesOnRecord": "Rosa microphylla Roxb.",
+   "dateText": "no date on the record; no. 692 in Wallich's list, begun in 1828",
+   "why": "The sheet says only '692 Wallich', and number 692 in his list is a rose in the Calcutta garden, 'e China introducta', marked 'Herb. 1824' (map point set at the garden, not on the record). The year is the latest it can be, because the list began in 1828.",
+   "rejected": [
+    {
+     "gbifId": 4527856085,
+     "year": null,
+     "why": "Wallich's other sheet from the Calcutta garden has no number, so it could be later."
+    },
+    {
+     "gbifId": 1848914190,
+     "year": null,
+     "why": "Siebold's sheet from Japan, 1823 to 1829, may be as old but has no date."
+    }
+   ]
+  },
+  "kakadu-plum": {
+   "date": "By 1803",
+   "place": "Australia, most likely the north coast",
+   "collector": "Robert Brown",
+   "herbarium": "Royal Botanic Gardens, Kew",
+   "catalog": "K004645784",
+   "url": "https://www.gbif.org/occurrence/4975211955",
+   "sure": false,
+   "gbifId": 4975211955,
+   "speciesOnRecord": "Terminalia ferdinandiana Exell",
+   "dateText": "1802-5",
+   "why": "The label says only 'R. Brown, Iter Australiense, 1802-5', number 4463, and GBIF entered the first year of that range. The north coast and 1803 are inferred from where the tree grows and when Flinders's ship was there; N. Byrnes confirmed the species in 1972.",
+   "rejected": []
+  },
+  "sansho": {
+   "date": "By 1692",
+   "place": "Japan",
+   "collector": "Engelbert Kaempfer",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM000815581",
+   "url": "https://www.gbif.org/occurrence/1057498293",
+   "sure": true,
+   "gbifId": 1057498293,
+   "speciesOnRecord": "Zanthoxylum piperitum (L.) DC.",
+   "dateText": "1691 - 1692",
+   "why": "The sheet is page 60 of Kaempfer's Japanese herbarium, and the record gives 1691 to 1692. He left Japan in November 1692.",
+   "rejected": [
+    {
+     "gbifId": 2513217654,
+     "year": 1777,
+     "why": "Thunberg's sheet is real but later, and he had already left Japan in November 1776."
+    }
+   ]
+  },
+  "waxflower": {
+   "date": "By 1835",
+   "place": "Flinders Bay, Western Australia",
+   "collector": "Alexander Collie",
+   "herbarium": "Royal Botanic Gardens, Kew",
+   "catalog": "K005115294",
+   "url": "https://www.gbif.org/occurrence/4988874108",
+   "sure": true,
+   "gbifId": 4988874108,
+   "speciesOnRecord": "Chamelaucium uncinatum Schauer",
+   "dateText": "s.d. (no date); Collie was in Western Australia 1829 to 1835",
+   "why": "GBIF misread the label as 'Phniders' Bay', but Bentham's Flora Australiensis (3: 38) cites 'Flinders Bay, Collie' for this plant (map point set there, not on the record). The sheet has no date, and Collie died almost four years before the first dated one, of September 1839.",
+   "rejected": []
+  },
+  "lucuma": {
+   "date": "By 1781",
+   "place": "Chancay, Peru",
+   "collector": "Hipólito Ruiz and José Pavón",
+   "herbarium": "Field Museum, Chicago",
+   "catalog": "V0042254F",
+   "url": "https://www.gbif.org/occurrence/1228178110",
+   "sure": false,
+   "gbifId": 1228178110,
+   "speciesOnRecord": "Achras lucuma Ruiz & Pav.",
+   "dateText": "1778-1788 on the label; Ruiz was at Chancay in 1778 and 1781",
+   "why": "The label names Chancay and prints the expedition's range, 1778-1788, so GBIF's 1778 is only its first year (map point set at the town, not on the record). Ruiz was there in 1778, shipped pressed lucuma to Spain in April 1779, and went back in 1781 because he believed that cargo was lost.",
+   "rejected": [
+    {
+     "gbifId": 5895714018,
+     "year": 1777,
+     "why": "The expedition did not land in Peru until April 8, 1778."
+    },
+    {
+     "gbifId": 1424805324,
+     "year": 1779,
+     "why": "18 of Montpellier's 19 dated Dombey sheets say 1779, so it is not a gathering date. No image."
+    },
+    {
+     "gbifId": 1228379682,
+     "year": 1778,
+     "why": "A photo negative, not a specimen."
+    },
+    {
+     "gbifId": 1228150802,
+     "year": 1778,
+     "why": "One leaf and a flower from Geneva, labeled 'Peru?' with no date."
+    }
+   ]
+  },
+  "acerola": {
+   "date": "By 1689",
+   "place": "Jamaica",
+   "collector": "Hans Sloane",
+   "herbarium": "Natural History Museum, London",
+   "catalog": "BM000594032",
+   "url": "https://www.gbif.org/occurrence/1056975000",
+   "sure": false,
+   "gbifId": 1056975000,
+   "speciesOnRecord": "Malpighia emarginata DC.",
+   "dateText": "no date on the record; Sloane was in Jamaica 1687 to 1689",
+   "why": "Page 32 holds two pieces under one barcode: the small twig by 'Cat. Jam. p. 172' is Sloane's, and the larger branch is probably William Houstoun's and later. The sheet has no date, so the year is the end of Sloane's stay in Jamaica.",
+   "rejected": [
+    {
+     "gbifId": 1057179351,
+     "year": null,
+     "why": "An ink drawing of a branch with fruit, not a pressed plant."
+    }
+   ]
+  }
+ }
+}

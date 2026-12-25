@@ -1,0 +1,144 @@
+{
+ "id": "acerola",
+ "trials": [
+  {
+   "claim": "uch-main",
+   "form": "juice",
+   "kind": "acute",
+   "grams": null,
+   "why": "Six men drank one diluted serving. The dose is given as 50 mg of vitamin C, not as grams of juice."
+  },
+  {
+   "claim": "ath-main",
+   "form": "juice",
+   "kind": "uncontrolled",
+   "grams": 300,
+   "why": "300 g of pulp a day for three weeks, with no comparison group."
+  },
+  {
+   "claim": "kids-dose",
+   "form": "juice",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "150 mL of sweetened juice a day for 35 days, with no comparison group. The share of pulp is not given."
+  }
+ ],
+ "measures": {
+  "vitc-juice": "juice",
+  "vitc-varieties": "other",
+  "vitc-powder": "powder"
+ },
+ "supplyGrade": "B",
+ "supplyWhy": "Brazil's 2017 farm census counted the crop. Vietnam and Japan are known only from a trade journal and a research note.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 43,
+     "kind": "panel",
+     "label": "Level in the soda test",
+     "text": "Two small panels gave a pasteurized soda with 12% acerola juice 5.4 to 6.4 of 9. It also held added acerola flavor and two dyes.",
+     "claims": [
+      "soda-12",
+      "soda-score-p",
+      "soda-both",
+      "soda-scale",
+      "soda-dye"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#efe2b2",
+    "word": "Pale yellow",
+    "basis": "reported",
+    "text": "In the soda test the pulp sank, and the fruit's red sits on the pulp. The liquid above was pale yellow, like the soda made without dye.",
+    "claims": [
+     "soda-sink",
+     "soda-red-pulp",
+     "soda-pale"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 12,
+     "kind": "panel",
+     "label": "Level in a papaya nectar",
+     "text": "Papaya and passion fruit nectars with 5% acerola pulp scored from 5 to over 7 of 9 with 22 tasters.",
+     "claims": [
+      "nectar-5",
+      "nectar-score",
+      "nectar-panel"
+     ]
+    },
+    {
+     "grams": 48,
+     "kind": "panel",
+     "label": "Level in a mango drink",
+     "text": "73 adults aged 60 to 89 gave a mango and pineapple drink with 19.9% acerola pulp 8.11 of 9. No version without acerola was tested.",
+     "claims": [
+      "drink-mix",
+      "drink-who",
+      "drink-score"
+     ]
+    },
+    {
+     "grams": 65,
+     "kind": "panel",
+     "label": "Level in a coconut smoothie",
+     "text": "A pineapple and green coconut smoothie settled on 27.2% acerola, with a score of 7. The blends with the most acerola were not the best liked.",
+     "claims": [
+      "smooth-27",
+      "smooth-more"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e6a24f",
+    "word": "Orange",
+    "basis": "reported",
+    "text": "A cashew apple, acerola and melon juice looked orange when fresh or pressure-treated, and yellow after a minute at 90 °C. The mango drink's paper gives no color.",
+    "claims": [
+     "press-how",
+     "press-fresh",
+     "press-heat"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.03,
+     "kind": "process",
+     "label": "Softens wheat bread",
+     "text": "In wheat bread, 0.1 g of powder per 100 g cut hardness by nearly half. Ascorbic acid did as well at a tenth of that amount.",
+     "claims": [
+      "bread-dose",
+      "bread-soft"
+     ]
+    },
+    {
+     "grams": 0.9,
+     "kind": "panel",
+     "label": "Best level in a gluten-free bread",
+     "text": "3% powder in place of rice flour gave the best results overall. Taste was satisfactory up to that level.",
+     "claims": [
+      "gf-3",
+      "gf-taste"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#d9ab68",
+    "word": "Golden, darker with time",
+    "basis": "reported",
+    "text": "Sweet bread made with the pulp came out yellower than plain bread, then turned orange and darker over five days. We found no reading for a snack with the powder.",
+    "claims": [
+     "sweet-how",
+     "sweet-look"
+    ]
+   }
+  }
+ }
+}

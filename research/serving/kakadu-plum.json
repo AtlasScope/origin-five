@@ -1,0 +1,98 @@
+{
+ "id": "kakadu-plum",
+ "trials": [],
+ "measures": {
+  "vitc-powder": "powder",
+  "vitc-seeded": {
+   "form": "powder",
+   "moisture": 6
+  },
+  "fiber": {
+   "form": "powder",
+   "moisture": 6
+  }
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "Agency statements and one alliance's harvest. No official national tonnage.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 0.5,
+     "kind": "rule",
+     "label": "Swiss reviewers' adult daily amount",
+     "text": "In June 2026 Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. They said a higher dose needs its own review.",
+     "claims": [
+      "ch-dose",
+      "ch-higher"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e9e2c4",
+    "word": "Pale straw, may be hazy",
+    "basis": "drawn",
+    "text": "Nobody has published the color of a drink made with this powder alone. The powder itself is described as cream to yellowish.",
+    "claims": [
+     "ch-look"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 0.5,
+     "kind": "rule",
+     "label": "Swiss reviewers' adult daily amount",
+     "text": "In June 2026 Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. They said a higher dose needs its own review.",
+     "claims": [
+      "ch-dose",
+      "ch-higher"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e8dcb8",
+    "word": "Cream, color of the base",
+    "basis": "drawn",
+    "text": "Nobody has published a smoothie made with this powder. The powder is cream to yellowish, so the base should set the color.",
+    "claims": [
+     "ch-look"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 0.2,
+     "kind": "rule",
+     "label": "Covers a young child's vitamin C",
+     "text": "Swiss reviewers say 0.1 to 0.2 g covers the 30 mg of vitamin C a child needs each day at ages 4 to 6. They do not recommend the powder for children.",
+     "claims": [
+      "ch-kid",
+      "ch-child"
+     ]
+    },
+    {
+     "grams": 0.5,
+     "kind": "rule",
+     "label": "Swiss reviewers' adult daily amount",
+     "text": "In June 2026 Swiss reviewers saw no safety concern at about 0.5 g of powder a day for adults. They said a higher dose needs its own review.",
+     "claims": [
+      "ch-dose",
+      "ch-higher"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#d9b77c",
+    "word": "Baked gold, pale dusting",
+    "basis": "drawn",
+    "text": "Nobody has published a snack made with this powder. The powder is cream to yellowish, so a dusting should barely show.",
+    "claims": [
+     "ch-look"
+    ]
+   }
+  }
+ }
+}

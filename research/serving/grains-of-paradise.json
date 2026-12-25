@@ -1,0 +1,105 @@
+{
+ "id": "grains-of-paradise",
+ "trials": [
+  {
+   "claim": "sug13-n",
+   "form": "extract",
+   "kind": "acute",
+   "grams": 0.04,
+   "why": "One 40 mg dose of alcohol extract per visit, nineteen men."
+  },
+  {
+   "claim": "sug14-design",
+   "form": "extract",
+   "kind": "repeated",
+   "grams": 0.03,
+   "why": "Thirty mg of extract a day for four weeks, nineteen women."
+  },
+  {
+   "claim": "yone-design",
+   "form": "extract",
+   "kind": "tiny",
+   "grams": 0.04,
+   "why": "Five weeks at 40 mg a day, but only nine men."
+  },
+  {
+   "claim": "afp-design",
+   "form": "extract",
+   "kind": "repeated",
+   "grams": 0.5,
+   "why": "Two 250 mg capsules a day for twelve weeks, seventy randomized."
+  },
+  {
+   "claim": "shim-design",
+   "form": "extract",
+   "kind": "repeated",
+   "grams": 0.5,
+   "why": "The same extract at 500 mg a day for twelve weeks. Abstract only."
+  },
+  {
+   "claim": "allen-n",
+   "form": "extract",
+   "kind": "repeated",
+   "grams": 0.04,
+   "why": "Forty mg of extract a day for 56 days, always with 500 mg of L-BAIBA. So the extract cannot be judged alone."
+  },
+  {
+   "claim": "van-trial",
+   "form": "extract",
+   "kind": "repeated",
+   "grams": 0.15,
+   "why": "Three days at each dose, up to 150 mg, in a crossover with placebo. Anxiety and sleep, not body weight."
+  },
+  {
+   "claim": "meno-design",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Fifty mg of seed extract inside a 250 mg capsule with soy and pomegranate. So no amount belongs to this seed alone."
+  }
+ ],
+ "measures": {
+  "mn-seed": "seed"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "Two journal field studies show farming in Ghana and market collection in Cameroon. We found no tonnage, export figure or yield.",
+ "briefs": {
+  "sparkling": {
+   "marks": [],
+   "look": {
+    "hex": "#efe1bd",
+    "word": "Pale straw, our guess",
+    "basis": "drawn",
+    "text": "Nobody has published a drink with this seed, or a use level. With 0.2 g infused and filtered into 360 mL, the citrus base would set the color. The seeds are small and reddish brown.",
+    "claims": [
+     "tox-plant"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [],
+   "look": {
+    "hex": "#e4cba6",
+    "word": "Set by the fruit",
+    "basis": "drawn",
+    "text": "Nobody has made a smoothie with it. With 0.15 g in 240 mL, the fruit and dairy would set the color. The ground seed would add dark reddish brown flecks.",
+    "claims": [
+     "tox-plant"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [],
+   "look": {
+    "hex": "#c9a877",
+    "word": "Toasted tan, dark specks",
+    "basis": "drawn",
+    "text": "No savory snack with this seed has been published. We drew a baked surface with 1% ground seed, which would show as dark reddish brown specks. The one published food was a milk candy.",
+    "claims": [
+     "tox-plant",
+     "candy-form"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,111 @@
+{
+  "id": "grains-of-paradise",
+  "date": "2026-12-25",
+  "claimsChecked": 123,
+  "sourcesOpened": 30,
+  "changes": [
+    {
+      "field": "supply[3]",
+      "was": "It grows wild in the coastal forest zone from Senegal to Cameroon, cited to Kew among others",
+      "now": "Kew puts the native range in west tropical Africa to Angola. A Ghanaian team, citing a 1977 survey, places it from Senegal to Cameroon",
+      "why": "Kew's native list runs from Gambia to Angola and does not include Senegal. The Senegal line is second-hand inside the Ghanaian paper, not Kew's.",
+      "severity": "wrong"
+    },
+    {
+      "field": "briefs.sparkling.objection, unknowns[0]",
+      "was": "The two published analyses of the seed extract differ on 6-paradol by more than a hundredfold",
+      "now": "The trial gave 5 mg of 6-paradol per 250 mg capsule. The one weight measurement is 1.2 mg per gram of an extract that is 2% of the seed, so 0.2 g of seed falls far short",
+      "why": "The 30.5% figure is a share of peak area at 254 nm and the 1.2 mg/g figure is a weight. They measure different things and cannot be compared, so the hundredfold gap was not real. The gap that matters is between a seasoning dose and the trial dose.",
+      "severity": "overstated"
+    },
+    {
+      "field": "summary",
+      "was": "The one US trial of 40 mg found nothing",
+      "now": "The one US trial mixed 40 mg with another supplement and found no change in body fat",
+      "why": "The 40 mg was always given with 500 mg of L-BAIBA, so the extract was never tested alone, and hunger ratings did fall at day 28.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.taste[1], briefs.smoothie.function",
+      "was": "Tasters scored the alligator pepper candy 6.70 of 9 for taste and 8.00 for flavour, above the plain candy at 6.20 and 6.10",
+      "now": "Adds that the taste gap is not significant by the table's own letters, and that ginger in the same panel scored 7.00 for taste and the same 8.00 for flavour",
+      "why": "The spiced candy's taste score shares a significance letter with the plain candy, so only flavour and general acceptability differ. The cheaper listed alternative matched it in the same test.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human[4], safety[+1]",
+      "was": "The 2026 trial reported as favorable, with no mention of its lean mass result",
+      "now": "Notes that lean mass was better kept than on placebo, the opposite of the 2022 trial of the same extract at the same dose, and a new safety entry on lean mass",
+      "why": "The 2022 trial found lean mass fell 1.14 kg on the extract and rose 0.81 kg on placebo, a significant difference. The 2026 abstract reports relative preservation. Both cannot be right, and the record carried only one of them.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety[+1] Metals in market material",
+      "was": "Nothing on metals",
+      "now": "A Nigerian urban market study put this seed among five whose lead risk index for children came out above 1",
+      "why": "The record covered mold toxins and manganese but not metals on traded material, which is the same sourcing risk.",
+      "severity": "missing"
+    },
+    {
+      "field": "unknowns[+1]",
+      "was": "Nothing",
+      "now": "Whether the two trials of the AfperFit extract are independent",
+      "why": "Both ran 12 weeks at 500 mg a day with 70 people randomized, one reported from India in 2022 and one from Korea in 2026, and they disagree on lean mass. Only the 2022 paper can be read in full.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.sparkling.function",
+      "was": "A 2025 extract activated that channel in cells by 41 to 120%",
+      "now": "Drove that channel in cells to 41 to 120% of the response to 1 micromolar capsaicin",
+      "why": "A percentage with no reference. The paper standardized its results to capsaicin at 100%.",
+      "severity": "minor"
+    },
+    {
+      "field": "claims.afp-ee-tab, claims.afp-lean-tab, claims.afp-vfa-tab",
+      "was": "Each table quote paired the extract value with the next token in the row, which is the minimum of the same column, for example -196.00 and -9.56",
+      "now": "Quotes trimmed, or extended to the real placebo change of 0.81 kg lean mass and plus 19.83 cm2 visceral fat",
+      "why": "The stored quotes read as though the second number were the placebo arm. The prose statement that placebo rose now has a quote behind it.",
+      "severity": "minor"
+    },
+    {
+      "field": "searches[3]",
+      "was": "grains of paradise AND energy expenditure (6 records, four of them human trials)",
+      "now": "(6 records, five of them human trials)",
+      "why": "Rerun today. Five of the six are trials in people; the record's own count was one short.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "The 2026 trial's lean mass result, which contradicts the 2022 trial of the same standardized extract at the same dose for the same twelve weeks.",
+      "claims": [
+        "shim-lean",
+        "afp-lean",
+        "afp-lean-tab"
+      ]
+    },
+    {
+      "text": "A 2021 study of ten herbal plants in a Nigerian urban market that names this seed among those with a child lead risk index above 1.",
+      "claims": [
+        "pb-what",
+        "pb-hri",
+        "pb-mri"
+      ]
+    },
+    {
+      "text": "The significance letters under the one published food panel, and the ginger candy in the same panel that scored as well or better.",
+      "claims": [
+        "candy-letters",
+        "candy-ginger"
+      ]
+    },
+    {
+      "text": "The capsaicin positive control that the TRPV1 activation percentage is measured against.",
+      "claims": [
+        "van-trpv1-ref"
+      ]
+    }
+  ],
+  "doubt": "The open gate is for a seasoning, and seasoning is all that 0.2 to 0.3 g of seed can do. Everything that makes the plant interesting was measured on a concentrated extract at 30 to 500 mg a day, the two trials of the standardized extract disagree on whether it costs or spares lean mass, and nobody has ever published what happens to the pungency or the aroma in a drink, a pasteurizer or an oven.",
+  "verdict": "stands after correction"
+}

@@ -1,0 +1,204 @@
+{
+ "id": "roxburgh-rose",
+ "date": "2026-12-25",
+ "claimsChecked": 215,
+ "sourcesOpened": 82,
+ "changes": [
+  {
+   "field": "human (new entry), searches",
+   "was": "a 1,480-patient fluorosis trial left out because cili came with a medicine",
+   "now": "included: the disease grade did not differ between groups",
+   "why": "The record kept three other trials of cili in a mix, but left out this one, the largest, whose main result was null.",
+   "severity": "missing"
+  },
+  {
+   "field": "human[2]",
+   "was": "some people may be in both trials",
+   "now": "a 2024 paper on 46 juice and 43 placebo patients looks like this same trial",
+   "why": "Those are exactly the numbers that finished this trial, so the two papers cannot count as two results.",
+   "severity": "missing"
+  },
+  {
+   "field": "human[1]",
+   "was": "no word on a retraction",
+   "now": "a second paper, apparently on the same 92 people, was retracted",
+   "why": "The publisher withdrew it in 2024, and a buyer who finds that paper needs to know.",
+   "severity": "missing"
+  },
+  {
+   "field": "behavior.stability, measurements.vitc-month, measurements.sod-month",
+   "was": "juice kept 53% or 28% of its vitamin C after 30 days at 4 °C",
+   "now": "a sweetened drink, 45% half-strength juice at pH 3.39 in PET bottles, kept 53% or 28%",
+   "why": "Only the abstract had been read, and the full text shows a diluted, sweetened drink and not whole juice.",
+   "severity": "wrong"
+  },
+  {
+   "field": "behavior.stability[0], measurements.vitc-heat",
+   "was": "raw juice",
+   "now": "juice diluted 1 to 1 with water",
+   "why": "The paper diluted the juice before it heated it.",
+   "severity": "wrong"
+  },
+  {
+   "field": "hook, behavior.stability[2]",
+   "was": "vitamin C turns to gas in storage",
+   "now": "a study that held the juice at 50 °C traces the gas to vitamin C",
+   "why": "The gas was made at 50 °C, far above room temperature, and the record did not say so.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.stability[3]",
+   "was": "raw juice packs can also swell because of microbes",
+   "now": "microbes may swell them, and more tests are needed",
+   "why": "The authors say the strain is not yet shown to be the cause.",
+   "severity": "overstated"
+  },
+  {
+   "field": "summary, measurements.vitc-fruit-hplc",
+   "was": "1,440 mg per 100 g, sixteen times the Daily Value",
+   "now": "1,089 to 1,762 mg per 100 g, at least twelve times",
+   "why": "A 2025 paper gives four more values by the same method, and three of them are lower.",
+   "severity": "overstated"
+  },
+  {
+   "field": "measurements.vitc-juice-apple",
+   "was": "1.67 g per 100 g in cili juice",
+   "now": "removed",
+   "why": "The abstract does not say whether that figure is for the juice or the fruit.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.sparkling.use, function, pilot",
+   "was": "18 g, our assumption, with 37 mg of vitamin C left",
+   "now": "11 g, from a 2005 patent application, with 23 mg left",
+   "why": "The record said no carbonated recipe states its juice share, but one does, at 3%.",
+   "severity": "wrong"
+  },
+  {
+   "field": "briefs.smoothie.stability",
+   "was": "grade C, from an abstract",
+   "now": "grade B, from the full text, plus raw juice that lost vitamin C slowly at 4 °C",
+   "why": "The full text gives a pressure, a pH, a package and a temperature close to this brief.",
+   "severity": "missing"
+  },
+  {
+   "field": "briefs.smoothie.function, behavior.processing",
+   "was": "yogurt with 11% juice, and a drink that kept over 90% of its vitamin C",
+   "now": "both used juice first fermented with a mushroom culture, which cost the drink about 20% on day one",
+   "why": "The taste score, the vitamin C value and the 90% all belong to recipes with that extra step.",
+   "severity": "overstated"
+  },
+  {
+   "field": "behavior.color",
+   "was": "heat makes browning worse",
+   "now": "heat browns it, but both versions lost brown color over 30 days at 4 °C",
+   "why": "The full text shows that browning fell during cold storage.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety, diluted or mislabeled juice",
+   "was": "a 2025 paper calls the juice especially open to fraud",
+   "now": "the same paper’s DNA test found cili in all five products",
+   "why": "The record gave the warning and left out the result.",
+   "severity": "overstated"
+  },
+  {
+   "field": "safety (new), benzene",
+   "was": "not mentioned",
+   "now": "benzoate with vitamin C can form benzene, and the one cili soda recipe uses benzoate",
+   "why": "FDA names this pair, and it bears directly on the sparkling brief.",
+   "severity": "missing"
+  },
+  {
+   "field": "safety (new), metals",
+   "was": "the search log said no record",
+   "now": "every fruit in a 245-sample survey met limits for lead and cadmium, but soil cadmium passed the screening level in 20.5% of samples",
+   "why": "The logged search returns three records today, and one of them is this survey.",
+   "severity": "missing"
+  },
+  {
+   "field": "supply",
+   "was": "exports look small",
+   "now": "reports conflict: one 2026 paper says 70% of raw juice is exported",
+   "why": "The paper cites no statistics, so the record now shows both and picks neither.",
+   "severity": "overstated"
+  },
+  {
+   "field": "searches",
+   "was": "12, 12, 19, 56 and 104 records",
+   "now": "21, 7, 14 and 97 records, and 242, 8 and 16 for the three DOAJ words",
+   "why": "Five counts did not match a rerun, so the PubMed and Europe PMC lines now hold exact strings that anyone can run again.",
+   "severity": "wrong"
+  }
+ ],
+ "missed": [
+  {
+   "text": "A 2022 paper on 92 arsenic patients from the same village was retracted in 2024.",
+   "claims": [
+    "rt-same",
+    "rt-notice"
+   ]
+  },
+  {
+   "text": "A 2024 paper reports 46 juice and 43 placebo patients, the same counts as the Th17 trial.",
+   "claims": [
+    "hv-n"
+   ]
+  },
+  {
+   "text": "HPLC values of 1,089, 1,251, 1,304 and 1,762 mg of vitamin C per 100 g of fruit. Two titration papers gave 2,075 and 2,275 mg.",
+   "claims": [
+    "gn-low",
+    "gn-top",
+    "gn-hi",
+    "gn-how",
+    "p-fruit",
+    "gn9"
+   ]
+  },
+  {
+   "text": "UHT-treated juice with 1,725 mg of vitamin C per 100 g, and a fermented drink made from it that kept nearly all of it.",
+   "claims": [
+    "sr-c",
+    "sr-uht",
+    "sr-dil",
+    "sr-ferm"
+   ]
+  },
+  {
+   "text": "A carbonated cili recipe with 3% juice, in a 2005 patent application. It has no taste or shelf test.",
+   "claims": [
+    "pat-mix",
+    "pat-co2",
+    "pat-color",
+    "pat-look"
+   ]
+  },
+  {
+   "text": "A bottle study at 4 to 55 °C. The full paper is closed, and it may hold the shelf data the sparkling brief lacks.",
+   "claims": [
+    "bt-temps",
+    "bt-gain"
+   ]
+  },
+  {
+   "text": "Seeded raw juice lost vitamin C slowly over 28 days at 4 °C and faster at 25 °C.",
+   "claims": [
+    "bac-days",
+    "bac-cold",
+    "bac-warm"
+   ]
+  },
+  {
+   "text": "A metals survey of 245 paired soil and fruit samples in Guizhou.",
+   "claims": [
+    "hm-n",
+    "hm-ok",
+    "hm-soil",
+    "hm-watch"
+   ]
+  }
+ ],
+ "doubt": "In a cili drink treated with pressure or heat, 47 to 72% of the vitamin C was gone after 30 days at 4 °C, and we found no public US document that clears the juice. The largest trial that used it found no difference on its main outcome.",
+ "verdict": "weaker than claimed"
+}

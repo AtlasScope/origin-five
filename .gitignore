@@ -6,3 +6,12 @@ dist/
 *.log
 playwright-report/
 test-results/
+__pycache__/
+*.preview.png
+proof-*.png
+# Raw render maps. atelier/pack.py turns them into the packed plates the app loads.
+public/plates/*.wash.webp
+public/plates/*.relief.webp
+public/plates/*.line.webp
+public/plates/*.tint.webp
+public/plates/*.json

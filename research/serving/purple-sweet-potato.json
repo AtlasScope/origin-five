@@ -1,0 +1,216 @@
+{
+ "id": "purple-sweet-potato",
+ "trials": [
+  {
+   "claim": "su-dose",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A bottled root drink from Japan against placebo for eight weeks, not the color or the powder."
+  },
+  {
+   "claim": "ok-dose",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "The same kind of root drink against placebo for eight weeks. Only the abstract was open."
+  },
+  {
+   "claim": "op-dose",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "A root drink with added starch and fiber for four weeks. There was no placebo."
+  },
+  {
+   "claim": "ex-portion",
+   "form": "powder",
+   "kind": "acute",
+   "grams": 25,
+   "why": "One 33 g snack portion, 76% purple flour, to measure blood sugar in thirteen people."
+  },
+  {
+   "claim": "gi-boiled",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "Boiled root and noodles, one portion each, to measure blood sugar in ten people."
+  }
+ ],
+ "measures": {
+  "fiber-powder": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "fiber-ten": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "fiber-africa": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "fiber-steamed-flour": "powder",
+  "fiber-drum-flour": "powder",
+  "fiber-snack": "other",
+  "fiber-flakes": "other",
+  "manganese-powder": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "copper-powder": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "copper-flour": "powder",
+  "potassium-powder": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "potassium-flour": "powder",
+  "magnesium-powder": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "magnesium-flour": "powder",
+  "iron-powder": {
+   "form": "powder",
+   "moisture": 7
+  },
+  "vitc-raw": "other"
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "Japan publishes area by variety. The other countries rest on journal papers and a university page. Nobody publishes tonnage.",
+ "briefs": {
+  "sparkling": {
+   "marks": [],
+   "look": {
+    "hex": "#cf6f8a",
+    "word": "Clear rose magenta",
+    "basis": "reported",
+    "text": "In buffer the purified pigment runs from magenta in strong acid to pink near neutral. Nobody has published its color in a soda at this dose, so the depth is ours.",
+    "claims": [
+     "ph-fade"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 4.8,
+     "kind": "process",
+     "label": "Held slightly more water",
+     "text": "2% powder in stirred yogurt. It held 53% of its water on day 0, against 49% for plain yogurt.",
+     "claims": [
+      "yog-dose",
+      "yog-whc"
+     ]
+    },
+    {
+     "grams": 9.6,
+     "kind": "process",
+     "label": "Firmer and pink",
+     "text": "4% powder in stirred yogurt. It held 66% of its water on day 0 and read firmer. By day 30 it had lost 22% of its redness.",
+     "claims": [
+      "yog-dose",
+      "yog-whc",
+      "yog-firm",
+      "yog-color",
+      "yog-30"
+     ]
+    },
+    {
+     "grams": 14.4,
+     "kind": "process",
+     "label": "Most powder tried in yogurt",
+     "text": "6% powder in stirred yogurt. It held 70% of its water on day 0. No taste panel tried any of these doses.",
+     "claims": [
+      "yog-dose",
+      "yog-whc",
+      "yog-firm"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#a28b99",
+    "word": "Dusty mauve pink",
+    "basis": "measured",
+    "text": "From a color meter reading of yogurt with 4% powder on day 0. Fruit in a smoothie would change it.",
+    "claims": [
+     "yog-color"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 7.5,
+     "kind": "panel",
+     "label": "Tasters gave it 6.85 of 9",
+     "text": "Flakes with 25% purple flour. All blue corn flakes scored 5.19, and the gap is not statistically clear.",
+     "claims": [
+      "fl-like",
+      "fl-panel"
+     ]
+    },
+    {
+     "grams": 15,
+     "kind": "panel",
+     "label": "Tasters gave it 7.53 of 9",
+     "text": "Flakes with 50% purple flour. They scored above all blue corn, and lost 42% of their pigment when cooked.",
+     "claims": [
+      "fl-like",
+      "fl-panel",
+      "fl-loss"
+     ]
+    },
+    {
+     "grams": 22.5,
+     "kind": "panel",
+     "label": "Best score: 8.31 of 9",
+     "text": "Flakes with 75% purple flour. The top score, but not clearly above 50% or 100%. They lost 39% of their pigment.",
+     "claims": [
+      "fl-like",
+      "fl-panel",
+      "fl-loss"
+     ]
+    },
+    {
+     "grams": 25,
+     "kind": "trial",
+     "label": "High glycemic index in a test",
+     "text": "Thirteen people ate a 33 g portion of extruded snack, 76% purple flour by recipe, so about 25 g. Its glycemic index was 77.4.",
+     "claims": [
+      "ex-portion",
+      "ex-formula",
+      "ex-gi",
+      "ex-sex"
+     ]
+    },
+    {
+     "grams": 30,
+     "kind": "panel",
+     "label": "All purple flour: 8.25 of 9",
+     "text": "Flakes made only of purple flour scored about as well as the best blend, but lost 52% of their pigment.",
+     "claims": [
+      "fl-like",
+      "fl-panel",
+      "fl-loss"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#a1818a",
+    "word": "Dusty mauve flake",
+    "basis": "measured",
+    "text": "From a color meter reading of cooked flakes with 75% purple flour. A biscuit with 30% purple flour read much darker.",
+    "claims": [
+     "fl-tint-l",
+     "fl-tint-a",
+     "fl-tint-b",
+     "bi-tint-l"
+    ]
+   }
+  }
+ }
+}

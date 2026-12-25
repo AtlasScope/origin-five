@@ -1,0 +1,163 @@
+{
+  "id": "canary-seed",
+  "date": "2026-12-25",
+  "claimsChecked": 119,
+  "sourcesOpened": 51,
+  "changes": [
+    {
+      "field": "briefs.snack.function, briefs.snack.job",
+      "was": "A grain base with extra protein. Grade C, from two abstracts on corn puffs and a study of bread",
+      "now": "A gluten-free whole grain flour. Grade B, from two cookie studies that used plain rice flour as the comparison",
+      "why": "Cookies are the closest tested match to a dry snack, both studies were open to read, and the protein scores no better than wheat's.",
+      "severity": "missing"
+    },
+    {
+      "field": "briefs.snack.stability",
+      "was": "Grade C. Rested on a storage abstract with no figures and on pigment lost from muffins",
+      "now": "Unknown. We found no readable result on how long the flour or a snack made with it stays fresh",
+      "why": "Pigment loss says nothing about the freshness of a flour, and a grade cannot rest on a study whose results nobody here has read.",
+      "severity": "overstated"
+    },
+    {
+      "field": "measurements.diaas, briefs.snack.objection",
+      "was": "Protein scored the same as wheat's",
+      "now": "Same as wheat on the older scale (PDCAAS). On the newer one (DIAAS) it scored 8 to 14%, against 17 to 22% for wheat",
+      "why": "The same paper reports both scores, and the record showed only the kinder one.",
+      "severity": "missing"
+    },
+    {
+      "field": "summary, behavior.processing",
+      "was": "At a quarter of the flour, it worked well in bread and corn puffs",
+      "now": "Three trained technicians judged the 25% bread acceptable. The summary now rests on a cookie test with 82 tasters",
+      "why": "The paper's own supplement shows the 25% loaf was 13% smaller than the wheat loaf and scored 6.2 against 7.2 for its inside.",
+      "severity": "overstated"
+    },
+    {
+      "field": "supplyFacts, supply, places",
+      "was": "About 63,000 t of hairless grain, our estimate from insured acres. One country",
+      "now": "102,100 t in 2025, published by Saskatchewan. Spain added as a second source of food-grade seed",
+      "why": "The province reports the hairless harvest on its own line, so no estimate was needed.",
+      "severity": "missing"
+    },
+    {
+      "field": "supply (yield)",
+      "was": "A hairy variety beat a hairless one at three of four trial sites in 2022",
+      "now": "Adds province-wide yields. Hairless averaged 1,054 pounds an acre from 2020 to 2024, against 1,264. In 2025 it led, 1,678 against 1,580",
+      "why": "One trial year cannot show whether growers still pay a yield penalty, and the newest crop suggests they may not.",
+      "severity": "missing"
+    },
+    {
+      "field": "summary, measurements (protein, fiber)",
+      "was": "19 to 24% protein",
+      "now": "15 to 24%. A Spanish food-grade flour tested at 15.2% protein and 5.3% fiber",
+      "why": "The protocol counts the lowest published value, and this one was missing.",
+      "severity": "overstated"
+    },
+    {
+      "field": "behavior.stability, measurements.ala-2026",
+      "was": "Two studies disagree on linolenic acid, 2.5% against about 16% of the oil",
+      "now": "The 16% result is marked as an outlier, and a third study is cited against it",
+      "why": "Setting the two side by side as equals hinted at a short shelf life on the strength of one odd result.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human (pancakes)",
+      "was": "Glycemic index of 34 to 39, lower with more canary seed",
+      "now": "Adds that going from 10 to 50% canary seed moved it by only about 5 points",
+      "why": "Read alone, the low index looks like canary seed's doing, but most of it was already there at the 10% level.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.smoothie.handling",
+      "was": "Grind the seed in water, strain it and pasteurize it",
+      "now": "Adds that the tested seed first spent 40 minutes in limewater at 92 °C to strip the husk",
+      "why": "The step is in the paper's abstract, and a buyer would have to plan for it or buy groats that are already hulled.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety (mold toxins)",
+      "was": "A 2011 study found no vomitoxin",
+      "now": "Adds that a mold that can make vomitoxin was found in most Saskatchewan canary seed fields surveyed, at low levels",
+      "why": "A clean result from 2011 does not clear today's crop.",
+      "severity": "missing"
+    },
+    {
+      "field": "compounds.Lutein",
+      "was": "The main yellow pigment",
+      "now": "One of two. A larger 2012 study found more beta-carotene",
+      "why": "The claim rested on one lot of seed.",
+      "severity": "overstated"
+    },
+    {
+      "field": "briefs.snack.pilot",
+      "was": "After 12 weeks, can tasters tell a 25% canary seed puff from a plain one by bitter or rancid notes?",
+      "now": "After 12 weeks, do they find bitter or rancid notes that a frozen sample of the same batch lacks?",
+      "why": "Tasters could tell the two puffs apart on the first day by color and flavor, so the old test could not isolate shelf life.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "A 2019 thesis from Valladolid compared five gluten-free cookies. 82 tasters scored the ones with whole canary seed flour above plain rice flour overall, and below it on looks.",
+      "claims": [
+        "ck-82",
+        "ck-rice",
+        "ck-half",
+        "ck-whole",
+        "ck-dark"
+      ]
+    },
+    {
+      "text": "A 2020 project from the same university named its hairless variety. Its 26 tasters found no significant difference in flavor or texture from rice flour cookies.",
+      "claims": [
+        "ckb-26",
+        "ckb-maria",
+        "ckb-flavor",
+        "ckb-texture"
+      ]
+    },
+    {
+      "text": "The lab that scored canary seed protein level with wheat on one scale scored it below wheat on a newer one.",
+      "claims": [
+        "pdc-diaas",
+        "pdc-diaas-w"
+      ]
+    },
+    {
+      "text": "Saskatchewan publishes the hairless harvest separately: 102,100 t in 2025 and 71,600 t in 2024.",
+      "claims": [
+        "prof-hl"
+      ]
+    },
+    {
+      "text": "A company in Palencia, Spain, supplies Spanish-grown canary seed for food, so Canada is not the only source.",
+      "claims": [
+        "ck-spain",
+        "ckb-maria",
+        "oil-fitopal"
+      ]
+    },
+    {
+      "text": "Fusarium graminearum, a mold that can make vomitoxin, was common in the Saskatchewan canary seed fields surveyed, at low levels.",
+      "claims": [
+        "mold-field",
+        "mold-don"
+      ]
+    },
+    {
+      "text": "In a second 90-day study, rats ate a diet that was half canary seed without harm. The same file says nothing was submitted on cancer risk.",
+      "claims": [
+        "hc-rat50",
+        "hc-cancer"
+      ]
+    },
+    {
+      "text": "A 2012 study of 19 hairless samples found more beta-carotene than lutein.",
+      "claims": [
+        "li12-beta"
+      ]
+    }
+  ],
+  "doubt": "The best support for the snack comes from two student studies at one university, and we found no readable result on how long this oily flour stays fresh. FDA's letter is still unread, so the US use rests on one line in an inventory.",
+  "verdict": "stands after correction"
+}

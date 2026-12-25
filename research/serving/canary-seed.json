@@ -1,0 +1,163 @@
+{
+ "id": "canary-seed",
+ "trials": [
+  {
+   "claim": "pan-gi",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "One pancake meal per test day, ten people. The preprint does not say what type of canary seed it was."
+  },
+  {
+   "claim": "case-dose",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "Two patients, no comparison. They drank spoonfuls of a drink powder that nobody weighed."
+  }
+ ],
+ "measures": {
+  "protein-field": {
+   "form": "flour",
+   "moisture": 13.6
+  },
+  "protein-lab": "flour",
+  "protein-spain": {
+   "form": "flour",
+   "moisture": 13.6
+  },
+  "protein-1997": "flour",
+  "protein-bakery": "flour",
+  "fiber-field": {
+   "form": "flour",
+   "moisture": 13.6
+  },
+  "fiber-spain": {
+   "form": "flour",
+   "moisture": 13.6
+  },
+  "fiber-bakery": "flour",
+  "fiber-2011": "flour",
+  "manganese": "flour",
+  "iron": "flour",
+  "magnesium": "flour",
+  "copper": "flour",
+  "zinc": "flour",
+  "potassium": "flour",
+  "calcium": "flour"
+ },
+ "supplyGrade": "B",
+ "supplyWhy": "Saskatchewan publishes the hairless harvest each year. Statistics Canada publishes the total for both types.",
+ "briefs": {
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 6,
+     "kind": "panel",
+     "label": "98% of 60 tasters approved",
+     "text": "A strawberry yogurt drink with one part strained canary seed liquid to three parts milk. Some tasters found it thin or a little acidic. No plain version was tasted beside it.",
+     "claims": [
+      "yog-25",
+      "yog-ratio",
+      "yog-60",
+      "yog-98",
+      "yog-thin"
+     ]
+    },
+    {
+     "grams": 12,
+     "kind": "process",
+     "label": "Yogurt culture fell short",
+     "text": "With half of the milk replaced, fermentation stopped at pH 4.86. The goal was 4.5. This matters only for a cultured drink.",
+     "claims": [
+      "yog-ph50",
+      "yog-ratio",
+      "yog-goal"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#ece2cf",
+    "word": "Pale cream, milky",
+    "basis": "drawn",
+    "text": "We found no published color for a drink like this. We drew a pale, milky base, because the tested liquid was strained and most of that drink was milk. Fruit would change it.",
+    "claims": [
+     "yog-25"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 6.5,
+     "kind": "panel",
+     "label": "Scored 6.43 of 9, plain got 5.83",
+     "text": "Whole canary seed flour replaced half of the rice flour in a cookie, about 22% of the dough. 82 tasters scored it 6.43 overall and the plain cookie 5.83. The plain one won on looks.",
+     "claims": [
+      "ck-mix",
+      "ck-82",
+      "ck-half",
+      "ck-rice",
+      "ck-dark"
+     ]
+    },
+    {
+     "grams": 7.5,
+     "kind": "process",
+     "label": "Corn puffs expanded more",
+     "text": "A corn puff with 25% canary seed flour expanded more than plain corn and came out darker. We read only the abstract, which gives no figures.",
+     "claims": [
+      "puff-25",
+      "puff-up",
+      "puff-dark"
+     ]
+    },
+    {
+     "grams": 8.4,
+     "kind": "panel",
+     "label": "No clear difference in flavor",
+     "text": "Cookie dough with 27.9% hairless canary seed flour and as much rice flour. 26 tasters found no significant difference in flavor or texture from plain rice flour cookies.",
+     "claims": [
+      "ckb-dose",
+      "ckb-maria",
+      "ckb-26",
+      "ckb-flavor",
+      "ckb-texture"
+     ]
+    },
+    {
+     "grams": 13,
+     "kind": "panel",
+     "label": "Scored 6.46 of 9, lost on looks",
+     "text": "Whole canary seed was the only flour, 43.3% of the dough. 82 tasters scored it 6.46 overall and plain rice flour 5.83. On looks it got 6.18 against 7.13.",
+     "claims": [
+      "ck-mix",
+      "ck-82",
+      "ck-whole",
+      "ck-rice",
+      "ck-dark"
+     ]
+    },
+    {
+     "grams": 15,
+     "kind": "rule",
+     "label": "Limit on FDA's list",
+     "text": "FDA's inventory names snack foods at up to 50%. We have not read the letter behind that line, and it could set other conditions.",
+     "claims": [
+      "grn-use"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#b1926c",
+    "word": "Toasted tan",
+    "basis": "measured",
+    "text": "A cookie with half whole canary seed flour, about 22% of the dough, read L* 62, a* 6 and b* 24. We turned that reading into a screen color. A puff could look different.",
+    "claims": [
+     "ck-lab50",
+     "ck-mix"
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,166 @@
+{
+ "id": "lucuma",
+ "trials": [
+  {
+   "claim": "gi-68",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "Mashed fresh fruit, one serving per test day. Nine people."
+  },
+  {
+   "claim": "jd-who",
+   "form": "powder",
+   "kind": "tiny",
+   "grams": 15,
+   "why": "Eight men drank it two or three times a week, mixed with as much milk powder. The other group got no drink."
+  }
+ ],
+ "measures": {
+  "fiber-ripe": {
+   "form": "powder",
+   "moisture": 11.62
+  },
+  "potassium": {
+   "form": "powder",
+   "moisture": 11.62
+  },
+  "iron": {
+   "form": "powder",
+   "moisture": 11.62
+  },
+  "vitc": "other",
+  "protein-powder": "powder",
+  "folate-fresh": "other"
+ },
+ "supplyGrade": "B",
+ "supplyWhy": "Peru's statistics office publishes the harvest. The split of exports by form comes from trade press.",
+ "briefs": {
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 3.6,
+     "kind": "panel",
+     "label": "Best-liked ice cream recipe",
+     "text": "The best-liked of 11 US ice cream recipes held 1.5% lucuma, the lowest level tried, with 12.83% added sugar. It scored 7.2 of 9 overall.",
+     "claims": [
+      "kb-lucuma",
+      "kb-sugar",
+      "kb-like-top"
+     ]
+    },
+    {
+     "grams": 12,
+     "kind": "panel",
+     "label": "About half found it powdery",
+     "text": "At 5% in another US ice cream test, lucuma beat a weak caramel version on flavor. But 45 to 58% of tasters found it too powdery.",
+     "claims": [
+      "ic-five",
+      "ic-flavor",
+      "ic-weak",
+      "ic-45",
+      "ic-58"
+     ]
+    },
+    {
+     "grams": 15,
+     "kind": "trial",
+     "label": "Dose in a sports drink study",
+     "text": "Eight men drank 15 g with as much skim milk powder in 200 mL of water. Before the milk powder went in, the makers called the mix unpleasant and insipid.",
+     "claims": [
+      "jd-who",
+      "jd-recipe",
+      "jd-insipid",
+      "jd-fix"
+     ]
+    },
+    {
+     "grams": 16.8,
+     "kind": "panel",
+     "label": "Liking fell",
+     "text": "Ice cream with 7% lucuma scored 4.3 of 9 overall. With the same added sugar and 1.5% lucuma it scored 6.1. Higher levels brought bitter notes.",
+     "claims": [
+      "kb-lucuma",
+      "kb-sugar",
+      "kb-like-hi",
+      "kb-like-lo",
+      "kb-bitter"
+     ]
+    },
+    {
+     "grams": 29.5,
+     "kind": "panel",
+     "label": "Level in a Peruvian milkshake",
+     "text": "Milkshakes held about 12% flour. They scored 8.3 to 8.5 of 10 for flavor with lab-made flour and 6.65 with a shop flour. No other level was tried.",
+     "claims": [
+      "gm-recipe",
+      "gm-flavor",
+      "gm-panel"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#e3c78f",
+    "word": "Pale caramel yellow",
+    "basis": "reported",
+    "text": "A Peruvian ministry report calls the flour yellow or orange, of medium to low intensity. At 5% in ice cream, most US tasters called the yellow about right. Fruit in the recipe would change it.",
+    "claims": [
+     "min-look",
+     "ic-five",
+     "ic-yellow"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 2.5,
+     "kind": "panel",
+     "label": "Flavor 4.17 of 5",
+     "text": "A corn puff with 8.33% lucuma, 8.33% maca and 0.5% spirulina scored 4.17 of 5 for flavor and 3.97 for smell.",
+     "claims": [
+      "sn-recipe",
+      "sn-maca",
+      "sn-spir",
+      "sn-t3"
+     ]
+    },
+    {
+     "grams": 3,
+     "kind": "panel",
+     "label": "Best flavor of 11 puffs",
+     "text": "10% lucuma with 5% maca scored 4.63 of 5 for flavor, the top score. Overall liking did not differ between the 11 puffs.",
+     "claims": [
+      "sn-recipe",
+      "sn-maca",
+      "sn-t2",
+      "sn-pall"
+     ]
+    },
+    {
+     "grams": 4.5,
+     "kind": "panel",
+     "label": "Smell and flavor scores fell",
+     "text": "At 15% lucuma, with the same maca and spirulina as the 8.33% puff, flavor scored 3.50 of 5 and smell 2.60.",
+     "claims": [
+      "sn-recipe",
+      "sn-maca",
+      "sn-spir",
+      "sn-t11"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#d4ad69",
+    "word": "Dull golden tan",
+    "basis": "drawn",
+    "text": "Every tested puff also held green spirulina, so none shows what lucuma does alone. We drew a corn puff tinted by a yellow to orange powder. The authors say lucuma dulls the color.",
+    "claims": [
+     "sn-spir",
+     "min-look",
+     "sn-dull"
+    ]
+   }
+  }
+ }
+}

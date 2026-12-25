@@ -1,0 +1,231 @@
+{
+ "id": "roxburgh-rose",
+ "trials": [
+  {
+   "claim": "t05-who",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Capsules of a cili sample. The abstract does not give the amount."
+  },
+  {
+   "claim": "hr-dose",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": 20.8,
+   "why": "20 mL of the whole juice a day for 90 days, about 20.8 g."
+  },
+  {
+   "claim": "t17-n",
+   "form": "juice",
+   "kind": "repeated",
+   "grams": null,
+   "why": "The abstract gives no dose. A later paper on what look like the same patients gives 20 mL a day."
+  },
+  {
+   "claim": "fl-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Concentrated juice, always given with a herbal medicine, so its own effect cannot be read."
+  },
+  {
+   "claim": "s13-dose",
+   "form": "juice",
+   "kind": "uncontrolled",
+   "grams": 124.8,
+   "why": "120 mL a day, but every patient got cili, so there was no untreated group."
+  },
+  {
+   "claim": "o97-dose",
+   "form": "other",
+   "kind": "uncontrolled",
+   "grams": null,
+   "why": "An oral liquid made from cili, compared only before and after."
+  },
+  {
+   "claim": "sk-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "200 mg of extract, always mixed with cherry blossom extract."
+  },
+  {
+   "claim": "tr-n",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "A drink with 100 mg of extract plus rose extract and pomegranate."
+  },
+  {
+   "claim": "hg-how",
+   "form": "other",
+   "kind": "acute",
+   "grams": null,
+   "why": "One dose of a four-ingredient hangover product."
+  },
+  {
+   "claim": "dr-how",
+   "form": "other",
+   "kind": "repeated",
+   "grams": null,
+   "why": "Given with a diabetes drug. The abstract states no form or amount."
+  }
+ ],
+ "measures": {
+  "vitc-juice": "juice",
+  "vitc-juice-five": {
+   "form": "juice",
+   "density": 1.04
+  },
+  "vitc-juice-uht": "juice",
+  "vitc-drinks": "other",
+  "vitc-yogurt": "other",
+  "vitc-drink30": "other",
+  "vitc-fruit-hplc": "other",
+  "vitc-fruit-titration": "other",
+  "vitc-fruit-color": "other",
+  "vitc-fruit-orchard": "other",
+  "vitc-fruit-early": "other",
+  "vitc-powder": "powder",
+  "vitc-extract": {
+   "form": "extract",
+   "moisture": 7
+  }
+ },
+ "supplyGrade": "C",
+ "supplyWhy": "One prefecture’s 2025 crop, from a state news report. We found no official series for this fruit.",
+ "briefs": {
+  "sparkling": {
+   "marks": [
+    {
+     "grams": 10.8,
+     "kind": "process",
+     "label": "Juice in the one soda recipe",
+     "text": "A 2005 patent application makes a carbonated drink with 3% cili juice, which is 10.8 g in a 360 g can. It reports no taste or shelf test.",
+     "claims": [
+      "pat-mix",
+      "pat-co2"
+     ]
+    },
+    {
+     "grams": 20.8,
+     "kind": "trial",
+     "label": "Daily dose in the hair trial",
+     "text": "Patients with arsenic poisoning drank 20 mL of juice a day for 90 days. At 1.04 g per mL, our estimate, that is 20.8 g.",
+     "claims": [
+      "hr-dose",
+      "hr-who"
+     ]
+    },
+    {
+     "grams": 124.8,
+     "kind": "trial",
+     "label": "Highest stated dose in people",
+     "text": "Patients drank 120 mL a day for one month. At 1.04 g per mL, our estimate, that is 124.8 g. No patients went untreated, and the abstract does not mention side effects.",
+     "claims": [
+      "s13-dose"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#dcb65c",
+    "word": "Golden, a little sediment",
+    "basis": "reported",
+    "text": "A 2005 patent application calls for a clear drink, golden yellow or brown, and allows a little pulp sediment. That is a target, not a reading.",
+    "claims": [
+     "pat-color",
+     "pat-look"
+    ]
+   }
+  },
+  "smoothie": {
+   "marks": [
+    {
+     "grams": 14.4,
+     "kind": "process",
+     "label": "Juice in one yogurt recipe",
+     "text": "0.06 g of juice per mL is 14.4 g in 240 mL. The authors say the juice may change the usual yogurt flavor.",
+     "claims": [
+      "y6-dose",
+      "y6-taste"
+     ]
+    },
+    {
+     "grams": 20.8,
+     "kind": "trial",
+     "label": "Daily dose in the hair trial",
+     "text": "Patients with arsenic poisoning drank 20 mL of juice a day for 90 days. At 1.04 g per mL, our estimate, that is 20.8 g.",
+     "claims": [
+      "hr-dose",
+      "hr-who"
+     ]
+    },
+    {
+     "grams": 25.9,
+     "kind": "panel",
+     "label": "Yogurt scored 82 of 100",
+     "text": "Twenty people who knew the fruit scored a yogurt with about 11% cili juice 82 of 100. The juice had first been fermented with a mushroom culture.",
+     "claims": [
+      "y11-vitc",
+      "y11-share",
+      "y11-panel",
+      "y11-scale",
+      "y11-tv"
+     ]
+    },
+    {
+     "grams": 72,
+     "kind": "panel",
+     "label": "Best of five drink blends",
+     "text": "Of five blends with a coix grain drink, the one with 30% cili juice scored highest, at 81.9. That is 72 g in a 240 g bottle.",
+     "claims": [
+      "d30-best",
+      "d30-mix"
+     ]
+    },
+    {
+     "grams": 124.8,
+     "kind": "trial",
+     "label": "Highest stated dose in people",
+     "text": "Patients drank 120 mL a day for one month. At 1.04 g per mL, our estimate, that is 124.8 g. No patients went untreated, and the abstract does not mention side effects.",
+     "claims": [
+      "s13-dose"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#a29e98",
+    "word": "Pale cream",
+    "basis": "measured",
+    "text": "A yogurt with about 11% cili juice read 65 for lightness, with only slight yellow. Other fruit in the recipe would decide the final color.",
+    "claims": [
+     "y11-light",
+     "y11-yellow",
+     "y11-share"
+    ]
+   }
+  },
+  "snack": {
+   "marks": [
+    {
+     "grams": 3.7,
+     "kind": "process",
+     "label": "Juice in the one cookie recipe",
+     "text": "Juice at 29.86% of the flour weight is about 12% of the dough, or 3.7 g in 30 g before baking. The cookies were sour, and harder than three store cookies.",
+     "claims": [
+      "ck-mix",
+      "ck-taste",
+      "ck-hard"
+     ]
+    }
+   ],
+   "look": {
+    "hex": "#c79a5e",
+    "word": "Golden biscuit",
+    "basis": "drawn",
+    "text": "Drawn. We found no color reading for a cili cookie, so this is a plain butter cookie with a yellow juice in it."
+   }
+  }
+ }
+}

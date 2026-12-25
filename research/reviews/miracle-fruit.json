@@ -1,0 +1,245 @@
+{
+  "id": "miracle-fruit",
+  "date": "2026-12-25",
+  "claimsChecked": 196,
+  "sourcesOpened": 49,
+  "changes": [
+    {
+      "field": "summary, human[1], sparkling.function, sparkling.objection, unknowns[0]",
+      "was": "The filing prints no sweetness score for the drink itself",
+      "now": "The filing's charts put the drink near the bottom of a 100-point sweetness scale with 0, 50 and 80 ppm powder alike",
+      "why": "The scores are drawn in the figures, not typed in the text. They are the only ratings we found of a drink at the level FDA accepted, and they show no gain.",
+      "severity": "wrong"
+    },
+    {
+      "field": "human[1]",
+      "was": "A 2024 paper with the same levels stands beside the filing as if it were a second study",
+      "now": "It appears to report the filing's own three experiments, so they count once",
+      "why": "The doses, the three aims and the results match. Counting both would count the same small panels twice.",
+      "severity": "overstated"
+    },
+    {
+      "field": "sparkling.stability, smoothie.stability, behavior.stability[4], unknowns[1]",
+      "was": "The loss at room temperature was left out",
+      "now": "In water the protein lost about half its effect in an hour at 30 °C. The maker claims a week at room temperature, yet says to keep the solution below 5 °C and use it within 24 hours",
+      "why": "A canned drink sits at room temperature for months. The record already cited this filing for heat and for cold storage, but skipped its room-temperature lines.",
+      "severity": "missing"
+    },
+    {
+      "field": "sparkling.stability, behavior.stability[3]",
+      "was": "Acid is fine, from pH 2 to 10",
+      "now": "Acid may not be the weak point. EFSA cites a test suggesting it works from pH 2 to 10, a 2024 review says it fails below pH 3, and we found no storage test in an acid drink",
+      "why": "EFSA wrote that a test \"suggested\" this and gave no storage time. That says nothing about weeks in a pH 3 drink.",
+      "severity": "overstated"
+    },
+    {
+      "field": "smoothie.use, snack.use, measurements.miraculin-us2, sources.s-994f",
+      "was": "A 2020 FDA notice withdrawn in 2021",
+      "now": "A notice filed and withdrawn in 2021",
+      "why": "FDA's letter says it filed GRN 994 on May 27, 2021, and the notice itself is dated February 2021.",
+      "severity": "wrong"
+    },
+    {
+      "field": "smoothie.objection",
+      "was": "One 2021 notice asked for up to 6% in smoothies, and the company withdrew",
+      "now": "Two notices proposed smoothies, one at this same 0.7 g a serving. FDA said the safety data did not support the levels",
+      "why": "The 6% notice is far above this brief. The 0.7 g notice is the same use at the same amount, and it did not pass either.",
+      "severity": "missing"
+    },
+    {
+      "field": "snack.objection",
+      "was": "The 1977 ruling, and an import alert on one maker's candy",
+      "now": "A 2021 notice proposed this same 0.7 g in snack bars and granola. FDA said the safety data did not support it",
+      "why": "The candy alert covers one firm in Taiwan. The withdrawn notice names this kind of food and this amount.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.taste[6], human[10], human[11], snack.function",
+      "was": "Sweeter is not always better liked, on the word of one US test of 200 people",
+      "now": "Liking depends on the food. Japanese students liked all eight sour foods better, a second Japanese test was split, and all five foods rose in a placebo-controlled test of 50",
+      "why": "The first search did not reach Japanese journals. The record also held the placebo-controlled test but did not set it beside the US result.",
+      "severity": "missing"
+    },
+    {
+      "field": "human[9]",
+      "was": "Liking for lemonade fell with every product",
+      "now": "It was a store lemonade with 6.25% added sugar. The authors blame the extra sweetness and suggest an unsweetened one",
+      "why": "The drop read like a verdict on sour drinks, but this one was already sweet.",
+      "severity": "overstated"
+    },
+    {
+      "field": "human[12], the medical formula test",
+      "was": "57% of each group rated tastes better after the tablet",
+      "now": "57% of each group rated the medical formula better: 4 of 7 patients and 8 of 14 healthy adults",
+      "why": "The figures belong to the formula alone. Lemon and cider vinegar were tasted too.",
+      "severity": "wrong"
+    },
+    {
+      "field": "human[3], safety: More than the daily limit",
+      "was": "The high dose and its less welcome results were not described",
+      "now": "Patients on 0.9 g a day, above EFSA's 0.7 g limit, felt more fatigue. Salty taste improved, and adverse events were no more common than on placebo",
+      "why": "This is the longest placebo-controlled trial in the record, so a buyer should see both sides of it.",
+      "severity": "missing"
+    },
+    {
+      "field": "snack.stability, summary",
+      "was": "Baking would destroy it. Added later and kept dry it holds up for a year",
+      "now": "Baking would likely destroy most of it. The year in sealed pouches was for the powder on its own",
+      "why": "One company says its purified dry protein takes 120 °C, and we found no test that baked the powder. The pouch test had no snack in it.",
+      "severity": "overstated"
+    },
+    {
+      "field": "smoothie.function",
+      "was": "Our 0.7 g is near their lowest level, 0.25%",
+      "now": "By the paper's fitted curve, 0.7 g (0.29%) would win over about three in four people",
+      "why": "The paper's own equation answers this, and it helps the case. It is a fitted value, not a tested one.",
+      "severity": "missing"
+    },
+    {
+      "field": "regulatory: the 1977 ruling",
+      "was": "It covers any food use",
+      "now": "It answered a petition to use the fruit as a sweetener or flavor enhancer",
+      "why": "The Federal Register notice names those uses. All three briefs fall inside them, so the gate stays closed.",
+      "severity": "overstated"
+    },
+    {
+      "field": "safety: peanut and other allergens",
+      "was": "Peanut only, with a reassuring four-patient blood test",
+      "now": "Staff of the company that applied to the EU co-wrote that blood test. EFSA also flags latex, peach and soy, and a kit test found casein, a milk protein",
+      "why": "The most reassuring result came partly from the company seeking approval. Milk and soy are allergens that US labels must name.",
+      "severity": "missing"
+    },
+    {
+      "field": "safety: New allergies, regulatory: Great Britain",
+      "was": "UK reviewers could not rule out allergy",
+      "now": "They also judged the dried fruit safe for adults, as a supplement, at up to 0.9 g a day. The application is still in progress",
+      "why": "The record gave the warning and left out the favorable conclusion.",
+      "severity": "missing"
+    },
+    {
+      "field": "regulatory: a 2009 supplement notice",
+      "was": "Not mentioned",
+      "now": "Another company's filing says FDA told a tablet maker that a tablet working on the tongue is not a dietary supplement. We mark this as second-hand",
+      "why": "Selling it as a supplement looks like the easy way around a closed food route.",
+      "severity": "missing"
+    },
+    {
+      "field": "supply",
+      "was": "No price",
+      "now": "$2,500 a kilogram at retail in 2021, or $1.75 for 0.7 g, and $1 to $3 for one fresh fruit",
+      "why": "Both sources were already cited here, and the cost decides whether 0.7 g a serving makes sense.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.taste[4], behavior.taste[5], behavior.taste[8]",
+      "was": "A US class of 19, known only through a company filing, found no change in salty or bitter foods",
+      "now": "Three Japanese sources. Mixing citric with other acids made no difference, salt and coffee turned no sweeter, and a salt-water rinse weakened the effect",
+      "why": "We read these ourselves, and they bear on a drink with two acids and on a salty seasoning. One is only an abstract, and the text says so.",
+      "severity": "missing"
+    },
+    {
+      "field": "behavior.taste[7]",
+      "was": "The company says its trace dose sweetens the drink",
+      "now": "The cell tests it cites pull both ways: 0.1 nM turned the sweet receptor on by 15% to 20%, yet below 10 nM it may barely turn on. The drink holds 0.4 to 4 nM",
+      "why": "The filing uses the low dose to argue two things at once: that it sweetens the drink, and that it leaves the next food alone.",
+      "severity": "missing"
+    },
+    {
+      "field": "sparkling.pilot, snack.pilot",
+      "was": "Can people tell the fresh drink apart? Does the dusted snack still taste sweeter?",
+      "now": "The drink is tested fresh and after four weeks at room temperature. The dusted snack must be liked better than the plain one",
+      "why": "A fresh tasting would pass a drink that fades on the shelf, and sweeter is not the same as better liked.",
+      "severity": "missing"
+    },
+    {
+      "field": "searches",
+      "was": "No Japanese index, and no search aimed against the sparkling drink, acid or liking",
+      "now": "Adds J-STAGE, CiNii, FDA's own notice list and three searches against the case",
+      "why": "The missed taste studies sat in Japanese journals. We also reran eight of the original searches, and all eight counts held.",
+      "severity": "missing"
+    },
+    {
+      "field": "measurements.vitc-pulp, sugar-us, miraculin-benin, sweet-raw, sweet-50, sweet-60",
+      "was": "Fruit pulp. Sugars 51.3 to 51.4 g/100 g from 2 of 3 lots. Trained tasters",
+      "now": "Pulp oven-dried at 50 °C for 24 hours. Sugars 51.3 to 51.7 g/100 g over 3 lots. Semi-trained tasters. A higher Benin value, 8.02 g/kg, is noted",
+      "why": "Read again at the source. None of these moves a conclusion.",
+      "severity": "minor"
+    }
+  ],
+  "missed": [
+    {
+      "text": "The sweetness charts in the company's own 2023 filing. They show the drink itself near the bottom of the scale with 0, 50 and 80 ppm powder.",
+      "claims": [
+        "fil-rate1",
+        "fil-rate2",
+        "fil-sc"
+      ]
+    },
+    {
+      "text": "The loss in water at 30 °C, about half the effect in an hour, in a filing the record already cited.",
+      "claims": [
+        "j-30",
+        "j-24h"
+      ]
+    },
+    {
+      "text": "A 2018 Japanese taste study of 23 to 27 women. All eight sour foods turned sweeter and were liked better. There was no placebo.",
+      "claims": [
+        "ok-n",
+        "ok-foods",
+        "ok-like"
+      ]
+    },
+    {
+      "text": "A 2013 Japanese study of 20 students, read in Japanese. Lemon juice and plain yogurt were liked better, vinegar was not, and an electrical taste test showed no change.",
+      "claims": [
+        "kb-n",
+        "kb-lemon",
+        "kb-yog",
+        "kb-vin",
+        "kb-elec"
+      ]
+    },
+    {
+      "text": "A 2015 Japanese test of 20 adults. Six acid solutions, all with citric acid, tasted equally sweet after miraculin.",
+      "claims": [
+        "en-n",
+        "en-same",
+        "en-acids"
+      ]
+    },
+    {
+      "text": "A 2006 Japanese meeting abstract. A salt-water rinse cut the sweet effect more than plain water did.",
+      "claims": [
+        "jc-rinse"
+      ]
+    },
+    {
+      "text": "A 2024 review that says miraculin stops working below pH 3. It gives no test for this.",
+      "claims": [
+        "rev-ph"
+      ]
+    },
+    {
+      "text": "The peanut blood test lists staff of the company that applied to the EU among its authors.",
+      "claims": [
+        "al-maker"
+      ]
+    },
+    {
+      "text": "The UK register, which still showed the application in progress on December 25, 2026.",
+      "claims": [
+        "ukr-phase"
+      ]
+    },
+    {
+      "text": "A 2009 supplement notice for the tablets, and FDA's reply as another company tells it.",
+      "claims": [
+        "j-ndi9",
+        "j-ndi"
+      ]
+    }
+  ],
+  "doubt": "At the only level FDA has accepted, the company's own charts show a drink no sweeter with the powder than without it. And we found no test showing that miraculin lasts in an acid drink at room temperature.",
+  "verdict": "weaker than claimed"
+}
