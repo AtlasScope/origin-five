@@ -1,6 +1,6 @@
 # Research protocol
 
-Written before any plant was researched, so the rules could not be fitted to a favorite.
+The grades, gates and score anchors were written before the first plant was researched, so they could not be fitted to a favorite. The ranking rule followed 21 minutes later, while the first plant was still being read and before any record was written.
 
 ## The question
 
@@ -69,7 +69,7 @@ Seven criteria in three groups. Four are computed from the record by published r
 
 ## The ranking rule
 
-Fixed on 2026-12-25, before the first plant record was finished.
+Fixed on 2026-12-25, before the first plant record was written.
 
 **Score.** `score = 25 × Σ(weight × points) ÷ Σ(weight)`, so four points on everything is 100. Points run from 0 to 4.
 

@@ -31,7 +31,7 @@ export function Method() {
       <header>
         <h1>How a plant earns its place</h1>
         <p>Every score here rests on a published sentence you can open. This is each step, including the ones that took judgment.</p>
-        <p>AI agents did the reading, the scoring and the checking, under rules written before they began. No botanist, food scientist or lawyer has reviewed the result. So trust the links, not us.</p>
+        <p>AI agents did the reading, the scoring and the checking, under rules fixed before the first plant record was written. No botanist, food scientist or lawyer has reviewed the result. So trust the links, not us.</p>
         <div className="mt-brief"><p className="small">Examples below use</p><Switch value={brief} onChange={(b) => set({ brief: b })} /></div>
       </header>
 
@@ -52,7 +52,7 @@ export function Method() {
 
       <section aria-labelledby="m-q">
         <h2 id="m-q">Seven questions</h2>
-        <p>The rules and the priorities were fixed and committed on December 25, 2026, before the first plant record was finished. Four answers are computed from the record. Three need judgment.</p>
+        <p>The rules and the priorities were fixed and committed on December 25, 2026, before the first plant record was written. Four answers are computed from the record. Three need judgment.</p>
         {GROUPS.map(([g, name, list]) => (
           <div key={g} className="qs"><h3 className="small">{name}</h3>
             {list.map((c) => (

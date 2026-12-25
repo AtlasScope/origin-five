@@ -1,12 +1,12 @@
 # The research record
 
-Everything the site says about a plant comes from this folder. AI agents did the reading, the scoring and the checking, under rules that were written first. No botanist, food scientist or food lawyer has reviewed the result. The quotes and links are here so that you do not have to take our word for anything.
+Everything the site says about a plant comes from this folder. AI agents did the reading, the scoring and the checking, under rules fixed before the first plant record was written. No botanist, food scientist or food lawyer has reviewed the result. The quotes and links are here so that you do not have to take our word for anything.
 
 ## What is here
 
 | Path | What it holds |
 | --- | --- |
-| `PROTOCOL.md` | The rules: evidence grades, the US food-use gate, score anchors, weights, tie-breaks. Fixed on 2026-12-25, before the first plant record was finished. Later clarifications are marked and dated. |
+| `PROTOCOL.md` | The rules: evidence grades, the US food-use gate, score anchors, weights, tie-breaks. Fixed on 2026-12-25, before the first plant record was written. Later clarifications are marked and dated. |
 | `RATING.md` | What the blind raters were given. |
 | `plants/*.json` | One record per plant. Every statement lists claims. Every claim holds a verbatim quote, its place in the source, and the source. |
 | `serving/*.json` | Which measured rows feed one serving of each product, with every density or moisture conversion written out. |

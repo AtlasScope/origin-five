@@ -14,7 +14,7 @@ export function Five() {
   return (
     <section className="origin" aria-labelledby="origin">
       <header className="wrap"><h2 id="origin">The Origin Five</h2>
-        <p>The rule was fixed before the research began. We drew 10,000 sets of priorities and counted which plants kept reaching the top five. Each product gets its steadiest plant first. <a href={href('method')}>How it works</a></p></header>
+        <p>The rule was fixed before the first plant record was written. We drew 10,000 sets of priorities and counted which plants kept reaching the top five. Each product gets its steadiest plant first. <a href={href('method')}>How it works</a></p></header>
       <ol className="origin-list">{FIVE.map((f) => <One key={f.id} f={f} />)}</ol>
     </section>
   )
