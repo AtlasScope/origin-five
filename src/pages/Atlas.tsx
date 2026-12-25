@@ -10,6 +10,7 @@ import { set, useStore } from '../store'
 import { Switch } from '../ui/Switch'
 import { words } from '../ui/num'
 import { useFlip } from '../ui/useFlip'
+import { Five } from './Five'
 
 export function Atlas() {
   const { brief, settings } = useStore()
@@ -21,7 +22,7 @@ export function Atlas() {
   }, [order])
   const [focus, setFocus] = useState(pins[0].id), by = useRef<'globe' | 'strip' | 'key'>('key')
   useEffect(() => { by.current = 'key'; setFocus(pins[0].id) }, [brief]) // eslint-disable-line
-  const frame = useCallback((w: number, h: number) => { const wide = w > 620, r = wide ? Math.min(w * 0.47, h * 0.47) : Math.min(w * 0.5, 230); return { x: w / 2, y: wide ? h / 2 : Math.min(r + 12, h / 2 + 40), r } }, [])
+  const frame = useCallback((w: number, h: number) => { const wide = w > 620, flat = !wide && w > h, r = wide ? Math.min(w * 0.47, h * 0.47) : Math.min(w * (flat ? 0.48 : 0.5), 230); return { x: w / 2, y: wide ? h / 2 : flat ? r + 8 : Math.min(r + 12, h / 2 + 40), r } }, [])
   const custom = settings !== DEFAULTS
 
   // The strip and the globe turn each other. `by` remembers which one the hand is on.
@@ -70,6 +71,7 @@ export function Atlas() {
           ))}
         </ol>
       </section>
+      <Five />
       <section className="cabinet wrap" aria-labelledby="cab">
         <h2 id="cab">The cabinet</h2>
         <p>Every plate, best first for {BRIEF[brief].long}{custom ? ', using your priorities' : ''}.</p>

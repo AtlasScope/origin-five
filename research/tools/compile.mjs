@@ -4,6 +4,7 @@
 import { existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs'
 import { dirname, join } from 'node:path'
 import { fileURLToPath, pathToFileURL } from 'node:url'
+import { hueAt, lch } from '../../src/engine/color.ts'
 import { delivery, gate, human, openField, supply } from '../../src/engine/criteria.ts'
 import { originFive } from '../../src/engine/robust.ts'
 import { BRIEFS, DEFAULTS } from '../../src/engine/types.ts'
@@ -172,7 +173,7 @@ function methodFor(reviews) {
 
 export function compile() {
   const lib = read(join(R, 'library.json'), { sources: {} }).sources, market = read(join(R, 'market.json')).plants, ratings = read(join(R, 'ratings.json'), { cells: {} }), shapes = read(join(R, 'shapes.json'), {}), first = read(join(R, 'first-sheets.json'), { sheets: {} }).sheets, team = read(join(R, 'redteam.json'), {}), color = read(join(R, 'color.json'), {})
-  const files = {}, plants = [], seen = new Set(), reviews = []; let claims = 0
+  const files = {}, plants = [], seen = new Set(), reviews = [], more = {}; let claims = 0
   for (const { id } of ROSTER) {
     const p = join(R, 'plants', `${id}.json`); if (!existsSync(p)) continue
     const rec = JSON.parse(readFileSync(p, 'utf8')), review = read(join(R, 'reviews', `${id}.json`), null), map = read(join(R, 'serving', `${id}.json`), null), labels = market[id].labels, by = {}, why = {}, bench = {}
@@ -183,6 +184,8 @@ export function compile() {
     rec.compounds = rec.compounds.map((c) => ({ ...c, ...(shapes[id]?.[c.name] && { shape: shapes[id][c.name] }) }))
     const x = exhibitFor(rec, { review, lib, why, bench, extra: { first: sheet(first[id]), ...(team[id] && { redTeam: team[id] }) } })
     if (color[id]) addColor(x, color[id], lib)
+    for (const b of Object.values(x.bench)) if (b.look?.pH !== undefined) b.look = { ...b.look, hex: lch(38, 52, hueAt(color[id].points, b.look.pH).hue) }
+    more[id] = Object.fromEntries(BRIEFS.map((b) => [b, rec.briefs[b] && { objection: curl(rec.briefs[b].objection.text), pilot: curl(rec.briefs[b].pilot), look: x.bench[b]?.look ? { hex: x.bench[b].look.hex, word: x.bench[b].look.word, basis: x.bench[b].look.basis } : null }]))
     if (review) reviews.push(review)
     files[`plants/${id}.json`] = typeset(x); claims += Object.keys(x.claims).length; Object.values(x.sources).forEach((s) => seen.add(s.ref))
     plants.push({ id, hook: curl(rec.hook.text), labels, gate: Object.fromEntries(BRIEFS.map((b) => [b, gateFor(rec, b)])), cells: by,
@@ -190,7 +193,7 @@ export function compile() {
       counts: { claims: Object.keys(x.claims).length, sources: Object.keys(x.sources).length, trials: rec.human.length, changes: review?.changes.length ?? 0 } })
   }
   const entries = plants.map((p) => ({ id: p.id, name: p.id, benchmark: !!ROSTER.find((r) => r.id === p.id).benchmark, cells: p.cells, gate: p.gate }))
-  files['index.json'] = { compiled: ratings.date ?? null, plants, five: originFive(entries, DEFAULTS, BRIEFS), totals: { sources: seen.size, claims } }
+  files['index.json'] = { compiled: ratings.date ?? null, plants, five: originFive(entries, DEFAULTS, BRIEFS).map((f) => ({ ...f, ...more[f.id][f.brief] })), totals: { sources: seen.size, claims } }
   files['method.json'] = methodFor(reviews)
   return files
 }

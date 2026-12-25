@@ -10,7 +10,8 @@ export const SUMMARY = Object.fromEntries(SUMMARIES.map((s) => [s.id, s])) as Re
 /** Plates with a finished record, in published order. */
 export const PLATES = ROSTER.filter((p) => SUMMARY[p.id])
 /** The Origin Five, chosen by rule when the data was compiled. A test recomputes them. */
-export const FIVE = (raw as unknown as { five: { id: string; brief: BriefId; top: number }[] }).five
+export type Finalist = { id: string; brief: BriefId; /** Share of all priorities that keep it in the top five. */ top: number; objection: string; pilot: string; look: { hex: string; word: string; basis: 'measured' | 'reported' | 'drawn' } | null }
+export const FIVE = (raw as unknown as { five: Finalist[] }).five
 export const TOTALS = raw.totals as { sources: number; claims: number }
 export const ENTRIES: Entry[] = SUMMARIES.map((s) => ({ id: s.id, name: BY_ID[s.id].name, benchmark: !!BY_ID[s.id].benchmark, cells: s.cells, gate: s.gate }))
 

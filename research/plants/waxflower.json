@@ -13,13 +13,13 @@
   ]
  },
  "summary": {
-  "text": "A Western Australian shrub grown in several countries for bouquets. Its leaves can taste of lemon and lime, and a few Australian chefs, brewers and gin makers use them. That habit is only a few years old. Flavor changes from plant to plant. We found no published test in a soda, a smoothie or a baked snack.",
+  "text": "A Western Australian shrub grown in several countries for bouquets. Its leaves can taste of lemon and lime. A few Australian chefs, brewers and gin makers have used them in recent years. Flavor changes from plant to plant. We found no published test in a soda, a smoothie or a baked snack.",
   "claims": [
    "native",
    "growers",
-   "flavor-spec",
+   "like-lime-leaf",
    "uses",
-   "since-2017",
+   "recent-cuisine",
    "bad-taste"
   ]
  },
@@ -50,9 +50,9 @@
   },
   {
    "id": "extract",
-   "label": "Commercial leaf extract, carrier not stated",
+   "label": "Commercial leaf extract",
    "claims": [
-    "extract-drinks",
+    "extract-leaf",
     "extract-cap"
    ]
   }
@@ -64,11 +64,9 @@
    "lat": -31.4,
    "lon": 116.1,
    "kind": "cultivated",
-   "text": "Leaf in the FDA notice was cut by hand here and at three other Western Australian sites between 2022 and 2024.",
+   "text": "Leaf in the FDA notice was cut by hand here and at three other sites between 2022 and 2024.",
    "claims": [
-    "lot-2022",
-    "lot-2023",
-    "lot-2024",
+    "lots",
     "harvest"
    ]
   },
@@ -80,8 +78,7 @@
    "kind": "cultivated",
    "text": "Grown for bouquets. In 2020 a breeder put Israel at 50 to 60 million stems a year from 250 hectares.",
    "claims": [
-    "israel",
-    "israel-where"
+    "israel"
    ]
   },
   {
@@ -110,21 +107,22 @@
  "tradition": [
   {
    "place": "Western Australia",
-   "text": "We found no record of Aboriginal food use. The breeder behind the kitchen variety had found none by 2020. Warndu, an Indigenous-owned food brand that sold the leaf, says the same. The food agency lists no tradition of use.",
+   "text": "We found no record of Aboriginal food use. The breeder of the kitchen variety had found none by 2020. Warndu, now an Indigenous-owned food company, says the same. The food agency for Australia and New Zealand lists no tradition of use.",
    "claims": [
     "no-indigenous",
     "no-evidence-too",
-    "owned",
+    "shop-closed",
     "no-tradition"
    ]
   },
   {
    "place": "Australian restaurants, breweries and distilleries",
-   "text": "A new use, not an old one. A flower breeder began eating its plants around 2017. Since then the leaf has gone into restaurant dishes, gin, beer, baking and a lemon tea.",
+   "text": "A new use, not an old one. Chefs tried the leaf first, and a flower breeder began eating its plants around 2017. By 2021 the leaf was also in gin, beer, baking and a lemon tea. The FDA notice calls its use in cooking recent.",
    "claims": [
+    "chefs-first",
     "since-2017",
     "uses",
-    "savory"
+    "recent-cuisine"
    ]
   }
  ],
@@ -177,7 +175,7 @@
    "signature": false,
    "claims": [
     "oil-pinene",
-    "plants-278"
+    "oil-survey"
    ]
   }
  ],
@@ -198,23 +196,6 @@
    "year": 2026,
    "claims": [
     "fiber"
-   ]
-  },
-  {
-   "id": "moisture-powder",
-   "what": "Moisture",
-   "form": "Freeze-dried leaf and stem powder",
-   "subject": "whole food",
-   "min": 4.9,
-   "max": 5.1,
-   "typical": null,
-   "unit": "g/100 g",
-   "basis": "as sold",
-   "n": "five lots, 2022 to 2024",
-   "method": "Oven drying, company lab tests in the FDA notice",
-   "year": 2026,
-   "claims": [
-    "moisture"
    ]
   },
   {
@@ -286,41 +267,6 @@
    ]
   },
   {
-   "id": "citric-powder",
-   "what": "Citric acid",
-   "form": "Freeze-dried leaf and stem powder",
-   "subject": "whole food",
-   "min": 31000,
-   "max": 34000,
-   "typical": null,
-   "unit": "mg/kg",
-   "basis": "as sold",
-   "n": "five lots, 2022 to 2024",
-   "method": "HPLC-UV, company lab tests in the FDA notice",
-   "year": 2026,
-   "claims": [
-    "citric"
-   ]
-  },
-  {
-   "id": "polyphenols-powder",
-   "what": "Total polyphenols",
-   "form": "Freeze-dried leaf and stem powder",
-   "subject": "whole food",
-   "min": 36000,
-   "max": 41000,
-   "typical": null,
-   "unit": "mg/kg",
-   "basis": "as sold",
-   "as": "gallic acid equivalents",
-   "n": "five lots, 2022 to 2024",
-   "method": "UV-Vis spectrophotometry, company lab tests in the FDA notice",
-   "year": 2026,
-   "claims": [
-    "polyphenols"
-   ]
-  },
-  {
    "id": "iprodione-powder",
    "what": "Iprodione, a fungicide",
    "form": "Freeze-dried leaf and stem powder",
@@ -346,14 +292,15 @@
    "max": 135,
    "typical": null,
    "unit": "other",
-   "unitText": "µg/L",
    "basis": "solution",
    "n": "five gins, one per lot",
    "method": "GC-MS and GC-FID, semi-quantitative, FDA notice",
    "year": 2026,
    "claims": [
-    "gin-isopulegol"
-   ]
+    "gin-isopulegol",
+    "gin-strength"
+   ],
+   "unitText": "µg/L"
   },
   {
    "id": "limonene-gin",
@@ -364,18 +311,19 @@
    "max": 471,
    "typical": null,
    "unit": "other",
-   "unitText": "µg/L, in 3 of 5 gins",
    "basis": "solution",
    "n": "detected in three of five gins",
    "method": "GC-MS and GC-FID, semi-quantitative, FDA notice",
    "year": 2026,
    "claims": [
-    "gin-limonene"
-   ]
+    "gin-limonene",
+    "gin-strength"
+   ],
+   "unitText": "µg/L, in 3 of 5 gins"
   },
   {
    "id": "oil-yield",
-   "what": "Leaf oil yield, two garden varieties",
+   "what": "Leaf oil yield, two export flower varieties",
    "form": "Fresh prunings, water-distilled",
    "subject": "whole food",
    "min": 0.1,
@@ -418,7 +366,7 @@
     "subject": "extract",
     "level": "composition",
     "claims": [
-     "plants-278",
+     "oil-survey",
      "oil-limonene",
      "oil-pinene"
     ]
@@ -442,14 +390,6 @@
     "claims": [
      "fiber"
     ]
-   },
-   {
-    "text": "An Australian firm lists canned and bottled drinks as a use for its leaf extract. It publishes no clarity test and does not say what the extract is dissolved in.",
-    "subject": "extract",
-    "level": "market",
-    "claims": [
-     "extract-drinks"
-    ]
    }
   ],
   "stability": [
@@ -460,36 +400,47 @@
     "claims": [
      "stable",
      "first-lot",
-     "old-lot",
+     "globulol",
      "isopulegol"
     ]
    }
   ],
   "processing": [
    {
-    "text": "For gin, 144 g of powder steeps in 990 L of spirit. The spirit is then distilled at 78 to 80 °C for 11 hours, so only what evaporates reaches the bottle.",
-    "subject": "whole food",
+    "text": "For gin, 144 g of powder steeps in 990 L of spirit. The spirit is then distilled at 78 to 80 °C for 11 hours, so only what evaporates reaches the bottle. Globulol and isopulegol arrive in roughly the amounts the leaf holds.",
+    "subject": "finished serving",
     "level": "process",
     "claims": [
      "gin-steep",
-     "fsanz-limit"
-    ]
-   },
-   {
-    "text": "Globulol and isopulegol reached test gin at about the amounts the leaf holds. Limonene did not add up: three gins held 198 to 471 µg/L, and the leaf could supply about 3. One also held myrcene, which no leaf test shows. The notice does not explain it.",
-    "subject": "finished serving",
-    "level": "composition",
-    "claims": [
-     "gin-alone",
      "gin-level",
+     "fsanz-limit",
      "globulol",
      "isopulegol",
      "iso-isopulegol",
-     "limonene",
      "gin-globulol",
-     "gin-isopulegol",
+     "gin-isopulegol"
+    ]
+   },
+   {
+    "text": "Limonene does not add up. Three test gins held 198 to 471 µg/L, but the leaf could supply only about 2. The same gins held myrcene, which the leaf tests do not list. The notice explains neither.",
+    "subject": "finished serving",
+    "level": "composition",
+    "claims": [
      "gin-limonene",
+     "limonene",
+     "gin-level",
+     "gin-strength",
      "gin-myrcene"
+    ]
+   },
+   {
+    "text": "The leaf gives little oil. A 1994 thesis got 0.10% to 0.20% of fresh weight from two flower varieties. A 1995 survey of 278 plants, quoted in the FDA notice, found 0.11% to 2.21%.",
+    "subject": "extract",
+    "level": "composition",
+    "claims": [
+     "yield-alba",
+     "yield-pink",
+     "oil-survey"
     ]
    }
   ]
@@ -503,21 +454,27 @@
  },
  "safety": [
   {
-   "topic": "No toxicology studies",
+   "topic": "Fungicide residue",
    "severity": "limit",
-   "text": "The gin maker’s search found no toxicology or clinical safety study of any part of this plant. Its safety case rests on single compounds and on the small amounts in gin. A product with more leaf in it would need new work.",
+   "text": "All five lots held iprodione: 15 and 31 mg/kg in two lots from 2022, under 0.5 in three later lots. US law deems a residue unsafe unless a limit or exemption covers that food. The iprodione rule (40 CFR 180.399) names neither this plant nor any leaf herb.",
    "claims": [
-    "no-tox",
-    "gin-dose-case"
+    "iprodione",
+    "lots",
+    "residue-law",
+    "iprodione-rule",
+    "iprodione-gap"
    ]
   },
   {
-   "topic": "Fungicide residue",
+   "topic": "No toxicology studies",
    "severity": "limit",
-   "text": "All five lots held iprodione. Two lots from 2022 had 15 and 31 mg/kg. Three later lots had under 0.5. The notice found no US limit for dried herbs to compare them with. Ask for a residue test on every lot.",
+   "text": "The gin maker found no toxicology or clinical safety study of any part of this plant. Its safety case rests on the small amounts in gin. The one published ceiling for a leaf extract works out to about 6 g of leaf per kg of food, dozens of times the level in that gin.",
    "claims": [
-    "iprodione",
-    "iprodione-limit"
+    "no-tox",
+    "gin-dose-case",
+    "gin-level",
+    "extract-cap",
+    "extract-ratio"
    ]
   },
   {
@@ -531,7 +488,7 @@
   {
    "topic": "The main aroma compound",
    "severity": "watch",
-   "text": "FDA questioned the first safety argument for globulol. The maker then argued that the amount in gin is far below a general safety threshold. That argument holds only for gin-sized doses.",
+   "text": "FDA questioned the first safety argument for globulol. The maker then argued that the amount in gin is well below a general safety threshold. That argument holds only for gin-sized doses.",
    "claims": [
     "fda-pushback",
     "gin-dose-case"
@@ -540,16 +497,15 @@
   {
    "topic": "Newly found compounds",
    "severity": "watch",
-   "text": "In 2025 chemists reported nine new compounds from the plant’s stems and leaves. Two stopped drug-resistant bacteria in lab dishes. The FDA notice does not mention them. We read the abstract only.",
+   "text": "In 2025 chemists reported nine new compounds from the plant’s above-ground parts. Two strongly held back drug-resistant bacteria in lab dishes. The FDA notice does not mention them. We read the abstract only.",
    "claims": [
-    "new-compounds",
-    "antibacterial"
+    "new-compounds"
    ]
   },
   {
    "topic": "Mold toxins",
    "severity": "note",
-   "text": "Three of five lots held traces of aflatoxin, at most 2.5 µg/kg of any one type. The notice’s text says two lots, but its table shows three. All were far below FDA’s action level of 20 µg/kg.",
+   "text": "Three of five lots held traces of aflatoxin. The highest lot had 3.4 µg/kg in all (1.8 plus 1.6), far below FDA’s action level of 20. The notice’s text says two lots, but its table shows three.",
    "claims": [
     "aflatoxin-b",
     "aflatoxin-g",
@@ -559,10 +515,9 @@
   {
    "topic": "Allergy",
    "severity": "note",
-   "text": "The notice found no reports of allergic reactions, even among people who handle the plant for a living. It says people sensitive to the pollen might react in theory. That is an absence of reports, not a test.",
+   "text": "The notice found no reports of allergic reactions. It says people sensitive to the pollen might react in theory. That is an absence of reports, not a test.",
    "claims": [
-    "no-allergy",
-    "pollen"
+    "allergy"
    ]
   }
  ],
@@ -573,7 +528,7 @@
    "use": "Flavoring steeped in spirit before gin is distilled, at up to 0.078 g per liter",
    "status": "other-use",
    "cite": "GRN 1321, 10 Aug 2026",
-   "text": "FDA had no questions about this one use. The leaf goes in before distillation, so drinkers get only what evaporates. The maker says the powder is for distilled gin only. A soda, smoothie or snack is a different use and needs its own safety case.",
+   "text": "FDA had no questions about this one use. The leaf goes in before distillation, so drinkers get only what evaporates. The maker says the powder is for its own distilled gin only. A soda, smoothie or snack is a different use and needs its own safety case.",
    "briefs": [
     "sparkling",
     "smoothie",
@@ -582,7 +537,8 @@
    "claims": [
     "gin-use",
     "no-questions",
-    "gin-only",
+    "letter-date",
+    "own-use",
     "fsanz-limit"
    ]
   },
@@ -592,12 +548,11 @@
    "use": "Leaf extract or leaf oil as a flavoring in any food",
    "status": "none-found",
    "cite": "No US document found",
-   "text": "FDA’s list of plant oils and extracts (21 CFR 182.20) names lime and lemongrass but not this plant. GRN 1321 covers only the dried powder steeped for gin.",
+   "text": "FDA’s list of plant oils and extracts (21 CFR 182.20) names lime and lemongrass but not this plant. The gin maker’s notice says it knew of no earlier approval of the plant as a flavoring. GRN 1321 covers only the dried powder.",
    "briefs": [],
    "claims": [
-    "list-scope",
-    "list-lime",
-    "list-lemongrass",
+    "flavor-list",
+    "no-approvals",
     "gin-use"
    ]
   },
@@ -607,7 +562,7 @@
    "use": "Leaf and stem powder in gin distillation, Australia and New Zealand",
    "status": "other-use",
    "cite": "FSANZ Record of Views, 2026 entry",
-   "text": "The food agency calls the leaf a non-traditional food. It saw no safety concern but limits that view to gin distillation. It says its views may be reviewed and changed.",
+   "text": "The food agency calls the leaf a non-traditional food, but not a novel one. It saw no safety concern with gin distillation and limits its view to that use. It says its views may be reviewed and changed.",
    "briefs": [],
    "claims": [
     "no-tradition",
@@ -619,10 +574,19 @@
  ],
  "supply": [
   {
-   "text": "Leaf sold as food is a small trade. For the FDA notice one outside supplier cut it by hand between January and July. It was chilled, milled and freeze-dried. No volume is published.",
+   "text": "No one publishes how much leaf is sold as food. For the FDA notice, one outside supplier cut it by hand between January and July. That powder is for the gin maker’s own use, so it is not for sale.",
    "claims": [
     "harvest",
-    "cold-chain"
+    "own-use"
+   ]
+  },
+  {
+   "text": "An Australian flavor house sells an extract of Australian leaf. In 2023 its page promised year-round supply. Warndu, which sold the dried, ground leaf, closed its shop in 2025.",
+   "claims": [
+    "extract-supply",
+    "extract-ratio",
+    "sold-ground",
+    "shop-closed"
    ]
   },
   {
@@ -639,24 +603,9 @@
    ]
   },
   {
-   "text": "An Australian flavor house sells a leaf extract. In 2023 its page promised year-round supply and a shelf life of 12 months, stored out of sunlight.",
+   "text": "Growers have thrown leaf away. A 1994 thesis put prunings from wax and other flowers at more than 500 tonnes a year, then burnt or composted. That leaf was grown for bouquets, not food.",
    "claims": [
-    "extract-supply",
-    "extract-shelf",
-    "extract-dark"
-   ]
-  },
-  {
-   "text": "Growers have thrown leaf away. A 1994 thesis put prunings from wax and other flowers at more than 500 tonnes a year, then burnt or composted. None of it was grown as food.",
-   "claims": [
-    "prunings",
-    "burnt"
-   ]
-  },
-  {
-   "text": "Myrtle rust, a fungal disease, can infect the plant. In inoculation tests it grew mature rust spots. We read the abstract only.",
-   "claims": [
-    "rusts"
+    "prunings"
    ]
   }
  ],
@@ -668,10 +617,11 @@
   "usGrown": true,
   "commercial": true,
   "scarcity": false,
-  "basis": "Counts only leaf sold as food, which we traced to Western Australia. The US, Israel and South Africa grow the plant, but for bouquets. No agency tracks the leaf, so this rests on the FDA notice and a seller’s page.",
+  "basis": "Counts only leaf sold as food, which we traced to Australia alone. The US, Israel and South Africa grow the plant, but for bouquets. No agency tracks the leaf, so this rests on the FDA notice and a seller’s page.",
   "claims": [
-   "lot-2023",
+   "lots",
    "harvest",
+   "extract-ratio",
    "extract-supply",
    "acres",
    "growers"
@@ -694,7 +644,7 @@
     "grade": "D",
     "claims": [
      "extract-taste",
-     "extract-drinks",
+     "extract-uses",
      "gin-globulol",
      "gin-isopulegol"
     ]
@@ -703,15 +653,14 @@
     "text": "Not measured. We found no test of the leaf, its extract or its oil in an acidic drink, under light or after heating. The seller gives its extract 12 months, stored out of direct sunlight.",
     "grade": null,
     "claims": [
-     "extract-shelf",
-     "extract-dark"
+     "extract-shelf"
     ]
    },
    "handling": {
-    "text": "The seller does not say what the extract is dissolved in, and publishes no clarity or foam test. The leaf powder is a poor fit. It is light green and more than half fiber, so we expect haze and sediment.",
+    "text": "The seller’s page names ethanol and glycerine blends but gives no details, and no clarity or foam test. The leaf powder is a poor fit. It is light green and more than half fiber, so we expect haze and sediment.",
     "grade": "D",
     "claims": [
-     "extract-drinks",
+     "extract-blends",
      "color-warning",
      "fiber"
     ]
@@ -737,15 +686,15 @@
     "text": "The same seller’s ceiling, 2.0 g per kg, gives about 0.48 g in 240 mL. It lists ice cream and sorbet as uses, but not smoothies. We found no recipe.",
     "claims": [
      "extract-cap",
-     "extract-sweet"
+     "extract-uses"
     ]
    },
    "function": {
-    "text": "Untested in fruit or dairy. Cooks mostly put the leaf with fish and meat. The closest sweet uses are the seller’s suggestions of ice cream and sorbet. We found no taste score for any of them.",
+    "text": "Untested in fruit or dairy. A trade magazine suggests the fresh stems for fish and meat dishes. The closest sweet uses are the seller’s suggestions of ice cream and sorbet. We found no taste score for any of them.",
     "grade": "D",
     "claims": [
      "savory",
-     "extract-sweet"
+     "extract-uses"
     ]
    },
    "stability": {
@@ -754,9 +703,10 @@
     "claims": []
    },
    "handling": {
-    "text": "An extract would add little volume, but nothing is published on how this one mixes. Whole leaf powder would bring fiber particles and a green tint, and FDA’s letter says that tint may count as adding color.",
+    "text": "An extract would add little volume, but nothing is published on how this one mixes. Whole leaf powder would bring fiber particles and a green tint, and FDA’s letter says its use may count as adding color.",
     "grade": "D",
     "claims": [
+     "extract-cap",
      "fiber",
      "color-warning"
     ]
@@ -777,17 +727,17 @@
    "use": {
     "amount": null,
     "basis": "unknown",
-    "text": "No amount is published. The breeder says the powder has gone into some baking and suggests pancake and biscuit batter, but gives no weights.",
+    "text": "No amount is published. The breeder says the powder has gone into some baking, and a 2020 report suggests pancake and biscuit batter. Neither gives a weight.",
     "claims": [
      "uses",
      "batter"
     ]
    },
    "function": {
-    "text": "The maker of the powder FDA reviewed specifies a zesty, citrus-like taste. The breeder says leaf powder has been used in baking. We found no recipe, dose or taste score for a cracker, bar or puffed snack.",
+    "text": "A trade magazine likens the leaf to lemongrass, lemon myrtle or kaffir lime. The breeder says the powder has gone into some baking. We found no recipe, dose or taste score for a cracker, bar or puffed snack.",
     "grade": "D",
     "claims": [
-     "flavor-spec",
+     "like-lime-leaf",
      "uses"
     ]
    },
@@ -796,11 +746,12 @@
     "grade": null,
     "claims": [
      "first-lot",
-     "old-lot"
+     "globulol",
+     "isopulegol"
     ]
    },
    "handling": {
-    "text": "A fine, dry powder with about 5% moisture, so it should blend into flour. It has not been tested in dough. It would tint the snack green, and FDA’s letter says that may count as adding color.",
+    "text": "A fine, dry powder with about 5% moisture, so it should blend into flour. It has not been tested in dough. It would tint the snack green, and FDA’s letter says its use may count as adding color.",
     "grade": "C",
     "claims": [
      "fine-powder",
@@ -809,25 +760,27 @@
     ]
    },
    "objection": {
-    "text": "Here people would eat the whole leaf, which the FDA letter does not cover. Two of the five lots held 15 and 31 mg/kg of a fungicide, and the notice found no US limit for dried herbs to judge that by.",
+    "text": "Here people would eat the whole leaf, which the FDA letter does not cover. All five tested lots held a fungicide, up to 31 mg/kg. US law deems a residue unsafe unless a limit covers that food, and we found none for this leaf.",
     "claims": [
      "gin-use",
      "iprodione",
-     "iprodione-limit"
+     "residue-law",
+     "iprodione-rule",
+     "iprodione-gap"
     ]
    },
-   "alternative": "Dried rosemary or lemon peel. Both are familiar, and US flavoring rules name both plants (21 CFR 182.10 and 182.20).",
-   "pilot": "After baking at 150 °C and 12 weeks on the shelf, can blind tasters tell a cracker with this leaf powder from the same cracker with dried lemongrass?"
+   "alternative": "Dried lemon peel or rosemary. Both are familiar, and US flavoring rules name both plants (21 CFR 182.20 and 182.10).",
+   "pilot": "After baking at 150 °C and 12 weeks on the shelf, can blind tasters tell a cracker with this leaf powder from the same cracker with dried lemon peel?"
   },
   "notes": {}
  },
  "unknowns": [
   {
-   "text": "Whether the leaf is safe to eat at the amounts a soda, smoothie or snack would need. No toxicology study exists.",
+   "text": "Whether the leaf is safe to eat at the amounts a soda, smoothie or snack would need. We found no toxicology study.",
    "settle": "A safety review for that exact use, built on new toxicology data and sent to FDA as its own notice."
   },
   {
-   "text": "How the aroma holds up in acid, light or an oven. No study has measured it.",
+   "text": "How the aroma holds up in acid, light or an oven. We found no study that measured it.",
    "settle": "Aroma tests on a pH 3.0 soda at weeks 0, 4 and 8 in light, and on crackers before and after baking at 150 °C."
   },
   {
@@ -835,12 +788,12 @@
    "settle": "A named variety, an aroma profile for each lot and a blind tasting of three lots."
   },
   {
-   "text": "Why three test gins held about 60 times more limonene, or more, than the leaf could supply.",
+   "text": "Why three test gins held roughly 80 to 200 times more limonene than the leaf could supply.",
    "settle": "Distill the leaf in a clean still beside a blank run, and measure limonene and myrcene in both."
   },
   {
-   "text": "How much food-grade leaf can be bought, and whether residues can be kept low.",
-   "settle": "Written volumes from Western Australian growers, with a pesticide screen on each lot."
+   "text": "How much food-grade leaf can be bought, and whether it can be grown without fungicide residue.",
+   "settle": "Written volumes from Australian growers, with a pesticide screen on every lot."
   }
  ],
  "claims": {
@@ -854,6 +807,12 @@
    "source": "letter",
    "quote": "we have no questions at this time regarding LuckyLiquor’s conclusion that Geraldton waxflower is GRAS under its intended conditions of use",
    "at": "FDA letter, conclusions",
+   "level": "regulatory"
+  },
+  "letter-date": {
+   "source": "letter",
+   "quote": "Date of closure: … Aug 10, 2026",
+   "at": "FDA inventory entry",
    "level": "regulatory"
   },
   "color-warning": {
@@ -874,10 +833,22 @@
    "at": "p. 3",
    "level": "composition"
   },
-  "gin-only": {
+  "own-use": {
    "source": "notice",
    "quote": "The waxflower ingredient is intended for in-house manufacturing use in the production of distilled gin only.",
    "at": "p. 35",
+   "level": "regulatory"
+  },
+  "recent-cuisine": {
+   "source": "notice",
+   "quote": "one of the most economically important species for the cut flower industry … however more recently it has been widely reported for its use in cuisine as a herb flavoring agent",
+   "at": "p. 37",
+   "level": "history"
+  },
+  "no-approvals": {
+   "source": "notice",
+   "quote": "There are no known existing regulatory approvals or previous safety evaluations for the use of C. uncinatum or any Chamelaucium species as a flavoring ingredient in foods or beverages.",
+   "at": "p. 38",
    "level": "regulatory"
   },
   "gin-steep": {
@@ -892,12 +863,6 @@
    "at": "p. 23",
    "level": "process"
   },
-  "gin-alone": {
-   "source": "notice",
-   "quote": "a distilled gin produced from each of the five waxflower batches solely using waxflower as the flavor botanical was also analyzed",
-   "at": "p. 4",
-   "level": "process"
-  },
   "fiber": {
    "source": "notice",
    "quote": "Dietary fiber | 56 | 53 | 55 | 56 | 55",
@@ -910,46 +875,34 @@
    "at": "p. 27, Table 20",
    "level": "composition"
   },
-  "polyphenols": {
-   "source": "notice",
-   "quote": "37,000 | 41,000 | 37,000 | 36,000 | 38,000",
-   "at": "Table 4, total polyphenols, UV-Vis (VL380), mg/kg GAE",
-   "level": "composition"
-  },
-  "citric": {
-   "source": "notice",
-   "quote": "Citric acid | 34,000 | 31,000 | 32,000 | 32,000 | 33,000",
-   "at": "Table 10, mg/kg",
-   "level": "composition"
-  },
   "globulol": {
    "source": "notice",
    "quote": "Globulol | 1370 | 1450 | 1410 | 1440 | 1400",
-   "at": "Table 11, mg/kg",
+   "at": "p. 12, Table 11, mg/kg",
    "level": "composition"
   },
   "isopulegol": {
    "source": "notice",
    "quote": "Isopulegol | 660 | 700 | 670 | 670 | 680",
-   "at": "Table 11, mg/kg",
+   "at": "p. 12, Table 11, mg/kg",
    "level": "composition"
   },
   "iso-isopulegol": {
    "source": "notice",
    "quote": "iso-Isopulegol | 470 | 490 | 470 | 450 | 470",
-   "at": "Table 11, mg/kg",
+   "at": "p. 12, Table 11, mg/kg",
    "level": "composition"
   },
   "limonene": {
    "source": "notice",
    "quote": "Limonene | 30 | 40 | 30 | 30 | 30",
-   "at": "Table 11, mg/kg",
+   "at": "p. 13, Table 11, mg/kg",
    "level": "composition"
   },
   "citronellal": {
    "source": "notice",
    "quote": "Citronellal | 30 | 30 | 30 | 20 | 20",
-   "at": "Table 11, mg/kg",
+   "at": "p. 13, Table 11, mg/kg",
    "level": "composition"
   },
   "gin-globulol": {
@@ -972,8 +925,8 @@
   },
   "gin-myrcene": {
    "source": "notice",
-   "quote": "Myrcene | 107 | Monoterpene",
-   "at": "Appendix A5, p. 217, µg/L, gin from lot 5. No leaf certificate lists it",
+   "quote": "Myrcene 45 Monoterpene … Myrcene 47 Monoterpene … Myrcene 107 Monoterpene",
+   "at": "Appendix A, gin certificates for lots 3, 4 and 5, µg/L. The leaf certificates do not list it",
    "level": "composition"
   },
   "unlisted": {
@@ -982,9 +935,9 @@
    "at": "p. 47",
    "level": "regulatory"
   },
-  "plants-278": {
+  "oil-survey": {
    "source": "notice",
-   "quote": "278 C. uncinatum plants (varieties not specified) across 44 regions",
+   "quote": "reported a total oil range by hydrodistillation of 0.11 % – 2.21 % (mean of 0.43 %) from fresh weight leaves of 278 C. uncinatum plants",
    "at": "p. 39, citing a 1995 paper",
    "level": "composition"
   },
@@ -1012,45 +965,21 @@
    "at": "p. 27, Table 20",
    "level": "sensory"
   },
-  "flavor-spec": {
-   "source": "notice",
-   "quote": "Zesty with citrus notes",
-   "at": "p. 26, Table 19",
-   "level": "sensory"
-  },
   "fine-powder": {
    "source": "notice",
    "quote": "Texture | Dried fine powder",
    "at": "p. 26, Table 19",
    "level": "composition"
   },
-  "lot-2022": {
+  "lots": {
    "source": "notice",
-   "quote": "20221944 - Mimegarra | 2022 | Raspberry ripple",
-   "at": "Table 2, lot 1",
-   "level": "process"
-  },
-  "lot-2023": {
-   "source": "notice",
-   "quote": "20231710 - Bindoon Chittering | 2023 | Raspberry ripple",
-   "at": "Table 2, lot 4",
-   "level": "process"
-  },
-  "lot-2024": {
-   "source": "notice",
-   "quote": "20240703 - Parkfield | 2024 | Raspberry ripple",
-   "at": "Table 2, lot 5",
+   "quote": "20221944 - Mimegarra … 20221944 - Dandaragan … 20231710 - Shire of Chittering … 20231710 - Bindoon Chittering … 20240703 - Parkfield … 2024 … Raspberry ripple",
+   "at": "p. 4, Table 2: all five lots. Each number opens with the harvest year",
    "level": "process"
   },
   "harvest": {
    "source": "notice",
-   "quote": "Waxflower foliage (leaves and stems) is harvested by hand by a third-party supplier from the Chamelaucium uncinatum plant annually between January and July.",
-   "at": "p. 23",
-   "level": "process"
-  },
-  "cold-chain": {
-   "source": "notice",
-   "quote": "in 500 g bunches before being transported in 12.5 Kg batches via refrigerated transport for milling and freeze-drying (lyophilization) for 48 hours",
+   "quote": "Waxflower foliage (leaves and stems) is harvested by hand by a third-party supplier … annually between January and July … refrigerated transport for milling and freeze-drying",
    "at": "p. 23",
    "level": "process"
   },
@@ -1069,13 +998,13 @@
   "iprodione": {
    "source": "notice",
    "quote": "Iprodione | 15 | 31 | 0.42 | 0.44 | 0.49",
-   "at": "Table 16, mg/kg",
+   "at": "p. 20, Table 16, mg/kg",
    "level": "composition"
   },
-  "iprodione-limit": {
+  "iprodione-gap": {
    "source": "notice",
    "quote": "there is no similar food type or category to cross reference for dried herbs / flavors.",
-   "at": "p. 53",
+   "at": "p. 53, on US iprodione limits",
    "level": "regulatory"
   },
   "aflatoxin-b": {
@@ -1092,7 +1021,7 @@
   },
   "aflatoxin-text": {
    "source": "notice",
-   "quote": "trace concentrations of Aflatoxin B2 and G1 were detected in two batches from the five different waxflower harvests with the highest concentrations detected at 1.8 and 2.5 µg/kg respectively. These concentrations are well below the action limits set out by the FDA for aflatoxins in food … set at 20 µg/kg",
+   "quote": "trace concentrations of Aflatoxin B2 and G1 were detected in two batches from the five different waxflower harvests … well below the action limits set out by the FDA for aflatoxins in food … set at 20 µg/kg",
    "at": "p. 54",
    "level": "composition"
   },
@@ -1102,17 +1031,17 @@
    "at": "p. 38",
    "level": "regulatory"
   },
-  "no-allergy": {
+  "allergy": {
    "source": "notice",
-   "quote": "There are no reports of adverse allergic reactions to C. uncinatum (Geraldton waxflower) either as an aeroallergen following inhalation exposure, or as an oral or dermal allergen, despite significant handling during commercial horticulture.",
+   "quote": "There are no reports of adverse allergic reactions to C. uncinatum (Geraldton waxflower) … There is theoretical potential for cross-reactive allergic adverse reactions",
    "at": "p. 55",
    "level": "human"
   },
-  "pollen": {
-   "source": "notice",
-   "quote": "There is theoretical potential for cross-reactive allergic adverse reactions in consumers sensitized to Chamelaucium spp. pollen",
-   "at": "p. 55",
-   "level": "human"
+  "gin-strength": {
+   "source": "amend",
+   "quote": "presented in Table 12 corresponds to volatile compounds detected in the gin distillate diluted with water",
+   "at": "Reply to question 1",
+   "level": "process"
   },
   "fda-pushback": {
    "source": "amend",
@@ -1126,28 +1055,22 @@
    "at": "Reply to question 7",
    "level": "regulatory"
   },
-  "old-lot": {
-   "source": "amend",
-   "quote": "The consistency of the microbial data across the 5 tested batches (including the 2022 batch stored for 3+ years) supports the shelf-life stability determination",
-   "at": "Reply to question 5",
-   "level": "process"
-  },
   "no-tradition": {
    "source": "fsanz",
-   "quote": "Chamelaucium uncinatum | Non-traditional food | No tradition of use of Chamelaucium",
-   "at": "p. 11",
+   "quote": "Chamelaucium uncinatum … Non-traditional food … No tradition of use of Chamelaucium … Not novel food",
+   "at": "p. 12",
    "level": "history"
   },
   "fsanz-ok": {
    "source": "fsanz",
-   "quote": "no safety concerns identified",
-   "at": "p. 11, same entry",
+   "quote": "no safety concerns identified with intended use of the powder prepared",
+   "at": "p. 12, same entry",
    "level": "regulatory"
   },
   "fsanz-limit": {
    "source": "fsanz",
    "quote": "Note: This view is limited to use during the gin distillation process where volatiles from the plant impart flavour to the final diluted gin product.",
-   "at": "p. 11",
+   "at": "p. 12, same entry",
    "level": "regulatory"
   },
   "fsanz-review": {
@@ -1156,22 +1079,10 @@
    "at": "p. 1",
    "level": "regulatory"
   },
-  "list-scope": {
+  "flavor-list": {
    "source": "cfr18220",
-   "quote": "Essential oils, oleoresins (solvent-free), and natural extractives (including distillates) that are generally recognized as safe for their intended use",
-   "at": "opening paragraph",
-   "level": "regulatory"
-  },
-  "list-lime": {
-   "source": "cfr18220",
-   "quote": "Lime Citrus aurantifolia Swingle.",
-   "at": "table",
-   "level": "regulatory"
-  },
-  "list-lemongrass": {
-   "source": "cfr18220",
-   "quote": "Cymbopogon citratus DC. and Cymbopogon lexuosus Stapf.",
-   "at": "table, lemon grass",
+   "quote": "natural extractives (including distillates) that are generally recognized as safe for their intended use … Lemon grass … Lemon peel … Lime Citrus aurantifolia Swingle.",
+   "at": "opening paragraph and table",
    "level": "regulatory"
   },
   "us-limonene": {
@@ -1186,10 +1097,28 @@
    "at": "opening paragraph and list",
    "level": "regulatory"
   },
+  "iprodione-rule": {
+   "source": "cfr180399",
+   "quote": "Tolerances are established for the combined residues of the fungicide iprodione",
+   "at": "paragraph (a)(1). The table was read in full and names no leaf herb",
+   "level": "regulatory"
+  },
+  "residue-law": {
+   "source": "usc346a",
+   "quote": "any pesticide chemical residue in or on a food shall be deemed unsafe … unless … a tolerance for such pesticide chemical residue in or on such food is in effect",
+   "at": "subsection (a)(1)",
+   "level": "regulatory"
+  },
   "no-indigenous": {
    "source": "abc",
    "quote": "Mr Parsons said so far the company had not found any evidence of Indigenous use of Geraldton wax flowers as a food.",
    "at": "article text",
+   "level": "history"
+  },
+  "chefs-first": {
+   "source": "abc",
+   "quote": "Our work has been with chefs stumbling across wax flower, using it with other Australian native ingredients and that is what triggered the research journey for us",
+   "at": "breeder quoted, October 2020",
    "level": "history"
   },
   "since-2017": {
@@ -1216,6 +1145,12 @@
    "at": "article text",
    "level": "sensory"
   },
+  "like-lime-leaf": {
+   "source": "hosp",
+   "quote": "have a flavour similar to lemongrass, lemon myrtle or kaffir lime",
+   "at": "article text",
+   "level": "sensory"
+  },
   "uses": {
    "source": "hosp",
    "quote": "as a dry leaf in a waxflower and lemon tea, as a fresh botanical in gin, as a freeze-dried powder in beer and in some baking products",
@@ -1234,10 +1169,22 @@
    "at": "Traditional Aboriginal Food and Uses",
    "level": "history"
   },
-  "owned": {
-   "source": "warndu2",
-   "quote": "Warndu is now 100% Indigenous Owned",
-   "at": "page text",
+  "sold-ground": {
+   "source": "warndu",
+   "quote": "Warndu sells our Geraldton Wax Leaves dried and ground",
+   "at": "page text, 2020",
+   "level": "market"
+  },
+  "shop-closed": {
+   "source": "warndu-about",
+   "quote": "2024 Warndu became 100% Indigenous owned. 2025 Warndu Retail Closed.",
+   "at": "company timeline",
+   "level": "market"
+  },
+  "extract-leaf": {
+   "source": "extract",
+   "quote": "significant R&D has gone into commercialising strains with maximum flavour in their leaves",
+   "at": "Positive attributes",
    "level": "market"
   },
   "extract-taste": {
@@ -1246,15 +1193,9 @@
    "at": "Flavour",
    "level": "sensory"
   },
-  "extract-drinks": {
+  "extract-uses": {
    "source": "extract",
-   "quote": "Premium alcoholic and non-alcoholic canned/bottled beverage.",
-   "at": "Usage examples",
-   "level": "market"
-  },
-  "extract-sweet": {
-   "source": "extract",
-   "quote": "Addition to ice cream, sorbet, chocolate and pastry products.",
+   "quote": "Premium alcoholic and non-alcoholic canned/bottled beverage. … Addition to ice cream, sorbet, chocolate and pastry products.",
    "at": "Usage examples",
    "level": "market"
   },
@@ -1262,6 +1203,18 @@
    "source": "extract",
    "quote": "Addition not to exceed 2.0g of raw extract equivalent per 1000g of finished product.",
    "at": "Note",
+   "level": "market"
+  },
+  "extract-ratio": {
+   "source": "extract",
+   "quote": "Raw material to extraction … 3.1mg of war material per mg of extract … Raw material country of origin … Australia",
+   "at": "product table. The page misspells raw",
+   "level": "market"
+  },
+  "extract-blends": {
+   "source": "extract",
+   "quote": "Ethanol Blend … Glycerine Blend",
+   "at": "product table. Both rows are blank",
    "level": "market"
   },
   "extract-supply": {
@@ -1272,14 +1225,8 @@
   },
   "extract-shelf": {
    "source": "extract",
-   "quote": "12 months from date of delivery",
-   "at": "Shelf life",
-   "level": "market"
-  },
-  "extract-dark": {
-   "source": "extract",
-   "quote": "Store in a cool dry place out of direct sunlight",
-   "at": "Storage condition",
+   "quote": "Store in a cool dry place out of direct sunlight … 12 months from date of delivery",
+   "at": "Storage condition and shelf life",
    "level": "market"
   },
   "filler": {
@@ -1290,13 +1237,7 @@
   },
   "israel": {
    "source": "floral",
-   "quote": "Current annual volumes are estimated to be approximately 50-60 million stems per annum from 250 hectares of production.",
-   "at": "breeder quoted, on Israel",
-   "level": "market"
-  },
-  "israel-where": {
-   "source": "floral",
-   "quote": "Major waxflower production regions in Israel include western Negev, Lachish, and the Sharon-Emek Hefer region.",
+   "quote": "Major waxflower production regions in Israel include western Negev … Current annual volumes are estimated to be approximately 50-60 million stems per annum from 250 hectares of production.",
    "at": "article text",
    "level": "market"
   },
@@ -1321,7 +1262,7 @@
   "acres": {
    "source": "sandiego",
    "quote": "Wax Flowers Outdoor | 2025 | 568",
-   "at": "Nursery and cut flower products table, acres",
+   "at": "PDF p. 7, cut flower products table, acres",
    "level": "market"
   },
   "yield-alba": {
@@ -1338,13 +1279,7 @@
   },
   "prunings": {
    "source": "thesis",
-   "quote": "large mass (more than 500 tonnes per annum) of pruned",
-   "at": "p. 1",
-   "level": "market"
-  },
-  "burnt": {
-   "source": "thesis",
-   "quote": "currently burnt or composted",
+   "quote": "large mass (more than 500 tonnes per annum) of pruned … currently burnt or composted",
    "at": "p. 1",
    "level": "market"
   },
@@ -1354,21 +1289,9 @@
    "at": "abstract",
    "level": "process"
   },
-  "rusts": {
-   "source": "rust",
-   "quote": "Fully-developed uredinia were observed on all replicates across both trials of 28 taxa from 8 tribes … Chamelaucium",
-   "at": "abstract",
-   "level": "in vitro"
-  },
   "new-compounds": {
    "source": "mrsa",
-   "quote": "nine undescribed dimeric acylphloroglucinol derivatives, were isolated from the aerial parts of Chamelaucium uncinatum",
-   "at": "abstract",
-   "level": "composition"
-  },
-  "antibacterial": {
-   "source": "mrsa",
-   "quote": "Compounds 3 and 4 exhibited potent inhibitory effects against methicillin-resistant Staphylococcus aureus",
+   "quote": "nine undescribed dimeric acylphloroglucinol derivatives, were isolated from the aerial parts of Chamelaucium uncinatum … exhibited potent inhibitory effects against methicillin-resistant Staphylococcus aureus",
    "at": "abstract",
    "level": "in vitro"
   }
@@ -1424,6 +1347,20 @@
    "title": "21 CFR 172.515 Synthetic flavoring substances and adjuvants",
    "year": 2026
   },
+  "cfr180399": {
+   "type": "regulation",
+   "ref": "cfr:40/180.399",
+   "read": "full text",
+   "title": "40 CFR 180.399 Iprodione; tolerances for residues",
+   "year": 2026
+  },
+  "usc346a": {
+   "type": "regulation",
+   "ref": "https://www.govinfo.gov/content/pkg/USCODE-2023-title21/html/USCODE-2023-title21-chap9-subchapIV-sec346a.htm",
+   "read": "page",
+   "title": "21 U.S.C. 346a Tolerances and exemptions for pesticide chemical residues (US Code, 2023 edition)",
+   "year": 2023
+  },
   "abc": {
    "type": "web",
    "ref": "https://www.abc.net.au/news/rural/2020-10-12/geraldton-wax-flower-australia-wa-flavours-food/12744000",
@@ -1446,15 +1383,15 @@
    "read": "page",
    "title": "Warndu's Geraldton Wax (First Nations Food Guide)",
    "year": 2020,
-   "why": "A seller of the leaf, so its statement that no Indigenous use was found runs against its own interest. The wording is close to the ABC report."
+   "why": "A native food company that sold the leaf, so saying no Indigenous food use was found runs against its own interest. The wording is close to the breeder’s, so it may not be independent."
   },
-  "warndu2": {
+  "warndu-about": {
    "type": "web",
-   "ref": "https://warndu.com/products/geraldton-wax",
+   "ref": "https://warndu.com/pages/about-us",
    "read": "page",
-   "title": "Warndu shop page: 100% Indigenous Owned",
-   "year": 2026,
-   "why": "Used only for who owns the company."
+   "title": "About Us (Warndu)",
+   "year": 2025,
+   "why": "The company’s own page. Used only for who owns it and when its shop closed."
   },
   "extract": {
    "type": "web",
@@ -1501,13 +1438,6 @@
    "title": "Effect of postharvest dipping in insecticides on the vase life of Geraldton waxflower",
    "year": 1996
   },
-  "rust": {
-   "type": "journal",
-   "ref": "PMC3327671",
-   "read": "abstract",
-   "title": "Investigating the host-range of the rust fungus Puccinia psidii sensu lato across tribes of the family Myrtaceae present in Australia",
-   "year": 2012
-  },
   "mrsa": {
    "type": "journal",
    "ref": "40324047",
@@ -1532,7 +1462,7 @@
   "Web: Geraldton wax leaf oil for sale. No seller confirmed.",
   "FDA GRAS notice inventory and Substances Added to Food. GRN 1321 is the only entry.",
   "21 CFR parts 73, 74, 101, 145, 146, 170, 172, 180, 182, 184 and 189, and 40 CFR 180.41. No mention of the plant.",
-  "40 CFR 180.399, iprodione tolerances. No herb or dried leaf is listed.",
+  "40 CFR 180.399, iprodione limits, table read in full. No leaf herb is listed.",
   "EU: novel food status of Chamelaucium uncinatum. No EU document found, so there is no EU row.",
   "USDA FoodData Central branded labels, release 2026-10-29. None of 466,727 barcodes names the plant.",
   "The 1995 Phytochemistry and 1998 Biochemical Systematics and Ecology papers on the leaf oil. Neither could be opened from any copy we found."

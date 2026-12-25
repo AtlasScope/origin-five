@@ -1,4 +1,9 @@
 {
+"baobab-whole": {
+"w": 1000,
+"h": 1200,
+"tiles": 4
+},
 "breadfruit-section": {
 "w": 520,
 "h": 603,
@@ -19,6 +24,26 @@
 "h": 515,
 "tiles": 4
 },
+"cacao-pulp-section": {
+"w": 1000,
+"h": 1130,
+"tiles": 4
+},
+"cacao-pulp-whole": {
+"w": 1000,
+"h": 1130,
+"tiles": 4
+},
+"canary-seed-section": {
+"w": 1000,
+"h": 1150,
+"tiles": 4
+},
+"canary-seed-whole": {
+"w": 1000,
+"h": 1150,
+"tiles": 4
+},
 "finger-lime-section": {
 "w": 640,
 "h": 640,
@@ -29,14 +54,34 @@
 "h": 640,
 "tiles": 4
 },
+"gac-section": {
+"w": 1000,
+"h": 1090,
+"tiles": 4
+},
+"gac-whole": {
+"w": 1000,
+"h": 1090,
+"tiles": 4
+},
+"haskap-section": {
+"w": 1000,
+"h": 1120,
+"tiles": 4
+},
+"haskap-whole": {
+"w": 1000,
+"h": 1120,
+"tiles": 4
+},
 "kokum-section": {
-"w": 520,
-"h": 520,
+"w": 1000,
+"h": 1000,
 "tiles": 4
 },
 "kokum-whole": {
-"w": 520,
-"h": 520,
+"w": 1000,
+"h": 1000,
 "tiles": 4
 },
 "miracle-fruit-section": {
@@ -45,28 +90,43 @@
 "tiles": 4
 },
 "miracle-fruit-whole": {
-"w": 520,
-"h": 587,
+"w": 1000,
+"h": 1120,
+"tiles": 4
+},
+"sansho-section": {
+"w": 1000,
+"h": 1150,
+"tiles": 4
+},
+"sansho-whole": {
+"w": 1000,
+"h": 1150,
 "tiles": 4
 },
 "sea-buckthorn-section": {
-"w": 500,
-"h": 590,
+"w": 1000,
+"h": 1160,
 "tiles": 4
 },
 "sea-buckthorn-whole": {
-"w": 500,
-"h": 590,
+"w": 1000,
+"h": 1160,
+"tiles": 4
+},
+"tart-cherry-whole": {
+"w": 1000,
+"h": 1120,
 "tiles": 4
 },
 "water-lentil-section": {
-"w": 520,
-"h": 572,
+"w": 1000,
+"h": 1110,
 "tiles": 4
 },
 "water-lentil-whole": {
-"w": 520,
-"h": 572,
+"w": 1000,
+"h": 1110,
 "tiles": 4
 },
 "yerba-santa-section": {

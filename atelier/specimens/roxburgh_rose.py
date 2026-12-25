@@ -49,7 +49,7 @@ def relax(gap, seed):
 
 
 def prickles(cut=False):
-    q, a = relax(0.52, 5); rng = np.random.default_rng(2); x, r, nx, nr = base(q); N = np.stack([nx, nr * np.cos(a), nr * np.sin(a)], 1); P = hull(q, a)[0] - N * 0.03; D = N + rng.normal(size=N.shape) * 0.13 + (0.22, 0, 0); L = 0.38 + 0.14 * rng.random(len(q)); k = P[:, 2] < 0.04 if cut else np.ones(len(q), bool); return [cones(P[k], D[k], L[k], 0.082, 0.10, '#e0a63c', '#a4602a', tag='prickle')]
+    q, a = relax(0.52, 5); rng = np.random.default_rng(2); x, r, nx, nr = base(q); N = np.stack([nx, nr * np.cos(a), nr * np.sin(a)], 1); P = hull(q, a)[0] - N * 0.03; D = N + rng.normal(size=N.shape) * 0.13 + (0.22, 0, 0); L = 0.38 + 0.14 * rng.random(len(q)); k = P[:, 2] < 0.04 if cut else np.ones(len(q), bool); return [cones(P[k], D[k], L[k], 0.097, 0.10, '#e0a63c', '#a4602a', tag='prickle')]
 
 
 # ---------------------------------------------------------------- sepals
@@ -85,23 +85,23 @@ def cut_face():
     def fn(U, V):
         s = V * 2; th = np.where(s < 1, s, 2 - s) * math.pi; rim = hull(th[0], np.where(s[0] < 1, 0.0, math.pi))[0]; x, y = CX + (rim[None, :, 0] - CX) * U, rim[None, :, 1] * U; d = tree.query(np.stack([x, y], -1))[0]; Q = np.stack([x, y, 0 * x], -1); an = np.arctan2(y, x - CX); S = np.stack([np.cos(an), np.sin(an), 0 * an], -1)
         e = np.sqrt(((x - CX) / CAX) ** 2 + (y / CAY) ** 2) * (1 + 0.035 * noise(S, 1.6, 5) + 0.012 * noise(S, 6, 7)) + 0.24 * np.exp(-(y / 0.30) ** 2) * smooth(CX - 0.45, CX - 0.85, x); mouth = clamp(1 - (y / (0.155 + 0.03 * np.sin(x * 7))) ** 2) * (x > CX); gap = np.maximum(e - 1, 0) * 1.0; k = np.where(e < 1, 1 + (1 - e), d / np.maximum(d + gap, 1e-3)); fib = np.maximum(0, noise(np.stack([an * 11, k * 0.9, 0 * k], -1), 1.0, 14) - 0.2) * smooth(0.10, 0.3, k) * smooth(1.0, 0.85, k)
-        bowl = -np.maximum(CAY * 0.96 * np.sqrt(clamp(1 - np.minimum(e, 1) ** 2)) * smooth(1.0, 0.985, e), 0.15 * np.sqrt(mouth)); st.update(k=k, Q=Q, fib=fib, an=an, mouth=mouth, e=e); return x, y, -0.03 * smooth(0, 0.05, k) + 0.035 * fbm(Q, 2.2, 4, 8) + 0.03 * fib + 0.03 * np.exp(-((e - 1.05) / 0.05) ** 2) * (mouth <= 0) + bowl
+        bowl = -np.maximum(CAY * 0.74 * np.sqrt(clamp(1 - np.minimum(e, 1) ** 2)) * smooth(1.0, 0.985, e), 0.15 * np.sqrt(mouth)); tx, ty = x - (CX - CAX + 0.10), y; tr = np.hypot(tx * 1.15, ty); ta = np.arctan2(ty, tx); lock = noise(np.stack([ta * 7, tr * 2.0, 0 * tr], -1), 1.0, 31) + 0.5 * noise(np.stack([ta * 19, tr * 3.0, 0 * tr], -1), 1.0, 33); wool = np.exp(-(tr / (0.74 + 0.10 * lock)) ** 4) * (e < 1); bowl = bowl + wool * (0.30 + 0.055 * lock); st.update(k=k, Q=Q, fib=fib, an=an, mouth=mouth, e=e, wool=wool, lock=lock); return x, y, -0.03 * smooth(0, 0.05, k) + 0.035 * fbm(Q, 2.2, 4, 8) + 0.03 * fib + 0.03 * np.exp(-((e - 1.05) / 0.05) ** 2) * (mouth <= 0) + bowl
     def col(U, V, P):
-        k, Q, e = st['k'], st['Q'], st['e']; s = noise(np.stack([st['an'] * 13, k * 1.2, 0 * k], -1), 1.0, 4); c = ramp(np.clip(k + 0.04 * s, 0, 1), [(0, '#c9741c'), (0.05, '#db8a22'), (0.13, '#eeb038'), (0.42, '#f3c04c'), (0.50, '#e2b04a'), (0.58, '#f4c757'), (0.90, '#f7d67c'), (1, '#f2dc9c')]) * (1 + 0.08 * s + 0.09 * fbm(Q, 1.9, 3, 9))[..., None]
-        c = mix(c, '#fdeab0', clamp(1.1 * st['fib'])); w = noise(np.stack([st['an'] * 15, P[..., 2] * 2.4, 0 * k], -1), 1.0, 21); lin = mix('#e6c67c', '#f4e4b4', clamp(0.5 + 1.1 * w)); return np.where(((e < 1) | (st['mouth'] > 0))[..., None], lin, c)
+        k, Q, e = st['k'], st['Q'], st['e']; s = noise(np.stack([st['an'] * 13, k * 1.2, 0 * k], -1), 1.0, 4); c = ramp(np.clip(k + 0.04 * s, 0, 1), [(0, '#c46d18'), (0.05, '#d9841d'), (0.13, '#eaa62c'), (0.42, '#f0b63c'), (0.50, '#dca53c'), (0.58, '#f1be48'), (0.90, '#f5cf6c'), (1, '#f2dc9c')]) * (1 + 0.08 * s + 0.09 * fbm(Q, 1.9, 3, 9))[..., None]
+        c = mix(c, '#fdeab0', clamp(1.1 * st['fib'])); w = noise(np.stack([st['an'] * 15, P[..., 2] * 2.4, 0 * k], -1), 1.0, 21); lin = mix('#ecd08c', '#faeecb', clamp(0.5 + 1.1 * w)); c = np.where(((e < 1) | (st['mouth'] > 0))[..., None], lin, c); return mix(c, mix('#e2c88f', '#fffaea', clamp(0.62 + 1.1 * st['lock'])), 0.9 * st['wool'])
     return surface(fn, 330, 900, col, close_v=True, tag='flesh', gloss=0.35)
 
 
 def achenes():
-    """Nutlets on the raised torus, points upward, wrapped in silky hair."""
-    rng = np.random.default_rng(14); out = []; R, D = [], []; T = np.array([CX - CAX + 0.14, 0, -0.30]); k = 0
-    for ring, (n, al, d, z0) in enumerate([(7, 78, 0.44, 0.0), (7, 52, 0.50, 0.0), (6, 27, 0.58, 0.0), (2, 8, 0.70, 0.0)]):
+    """Nutlets on the raised torus, fanned upward in three rows and nested in silky hair."""
+    rng = np.random.default_rng(14); out, R, D = [], [], []; T = np.array([CX - CAX + 0.08, 0, 0]); k = 0
+    for row, (n, spread, rad, z) in enumerate([(8, 88, 0.74, -0.40), (7, 80, 0.53, -0.20), (4, 62, 0.31, -0.03)]):
         for j in range(n):
-            ph = math.radians(-170 + 160 * (j + 0.5) / n + rng.uniform(-9, 9)) if ring < 2 else math.radians(-165 + 150 * (j + 0.5) / n); a = math.radians(al + rng.uniform(-7, 7)); u = np.array([math.cos(a), math.sin(a) * math.cos(ph), math.sin(a) * math.sin(ph) * 0.75]); u /= np.linalg.norm(u); c = T + u * d * (1 + 0.08 * rng.random()); v = np.cross(u, (0.1, 0.2, 1)); v /= np.linalg.norm(v); M = np.stack([u, v, np.cross(u, v)], 1); rr = np.array([0.235, 0.138, 0.122]) * (0.92 + 0.16 * rng.random()); h = rng.random()
-            def col(U, V, P, h=h, u=u): s = noise(np.stack([V * 9, U * 0.8 + h * 9, 0 * U], -1), 1.0, 5); return mix(mix('#d9b97c', '#b88a50', clamp(0.25 + 0.6 * h + 0.9 * s)), '#f3e6c2', 0.40 * smooth(0.45, 1.0, U))
+            a = math.radians(-spread + 2 * spread * (j + 0.5) / n + rng.uniform(-5, 5)); u = np.array([math.cos(a), math.sin(a), 0.10 + 0.10 * rng.random()]); u /= np.linalg.norm(u); c = T + u * rad * (1 + rng.uniform(-0.07, 0.07)) + (0, 0, z); v = np.cross(u, (0.1, 0.2, 1)); v /= np.linalg.norm(v); M = np.stack([u, v, np.cross(u, v)], 1); rr = np.array([0.225, 0.132, 0.118]) * (0.90 + 0.18 * rng.random()); h = rng.random()
+            def col(U, V, P, h=h): s = noise(np.stack([V * 9, U * 0.8 + h * 9, 0 * U], -1), 1.0, 5); return mix(mix('#ecd6a4', '#c9995a', clamp(0.12 + 0.6 * h + 0.9 * s)), '#fbf1d3', 0.45 * smooth(0.45, 1.0, U))
             out.append(ellipsoid(c, rr, M, col, lambda D: -0.16 * smooth(0.2, 1.0, D[..., 0]) + 0.05 * np.cos(np.arctan2(D[..., 2], D[..., 1]) * 2), 40, f'achene{k}', gloss=0.25)); k += 1
-            for _ in range(9): w = rng.normal(size=3); w /= np.linalg.norm(w); R.append(c + M @ (w * rr * 0.9)); D.append(u * 1.0 + (M @ w) * 0.55)
-    R, D = np.array(R), np.array(D); return out + [cones(R, D, 0.24 + 0.16 * rng.random(len(R)), 0.0135, 0.25, '#f1e3bd', '#fbf4df', n=(12, 5), power=0.5, tag='hair', gloss=0.2)]
+            for _ in range(2 if row == 0 else 0): R.append(c + u * rr[0] * 0.85 + rng.normal(size=3) * 0.02); D.append(u + rng.normal(size=3) * 0.30 - (0, 0, 0.45))
+    return out + [cones(R, D, 0.17 + 0.10 * rng.random(len(R)), 0.014, 0.30, '#f6ebcb', '#fffaea', n=(12, 5), power=0.5, tag='flesh', gloss=0.2)]
 
 
 # ---------------------------------------------------------------- twig, leaf, flower
@@ -135,7 +135,7 @@ def leaflet(L, W, seed, tag):
 
 def leaf():
     from scipy.interpolate import CubicSpline
-    pts = np.array([tuple(NL + (0, 0.08, 0.05)), (-2.42, -4.0, 0.62), (-3.20, -2.0, 0.60), (-3.58, 0.3, 0.50), (-3.46, 2.5, 0.38), (-3.02, 4.30, 0.30)]); d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(pts, axis=0), axis=1))]); cs = CubicSpline(d / d[-1], pts); out = [tube(pts, lambda t: 0.085 - 0.045 * t, 260, 16, lambda U, V, P: mix('#8f9a4c', '#a9b862', U), 'rachis', gloss=0.3)]; rng = np.random.default_rng(8)
+    pts = np.array([tuple(NL + (0, 0.08, 0.05)), (-2.42, -4.0, 0.62), (-3.20, -2.0, 0.60), (-3.58, 0.3, 0.50), (-3.46, 2.5, 0.38), (-3.02, 4.30, 0.30)]); d = np.concatenate([[0], np.cumsum(np.linalg.norm(np.diff(pts, axis=0), axis=1))]); cs = CubicSpline(d / d[-1], pts); out = [tube(pts, lambda t: 0.098 - 0.050 * t, 260, 16, lambda U, V, P: mix('#9aa552', '#b3c169', U), 'rachis', gloss=0.3)]; rng = np.random.default_rng(8)
     for k, t in enumerate([0.235, 0.385, 0.530, 0.670, 0.800, 0.915]):
         p, u = cs(t), cs(t, 1); a = math.degrees(math.atan2(u[1], u[0])); L = [1.45, 1.80, 1.95, 1.90, 1.68, 1.40][k]
         for sg in (-1, 1): ang = a + sg * (66 - 5 * k + rng.uniform(-4, 4)); e = np.array([math.cos(math.radians(ang)), math.sin(math.radians(ang)), 0]); out.append(move(leaflet(L * (0.96 + 0.08 * rng.random()), L * 0.54, k * 2 + (sg > 0), f'leaflet{k}{sg}'), rot(0, 0, ang) @ rot(rng.uniform(-9, 9), rng.uniform(-3, 5), 0), p + e * 0.05 + (0, 0, 0.0)))

@@ -194,8 +194,10 @@ def clamp_to_plane(m, z=0.0):
 # ---------------------------------------------------------------- rendering
 
 
-def render(meshes, out, frame, size=1000, samples=24, view_tilt=0.0, shadow=True, ink=1.0, quiet=True):
-    """Render meshes. frame = (center_x, center_y, width_cm, aspect h/w). Writes maps and a preview."""
+def render(meshes, out, frame, size=1000, samples=24, view_tilt=0.0, shadow=True, ink=1.0, quiet=True, table=None):
+    """Render meshes. frame = (center_x, center_y, width_cm, aspect h/w). Writes maps and a preview.
+    table = degrees: the object stands on a table seen from that far above, instead of lying on the paper.
+    A mesh may carry 'dye', one number per vertex: how far the reader's color replaces the painted one."""
     t0 = time.time(); bpy.ops.wm.read_factory_settings(use_empty=True); sc = bpy.context.scene; sc.render.engine = 'CYCLES'; cy = sc.cycles; cy.device = 'CPU'; cy.samples = samples; cy.use_denoising = True; cy.use_adaptive_sampling = True; cy.adaptive_threshold = 0.03; cy.max_bounces = 4; cy.diffuse_bounces = 2; cy.transparent_max_bounces = 4
     try: cy.denoiser = 'OPENIMAGEDENOISE'
     except TypeError: pass
@@ -204,19 +206,24 @@ def render(meshes, out, frame, size=1000, samples=24, view_tilt=0.0, shadow=True
     for k, m in enumerate(meshes):
         me = bpy.data.meshes.new(f'm{k}'); v, f = m['v'].astype(np.float32), m['f']; me.vertices.add(len(v)); me.vertices.foreach_set('co', v.ravel()); n = f.shape[1]; me.loops.add(len(f) * n); me.loops.foreach_set('vertex_index', f.astype(np.int32).ravel()); me.polygons.add(len(f)); me.polygons.foreach_set('loop_start', np.arange(0, len(f) * n, n, dtype=np.int32)); me.update(calc_edges=True); me.validate(clean_customdata=False)
         ca = me.color_attributes.new('col', 'FLOAT_COLOR', 'POINT'); ca.data.foreach_set('color', np.concatenate([np.clip(m['c'], 0, 1), np.ones((len(v), 1))], 1).astype(np.float32).ravel()); me.polygons.foreach_set('use_smooth', np.ones(len(me.polygons), dtype=bool))
-        o = bpy.data.objects.new(f'o{k}', me); sc.collection.objects.link(o); o.pass_index = ids.setdefault(m['tag'], len(ids) + 1)
+        o = bpy.data.objects.new(f'o{k}', me); sc.collection.objects.link(o); o.pass_index = ids.setdefault(m['tag'], len(ids) + 1); dyed = 'dye' in m
+        if dyed: da = me.attributes.new('dye', 'FLOAT', 'POINT'); da.data.foreach_set('value', np.broadcast_to(np.asarray(m['dye'], np.float32), len(v)).copy())
         mt = bpy.data.materials.new(f'mat{k}'); mt.use_nodes = True; nt = mt.node_tree; b = next(x for x in nt.nodes if x.type == 'BSDF_PRINCIPLED'); at = nt.nodes.new('ShaderNodeVertexColor'); at.layer_name = 'col'; nt.links.new(at.outputs['Color'], b.inputs['Base Color'])
         b.inputs['Roughness'].default_value = 1 - m.get('gloss', 0.25); b.inputs['Transmission Weight'].default_value = m.get('clear', 0.0); b.inputs['Specular IOR Level'].default_value = 0.35
         if m.get('sss'): b.inputs['Subsurface Weight'].default_value = 0.6; b.inputs['Subsurface Radius'].default_value = (m['sss'],) * 3; b.inputs['Subsurface Scale'].default_value = 1.0
+        if any('dye' in q for q in meshes):
+            av = nt.nodes.new('ShaderNodeOutputAOV'); av.aov_name = 'dye'
+            if dyed: rd = nt.nodes.new('ShaderNodeAttribute'); rd.attribute_name = 'dye'; nt.links.new(rd.outputs['Fac'], av.inputs['Value'])
         me.materials.append(mt)
     if shadow:
-        bpy.ops.mesh.primitive_plane_add(size=400, location=(0, 0, 0)); g = bpy.context.object; g.is_shadow_catcher = True; g.pass_index = 0
+        bpy.ops.mesh.primitive_plane_add(size=400, location=(0, 0, 0), rotation=(math.radians(table - 90) if table is not None else 0, 0, 0)); g = bpy.context.object; g.is_shadow_catcher = True; g.pass_index = 0
     cam = bpy.data.cameras.new('c'); cam.type = 'ORTHO'; cam.ortho_scale = frame[2] * max(1, frame[3]); cam.clip_end = 1000; co = bpy.data.objects.new('c', cam); sc.collection.objects.link(co); sc.camera = co; a = math.radians(view_tilt); co.location = (frame[0], frame[1] - 200 * math.sin(a), 200 * math.cos(a)); co.rotation_euler = (a, 0, 0)
     ext = frame[2]
     for loc, e, sz in (((-0.9, 0.95, 1.25), 1.0, 0.55), ((1.2, -0.3, 1.2), 0.16, 1.4)):
         l = bpy.data.lights.new('l', 'AREA'); l.energy = e * 34 * ext * ext; l.size = sz * ext; lo = bpy.data.objects.new('l', l); sc.collection.objects.link(lo); lo.location = np.array(loc) * ext * 1.5 + np.array([frame[0], frame[1], 0]); d = np.array([frame[0], frame[1], 0]) - np.array(lo.location); from mathutils import Vector; lo.rotation_euler = Vector(d).to_track_quat('-Z', 'Y').to_euler()
     w = bpy.data.worlds.new('w'); sc.world = w; w.use_nodes = True; bg = next(x for x in w.node_tree.nodes if x.type == 'BACKGROUND'); bg.inputs[0].default_value = (1, 1, 1, 1); bg.inputs[1].default_value = 0.42
     vl = sc.view_layers[0]; vl.use_pass_normal = True; vl.use_pass_diffuse_color = True; vl.use_pass_object_index = True; vl.use_pass_z = True; vl.use_pass_ambient_occlusion = True
+    if any('dye' in q for q in meshes): q = vl.aovs.add(); q.name = 'dye'; q.type = 'VALUE'
     tmp = tempfile.mktemp(suffix='.exr'); im = sc.render.image_settings
     try: im.media_type = 'MULTI_LAYER_IMAGE'
     except (AttributeError, TypeError): pass
@@ -264,5 +271,6 @@ def maps(P, out, tilt, ids, ink):
     Image.fromarray(np.dstack([u8(col), u8(A2)])).save(out + '.wash.webp', quality=88, method=6, exact=True)
     Image.fromarray(np.dstack([u8(nx * 0.5 + 0.5), u8(ny * 0.5 + 0.5), u8(np.where(body > 0, tone, 1 - shade))])).save(out + '.relief.webp', quality=90, method=6)
     Image.fromarray(u8(line)).save(out + '.line.webp', quality=82, method=6)
+    if 'dye' in key: Image.fromarray(u8(gaussian_filter(list(key['dye'].values())[0] * body, 0.5))).save(out + '.tint.webp', quality=86, method=6)
     prev = srgb(np.clip(alb, 0, 1)) * np.clip(tone * 1.2, 0, 1.1)[..., None]; pap = np.array([0.93, 0.915, 0.87]); prev = prev * A2[..., None] + pap * (1 - A2[..., None]) * (1 - shade[..., None] * 0.55); prev = prev * (1 - line[..., None] * 0.7); Image.fromarray(u8(prev)).save(out + '.preview.png')
     json.dump({'tags': ids, 'w': A.shape[1], 'h': A.shape[0]}, open(out + '.json', 'w'))

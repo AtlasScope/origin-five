@@ -23,7 +23,6 @@
 .pin.top5.on i { left: -15px; top: -15px; width: 30px; height: 30px; font-size: 16px }
 .pin:focus-visible { outline: 0 }
 .pin:focus-visible i { outline: 3px solid var(--ink); outline-offset: 5px }
-.flat-note { position: absolute; inset: auto var(--pad) 12px }
 
 .strip { position: absolute; z-index: 6; inset: auto 0 12px 0; display: flex; overflow-x: auto; scroll-snap-type: x mandatory; overscroll-behavior-x: contain; scrollbar-width: none; padding: 0 7vw }
 .strip::-webkit-scrollbar { display: none }
@@ -57,10 +56,13 @@
   .cabinet ul { grid-template-columns: repeat(3, 1fr); gap: 40px 28px }
 }
 @media (min-width: 620px) and (max-height: 520px) {
-  .atlas { display: grid; grid-template-columns: 44vw 1fr; grid-template-rows: auto 1fr; min-height: 0; height: calc(100svh - 45px - var(--bar) - var(--bottom)) }
-  .atlas .globe { grid-column: 2; grid-row: 1 / 3; margin: -40px 0 0; min-height: 0 }
-  .atlas-say h1 { font-size: 31px }
-  .strip { bottom: 10px }
+  .atlas { display: grid; grid-template-columns: 44vw 1fr; grid-template-rows: auto 1fr; min-height: 0; height: calc(100svh - 44px) }
+  .atlas .globe { grid-column: 2; grid-row: 1 / 3; margin: 0; min-height: 0 }
+  .atlas-say { gap: 9px } .atlas-say h1 { font-size: 29px } .atlas-say p { display: none }
+  .strip { bottom: calc(8px + var(--bottom)) }
+}
+@media (min-width: 620px) and (max-width: 740px) and (max-height: 520px) {
+  .card-hook { display: none }
 }
 
 /* Desk */

@@ -1,5 +1,6 @@
-import { useEffect, useRef, useState, type KeyboardEvent, type PointerEvent } from 'react'
+import { useEffect, useRef, type KeyboardEvent, type PointerEvent } from 'react'
 import { GlobeGL, project, type Cell, type Regions, type View } from './globe'
+import { loadLand, woodcut } from './woodcut'
 import { dpr, reducedMotion, useSize } from '../ui/useSize'
 
 export type Pin = { id: string; name: string; home: [number, number]; tint: string; rank: number | null; held: boolean }
@@ -21,10 +22,9 @@ export function Globe({ pins, focus, onFocus, onOpen, frame, start, tilt = 0.72,
   pins: Pin[]; focus: string; onFocus?: (id: string, by: 'globe' | 'key') => void; onOpen?: (id: string) => void
   frame: Frame; start?: [lat: number, lon: number]; tilt?: number; still?: boolean; sheets?: boolean; label: string
 }) {
-  const box = useRef<HTMLDivElement>(null), cv = useRef<HTMLCanvasElement>(null), marks = useRef(new Map<string, HTMLButtonElement>()), size = useSize(box)
-  const [flat, setFlat] = useState(false)
-  const world = useRef<{ gl: GlobeGL | null; geo: Geo | null; view: View; fly: { a: [number, number]; b: [number, number]; t0: number; ms: number } | null; v: number; drag: { x: number; y: number; t: number; moved: number } | null; range: { id: string; on: number; want: string; since: number }; raf: number; last: number; slow: number; scale: number }>(null!)
-  world.current ??= { gl: null, geo: null, view: { lon: start?.[1] ?? 20, lat: start?.[0] ?? 12, r: 100, x: 0, y: 0 }, fly: null, v: 0, drag: null, range: { id: '', on: 0, want: '', since: 0 }, raf: 0, last: 0, slow: 0, scale: 1 }
+  const box = useRef<HTMLDivElement>(null), cv = useRef<HTMLCanvasElement | null>(null), marks = useRef(new Map<string, HTMLButtonElement>()), size = useSize(box)
+  const world = useRef<{ gl: GlobeGL | null; /** Set only when WebGL is missing. */ land: Uint8Array | null; geo: Geo | null; view: View; fly: { a: [number, number]; b: [number, number]; t0: number; ms: number } | null; v: number; drag: { x: number; y: number; t: number; moved: number } | null; range: { id: string; on: number; want: string; since: number }; raf: number; last: number; slow: number; scale: number }>(null!)
+  world.current ??= { gl: null, land: null, geo: null, view: { lon: start?.[1] ?? 20, lat: start?.[0] ?? 12, r: 100, x: 0, y: 0 }, fly: null, v: 0, drag: null, range: { id: '', on: 0, want: '', since: 0 }, raf: 0, last: 0, slow: 0, scale: 1 }
   const latest = useRef({ pins, focus, onFocus, sheets }); latest.current = { pins, focus, onFocus, sheets }
 
   const place = () => {
@@ -61,21 +61,23 @@ export function Globe({ pins, focus, onFocus, onOpen, frame, start, tilt = 0.72,
     if (busy) wake()
   }
   const paint = (moving: boolean) => {
-    const s = world.current, c = cv.current; if (!s.gl?.ready || !c) return
+    const s = world.current, c = cv.current; if (!c || (!s.gl?.ready && !s.land)) return
     const w = c.clientWidth, h = c.clientHeight, d = moving ? Math.min(dpr(2.5), 2.5) * s.scale : dpr(3), W = Math.round(w * d), H = Math.round(h * d)
     if (c.width !== W || c.height !== H) { c.width = W; c.height = H }
-    s.gl.draw(s.view, { dpr: d, range: s.range.on, dots: latest.current.sheets ? s.range.on : 0 })
+    if (s.land) { const g = s.geo?.ranges[s.range.want], p = latest.current.pins.find((x) => x.id === s.range.want); woodcut(c.getContext('2d')!, d, s.view, s.land, g && p && s.geo ? { regions: s.geo.regions, native: g.native, introduced: g.introduced, tint: p.tint } : undefined) }
+    else s.gl!.draw(s.view, { dpr: d, range: s.range.on, dots: latest.current.sheets ? s.range.on : 0 })
   }
   const wake = () => { const s = world.current; if (!s.raf) s.raf = requestAnimationFrame(tick) }
 
   useEffect(() => {
-    let live = true
-    try { world.current.gl = new GlobeGL(cv.current!) } catch { setFlat(true); return }
-    const lost = (e: Event) => { e.preventDefault(); setFlat(true) }
-    cv.current!.addEventListener('webglcontextlost', lost)
-    Promise.all([loadGeo(), world.current.gl.load()]).then(([g]) => { if (live) { world.current.geo = g; box.current?.setAttribute('data-ready', ''); wake() } }).catch(() => live && setFlat(true))
-    return () => { live = false; cancelAnimationFrame(world.current.raf); world.current.raf = 0 }
-  }, [])
+    const s = world.current, host = box.current!; let live = true
+    // The canvas is made here, not in the markup, because a canvas that has lost WebGL can never draw again.
+    const canvas = () => { cv.current?.remove(); const c = document.createElement('canvas'); c.setAttribute('aria-hidden', 'true'); host.prepend(c); return (cv.current = c) }
+    const byHand = () => { s.gl = null; canvas(); void Promise.all([loadLand(), loadGeo()]).then(([l, g]) => { if (live) { s.land = l; s.geo = g; host.setAttribute('data-ready', ''); wake() } }).catch(() => {}) }
+    const c = canvas(), lost = (e: Event) => { e.preventDefault(); if (live) byHand() }
+    try { s.gl = new GlobeGL(c); c.addEventListener('webglcontextlost', lost); Promise.all([loadGeo(), s.gl.load()]).then(([g]) => { if (live) { s.geo = g; host.setAttribute('data-ready', ''); wake() } }).catch(() => live && byHand()) } catch { byHand() }
+    return () => { live = false; cancelAnimationFrame(s.raf); s.raf = 0; c.removeEventListener('webglcontextlost', lost); s.gl?.gl.getExtension('WEBGL_lose_context')?.loseContext(); s.gl = null; s.land = null; s.range = { ...s.range, id: '', on: 0 }; cv.current?.remove(); cv.current = null; host.removeAttribute('data-ready') }
+  }, []) // eslint-disable-line
   useEffect(() => { if (!size) return; Object.assign(world.current.view, frame(size.w, size.h)); wake() }, [size?.w, size?.h, frame])
   useEffect(() => {
     const s = world.current, p = pins.find((x) => x.id === focus); if (!p) return
@@ -108,9 +110,7 @@ export function Globe({ pins, focus, onFocus, onOpen, frame, start, tilt = 0.72,
     e.preventDefault(); const next = pins[(i + step + pins.length) % pins.length]; onFocus?.(next.id, 'key'); requestAnimationFrame(() => marks.current.get(next.id)?.focus({ preventScroll: true }))
   }
   return (
-    <div ref={box} className={`globe${still ? ' still' : ''}${flat ? ' is-flat' : ''}`} role="group" aria-label={label} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onKeyDown={key}>
-      <canvas ref={cv} aria-hidden="true" />
-      {flat && <p className="small flat-note">The globe needs WebGL2, which this browser has switched off. Every plant is listed below.</p>}
+    <div ref={box} className={`globe${still ? ' still' : ''}`} role="group" aria-label={label} onPointerDown={down} onPointerMove={move} onPointerUp={up} onPointerCancel={up} onKeyDown={key}>
       {pins.map((p) => (
         <button key={p.id} ref={(el) => { if (el) marks.current.set(p.id, el); else marks.current.delete(p.id) }} className={`pin${p.id === focus ? ' on' : ''}${p.rank && p.rank <= 5 && !p.held ? ' top5' : ''}${p.held ? ' held' : ''}`}
           tabIndex={p.id === focus ? 0 : -1} aria-label={`${p.name}${p.rank && !p.held ? `, ranked ${p.rank}` : p.held ? ', held at the food-use gate' : ''}`} onClick={(e) => { if (e.detail === 0) onOpen?.(p.id) }}>

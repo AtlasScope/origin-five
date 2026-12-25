@@ -129,9 +129,9 @@ def cut_face():
     def strands(x, y):  # faint vessels running out from the seeds toward the skin
         q = np.stack([x, y, 0 * x], -1); r, a = np.hypot(x * 0.82, y), np.arctan2(y, x * 0.82); w = (a * 11 + 1.3 * noise(q, 0.6, 3)) / math.pi; j = np.round(w); h = (j * 0.618) % 1; return np.exp(-((w - j) / 0.045) ** 2) * smooth(1.9 + h * 0.5, 2.9 + h * 0.4, r) * smooth(4.5 - h * 1.1, 3.0, r) * (0.35 + 0.65 * h)
     def height(x, y, d):
-        q = np.stack([x, y, 0 * x], -1); b = bed(x, y); return knife(x, y) + 0.05 * smooth(0, 0.25, d) + 0.045 * fbm(q, 0.30, 2, 5) + 0.005 * noise(q, 2.6, 6) + 0.003 * noise(q, 8, 7) - 0.62 * smooth(0.14, -0.10, b) + 0.06 * np.exp(-((b - 0.26) / 0.16) ** 2) - 0.014 * strands(x, y)
+        q = np.stack([x, y, 0 * x], -1); b = bed(x, y); return knife(x, y) + 0.05 * smooth(0, 0.25, d) + 0.045 * fbm(q, 0.30, 2, 5) + 0.005 * noise(q, 2.6, 6) + 0.003 * noise(q, 8, 7) - 0.62 * smooth(0.14, -0.10, b) + 0.06 * np.exp(-((b - 0.26) / 0.16) ** 2) - 0.008 * strands(x, y)
     def color(x, y, d):
-        q = np.stack([x, y, 0 * x], -1); b = bed(x, y); c = mix(dye('#f6bf3f'), dye('#e79f2e'), clamp(0.40 + 1.2 * fbm(q, 0.33, 4, 2) + 0.30 * noise(q, 3.4, 4) + 0.15 * noise(q, 8, 5))); c = mix(c, dye('#f7d271'), 0.75 * smooth(0.75, 0.10, b)); c = mix(c, dye('#fae0a0'), 0.60 * strands(x, y)); c = mix(c, dye('#f4e6b4'), 0.85 * smooth(0.16, 0.07, b)); c = mix(c, dye('#b98a44'), smooth(0.05, -0.12, b))
+        q = np.stack([x, y, 0 * x], -1); b = bed(x, y); c = mix(dye('#f6bf3f'), dye('#e79f2e'), clamp(0.40 + 1.2 * fbm(q, 0.33, 4, 2) + 0.30 * noise(q, 3.4, 4) + 0.15 * noise(q, 8, 5))); c = mix(c, dye('#f7d271'), 0.75 * smooth(0.75, 0.10, b)); c = mix(c, dye('#fae0a0'), 0.38 * strands(x, y)); c = mix(c, dye('#f4e6b4'), 0.85 * smooth(0.16, 0.07, b)); c = mix(c, dye('#b98a44'), smooth(0.05, -0.12, b))
         c = mix(c, dye('#dcc650'), 0.8 * smooth(0.42, 0.16, d)); c = mix(c, dye('#98994a'), smooth(0.17, 0.09, d)); return mix(c, dye('#6f6a30'), smooth(0.07, 0.03, d))
     return [sheet(rim, height, color, 0.034, 'cut', gloss=0.10)] + [seed(**s) for s in SEEDS]
 

@@ -19,12 +19,9 @@ def profile(ph):
 def dent(x, r, a): return 1 - 0.020 * np.exp(-(((a - 4.9 + math.pi) % TAU - math.pi) * np.maximum(r, 0.05) / 0.085) ** 2) * smooth(0.05, 0.4, r) - 0.028 * np.cos(2 * (a - 4.9))
 
 
-DOTS = np.random.default_rng(17)
-
-
 class Fruit:
     def __init__(s, c, up, pitch, roll, k, warm=0.0):
-        s.c, s.k, s.R, s.warm = np.array(c, float), k, rot(-0.0, 0, up) @ rot(0, -pitch, 0) @ rot(roll, 0, 0), warm
+        s.c, s.k, s.R, s.warm = np.array(c, float), k, rot(0, 0, up) @ rot(0, -pitch, 0) @ rot(roll, 0, 0), warm
 
     def tint(s, x, r, a, P):
         """Translucent red: deep where the skin turns to the light, glowing where the light leaves the fruit."""
@@ -118,7 +115,7 @@ def cherry_leaf(L, W, k, veins=9, teeth=21, fold=0.24):
     def fn(U, V):
         s = V * 2 - 1; w = np.abs(s); sg = np.sign(s) + (s == 0); t = U; tm = t - 0.105 * np.sin(math.pi * t) ** 0.9; tb = t + 0.085 * np.sin(math.pi * t) ** 0.9; half = W / 2 * OVAL(tb) * (1 + 0.035 * sg * np.sin(3 * t + k) + 0.018 * np.sin(9 * t + 2 * k + sg)); xm, xb = tm * L, tb * L
         p = (t * (1 - 0.06 * t) * teeth + 0.31 * (sg > 0)); f = p % 1; big = np.where(f < 0.80, (f / 0.80) ** 1.2, ((1 - f) / 0.20)); g = (p * 3) % 1; small = np.where(g < 0.74, (g / 0.74) ** 1.2, ((1 - g) / 0.26)); tooth = (0.078 * big + 0.030 * small) * smooth(0.02, 0.10, t) * smooth(1.0, 0.93, t) * (0.70 + 0.30 * OVAL(tb)); near = smooth(0.80, 1.0, w) ** 1.6
-        x = xm + (xb - xm) * w ** 1.18 + 0.75 * tooth * near; y = sg * (half * w + tooth * near); q = t * veins + 0.42 * (sg > 0); fr = np.abs((q + 0.5) % 1 - 0.5) * 2 * half * 0 + np.abs((q + 0.5) % 1 - 0.5); gap = L / veins; d = fr * gap; vein = np.exp(-(d / (0.030 * (1.25 - 0.75 * w))) ** 2) * smooth(1.0, 0.90, w) * smooth(0.02, 0.10, t); mid = np.exp(-(half * w / (0.050 * (1.15 - 0.75 * t))) ** 2)
+        x = xm + (xb - xm) * w ** 1.18 + 0.75 * tooth * near; y = sg * (half * w + tooth * near); q = t * veins + 0.42 * (sg > 0); fr = np.abs((q + 0.5) % 1 - 0.5); gap = L / veins; d = fr * gap; vein = np.exp(-(d / (0.030 * (1.25 - 0.75 * w))) ** 2) * smooth(1.0, 0.90, w) * smooth(0.02, 0.10, t); mid = np.exp(-(half * w / (0.050 * (1.15 - 0.75 * t))) ** 2)
         lad = (w * half / 0.115 + 1.1 * noise(np.stack([x * 1.6, y * 1.6, 0 * x + k], -1), 1.0, 3)); tert = np.exp(-((np.abs((lad + 0.5) % 1 - 0.5)) / 0.13) ** 2) * smooth(0.0, 0.12, d) * smooth(1.0, 0.92, w) * smooth(0.02, 0.12, w)
         fn.vein, fn.mid, fn.tert, fn.w, fn.t, fn.tip = vein, mid, tert, w, t, big * (f > 0.5) * smooth(0.955, 1.0, w); puff = np.sqrt(clamp(d / (0.5 * gap))) * smooth(0, 0.12, w) * smooth(1.02, 0.85, w)
         z = fold * np.abs(y) ** 1.1 + 0.052 * puff - 0.012 * vein - 0.030 * mid - 0.007 * tert + 0.055 * w ** 3 * np.sin(t * 15 + 2 * k + sg) + 0.05 * noise(np.stack([x, y, 0 * x + k], -1), 0.8, 5); return x, y, z

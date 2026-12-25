@@ -83,3 +83,4 @@
   .detail { padding-left: 172px }
 }
 @media (hover: hover) { .row > button:hover .row-name { text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: 0.16em } .held a:hover b { text-decoration: underline; text-decoration-thickness: 1px } }
+@media (min-width: 620px) and (max-height: 520px) { .ranking h1 { font-size: 31px } }

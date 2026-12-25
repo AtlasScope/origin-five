@@ -32,13 +32,13 @@ def scar_field(x, a, r):
     return g, lip
 
 
-def skin(x, a, r):
-    Q = np.stack([x * np.ones_like(a), r * np.cos(a), r * np.sin(a)], -1); g, lip = scar_field(x, a, r); ring = noise(np.stack([x * 5.5, 1.1 * np.cos(a), 1.1 * np.sin(a)], -1), 1.0, 2)
+def skin(x, a, r, sf=None):
+    Q = np.stack([x * np.ones_like(a), r * np.cos(a), r * np.sin(a)], -1); g, lip = scar_field(x, a, r) if sf is None else sf; ring = noise(np.stack([x * 5.5, 1.1 * np.cos(a), 1.1 * np.sin(a)], -1), 1.0, 2)
     waist = noise(np.stack([x * 1.15, 0.5 * np.cos(a), 0.5 * np.sin(a)], -1), 1.0, 11); return np.minimum(r, 1) * (0.085 * fbm(Q, 0.42, 3, 5) + 0.055 * waist + 0.018 * ring + 0.030 * np.cos(a * 4 + 0.6 + 0.25 * x)) - 0.062 * g + 0.034 * lip
 
 
-def skin_color(x, a, r, P):
-    g, lip = scar_field(x, a, r); m = fbm(P, 0.55, 4, 9); st = noise(np.stack([x * 0.7, 5 * np.cos(a), 5 * np.sin(a)], -1), 1.0, 4)
+def skin_color(x, a, r, P, sf):
+    g, lip = sf; m = fbm(P, 0.55, 4, 9); st = noise(np.stack([x * 0.7, 5 * np.cos(a), 5 * np.sin(a)], -1), 1.0, 4)
     c = mix('#38203b', '#5a324e', clamp(0.30 + 1.05 * m + 0.38 * st)); c = mix(c, '#2d1a32', clamp(0.60 * smooth(0.10, 0.75, noise(P, 1.5, 6))))
     c = mix(c, '#6d5a3c', 0.75 * smooth(0.95, 0.0, x) * clamp(0.75 + 0.8 * m)); c = mix(c, '#7b5348', 0.55 * smooth(14.5, 18, x)); c = mix(c, '#c39c8d', 0.80 * lip); return mix(c, '#24141f', 0.80 * g)
 
@@ -48,8 +48,8 @@ def ends(x): return smooth(-0.16, 0.5, x) * smooth(18.3, 17.2, x)
 
 def root(cut=False, nu=620, nv=420):
     def fn(U, V):
-        a = math.pi + V * math.pi if cut else V * TAU; x, r = FX(U), np.maximum(FR(U), 0); fn.x, fn.a, fn.r = x, a, r; q = np.maximum(r + skin(x, a, r) * ends(x), 0); return x, q * np.cos(a) + bow(x), q * np.sin(a)
-    return surface(fn, nu, nv // 2 if cut else nv, lambda U, V, P: skin_color(fn.x, fn.a, fn.r, P), close_v=not cut, tag='root', gloss=0.14)
+        a = math.pi + V * math.pi if cut else V * TAU; x, r = FX(U), np.maximum(FR(U), 0); fn.x, fn.a, fn.r, fn.sf = x, a, r, scar_field(x, a, r); q = np.maximum(r + skin(x, a, r, fn.sf) * ends(x), 0); return x, q * np.cos(a) + bow(x), q * np.sin(a)
+    return surface(fn, nu, nv // 2 if cut else nv, lambda U, V, P: skin_color(fn.x, fn.a, fn.r, P, fn.sf), close_v=not cut, tag='root', gloss=0.14)
 
 
 # ---------------------------------------------------------------- leaves

@@ -23,7 +23,7 @@ export type ColorSeries = {
 }
 export type Mark = { grams: number; kind: 'rule' | 'panel' | 'trial' | 'process'; label: string; text: string; claims: string[] }
 /** How the finished product would look. `drawn` means nobody has measured or described it, so the color is ours. */
-export type Look = { hex?: string; pH?: number; word: string; basis: 'measured' | 'reported' | 'drawn'; text: string; claims: string[] }
+export type Look = { hex: string; /** Set when the hue was read off published measurements at this acidity. */ pH?: number; word: string; basis: 'measured' | 'reported' | 'drawn'; text: string; claims: string[] }
 export type BenchItem = { ids: string[]; /** Only an average was published, so the weak lots are unknown. */ mean: boolean; nutrient: string; what: string; unit: string; low: number; high: number; lowDV: number; highDV: number }
 export type BenchData = { items: BenchItem[]; marks: Mark[]; look: Look | null }
 export type Exhibit = {

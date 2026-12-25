@@ -34,7 +34,7 @@
   .pips i { width: 16px; height: 13px } .pips { gap: 3px }
   .shown { grid-template-columns: repeat(5, 1fr) } .shown li:first-child { grid-column: auto } .shown li:first-child .plate { width: 100% }
 }
-@media (min-width: 620px) and (max-height: 520px) { .cards { --row: 30px } .board-rows, .cards label { grid-template-rows: 36px repeat(8, var(--row)) } .pips { padding-bottom: 5px; height: 18px } .board-rows span + span { padding-bottom: 5px } }
+@media (min-width: 620px) and (max-height: 520px) { .draft h1 { font-size: 31px } .draft header p { max-width: none; font-size: 17px } .draft-act { padding: 6px var(--pad) calc(6px + var(--bottom)) } .cards { --row: 30px } .board-rows, .cards label { grid-template-rows: 36px repeat(8, var(--row)) } .pips { padding-bottom: 5px; height: 18px } .board-rows span + span { padding-bottom: 5px } }
 @media (min-width: 1000px) and (min-height: 521px) {
   .draft { max-width: 1180px; margin: 0 auto; padding-top: 3vh }
   .draft h1 { font-size: clamp(48px, 4.4vw, 66px) } .draft header p { font-size: 20px }

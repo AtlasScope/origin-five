@@ -4,9 +4,9 @@ from atelier import *
 from scipy.interpolate import PchipInterpolator, CubicSpline
 from scipy.spatial import cKDTree
 DETAIL = float(os.environ.get('ATELIER_DETAIL', 1))   # below 1 for quick proofs
-FRAME = (0.72, 0.12, 19.0, 1.09)
+FRAME = (0.72, -0.42, 19.0, 1.142)
 AZ, C0, ZC = 257, np.array([-2.35, -1.55]), 2.1        # local +x runs from the stalk to the calyx
-R0 = rot(0, 0, AZ); TILT_TIP = 20                      # the whole fruit nods toward the reader so the calyx mouth shows
+R0 = rot(0, 0, AZ); TILT_TIP = 17                      # the whole fruit nods toward the reader so the calyx mouth shows
 LIGHT = np.array([-0.9, 0.95, 1.25]); LIGHT /= np.linalg.norm(LIGHT); HALF = LIGHT + (0, 0, 1); HALF /= np.linalg.norm(HALF)
 n_ = lambda k: max(8, int(k * DETAIL))
 
@@ -168,5 +168,5 @@ def spill():
     return [drop([(4.75, -6.95, 0.95), (5.85, -6.65, 0.78), (4.05, -7.35, 0.62), (6.65, -6.95, 0.52), (5.1, -7.65, 0.55)], 1, 'juice', 0.13, 0.17)] + [drop([(x, y, r)], k + 2, f'juice{k}', 0.09, 0.16) for k, (x, y, r) in enumerate([(2.62, -7.15, 0.27), (3.02, -7.95, 0.14), (7.62, -6.15, 0.20), (7.25, -8.05, 0.16), (2.98, -6.42, 0.10)])]
 
 
-def whole(): R = R0 @ rot(0, -TILT_TIP, 0); return branch() + leaf() + spill() + [move(m, R, (*C0, ZC)) for m in [fruit()] + calyx()], FRAME
+def whole(): R = R0 @ rot(0, -TILT_TIP, 0); return branch() + leaf() + spill() + [move(m, R, (*C0, ZC - 0.4)) for m in [fruit()] + calyx()], FRAME          # set a little lower than the section to keep its shadow short
 def section(): return branch() + leaf() + spill() + [move(m, R0, (*C0, ZC)) for m in [cut_fruit(), fruit(math.pi, TAU, 220, 0.88, 0.03)] + calyx(True)], FRAME

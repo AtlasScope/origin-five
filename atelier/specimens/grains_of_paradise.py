@@ -125,7 +125,7 @@ def scatter():
         x, y = 3.15 + rng.normal() * 1.15, -3.25 + rng.normal() * 0.85; r = 0.178 + 0.030 * rng.random()
         if not (0.9 < x < 5.0 and -4.95 < y < -1.5) or (x - 0.45) * 0.839 - (y - 0.55) * 0.545 < 2.9: continue
         if all(np.hypot(x - a, y - b) > r + c + 0.10 for a, b, c in P): P.append((x, y, r))
-    for k, (x, y, r) in enumerate(P): c = k in (3, 11); r *= 0.86; out += loose((x, y, (0.10 if c else r * 0.86)), r * (1.06 if c else 1), 100 + k, c)
+    for k, (x, y, r) in enumerate(P): c = k in (2, 3); r *= 0.86; out += loose((x, y, (0.10 if c else r * 0.86)), r * (1.06 if c else 1), 100 + k, c)
     return out
 
 
@@ -146,7 +146,7 @@ def cut_pod():
     # husk: red skin, orange under it, then pale fibers
     fib = 0.7 * noise(np.stack([arc * 1.3, d * 24, 0 * d], -1), 1.0, 3) + 0.6 * noise(np.stack([arc * 2.6, d * 46, 0 * d], -1), 1.0, 12); c = mix('#f6e2bc', '#cf9a5e', clamp(0.34 + 1.15 * fib + 0.4 * noise(P, 5, 2))); c = mix(c, '#e88a4a', smooth(0.50, 0.12, t)); c = mix(c, '#fbf0dc', 0.65 * smooth(0.70, 0.95, t)); g, _, i = worley(np.stack([arc, d * 1.2, 0 * d], -1), 5.5, 6); c = mix(c, '#b9793f', 0.65 * smooth(0.24, 0.10, g) * (i > 0.45) * smooth(0.25, 0.4, t)); c = mix(c, skin_color(P, np.where(y > 0, 0.0, math.pi)), smooth(0.065, 0.040, d)); c = mix(c, '#c98a56', 0.5 * smooth(-0.035, 0.0, e)); z = 0.018 * fib - 0.045 * smooth(0.07, 0.0, d) - 0.03 * smooth(-0.05, 0.0, e)
     # pulp: white, stringy, wet, drawn out from the core toward each seed
-    core = np.exp(-(y / (0.10 + 0.03 * noise(P, 2.0, 3))) ** 2) * smooth(2.35, 1.7, np.abs(x + 0.2)); str_ = noise(np.stack([(x - 0.35 * np.abs(y)) * 7, y * 1.6, 0 * x], -1), 1.0, 11); pz = -0.055 + 0.04 * fbm(P, 2.2, 3, 7) + 0.018 * str_ + 0.05 * core; pc = mix('#fbf5e9', '#e9d9c4', clamp(0.35 + 0.9 * fbm(P, 2.4, 3, 9) + 0.35 * str_)); pc = mix(pc, '#f1d9a8', 0.55 * core); pc = mix(pc, '#eab79a', 0.45 * smooth(0.22, 0.0, e))
+    core = np.exp(-(y / (0.10 + 0.03 * noise(P, 2.0, 3))) ** 2) * smooth(2.35, 1.7, np.abs(x + 0.2)); str_ = noise(np.stack([(x - 0.35 * np.abs(y)) * 7, y * 1.6, 0 * x], -1), 1.0, 11); pz = -0.022 + 0.022 * fbm(P, 2.2, 3, 7) + 0.007 * str_ + 0.045 * core; pc = mix('#fbf5e9', '#e9d9c4', clamp(0.35 + 0.9 * fbm(P, 2.4, 3, 9) + 0.35 * str_)); pc = mix(pc, '#f1d9a8', 0.55 * core); pc = mix(pc, '#eab79a', 0.45 * smooth(0.22, 0.0, e))
     rng = np.random.default_rng(5); gx = np.linspace(-2.6, 2.24, 400); area = 2 * np.sum(np.maximum(ri(gx) - 0.30, 0)) * (gx[1] - gx[0]); n = int(area / 0.099); Q = []
     while len(Q) < n:
         a, b = rng.uniform(-2.35, 1.90), rng.uniform(-1.45, 1.45)
@@ -161,7 +161,7 @@ def cut_pod():
         if is_cut: lift, zz = lift + 0.02, np.minimum(zz, 0.075)
         zz = zz + lift; n = N[np.argmin(zi, 1)] @ R0.T; up = zz > top[m]; idx = np.nonzero(m); ii = (idx[0][up], idx[1][up]); top[ii] = zz[up]; hue[ii] = rng.random(); edge[ii] = np.exp(-((so[:, 1] - so[:, 0]) / 0.022))[up]; wart[ii] = w[up]; lit[ii] = (n @ LIGHT)[up]; flat = np.sort(H[-9:] - dx[:, None] * side[:, 0] - dy[:, None] * side[:, 1], 1)[:, 0] / r; rho[ii] = flat[up]; sliced[ii] = is_cut; tip[ii] = (np.exp(-(((dx - r * 0.55 * np.cos(k)) ** 2 + (dy - r * 0.55 * np.sin(k)) ** 2) / (0.05 ** 2))) * (k % 3 == 0))[up]
     for k, (a, b, r) in enumerate(S):                                           # pulp clinging to the flank of about half the seeds
-        if rng.random() < 0.5: w = rng.random() * TAU; px, py = a + 0.92 * r * np.cos(w), b + 0.92 * r * np.sin(w); m = (np.abs(x - px) < 0.3) & (np.abs(y - py) < 0.3); u_, v_ = (x[m] - px) * np.cos(w) + (y[m] - py) * np.sin(w), -(x[m] - px) * np.sin(w) + (y[m] - py) * np.cos(w); pz[m] += 0.15 * np.exp(-(u_ / 0.075) ** 2 - (v_ / 0.115) ** 2)
+        if rng.random() < 0.5: w = rng.random() * TAU; px, py = a + 0.92 * r * np.cos(w), b + 0.92 * r * np.sin(w); m = (np.abs(x - px) < 0.3) & (np.abs(y - py) < 0.3); u_, v_ = (x[m] - px) * np.cos(w) + (y[m] - py) * np.sin(w), -(x[m] - px) * np.sin(w) + (y[m] - py) * np.cos(w); pz[m] += 0.12 * np.exp(-(u_ / 0.075) ** 2 - (v_ / 0.115) ** 2)
     is_seed = (top > pz) & (e > 0); near = np.exp(-np.abs(top - pz) / 0.05) * (e > 0); sc = seed_color(P, hue, edge, wart, lit); sc = sc * np.array([0.80, 0.56, 0.50]); sc = mix(sc, '#ecd6a8', 0.7 * tip); sc = mix(sc, '#d99463', 0.34 * smooth(0.86, 0.98, lit)); inner = ramp(rho, [(0, '#6c2a18'), (0.20, '#8a3f22'), (0.25, '#e2cba2'), (0.36, '#f8f0de'), (1, '#fffaf0')]); inner = mix(inner, '#dcb878', 0.7 * smooth(0.80, 0.92, rho)); sc = np.where((sliced > 0)[..., None] & (rho > 0.02)[..., None], inner, sc)
     pc = mix(pc, '#b98468', 0.45 * near * ~is_seed); hN = np.stack([np.gradient(pz, axis=1), np.gradient(pz, axis=0)], -1); gl = smooth(0.30, 0.55, noise(np.stack([x * 3, y * 5, 0 * x], -1), 1.0, 29)); pc = mix(pc, '#ffffff', 0.7 * gl * (1 - near)); c = np.where((e > 0)[..., None], np.where(is_seed[..., None], sc, pc), c); z = np.where(e > 0, np.maximum(top, pz), z)
     return mesh(np.stack([x, y, z], -1), c, tag='cut', gloss=0.45, sss=0.03)

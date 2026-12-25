@@ -3,7 +3,6 @@ import { BRIEF } from '../data/index.ts'
 import type { Exhibit, Mark } from '../data/plant.ts'
 import { BY_ID } from '../data/roster.ts'
 import { brings, depth, fromTrack, needs, scaleFor, toTrack } from '../engine/bench.ts'
-import { hueAt, lch } from '../engine/color.ts'
 import type { BriefId } from '../engine/types.ts'
 import { Drink } from '../press/Drink'
 import { Cite } from '../ui/Cite'
@@ -32,7 +31,7 @@ function Serving({ x, brief }: { x: Exhibit; brief: BriefId }) {
   const [grams, setGrams] = useState(start ?? marks[0]?.grams ?? 1), track = useRef<HTMLDivElement>(null), drag = useRef(false), S = first
   useEffect(() => setGrams(start ?? marks[0]?.grams ?? 1), [start, marks])
   const limit = marks.filter((m) => m.kind === 'rule').map((m) => m.grams).sort((p, q) => q - p)[0], over = limit !== undefined && grams > limit + 1e-9
-  const here = [...steps].reverse().find((s) => s.grams <= grams + 1e-9), hex = look?.pH !== undefined && x.color ? lch(38, 52, hueAt(x.color.points, look.pH).hue) : look?.hex ?? BY_ID[x.id].tint
+  const here = [...steps].reverse().find((s) => s.grams <= grams + 1e-9), hex = look?.hex ?? BY_ID[x.id].tint
   const from = (e: PointerEvent) => { const r = track.current!.getBoundingClientRect(); let g = fromTrack((e.clientX - r.left) / r.width, S); const near = steps.find((s) => Math.abs(toTrack(s.grams, S) - toTrack(g, S)) < 0.022); if (near) g = near.grams; setGrams(g) }
   const rows = items.filter((i) => i.highDV > 0).map((i) => ({ i, v: brings(i, grams, start ?? 1), most: i.highDV * 1.6 })), top = Math.max(25, Math.min(100, Math.max(0, ...rows.map((r) => r.most))))
   const best = lead && brings(lead, grams, start ?? 1), part = (100 * grams) / B.grams

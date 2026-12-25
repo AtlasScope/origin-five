@@ -30,5 +30,5 @@ export function Drink({ brief, hex, depth, alt }: { brief: BriefId; hex: string;
     o.observe(box.current!); return () => { live = false; o.disconnect(); cancelAnimationFrame(q.raf); q.raf = 0 }
   }, [name, round]) // eslint-disable-line
   useEffect(() => { wake() }, [hex, depth, size?.w]) // eslint-disable-line
-  return <div ref={box} className="plate drink" style={{ aspectRatio: `${info.w} / ${info.h}` }} role="img" aria-label={alt}>{failed ? <FlatPlate name={name} info={info} /> : <canvas ref={cv} />}</div>
+  return <div ref={box} className="plate drink" style={{ aspectRatio: `${info.w} / ${info.h}` }} role="img" aria-label={alt}>{failed ? <FlatPlate name={name} info={info} dye={{ hex, depth }} /> : <canvas ref={cv} />}</div>
 }
