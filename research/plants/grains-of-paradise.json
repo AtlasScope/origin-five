@@ -15,12 +15,13 @@
   ]
  },
  "summary": {
-  "text": "A West African seed in the ginger family, pungent like a mild chili. The heat comes from 6-paradol, 6-gingerol and 6-shogaol, which switch on TRPV1, the receptor capsaicin uses. The FDA spice list covers the ground seed. The thermogenic trials behind its reputation used concentrated extract, and the one US trial of 40 mg found nothing.",
+  "text": "A West African seed in the ginger family, pungent and aromatic. The heat comes from 6-paradol, 6-gingerol and 6-shogaol, which open TRPV1, the receptor capsaicin uses. The FDA spice list covers the ground seed. Every trial behind it used concentrated extract, and the one US trial mixed 40 mg with another supplement and found no change in body fat.",
   "claims": [
    "tox-plant",
    "shim-trpv1",
    "cfr-list",
    "sug14-design",
+   "allen-n",
    "allen-null"
   ]
  },
@@ -600,13 +601,13 @@
     ]
    },
    {
-    "text": "In a Nigerian milk candy, tasters gave the alligator pepper version 6.70 of 9 for taste, 8.00 for flavour and 7.60 for general acceptability, against 6.20, 6.10 and 6.70 for the plain candy. The spice weight per candy is not given.",
+    "text": "In a Nigerian milk candy, tasters gave the alligator pepper version 6.70 of 9 for taste, 8.00 for flavour and 7.60 for general acceptability, against 6.20, 6.10 and 6.70 for the plain candy. By the table's own letters the taste gap is not significant.",
     "subject": "finished serving",
     "level": "sensory",
     "claims": [
      "candy-sensory",
      "candy-control",
-     "candy-form"
+     "candy-letters"
     ]
    }
   ],
@@ -772,10 +773,12 @@
    "duration": "12 weeks",
    "outcome": "Body fat percentage and visceral fat area by DEXA",
    "result": "favorable",
-   "text": "Body fat fell 4.2 percentage points against 0.8 on placebo, and visceral fat area fell 18.3 cm2 against 2.1. The authors say the effects cannot be pinned on 6-paradol because the product is a mixture. Only the abstract was readable.",
+   "text": "Body fat fell 4.2 points against 0.8 on placebo, visceral fat area 18.3 cm2 against 2.1. Lean mass was better kept than on placebo, the opposite of the 2022 trial of the same extract and dose. The authors say a mixture cannot be credited to 6-paradol. Abstract only.",
    "claims": [
     "shim-design",
     "shim-result",
+    "shim-lean",
+    "afp-lean",
     "shim-caveat"
    ]
   },
@@ -938,6 +941,26 @@
     "ghana-misid",
     "van-dna"
    ]
+  },
+  {
+   "topic": "Lean mass in the 12 week trials",
+   "severity": "watch",
+   "text": "In the Indian trial of 500 mg a day, lean mass fell 1.14 kg on the extract and rose 0.81 kg on placebo, and the difference was significant. A 2026 report on the same extract at the same dose says the opposite, that lean mass was better kept than on placebo. Both cannot be right.",
+   "claims": [
+    "afp-lean",
+    "afp-lean-tab",
+    "shim-lean"
+   ]
+  },
+  {
+   "topic": "Metals in market material",
+   "severity": "watch",
+   "text": "Ten herbal plants from a Nigerian market were tested for metals. This seed was one of five whose lead risk index for children came out above 1, though the paper puts lead within its reference for most plants. Herbal doses dwarf a seasoning dose. Ask for a metals report.",
+   "claims": [
+    "pb-what",
+    "pb-hri",
+    "pb-mri"
+   ]
   }
  ],
  "regulatory": [
@@ -1028,12 +1051,12 @@
    ]
   },
   {
-   "text": "The wild stands are the worry, not the market. It grows wild in the coastal forest zone from Senegal to Cameroon, and a Ghanaian team warns that forest loss and climate change threaten it there.",
+   "text": "The wild stands are the worry, not the market. Kew puts the native range in west tropical Africa to Angola. A Ghanaian team, citing a 1977 paper, places it from Senegal to Cameroon and warns that forest loss threatens it in the wild.",
    "claims": [
-    "ghana-threat",
-    "ghana-wild",
+    "kew-range",
     "ghana-zone",
-    "kew-range"
+    "ghana-wild",
+    "ghana-threat"
    ]
   },
   {
@@ -1074,10 +1097,11 @@
    },
    "function": {
     "grade": "C",
-    "text": "Heat without capsaicin. The pungent compounds open TRPV1, and a 2025 extract activated that channel in cells by 41 to 120%. Aroma comes from an oil that is half α-humulene and a quarter β-caryophyllene, which reads woody and hop-like. No drink has been tested.",
+    "text": "Heat without capsaicin. The pungent compounds open TRPV1, and a 2025 extract drove that channel in cells to 41 to 120% of the response to 1 µM capsaicin. Aroma comes from an oil that is half α-humulene and a quarter β-caryophyllene, woody and hop-like. No drink has been tested.",
     "claims": [
      "shim-trpv1",
      "van-trpv1",
+     "van-trpv1-ref",
      "pep-eo"
     ]
    },
@@ -1101,12 +1125,12 @@
     ]
    },
    "objection": {
-    "text": "You cannot connect the spice to the science. Trials used 30 to 500 mg of concentrated extract, and the two published analyses of the seed extract differ on 6-paradol by more than a hundredfold, so nobody can say what 0.2 g of seed delivers.",
+    "text": "You cannot connect the spice to the science. The fat loss trial gave two 250 mg capsules a day, 5 mg of 6-paradol each. The one weight measurement of a seed extract is 1.2 mg per gram, and the extract is 2% of the seed, so 0.2 g of seed falls far short.",
     "claims": [
-     "tox-peaks",
+     "afp-design",
+     "afp-cap",
      "cox-mgg",
-     "sug14-design",
-     "afp-design"
+     "tox-yield"
     ]
    },
    "alternative": "Ginger carries the same gingerol and shogaol chemistry, sits in the same FDA spice table, and already has a long record in carbonated drinks. Black pepper or capsicum oleoresin give heat more cheaply.",
@@ -1123,10 +1147,12 @@
    },
    "function": {
     "grade": "C",
-    "text": "A pungent note that fruit does not supply. The nearest published food is a milk candy: tasters scored the alligator pepper version 6.70 of 9 for taste and 8.00 for flavour, above the plain candy at 6.20 and 6.10. That is a sweet dairy base, not a fruit smoothie.",
+    "text": "A pungent note that fruit does not supply. In the nearest published food, a milk candy, the alligator pepper version scored 8.00 of 9 for flavour against 6.10 for plain, but the taste gap, 6.70 against 6.20, is not significant. Ginger in the same panel scored 7.00 for taste and 8.00 for flavour.",
     "claims": [
      "candy-sensory",
      "candy-control",
+     "candy-letters",
+     "candy-ginger",
      "candy-accept"
     ]
    },
@@ -1154,7 +1180,7 @@
      "candy-sensory"
     ]
    },
-   "alternative": "Ginger again, which smoothie drinkers already expect, or cinnamon for warmth without pungency.",
+   "alternative": "Ginger again, which smoothie drinkers expect and which matched this seed in the one published panel, or cinnamon for warmth without pungency.",
    "pilot": "At 0.15 g per 240 mL, where does a US consumer panel place the pungency: pleasant warmth, or too hot for a fruit smoothie?"
   },
   "snack": {
@@ -1210,7 +1236,7 @@
  },
  "unknowns": [
   {
-   "text": "How much 6-paradol a gram of seed holds. One paper puts the extract at 30.5% paradol by peak area, another from the same laboratory at 1.2 mg/g, which differ by more than a hundredfold.",
+   "text": "How much 6-paradol a gram of seed holds. One paper gives 30.5% of the extract peak area at 254 nm, another from the same laboratory 1.2 mg/g. A peak area share is not a weight.",
    "settle": "A quantitative assay of ground seed against a certified 6-paradol standard, reported per gram of seed, on several lots."
   },
   {
@@ -1236,13 +1262,17 @@
   {
    "text": "Whether the single rat pregnancy finding is real. One small study reported no litters after one 50 mg feed dose in early pregnancy.",
    "settle": "A reproductive toxicity study to a standard guideline, with defined doses and litter counts."
+  },
+  {
+   "text": "Whether the two trials of the AfperFit extract are independent. Both ran 12 weeks at 500 mg a day with 70 people randomized, one in India, one in Korea, and they disagree on lean mass.",
+   "settle": "The 2026 full text and its trial registration, set against the Indian trial's registration, to see whether one dataset was published twice."
   }
  ],
  "searches": [
   "PubMed: Aframomum melegueta (93 records)",
   "PubMed: grains of paradise (35 records)",
   "PubMed: (\"Aframomum melegueta\" OR \"grains of paradise\" OR \"alligator pepper\" OR \"6-paradol\") AND (randomized OR randomised OR placebo OR crossover OR volunteers OR \"healthy men\" OR \"healthy adults\")",
-  "PubMed: grains of paradise AND energy expenditure (6 records, four of them human trials)",
+  "PubMed: grains of paradise AND energy expenditure (6 records, five of them human trials)",
   "PubMed: Aframomum melegueta AND (gingerol OR paradol OR shogaol) AND (content OR quantification OR HPLC) (6 records)",
   "PubMed: (paradol OR gingerol) AND (solubility OR stability OR degradation OR thermal)",
   "PubMed: pungency AND (gingerol OR paradol OR shogaol) AND threshold (2 records, neither gives a threshold)",
@@ -1412,14 +1442,14 @@
   },
   "afp-ee-tab": {
    "source": "s-sudeep22",
-   "quote": "Change (Visit 3-Visit 1) | 209.37±209.74 | −196.00",
-   "at": "Table 2, energy expenditure kcal/day",
+   "quote": "Change (Visit 3-Visit 1) | 209.37±209.74",
+   "at": "Table 2, energy expenditure kcal/day, AfperFit change",
    "level": "human"
   },
   "afp-vfa-tab": {
    "source": "s-sudeep22",
-   "quote": "Visceral fat area (cm2) | Change (Visit 3-Visit 1) | −16.59±28.14",
-   "at": "Table 4",
+   "quote": "Change (Visit 3-Visit 1) | −16.59±28.14 | 19.83±50.54",
+   "at": "Table 4, visceral fat area, AfperFit and placebo change",
    "level": "human"
   },
   "afp-lean": {
@@ -1430,8 +1460,8 @@
   },
   "afp-lean-tab": {
    "source": "s-sudeep22",
-   "quote": "Change (Visit 3-Visit 1) | −1.14±2.47 | −9.56",
-   "at": "Table 3, lean mass kg",
+   "quote": "Change (Visit 3-Visit 1) | −1.14±2.47 | 0.81±2.25",
+   "at": "Table 3, lean mass kg, AfperFit and placebo change",
    "level": "human"
   },
   "afp-safety": {
@@ -1748,7 +1778,7 @@
   },
   "ghana-zone": {
    "source": "s-ghana13",
-   "quote": "It is endemic in the tropical rainforest of West Africa, where it occurs in the coastal forest zone from Senegal to Cameroon",
+   "quote": "It is endemic in the tropical rainforest of West Africa, where it occurs in the coastal forest zone from Senegal to Cameroon (Lock et al. 1977; Weiss 2002)",
    "at": "Introduction",
    "level": "history"
   },
@@ -1955,6 +1985,48 @@
    "quote": "Aflatoxin contamination was detected in 84.3% samples and only 5.7% exceeded the legal limit (10 ppb)",
    "at": "Abstract",
    "level": "composition"
+  },
+  "candy-letters": {
+   "source": "s-candy25",
+   "quote": "Values within the same column sharing the same alphabet are not significantly different (p ≥ 0.05)",
+   "at": "Table 3 note",
+   "level": "sensory"
+  },
+  "candy-ginger": {
+   "source": "s-candy25",
+   "quote": "CGG | 7.00 ± 0.01a | 8.00 ± 0.03a",
+   "at": "Table 3, ginger candy: taste and flavour",
+   "level": "sensory"
+  },
+  "pb-what": {
+   "source": "s-metals21",
+   "quote": "Ten commonly consumed herbal plants sold in Ado Ekiti urban market were subjected to heavy metal analysis.",
+   "at": "Abstract, Methods",
+   "level": "market"
+  },
+  "pb-hri": {
+   "source": "s-metals21",
+   "quote": "The HRI in children for Pb (Alstonia congensis, Terminalia avicennioides, Aframomum melegueta, Cymbopogon citratus and Napoleona vogelii) were greater than 1",
+   "at": "Abstract, Results",
+   "level": "composition"
+  },
+  "pb-mri": {
+   "source": "s-metals21",
+   "quote": "in most of the herbal plants, Pb was within the MRI except Cymbopogon citratus and Napoleona vogelii",
+   "at": "Discussion",
+   "level": "composition"
+  },
+  "van-trpv1-ref": {
+   "source": "s-nektium25",
+   "quote": "The TRPV1 functional agonist capsaicin (1 μM) was used as a positive control, with the results standardized to 100%.",
+   "at": "Results 2.1",
+   "level": "in vitro"
+  },
+  "shim-lean": {
+   "source": "s-shim26",
+   "quote": "lean mass showed relative preservation (-0.3 vs. -1.1 kg; +0.8 kg; 95% CI +0.03 to +1.57; d = 0.82)",
+   "at": "Abstract, Results",
+   "level": "human"
   }
  },
  "sources": {
@@ -2174,6 +2246,14 @@
    "title": "6-Paradol Acts as a Potential Anti-obesity Vanilloid from Grains of Paradise",
    "year": 2021,
    "why": "Publisher full text not open; abstract read"
+  },
+  "s-metals21": {
+   "type": "journal",
+   "ref": "PMC8383799",
+   "read": "full text",
+   "title": "Heavy Metals and Health Risks Associated with Consumption of Herbal Plants Sold in a Major Urban Market in Southwest, Nigeria",
+   "year": 2021,
+   "why": "Metals on traded West African market material"
   }
  }
 }
