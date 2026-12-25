@@ -14,20 +14,25 @@ Everything the site says about a plant comes from this folder. AI agents did the
 | `ratings-raw.json`, `ratings.json` | Both blind readers, the third reader, and the merged scores. |
 | `baseline.json` | The published ranking and robustness counts, frozen. |
 | `redteam.json` | Objections raised against the five after the ranking, with our answers. |
+| `FINDINGS.md` | The report. `tools/findings.mjs` writes its tables from the same data as the site. |
 | `market.json` | How many US packaged foods name each plant, from 466,727 barcodes. |
 | `library.json`, `relinks.json` | One citation per source, and the few links we had to correct by hand. |
-| `color.json` | Published color readings of butterfly pea against acidity. |
+| `color.json` | The 14 tubes behind the acidity exhibit: the authors' photo, the acidity of each tube and their meter readings. |
+| `pigments.json` | 109 published color and fading series for six plant colors, with what each may and may not be used for. |
+| `fading.json` | How long each color lasted in sour liquids at room temperature, and which tests we left out. |
+| `side.json` | Tests in which one lab put several plants through the same product. |
 | `shapes.json`, `teases.json`, `first-sheets.json` | Links to molecule drawings, one-line card text, and the earliest pressed specimen found for each plant. |
 
 ## Check it yourself
 
-You need Node 24 and Python 3.11 or later. The first four commands work offline. The rest open the sources again, so they need the internet and take a while.
+You need Node 24 and Python 3.11 or later. The first five commands work offline. The rest open the sources again, so they need the internet and take a while.
 
 ```sh
 node research/tools/validate.mjs             # structure, length limits, every claim resolves
 node research/tools/prose.mjs                # every number in our sentences exists in a cited quote
 node research/tools/compile.mjs --check      # the app's data matches this folder
 node research/tools/baseline.mjs --show      # recompute the ranking
+node --experimental-strip-types research/tools/findings.mjs --check   # the report matches the data
 
 export LIT_CACHE=/some/folder                # pages and papers are cached here
 python3 research/tools/audit.py --all        # string-match every quote against its source
@@ -56,6 +61,12 @@ left join read_csv('branded/food.csv', header = true, all_varchar = true, ignore
 ```
 
 Then `python3 research/tools/market.py` rewrites `market.json`. One barcode counts once, however many versions it has.
+
+## Work by others
+
+- The photo of 14 butterfly pea drinks (`public/photos/butterfly-pea-tubes.webp`) is [figure 7 in Lakshan and others, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6545798/#fig7), cropped, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+- The records quote short passages from the sources they cite. Those words belong to their authors.
+- Map data, molecules, label counts and typefaces are credited at the end of the site's Method page and in `src/data/rules.ts`.
 
 ## Known limits
 

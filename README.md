@@ -45,4 +45,4 @@ It is a static site. There are no keys, accounts, databases or outside requests 
 | `atelier` | The 24 botanical models and the scripts that turn them into plates. All original, drawn in code. |
 | `tests`, `e2e` | Unit and data tests, and browser tests. |
 
-[PROGRESS.md](PROGRESS.md) has the commands we ran, their results, the known limits and the next step. The original assignment is in [BUILD-PROMPT.md](BUILD-PROMPT.md) and [SPEC.md](SPEC.md). Map data, molecules, label counts and typefaces are credited at the end of the site's Method page.
+[PROGRESS.md](PROGRESS.md) has the commands we ran, their results, the known limits and the next step. The original assignment is in [BUILD-PROMPT.md](BUILD-PROMPT.md) and [SPEC.md](SPEC.md). The engravings are original. The one photograph, 14 butterfly pea drinks, is by [Lakshan and others, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6545798/#fig7), cropped, under CC BY 4.0. Map data, molecules, label counts and typefaces are credited at the end of the site's Method page.

@@ -55,6 +55,7 @@ export const CREDITS: Credit[] = [
   { what: 'Land relief', who: 'Terrain Tiles on AWS, assembled by Mapzen. At this scale: SRTM and GMTED2010 courtesy of the U.S. Geological Survey, ETOPO1 from NOAA', license: 'Attribution', url: 'https://github.com/tilezen/joerd/blob/master/docs/attribution.md' },
   { what: 'US food labels', who: 'USDA FoodData Central, Branded Foods, release of October 29, 2026', license: 'Public domain (CC0)', url: 'https://fdc.nal.usda.gov/' },
   { what: 'US food rules', who: 'Electronic Code of Federal Regulations and FDA inventories', license: 'Public domain', url: 'https://www.ecfr.gov/current/title-21' },
+  { what: 'Photograph of 14 butterfly pea drinks', who: 'Lakshan and others, 2019, Evidence-Based Complementary and Alternative Medicine, figure 7, cropped', license: 'CC BY 4.0', url: 'https://pmc.ncbi.nlm.nih.gov/articles/PMC6545798/#fig7' },
   { what: 'Small molecules', who: 'ChEBI, EMBL-EBI', license: 'CC BY 4.0', url: 'https://www.ebi.ac.uk/chebi/' },
   { what: 'Miraculin and RuBisCO', who: 'AlphaFold Protein Structure Database, entries P13087 and A9L9A4, Google DeepMind and EMBL-EBI', license: 'CC BY 4.0', url: 'https://alphafold.ebi.ac.uk/entry/P13087' },
   { what: 'Starch coil', who: 'Gessler K and others, 1999, entry 1C58, RCSB Protein Data Bank', license: 'CC0', url: 'https://www.rcsb.org/structure/1C58' },

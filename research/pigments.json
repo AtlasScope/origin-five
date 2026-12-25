@@ -1,6 +1,6 @@
 {
  "about": {
-  "what": "Measured color, absorption peaks, color words and fading for six plant pigments. Two people extracted the numbers without seeing each other's work. A reviewer then opened every source again. Where the two differed, the source decided. What could not be confirmed is out.",
+  "what": "Measured color, absorption peaks, color words and fading for six plant pigments. Two AI agents extracted the numbers without seeing each other's work. A third agent then opened every source again. Where the two differed, the source decided. What could not be confirmed is out.",
   "readFirst": [
    "Only butterfly pea has enough measured stops for a pH slider, and only from pH 2.06 to 3.98. Black carrot and purple sweet potato have peaks by pH, which support words, not swatches. Jagua, haskap and tart cherry have no color by pH in open text.",
    "Color the butterfly pea slider from the authors' photo (photo.hex on each point), not from L*, a*, b*. The meter read an almost black liquid.",
@@ -4257,8 +4257,8 @@
    "resolved": "Swatches come from the photo. The meter read an almost black liquid (L* 1.66 to 4.59), and photos in four other papers side with the photo. The table is kept as printed, for order and direction only."
   },
   {
-   "what": "An existing file, research/color.json, already drives the app's pH slider from the same table. It takes the hue from a* and b*.",
-   "resolved": "Not changed here, because it belongs to another step. With those numbers the page says Raspberry at pH 3.54 and 3.75 and Magenta at 3.98, where the authors' photo shows blue, and Raspberry at 3.27, where the nearest tube is violet. Its owner should take hues from photo.h in bpea-lakshan-drink-ph."
+   "what": "research/color.json, which drives the app's pH slider, took the hue from a* and b* in the same table.",
+   "resolved": "Fixed since: research/color.json now takes its hues from the authors' photo. Before, with those numbers the page said Raspberry at pH 3.54 and 3.75 and Magenta at 3.98, where the authors' photo shows blue, and Raspberry at 3.27, where the nearest tube is violet."
   },
   {"what": "Extractor A found the slider drink (PMC6545798) and extractor B did not.", "resolved": "All 14 rows are confirmed in Table 8."},
   {
