@@ -26,6 +26,13 @@ test('the sodas: nine unchanged and three slightly faded, as the note says', () 
   assert.equal(grades.length, 12); assert.equal(grades.filter((g) => g === 'A').length, 9); assert.equal(grades.filter((g) => g === 'B').length, 3)
 })
 
+test('the note about the uneven start repeats the patent’s own readings', () => {
+  const t = data.tests.find((x) => x.id === 'reds'), q = data.claims, red = (c) => Math.round(+q[c].quote.match(/an a value of (\d+\.\d)/)[1])
+  assert.deepEqual(['side-reds-grape', 'side-reds-maqui', 'side-reds-potato', 'side-reds-deep-grape'].map(red), [17, 15, 48, 62])
+  const [one, two] = [...q['side-reds-potato'].note.matchAll(/at (0\.\d+)%/g)].map((m) => +m[1]); assert.equal(one, two)
+  assert.deepEqual(t.panels.map((p) => p.rows.find((r) => r.name === 'Red grape').deep[0]), [81, 25]); for (const n of ['17 and 15', '48', '62', '81%', '25%']) assert.ok(t.note.text.includes(n), n)
+})
+
 test('a test shows up only for the plants that were in it, and a missing claim stops the build', () => {
   assert.equal(sideFor('butterfly-pea', data), null); assert.equal(sideFor('black-carrot', data).tests.length, 1)
   const broken = structuredClone(data); delete broken.claims['side-reds-light']; assert.throws(() => sideFor('black-carrot', broken), /unknown claim side-reds-light/)

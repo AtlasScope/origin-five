@@ -36,7 +36,7 @@ export type FadeMark = { kind: 'half' | 'range' | 'between' | 'longer' | 'less';
 export type Fade = FadeMark & { say?: string; of: 'color' | 'pigment'; pH: string; temp: string; light: string; medium: string; note: string; claims: string[] }
 /** One lab, one product, several plants. `left` is the share kept by each product tested. `deep` marks the ones dosed too high for a clear drink. */
 export type SideTest = {
-  id: string; title: string; text: string; claims: string[]; measure: string; key: { left: string; deep?: string }; note: Said
+  id: string; title: string; text: string; claims: string[]; measure: string; key: { left: string; deep?: string }; note: Said; also?: Said
   panels: { name: string; how: string; claims: string[]; rows: { name: string; plant?: string; left: number[]; deep?: number[] }[] }[]
 }
 export type BenchData = { items: BenchItem[]; marks: Mark[]; look: Look | null }

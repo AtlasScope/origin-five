@@ -11,10 +11,10 @@
 .side-track i { position: absolute; top: 8px; bottom: 8px; width: 1px; background: var(--rule) }
 .side-track b, .side-key b { width: 17px; height: 17px; border-radius: 50%; background: var(--tint, var(--rule)); border: 1.4px solid var(--ink) } .side-track b { position: absolute; top: 4.5px; margin-left: -8.5px } .side-track .deep, .side-key .deep { background: var(--paper) }
 .side-key { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 12px } .side-key li { display: inline-flex; align-items: center; gap: 7px } .side-key b { flex: none; width: 14px; height: 14px }
-.side-note { margin-top: 14px; max-width: 36em }
-@media (min-width: 620px) { .side-panels { grid-template-columns: 1fr 1fr; gap: 28px } }
+.side-notes { display: grid; gap: 14px; margin-top: 16px } .side-notes p { max-width: 36em }
+@media (min-width: 620px) { .side-panels, .side-notes { grid-template-columns: 1fr 1fr; gap: 28px } }
 @media (min-width: 1000px) and (min-height: 521px) {
-  .side { margin-top: 110px; max-width: 1480px } .side header p { font-size: 22px; margin-top: 12px } .side-panels { gap: 88px; margin-top: 34px } .side h3 { font-size: 25px }
+  .side { margin-top: 110px; max-width: 1480px } .side header p { font-size: 22px; margin-top: 12px } .side-panels, .side-notes { gap: 88px } .side-panels { margin-top: 34px } .side h3 { font-size: 25px }
   .side-panels li { grid-template-columns: 196px 1fr 84px; align-items: center; padding: 5px 0 } .side-axis { margin: 16px 93px 0 205px } .side-track { grid-column: 2; grid-row: 1 } .side-span { grid-column: 3; text-align: right }
 }
 @media print { .side { break-inside: avoid } }

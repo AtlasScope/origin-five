@@ -177,10 +177,10 @@ export function fadingFor(rec, data) {
 export function sideFor(id, data) {
   const tests = data.tests.filter((t) => t.plants.includes(id))
   for (const t of tests) {
-    const cited = [...t.claims, ...t.note.claims, ...t.panels.flatMap((p) => p.claims)], lost = cited.filter((c) => !data.claims[c]); if (lost.length) throw new Error(`side.json, ${t.id}: unknown claim ${lost.join(', ')}`)
+    const cited = [...t.claims, ...t.note.claims, ...(t.also?.claims ?? []), ...t.panels.flatMap((p) => p.claims)], lost = cited.filter((c) => !data.claims[c]); if (lost.length) throw new Error(`side.json, ${t.id}: unknown claim ${lost.join(', ')}`)
     for (const p of t.panels) { const mine = p.rows.filter((r) => r.plant).map((r) => r.plant); if (t.plants.some((k) => !mine.includes(k)) || mine.some((k) => !t.plants.includes(k))) throw new Error(`side.json, ${t.id}: ${p.name} does not show the plants it lists`); if (p.rows.some((r) => [...r.left, ...(r.deep ?? [])].some((v) => !(v >= 0 && v <= 100)))) throw new Error(`side.json, ${t.id}: a share outside 0 to 100`) }
   }
-  return tests.length ? { tests, claims: Object.fromEntries([...new Set(tests.flatMap((t) => [...t.claims, ...t.note.claims, ...t.panels.flatMap((p) => p.claims)]))].map((c) => [c, data.claims[c]])) } : null
+  return tests.length ? { tests, claims: Object.fromEntries([...new Set(tests.flatMap((t) => [...t.claims, ...t.note.claims, ...(t.also?.claims ?? []), ...t.panels.flatMap((p) => p.claims)]))].map((c) => [c, data.claims[c]])) } : null
 }
 function sourceFor(s, lib) {
   const l = lib[s.ref] ?? {}

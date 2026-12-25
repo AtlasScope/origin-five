@@ -27,6 +27,6 @@ export function Side({ id, tests }: { id: string; tests: SideTest[] }) {
             </li>))}</ul>
         </div>))}</div>
       <ul className="side-key small" aria-label="Key"><li><b />{t.key.left}</li>{t.key.deep && <li><b className="deep" />{t.key.deep}</li>}</ul>
-      <p className="side-note">{t.note.text}<Cite of={t.note.claims} /></p>
+      <div className="side-notes"><p>{t.note.text}<Cite of={t.note.claims} /></p>{t.also && <p>{t.also.text}<Cite of={t.also.claims} /></p>}</div>
     </section>))
 }
