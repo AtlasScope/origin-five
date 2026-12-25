@@ -1,6 +1,8 @@
 """Lonicera caerulea L. Fruiting shoot, about 1.5 times life size, with one fallen berry.
 Section: one berry of each pair and the fallen one are cut lengthwise. A haskap "berry" is the
-fleshy cup of bracts of a flower pair, closed around two seeded ovaries that lie side by side."""
+fleshy cup of a flower pair: four fused bracteoles, closed around two free ovaries that lie side by
+side (doi 10.1002/ajb2.16143). The cut faces keep a light pigment, because a very dark one raises
+atelier's light reference and would print the leaves darker in the section than in the whole view."""
 from atelier import *
 
 FRAME = (-0.05, 0.90, 10.7, 1.12)
@@ -99,7 +101,7 @@ def bloom(k, RIM):
     o = np.random.default_rng(k + 50).random(3) * 40; bump = lumps(k)
     def c(U, V, P):
         a = V * TAU; q = P + o; w = 0.62 + 0.55 * fbm(q, 0.9, 3) + 0.16 * noise(np.stack([P[..., 0] * 0.6, np.cos(a) * 3.0, np.sin(a) * 3.0], -1), 1.5, k) - 2.4 * (bump(P, a, U) - 0.01) + 0.13 * noise(q, 10) + 0.10 * noise(q, 23, 5); r1 = smooth(0.02, 0.42, fbm(q, 1.0, 4, 6)); r2 = smooth(0.24, 0.55, noise(np.stack([P[..., 0] * 0.9, np.cos(a) * 5.0, np.sin(a) * 5.0], -1), 1.7, k + 4)); w = clamp(w - 0.50 * r1 - 0.14 * r2)
-        c = pins(w, [(0, '#41467c'), (0.30, '#525990'), (0.65, '#7681ad'), (1, '#aab6cf')]); c = mix(c, ink('#604a86'), 0.55 * smooth(-0.05, 0.45, fbm(q, 0.8, 3, 9))); f, _, i = worley(q, 8, 3); c = mix(c, ink('#474b82'), 0.55 * smooth(0.20, 0.10, f) * (i > 0.74))
+        c = pins(w, [(0, '#393d72'), (0.30, '#484f87'), (0.65, '#6b76a6'), (1, '#a4b1cd')]); c = mix(c, ink('#604a86'), 0.55 * smooth(-0.05, 0.45, fbm(q, 0.8, 3, 9))); f, _, i = worley(q, 8, 3); c = mix(c, ink('#474b82'), 0.55 * smooth(0.20, 0.10, f) * (i > 0.74))
         c = mix(c, ink('#a99ab8'), 0.75 * np.exp(-((U - RIM) / 0.012) ** 2)); c = mix(c, ink('#6a4c74'), 0.85 * smooth(RIM + 0.004, RIM + 0.026, U)); c = mix(c, ink('#a77f78'), 0.7 * smooth(0.970, 0.990, U)); return mix(c, ink('#8a5f86'), 0.6 * smooth(0.05, 0.0, U))
     return c
 
@@ -142,12 +144,12 @@ def cut_berry(b):
     def face_xy(U, V):
         t = U * top; e = V * 2 - 1; x, q = fx(t), np.maximum(fr(t), 0); q = q + bump(np.stack([x, q * np.sign(e), 0 * x], -1), np.where(e < 0, math.pi, 0), t) * smooth(0, 0.03, t) * smooth(0.97, 0.90, t); y = e * q; k_ = np.abs(e)
         P = np.stack([x, y, 0 * x + k * 3.1], -1); d = egg(x, y); st = noise(np.stack([x * 1.3, y * 8, 0 * x + k], -1)) * 0.6 + noise(np.stack([x * 3, y * 17, 0 * x + k], -1)) * 0.4; f, g, i = worley(np.stack([x * 0.75, y, 0 * x + k], -1), 9.5, 4); inside = smooth(1.05, 0.90, d); void = np.where(x > a - 0.139, hole(np.minimum(x, a)), 0); bowl = np.sqrt(np.maximum(void ** 2 - y ** 2, 0))
-        z = (0.007 * (0.45 - f) + 0.004 * st + 0.012 * fbm(P, 2.0, 2)) * smooth(1.0, 0.92, k_) + (0.026 * (0.42 - f) - 0.020) * inside + 0.007 * np.exp(-((d - 1.0) / 0.06) ** 2) - 0.030 * smooth(0.93, 1.0, k_) - bowl; face_xy.q = P, d, st, f, g, k_, bowl, inside, np.abs(y - wave(x)) / r; return x, y + yb(x), z
+        z = (0.007 * (0.45 - f) + 0.004 * st + 0.012 * fbm(P, 2.0, 2)) * smooth(1.0, 0.92, k_) + (0.013 * (0.42 - f) - 0.020) * inside + 0.007 * np.exp(-((d - 1.0) / 0.06) ** 2) - 0.030 * smooth(0.93, 1.0, k_) - bowl; face_xy.q = P, d, st, f, g, k_, bowl, inside, np.abs(y - wave(x)) / r; return x, y + yb(x), z
     def face_c(U, V, W):
         P, d, st, f, g, e, bowl, inside, mid = face_xy.q; m = fbm(P, 1.5, 3)
-        cup = pins(clamp(0.45 + 0.6 * m + 0.45 * st), [(0, '#6f2447'), (0.5, '#852f53'), (1, '#a04c6c')]); ov = pins(clamp(0.46 + 0.55 * m + 0.35 * st + 0.35 * smooth(0.42, 0.10, f) - 0.25 * smooth(0.10, 0.0, g - f)), [(0, '#7a1c36'), (0.45, '#962a43'), (0.8, '#b04656'), (1, '#cb7476')]); c = cup * (1 - inside[..., None]) + ov * inside[..., None]
-        c = mix(c, ink('#dc9aa0'), 0.42 * smooth(0.19, 0.05, mid) * smooth(1.0, 0.75, d) * clamp(0.6 + st)); c = mix(c, ink('#d596a4'), clamp(0.40 + 0.55 * noise(P, 3.5)) * 0.62 * np.exp(-((d - 1.0) / 0.045) ** 2)); c = mix(c, ink('#5a2f60'), 0.80 * smooth(0.860, 0.950, e)); c = mix(c, ink('#4c5290'), smooth(0.952, 0.972, e)); return mix(c, ink('#6d5474'), smooth(0.0, 0.02, bowl))
-    out = [skin(b, math.pi, TAU, 130), surface(face_xy, 300, 280, face_c, tag=f'berry{k % 2}', gloss=0.92)]; done = []
+        cup = pins(clamp(0.45 + 0.6 * m + 0.45 * st), [(0, '#963260'), (0.5, '#9f3868'), (1, '#af4d78')]); ov = pins(clamp(0.46 + 0.55 * m + 0.35 * st + 0.35 * smooth(0.42, 0.10, f) - 0.25 * smooth(0.10, 0.0, g - f)), [(0, '#a42c47'), (0.45, '#b0324d'), (0.8, '#c0485d'), (1, '#d07072')]); c = cup * (1 - inside[..., None]) + ov * inside[..., None]
+        c = mix(c, ink('#dc9aa0'), 0.42 * smooth(0.19, 0.05, mid) * smooth(1.0, 0.75, d) * clamp(0.6 + st)); c = mix(c, ink('#d596a4'), clamp(0.40 + 0.55 * noise(P, 3.5)) * 0.62 * np.exp(-((d - 1.0) / 0.045) ** 2)); c = mix(c, ink('#7a447e'), 0.80 * smooth(0.875, 0.955, e)); c = mix(c, ink('#5b629c'), smooth(0.955, 0.975, e)); return mix(c, ink('#6d5474'), smooth(0.0, 0.02, bowl))
+    out = [skin(b, math.pi, TAU, 130), surface(face_xy, 300, 280, face_c, tag=f'berry{k % 2}', gloss=0.95)]; done = []
     for tries in range(900):  # flat lens-shaped seeds, most of them near the central strand, half sunk in the juice
         side = rng.choice([-1, 1]); x = x0 + sx * rng.uniform(-0.74, 0.72); y = side * (0.095 + 0.42 * rng.beta(1.5, 1.9)) * r + wave(x)
         if len(done) >= 12 or egg(np.array(x), np.array(y)) > 0.82 or any(math.hypot((x - p) * 0.72, y - q) < 0.215 for p, q in done): continue

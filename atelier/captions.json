@@ -372,33 +372,33 @@
  "haskap": {
   "whole": "Haskap berries hanging in pairs below their leaves",
   "section": "Cut lengthwise: two ovaries with tiny flat seeds, wrapped in one fleshy cup",
-  "width": 10.8,
+  "width": 10.7,
   "note": "One scale throughout; the berries are 2.5 to 2.8 cm long, a large cultivated size. The size of the seeds is our estimate.",
   "parts": [
    {
-    "text": "Fused bracts",
-    "x": 0.256,
-    "y": 0.56
+    "text": "Fused bracteoles",
+    "x": 0.246,
+    "y": 0.565
    },
    {
     "text": "Ovary",
-    "x": 0.283,
-    "y": 0.897
+    "x": 0.775,
+    "y": 0.705
    },
    {
     "text": "Seed",
-    "x": 0.732,
-    "y": 0.698
+    "x": 0.362,
+    "y": 0.849
    },
    {
     "text": "Rimmed tip",
-    "x": 0.584,
-    "y": 0.77
+    "x": 0.577,
+    "y": 0.776
    },
    {
     "text": "Waxy bloom",
-    "x": 0.425,
-    "y": 0.545
+    "x": 0.418,
+    "y": 0.57
    }
   ]
  },
@@ -443,33 +443,33 @@
  "kakadu-plum": {
   "whole": "Three ripe Kakadu plums on their spike below a crown of leaves",
   "section": "Thin pale flesh around one woody stone, left whole in one fruit and sawn in the other",
-  "width": 10,
-  "note": "The scale fits the fruits and stones. The leaves are drawn at about a quarter of that scale, and the twig is reduced too.",
+  "width": 9.3,
+  "note": "The scale fits the fruits. The leaves are drawn far smaller than life. We found no measurement of the stone, so its size is inferred.",
   "parts": [
    {
     "text": "Woody stone",
-    "x": 0.356,
-    "y": 0.6
+    "x": 0.336,
+    "y": 0.624
    },
    {
     "text": "Kernel",
-    "x": 0.514,
-    "y": 0.778
+    "x": 0.482,
+    "y": 0.806
    },
    {
     "text": "Sawn stone wall",
-    "x": 0.506,
-    "y": 0.858
+    "x": 0.521,
+    "y": 0.815
    },
    {
     "text": "Thin flesh",
-    "x": 0.595,
-    "y": 0.8
+    "x": 0.259,
+    "y": 0.637
    },
    {
     "text": "Short beak",
-    "x": 0.742,
-    "y": 0.706
+    "x": 0.714,
+    "y": 0.752
    }
   ]
  },
@@ -700,32 +700,32 @@
   "whole": "A thorny sea buckthorn twig covered in berries, with three loose ones",
   "section": "Front berries cut open: thin skin, juicy orange flesh and one brown seed each",
   "width": 8.6,
-  "note": "One scale throughout; the berries are 8 to 9.5 mm long. The size of the seeds is our estimate.",
+  "note": "One scale throughout; the berries are 8 to 10 mm long and their seeds 4 to 5 mm. The leaves are drawn short.",
   "parts": [
    {
     "text": "Juicy flesh",
-    "x": 0.529,
-    "y": 0.349
+    "x": 0.334,
+    "y": 0.537
    },
    {
     "text": "Brown seed",
-    "x": 0.315,
-    "y": 0.709
+    "x": 0.549,
+    "y": 0.319
    },
    {
     "text": "Empty seed socket",
-    "x": 0.837,
-    "y": 0.897
+    "x": 0.845,
+    "y": 0.893
    },
    {
     "text": "Thorn",
-    "x": 0.294,
-    "y": 0.541
+    "x": 0.614,
+    "y": 0.172
    },
    {
     "text": "Silvery leaf underside",
-    "x": 0.805,
-    "y": 0.293
+    "x": 0.782,
+    "y": 0.304
    }
   ]
  },
