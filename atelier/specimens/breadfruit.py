@@ -3,6 +3,7 @@ Section: lengthwise through the axis. The stalk runs on inside as a club-shaped 
 many fused flowers shows as one ray from the core to its own face on the rind."""
 from atelier import *
 from scipy.interpolate import CubicSpline
+from scipy.ndimage import gaussian_filter1d
 from scipy.spatial import Delaunay, cKDTree
 
 FRAME = (2.0, 1.25, 36.0, 1.16)
@@ -93,7 +94,7 @@ def rind(half=False):
         def fn(U, V):
             a = a0 + V * (a1 - a0); P, N = base(U, a); fn.P = P; h = relief(P, 1 if half else lerp(1, 0.62, smooth(0.10, 0.45, N[..., 2])))
             if half: e = np.where(V < 0.5, a0, a1); h = lerp(relief(base(U, e)[0]), h, smooth(0.02, 0.3, np.minimum(a - a0, a1 - a)))  # nothing juts past the knife edge
-            Q = P + N * (h * smooth(0, 0.01, U))[..., None]; z = Q[..., 2]; return Q[..., 0], Q[..., 1], z if half else np.where(z > 0, z * FLAT, z)
+            Q = P + N * (h * smooth(0, 0.01, U))[..., None]; z = Q[..., 2]; return Q[..., 0], Q[..., 1], z - 0.28 if half else np.where(z > 0, z * FLAT, z)
         m = surface(fn, nu, nv, lambda U, V, P: rind_color(fn.P), tag='fruit', gloss=0.30); return [m] if half else outlined(m, fn.P)
     return patch(420, 420, math.pi, TAU) if half else [surface_shell()] + patch(800, 820, -0.12, math.pi + 0.12)
 
@@ -123,11 +124,22 @@ def stalk(half=False):
 # ------------------------------------------------------------ cut face
 
 
+def silhouette(n=2600):
+    """Outline of the whole fruit from above, starting at the stalk: in every direction the farthest point of any face. The cut takes the same outline, so the two views lie exactly on top of each other."""
+    r = np.zeros(n)
+    for side in (0.0, math.pi):
+        for c in np.array_split(np.linspace(0, 1, 2400), 8):
+            U, A = np.meshgrid(c, side + np.linspace(-0.55, 0.55, 141), indexing='ij'); P, N = base(U, A); Q = P + N * (relief(P, np.where(P[..., 2] > 0, lerp(1, 0.62, smooth(0.10, 0.45, N[..., 2])), 1)) * smooth(0, 0.01, U))[..., None]; k = np.clip(((math.pi - np.arctan2(Q[..., 1], Q[..., 0])) / TAU * n).astype(int), 0, n - 1); np.maximum.at(r, k.ravel(), np.hypot(Q[..., 0], Q[..., 1]).ravel())
+    u = np.linspace(0, 1, 1400); lip = []
+    for side in (0.0, math.pi): P, N = base(u, np.full_like(u, side)); lip.append((P + N * (relief(P) * smooth(0, 0.01, u))[..., None])[:, :2])
+    p = np.concatenate([lip[0], lip[1][::-1][1:]]); t = math.pi - np.arctan2(p[:, 1], p[:, 0]); t[0], t[-1] = 0, TAU; o = np.argsort(t); th = (np.arange(n) + 0.5) / n * TAU; cut = np.interp(th, t[o], np.hypot(*p[o].T)); r = np.where(r > 0, r, cut)
+    r = gaussian_filter1d(r, 1.6, mode='wrap'); near = smooth(2.3, 1.3, np.abs(r * np.sin(th))) * (np.cos(th) > 0); r = lerp(r, cut, near); a = math.pi - th  # beside the stalk the knife opens the dimple that the near lip hides
+    return np.concatenate([[[-cut[0], 0]], np.stack([r * np.cos(a), r * np.sin(a)], -1), [[-cut[-1], 0]]])
+
+
 def cut_face(nq=2100, nt=230, rays=68):
     """Flesh between the core outline and the rind outline, meshed along the rays. The core is a second patch."""
-    u = np.linspace(0, 1, 1400)
-    def side(a): P, N = base(u, np.full_like(u, a)); return (P + N * (relief(P) * smooth(0, 0.01, u))[..., None])[:, :2]
-    R = np.concatenate([side(0.0), side(math.pi)[::-1][1:]]); s = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(R, axis=0).T))]); s /= s[-1]
+    R = silhouette(); s = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(R, axis=0).T))]); s /= s[-1]
     q = np.linspace(0, 1, nq); rim = np.stack([np.interp(q, s, R[:, 0]), np.interp(q, s, R[:, 1])], -1)
     # core outline, same direction: down one side, around the blunt end, back up the other side
     cp = np.array([(-8.7, 0.72), (-7.2, 0.86), (-5.4, 1.22), (-3.2, 1.72), (-1.0, 2.02), (0.9, 1.95), (2.2, 1.40), (2.85, 0.70), (3.02, 0)]); cp = np.concatenate([cp, (cp * (1, -1))[::-1][1:]]); cs = np.concatenate([[0], np.cumsum(np.hypot(*np.diff(cp, axis=0).T))]); cs /= cs[-1]
@@ -142,12 +154,12 @@ def cut_face(nq=2100, nt=230, rays=68):
     z = 0.10 * np.exp(-(depth / 0.8) ** 2) - 0.13 * slit - 0.030 * seam + 0.05 * (1 + cush) * smooth(1, 0.75, T) * smooth(0, 0.1, T) + 0.022 * grain + 0.05 * fbm(np.stack([P[..., 0], P[..., 1], 0 * T], -1), 0.45, 3, 3) - 0.10 * smooth(0.40, 0, skin)
     xyz = np.stack([P[..., 0], P[..., 1], 0 * T], -1); c = mix(dye('#f7f0cf'), dye('#f1e2ab'), clamp(0.45 + 0.9 * fbm(xyz, 0.28, 3, 5) - 0.35 * T)); c = mix(c, dye('#f3efc6'), 0.5 * smooth(0.7, 1, T))
     c = mix(c, dye('#d3ab62'), clamp(0.95 * slit + 0.22 * seam)); c = mix(c, dye('#e3d49a'), 0.40 * np.exp(-(depth / 0.55) ** 2))
-    fl = np.exp(-(((off * W) / (0.095 + 0.03 * h[i, 3])) ** 2 + ((depth - 0.20 - 0.22 * h[i, 0]) / (0.15 + 0.07 * h[i, 1])) ** 2) ** 2) * (h[i, 3] > 0.10); c = mix(c, dye('#7a5530'), clamp(1.1 * fl)); z = z + 0.05 * fl  # shrunken, seedless ovaries
+    fl = np.exp(-(((off * W) / (0.060 + 0.03 * h[i, 3])) ** 2 + ((depth - 0.16 - 0.34 * h[i, 0]) / (0.10 + 0.07 * h[i, 1])) ** 2) ** 2) * (h[i, 3] > 0.38); c = mix(c, dye('#a27a48'), clamp(1.0 * fl)); z = z + 0.03 * fl  # shrunken, seedless ovaries
     c = mix(c, dye('#e6e49a'), smooth(0.85, 0.42, skin)); c = mix(c, dye('#b7c257'), smooth(0.44, 0.30, skin)); c = mix(c, dye('#86993a'), smooth(0.24, 0.10, skin))
     idx = np.arange(nq * nt).reshape(nq, nt); F = np.stack([idx[:-1, :-1], idx[1:, :-1], idx[1:, 1:], idx[:-1, 1:]], -1).reshape(-1, 4); flesh = dict(v=np.stack([P[..., 0], P[..., 1], z], -1).reshape(-1, 3), f=F, c=c.reshape(-1, 3), tag='cut', gloss=0.22)
     # core: long fibers that run on from the stalk
     m = nq // 2 + 1; A, B = core[:m], core[::-1][:m]; k = np.linspace(0, 1, 90); G = A[:, None] * (1 - k)[None, :, None] + B[:, None] * k[None, :, None]; K = np.broadcast_to(k, G.shape[:2]); rim_k = np.minimum(K, 1 - K) * np.abs(A[:, None, 1] - B[:, None, 1]); lng = np.stack([G[..., 0] * 0.42, K * 15 + 0.35 * np.sin(G[..., 0] * 0.7), 0 * K], -1)
-    f1, f2 = noise(lng, 1.0, 11), noise(lng * (2.2, 2.6, 1), 1.0, 12); dome = smooth(0, 0.7, rim_k); zc = 0.06 + 0.20 * dome + 0.10 * f1 + 0.05 * f2; cc = mix(dye('#f6eed4'), dye('#dcc899'), clamp(0.30 + 0.75 * f1 + 0.4 * f2)); cc = mix(cc, dye('#e3d49a'), 0.40 * np.exp(-(rim_k / 0.35) ** 2)); cc = mix(cc, dye('#d6c98a'), 0.55 * smooth(-5.5, -8.6, G[..., 0]))
+    f1, f2 = noise(lng, 1.0, 11), noise(lng * (2.2, 2.6, 1), 1.0, 12); dome = smooth(0, 0.7, rim_k); zc = 0.06 + 0.20 * dome + 0.10 * f1 + 0.05 * f2; cc = mix(dye('#f6eed4'), dye('#dcc899'), clamp(0.30 + 0.75 * f1 + 0.4 * f2)); cc = mix(cc, dye('#e3d49a'), 0.40 * np.exp(-(rim_k / 0.35) ** 2)); cc = mix(cc, dye('#cfa07c'), 0.42 * smooth(0.12, 0.50, noise(lng * (0.8, 1.7, 1), 1.0, 13)) * smooth(0.05, 0.35, rim_k)); cc = mix(cc, dye('#d6c98a'), 0.55 * smooth(-5.5, -8.6, G[..., 0]))
     ix = np.arange(m * 90).reshape(m, 90); Fc = np.stack([ix[:-1, :-1], ix[:-1, 1:], ix[1:, 1:], ix[1:, :-1]], -1).reshape(-1, 4); return [flesh, dict(v=np.stack([G[..., 0], G[..., 1], zc], -1).reshape(-1, 3), f=Fc, c=cc.reshape(-1, 3), tag='cut', gloss=0.12)]
 
 

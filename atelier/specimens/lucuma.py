@@ -141,11 +141,11 @@ def cut_face():
         q = np.stack([x, y, 0 * x], -1); rough = 0.045 * noise(q, 1.6, 8) + 0.015 * noise(q, 5.0, 3); k, b, _, _ = oval(x, y, **SEED); e, h, X, Y = oval(x, y, **HOLLOW); return k, b + rough, e + rough * 0.8, h + rough, X, Y
     def height(x, y, d):
         q = np.stack([x, y, 0 * x], -1); k, b, e, h, X, Y = beds(x, y); near = np.minimum(b, h); meal = 0.012 * noise(q, 5.5, 6) + 0.009 * noise(q, 11, 7) - 0.024 * smooth(0.36, 0.66, noise(q, 3.4, 11)) - 0.018 * smooth(0.35, 0.6, noise(q, 7.0, 12))  # dry and mealy: fine grain and small crumbled pits
-        hole = np.sqrt(clamp(1 - e ** 2)) ** 1.15; attach = np.exp(-(X / 0.80) ** 2 - ((Y - 0.70) / 0.17) ** 2)
+        hole = np.sqrt(clamp(1 - e ** 2)) ** 1.15; attach = np.exp(-(X / 0.95) ** 2 - ((Y - 0.62 + 0.10 * X ** 2) / 0.17) ** 2)
         z = 0.05 * smooth(0, 0.25, d) + 0.045 * fbm(q, 0.30, 2, 5) + meal * smooth(-0.02, 0.10, near) + 0.05 * np.exp(-((near - 0.22) / 0.15) ** 2) - 0.012 * strands(x, y); return knife(x, y) + z - 0.70 * smooth(0.0, -0.16, b) - DEEP * hole + 0.035 * attach * noise(q, 5, 2) + 0.010 * noise(q, 2.2, 4) * (hole > 0)
     def color(x, y, d):
         q = np.stack([x, y, 0 * x], -1); k, b, e, h, X, Y = beds(x, y); near = np.minimum(b, h); c = mix(dye('#f6bf3f'), dye('#e59c2c'), clamp(0.40 + 1.2 * fbm(q, 0.33, 4, 2) + 0.32 * noise(q, 3.4, 4) + 0.22 * noise(q, 8, 5))); c = mix(c, dye('#dc9229'), 0.30 * smooth(0.36, 0.66, noise(q, 3.4, 11))); c = mix(c, dye('#f7d271'), 0.75 * smooth(0.70, 0.08, near)); c = mix(c, dye('#f9e29a'), 0.50 * strands(x, y)); c = mix(c, dye('#f4e6b4'), 0.85 * smooth(0.13, 0.05, near)); c = mix(c, dye('#a87a3c'), smooth(0.02, -0.10, b))
-        inner = mix(dye('#f3dfa6'), dye('#e2bd6c'), clamp(0.30 + 0.7 * fbm(q, 1.1, 3, 6) + 0.35 * smooth(0.55, 0.0, e))); inner = mix(inner, dye('#b98a4c'), 0.85 * np.exp(-(X / 0.86) ** 2 - ((Y - 0.70) / 0.20) ** 2)); c = mix(c, inner, smooth(1.02, 0.96, e))  # thin pale lining, darker where the seed was joined to the fruit
+        inner = mix(dye('#f3dfa6'), dye('#e2bd6c'), clamp(0.30 + 0.7 * fbm(q, 1.1, 3, 6) + 0.35 * smooth(0.55, 0.0, e))); joined = smooth(0.0, 0.16, 1 - (X / 1.02) ** 2 - ((Y - 0.62 + 0.10 * X ** 2) / 0.19) ** 2 + 0.22 * noise(q, 3.2, 14)); inner = mix(inner, mix(dye('#c99a5a'), dye('#a87742'), clamp(0.4 + noise(np.stack([X * 1.2, Y * 9, 0 * X], -1), 1.0, 15))), 0.85 * joined); c = mix(c, inner, smooth(1.02, 0.96, e))  # thin pale lining, darker where the seed was joined to the fruit
         c = mix(c, dye('#dcc650'), 0.8 * smooth(0.42, 0.16, d)); c = mix(c, dye('#98994a'), smooth(0.17, 0.09, d)); return mix(c, dye('#6f6a30'), smooth(0.07, 0.03, d))
     return [sheet(rim, height, color, 0.030, 'cut', gloss=0.10), seed(**SEED)]
 

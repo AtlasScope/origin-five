@@ -45,28 +45,33 @@
   "parts": [
    {
     "text": "Woody shell",
-    "x": 0.458,
-    "y": 0.52
+    "x": 0.491,
+    "y": 0.641
    },
    {
     "text": "Chalky pulp",
-    "x": 0.408,
-    "y": 0.833
+    "x": 0.421,
+    "y": 0.744
    },
    {
     "text": "Seed in pulp",
-    "x": 0.174,
-    "y": 0.563
+    "x": 0.201,
+    "y": 0.552
    },
    {
     "text": "Reddish strands",
-    "x": 0.318,
-    "y": 0.459
+    "x": 0.275,
+    "y": 0.4
+   },
+   {
+    "text": "Fibrous nest",
+    "x": 0.265,
+    "y": 0.694
    },
    {
     "text": "Clean seed",
-    "x": 0.69,
-    "y": 0.849
+    "x": 0.694,
+    "y": 0.832
    }
   ]
  },
@@ -116,33 +121,28 @@
   "parts": [
    {
     "text": "Club-shaped core",
-    "x": 0.318,
-    "y": 0.61
+    "x": 0.342,
+    "y": 0.664
    },
    {
     "text": "Cut stalk",
-    "x": 0.205,
-    "y": 0.4
+    "x": 0.198,
+    "y": 0.405
    },
    {
     "text": "Thin rind",
-    "x": 0.601,
-    "y": 0.7
+    "x": 0.602,
+    "y": 0.72
    },
    {
     "text": "Creamy flesh",
-    "x": 0.47,
-    "y": 0.83
+    "x": 0.49,
+    "y": 0.82
    },
    {
-    "text": "Shrunken ovaries",
-    "x": 0.359,
-    "y": 0.766
-   },
-   {
-    "text": "Gaps between flowers",
-    "x": 0.2,
-    "y": 0.745
+    "text": "Slits between flowers",
+    "x": 0.215,
+    "y": 0.735
    }
   ]
  },
@@ -520,32 +520,37 @@
   "whole": "A ripening lucuma under its leaves, with one loose seed",
   "section": "Dry, yolk-yellow flesh under thin skin, with two glossy seeds, one turned to show its pale scar",
   "width": 20.4,
-  "note": "The scale fits the fruit, 11 cm long, and the seeds. The leaves are drawn at about half size.",
+  "note": "One scale throughout; the fruit is 11 cm long and the seeds 3.4 cm. The leaves are near the small end for this tree.",
   "parts": [
    {
     "text": "Glossy seed",
-    "x": 0.557,
-    "y": 0.69
+    "x": 0.587,
+    "y": 0.7
    },
    {
     "text": "Pale scar",
-    "x": 0.433,
-    "y": 0.69
+    "x": 0.14,
+    "y": 0.832
    },
    {
-    "text": "Dry flesh",
-    "x": 0.5,
-    "y": 0.82
+    "text": "Hollow of second seed",
+    "x": 0.404,
+    "y": 0.712
+   },
+   {
+    "text": "Dry, mealy flesh",
+    "x": 0.48,
+    "y": 0.842
    },
    {
     "text": "Thin skin",
-    "x": 0.692,
-    "y": 0.64
+    "x": 0.704,
+    "y": 0.72
    },
    {
     "text": "Calyx",
-    "x": 0.489,
-    "y": 0.459
+    "x": 0.436,
+    "y": 0.474
    }
   ]
  },
@@ -666,38 +671,38 @@
  "sansho": {
   "whole": "A sansho twig with paired thorns and ripening husks",
   "section": "Opened fruits: a thin warty husk, its pale lining and one glossy black seed",
-  "width": 6.1,
+  "width": 6.4,
   "note": "One scale throughout.",
   "parts": [
    {
     "text": "Halved seed",
-    "x": 0.657,
-    "y": 0.625
+    "x": 0.627,
+    "y": 0.606
    },
    {
     "text": "Pale lining of empty husk",
-    "x": 0.552,
-    "y": 0.645
+    "x": 0.53,
+    "y": 0.631
    },
    {
     "text": "Black seed",
-    "x": 0.743,
-    "y": 0.679
+    "x": 0.419,
+    "y": 0.6
    },
    {
     "text": "Husk wall",
-    "x": 0.4145,
-    "y": 0.63
+    "x": 0.504,
+    "y": 0.806
    },
    {
     "text": "Oil glands",
-    "x": 0.534,
-    "y": 0.537
+    "x": 0.503,
+    "y": 0.54
    },
    {
     "text": "Paired thorns",
-    "x": 0.273,
-    "y": 0.66
+    "x": 0.272,
+    "y": 0.645
    }
   ]
  },
@@ -813,76 +818,76 @@
  "waxflower": {
   "whole": "A flowering sprig of Geraldton waxflower with needle leaves",
   "section": "One flower halved, and a slice of leaf showing its three sides and oil glands",
-  "width": 5.55,
+  "width": 5.95,
   "note": "The scale fits the sprig. The loose leaf slice is drawn about six times larger.",
   "parts": [
    {
     "text": "Ovary with ovules",
-    "x": 0.674,
-    "y": 0.639
+    "x": 0.703,
+    "y": 0.703
    },
    {
     "text": "Nectar cup",
-    "x": 0.712,
-    "y": 0.6
+    "x": 0.735,
+    "y": 0.662
    },
    {
     "text": "Style",
-    "x": 0.75,
-    "y": 0.607
+    "x": 0.706,
+    "y": 0.64
    },
    {
     "text": "Stamen",
-    "x": 0.807,
-    "y": 0.63
+    "x": 0.674,
+    "y": 0.612
    },
    {
     "text": "Petal",
-    "x": 0.84,
-    "y": 0.664
+    "x": 0.815,
+    "y": 0.59
    },
    {
     "text": "Oil gland",
-    "x": 0.852,
-    "y": 0.822
+    "x": 0.779,
+    "y": 0.843
    }
   ]
  },
  "yerba-santa": {
   "whole": "A flowering shoot of yerba santa, with one flower enlarged",
   "section": "Flowers cut lengthwise, and a folded leaf showing its white felted underside",
-  "width": 11.8,
+  "width": 13,
   "note": "The scale fits the shoot. The loose flower at lower right is drawn 2.6 times larger.",
   "parts": [
    {
     "text": "Ovary",
-    "x": 0.645,
-    "y": 0.846
+    "x": 0.634,
+    "y": 0.815
    },
    {
     "text": "Style",
-    "x": 0.752,
-    "y": 0.8485
+    "x": 0.728,
+    "y": 0.785
    },
    {
     "text": "Anther",
-    "x": 0.822,
-    "y": 0.83
+    "x": 0.812,
+    "y": 0.778
    },
    {
     "text": "Corolla tube wall",
-    "x": 0.8,
-    "y": 0.903
+    "x": 0.78,
+    "y": 0.804
    },
    {
     "text": "White felted underside",
-    "x": 0.305,
-    "y": 0.655
+    "x": 0.325,
+    "y": 0.63
    },
    {
     "text": "Glossy upper face",
-    "x": 0.735,
-    "y": 0.366
+    "x": 0.695,
+    "y": 0.487
    }
   ]
  }
